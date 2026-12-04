@@ -1,0 +1,365 @@
+{
+ "name": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T06:54:30.983435+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. — Serving as the authorized distributor for SOLIDWORKS, SolidCAM, and Cimatron in Türkiye, TEKYAZ offers program sales, technical support, and training services to over 3,000 clients and 500 educational institutions nationwide. With regional offices in major cities including Istanbul, İzmir, Bursa, Konya, Ankara, Kayseri, and Adana, and a team of ove",
+    "url": "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "pass": 3
+   },
+   {
+    "quote": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial software technologies (IoT, CAD, CAM, PLM, MES, RPA, AI, AR/VR, sensor fusion, machine vision, ERP/MRP, etc.)",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tekyaz.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tekyaz.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Tekyaz_Teknolojik_Yazilimlar_Ve_Makina_Ticaret_AS_en_3319075.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tekyaz.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tekyaz.com/urunler/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/assets",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://maps.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ.",
+   "results": [
+    "https://www.tekyaz.com/",
+    "https://www.tekyaz.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Tekyaz_Teknolojik_Yazilimlar_Ve_Makina_Ticaret_AS_en_3319075.html",
+    "https://maktekkonya.com/en/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.tekyazmarket.com/iletisim",
+    "https://www.dnb.com/business-directory/company-profiles.tekyaz_teknolojik_yazilimlar_ve_makina_ticaret_anonim_sirketi.b838d8ea6a98ae7cab499d238c3248ac.html",
+    "https://www.linkedin.com/company/tekyaz-teknolojik-yazılımlar"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Tekyaz_Teknolojik_Yazilimlar_Ve_Makina_Ticaret_AS_en_3319075.html",
+    "https://www.dnb.com/business-directory/company-profiles.tekyaz_teknolojik_yazilimlar_ve_makina_ticaret_anonim_sirketi.b838d8ea6a98ae7cab499d238c3248ac.html",
+    "https://tr.linkedin.com/company/tekyaz-teknolojik-yazılımlar",
+    "https://www.tekyaz.com/",
+    "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.tekyaz.com/hakkimizda/",
+    "https://www.tekyazmarket.com/sayfa/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＴＥＫＹＡＺ　ＴＥＫＮＯＬＯＪİＫ　ＹＡＺＩＬＩＭＬＡＲ　ＶＥ　ＭＡＫ．ＴİＣＡＲＥＴ　ＡŞ．",
+   "results": [
+    "https://www.tekyaz.com/",
+    "https://www.tekyaz.com/hakkimizda/",
+    "https://www.maktekfuari.com/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://maktekkonya.com/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.emis.com/php/company-profile/TR/Tekyaz_Teknolojik_Yazilimlar_Ve_Makina_Ticaret_AS_en_3319075.html",
+    "https://www.tekyazmarket.com/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZTEKNOLOJİKYAZILIMLARVEMAK.TİCARETAŞ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. Japan",
+   "results": [
+    "https://www.tekyaz.com/",
+    "https://www.tekyaz.com/iletisim/",
+    "https://www.emis.com/php/company-profile/TR/Tekyaz_Teknolojik_Yazilimlar_Ve_Makina_Ticaret_AS_en_3319075.html",
+    "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.tekyazmarket.com/iletisim",
+    "https://www.dnb.com/business-directory/company-profiles.tekyaz_teknolojik_yazilimlar_ve_makina_ticaret_anonim_sirketi.b838d8ea6a98ae7cab499d238c3248ac.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. K.K.",
+   "results": [
+    "https://www.tekyaz.com/",
+    "https://www.tekyaz.com/urunler/",
+    "https://www.emis.com/php/company-profile/TR/Tekyaz_Teknolojik_Yazilimlar_Ve_Makina_Ticaret_AS_en_3319075.html",
+    "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.dnb.com/business-directory/company-profiles.tekyaz_teknolojik_yazilimlar_ve_makina_ticaret_anonim_sirketi.b838d8ea6a98ae7cab499d238c3248ac.html",
+    "https://maktekkonya.com/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.tekyazmarket.com/iletisim"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. Japan",
+   "results": [
+    "https://www.tekyaz.com/",
+    "https://www.tekyaz.com/iletisim/",
+    "https://www.emis.com/php/company-profile/TR/Tekyaz_Teknolojik_Yazilimlar_Ve_Makina_Ticaret_AS_en_3319075.html",
+    "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.tekyazmarket.com/iletisim",
+    "https://www.dnb.com/business-directory/company-profiles.tekyaz_teknolojik_yazilimlar_ve_makina_ticaret_anonim_sirketi.b838d8ea6a98ae7cab499d238c3248ac.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. manufacturing customer case study",
+   "results": [
+    "https://www.tekyaz.com/",
+    "https://www.tekyaz.com/urunler/",
+    "https://www.maktekfuari.com/en/exhibitor-list/tekyaz-teknolojik-yazilimlar-ve-makticaret-as-145249-3162",
+    "https://maktekkonya.com/en/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.linkedin.com/company/tekyaz-teknolojik-yazılımlar",
+    "https://www.maktekfuari.com/product-detail/brand/tekyaz-teknolojik-yazilimlar-ve-makticaret-as",
+    "https://www.ukub.org.tr/uyelerimiz/firma-detay/tekyaz-teknolojik-yazilimlar-as.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. white label OR reseller OR partner program",
+   "results": [
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.whitelabelcomm.com/",
+    "https://devicepartner.microsoft.com/en-us/assets",
+    "https://maps.google.com/",
+    "https://music.youtube.com/",
+    "https://translate.google.com/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ.",
+   "results": [
+    "https://note.com/tomoyafujino",
+    "https://note.com/twinturbo/n/n7aa031b05719",
+    "https://note.com/syn523/n/n15ed59e49077",
+    "https://note.com/hearty_colt2709/n/n98361bbd0e31",
+    "https://note.com/zephel01/n/nb64f1495778b",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/dobokutorisetsu/n/nc8cc72e51116"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ.",
+   "results": [
+    "https://x.com/tekyazcom/status/1646152544605859845",
+    "https://x.com/hashtag/tekyaz",
+    "https://x.com/yazilimlar",
+    "https://x.com/tekyazcom/status/1003601559245217792",
+    "https://x.com/tekyazcom/status/1365286515807555585",
+    "https://x.com/Onuryal11/status/2043670778529390616",
+    "https://x.com/tekyazcom/status/1442862243113156612"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ.",
+   "results": [
+    "https://www.linkedin.com/company/tekyaz-teknolojik-yazılımlar",
+    "https://tr.linkedin.com/in/ahmetterdem/en",
+    "https://tr.linkedin.com/in/ilkeruludag/en",
+    "https://tr.linkedin.com/posts/tekyaz-teknolojik-yazılımlar_tekyaz-tekyazonline-solidcam-activity-7171769981964161025-_dGk",
+    "https://tr.linkedin.com/in/safaozdemir"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:facebook.com TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ.",
+   "results": [
+    "https://www.facebook.com/tekyazteknolojikyazilimlar/",
+    "https://www.facebook.com/groups/tekyaz/",
+    "https://www.facebook.com/groups/tekyaz/about/",
+    "https://www.facebook.com/tekyazteknolojikyazilimlar/posts/1795427017433678/",
+    "https://www.facebook.com/TekyazAkademi/posts/tekyaz-teknolojik-yazilimlar-en-büyük-değerimiz-20-yillik-tecrübemiz-ve-uzman-ka/10152192115912628/",
+    "https://www.facebook.com/tekyazteknolojikyazilimlar/posts/sizde-tekyaz-teknolojik-yazılımlar-ailesinin-bir-bireyi-olmak-ister-misinizhttpw/1602692300040485/",
+    "https://www.facebook.com/pages/Tekyaz-Teknolojik-Yazılımlar-AŞ/146046982078947/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TEKYAZ TEKNOLOJİK YAZILIMLAR VE MAK.TİCARET AŞ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

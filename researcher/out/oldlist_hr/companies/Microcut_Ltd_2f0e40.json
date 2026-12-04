@@ -1,0 +1,445 @@
+{
+ "name": "Microcut Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T07:37:35.332853+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Microcut AG | Lengnau - Facebook Dec 24, 2025 · Microcut AG, Lengnau. 18 likes. Microcut Ltd, based close to Bern in Switzerland, is specialized on micro bores - from machine construction, tool development, to contract honing. With customers...",
+    "url": "https://www.facebook.com/Microcutag/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.microcut.ch/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microcut.jp/world/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microcut.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuma.co.jp/case/microcut.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/microcut-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/microcut-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cncmicrocut.com/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microcutusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/meddaugh-advertising/case-study/microcut-inc-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.okuma.co.jp/english/case/microcut.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microcut.ch/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theworldfolio.com/interviews/microcut-looking-to-bring-its-unique-expertise-to-the-wider-us-market/5944/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/microcut",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/microcut-dd86",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/microcut-inc/343540354",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/333084-79",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/Microcutag/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Microcut Ltd",
+   "results": [
+    "https://www.microcut.ch/?lang=en",
+    "https://microcutltd.co.uk/",
+    "https://microcutusa.com/products/",
+    "https://www.linkedin.com/company/microcutag",
+    "http://microcut.com/",
+    "https://microcutusa.com/",
+    "https://cncmicrocut.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Microcut Ltd",
+   "results": [
+    "https://www.linkedin.com/company/microcutag",
+    "https://www.microcut.jp/",
+    "https://www.microcut.jp/world/",
+    "https://www.microcut.ch/?lang=en",
+    "https://cncmicrocut.com/",
+    "https://microcutusa.com/",
+    "https://www.microcut.ch/microcut-uber-uns/?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd 株式会社",
+   "results": [
+    "https://www.microcut.jp/company/",
+    "https://www.microcut.ch/?lang=en",
+    "https://www.microcut.ch/microcut-uber-uns/?lang=en",
+    "https://microcutusa.com/about",
+    "https://www.microcut.jp/",
+    "https://microcutusa.com/",
+    "https://cncmicrocut.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｍｉｃｒｏｃｕｔ　Ｌｔｄ",
+   "results": [
+    "https://microcutusa.com/",
+    "https://microcutltd.co.uk/",
+    "https://microcutusa.com/products/",
+    "https://www.signalhire.com/companies/microcut-co-ltd",
+    "https://www.microcut.ch/?lang=en",
+    "https://www.buffalo-machinery.com/microcut/about.php",
+    "https://www.linkedin.com/company/microcutag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MicrocutLtd",
+   "results": [
+    "https://microcutusa.com/",
+    "https://microcutltd.co.uk/",
+    "https://microcutusa.com/about",
+    "https://www.microcut.ch/?lang=en",
+    "https://microcut.com/",
+    "https://microcutlab.com/",
+    "https://cncmicrocut.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd Japan",
+   "results": [
+    "https://www.linkedin.com/company/microcut-japan",
+    "https://jp.linkedin.com/company/microcut-japan",
+    "https://www.cncmicrocut.com/profile.html",
+    "https://microcutusa.com/",
+    "https://www.microcut.jp/",
+    "https://www.microcut.jp/world/",
+    "https://www.okuma.co.jp/english/case/microcut.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd 日本",
+   "results": [
+    "https://www.microcut.ch/?lang=en",
+    "https://jp.linkedin.com/company/microcut-japan",
+    "https://www.tdb.co.jp/service/u/1006.jsp?TDBCompanyCode=890224222",
+    "https://www.microcut.jp/",
+    "https://www.microcut.jp/world/",
+    "https://www.okuma.co.jp/english/case/microcut.php",
+    "https://ja.nc-net.or.jp/company/79641/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd K.K.",
+   "results": [
+    "https://www.microcut.ch/?lang=en",
+    "https://microcutusa.com/products/cutters-routers",
+    "https://microcutltd.co.uk/",
+    "http://www.microcut.in/",
+    "http://www.microcut.co.in/",
+    "https://cncmicrocut.com/",
+    "https://microcutusa.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd 日本 導入",
+   "results": [
+    "https://www.microcut.ch/?lang=en",
+    "https://www.microcut.jp/world/",
+    "https://www.microcut.jp/",
+    "https://www.okuma.co.jp/case/microcut.php",
+    "https://www.okuma.co.jp/chinese/case/microcut.php",
+    "https://michibiku.co.jp/",
+    "https://microtek.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Microcut Ltd Japan",
+   "results": [
+    "https://www.linkedin.com/company/microcut-japan",
+    "https://jp.linkedin.com/company/microcut-japan",
+    "https://www.cncmicrocut.com/profile.html",
+    "https://microcutusa.com/",
+    "https://www.microcut.jp/",
+    "https://www.microcut.jp/world/",
+    "https://www.okuma.co.jp/english/case/microcut.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/meddaugh-advertising/case-study/microcut-inc-customer-case-study",
+    "https://www.okuma.co.jp/english/case/microcut.php",
+    "https://www.microcut.ch/?lang=en",
+    "https://www.theworldfolio.com/interviews/microcut-looking-to-bring-its-unique-expertise-to-the-wider-us-market/5944/",
+    "https://www.ipros.com/en/product/detail/2000421160/",
+    "https://microcutltd.co.uk/",
+    "https://microcutusa.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://upcloud.com/partner-program/",
+    "https://partners.target.com/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/microcut",
+    "https://www.crunchbase.com/organization/microcut-dd86",
+    "https://www.zoominfo.com/c/microcut-inc/343540354",
+    "https://pitchbook.com/profiles/company/333084-79",
+    "https://tracxn.com/d/companies/microcut/__f-Q__ZSrNpk_Hl9W0ZxS_TwfLGdRv2Rv5cIZziCXgjE",
+    "https://pitchbook.com/profiles/company/533258-02",
+    "https://www.northdata.com/Microcut+Precision+Engineering+Ltd·,+Norwich/Companies+House+04453582"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Microcut Ltd",
+   "results": [
+    "https://note.com/brave_raven4464",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/hirokimiyano",
+    "https://note.com/tag/渡部海",
+    "https://note.com/akiman/n/n71cff9589662",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Microcut Ltd",
+   "results": [
+    "https://x.com/",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/Feinsand/status/2127877570679214582",
+    "https://x.com/NickiJhabvala/status/2127129414702190677",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/GJoyce9/status/2120269927915700248",
+    "https://x.com/Feinsand/status/2127817110290395416"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Microcut Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Microcut Ltd",
+   "results": [
+    "https://www.facebook.com/Microcutag/",
+    "https://www.facebook.com/microcutlab/",
+    "https://www.facebook.com/microcutinc/",
+    "https://www.facebook.com/microcutengineers/",
+    "https://www.facebook.com/microcuttools/",
+    "https://www.facebook.com/microcut.machetools/",
+    "https://www.facebook.com/PalletChange/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.dnb.com/business-directory/company-profiles.microcut_precision_engineering_limited.a299ef23d0dbdfe19aa82fea0464e32b.html",
+    "https://www.microcut.jp/company/",
+    "https://find-and-update.company-information.service.gov.uk/company/04453582/officers",
+    "https://www.linkedin.com/company/microcutag",
+    "https://uk.globaldatabase.com/company/microcut-precision-engineering-limited",
+    "https://www.tdb.co.jp/service/u/1006.jsp?TDBCompanyCode=890224222"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Microcut Ltd X 投稿",
+   "results": [
+    "https://x.com/MicroCut_Inc",
+    "https://www.microcut.ch/?lang=en",
+    "https://x.com/hashtag/MicroCut",
+    "http://www.microcut.com.tw/",
+    "https://microcutltd.co.uk/",
+    "https://microcutusa.com/",
+    "https://www.microcut.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

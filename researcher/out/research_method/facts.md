@@ -1689,37 +1689,37 @@
 ## 調査会社の市場規模推計の食い違いと見分け方（market research report estimates discrepancy how to evaluate）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「同総説は、IWSR、GlobalData、Mordor Intelligence などの市場情報を、市場規模や成長の推計を示すためだけに使ったと方法の節に書く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「各社の方法は独自のものなので、そこから引いた数字は「目安の推計」として示す、とも断っている」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「範囲、単位、年、定義、方法の五つである」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「Gallup は調査の方法の欄で、標本誤差のほかに、質問の文面や調査の実務上の困難が誤差や偏りを生みうると書く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「だから地図の上の数字には、範囲、単位、年、定義、方法に加えて、主体と宛先の札が要る」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「市場規模を知ることは、事業環境を理解する最初のステップです」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「例えばBtoBのビジネスで、「ある商品に使われている部品を作るための⾦型」の市場規模が知りたい場合は、最終的な商品の年間⽣産数量」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「に、1製品当たりに使われる当該部品の数や、1つの型で何個の部品を作れるかなどの数字を使って計算していきます」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「These steps are also sometimes referred to as data processing」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「In much the same way that some meals are great while others are inedible, some data files are great and some are unusable. The quality of a data file is perhaps the biggest cause of problems experienced by people when learning how to analyze surveys, as a common mistake is to put insufficient effort into obtaining ‘good’ data which results in the analysis being much harder than it needs to be.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「is often incorrect and the first step in analyzing data is often to correct these errors. Where there are a substantial amount of errors in metadata it is often the case that the best solution is to try and get a better data file. This page lists the most common problems and their remedies.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「How to Combine Variables into Multiple Response Questions and Grids」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「How to Split Questions Into Separate Variables」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「How to Change Variable Type and Question Type」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「How to Change the Name of a Question or Variable」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
+  - 「Issues below (again!) $$$ analysis Issues below, plus Expertise Experience Track record + analysis Issues below, plus Methodology + primary research Aggregated Varying definitions Varying quality Gaps Dispersed」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Fisheries Abundance Estimates and Depletion Methods」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「PRACTICES? A METHODOLOGY FOR EVALUATING CUMULATIVE」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「confront the discrepancies. Yet, the field does not have a methodology for diagnosing the」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「propose a methodology that uses abductive reasoning in the evaluation of discrepancies.」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「methodology may aid not only authors, but also journal editors and reviewers, in」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「can be reproduced based on the articles’ published methods and data, the field appears」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「and similar methods deliver conflicting findings and interpretations. These studies report」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「from the methodological description.2 It is important to note that the journal editor who」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「variables, modifying functional form, using different econometric methods)? How would」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「established a standardized methodology to answer these questions.」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「As a first step toward answering these questions, we offer abduction as a form of」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「step and learning from empirical surprises (Heckman & Singer, 2017: 298).」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「methodological considerations and preferences of the community (ibid: 74).」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「initial observation such as alternative measures, models, and methods.」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
 - 突き合わせ・推定：
-  - 「勧告の0.05%と矛盾すると見られうる、と協議文書自身が認めている」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「市場全体の大きさを示す数字は、企業の推計に限られた」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「nippon.com が2025年9月7日に伝えたサントリーの推計では、2024年のノンアルコール飲料市場は4,584万ケースで、前年比11%増だった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「同総説は、IWSR、GlobalData、Mordor Intelligence などの市場情報を、市場規模や成長の推計を示すためだけに使ったと方法の節に書く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「各社の方法は独自のものなので、そこから引いた数字は「目安の推計」として示す、とも断っている」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「英国では、勧告の0.05%と免許法の0.5%が並び、協議文書自身がその食い違いを認めていた」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「サントリーの推計から「nippon.com の報道による」を外せば、一次資料を確かめた数字のように見える」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「4,584万ケースの範囲と、ケースという単位の中身は、報道を通した推計としてしか読めていない」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「食い違いの多くを目的の違いとして読む見方は、ただの写し違いを見逃すおそれがある」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「nippon.com「ノンアル市場10年前の1.6倍に―サントリー推計」（2025年9月7日」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「この記事では市場規模を調べる⽅法だけでなく、フェルミ推定などの⽅法を」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「市場規模は、新規事業を⽴ち上げるときには、どの程度の売り上げが⾒込めるかを推定するための基礎的な情報です」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「フェルミ推定で算出する3-2」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「フェルミ推定で算出する2.」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「フェルミ推定とは、実際に計測したり、綿密な調査をしたりせずに、いくつかの⼿がかりをベースに論理的に計算して、ざっくりと量を推」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
+  - 「Business Research Frustrations & Market Estimates Discrepancy PPT | SlideOrbit」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Business Research Frustrations & Market Estimates Discrepancy」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Business research challenges encompass marketing, strategy topics, and information gaps filled with primary research. Delve into the discrepancies in market size estimates, the importance of…」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「vs Well-Founded Estimates Build a good foundation by asking many related questions and searching widely Imperfection requires evaluation communication citation Click the image above to link out to the video.」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Overview of Occupational Requirements Survey (ORS) and 2020 Estimates」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Maryland Revenue Estimates & Economic Outlook March 2022」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Analyzing Deepwater Disaster: Inaccurate Oil Spill Estimates」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Provisional Gross Domestic Product (GDP) Estimates Presentation April 11, 2018」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Guidelines for Acceptable Estimates in Online Applications」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Best Practices for Contractors: Examples of Acceptable and Non-Acceptable Estimates and Bids」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Fisheries Abundance Estimates and Depletion Methods」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Multiyear Estimates from the American Community Survey」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Abundance Estimates in Fisheries Management」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Postharvest Loss Estimates for Cereals and Crops: A Practical Guide」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Lake Washington PCB/PBDE Study Estimates and Loading Pathways」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
 - 一次情報の探し方：
   - 「今週の線を引いていたのは、法律、業界の自主基準、行政の勧告、連邦の規則、外国政府の渡航情報、調査会社、世論調査会社、そして官庁の統計だった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
   - 「第四に、日本の若い世代で飲む人が減っているかどうかを示す、公的な一次資料の時系列を、本連載は今週も確認できなかった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
@@ -1737,6 +1737,10 @@
   - 「上記のように事業分野によって扱う省庁が違いますが、どこで調べるか不明な場合は、e-Stat という政府統計の総合窓⼝となるホーム」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
   - 「それなり程度の規模がある業界は、⼀般社団法⼈である業界団体が存在し、関連情報を無料公開している場合があります」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
 - 失敗・落とし穴：
+  - 「(2015), and argued that, when the OSC results are corrected for error, power, and bias, the data would lead」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「diagnosis of self-selection bias as a cause of why their finding contradicts past research,」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「research: Significance tests & mistaken inference. Strategic Management Journal, 37:」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「Bias in Research Findings (3rd ed.). Thousand Oaks, CA: Sage.」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
   - 「主体の違う数字が食い違うとき、その多くは誤りであるより、目的の違いの表れではないか」（https://note.com/sun_r_lab/n/n1a5c4394f985）
   - 「このように計算する場合の注意点は、A社が公表している売上⾦額がどこまでを含んでいるか確認することです」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
   - 「若年層とは？若者への調査方法や傾向、実施/分析での注意点について解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
@@ -1748,26 +1752,22 @@
   - 「In much the same way that some meals are great while others are inedible, some data files are great and some are unusable. The quality of a data file is perhaps the biggest cause of problems experienced by people when learning how to analyze surveys, as a common mistake is to put insufficient effort into obtaining ‘good’ data which results in the analysis being much harder than it needs to be.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「questions. This is generally caused by the data collection software exporting the data incorrectly (unfortunately, most data collection programs make this mistake). Some programs, such as Q and Displayr, attempt to automatically correct this problem by looking for patterns in the data (e.g., if there are 10 variables, each of which has the same prefix of」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
   - 「The data needs to be weighted or otherwise any analyses will be misleading (as they will be biased by the misrepresentation of gender).」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「PSM分析とは？具体的な方法やメリット・注意点などを紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「定点調査とは？基本からメリット・デメリットや活用事例、注意点をご紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「セグメンテーションとは？重要なポイントや失敗事例を紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「全体の桁を見誤りにくい反面、掛ける比率の出典が弱いと、計算を重ねるほど根拠が薄くなります」（https://media.spready.co.jp/how-to-estimate-market-size/）
 - 実例：
-  - 「結果を受け取るために近いうちにまた訪れてほしい、と短い一文が続く」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「nippon.com が2025年9月7日に伝えたサントリーの推計では、2024年のノンアルコール飲料市場は4,584万ケースで、前年比11%増だった」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「4,584万ケースの範囲と、ケースという単位の中身は、報道を通した推計としてしか読めていない」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「厚生労働省「令和6年国民健康・栄養調査結果の概要」」（https://note.com/sun_r_lab/n/n1a5c4394f985）
-  - 「また、例えば⾃社の売上が好調で、同時に市場規模も⼤きく伸びていたとします」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「例えば、将来的な⾃社の展開を広く考えるために「ヘルスケア産業」の市場規模といった広い括りで調べる場合もあれば、⾃社の具体的な」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「例えば経済産業省のホームページから【統計】という箇所 をみると、公表された調査結果の⼀覧がでてきます」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「例を挙げたらきりがありませんが、例えば以下のような団体が市場規模を公開しています」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「例えば、ある地域における商品の年間消費量を調べようとした場合は、以下のような計算式になります」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「例えばBtoBのビジネスで、「ある商品に使われている部品を作るための⾦型」の市場規模が知りたい場合は、最終的な商品の年間⽣産数量」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「さらに会社を継いだ経営者のインタビューや売り上げアップ、経営改⾰に役⽴つ事例など、次の時代を勝」（https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf）
-  - 「Data tidying involves manipulating the way that data is set up to make it easier to interpret. For example, changing birth dates into age categories, or removing ‘don’t know’ categories.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「is called the raw data. The table below shows raw data for ten households (from a larger data file). Each row in a table of raw data represents the data from an individual respondent, and there are no blank rows. In this case, each respondent was a household. Each column is referred to as a variable. Each variable is a measure of some characteristic of the respondents.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「. For example, note that the last three variables, Q1a, Q1b and Q1c are related and form a part of a single question (which asked people which of the companies they had heard of); a good data file will contain metadata showing that these are linked together.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
-  - 「Versioning. For example, changes to question wording that occurred during the data collection process and different translations.」（https://www.qresearchsoftware.com/market-research-guide-data-preparation）
+  - 「Case Competition Training Program Speedy & Structured Research」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Do you agree or disagree with the following statements? 1. Perfect answers to case questions are probably published. I just need to find them. 2. The judges are interested in my creativity and strategic thinking, so I only need to think of an imaginative solution to their problem; research isn t necessary.」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Launching in New Markets Small Business Accelerator: Coffee Shops Guide Research guide on Starbucks & innovation (Fall 2024) Sage Business Cases: case studies on similar topics SimplyAnalytics + ArcGIS Online: Business Analyst」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「Best Practices for Contractors: Examples of Acceptable and Non-Acceptable Estimates and Bids」（https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302）
+  - 「1 As an example, Gilbert et al. (2016) criticized three statistical errors in Open Science Collaboration」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「type, we provide an example of a critique that has been offered about such discrepancies.」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「research questions of strategic management. As an example, a replication study on the」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「We showcase three discrepancies in the literature on corporate governance where」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「offered the rank-size distribution of city populations in the United States as an example」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「unconvincing that the phenomena are ‘really’ linear in the limiting cases. The phenomena」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「As shown in the example that Simon illustrated, retroduction generates a plausible」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「these conditions do not hold, as in the examples that Simon gave such as Austria after」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「for the discrepancies (see Van Bavel et al., 2016 for an example of exploring contextual」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「that observations are nested within, for example, papers, studies, groups of subjects, and」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
+  - 「study conditions (see McShane & Böckenholt, 2018 for an example of a multilevel」（https://strategicmanagementreview.net/assets/articles/Lee.pdf）
 
 ## 同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ）（entity resolution company record matching rules）
 - 文脈：同一性
@@ -3864,21 +3864,21 @@
 ## 中小の決算公告の公告方法ごとの開示範囲と、純資産の前期比で損益の向きを読む実務（SME public notice disclosure scope by method net assets change profit trend）
 - 文脈：
 - 手順・やり方：
-  - 「電子公告と決算公告の違いとは？関係性・3つの公告方法の費用を徹底比較」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「公告の「方法」と「内容」という関係性、Web開示との使い分け、官報・新聞との費用比較まで専門メディアが整理します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「会社法の要件から官報申込みまで、実務担当者が迷わず進められる手順を紹介」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「会社分割と官報・決算公告の関係を徹底解説｜吸収分割・新設分割の実務手順」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「一般社団法人に決算公告は必要？義務の根拠・方法・罰則を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「一般社団法人との義務範囲・罰則(100万円/50万円)・閲覧方法の違いを比較表で解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「合併公告と決算公告の同時掲載とは？手順・費用・スケジュールを徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「実施率わずか1.8%の実態、3つの公告方法の費用比較、今から始める手順を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「減資公告と決算公告の同時掲載とは？費用・手順を5ステップで解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「公告の方法は定款で官報・日刊新聞紙・電子公告のいずれかを定め、官報または日刊新聞紙の場合は貸借対照表の「要旨」の公告で足ります（同条2項）」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「資本金の科目はなく、持分のある社団は「出資金」、基金拠出型の社団は「基金」が純資産の部に計上されます」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「存続会社になれない整備法37条のルール、消滅会社になる場合の費用・手順を解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「会社の公告とは？決算公告・合併公告など4種類と公告方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「公告と広告の違い、官報・新聞・電子公告の方法、違反時の法的責任までわかりやすく解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「公告方法の種類ごとの メリット、デメリット」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
+  - 「本記事では、中小企業にとっての決算書の重要性や決算公告の方法・期限について解説します」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算公告の方法・形式・期限について確認しておきましょう」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算公告には、官報や日刊新聞への掲載、電子公告（自社Webページなどへの公開）といった方法があります」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「方法によって費用や手間が異なるため、自社の体制に合った形式を選択することが大切です」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算公告を怠ったり、不適切な方法で公告を行ったりした場合、会社法に基づき100万円以下の過料が科されると定められています」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「画面を見れば操作方法がすぐにわかるので、経理初心者でも安心してすぐに使い始められます」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「合同会社の決算のやり方とは？決算から確定申告までの流れを解説」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「法人決算を自分でやる方法や必要書類、メリット・デメリットを解説」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「公告方法が官報または日刊新聞紙である会社は、」（https://meitoku-law.jp/rensai/1250/）
+  - 「２ 前項の規定にかかわらず、その公告方法が第九百三十九条第一項第一号又は第二号に掲げる方法である株式会社は、前項に規定する貸借対照表の要旨を公告することで足りる」（https://meitoku-law.jp/rensai/1250/）
+  - 「３ 前項の株式会社は、法務省令で定めるところにより、定時株主総会の終結後遅滞なく、第一項に規定する貸借対照表の内容である情報を、定時株主総会の終結の日後五年を経過する日までの間、継続して電磁的方法により不特定多数の者が提供を受けることができる状態に置く措置をとることができる」（https://meitoku-law.jp/rensai/1250/）
+  - 「会社は、公告方法として、①官報に掲載する方法、②時事に関する事項を掲載する日刊新聞紙に掲載する方法、③電子公告のいずれかを定款で定めることができます（939条1項）」（https://meitoku-law.jp/rensai/1250/）
+  - 「定款に定めがない会社の公告方法は、」（https://meitoku-law.jp/rensai/1250/）
+  - 「公告方法は登記事項です（911条3項27号から29号）」（https://meitoku-law.jp/rensai/1250/）
+  - 「電子公告は、インターネットのウェブサイトに掲載する方法です（田中・後掲49頁）」（https://meitoku-law.jp/rensai/1250/）
 - 突き合わせ・推定：
   - 「「遅滞なく」の実務解釈、申込スケジュール逆算、決算期別タイムラインを完全解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
@@ -3896,22 +3896,29 @@
   - 「株主総会日から逆算し、遅くとも総会の2週間後には原稿を提出する」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hinagata/）
   - 「決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hinagata/）
 - 一次情報の探し方：
-  - 「このページは、開示ワイヤーが収録する官報の決算公告を読むときの前提と、公告ページ・企業ページに出てくる表記の意味をまとめたものです」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「公告の方法は定款で官報・日刊新聞紙・電子公告のいずれかを定め、官報または日刊新聞紙の場合は貸借対照表の「要旨」の公告で足ります（同条2項）」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「有価証券報告書を提出している会社は決算公告が免除されます」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「上場企業の決算が官報にほとんど載らないのはこのためで、上場企業の決算はEDINETの有価証券報告書とTDnetの決算短信から収録しています」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「ただしTOKYO PRO Marketなどプロ向け市場の上場企業は有価証券報告書を提出しないため、決算公告の義務が残ります」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「開示ワイヤーが「決算公告」として収録するのは、官報（インターネット版官報）に掲載された分と、一部の企業の電子公告（自社サイト掲載分）です」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「官報の要旨公告は貸借対照表のみのものが大半で、損益計算書の要旨まで掲載する公告は全体の1割弱です」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「官報の原本では「△」が使われることがあります」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「期末月が決算月で、企業ページの決算月の表示もこれにもとづきます」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「「非開示」「—」は、その期の公告に損益計算書の要旨が掲載されていない（貸借対照表のみの決算公告）ことを示します」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「「未収録」は、その期間の決算公告・報告書を収録していない期です」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「官報の収録に抜けがあり期間が離れている場合、公告ページでは前期の列を出さず、企業ページの決算ハイライトでは「2024年3月期比」のように比較対象の期を明示します」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「売上高・営業利益・経常利益は損益計算書の要旨が掲載された公告、または有価証券報告書・決算短信からのみ収録します」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「企業ページのこれらの項目は国税庁法人番号公表サイト・gBizINFO・日本年金機構の適用事業所検索、および商業・法人登記から取得しています」（https://kaijiwire.jp/guide/kessan-kokoku）
-  - 「株式会社以外の法人は、決算書の様式と科目の名称が会社法の計算書類と異なります」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「中小企業における決算書とは？重要性や決算公告などを解説 - 経理お役立ち情報 - 弥生株式会社【公式】」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「中小企業における決算書とは？重要性や決算公告などを解説」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書は、企業の1年間の経営成績を示す基本的な財務書類です」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書の役割は税務申告にとどまらず、金融機関からの融資審査に必要な資料となるほか、経営者が自社の経営状態を把握するためにも欠かせません」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「本記事では、中小企業にとっての決算書の重要性や決算公告の方法・期限について解説します」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「中小企業の決算書に関する注意点も紹介しますので、ぜひ参考にしてください」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「帳簿・決算書の作成、請求書発行や経費精算もこれひとつで効率化」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書は企業の状況を正確に把握し、外部へ報告するために必要な資料」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「会計ソフトなら日々の帳簿付けや決算書作成もかんたん」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「正確な決算書の作成には日々の適切な記帳の積み重ねが不可欠」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書とは、一定期間の事業活動における収支や財務状況を明らかにするために作成される基本的な財務書類です」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書は、法人であれば規模を問わず法律で作成が義務付けられています」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書には複数の書類が含まれますが、特に「」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「また、決算書は確定申告時に提出が必要で、法人税の申告期限である「事業年度終了後2か月以内（申告期限の延長の承認を受けている場合はその期限）」までに作成・提出しなければなりません」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書についてはこちらの記事で解説していますので、参考にしてください」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
 - 失敗・落とし穴：
+  - 「融資の完済を受けたので抵当権を抹消する際の抵当権者の注意点」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/）
+  - 「中小企業の決算書に関する注意点も紹介しますので、ぜひ参考にしてください」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「ここでは、中小企業の決算書に関する注意点を解説します」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「中小企業の決算書における注意点の1つは、決算書を任意で開示したほうが良い場面があることです」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書を正確に作成することも、中小企業の決算書における注意点です」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「決算書を作成・開示する際には、誤りのないよう細心の注意を払わなければなりません」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「また、税理士などの専門家に依頼し、記帳内容に誤りや不備がないかを確認してもらうとよいでしょう」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
   - 「合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「決算公告を電子公告で行う方法｜費用・手順・注意点を徹底解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
@@ -3920,14 +3927,13 @@
   - 「決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「株主総会の特別決議から登記完了まで全手順と費用（登録免許税3万円）・注意点を完全解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「負債200億円以上という基準は、製造業・不動産業など固定資産の大きい業種では中堅規模の企業でも該当しうる点に注意が必要だ」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
-  - 「子会社は別法人であるため、子会社の公告が持株会社の義務を代替しない点に注意が必要だ」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
-  - 「ただし合同会社も法人税申告は義務であり、決算公告と混同しないよう注意してください」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
-  - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
 - 実例：
+  - 「ただし、実際に決算公告をしなかったからといって会社法上の過料が課されるケースはほとんどありません」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「例えば、金融機関から融資を受ける場合や取引先から開示を求められた場合などには、すみやかに決算書を開示することで信頼を得られるでしょう」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「例えば、見たい数字をすぐに見られる残高試算表では、自社の財務状況を確認できます」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「会計ソフト「弥生会計 Next」の導入事例」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「「弥生会計 Next」の導入事例をもっと見る」（https://www.yayoi-kk.co.jp/kaikei/oyakudachi/chushokigyo_kessansho/）
+  - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「決算公告ニュース:9/14〜9/20は非上場企業HUMAN MADEの官報公告事例と、HEROZ・gumi・野村HDなど上場企業の決算発表シーズン本格化が話題となりました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「決算公告ニュース:9/14〜9/20は非上場企業HUMAN MADEの官報公告事例と、HEROZ・gumi・野村HDなど上場企業の決算発表シーズン本格化が話題となりました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
@@ -3937,12 +3943,6 @@
   - 「現状では法務局が能動的に全企業をチェックするリソースはなく、実際に過料が科されるケースは多くない」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
   - 「訴訟・紛争の相手方が法令違反を主張する材料として使うケース」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
   - 「会社清算・M&A・IPOの際に法令遵守状況が精査されるケース」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
-  - 「決算公告の罰則は実際に適用される？過料の実例と5つのリスク【2026年最新】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「過料100万円の適用事例、実施率1.8%の裏事情、M&Aや融資審査への影響まで具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「決算公告での当期純損失・貸倒引当金の表記例、由来となった大正時代の慣習、（）表記との違いまで実例つきで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「決算公告ニュース:9/7〜9/13は社債権者集会の規律解説、官報決算公告の実例2件、上場企業の決算期変更など会社法関連の話題が目立ちました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「決算公告から売上高を確認したいが見当たらない…その理由と、売上高が掲載される例外的なケース、確認できる代替の情報源までを会社法の条文に基づいて具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「記入済みサンプルで見る貸借対照表の要旨【実例つき】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
 
 ## 生産性の分解（Olley-Pakes・配分の効き・加重平均と単純平均の差）を統計表で使う実務の解説（Olley Pakes decomposition allocative efficiency weighted unweighted productivity practitioner）
 - 文脈：
@@ -11440,21 +11440,21 @@
 ## 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ（analysis of competing hypotheses limitations hypothesis mapping empirical evidence）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋｜Masao｜AI部署｜中小企業のAI実装｜OpenAIセレクトパートナー｜Prompthing｜広島」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「Eric Ries、Steve Blank、Alexander Osterwalder、Teresa Torres、Alberto Savo - 彼らが提唱するフレームワークには共通点があります」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「4. 検証方法の提案」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「: 「ステップバイステップで考えてください」」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「3. アプローチ2: Customer Development 4ステップ（Steve Blank流）」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「の『The Four Steps to the Epiphany』(2005)は、Lean Startupの理論的基盤となった古典です」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「Business Model CanvasとValue Proposition Canvasを統合し、仮説を構造化してテストする方法を提供します」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「し、**Opportunity Solution Tree (OST)**で意思決定を可視化するフレームワークです」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「method: "コールドリーチ（知り合いは避ける）"」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「- To verify, we will: [実験方法]」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「市場に出す前に、それが正しい製品かどうかを知る方法がある」」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「- step_1: "Pretotyping（Fake Door）で関心度を計測"」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「- step_2: "Design Sprint で5日間集中検証"」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「- step_3: "Lean Startup MVPで本格検証"」（https://note.com/masao_n/n/n230addb7a7f2）
+  - 「ACHの8つの手順」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ホイヤーはACHを8段階の手順として示した（」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「競合仮説分析（ACH）は、リチャーズ・ホイヤーが情報分析官のために開発した8段階の判断支援手順です（Heuer, 1999）」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「ある事象を説明しうる合理的な仮説をすべて明示し、一つずつ評価する代わりに証拠を基準に互いを競わせて、相対的な可能性を判断する8段階の分析手順」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「考えられる仮説をすべて挙げ、証拠で競わせて相対的な可能性を判断する8段階の手順です（Heuer, 1999）」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「Mastering the Analysis of Competing Hypotheses (ACH): A Practical Framework for Clear Thinking - SOS Intelligence」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「Mastering the Analysis of Competing Hypotheses (ACH): A Practical Framework for Clear Thinking」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「In this article, we’ll explore the foundational principles of ACH, guide you through its step-by-step methodology, and illustrate how to apply it in real-world scenarios. Whether you’re an analyst, decision-maker, or simply someone seeking to sharpen your critical thinking skills, this practical framework offers a powerful tool for navigating complexity with clarity and rigour.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「This method stands in contrast to traditional analysis, where there is often a tendency to latch onto the most obvious explanation early on and seek only evidence that backs it up. That approach, while intuitive, is prone to cognitive pitfalls such as confirmation bias, groupthink, and premature closure.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「By explicitly laying out competing hypotheses and methodically evaluating each against the available evidence, ACH helps to minimise bias, highlight critical assumptions, and improve judgement, particularly in situations that are ambiguous, fast-moving, or laden with incomplete information.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「The ACH Process Step-by-Step」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「The Analysis of Competing Hypotheses is more than just a checklist – it’s a disciplined approach to structuring your thinking, challenging assumptions, and arriving at well-supported conclusions. Below is an expanded walkthrough of the seven core steps, each designed to promote clarity and rigour in decision-making.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「A clear, unbiased problem statement is the foundation of effective analysis. This step is about narrowing the scope of inquiry and making sure the question does not contain built-in assumptions.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「This framing encourages investigation without assuming intent, method, or actor.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「This is the heart of the ACH method: building a」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
 - 突き合わせ・推定：
   - 「仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります」（https://atsumori.shop/archives/2346）
   - 「ACHの特徴は、仮説を「裏付ける証拠」ではなく、「否定する証拠」で評価する点にあります」（https://atsumori.shop/archives/2346）
@@ -11472,6 +11472,10 @@
   - 「さらに前提そのものを疑い、仮説を並べて削り込む」（https://atsumori.shop/archives/2346）
   - 「前提を疑い、仮説を並べ、証拠で検証し、合わないものを捨てる」（https://atsumori.shop/archives/2346）
 - 一次情報の探し方：
+  - 「韓国の医療保障は社会保険の国民健康保険と公的扶助の医療給付に分かれます」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「. Center for the Study of Intelligence, CIA. https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「アメリカは高齢者と低所得者向けの公的保険を除けば民間保険が中心の制度です」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「韓国の基礎年金は、65歳以上で所得認定額が選定基準額以下の約70%の高齢者に毎月支給する公的現金給付です」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
   - 「https://web.stanford.edu/group/e145/cgi-bin/winter/drupal/upload/handouts/Four_Steps.pdf」（https://note.com/masao_n/n/n230addb7a7f2）
   - 「最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
   - 「ある競合企業が過去2か月で、バッテリー技術者の求人を十数件出したとする」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
@@ -11483,11 +11487,15 @@
   - 「to a uniform PDF. It also means that a dogmatic opinion with ux = 0 which maps to beta (bx; dx)」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
   - 「where  ! 1 is equivalent to a spike PDF with innitesimal width and innite height. Dogmatic opinions」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
   - 「in Fig.2a. Then after r positive and s negative observations the a posteriori distribution is the beta PDF」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
-  - 「with the parameters = r + 1 and = s + 1. For example the beta PDF after observing 7 positive and」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
-  - 「(a) Uniform beta PDF: beta(1,1)」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
-  - 「(b) Beta PDF: beta(8,2)」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
-  - 「Fig. 2. Beta PDF examples」（https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf）
 - 失敗・落とし穴：
+  - 「競合仮説分析（ACH）：認知バイアスを減らすヒューアーの手法」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「確証バイアスに対抗するために考案されました」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「ダミら（2019）の実験では、ACHの確証バイアス低減効果は一様ではなく、判断の不一致や誤りが増える可能性も示されました」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「ニッカーソン（1998）は、このように既存の信念に合う証拠を探し解釈する確証バイアスが広く見られることを示しました」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「ACHの訓練を受けた分析官もすべての段階を守らず、確証バイアス低減の証拠は一様ではなく、判断の不一致や誤りが増える可能性も示されました」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「ダミら（2019）の実験では効果は一様でなく、判断の不一致や誤りが増える可能性も示されました」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises.」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
+  - 「交通事故処理特例法と12大重過失、刑事示談と保険示談の違い、2022年の刑事供託特例、示談金の算定と署名前の注意点をまとめました」（https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses）
   - 「私が抱えている悩みとして、『仮説検証』せずプロダクトを作り込んだり、先走ったアクションをしてしまう事で、何度も同じような失敗を重ねてきました」（https://note.com/masao_n/n/n230addb7a7f2）
   - 「今後同じような失敗をしないという戒めと、同様の悩みを持つ方に届けば幸いです」（https://note.com/masao_n/n/n230addb7a7f2）
   - 「スタートアップの失敗原因を分析したCB Insightsの調査によると、**42%が「市場ニーズがなかった」**を第一の理由に挙げています」（https://note.com/masao_n/n/n230addb7a7f2）
@@ -11495,14 +11503,6 @@
   - 「- "知り合いをインタビューする（バイアスが入る）"」（https://note.com/masao_n/n/n230addb7a7f2）
   - 「| 学習 | 成功/失敗の2択 | 相対的な優劣を学習 |」（https://note.com/masao_n/n/n230addb7a7f2）
   - 「| バイアス | 確証バイアスに陥りやすい | 客観的比較が可能 |」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「3. 想定されるバイアスと対策:」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「8. 成功事例と失敗から学ぶ教訓」（https://note.com/masao_n/n/n230addb7a7f2）
-  - 「Cognitive bias field guide」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
-  - 「実験によれば、ACHは思考の整理には役立つが、バイアスを自動的に取り除くわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
-  - 「厳密に感じられるが、実際には弁護であり、賢い人々が自信満々の誤りに自分を言いくるめてしまうのはこうしてである」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
-  - 「バイアスを知っていても、それから身を守れるわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
-  - 「かにも、何があるかと同じように注意を払う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
-  - 「：計画がすでに失敗したと仮定し、その理由を問う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
 - 実例：
   - 「example: "忙しいエンジニアは週10時間以上をコードレビューに費やしている"」（https://note.com/masao_n/n/n230addb7a7f2）
   - 「example: "50人のエンジニアにサーベイを実施する"」（https://note.com/masao_n/n/n230addb7a7f2）
@@ -11547,7 +11547,7 @@
   - 「Unfortunately, fake profiles and errors do occur. Especially for lesser-known or smaller businesses, a single company page can attract numerous unrelated profiles. One LinkedIn expert noted cases where a firm with only 30 real employees had」（https://blog.getaura.ai/headcount-data）
   - 「on its LinkedIn page, mostly due to individuals accidentally or intentionally attaching themselves to the wrong company. In another extreme case, a one-person company ended up with over 1,500 “employees” on LinkedIn because many people mistakenly selected that company name on their profiles. These examples show how dramatically LinkedIn data can deviate from reality.」（https://blog.getaura.ai/headcount-data）
   - 「Many companies operate through subsidiaries, acquisitions, or international branches that might use different names. For example, a large multinational company might have separate LinkedIn pages for “Acme Corp (US)," “Acme Corp UK," “Acme Corp India,” and so on, each with its own employee count. One public source might summarize them, while another might not.」（https://blog.getaura.ai/headcount-data）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
 
 ## データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表）（data journalism editor checklist questions universe subset sample self-reported name matching record layout）
 - 文脈：突き合わせ
@@ -15070,22 +15070,33 @@
 ## 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）（analysis of competing hypotheses empirical study base rates Dhami Mandel intelligence analysts）
 - 文脈：手法・情報分析
 - 手順・やり方：
-  - 「= 3.53, min = 17, max = 42), 90.1% were female, and 85.1% said the highest level of education they had reached to-date was ‘A level’ (i.e., educated up to 18 years). Twenty-three percent said they had been trained to use the scientific method of experimental design, and this knowledge was not associated with condition,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「, p. 93) argues that ‘ACH is also an excellent framework for collaboration between analysts. The cross-fertilization of ideas helps analysts generate more and better ideas. The matrix can combine inputs from analysts with different specialties. When analysts disagree, the matrix can be used to highlight the precise area of disagreement.’」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「The datasets generated and/or analyzed during the present research are available in the Open Science Framework repository at」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「Faul F, Erdfelder E, Lang A-G, Buchner A. G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. Behavior Research Methods. 2007;39(2):175–191. doi: 10.3758/BF03193146.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「Mellers B, Stone E, Murray T, Minster A, Rohrbaugh N, et al. Identifying and cultivating superforecasters as a method of improving probabilistic predictions. Perspectives on Psychological Science. 2015;10(3):267–281. doi: 10.1177/1745691615577794.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「Pennycook G, Cheyne JA, Koehler DJ, Fugelsang JA. Is the cognitive reflection test a measure of both reflection and intuition? Behavior Research Methods. 2016;48:341–348. doi: 10.3758/s13428-015-0576-1.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「did not follow all of the steps of ACH. There was mixed evidence for ACH's ability」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「methods, such as Bayesianism, for revising beliefs in the face of uncertain」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「4 | METHOD」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「analysts to apply all of the steps of ACH and arrive at a normatively」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「(ACH). This consists of the steps described below. Please use the」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「process were examined, following the steps of ACH (see Table A1).」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「analysts produced, as instructed, an amended ACH matrix (see Step 4」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「the original (Step 3) matrix based on their diagnosticity. A further nine」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「to use ACH deviated from one or more of the steps prescribed by this」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
+  - 「ACH is not a normative method for probabilistic belief revision or hypothesis testing, but it has become an institutionalized heuristic that intelligence organizations have deemed to be effective without compelling reasons or evidence (for additional critiques, see」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「). As already noted, ACH disregards useful information about evidential support for hypotheses and it requires analysts to self-assess information utility without providing a clear definition of utility, let alone a computational method for estimating such utility. Perhaps even more fundamental is the omission of a clear definition of」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「, p. 377). This conclusion is unwarranted not only because of the methodological weaknesses noted earlier, but also because the extant findings are at best equivocal. For instance, whereas」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「). Our interest in this issue was two-fold: First, we aimed to assess the external validity of earlier findings in this nascent area of research on coherentization and coherence-weighted aggregation. Second, we aimed to test whether these post-judgment methods hold promise for organizations, such as intelligence agencies, that generate expert judgment as a product or service.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「< .001. An alternative method of assessing chance is to define it in terms of all possible permutations of the probabilities actually provided by each participant, rather than as a uniform distribution. Using this definition, the superiority of the analysts over chance was still apparent but not as large: 0.16 for chance, 0.13 for the participants (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「as well as on the average Spearman correlation between the aggregated estimates and the vector of values from the naïve Bayes model. As a benchmark, we also examined the effect of these aggregation methods on random responses, where each data point is based on 1,000 simulations of probability judgments from a uniform distribution over the [0, 1] interval.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「was lower for a group size of two than for single individuals (i.e., the probability of improvement), and likewise the stepwise increase in group size from two to three significantly increased the proportion with lower」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「scores. However, no additional stepwise increase in group size yielded significant improvements.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Accuracy of probability judgments by group size and aggregation method.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「We also respond to SAT proponents by noting that “doing nothing” is not the only alternative to using conventional analytic tradecraft techniques such as ACH. In this research, we examined two promising statistical methods that intelligence organizations could use to improve probability judgments after analysts had provided judgments — methods we accordingly describe as」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「. One method, coherentization, exploits the logical structure of related queries by recalibrating probability assessments so that they conform to one or more axioms of probability calculus. As noted earlier,」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「, Study 2). This method (as noted in Section 3.4) would have yielded even slightly better accuracy than CAP-based coherentization (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「= 0.13 for normalization, vs. 0.15 for CAP). Our study is clearly not designed to examine such competitions given it relies on a single vector of values defining probabilistic accuracy. However, our findings suggest that research comparing optimization methods using such techniques under a broad range of task conditions are needed.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「). Moreover, we found that a simple equal-weighted aggregate of analysts’ judgments yielded comparable benefit to the more complex coherence-weighted aggregation method. This result was unexpected given the superior performance coherence weighting afforded over equal weighting in recent studies (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「To conclude, we argue that the intelligence community should look to recent examples of research that illustrate how organizations could better integrate recalibration and aggregation methods pioneered in decision science into day-to-day analytic practices. One example involves the systematic monitoring of probabilistic forecast accuracy within intelligence organizations (e.g.,」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
 - 突き合わせ・推定：
+  - 「). Moreover, individual differences in the coherence of individuals’ judgments can be exploited as a basis for performance weighting contributions to aggregated estimates, making the “crowds wiser” than they would tend to be if each member’s contribution had equal weight (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「As described previously, more often than not, individuals produce probability estimates that are incoherent and violate probability axioms, and there is evidence that more coherent estimates are associated with more accurate estimates (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「, respectively, these estimates are incoherent because they sum to a value greater than 1 and thus violate the unitarity constraint. Using the CAP and (if needed) quadratic programming (see」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「’s raw estimates, while in the latter case the weighting function is nondiscriminatory and equivalent to taking the arithmetic average across individuals.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「imply that set of all coherent probabilities is a convex set, and any linear combination of elements from a convex set is again an element of the same set. Therefore, the aggregated estimates must also be coherent and do not have to be coherentized again.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「calculated over the four estimates. Although there was a significant degree of inaccuracy in both the control condition (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「= .14. Nevertheless, as the effect-size estimate reveals, there was a medium-sized effect of tradecraft that, once again, favored the control group.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「as well as on the average Spearman correlation between the aggregated estimates and the vector of values from the naïve Bayes model. As a benchmark, we also examined the effect of these aggregation methods on random responses, where each data point is based on 1,000 simulations of probability judgments from a uniform distribution over the [0, 1] interval.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「using ACH in the present research task, it is helpful to convert the effect size into a stochastic superiority or probability of superiority estimate equal to the area under the receiver-operator characteristic curve in signal detection theory (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「= 0.45, yields a probability of superiority estimate equal to .62 favoring the control condition. That is, if one analyst were randomly drawn from the ACH condition and another randomly drawn from the control condition, there would be a 62% chance of the former having」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Aggregating disparate estimates of chance.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
   - 「failures such as the Iraq weapons of mass destruction mis ‐estimate」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
 - 一次情報の探し方：
   - 「https://www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
@@ -15096,28 +15107,37 @@
   - 「native‐Analysis_FINAL.pdf」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
   - 「tions/books‐and‐monographs/Tradecraft%20Primer‐apr09.pdf」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
 - 失敗・落とし穴：
+  - 「showed that intelligence analysts’ strategic forecasts were underconfident, but that much of this bias could be eliminated by recalibrating their judgments to make them more extreme (also see」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「). Moreover, virtually all published studies have omitted critical, quantitative measures of judgment accuracy, focusing instead on distal considerations such as whether ACH reduces (the highly equivocal notion of) “confirmation bias” (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「find that ACH reduced confirmation bias in non-analysts, it had no effect on analysts.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「(i.e., absolute bias), which necessarily involves a fair balance between under- and over-estimations of correct values (i.e., any imbalance is part of」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Square brackets show bootstrapped 95% confidence intervals from 1,000 bias-corrected and accelerated samples, Δ denotes the mean difference between conditions, and」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Cognitive biases and debiasing in intelligence analysis.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「). A game-based experimental protocol for identifying and overcoming judgment biases in forensic decision analysis.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Confirmation bias in complex analyses.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Confirmation bias: A ubiquitous phenomenon in many guises.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Reduce bias in analysis: Why should we care?」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「http://sourcesandmethods.blogspot.com/2014/03/reduce-bias-in-analysis-why-should-we.html」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Cognitive bias in workplace investigation: Problems, perspectives and proposed solutions」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
   - 「Effects of task structure and confirmation bias in alternative hypotheses evaluation - PMC」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
   - 「Effects of task structure and confirmation bias in alternative hypotheses evaluation」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
   - 「We empirically examined the effectiveness of how the Analysis of Competing Hypotheses (ACH) technique structures task information to help reduce confirmation bias (Study 1) and the portrayal of intelligence analysts as suffering from such bias (Study 2). Study 1 (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「Hypothesis evaluation, Confirmation bias, Intelligence analysis, Cognitive reflection, Additivity」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「One common example of analytic bias is confirmation bias. According to psychological research (e.g., Klayman,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「) argued that techniques teaching deliberative (critical) thinking skills and boosting this mode of cognition can help analysts overcome bias (see also Heuer & Pherson,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「More broadly, critics of SATs such as ACH point out that these ‘debiasing’ interventions are not informed by the relevant psychological evidence base and that their effectiveness is rarely rigorously tested (e.g., Belton & Dhami,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「) further note that SATs could potentially lead analysts to over-compensate for a bias thereby resulting in an opposing bias (e.g., over v. under-confidence). In addition, some have argued that the prevalence of cognitive bias in intelligence analysis is overstated (e.g., Dhami & Careless,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「Relevant past research on analyst thinking, bias and ACH」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「There is as yet only a small body of research on analytic thinking, bias and SATs such as ACH. Much of the extant research is based on extremely small samples of analysts and/or non-analysts (e.g., Chin et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「Thus, the findings of Study 1 do not support the belief that an ACH-style matrix would improve analytic judgment by eliminating confirmation bias (e.g., Davies & Gustafson,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「) analyses of experimental data on ACH showed little evidence of confirmation bias in UK analysts. Rather, these studies demonstrated that analysts may apply a deliberative or more cognitively sophisticated strategy than that dictated by ACH. In addition, research has demonstrated that analysts are relatively good at other sorts of analytic tasks such as strategic forecasting (Mandel & Barnes,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「). The primary aim of Study 2 was therefore to reassess the assumption that analysts (untrained in ACH) will demonstrate confirmation bias when evaluating alternative hypotheses. We also determined if analysts are sensitive to evidence credibility. Study 2 builds on previous research by involving analysts from a different population to that studied previously (i.e., Dutch military).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「), and there is particular enthusiasm for ACH, which aims to help analysts overcome confirmation bias when evaluating alternative hypotheses (UK Ministry of Defence,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
-  - 「In sum, a psychologically evidence-based approach could lead to more effective policies and practices in intelligence analysis, that could ultimately reduce the likelihood of biases and errors, while also increasing accountability processes (Dhami et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
 - 実例：
+  - 「) sum to 1.0, although support theory predicts agreement with the axiom in the case of binary complements. Some studies find agreement with support theory’s prediction for binary complements (e.g.,」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Participants read about a fictitious case in which they were required to assess the tribe membership of a randomly selected person from a region called Zuma.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「) a coherent set of recalibrated probabilities can be obtained, which minimizes the Euclidean distance between the point {.2, .3, .4, .3} and all quartet vectors with values between 0 and 1, such that the sum of the four values is 1. For this example, the probabilities of .15, .25, .35, and .25 represent the closest coherent set, with minimum distance as follows:」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「= 0 or if β = 0. In the former case, this is due to the perfect coherence of」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「’s raw estimates, while in the latter case the weighting function is nondiscriminatory and equivalent to taking the arithmetic average across individuals.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「clarifies that there was a significantly greater the proportion of cases where」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「Comparable probabilities of superiority favoring the control condition likewise are obtained in tests of unitarity and additivity. In each case, coherence violations conformed to the unpacking effect predicted by support theory (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「). As noted earlier, the unpacking effect refers to the tendency for people to assign greater total probability to the sum of a MECE partition of a disjunctive event (in the case of additivity) or an event space (in the case of unitarity). The unpacking effect has been shown to undermine the logical coherence of geopolitical assessments (」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「To conclude, we argue that the intelligence community should look to recent examples of research that illustrate how organizations could better integrate recalibration and aggregation methods pioneered in decision science into day-to-day analytic practices. One example involves the systematic monitoring of probabilistic forecast accuracy within intelligence organizations (e.g.,」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
+  - 「). Another example is the introduction in the US intelligence community of a classified prediction market that poses forecasting questions not unlike those worked on by strategic analysts as part of their routine assessment responsibilities.」（https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F）
   - 「One common example of analytic bias is confirmation bias. According to psychological research (e.g., Klayman,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/）
   - 「a case they make in identifying the most likely hypothesis. Also say」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
   - 「of, for example, the completeness and coverage of their belief search,」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
   - 「information explaining the bias along with examples, and provided」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
   - 「Jervis, R. (2006). Reports, politics and intelligence failures: The case of Iraq.」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
-  - 「diagnostic, and how compelling a case they make in identifying the most likely hypothesis. Also say why alternative hypotheses were」（https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf）
 
 ## 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方（headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison）
 - 文脈：手法・企業調査
@@ -16202,11 +16222,71 @@
 
 ## 結論が1つの証拠に寄るときの点検（要の証拠・lynchpin・前提の書き出し Key Assumptions Check・見直しの合図 indicators of change の実務ブログ・4-116）（key assumptions check linchpin evidence indicators of change analyst blog）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：
+  - 「Dick Heuer’s ideas on how to improve analysis focus on helping analysts compensate for the human mind’s limitations in dealing with complex problems that typically involve ambiguous information, multiple players, and fluid circumstances. Such multi-faceted estimative challenges have proliferated in the turbulent post-Cold War world.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Intelligence analysts, in seeking to make sound judgments, are always under challenge from the complexities of the issues they address and from the demands made on them for timeliness and volume of production. Four Agency individuals over the decades stand out for having made major contributions on how to deal with these challenges to the quality of analysis.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「My short list of the people who have had the greatest positive impact on CIA analysis consists of Sherman Kent, Robert Gates, Douglas MacEachin, and Richards Heuer. My selection methodology was simple. I asked myself: Whose insights have influenced me the most during my four decades of practicing, teaching, and writing about analysis?」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「At the time he retired in 1979, Heuer headed the methodology unit in the DI’s political analysis office. He originally prepared most of the chapters in this book as individual articles between 1978 and 1986; many of them were written for the DI after his retirement. He has updated the articles and prepared some new material for inclusion in this book.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Some analysts who use ACH follow Heuer’s full eight-step methodology. More often, they employ some elements of ACH—especially the use of available information to challenge the hypotheses that the analyst favors the most.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Heuer’s advice to Agency leaders, managers, and analysts is pointed: To ensure sustained improvement in assessing complex issues, analysis must be treated as more than a substantive and organizational process. Attention also must be paid to techniques and tools for coping with the inherent limitations on analysts’ mental machinery. He urges that Agency leaders take steps to:」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「As discussed in the next chapter, mind-sets and mental models are inescapable. They are, in essence, a distillation of all that we think we know about a subject. The problem is how to ensure that the mind remains open to alternative interpretations in a rapidly changing world.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Patterns of expectations tell analysts, subconsciously, what to look for, what is important, and how to interpret what is seen. These patterns form a mind-set that predisposes analysts to think in certain ways. A mind-set is akin to a screen or lens through which one perceives the world.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Chapter 8, “Analysis of Competing Hypotheses,” provides a framework for identifying surprises and weighing tactical indicators and other forms of current evidence against longstanding assumptions and beliefs.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「And, though the weight of reasons cannot be taken with the precision of algebraic quantities, yet when each is thus considered, separately and comparatively, and the whole lies before me, I think I can judge better, and am less liable to make a rash step, and in fact I have found great advantage from this kind of equation. . . .[83]」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「The discussion below also uses a matrix to illustrate decomposition and externalization and is intended to prepare you for the next chapter on “Analysis of Competing Hypotheses.” It demonstrates how to apply these tools to a type of decision commonly encountered in our personal lives.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「This step might produce a result similar to Figure 12, depending on your personal preferences. If you do this together with your spouse, the exact basis of any difference of opinion will become immediately apparent and can be quantified.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Step 1」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Step-by-Step Outline of Analysis of Competing Hypotheses」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Step 2」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+- 突き合わせ・推定：
+  - 「Kent, a professor of European history at Yale, worked in the Research and Analysis branch of the Office of Strategic Services during World War II. He wrote an influential book, Strategic Intelligence for American World Power, while at the National War College in the late 1940s. He served as Vice Chairman and then as Chairman of the DCI’s Board of National Estimates from 1950 to 1967.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Stech notes that in each of these highly successful efforts, the analysts employed procedures that “. . . facilitated the formulation and testing against each other of alternative hypothetical estimates of enemy intentions. Each of the three accounts stressed this pitting of competing hypotheses against the evidence.”[52]」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Once an experienced analyst has the minimum information necessary to make an informed judgment, obtaining additional information generally does not improve the accuracy of his or her estimates. Additional information does, however, lead the analyst to become more confident in the judgment, to the point of over-confidence.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Overestimate the United States' ability to influence the other government's actions.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Because of insufficient adjustment, those who started out with an estimate that was too high ended with significantly higher estimates than those who began with an estimate that was too low. Even the totally arbitrary starting points acted as anchors, causing drag or inertia that inhibited full adjustment of estimates.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「If the estimated range is based on relatively hard information concerning the upper and lower limits, the estimate is likely to be accurate. If, however, the range is determined by starting with a single best estimate that is simply adjusted up and down to arrive at estimated maximum and minimum values, then anchoring comes into play, and the adjustment is likely to be insufficient.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Reasons for the anchoring phenomenon are not well understood. The initial estimate serves as a hook on which people hang their first impressions or the results of earlier calculations. In recalculating, they take this as a starting point rather than starting over from scratch, but why this should limit the range of subsequent reasoning is not clear.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Analysts normally overestimate the accuracy of their past judgments.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Intelligence consumers normally underestimate how much they learned from intelligence reports.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Develop an institutionalized procedure for comparing intelligence judgments and estimates with actual outcomes.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「An average of all estimated outcomes in six sub-experiments (a total of 2,188 estimates by 547 subjects) indicates that the knowledge or belief that one of four possible outcomes has occurred approximately doubles the perceived probability of that outcome as judged with hindsight as compared with foresight.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「3. See, in particular, the editor’s unclassified introductory essay and “Tribute” by Harold P. Ford in Donald P. Steury, Sherman Kent and the Board of National Estimates: Collected Essays (CIA, Center for the Study of Intelligence, 1994). Hereinafter cited as Steury, Kent.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「5. Kent, “Estimates and Influence” (1968), in Steury, Kent.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「97. Baruch Fischhoff, Paul Slovic, and Sarah Lichtenstein, Fault Trees: Sensitivity of Estimated Failure Probabilities to Problem Representation, Technical Report PTR- 1 042-77-8 (Eugene, OR: Decision Research, 1977).」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「127. It follows from the same reasoning that we may underestimate the consequences of our actions on nations that are not the intended target of our influence.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+- 失敗・落とし穴：
+  - 「As the many drafts Gates rejected were sent back to managers who had approved them—accompanied by the DDI’s comments about inconsistency, lack of clarity, substantive bias, and poorly supported judgments—the whole chain of review became much more rigorous. Analysts and their managers raised their standards to avoid the pain of DDI rejection. Both career advancement and ego were at stake.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Even increased awareness of cognitive and other "unmotivated" biases, such as the tendency to see information confirming an already-held judgment more vividly than one sees "disconfirming" information, does little by itself to help analysts deal effectively with uncertainty.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Weaknesses and biases inherent in human thinking processes can be demonstrated through carefully designed experiments. They can be alleviated by conscious application of tools and techniques that should be in the analytical tradecraft toolkit of all intelligence analysts.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「In this book, the terms mental model and mind-set are used more or less interchangeably, although a mental model is likely to be better developed and articulated than a mind-set. An analytical assumption is one part of a mental model or mind-set. The biases discussed in this book result from how the mind works and are independent of any substantive mental model or mind-set.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Support analyses that periodically re-examine key problems from the ground up in order to avoid the pitfalls of the incremental approach.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「PART III—COGNITIVE BIASES」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「What Are Cognitive Biases?」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「This mini-chapter discusses the nature of cognitive biases in general. The four chapters that follow it describe specific cognitive biases in the evaluation of evidence, perception of cause and effect, estimation of probabilities, and evaluation of intelligence reporting.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「This rule of thumb about judging distance is very useful. It usually works and helps us deal with the ambiguity and complexity of life around us. Under certain predictable circumstances, however, it will lead to biased judgment.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Cognitive biases are similar to optical illusions in that the error remains compelling even when one is fully aware of its nature. Awareness of the bias, by itself, does not produce a more accurate perception. Cognitive biases, therefore, are, exceedingly difficult to overcome.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Before discussing the specific biases, it is appropriate to consider the nature of such experimental evidence and the extent to which one can generalize from these experiments to conclude that the same biases are prevalent in the Intelligence Community.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Biases in Evaluation of Evidence」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Recognizing and avoiding biases under such circumstances is particularly difficult. Most of the biases discussed in this chapter are unrelated to each other and are grouped together here only because they all concern some aspect of the evaluation of evidence.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Biases in Perception of Cause and Effect」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Bias in Favor of Causal Explanations」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+- 実例：
+  - 「• Tools and techniques that gear the analyst's mind to apply higher levels of critical thinking can substantially improve analysis on complex issues on which information is incomplete, ambiguous, and often deliberately distorted. Key examples of such intellectual devices include techniques for structuring information, challenging assumptions, and exploring alternative interpretations.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Heuer sees mirror-imaging as an example of an unavoidable cognitive trap. No matter how much expertise an analyst applies to interpreting the value systems of foreign entities, when the hard evidence runs out the tendency to project the analyst’s own mind-set takes over. In Chapter 4, Heuer observes:」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Establish an organizational environment that promotes and rewards the kind of critical thinking he advocates—or example, analysis on difficult issues that considers in depth a series of plausible hypotheses rather than allowing the first credible hypothesis to suffice.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「This book differs from those works in two respects. It analyzes problems from the perspective of intelligence analysts rather than policymakers. And it documents the impact of mental processes largely through experiments in cognitive psychology rather than through examples from diplomatic and military history.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「More recently, the Vietnam analogy has been used repeatedly over many years to argue against an activist US foreign policy. For example, some used the Vietnam analogy to argue against US participation in the Gulf War—a flawed analogy because the operating terrain over which battles were fought was completely different in Kuwait/Iraq and much more in our favor there as compared with Vietnam.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「When resorting to an analogy, they tend to seize upon the first that comes to mind. They do not research more widely. Nor do they pause to analyze the case, test its fitness, or even ask in what ways it might be misleading.[42]」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Readers who have followed the reasoning to this point will recognize that this hypothesis can never be proved by enumerating examples of ascending sequences of even numbers that are found to conform to the sought-for rule. One can only disprove the hypothesis by citing an ascending sequence of odd numbers and learning that this, too, conforms to the rule.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「As will be noted below, these experimental findings should not necessarily be accepted at face value. For example, circumstances exist in which additional information does contribute to more accurate analysis. However, there also are circumstances in which additional informa- tion—particularly contradictory information—decreases rather than increases an analyst’s confidence.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Other tools for structuring a problem include outlines, tables, diagrams, trees, and matrices, with many sub-species of each. For example, trees include decision trees and fault trees. Diagrams includes causal diagrams, influence diagrams, flow charts, and cognitive maps.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Start by listing the important attributes you want to maximize, as shown for example in Figure 11.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Once you have gained practice in applying analysis of competing hypotheses, it is quite possible to integrate the basic concepts of this procedure into your normal analytical thought process. In that case, the entire eight-step procedure may be unnecessary, except on highly controversial issues.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「The impact of information on the human mind is only imperfectly related to its true value as evidence.[92] Specifically, information that is vivid, concrete, and personal has a greater impact on our thinking than pallid, abstract information that may actually have substantially greater value as evidence. For example:」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「• Case histories and anecdotes will have greater impact than more informative but abstract aggregate or statistical data.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Needless to say, a “man-who” example seldom merits the evidential weight intended by the person citing the example, or the weight often accorded to it by the recipient.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
+  - 「Analysts should give little weight to anecdotes and personal case histories unless they are known to be typical, and perhaps no weight at all if aggregate data based on a more valid sample can be obtained.」（https://www.allworldwars.com/Psychology-of-Intelligence-Analysis.html）
 - 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117）（verification handbook data quality completeness duplicates integrity check investigative）
 - 文脈：裏取り

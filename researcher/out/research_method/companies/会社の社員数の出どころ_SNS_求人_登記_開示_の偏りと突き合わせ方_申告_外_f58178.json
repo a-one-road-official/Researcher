@@ -8,28 +8,8 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T07:50:49.653522+00:00",
+ "researched_at": "2026-12-04T06:39:59.166960+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "Unfortunately, fake profiles and errors do occur. Especially for lesser-known or smaller businesses, a single company page can attract numerous unrelated profiles. One LinkedIn expert noted cases where a firm with only 30 real employees had",
-    "url": "https://blog.getaura.ai/headcount-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "on its LinkedIn page, mostly due to individuals accidentally or intentionally attaching themselves to the wrong company. In another extreme case, a one-person company ended up with over 1,500 “employees” on LinkedIn because many people mistakenly selected that company name on their profiles. These examples show how dramatically LinkedIn data can deviate from reality.",
-    "url": "https://blog.getaura.ai/headcount-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Many companies operate through subsidiaries, acquisitions, or international branches that might use different names. For example, a large multinational company might have separate LinkedIn pages for “Acme Corp (US),\" “Acme Corp UK,\" “Acme Corp India,” and so on, each with its own employee count. One public source might summarize them, while another might not.",
-    "url": "https://blog.getaura.ai/headcount-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "Even outside of LinkedIn’s quirks, headcount tracking is tricky. Companies today have complex workforces and organizational structures that can make simple estimates difficult. Here are some broader challenges that cause headcount numbers to vary across sources:",
@@ -62,6 +42,40 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "on its LinkedIn page, mostly due to individuals accidentally or intentionally attaching themselves to the wrong company. In another extreme case, a one-person company ended up with over 1,500 “employees” on LinkedIn because many people mistakenly selected that company name on their profiles. These examples show how dramatically LinkedIn data can deviate from reality.",
+    "url": "https://blog.getaura.ai/headcount-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "LinkedIn is just one popular source of headcount data. Several other platforms and databases provide company workforce data, each with unique collection methods and potential pitfalls. Let’s briefly compare a few popular ones and how they gather/verify headcount information:",
+    "url": "https://blog.getaura.ai/headcount-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Unfortunately, fake profiles and errors do occur. Especially for lesser-known or smaller businesses, a single company page can attract numerous unrelated profiles. One LinkedIn expert noted cases where a firm with only 30 real employees had",
+    "url": "https://blog.getaura.ai/headcount-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "on its LinkedIn page, mostly due to individuals accidentally or intentionally attaching themselves to the wrong company. In another extreme case, a one-person company ended up with over 1,500 “employees” on LinkedIn because many people mistakenly selected that company name on their profiles. These examples show how dramatically LinkedIn data can deviate from reality.",
+    "url": "https://blog.getaura.ai/headcount-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Many companies operate through subsidiaries, acquisitions, or international branches that might use different names. For example, a large multinational company might have separate LinkedIn pages for “Acme Corp (US),\" “Acme Corp UK,\" “Acme Corp India,” and so on, each with its own employee count. One public source might summarize them, while another might not.",
+    "url": "https://blog.getaura.ai/headcount-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "From LinkedIn inflation to contractor confusion, workforce headcount data is messy. Here’s how to understand what’s real and how Aura helps you see clearly.",
@@ -83,20 +97,6 @@
    },
    {
     "quote": ", cross-verifying multiple inputs and contextual information to arrive at what we believe is the most accurate figure. Here’s what sets Aura’s methodology apart:",
-    "url": "https://blog.getaura.ai/headcount-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "on its LinkedIn page, mostly due to individuals accidentally or intentionally attaching themselves to the wrong company. In another extreme case, a one-person company ended up with over 1,500 “employees” on LinkedIn because many people mistakenly selected that company name on their profiles. These examples show how dramatically LinkedIn data can deviate from reality.",
-    "url": "https://blog.getaura.ai/headcount-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "LinkedIn is just one popular source of headcount data. Several other platforms and databases provide company workforce data, each with unique collection methods and potential pitfalls. Let’s briefly compare a few popular ones and how they gather/verify headcount information:",
     "url": "https://blog.getaura.ai/headcount-data",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -132,92 +132,42 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/houmu_graph/n/n56bfe7fe3386",
+    "url": "https://note.com/hrmane_001/n/n2eba8b318ec5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/mochizuki_tax/n/n91ee5e03ffba",
+    "url": "https://biz.flora-tech.jp/ja/column/engagement-hrdev/jinji-data-dedokoro-setsumei",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nta.go.jp/law/joho-zeikaishaku/hojin/180516/pdf/01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.yamada-partners.jp/reform/h29/k01-amendments-to-the-combined-tax-system-for-foreign-subsidiaries",
+    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ey.com/ja_jp/insights/tax/info-sensor-2025-03-02-tax-update",
+    "url": "https://wovie.me/contents-4/column/?p=152621",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://toma.co.jp/blog/overseas/anti-tax_haven_rules/",
+    "url": "https://kigyo-scope.jp/glossary/employees/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soken.or.jp/sozei/wp-content/uploads/2019/09/201409gaikoku.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.attax.co.jp/kokusai/column/post-2688/",
+    "url": "https://shokubalog.com/articles/kaisha-jugyouinsu-shirabe-kata",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.moj.go.jp/MINJI/minji06_00257.html",
+    "url": "https://www.stat.go.jp/library/faq/faq06/faq06b09.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://maro-kaikei.co.jp/overseas-subsidiary-tax-guide-manufacturing/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tax-co.grancers.co.jp/archives/2323",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.businesslawyers.jp/practices/1386",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kslaw.jp/column/detail/4459/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jil.go.jp/institute/siryo/2022/documents/0254.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://global.topstarnews.net/ja/articleView.html?idxno=16277349",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://dokugaku.info/kensetugyou_keirisi_2kyuu/kakomon/38/kotae-dai5_1.htm",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/706",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
+    "url": "https://biz.flora-tech.jp/ja/column/diversity-women/jinteki-shihon-kaiji-renketsu-group",
     "status": "ok",
     "method": "http"
    },
@@ -227,17 +177,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/posts/anderskrohn_enterprise-revops-teams-know-that-headcount-activity-7364206596505198593-b18L",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://documents1.worldbank.org/curated/en/827991542143093021/pdf/World-Bank-Group-LinkedIn-Data-Insights-Jobs-Skills-and-Migration-Trends-Methodology-and-Validation-Results.pdf",
+    "url": "https://www.affinity.co/blog/employee-headcount-data",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/top-content/retail-merchandising/inventory-accuracy-improvement/data-reconciliation-techniques/",
+    "url": "https://www.linkedin.com/pulse/hidden-costs-indirect-headcount-lesson-workforce-dr-nitin-barekere-htsjc/",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -247,9 +192,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/pulse/headcount-data-evaluate-improve-company-performance-coresignal",
+    "url": "https://www.linkedin.com/posts/anderskrohn_enterprise-revops-teams-know-that-headcount-activity-7364206596505198593-b18L",
     "status": "robots_disallowed",
     "method": ""
+   },
+   {
+    "url": "https://www.refolk.ai/guides/triangulate-private-company-headcount",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -262,8 +212,8 @@
     "https://note.com/asagaya106/n/n7857b8a4fdf1",
     "https://note.com/toaru_/n/n99badf3f9aaa",
     "https://note.com/so_what_analysis/n/n4f5400ee98bf",
-    "https://note.com/houmu_graph/n/n56bfe7fe3386",
-    "https://note.com/hrmane_001/n/n2eba8b318ec5"
+    "https://note.com/hrmane_001/n/n2eba8b318ec5",
+    "https://note.com/houmu_graph/n/n56bfe7fe3386"
    ],
    "engines": [
     "ddgs:google"
@@ -272,73 +222,57 @@
   },
   {
    "query": "会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対） note",
-   "results": [
-    "https://note.com/mochizuki_tax/n/n91ee5e03ffba",
-    "https://www.nta.go.jp/law/joho-zeikaishaku/hojin/180516/pdf/01.pdf",
-    "https://www.yamada-partners.jp/reform/h29/k01-amendments-to-the-combined-tax-system-for-foreign-subsidiaries",
-    "https://www.ey.com/ja_jp/insights/tax/info-sensor-2025-03-02-tax-update",
-    "https://toma.co.jp/blog/overseas/anti-tax_haven_rules/",
-    "https://www.soken.or.jp/sozei/wp-content/uploads/2019/09/201409gaikoku.pdf",
-    "https://www.jetro.go.jp/world/qa/04A-010814.html",
-    "https://www.torikai.gr.jp/articles/detail/post-29693/",
-    "https://www.thomsonreuters.co.jp/ja/westlaw-japan/column-law/2022/220221/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対） やり方",
    "results": [
-    "https://toma.co.jp/blog/overseas/anti-tax_haven_rules/",
-    "https://www.attax.co.jp/kokusai/column/post-2688/",
-    "https://www.moj.go.jp/MINJI/minji06_00257.html",
-    "https://maro-kaikei.co.jp/overseas-subsidiary-tax-guide-manufacturing/",
-    "https://tax-co.grancers.co.jp/archives/2323",
-    "https://www.businesslawyers.jp/practices/1386",
-    "https://kslaw.jp/column/detail/4459/",
-    "https://houmu-pro.com/dispute/209/",
-    "https://shiodome.co.jp/js/blog/1956",
-    "https://www.stat.go.jp/library/faq/faq06/faq06a05.html"
+    "https://biz.flora-tech.jp/ja/column/engagement-hrdev/jinji-data-dedokoro-setsumei",
+    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
+    "https://wovie.me/contents-4/column/?p=152621",
+    "https://kigyo-scope.jp/glossary/employees/",
+    "https://shokubalog.com/articles/kaisha-jugyouinsu-shirabe-kata",
+    "https://note.com/so_what_analysis/n/n4f5400ee98bf",
+    "https://www.stat.go.jp/library/faq/faq06/faq06b09.html"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対） 事例",
    "results": [
-    "https://www.jil.go.jp/institute/siryo/2022/documents/0254.pdf",
-    "https://global.topstarnews.net/ja/articleView.html?idxno=16277349",
-    "https://dokugaku.info/kensetugyou_keirisi_2kyuu/kakomon/38/kotae-dai5_1.htm",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/706",
-    "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt"
+    "https://biz.flora-tech.jp/ja/column/engagement-hrdev/jinji-data-dedokoro-setsumei",
+    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
+    "https://wovie.me/contents-4/column/?p=152621",
+    "https://kigyo-scope.jp/glossary/employees/",
+    "https://biz.flora-tech.jp/ja/column/diversity-women/jinteki-shihon-kaiji-renketsu-group",
+    "https://note.com/so_what_analysis/n/n4f5400ee98bf",
+    "https://www.stat.go.jp/library/faq/faq06/faq06b09.html"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 5
+   "n_hits": 7
   },
   {
    "query": "company headcount data sources bias reconciliation LinkedIn self-reported subsidiaries contractors",
    "results": [
     "https://blog.getaura.ai/headcount-data",
-    "https://www.linkedin.com/posts/anderskrohn_enterprise-revops-teams-know-that-headcount-activity-7364206596505198593-b18L",
-    "https://documents1.worldbank.org/curated/en/827991542143093021/pdf/World-Bank-Group-LinkedIn-Data-Insights-Jobs-Skills-and-Migration-Trends-Methodology-and-Validation-Results.pdf",
-    "https://www.linkedin.com/top-content/retail-merchandising/inventory-accuracy-improvement/data-reconciliation-techniques/",
+    "https://www.affinity.co/blog/employee-headcount-data",
+    "https://www.linkedin.com/pulse/hidden-costs-indirect-headcount-lesson-workforce-dr-nitin-barekere-htsjc/",
     "https://grata.com/resources/access-to-better-employee-data-means-better-deals",
-    "https://www.linkedin.com/pulse/headcount-data-evaluate-improve-company-performance-coresignal",
-    "https://www.linkedin.com/blog/engineering/infrastructure/inside-linkedins-data-context-layer-curating-trustworthy-context-for-humans-and-agents",
-    "https://www.technologyreview.com/2021/06/23/1026825/linkedin-ai-bias-ziprecruiter-monster-artificial-intelligence/",
-    "https://www.linkedin.com/top-content/recruitment-hr/freelance-workforce-management/how-to-identify-independent-contractors-and-employees/"
+    "https://www.linkedin.com/posts/anderskrohn_enterprise-revops-teams-know-that-headcount-activity-7364206596505198593-b18L",
+    "https://www.refolk.ai/guides/triangulate-private-company-headcount",
+    "https://www.flares.tech/sources/competitor-headcount"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "site:note.com 会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対）",
@@ -347,9 +281,9 @@
     "https://note.com/asagaya106/n/n7857b8a4fdf1",
     "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
     "https://note.com/toaru_/n/n99badf3f9aaa",
-    "https://note.com/hrmane_001/n/n2eba8b318ec5",
     "https://note.com/athrun/n/n7a419fbe8bf9",
-    "https://note.com/so_what_analysis/n/nf4a5dd5ddcf4"
+    "https://note.com/hrmane_001/n/n2eba8b318ec5",
+    "https://note.com/so_what_analysis/n/n4f5400ee98bf"
    ],
    "engines": [
     "ddgs:google"
@@ -358,14 +292,20 @@
   },
   {
    "query": "site:x.com 会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対）",
    "results": [
-    "https://x.com/badtzryo1979/status/2101174444614123722",
-    "https://x.com/i/trending/2031024091856277935",
-    "https://x.com/Drneurosur/status/2099924159476425116",
-    "https://x.com/Necosan60/status/2069011561654739310",
-    "https://x.com/i/trending/2031053785414472054",
-    "https://x.com/studio_enlinks/status/2121211491907256522",
-    "https://x.com/wakara_nagomi/status/2120715718492852437"
+    "https://www.linkedin.com/pulse/会社員でもsns発信をしないと生き残れない未来の予測-英一-森-djsgc/",
+    "https://jp.linkedin.com/pulse/企業のlinkedin運用のやり方と事例解説採用営業ブランディングに活かす方法-嘉一-中島-618uc",
+    "https://news.linkedin.com/about-us",
+    "https://in.linkedin.com/company/coforge-tech",
+    "https://kr.linkedin.com/posts/ryotamioka_取締役スキル開示上場大手に浸透項目は法務など偏り-日本経済新聞-activity-7048166343644254208-MFPp",
+    "https://jp.linkedin.com/posts/shinroh_代表日記数字から勝てる事業をどう逆算するか統計と求人倍率の歪みから勝ち筋-activity-7523621089772752896-tvsZ",
+    "https://www.linkedin.com/pulse/社員100人を目指す経営はもう古いのか-鉉道-李-eitcc/"
    ],
    "engines": [
     "ddgs:bing"
@@ -373,31 +313,15 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対）",
-   "results": [
-    "https://jp.linkedin.com/pulse/企業snsは会社だけが発信するもの経営者社員公式アカウントの役割分担-寛-幸野-3fu3c",
-    "https://www.linkedin.com/pulse/会社員でもsns発信をしないと生き残れない未来の予測-英一-森-djsgc/",
-    "https://in.linkedin.com/company/sns-corporation",
-    "https://news.linkedin.com/about-us",
-    "https://www.linkedin.com/help/linkedin/answer/a565188?lang=ja-JP",
-    "https://zw.linkedin.com/posts/ryotamioka_取締役スキル開示上場大手に浸透項目は法務など偏り-日本経済新聞-activity-7048166343644254208-MFPp",
-    "https://jp.linkedin.com/posts/航-中山-660b26304_従業員数の開示についてご相談を受けることがあります-開示済みの有価証券報告書-activity-7488367763875602435-vwYc"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
    "query": "site:facebook.com 会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対）",
    "results": [
-    "https://www.facebook.com/theresponsefan/videos/検証aiで作ったsns広告は本当に売れるのか/2580521355716299/",
-    "https://www.facebook.com/yokolovery/posts/社員がsnsに協力してくれないその原因は社員の意識ではなく仕組みにあるかもしれません顔出しなしでも人感は伝えられます社員が参加しやすいsns広報のポイントをまと/28073333712293667/",
-    "https://www.facebook.com/j.adcustom/",
-    "https://www.facebook.com/snsmgr/videos/フォロワーが100人増えたこれってsns運用は成功実は数字は単体では判断できません見るべきポイントはこの3つ①-前月前回と比べる②-投稿同士を比べる③-目標kp/29759323850334672/",
     "https://www.facebook.com/PERSOL.CAREER/",
-    "https://www.facebook.com/nikkei/posts/snsに社外秘資料限定公開でも拡散-新入社員も要注意-この記事でわかること警視庁が新入社員に注意喚起したこととはなぜ公開範囲を限定しても拡散する情報漏洩法的責任/1483947446409986/",
-    "https://www.facebook.com/nikkei/posts/月収140万円美容医療に流れる医師-求人はコロナ前の6倍超若手や地方人材の転職が増えれば医師の偏りが加速しかねません医学部卒業後の臨床研修を終えそのまま美容クリ/1642860363852026/"
+    "https://www.facebook.com/j.adcustom/",
+    "https://www.facebook.com/yokolovery/posts/社員がsnsに協力してくれないその原因は社員の意識ではなく仕組みにあるかもしれません顔出しなしでも人感は伝えられます社員が参加しやすいsns広報のポイントをまと/28073333712293667/",
+    "https://www.facebook.com/61593484174021/posts/-社員を動画に出す前に-社内snsで気をつけたい5つのこと社内snsや企業アカウントで社員が出演する動画を投稿するとき社員だから大丈夫と思っていませんか実は撮影/122108888037449472/",
+    "https://www.facebook.com/nomura.jp/photos/野村證券社員は意外と体育会系じゃないｓｎｓチームの加藤が野村證券の取り組みを紹介するのむらびと今回は体育会系出身の社員の比率を紹介します野村證券のイメージを社員/3155583567799795/",
+    "https://www.facebook.com/karacchii/posts/人事制度って過去に所属した会社の経験に引っ張られがちで考え方に偏りが出ますでも人事制度って会社の思想を言語化しつつ運用に耐えられる仕組みに落とさないといけないの/10241895982844339/",
+    "https://www.facebook.com/nikkei/posts/企業の適時開示東証がaiでひな型作成-負担軽減で開示地獄返上へ-2025年の開示件数は15年比で7割増にmaや自社株買いが増えたためです企業の担当者は数時間かか/1652049202933142/"
    ],
    "engines": [
     "ddgs:bing"
@@ -406,67 +330,47 @@
   },
   {
    "query": "会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対） note 社長",
-   "results": [
-    "https://www.selva-i.co.jp/article/archives/3224",
-    "https://note.com/suncackikaku/n/n6de63402dfdd",
-    "https://note.com/y000111u/n/nd7df9b5cb369",
-    "https://www.help-note.com/hc/ja/articles/4402387600409-note%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%8C%E7%AC%AC%E4%B8%89%E8%80%85%E3%81%8B%E3%82%89%E3%81%AE%E4%BE%9D%E9%A0%BC%E3%81%A7%E8%A8%98%E4%BA%8B%E3%82%92%E6%9B%B8%E3%81%8F%E3%81%A8%E3%81%8D%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
-    "https://note.com/daiki0917yoshida/n/n0c39c1d4e929",
-    "https://note.com/heisei_pipekun/n/nd382b3afb201",
-    "https://www.fsa.go.jp/news/r4/sonota/20230131/01.pdf",
-    "https://note.com/aikachan_ai/n/n007187d62992",
-    "https://note.com/kittsuan1424it/n/nbddd214cb937"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "会社の社員数の出どころ（SNS・求人・登記・開示）の偏りと突き合わせ方（申告・外注・子会社の合算・業種で向きが反対） X 投稿",
    "results": [
-    "https://moridaisukelawoffices.com/page-2039/page-4410",
-    "https://hashimoto-law-office.jp/tsdmates_news/4323/",
-    "https://www.wantedly.com/hiringeek/recruit/social_recruiting_precautions/",
-    "https://sr-honesty.com/blog-guide20260518/",
-    "https://www.attax.co.jp/kokusai/column/post-2688/",
-    "https://cs-lawyer.tokyo/column/2020/03/02.html",
-    "https://growth-law.com/service/column-11332/",
-    "https://houmu-pro.com/dispute/209/",
-    "https://www.komon-lawyer.jp/column/roumu/column115/",
-    "https://www.stat.go.jp/library/faq/faq06/faq06a05.html"
+    "https://biz.flora-tech.jp/ja/column/engagement-hrdev/jinji-data-dedokoro-setsumei",
+    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
+    "https://wovie.me/contents-4/column/?p=152621",
+    "https://kigyo-scope.jp/glossary/employees/",
+    "https://shokubalog.com/articles/kaisha-jugyouinsu-shirabe-kata",
+    "https://www.mhlw.go.jp/content/001324797.pdf",
+    "https://www.stat.go.jp/library/faq/faq06/faq06b09.html"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "company headcount data sources bias reconciliation LinkedIn self-reported subsidiaries contractors site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/learning/",
-    "https://www.linkedin.com/in/lavriz",
-    "https://www.linkedin.com/in/brendan-dornan-23119798",
-    "https://www.linkedin.com/in/chadbuher",
-    "https://www.linkedin.com/in/andrew-harnish",
-    "https://www.linkedin.com/in/desaisam",
-    "https://www.linkedin.com/in/tatyana-veremyova",
-    "https://www.linkedin.com/in/sharmi-das",
-    "https://www.linkedin.com/in/cpnguyen11",
-    "https://uk.linkedin.com/in/craig-williams-461b4ab2"
+    "https://www.linkedin.com/posts/anderskrohn_enterprise-revops-teams-know-that-headcount-activity-7364206596505198593-b18L",
+    "https://www.linkedin.com/posts/teamohana_ask-finance-hr-and-recruiting-how-many-activity-7382452172183007232-iPDA",
+    "https://www.linkedin.com/help/linkedin/answer/a565340/premium-insights-on-linkedin-pages-overview",
+    "https://www.linkedin.com/posts/teamohana_automate-headcount-reconciliation-with-teamohana-activity-7209185700074643456-ZhFt",
+    "https://www.linkedin.com/pulse/data-collected-from-multiple-sources-making-reconciliation-process-6gpgc",
+    "https://www.linkedin.com/pulse/hidden-costs-indirect-headcount-lesson-workforce-dr-nitin-barekere-htsjc/",
+    "https://www.linkedin.com/posts/carohq_headcountplanning-fpa-recruitingops-activity-7490934936296734720-wI9j"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {
-  "一次情報の探し方": "記載なし（読んだ29頁・検索12回）"
+  "一次情報の探し方": "記載なし（読んだ19頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T10:01:49.444008+00:00"
 }

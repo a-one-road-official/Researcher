@@ -1,0 +1,540 @@
+{
+ "name": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T06:49:21.529938+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Training and Corporate Structuring",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Read our News and Press Releases",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "News of Our Firms in the Press",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Products of our companies",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "As a manufacturer firm, we believe, to win customer trust and satisfaction is the most important factor to achieve greater success and we are working hard with a high quality team-work and give importance to progressive R&D efforts to achieve this ideal.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Our Machines have been used worldwide for years whenever precision, quality and reliability are required.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "To improve the technological and sectoral competencies of its members, to create a strong ecosystem by supporting cooperation between them in order to increase the domesticity rate of the Turkish defense, aviation and space sector and to escalate to the higher levels in international competition.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Türkiye Quality Association National Quality Movement Program Member.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Has a Certificate of Progress in Superior Performance from EFQM (European Foundation for Quality Management)",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Türkiye Kalite Derneği Ulusal Kalite Hareketi Programı Üyesidir.",
+    "url": "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Machinery and Other Manufacturing Equipment Committee",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machine & Other Manufacturing Equipments Industry",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "As a manufacturer firm, we believe, to win customer trust and satisfaction is the most important factor to achieve greater success and we are working hard with a high quality team-work and give importance to progressive R&D efforts to achieve this ideal.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "To be a leading cluster that strengthens the Turkish defense, aerospace and space industry nationally and internationally.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. - Saha İstanbul — 46 years ago, since HASSAS Engineering Co.Ltd. has founded, the spirit of us has always been to strive for high quality and reliability of our customers.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. - SAHA İstanbul — HASSAS Mühendislik, metal işleme sektöründe kullanılan her türlü kesici takımın üretilmesi ve doğru formda yeniden bilenmesi için kullanılan, Takım Bileme Tezgahlarının tasarım ve üretiminde uzmanlaşmış nadir “Yerli Üretici” firmalarımızdan biridir.",
+    "url": "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hassas.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hassas.com/en/main-english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manuzone.com/tr/companies/show/hassas-muhendislik-sanayi-ve-ticaret-limited-sirketi_j9GMOpg4Xz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hassas.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hassas.com/en/main-english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cvs.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://electronics.stackexchange.com/questions/416254/spi-programming-flash-chips-connecting-hold-and-wp-pins",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://electronics.stackexchange.com/questions/74459/why-is-it-bad-to-mix-new-and-old-batteries",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.daytonhistorybooks.com/board/board_topic/1550893/5482135.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://www.kasan.com.tr/",
+    "https://www.hassasplastik.com/",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "株式会社HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b",
+    "https://www.zoominfo.com/c/hassas-mühendislik-ltd/353676421",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://havsan.com.tr/",
+    "https://www.zoominfo.com/c/hassas-muhendislik-ltd/353676421",
+    "https://tr.linkedin.com/company/hassasmuhendislik"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ＨＡＳＳＡＳ　ＭÜＨＥＮＤİＳＬİＫ　ＳＡＮ．　ＶＥ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://www.kasan.com.tr/",
+    "https://www.hassasplastik.com/",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HASSASMÜHENDİSLİKSAN.VETİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://tr.linkedin.com/company/hassasmuhendislik",
+    "https://www.zoominfo.com/c/hassas-mühendislik-ltd/353676421"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://tr.linkedin.com/company/hassasmuhendislik",
+    "https://www.hassasplastik.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://manuzone.com/tr/companies/show/hassas-muhendislik-sanayi-ve-ticaret-limited-sirketi_j9GMOpg4Xz",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.turkiye.gov.tr/gtb-ticari-isletme-ve-sirket-sorgulama",
+    "https://www.netapp.com/ja/company/",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://tr.linkedin.com/company/hassasmuhendislik",
+    "https://www.zoominfo.com/c/hassas-mühendislik-ltd/353676421"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.cvs.com/",
+    "https://electronics.stackexchange.com/questions/416254/spi-programming-flash-chips-connecting-hold-and-wp-pins",
+    "https://electronics.stackexchange.com/questions/74459/why-is-it-bad-to-mix-new-and-old-batteries",
+    "https://www.daytonhistorybooks.com/board/board_topic/1550893/5482135.htm",
+    "https://www.daytonhistorybooks.com/board/board_topic/1550893/481663.htm",
+    "https://www.answers.microsoft.com/en-us/windows/forum/all/windows-10-reset-and-fully-clean-the-drive-on-ssd/6a1b2a43-7aed-41da-a768-7425c6143226answers.microsoft.comやsocial.technet.microsoft.comにはさまざまな英語資料を速やかに読める英語話者達が多く参加し平均的な日本語話者が探し出すことが難しい情報を早い時期に話題にしていることがよくあります。日本で「高速起動によるUSB-HDDのトラブル」が話題になる半年前にMicrosoftのサイトには、英語でその質疑が残されていたくらいです。日本は、そもそも日本マイクロソフトがMicrosoftと充分な情報共有を与えられておらず必然的に、わかりにくい問題や難しい問題は英語の資料にあたらざるを得ない状況があります。ところが、前述のリンク先では、SSDの場合の抹消の有効性についてはっきりしたことがわからないままになっているようで「どうもMicrosoftはこの質問に答えたくないようだ」と疑われているようです。検証手段はあって、cipherで行われる米国防総省水準の時間がかかる抹消処理とfully",
+    "https://electronics.stackexchange.com/questions/167556/how-does-the-circuit-of-a-basic-variable-speed-electric-drill-work",
+    "https://electronics.stackexchange.com/questions/269294/difference-between-110v-and-220v-power-outlet",
+    "https://electronics.stackexchange.com/questions/50747/bridge-rectifier-in-parallel",
+    "https://electronics.stackexchange.com/questions/13087/what-is-a-digital-motor"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.m.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://partner.microsoft.com/en-us/dashboard/account/exp/enrollment/welcome?cloudInstance=Global&accountProgram=valueaddedreseller",
+    "https://www.autodesk.com/support/partners",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://www.kasan.com.tr/",
+    "https://www.hassasplastik.com/",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://www.kasan.com.tr/",
+    "https://www.hassasplastik.com/",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://www.kasan.com.tr/",
+    "https://www.hassasplastik.com/",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://havsan.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://www.kasan.com.tr/",
+    "https://www.hassasplastik.com/",
+    "https://www.bulurum.com/en/details/ad25ak1h366345acak5k7f22ch7gd15b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://www.zoominfo.com/c/hassas-mühendislik-ltd/353676421",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://gb.kompass.com/c/hassas-muhendislik-sanayi-ve-ticaret-ltd-sti/tr017979/",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HASSAS MÜHENDİSLİK SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.hassas.com/",
+    "https://www.hassas.com/en/main-english/",
+    "https://www.sahaistanbul.org.tr/firma/hassas-muhendislik-san-ve-tic-ltd-sti/b2b",
+    "https://www.sahaistanbul.org.tr/en/firma/hassas-muhendislik-san-ve-tic-ltd-sti",
+    "https://havsan.com.tr/",
+    "https://www.turkishexporter.com.tr/en/companies/hassas-muhendislik-ltd-sti-592/",
+    "https://x.com/hassasmuh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

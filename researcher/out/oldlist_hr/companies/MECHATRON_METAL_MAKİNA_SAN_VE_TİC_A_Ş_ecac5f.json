@@ -1,0 +1,441 @@
+{
+ "name": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-04T07:22:03.329180+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. | Machineer — MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. - Auxiliary Equipment and Machinery - Kestel, Bursa. A B2B supplier platform for Türkiye's metalworking and supporti...",
+    "url": "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "pass": 3
+   },
+   {
+    "quote": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. — MAKTEK AVRASYA 2026 9. Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı",
+    "url": "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. | Machineer — Home Companies Auxiliary Equipment and Machinery MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. Content provided in Turkish. Company profiles, products and requests are entered by suppliers in Turkish.",
+    "url": "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "pass": 3
+   },
+   {
+    "quote": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. — Yüksek temizleme kabiliyeti ve kalitesi ile sektörde ilk tercih edilen marka haline gelmiştir. Metal sektörü için ihtiyaçlara çözüm olabilmek adına farklı makineler için AR-GE çalışmalarını son hızla devam ettirmektedir.",
+    "url": "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. — It started its production activities in 2023, taking into account the needs of the metal industry. It first produced a slag cleaning machine for the slag accumulated on the benches of laser cutting machines. It has become the first preferred brand in the sector with its high cleaning ability and quality.",
+    "url": "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mechatron.ist/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mechatron.com.tr/!l=EN",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.valmet.com/automation/partner-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hexagon.com/company/partner-directory-and-programmes/partner-directory",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/mechatron",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/mechatron-private-limited",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://machineer.com.tr/tr/firmalar/mechatron-metal-makina",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://mekatronmakina.com/",
+    "https://www.mekatronmakina.com/metal-isleme-makinalari.asp",
+    "https://www.mechatron.com.tr/!l=EN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://mekatronmakina.com/",
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.mekatronmakina.com/metal-isleme-makinalari.asp",
+    "https://www.mechatron.com.tr/!l=EN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. 株式会社",
+   "results": [
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mekatronmakina.com/",
+    "https://mechatron.ist/",
+    "https://www.mechatrontools.com/",
+    "https://www.endustri.io/firma/mechatron-metal-makina/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＥＣＨＡＴＲＯＮ　ＭＥＴＡＬ　ＭＡＫİＮＡ　ＳＡＮ．　ＶＥ　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://firmapanel.com/ur/vendors/mechatron-metal-makina-san-ve-tic-as-hlN9G7",
+    "https://metsanltd.com/tr/",
+    "https://mercanmak.com/tr/default.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRONMETALMAKİNASAN.VETİC.A.Ş.",
+   "results": [
+    "https://mektec.nokgrp.com/en/",
+    "https://mekatronikmakina.com.tr/",
+    "https://mmekatronik.com.tr/",
+    "https://www.memet.com/",
+    "https://www.mekatronikinsaat.com/iletisim/",
+    "https://www.mekatronikinsaat.com/projeler/",
+    "https://mektec.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://mekatronmakina.com/",
+    "https://www.endustri.io/firma/mechatron-metal-makina/",
+    "https://www.mekatronmakina.com/metal-isleme-makinalari.asp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. 日本",
+   "results": [
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://mekatronmakina.com/",
+    "https://www.endustri.io/firma/mechatron-metal-makina/",
+    "https://www.mekatronmakina.com/metal-isleme-makinalari.asp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. K.K.",
+   "results": [
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://machineer.com.tr/tr/firmalar/mechatron-metal-makina",
+    "https://mekatronmakina.com/",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://www.mekatronmakina.com/metal-isleme-makinalari.asp",
+    "https://www.mechatrontools.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://mekatronmakina.com/",
+    "https://www.endustri.io/firma/mechatron-metal-makina/",
+    "https://www.mekatronmakina.com/metal-isleme-makinalari.asp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.mechatron.com.tr/!l=EN",
+    "https://www.mekatronmakina.com/metal-isleme-makinalari.asp",
+    "https://mekatronmakina.com/",
+    "https://mechatron.ist/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.valmet.com/automation/partner-network/",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://hexagon.com/company/partner-directory-and-programmes/partner-directory",
+    "https://www.zebra.com/us/en/partners/partnerconnect/resellers.html",
+    "https://automation.honeywell.com/us/en/partners",
+    "https://music.youtube.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.cbinsights.com/company/mechatron",
+    "https://www.crunchbase.com/organization/mechatron-private-limited",
+    "https://tr.linkedin.com/company/mech-metal-teknolojileri-a-ş",
+    "https://www.endustri.io/firma/mechatron-metal-makina/",
+    "https://tr.linkedin.com/in/vedat-bilgiç-12ab92101"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/hikarusan",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/maru444/n/ndf43994599e2",
+    "https://note.com/honest_eider339/n/n10a0b0db3987",
+    "https://note.com/hoshina_ekyc/n/nd297805e1d52"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/MechatronR",
+    "https://x.com/PiyasaOttoman01/status/2074158110776709521",
+    "https://x.com/MetalMakina",
+    "https://x.com/CrommacG",
+    "https://x.com/yilmak_makina",
+    "https://x.com/MechatronicsE12/status/2126304290289639665",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/mechatronotomotivmakine",
+    "https://www.linkedin.com/company/mechatron",
+    "https://tr.linkedin.com/company/metkrom",
+    "https://www.linkedin.com/company/komman-maki̇na-mekatroni̇k-hava-ve-kara-taşitlari-a-ş",
+    "https://in.linkedin.com/company/mechatronsolutions",
+    "https://in.linkedin.com/company/mechatron-solutions-and-services",
+    "https://my.linkedin.com/company/mechatronrobotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/p/Mechatron-Makine-61557379422851/",
+    "https://www.facebook.com/Mechatronmachinesandautoparts/",
+    "https://www.facebook.com/metkrom.com.tr/",
+    "https://www.facebook.com/mechatron.solutions/",
+    "https://www.facebook.com/MATMETAL12345/",
+    "https://www.facebook.com/mechatron.automation/",
+    "https://www.facebook.com/mechtrontechnologies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MECHATRON METAL MAKİNA SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://mechatron.ist/",
+    "https://machineer.com.tr/en/firmalar/mechatron-metal-makina",
+    "https://mekatronmakina.com/",
+    "https://www.maktekfuari.com/en/brand/mechatron-metal-makina-san-ve-tic-as",
+    "https://www.mechatron.com.tr/!l=EN",
+    "https://metamak.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

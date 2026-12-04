@@ -8,8 +8,1546 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T07:49:45.277651+00:00",
+ "researched_at": "2026-12-04T06:45:34.199019+00:00",
  "evidence": {
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？ 」──そんな経験はありませんか？ 本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "競合する仮説の分析｜幻想の近現代 May 8, 2021 · 現実的なスケールでのACHはアナリストを混乱・困惑させる。 ゲルダ―はACHに代わって 仮説マッピング を提案しました。 以上が情報分析の一つの方法である競合する仮説の分析ACHです。 最後まで目を通していただきありがとうございました。",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。 アメリカの情報機関CIAで開発されたACH ...",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "競合する仮説の分析｜幻想の近現代 May 8, 2021 · 「競合する仮説の分析」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。アメリカのCIAにおいて45年のキャリアを持つR・ホイヤーによって1970年代に開発されたと ...",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "韓国の医療保障は社会保険の国民健康保険と公的扶助の医療給付に分かれます",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ". Center for the Study of Intelligence, CIA. https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "アメリカは高齢者と低所得者向けの公的保険を除けば民間保険が中心の制度です",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "韓国の基礎年金は、65歳以上で所得認定額が選定基準額以下の約70%の高齢者に毎月支給する公的現金給付です",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "https://web.stanford.edu/group/e145/cgi-bin/winter/drupal/upload/handouts/Four_Steps.pdf",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ある競合企業が過去2か月で、バッテリー技術者の求人を十数件出したとする",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "通常の人員入れ替わりであり、求人にはあまり意味がない",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "最も目を引く証拠である求人の急増は、診断性が最も低いことがわかる",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Opinions can be expressed as beta PDFs (probability density functions). The beta-family of distributions",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is a continuous family of distribution functions indexed by the two parameters and . The beta PDF",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The following mapping de\u0002nes how opinions can be represented as beta PDFs.",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "to a uniform PDF. It also means that a dogmatic opinion with ux = 0 which maps to beta (bx\u0011; dx\u0011)",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "where \u0011 ! 1 is equivalent to a spike PDF with in\u0002nitesimal width and in\u0002nite height. Dogmatic opinions",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "in Fig.2a. Then after r positive and s negative observations the a posteriori distribution is the beta PDF",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "with the parameters = r + 1 and = s + 1. For example the beta PDF after observing 7 positive and",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "(a) Uniform beta PDF: beta(1,1)",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "(b) Beta PDF: beta(8,2)",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Fig. 2. Beta PDF examples",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A PDF of this type expresses the uncertain probability that a process will produce positive outcome",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "By de\u0002nition, the PDF and the corresponding opinion always have the same probability expectation",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "can be mapped to and interpreted as beta PDFs. While these two graphical representations give a concise",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "beta PDF need no further explanation, as they have been described in the previous sections.",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "the opinion triangle depending on the base rate, it will always correspond to the same range of beta PDFs.",
+    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://github.com/openai/math/blob/main/preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/main.pdf",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "なんと，第2回のSPReADの公募では，ファイル名の様式が変わって「姓と名の間に『半角スペース』を入れろ」とのこと（”第2回_様式0_申請様式チェックリスト_xxxxxxxxxxxxx_komori masashi.pdf”みたいに）．",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "AI for Science萌芽的挑戦研究創出事業(SPReAD)_第2回公募要領.pdf | Powered by Box",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "人工知能基本計画 ～「信頼できるＡＩ」による「日本再起」～ 令和７年12月23日 閣議決定 https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20251223.pdf",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "AI for Scienceの推進に向けた 基本的な戦略方針 令和８年３月３１日 文部科学省 https://www.mext.go.jp/content/20260403-mxt_jyohoka01-000048752_1.pdf",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "(採用数)/(総応募数)が3％なのは既に公開されてるけど、(採用数)/(無作為抽出の対象数)=無作為抽出の当たり率はどのくらいなんだろう",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "公的資金で書いた論文は、出版と同時に公開されているのが当たり前、という方向へ寄っていく",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "統計の延長線上で「読解」が起きた理由：新井教授が「不可能」とした壁を、現在のAI（LLM）がどうやって乗り越えたのか",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "意味を理解する」アプローチではなく、「統計を極限まで突き詰める」アプローチ",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "指示代名詞（これ、それ）」の特定や、「文脈の裏読み」すらも、統計的な相関関係として処理",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "統計的解析にはWilcoxon順位和検定を用い、log2FC > 1かつ調整済みp値 < 0.01を基準として候補を絞り込む",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "・Kaken C et al. Glycoproteomic profiling of breast cancer cell surface reveals subtype-specific signatures. J Proteome Res, 23(1):89-102, 2024.",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "RNA‑seq により発現プロファイルを取得し、TCGA など公的コホートを統合解析して、TNBC 特異的高発現遺伝子を抽出する",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "発現と予後（無再発生存、全生存）、治療応答、臨床病理学的因子との関連を統計解析し、予後・予測バイオマーカーとしての有用性を評価する",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "典型的には「Jupyter Notebookで、PDF群からテキストを抽出して、正規表現でマッチングして、Excelに書き出す」といった、",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "第二に、数字や統計です",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "数値化は有効な手段ですが、統計は操作可能であることを常に意識する必要があります",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "第一次情報源とは、ある事象について最初に情報が発せられた出所を指します",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "第一次情報源から得られた情報を第一次情報と呼びます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "それに対して、第一次情報をもとに編集や解釈が加えられた情報は、数次情報と呼ばれ、一般にはまとめて第二次情報として扱われます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "一般に、第一次情報とは「本人が直接見たもの、聞いたもの」だと言われます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この説明だけを見ると、第一次情報を得るには、現場に行ったり、当事者に話を聞いたりする必要があるように思えます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "第一次情報か第二次情報かは、情報がどれだけ加工されているかという「距離」の問題です",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "公開情報であっても、加工されていない原資料に当たれば、それは第一次情報に近いオシントになります",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "つまり、第一次情報＝ヒューミント、オシント＝第二次情報、という対応関係が成り立つわけではありません",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "たとえば、新聞記事は記者の判断や編集が加えられた二次情報ですが、記者会見の全文記録、公式声明文、統計の原表などは、公開情報でありながら第一次情報源に位置づけることができます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "書籍そのものは、著者の整理や解釈が加わった情報であり、厳密には一次情報とは言えません",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "しかし、書籍には統計資料や公的文書、当時の記録などの引用元が明示されていることが多く、",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "その引用元に当たることで、第一次情報に遡ることが可能",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "第一次情報源に近いからといって、その内容がすべて事実であるとは限りません",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/04.-Future-of-Alternative-Analysis_FINAL.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094959/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094959/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "PDF (738.3 KB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094959/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "その領域にはデータマイニングや認知心理学、視覚化、確率と統計などを含みます",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この論文では、これらの仮説形式をどうやって統計的に検証するかが説明されており、仮説検証型研究の進め方を学ぶ上で有用なガイドとなっています",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "どの前提を採用し、どの前提を排除するかという判断が、モデルの訓練データと目標関数に暗黙的に委ねられている",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "LLMにおいて、どの前提が採用されるかは暗黙的な過程である",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、「明治維新の原因は何か」という問いに対して、LLMは一連の整合的な回答を生成するが、その回答が暗黙的に採用している分析枠組み──たとえば西洋近代化論、内発的発展論、世界システム論など──のうちどれに依拠しているかは明示されず、他の枠組みからの回答は体系的に抑圧される",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "同様に、Active InferenceやJEPAが「本当に世界を理解しているのか」、それとも「理解しているように見える統計的パターンを学習しているだけか」を区別する明確な基準は存在しない",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "しかし、認識論的に重要な仮説──支配的なナラティブとは異なる解釈、少数派の科学的仮説、反直観的だが検証可能な理論──は、まさに統計的に低確率であるがゆえに、効率性の名のもとに排除されやすい",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "利用者が、どの前提を採用し、どの前提を修正し、どの前提を棄却するかを、情報に基づいて判断できるインターフェースを設計すること",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "LLMは、この営為の一部──言語的な表現と統計的なパターンの活用──において、人類が到達しえなかった水準に達した",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "インターネット上のウェブサイト、ソーシャルメディア、公的文書など、誰でもアクセス可能な情報源を活用して、必要な情報を体系的に収集・分析します",
+    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "仮説を1つずつ検討するのではなく、複数の仮説を同時に評価するプロセスを採用している点",
+    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "04B0000017, Bedford, MA: MITRE, October 2004. URL: https://pdfs.semanticscholar.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "org/7fe4/d4276e683293997f09758c79800787f52d0c.pdf. Accessed June 5, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "No. 7, January 2000, 50 pp. URL: https://fas.org/irp/eprint/folker.pdf. Accessed May 20, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "monographs/psychology-of-intelligence-analysis/PsychofIntelNew.pdf. Accessed June 5, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "S--3800--SE.pdf. Accessed June 7, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "pp. 205-231. URL: https://link.springer.com/content/pdf/10.1007%2Fs40070-013-0001-x.pdf.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The-Five-Habits-Article.pdf. Accessed June 6, 2018",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "www.dtic.mil/get-tr-doc/pdf?AD=ADA463907. Accessed May 20, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "TR2005-01.pdf. Accessed June 6, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "tradecraftprimer-apr09-1.pdf. Accessed May 7, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "such as ACH. URL: http://c4i.gmu.edu/wp-content/uploads/AFCEA-gmkuk-2016-Rieber.pdf.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Competitor Analysis and Profiling",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Competitor Profiling Framework",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Rassin E. Reducing tunnel vision with a pen-and-paper tool for the weighting of criminal evidence. Journal of Investigative Psychology and Offender Profiling. 2018;15:227–233. doi: 10.1002/jip.1504.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/Tradecraft%20Primer-apr09.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDF (1.3 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "http://www.mofa.go.jp/mofaj/press/release/17/pdfs/rls_0913a.pdf、2013年 2月 11日ア",
+    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "の方針』内閣官房、2008年、http://www.kantei.go.jp/jp/singi/zyouhou/080214kettei.pdf、",
+    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学｜ホウリクス(Haurix)",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "アメリカの情報機関CIAで開発されたACHは、国家レベルの判断ミスを防ぐために編み出された分析手法です。そして驚くべきことに、戦前の日本海軍にもこれに匹敵する分析思想が存在していました。教官・井上成美が教えた「合理的敵情判断ノ方法」は、現代の心理学や意思決定理論と通底する先見性を持っていたのです。",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "それを紹介・分析した論文 (髙橋, 2013) に依拠しながら、このnoteでは、これらの手法を通じて「人がなぜ誤るのか」「どのようにすればバイアスに気づけるのか」について検討します。",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "情報分析に限らず、職場や家庭、SNSなど日常生活にも応用できる内容です。認知バイアスの仕組みに関心がある方、よりよい判断を目指したい方にとって、多くの示唆を得られる内容になっています。",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "なぜ“賢い人”ほど誤るのか──バイアスが仕掛ける思考の罠",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "あなたは、こんな場面に出くわしたことはないでしょうか。たとえば職場の会議で、誰もが「それはおかしいのでは？」と内心思っているのに、なぜかそのまま進んでしまうプロジェクト。あるいは、自分でも「少し違うかもしれない」と感じつつ、周囲の空気に押されて決断してしまった経験。こうした判断のズレは、決して特別な人にだけ起こるものではありません。むしろ、知的で経験豊富な人ほど、自分の判断が正しいと信じやすくなるという傾向もあるのです。",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。アメリカのCIAにおいて45年のキャリアを持つ",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "によって1970年代に開発されたといわれています。ACHは様々な分野のアナリストによって、間違いの発生しやすい判断を行う場合に使用されます。これにより、アナリストは達成することが非常に難しい高度な情報分析を実現する認知上の制限を克服したり、少なくとも最小化したりすることができます。",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ACHは情報分析の方法を前進させましたが、当初は比較的非公式の表現でした。不確実なデータから最良の情報を見出すことは、産業界や学会、政府における研究者や開発者、アナリストの目的でした。その領域にはデータマイニングや認知心理学、視覚化、確率と統計などを含みます。",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ちなみにアブダクティブな推論というのは、ACHに類似した早期の概念です。",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ホイヤーは『情報分析の心理学』の中でACHプロセスについてかなり詳しく説明しています。",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "①仮説 ②証拠 ③診断 ④改善 ⑤矛盾 ⑥感度 ⑦結論と評価",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "というものです。より具体的に見ていきましょう。",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "プロセスの最初のステップは可能性のあるすべての仮説を特定することです。できれば、異なる視点を持つアナリストのグループを使って、可能性についてブレインストーミングを行います。",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "ACHの8つの手順",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ホイヤーはACHを8段階の手順として示した（",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "競合仮説分析（ACH）は、リチャーズ・ホイヤーが情報分析官のために開発した8段階の判断支援手順です（Heuer, 1999）",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ある事象を説明しうる合理的な仮説をすべて明示し、一つずつ評価する代わりに証拠を基準に互いを競わせて、相対的な可能性を判断する8段階の分析手順",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "考えられる仮説をすべて挙げ、証拠で競わせて相対的な可能性を判断する8段階の手順です（Heuer, 1999）",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mastering the Analysis of Competing Hypotheses (ACH): A Practical Framework for Clear Thinking - SOS Intelligence",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mastering the Analysis of Competing Hypotheses (ACH): A Practical Framework for Clear Thinking",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "In this article, we’ll explore the foundational principles of ACH, guide you through its step-by-step methodology, and illustrate how to apply it in real-world scenarios. Whether you’re an analyst, decision-maker, or simply someone seeking to sharpen your critical thinking skills, this practical framework offers a powerful tool for navigating complexity with clarity and rigour.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This method stands in contrast to traditional analysis, where there is often a tendency to latch onto the most obvious explanation early on and seek only evidence that backs it up. That approach, while intuitive, is prone to cognitive pitfalls such as confirmation bias, groupthink, and premature closure.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "By explicitly laying out competing hypotheses and methodically evaluating each against the available evidence, ACH helps to minimise bias, highlight critical assumptions, and improve judgement, particularly in situations that are ambiguous, fast-moving, or laden with incomplete information.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The ACH Process Step-by-Step",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The Analysis of Competing Hypotheses is more than just a checklist – it’s a disciplined approach to structuring your thinking, challenging assumptions, and arriving at well-supported conclusions. Below is an expanded walkthrough of the seven core steps, each designed to promote clarity and rigour in decision-making.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A clear, unbiased problem statement is the foundation of effective analysis. This step is about narrowing the scope of inquiry and making sure the question does not contain built-in assumptions.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This framing encourages investigation without assuming intent, method, or actor.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This is the heart of the ACH method: building a",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Establish a plan for ongoing monitoring. This step ensures your conclusions remain grounded in reality as the situation unfolds and prevents analytical drift over time.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "To demonstrate the practical value of the Analysis of Competing Hypotheses, let’s walk through a realistic scenario involving a suspected cybersecurity incident at a mid-sized financial services firm. This example illustrates each step of the ACH process in context, showing how structured analysis can lead to clearer conclusions – even in the face of ambiguity.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Step 1: Define the Question or Problem",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Step 2: List All Plausible Hypotheses",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Step 3: Identify Evidence and Arguments",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The following is an example of the final matrix from a post by Scott J. Roberts, where he applies ACH to understand whether or not the Republican National Committee and Donald J. Trump for President, Inc were victims of similar attacks as the Democratic National Committee [2]. In his post he goes step-by-step on how he created and refined his ACH matrix.",
+    "url": "https://isc.sans.edu/diary/22460",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Interesting idea for analysis methodology. I'll be looking forward to the second part. The image is missing.",
+    "url": "https://isc.sans.edu/diary/22460",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= 3.53, min = 17, max = 42), 90.1% were female, and 85.1% said the highest level of education they had reached to-date was ‘A level’ (i.e., educated up to 18 years). Twenty-three percent said they had been trained to use the scientific method of experimental design, and this knowledge was not associated with condition,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", p. 93) argues that ‘ACH is also an excellent framework for collaboration between analysts. The cross-fertilization of ideas helps analysts generate more and better ideas. The matrix can combine inputs from analysts with different specialties. When analysts disagree, the matrix can be used to highlight the precise area of disagreement.’",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The datasets generated and/or analyzed during the present research are available in the Open Science Framework repository at",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Faul F, Erdfelder E, Lang A-G, Buchner A. G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. Behavior Research Methods. 2007;39(2):175–191. doi: 10.3758/BF03193146.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mellers B, Stone E, Murray T, Minster A, Rohrbaugh N, et al. Identifying and cultivating superforecasters as a method of improving probabilistic predictions. Perspectives on Psychological Science. 2015;10(3):267–281. doi: 10.1177/1745691615577794.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Pennycook G, Cheyne JA, Koehler DJ, Fugelsang JA. Is the cognitive reflection test a measure of both reflection and intuition? Behavior Research Methods. 2016;48:341–348. doi: 10.3758/s13428-015-0576-1.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Analysis of Competing Hypotheses (ACH) is an intelligence analysis method based on",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋｜Masao｜AI部署｜中小企業のAI実装｜OpenAIセレクトパートナー｜Prompthing｜広島",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Eric Ries、Steve Blank、Alexander Osterwalder、Teresa Torres、Alberto Savo - 彼らが提唱するフレームワークには共通点があります",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "4. 検証方法の提案",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ": 「ステップバイステップで考えてください」",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "3. アプローチ2: Customer Development 4ステップ（Steve Blank流）",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "の『The Four Steps to the Epiphany』(2005)は、Lean Startupの理論的基盤となった古典です",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Business Model CanvasとValue Proposition Canvasを統合し、仮説を構造化してテストする方法を提供します",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "し、**Opportunity Solution Tree (OST)**で意思決定を可視化するフレームワークです",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "method: \"コールドリーチ（知り合いは避ける）\"",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "- To verify, we will: [実験方法]",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "市場に出す前に、それが正しい製品かどうかを知る方法がある」",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "- step_1: \"Pretotyping（Fake Door）で関心度を計測\"",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "- step_2: \"Design Sprint で5日間集中検証\"",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "- step_3: \"Lean Startup MVPで本格検証\"",
+    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "競合仮説分析（ACH）とは：8つの手順と限界",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Forecasting: methodology and our track record",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "競合仮説分析（ACH）：使い方と、うまくいかないとき",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "問題を分析する自然なやり方は、早い段階で見解を固め、それを支える証拠を集めることだ",
+    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「数学のやり方が大きく変わる」と捉えています",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "数学の歴史を振り返っても、研究の方法や枠組みが根本的に変わった転換点はいくつもあります",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "② ロボットの主役は、人型だけではない",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "そのため、適切な手順を踏めば完全なオフライン・ローカル環境で動かすことができます",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "GLM-5.3-Flashをローカルで実行する方法",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": ") vLLM、SGLang、KTransformers、llama.cpp、Ollama を使用して GLM-5.3-Flash をローカルで実行する方法を、RAM、VRAM、GGUF およびハードウェア要件を含めて学ぶ",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "実務に必要な賢さを備えているLLMかどうかをクラウド上で確認したうえで、そのLLMを動かすことができるハードウェアを頑張って予算を取って購入するという手順が良いのではないでしょうか",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "GLM-5.3-Flash: How to Run Locally",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2. 攻撃者が侵入を成功させた具体的な5ステップ",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ1：ターゲットの偵察（スキャン）",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ2：エクスプロイト（脆弱性の悪用）の実行",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ3：管理者アカウント（セッション）の窃取",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ4：Webシェル（バックドア）の設置",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ5：内部ネットワークへの展開（ラテラルムーブメント）",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "変なファイルが出現してたら、管理者がすぐ気づくのでは？あるいは、気づくための監視方法を教えて",
+    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この方法は、一人でも使えますが、6〜8人で実施すると効果が高まります",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ここまで、インテリジェンス思考術として、分析の進め方を順に見てきました",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "今回のシリーズでは、その基本的な考え方と手順を示しました",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この手法は、次の手順で進めます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "私は、この手順に加えて、前提を評価する際にマトリクスを使います",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "私は、相関関係から因果関係を見極める際、次の手順で進めます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "情報を批判的に評価する方法は、大きく外的批判と内的批判の二つに分けられます",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "前回は、オシント情報をインターネットなどで集める方法について述べました",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "al. (May 2005), \"Extending Heuer's Analysis of Competing Hypotheses Method to Support Complex Decision Analysis\",",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "International Conference on Intelligence Analysis Methods and Tools",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Cluxton, Diane; Eick, Stephen G., \"DECIDE Hypothesis Visualization Tool\",",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "加えて、情報分析そのものの進め方の改革の必要性が指摘されており、様々な",
+    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Stephen Marrin, ImproingIntelligence Analysis: Bridging the Gap between",
+    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Intelligence Centers: An Experiment in Applying Structured Methods, Joint Military",
+    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています",
+    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ACHは情報分析の方法を前進させましたが、当初は比較的非公式の表現でした",
+    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ホイヤーによるとこのステップが最も重要になります",
+    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "以上が情報分析の一つの方法である競合する仮説の分析ACHです",
+    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ACHは情報分析の方法を前進させましたが、当初は比較的非公式の表現でした",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "プロセスの最初のステップは可能性のあるすべての仮説を特定することです",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ホイヤーによるとこのステップが最も重要になります",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "以上が情報分析の一つの方法である競合する仮説の分析ACHです",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "教官・井上成美が教えた「合理的敵情判断ノ方法」は、現代の心理学や意思決定理論と通底する先見性を持っていたのです",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1930年代の日本海軍において、戦略教官であった井上成美は「合理的敵情判断ノ方法」という名の情報分析法を教えていました(髙橋, 2013)",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "彼の方法論は、仮説や証拠の扱い方、直観と論理のバランスなど、現代の心理学や情報分析論とも通じるものがあります",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "これは、ある問題について複数の仮説を意図的に設定し、それぞれの仮説に対して集められた証拠が整合するか不整合かをマトリックス形式で可視化するという方法です",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "戦前の日本海軍において、極めて先駆的な情報分析の方法論が存在していました",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "戦略教官として海軍大学校で教鞭をとった彼は、情報をいかにして戦略判断に結びつけるかについて、自らの方法論を「合理的敵情判断ノ方法」として体系化しました",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "髙橋(2013)によると、井上の方法論は三つの側面から成り立っています",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "競合仮説分析（ACH）と井上成美の「合理的敵情判断ノ方法」は、一見するとまったく異なる時代と文化の産物です",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "いわば、ACHが「バイアスを排除する道具」だとすれば、井上の方法は「バイアスを含んだまま、それを飼い慣らす知恵」とも言えるかもしれません",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "これは「代表性ヒューリスティック」や「アンカリング」の典型例です",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "これほど網羅的に、仮説の形式や型を体系化した資料はあまり見たことがありません",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "林洋一郎, & 内藤知加恵. (2023). 仮説検証型研究における仮説の形式―主効果, 調整, 媒介, 調整媒介についてのチュートリアル―. 産業・組織心理学研究, 36(2), 189-211.",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この論文では、仮説検証型研究におけるパターンを、4つの仮説の形式に分けてそれぞれ解説した展望論文です",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "仮説検証型研究とは、ある仮説を立てて、その仮説が正しいかどうかをデータを使って確認する研究方法です",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この論文では、これらの仮説形式をどうやって統計的に検証するかが説明されており、仮説検証型研究の進め方を学ぶ上で有用なガイドとなっています",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "多くの研究者が「経験的に」理解している仮説の形式や型を体系化することで，仮説の導出とその妥当性の検証が理にかなったものになるだけでなく， 仮説と分析方法に間に齟齬が生じるといった弊害が無くなることが期待される",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "良い研究を構築するためには，分析方法までを見通しながら研究を計画・ 実施することが求められると思われる",
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Active Inference型──Verses.aiのAXIOM",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "予測型JEPA──LeCunのLeJEPA/VL-JEPA",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "生成型トランスフォーマー──DeepMindのGenie 3",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "空間表現型──World LabsのMarble",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "五つ目のアプローチは、ニューラルネットワークと記号的推論を組み合わせるハイブリッド型である",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "世界モデル型アーキテクチャ、特にActive InferenceとJEPAが共有する方向性は、この問題に対して原理的な解決策を提示する",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "複数の競合仮説空間を構築する世界モデル型アーキテクチャが実現するまでには、いくつかの本質的な困難が横たわっている",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "しかし、内部モデルと外部現実の対応関係を体系的に検証する方法論は、まだ確立されていない",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "LLMの内部に暗黙的な世界モデルが形成されているとHintonらが主張するとき、その主張を検証する体系的な方法はまだない",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "複数の競合仮説空間を構築する世界モデル型アーキテクチャは、この限界を克服するための、現時点でもっとも有望な方向性である",
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "関連資料：トレンド分析で顧客のリアルな声を収集！実施手順や注意点を解説",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "重要なのは、「なんとなく」や「経験則」だけに頼るのではなく、客観的なデータと明確な検証手順に基づいて判断を行うという点です",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "仮説の立案は、検証プロセス全体の土台となる重要なステップです",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「商品ページにユーザーレビューを掲載すれば、購入率が向上するはずだ」といった明確な仮説があれば、次の検証ステップに進みやすくなります",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "仮説を立てたら、次は具体的な検証方法を設計します",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "各検証プロセスの終了後には、「仮説の立て方は適切だったか」「データの収集方法に問題はなかったか」「分析の視点に偏りはなかったか」など、プロセス自体の振り返りを行います",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実践的な仮説検証を進めるために、現場で活用できる代表的なフレームワークを紹介します",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDCAサイクルは、仮説検証を継続的に改善していくための基本的なフレームワークです",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDCAサイクルは以下の4つのステップで構成されています",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ロジックツリーは、課題や目標を細分化して整理するためのフレームワークです",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "最も典型的なのが「仮説が曖昧なまま検証を始めてしまう」というケースです",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "基本プロセスである「仮説の立案」「検証の設計」「データ収集と分析」「結果の分析とフィードバック」の各ステップを効率的に進めるために、今では様々な分析ツールが活用できます",
+    "url": "https://www.mieruka-engine.com/media/hypothesis",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります",
+    "url": "https://atsumori.shop/archives/2346",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この方法は、一人でも使えますが、6〜8人で実施すると効果が高まります",
+    "url": "https://atsumori.shop/archives/2346",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ここまで、インテリジェンス思考術として、分析の進め方を順に見てきました",
+    "url": "https://atsumori.shop/archives/2346",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "今回のシリーズでは、その基本的な考え方と手順を示しました",
+    "url": "https://atsumori.shop/archives/2346",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Problem structuring methods",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ACH was a step forward in",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "intelligence analysis methodology",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "It consists of the following steps:",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Hypothesis – The first step of the process is to identify all potential hypotheses, preferably using a group of analysts with different perspectives to",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "One method, by Valtorta and colleagues uses probabilistic methods, adds",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Other work focuses less on probabilistic methods and more on cognitive and visualization extensions to ACH, as discussed by Madsen and Hicks.",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ", a formal mathematical methodology that explicitly deals with uncertainty.",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This methodology forms the basis of the Sheba technology that is used in Veriluma's intelligence assessment software.",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "sheet that implements the scoring and weighting methodology of ACH, more specifically the weighted inconsistency counting algorithm.",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "\"Structured Analysis of Competing Hypotheses: Improving a Tested Intelligence Methodology\"",
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この記事では、OSINT（Open Source Intelligence）の基本的な考え方と、分析の際に重要となる認知バイアスへの対処方法について解説していきます",
+    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この記事では、脅威インテリジェンス業務のみならず使えるOSINT（Open Source Intelligence）の基本的な考え方と、分析の際に重要となる認知バイアスへの対処方法について解説していきます",
+    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "それ自体は喜ばしい一方で、OSINTにおける分析プロセスやマインドセットが触れられず具体的な方法論ばかりが注目されがちだと感じます",
+    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "それ故に、この記事内で具体的な情報取得のHow toは触れません",
+    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります",
@@ -458,168 +1996,6 @@
    {
     "quote": "関係する人たちの動機を評価し、証拠に対して別の説明がないかを検証によって判断し、仮説を識別する",
     "url": "https://diamond.jp/articles/-/290369",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Roberto Castangia, PhD - Group Commercial Director ... - LinkedIn#consumerinsights #ai #marketingstrategy | 須貝育宏ACH Engineering - LinkedIn Group Commercial Director | Strategic Life Sciences Executive | Board Member | Commercial & Scientific Expertise | Global Business Development | Pharma | Biotech | Market Access · Experience: PE487 LIMITED · Location: United Kingdom · 500+ connections on Linked",
-    "url": "https://uk.linkedin.com/in/robertocastangia",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ACH Engineering - LinkedIn Precision design, engineering & HVAC | ACH Engineering is a premier turnkey solution provider specializing in the design, and construction of complex, high-compliance facilities.",
-    "url": "https://ca.linkedin.com/company/ach-engineering-inc.",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Analysis of competing hypotheses (ACH): A Powerful Tool for ... Analysis of competing hypotheses (ACH): A Powerful Tool for ... LinkedIn https://www.linkedin.com > pulse > a...",
-    "url": "https://www.linkedin.com/pulse/analysis-competing-hypotheses-ach-powerful-tool-aml-dami%C3%A1n",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "John Pyrik - ChatGPT ACH Analysis Assistant: A Great Tool John Pyrik - ChatGPT ACH Analysis Assistant: A Great Tool LinkedIn https://www.linkedin.com > posts > jo...",
-    "url": "https://www.linkedin.com/posts/john-pyrik-6a589062_chatgpt-ach-analysis-assistant-activity-7323830755984379904-muAr",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "Analysis of Competing Hypotheses — Analysis of Competing Hypotheses Stony Brook University PDF https://www3.cs.stonybrook.edu > ~mueller > teaching",
-    "url": "https://www3.cs.stonybrook.edu/~mueller/teaching/cse591_visAnalytics/Visual%20Analytics%20-%20Chapter%208.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Analysis of Competing Hypotheses (ACH part 1) - SANS ISC — Analysis of Competing Hypotheses (ACH part 1) - SANS ISC SANS Internet Storm Center https://isc.sans.edu > diary",
-    "url": "https://isc.sans.edu/diary/22460",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 — Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？ 」──そんな経験はありませんか？ 本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "競合する仮説の分析｜幻想の近現代 — May 8, 2021 · 現実的なスケールでのACHはアナリストを混乱・困惑させる。 ゲルダ―はACHに代わって 仮説マッピング を提案しました。 以上が情報分析の一つの方法である競合する仮説の分析ACHです。 最後まで目を通していただきありがとうございました。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 — Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。 アメリカの情報機関CIAで開発されたACH ...",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "競合する仮説の分析｜幻想の近現代 — May 8, 2021 · 「競合する仮説の分析」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。アメリカのCIAにおいて45年のキャリアを持つR・ホイヤーによって1970年代に開発されたと ...",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "SNS・note（note・本文）": [
-   {
-    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学｜ホウリクス(Haurix)",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "アメリカの情報機関CIAで開発されたACHは、国家レベルの判断ミスを防ぐために編み出された分析手法です。そして驚くべきことに、戦前の日本海軍にもこれに匹敵する分析思想が存在していました。教官・井上成美が教えた「合理的敵情判断ノ方法」は、現代の心理学や意思決定理論と通底する先見性を持っていたのです。",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "それを紹介・分析した論文 (髙橋, 2013) に依拠しながら、このnoteでは、これらの手法を通じて「人がなぜ誤るのか」「どのようにすればバイアスに気づけるのか」について検討します。",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "情報分析に限らず、職場や家庭、SNSなど日常生活にも応用できる内容です。認知バイアスの仕組みに関心がある方、よりよい判断を目指したい方にとって、多くの示唆を得られる内容になっています。",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "なぜ“賢い人”ほど誤るのか──バイアスが仕掛ける思考の罠",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "あなたは、こんな場面に出くわしたことはないでしょうか。たとえば職場の会議で、誰もが「それはおかしいのでは？」と内心思っているのに、なぜかそのまま進んでしまうプロジェクト。あるいは、自分でも「少し違うかもしれない」と感じつつ、周囲の空気に押されて決断してしまった経験。こうした判断のズレは、決して特別な人にだけ起こるものではありません。むしろ、知的で経験豊富な人ほど、自分の判断が正しいと信じやすくなるという傾向もあるのです。",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。アメリカのCIAにおいて45年のキャリアを持つ",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "によって1970年代に開発されたといわれています。ACHは様々な分野のアナリストによって、間違いの発生しやすい判断を行う場合に使用されます。これにより、アナリストは達成することが非常に難しい高度な情報分析を実現する認知上の制限を克服したり、少なくとも最小化したりすることができます。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ACHは情報分析の方法を前進させましたが、当初は比較的非公式の表現でした。不確実なデータから最良の情報を見出すことは、産業界や学会、政府における研究者や開発者、アナリストの目的でした。その領域にはデータマイニングや認知心理学、視覚化、確率と統計などを含みます。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ちなみにアブダクティブな推論というのは、ACHに類似した早期の概念です。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ホイヤーは『情報分析の心理学』の中でACHプロセスについてかなり詳しく説明しています。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "①仮説 ②証拠 ③診断 ④改善 ⑤矛盾 ⑥感度 ⑦結論と評価",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "というものです。より具体的に見ていきましょう。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "プロセスの最初のステップは可能性のあるすべての仮説を特定することです。できれば、異なる視点を持つアナリストのグループを使って、可能性についてブレインストーミングを行います。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
@@ -1419,6 +2795,54 @@
    }
   ],
   "失敗・落とし穴": [
+   {
+    "quote": "競合仮説分析（ACH）：認知バイアスを減らすヒューアーの手法",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "確証バイアスに対抗するために考案されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ダミら（2019）の実験では、ACHの確証バイアス低減効果は一様ではなく、判断の不一致や誤りが増える可能性も示されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ニッカーソン（1998）は、このように既存の信念に合う証拠を探し解釈する確証バイアスが広く見られることを示しました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ACHの訓練を受けた分析官もすべての段階を守らず、確証バイアス低減の証拠は一様ではなく、判断の不一致や誤りが増える可能性も示されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ダミら（2019）の実験では効果は一様でなく、判断の不一致や誤りが増える可能性も示されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises.",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "交通事故処理特例法と12大重過失、刑事示談と保険示談の違い、2022年の刑事供託特例、示談金の算定と署名前の注意点をまとめました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "私が抱えている悩みとして、『仮説検証』せずプロダクトを作り込んだり、先走ったアクションをしてしまう事で、何度も同じような失敗を重ねてきました",
     "url": "https://note.com/masao_n/n/n230addb7a7f2",
@@ -2320,1244 +3744,74 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "一次情報の探し方": [
+  "SNS・note（X・検索結果の抜粋）": [
    {
-    "quote": "https://web.stanford.edu/group/e145/cgi-bin/winter/drupal/upload/handouts/Four_Steps.pdf",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "quote": "https://x.com/datachain_jp/media https://x.com/datachain_jp/media X https://x.com > datachain_jp > media",
+    "url": "https://x.com/datachain_jp/media",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "検索結果の抜粋": [
    {
-    "quote": "最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ある競合企業が過去2か月で、バッテリー技術者の求人を十数件出したとする",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "通常の人員入れ替わりであり、求人にはあまり意味がない",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "最も目を引く証拠である求人の急増は、診断性が最も低いことがわかる",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Opinions can be expressed as beta PDFs (probability density functions). The beta-family of distributions",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "is a continuous family of distribution functions indexed by the two parameters and . The beta PDF",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The following mapping de\u0002nes how opinions can be represented as beta PDFs.",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "to a uniform PDF. It also means that a dogmatic opinion with ux = 0 which maps to beta (bx\u0011; dx\u0011)",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "where \u0011 ! 1 is equivalent to a spike PDF with in\u0002nitesimal width and in\u0002nite height. Dogmatic opinions",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "in Fig.2a. Then after r positive and s negative observations the a posteriori distribution is the beta PDF",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "with the parameters = r + 1 and = s + 1. For example the beta PDF after observing 7 positive and",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "(a) Uniform beta PDF: beta(1,1)",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "(b) Beta PDF: beta(8,2)",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Fig. 2. Beta PDF examples",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "A PDF of this type expresses the uncertain probability that a process will produce positive outcome",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "By de\u0002nition, the PDF and the corresponding opinion always have the same probability expectation",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "can be mapped to and interpreted as beta PDFs. While these two graphical representations give a concise",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "beta PDF need no further explanation, as they have been described in the previous sections.",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "the opinion triangle depending on the base rate, it will always correspond to the same range of beta PDFs.",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://github.com/openai/math/blob/main/preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/main.pdf",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "quote": "Analysis of Competing Hypotheses — Analysis of Competing Hypotheses Stony Brook University PDF https://www3.cs.stonybrook.edu > ~mueller > teaching",
+    "url": "https://www3.cs.stonybrook.edu/~mueller/teaching/cse591_visAnalytics/Visual%20Analytics%20-%20Chapter%208.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "なんと，第2回のSPReADの公募では，ファイル名の様式が変わって「姓と名の間に『半角スペース』を入れろ」とのこと（”第2回_様式0_申請様式チェックリスト_xxxxxxxxxxxxx_komori masashi.pdf”みたいに）．",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "quote": "Analysis of Competing Hypotheses (ACH part 1) - SANS ISC — Analysis of Competing Hypotheses (ACH part 1) - SANS ISC SANS Internet Storm Center https://isc.sans.edu > diary",
+    "url": "https://isc.sans.edu/diary/22460",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "AI for Science萌芽的挑戦研究創出事業(SPReAD)_第2回公募要領.pdf | Powered by Box",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 — Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？ 」──そんな経験はありませんか？ 本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "人工知能基本計画 ～「信頼できるＡＩ」による「日本再起」～ 令和７年12月23日 閣議決定 https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_20251223.pdf",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "AI for Scienceの推進に向けた 基本的な戦略方針 令和８年３月３１日 文部科学省 https://www.mext.go.jp/content/20260403-mxt_jyohoka01-000048752_1.pdf",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "(採用数)/(総応募数)が3％なのは既に公開されてるけど、(採用数)/(無作為抽出の対象数)=無作為抽出の当たり率はどのくらいなんだろう",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "公的資金で書いた論文は、出版と同時に公開されているのが当たり前、という方向へ寄っていく",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "統計の延長線上で「読解」が起きた理由：新井教授が「不可能」とした壁を、現在のAI（LLM）がどうやって乗り越えたのか",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "意味を理解する」アプローチではなく、「統計を極限まで突き詰める」アプローチ",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "指示代名詞（これ、それ）」の特定や、「文脈の裏読み」すらも、統計的な相関関係として処理",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "統計的解析にはWilcoxon順位和検定を用い、log2FC > 1かつ調整済みp値 < 0.01を基準として候補を絞り込む",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "・Kaken C et al. Glycoproteomic profiling of breast cancer cell surface reveals subtype-specific signatures. J Proteome Res, 23(1):89-102, 2024.",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "RNA‑seq により発現プロファイルを取得し、TCGA など公的コホートを統合解析して、TNBC 特異的高発現遺伝子を抽出する",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "発現と予後（無再発生存、全生存）、治療応答、臨床病理学的因子との関連を統計解析し、予後・予測バイオマーカーとしての有用性を評価する",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "典型的には「Jupyter Notebookで、PDF群からテキストを抽出して、正規表現でマッチングして、Excelに書き出す」といった、",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "第二に、数字や統計です",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "数値化は有効な手段ですが、統計は操作可能であることを常に意識する必要があります",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "第一次情報源とは、ある事象について最初に情報が発せられた出所を指します",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "第一次情報源から得られた情報を第一次情報と呼びます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "それに対して、第一次情報をもとに編集や解釈が加えられた情報は、数次情報と呼ばれ、一般にはまとめて第二次情報として扱われます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "一般に、第一次情報とは「本人が直接見たもの、聞いたもの」だと言われます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この説明だけを見ると、第一次情報を得るには、現場に行ったり、当事者に話を聞いたりする必要があるように思えます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "第一次情報か第二次情報かは、情報がどれだけ加工されているかという「距離」の問題です",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "公開情報であっても、加工されていない原資料に当たれば、それは第一次情報に近いオシントになります",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "つまり、第一次情報＝ヒューミント、オシント＝第二次情報、という対応関係が成り立つわけではありません",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "たとえば、新聞記事は記者の判断や編集が加えられた二次情報ですが、記者会見の全文記録、公式声明文、統計の原表などは、公開情報でありながら第一次情報源に位置づけることができます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "書籍そのものは、著者の整理や解釈が加わった情報であり、厳密には一次情報とは言えません",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "しかし、書籍には統計資料や公的文書、当時の記録などの引用元が明示されていることが多く、",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "その引用元に当たることで、第一次情報に遡ることが可能",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "第一次情報源に近いからといって、その内容がすべて事実であるとは限りません",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/04.-Future-of-Alternative-Analysis_FINAL.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094959/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094959/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "PDF (738.3 KB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094959/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "その領域にはデータマイニングや認知心理学、視覚化、確率と統計などを含みます",
+    "quote": "競合する仮説の分析｜幻想の近現代 — May 8, 2021 · 現実的なスケールでのACHはアナリストを混乱・困惑させる。 ゲルダ―はACHに代わって 仮説マッピング を提案しました。 以上が情報分析の一つの方法である競合する仮説の分析ACHです。 最後まで目を通していただきありがとうございました。",
     "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この論文では、これらの仮説形式をどうやって統計的に検証するかが説明されており、仮説検証型研究の進め方を学ぶ上で有用なガイドとなっています",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 — Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。 アメリカの情報機関CIAで開発されたACH ...",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "どの前提を採用し、どの前提を排除するかという判断が、モデルの訓練データと目標関数に暗黙的に委ねられている",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "LLMにおいて、どの前提が採用されるかは暗黙的な過程である",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、「明治維新の原因は何か」という問いに対して、LLMは一連の整合的な回答を生成するが、その回答が暗黙的に採用している分析枠組み──たとえば西洋近代化論、内発的発展論、世界システム論など──のうちどれに依拠しているかは明示されず、他の枠組みからの回答は体系的に抑圧される",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "同様に、Active InferenceやJEPAが「本当に世界を理解しているのか」、それとも「理解しているように見える統計的パターンを学習しているだけか」を区別する明確な基準は存在しない",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "しかし、認識論的に重要な仮説──支配的なナラティブとは異なる解釈、少数派の科学的仮説、反直観的だが検証可能な理論──は、まさに統計的に低確率であるがゆえに、効率性の名のもとに排除されやすい",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "利用者が、どの前提を採用し、どの前提を修正し、どの前提を棄却するかを、情報に基づいて判断できるインターフェースを設計すること",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "LLMは、この営為の一部──言語的な表現と統計的なパターンの活用──において、人類が到達しえなかった水準に達した",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "インターネット上のウェブサイト、ソーシャルメディア、公的文書など、誰でもアクセス可能な情報源を活用して、必要な情報を体系的に収集・分析します",
-    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "仮説を1つずつ検討するのではなく、複数の仮説を同時に評価するプロセスを採用している点",
-    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "04B0000017, Bedford, MA: MITRE, October 2004. URL: https://pdfs.semanticscholar.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "org/7fe4/d4276e683293997f09758c79800787f52d0c.pdf. Accessed June 5, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "No. 7, January 2000, 50 pp. URL: https://fas.org/irp/eprint/folker.pdf. Accessed May 20, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "monographs/psychology-of-intelligence-analysis/PsychofIntelNew.pdf. Accessed June 5, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "S--3800--SE.pdf. Accessed June 7, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "pp. 205-231. URL: https://link.springer.com/content/pdf/10.1007%2Fs40070-013-0001-x.pdf.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The-Five-Habits-Article.pdf. Accessed June 6, 2018",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "www.dtic.mil/get-tr-doc/pdf?AD=ADA463907. Accessed May 20, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "TR2005-01.pdf. Accessed June 6, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "tradecraftprimer-apr09-1.pdf. Accessed May 7, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "such as ACH. URL: http://c4i.gmu.edu/wp-content/uploads/AFCEA-gmkuk-2016-Rieber.pdf.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Competitor Analysis and Profiling",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Competitor Profiling Framework",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Rassin E. Reducing tunnel vision with a pen-and-paper tool for the weighting of criminal evidence. Journal of Investigative Psychology and Offender Profiling. 2018;15:227–233. doi: 10.1002/jip.1504.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/Tradecraft%20Primer-apr09.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDF (1.3 MB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "http://www.mofa.go.jp/mofaj/press/release/17/pdfs/rls_0913a.pdf、2013年 2月 11日ア",
-    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "の方針』内閣官房、2008年、http://www.kantei.go.jp/jp/singi/zyouhou/080214kettei.pdf、",
-    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "quote": "競合する仮説の分析｜幻想の近現代 — May 8, 2021 · 「競合する仮説の分析」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。アメリカのCIAにおいて45年のキャリアを持つR・ホイヤーによって1970年代に開発されたと ...",
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
   ],
-  "手順・やり方": [
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
    {
-    "quote": "仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋｜Masao｜AI部署｜中小企業のAI実装｜OpenAIセレクトパートナー｜Prompthing｜広島",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Eric Ries、Steve Blank、Alexander Osterwalder、Teresa Torres、Alberto Savo - 彼らが提唱するフレームワークには共通点があります",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "4. 検証方法の提案",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ": 「ステップバイステップで考えてください」",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3. アプローチ2: Customer Development 4ステップ（Steve Blank流）",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "の『The Four Steps to the Epiphany』(2005)は、Lean Startupの理論的基盤となった古典です",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Business Model CanvasとValue Proposition Canvasを統合し、仮説を構造化してテストする方法を提供します",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "し、**Opportunity Solution Tree (OST)**で意思決定を可視化するフレームワークです",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "method: \"コールドリーチ（知り合いは避ける）\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- To verify, we will: [実験方法]",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "市場に出す前に、それが正しい製品かどうかを知る方法がある」",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- step_1: \"Pretotyping（Fake Door）で関心度を計測\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- step_2: \"Design Sprint で5日間集中検証\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- step_3: \"Lean Startup MVPで本格検証\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "競合仮説分析（ACH）とは：8つの手順と限界",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Forecasting: methodology and our track record",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "競合仮説分析（ACH）：使い方と、うまくいかないとき",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "問題を分析する自然なやり方は、早い段階で見解を固め、それを支える証拠を集めることだ",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「数学のやり方が大きく変わる」と捉えています",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "quote": "Roberto Castangia, PhD - Group Commercial Director ... - LinkedIn#consumerinsights #ai #marketingstrategy | 須貝育宏ACH Engineering - LinkedIn Group Commercial Director | Strategic Life Sciences Executive | Board Member | Commercial & Scientific Expertise | Global Business Development | Pharma | Biotech | Market Access · Experience: PE487 LIMITED · Location: United Kingdom · 500+ connections on Linked",
+    "url": "https://uk.linkedin.com/in/robertocastangia",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "数学の歴史を振り返っても、研究の方法や枠組みが根本的に変わった転換点はいくつもあります",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "quote": "ACH Engineering - LinkedIn Precision design, engineering & HVAC | ACH Engineering is a premier turnkey solution provider specializing in the design, and construction of complex, high-compliance facilities.",
+    "url": "https://ca.linkedin.com/company/ach-engineering-inc.",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "② ロボットの主役は、人型だけではない",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
+    "quote": "Analysis of competing hypotheses (ACH): A Powerful Tool for ... Analysis of competing hypotheses (ACH): A Powerful Tool for ... LinkedIn https://www.linkedin.com > pulse > a...",
+    "url": "https://www.linkedin.com/pulse/analysis-competing-hypotheses-ach-powerful-tool-aml-dami%C3%A1n",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "そのため、適切な手順を踏めば完全なオフライン・ローカル環境で動かすことができます",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "GLM-5.3-Flashをローカルで実行する方法",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": ") vLLM、SGLang、KTransformers、llama.cpp、Ollama を使用して GLM-5.3-Flash をローカルで実行する方法を、RAM、VRAM、GGUF およびハードウェア要件を含めて学ぶ",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "実務に必要な賢さを備えているLLMかどうかをクラウド上で確認したうえで、そのLLMを動かすことができるハードウェアを頑張って予算を取って購入するという手順が良いのではないでしょうか",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "GLM-5.3-Flash: How to Run Locally",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2. 攻撃者が侵入を成功させた具体的な5ステップ",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ1：ターゲットの偵察（スキャン）",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ2：エクスプロイト（脆弱性の悪用）の実行",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ3：管理者アカウント（セッション）の窃取",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ4：Webシェル（バックドア）の設置",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ5：内部ネットワークへの展開（ラテラルムーブメント）",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "変なファイルが出現してたら、管理者がすぐ気づくのでは？あるいは、気づくための監視方法を教えて",
-    "url": "http://scienceandtechnology.jp/archives/category/uncategorized",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この方法は、一人でも使えますが、6〜8人で実施すると効果が高まります",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ここまで、インテリジェンス思考術として、分析の進め方を順に見てきました",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "今回のシリーズでは、その基本的な考え方と手順を示しました",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この手法は、次の手順で進めます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "私は、この手順に加えて、前提を評価する際にマトリクスを使います",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "私は、相関関係から因果関係を見極める際、次の手順で進めます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "情報を批判的に評価する方法は、大きく外的批判と内的批判の二つに分けられます",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "前回は、オシント情報をインターネットなどで集める方法について述べました",
-    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "al. (May 2005), \"Extending Heuer's Analysis of Competing Hypotheses Method to Support Complex Decision Analysis\",",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "International Conference on Intelligence Analysis Methods and Tools",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Cluxton, Diane; Eick, Stephen G., \"DECIDE Hypothesis Visualization Tool\",",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "加えて、情報分析そのものの進め方の改革の必要性が指摘されており、様々な",
-    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Stephen Marrin, ImproingIntelligence Analysis: Bridging the Gap between",
-    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Intelligence Centers: An Experiment in Applying Structured Methods, Joint Military",
-    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています",
-    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ACHは情報分析の方法を前進させましたが、当初は比較的非公式の表現でした",
-    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ホイヤーによるとこのステップが最も重要になります",
-    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "以上が情報分析の一つの方法である競合する仮説の分析ACHです",
-    "url": "https://ameblo.jp/nodes-links/entry-12605882204.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ACHは情報分析の方法を前進させましたが、当初は比較的非公式の表現でした",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "プロセスの最初のステップは可能性のあるすべての仮説を特定することです",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ホイヤーによるとこのステップが最も重要になります",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "以上が情報分析の一つの方法である競合する仮説の分析ACHです",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "教官・井上成美が教えた「合理的敵情判断ノ方法」は、現代の心理学や意思決定理論と通底する先見性を持っていたのです",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "1930年代の日本海軍において、戦略教官であった井上成美は「合理的敵情判断ノ方法」という名の情報分析法を教えていました(髙橋, 2013)",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "彼の方法論は、仮説や証拠の扱い方、直観と論理のバランスなど、現代の心理学や情報分析論とも通じるものがあります",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "これは、ある問題について複数の仮説を意図的に設定し、それぞれの仮説に対して集められた証拠が整合するか不整合かをマトリックス形式で可視化するという方法です",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "戦前の日本海軍において、極めて先駆的な情報分析の方法論が存在していました",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "戦略教官として海軍大学校で教鞭をとった彼は、情報をいかにして戦略判断に結びつけるかについて、自らの方法論を「合理的敵情判断ノ方法」として体系化しました",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "髙橋(2013)によると、井上の方法論は三つの側面から成り立っています",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "競合仮説分析（ACH）と井上成美の「合理的敵情判断ノ方法」は、一見するとまったく異なる時代と文化の産物です",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "いわば、ACHが「バイアスを排除する道具」だとすれば、井上の方法は「バイアスを含んだまま、それを飼い慣らす知恵」とも言えるかもしれません",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "これは「代表性ヒューリスティック」や「アンカリング」の典型例です",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "これほど網羅的に、仮説の形式や型を体系化した資料はあまり見たことがありません",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "林洋一郎, & 内藤知加恵. (2023). 仮説検証型研究における仮説の形式―主効果, 調整, 媒介, 調整媒介についてのチュートリアル―. 産業・組織心理学研究, 36(2), 189-211.",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この論文では、仮説検証型研究におけるパターンを、4つの仮説の形式に分けてそれぞれ解説した展望論文です",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "仮説検証型研究とは、ある仮説を立てて、その仮説が正しいかどうかをデータを使って確認する研究方法です",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この論文では、これらの仮説形式をどうやって統計的に検証するかが説明されており、仮説検証型研究の進め方を学ぶ上で有用なガイドとなっています",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "多くの研究者が「経験的に」理解している仮説の形式や型を体系化することで，仮説の導出とその妥当性の検証が理にかなったものになるだけでなく， 仮説と分析方法に間に齟齬が生じるといった弊害が無くなることが期待される",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "良い研究を構築するためには，分析方法までを見通しながら研究を計画・ 実施することが求められると思われる",
-    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Active Inference型──Verses.aiのAXIOM",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "予測型JEPA──LeCunのLeJEPA/VL-JEPA",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "生成型トランスフォーマー──DeepMindのGenie 3",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "空間表現型──World LabsのMarble",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "五つ目のアプローチは、ニューラルネットワークと記号的推論を組み合わせるハイブリッド型である",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "世界モデル型アーキテクチャ、特にActive InferenceとJEPAが共有する方向性は、この問題に対して原理的な解決策を提示する",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "複数の競合仮説空間を構築する世界モデル型アーキテクチャが実現するまでには、いくつかの本質的な困難が横たわっている",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "しかし、内部モデルと外部現実の対応関係を体系的に検証する方法論は、まだ確立されていない",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "LLMの内部に暗黙的な世界モデルが形成されているとHintonらが主張するとき、その主張を検証する体系的な方法はまだない",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "複数の競合仮説空間を構築する世界モデル型アーキテクチャは、この限界を克服するための、現時点でもっとも有望な方向性である",
-    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "関連資料：トレンド分析で顧客のリアルな声を収集！実施手順や注意点を解説",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "重要なのは、「なんとなく」や「経験則」だけに頼るのではなく、客観的なデータと明確な検証手順に基づいて判断を行うという点です",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "仮説の立案は、検証プロセス全体の土台となる重要なステップです",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「商品ページにユーザーレビューを掲載すれば、購入率が向上するはずだ」といった明確な仮説があれば、次の検証ステップに進みやすくなります",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "仮説を立てたら、次は具体的な検証方法を設計します",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "各検証プロセスの終了後には、「仮説の立て方は適切だったか」「データの収集方法に問題はなかったか」「分析の視点に偏りはなかったか」など、プロセス自体の振り返りを行います",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実践的な仮説検証を進めるために、現場で活用できる代表的なフレームワークを紹介します",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDCAサイクルは、仮説検証を継続的に改善していくための基本的なフレームワークです",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDCAサイクルは以下の4つのステップで構成されています",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ロジックツリーは、課題や目標を細分化して整理するためのフレームワークです",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "最も典型的なのが「仮説が曖昧なまま検証を始めてしまう」というケースです",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "基本プロセスである「仮説の立案」「検証の設計」「データ収集と分析」「結果の分析とフィードバック」の各ステップを効率的に進めるために、今では様々な分析ツールが活用できます",
-    "url": "https://www.mieruka-engine.com/media/hypothesis",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この方法は、一人でも使えますが、6〜8人で実施すると効果が高まります",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ここまで、インテリジェンス思考術として、分析の進め方を順に見てきました",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "今回のシリーズでは、その基本的な考え方と手順を示しました",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Problem structuring methods",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ACH was a step forward in",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "intelligence analysis methodology",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "It consists of the following steps:",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Hypothesis – The first step of the process is to identify all potential hypotheses, preferably using a group of analysts with different perspectives to",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "One method, by Valtorta and colleagues uses probabilistic methods, adds",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Other work focuses less on probabilistic methods and more on cognitive and visualization extensions to ACH, as discussed by Madsen and Hicks.",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ", a formal mathematical methodology that explicitly deals with uncertainty.",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This methodology forms the basis of the Sheba technology that is used in Veriluma's intelligence assessment software.",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "sheet that implements the scoring and weighting methodology of ACH, more specifically the weighted inconsistency counting algorithm.",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "\"Structured Analysis of Competing Hypotheses: Improving a Tested Intelligence Methodology\"",
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この記事では、OSINT（Open Source Intelligence）の基本的な考え方と、分析の際に重要となる認知バイアスへの対処方法について解説していきます",
-    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この記事では、脅威インテリジェンス業務のみならず使えるOSINT（Open Source Intelligence）の基本的な考え方と、分析の際に重要となる認知バイアスへの対処方法について解説していきます",
-    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "それ自体は喜ばしい一方で、OSINTにおける分析プロセスやマインドセットが触れられず具体的な方法論ばかりが注目されがちだと感じます",
-    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "それ故に、この記事内で具体的な情報取得のHow toは触れません",
-    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？ 」──そんな経験はありませんか？ 本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "競合する仮説の分析｜幻想の近現代 May 8, 2021 · 現実的なスケールでのACHはアナリストを混乱・困惑させる。 ゲルダ―はACHに代わって 仮説マッピング を提案しました。 以上が情報分析の一つの方法である競合する仮説の分析ACHです。 最後まで目を通していただきありがとうございました。",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "合理的に判断できない理由──バイアスと競合仮説分析の心理学 Jun 2, 2025 · 「合理的に判断したつもりが、なぜこんな結果に？」──そんな経験はありませんか？本記事では、私たちの思考を無意識にゆがめる「認知バイアス」と、それを乗り越えるための方法として注目されている「競合仮説分析（ACH）」について解説します。 アメリカの情報機関CIAで開発されたACH ...",
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "競合する仮説の分析｜幻想の近現代 May 8, 2021 · 「競合する仮説の分析」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。アメリカのCIAにおいて45年のキャリアを持つR・ホイヤーによって1970年代に開発されたと ...",
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "quote": "John Pyrik - ChatGPT ACH Analysis Assistant: A Great Tool John Pyrik - ChatGPT ACH Analysis Assistant: A Great Tool LinkedIn https://www.linkedin.com > posts > jo...",
+    "url": "https://www.linkedin.com/posts/john-pyrik-6a589062_chatgpt-ach-analysis-assistant-activity-7323830755984379904-muAr",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
@@ -3567,22 +3821,12 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/mikiok/n/nd435efef29b4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/science_summary/n/n5cd076fea400",
+    "url": "https://note.com/haurix/n/ncc5a33f069f9",
     "status": "ok",
     "method": "http"
    },
@@ -3592,37 +3836,17 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/mikiok/n/nd435efef29b4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/analyticslab/n/n78c39c2f26a2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/data_teller/n/n2302ed5c9ae2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/focusmarketing/n/n966c1f89a0b8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://atsumori.shop/archives/2346",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E4%BB%AE%E8%AA%AC%E6%80%9D%E8%80%83",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "url": "https://note.com/science_summary/n/n5cd076fea400",
     "status": "ok",
     "method": "http"
    },
@@ -3632,27 +3856,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.bi.ksc.co.jp/tips/data-utilization/formulating-hypotheses",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.labz-inc.com/post/%E4%BB%AE%E8%AA%AC%E6%80%9D%E8%80%83%E3%81%A8%E3%81%AF%EF%BC%9F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E4%BB%AE%E8%AA%AC%E3%81%AE%E7%AB%8B%E3%81%A6%E6%96%B9%E3%83%BB%E6%A4%9C%E8%A8%BC%E6%96%B9%E6%B3%95%E3%82%92%E8%A7%A3%E8%AA%AC/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ashisuto.co.jp/cm/tech-note/analytics/data-analysis-hypothesis-5steps.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://freeasy24.research-plus.net/blog/c264",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://agenda-note.com/brands/detail/id=3667&pno=1",
+    "url": "https://note.com/tsunobuchi/n/n14a67db1074a",
     "status": "ok",
     "method": "http"
    },
@@ -3662,12 +3866,27 @@
     "method": "http"
    },
    {
-    "url": "https://kaaan.jp/note/hypothesis-verification",
+    "url": "https://agenda-note.com/brands/detail/id=3667&pno=1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.gixo.jp/blog/4450/",
+    "url": "https://www.profinanss.com/blog/hypothesis-thinking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/data_teller/n/n2302ed5c9ae2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bi.ksc.co.jp/tips/data-utilization/formulating-hypotheses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://freeasy24.research-plus.net/blog/c264",
     "status": "ok",
     "method": "http"
    },
@@ -3677,12 +3896,52 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "url": "https://project-facilitator.com/hypothesis-testing-cycle/",
     "status": "ok",
     "method": "http"
    },
    {
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260717",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaaan.jp/note/hypothesis-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://atsumori.shop/archives/2346",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/293",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.2021.46.2.e29",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
     "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
     "status": "ok",
     "method": "http"
    },
@@ -3692,27 +3951,22 @@
     "method": "http"
    },
    {
+    "url": "https://isc.sans.edu/diary/22460",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
     "status": "ok",
     "method": "http"
    },
    {
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
     "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://philpapers.org/archive/JONCEF-2.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -3722,9 +3976,9 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "status": "ok",
-    "method": "http"
+    "url": "https://x.com/datachain_jp/media",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://www.linkedin.com/pulse/analysis-competing-hypotheses-ach-powerful-tool-aml-dami%C3%A1n",
@@ -3742,16 +3996,17 @@
   {
    "query": "競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ site:note.com",
    "results": [
-    "https://note.com/haurix/n/ncc5a33f069f9",
     "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://note.com/mikiok/n/nd435efef29b4",
-    "https://note.com/science_summary/n/n5cd076fea400",
+    "https://note.com/haurix/n/ncc5a33f069f9",
     "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "https://note.com/mikiok/n/nd435efef29b4",
     "https://note.com/analyticslab/n/n78c39c2f26a2",
-    "https://note.com/saekimasao/n/n356ba9670e1a"
+    "https://note.com/science_summary/n/n5cd076fea400",
+    "https://note.com/masao_n/n/n230addb7a7f2"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
    "n_hits": 7
   },
@@ -3759,13 +4014,13 @@
    "query": "競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ note",
    "results": [
     "https://note.com/analyticslab/n/n78c39c2f26a2",
-    "https://note.com/data_teller/n/n2302ed5c9ae2",
+    "https://diamond.jp/articles/-/290369",
+    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
+    "https://agenda-note.com/brands/detail/id=3667&pno=1",
     "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://note.com/focusmarketing/n/n966c1f89a0b8",
-    "https://atsumori.shop/archives/2346",
-    "https://note.com/tag/%E4%BB%AE%E8%AA%AC%E6%80%9D%E8%80%83",
-    "https://doi.org/10.15017/7183617",
-    "https://note.com/haurix/n/ncc5a33f069f9",
+    "https://www.profinanss.com/blog/hypothesis-thinking",
+    "https://note.com/data_teller/n/n2302ed5c9ae2",
     "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
     "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/"
    ],
@@ -3780,153 +4035,32 @@
    "results": [
     "https://diamond.jp/articles/-/290369",
     "https://www.bi.ksc.co.jp/tips/data-utilization/formulating-hypotheses",
-    "https://www.labz-inc.com/post/%E4%BB%AE%E8%AA%AC%E6%80%9D%E8%80%83%E3%81%A8%E3%81%AF%EF%BC%9F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E4%BB%AE%E8%AA%AC%E3%81%AE%E7%AB%8B%E3%81%A6%E6%96%B9%E3%83%BB%E6%A4%9C%E8%A8%BC%E6%96%B9%E6%B3%95%E3%82%92%E8%A7%A3%E8%AA%AC/",
-    "https://www.ashisuto.co.jp/cm/tech-note/analytics/data-analysis-hypothesis-5steps.html",
+    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
     "https://freeasy24.research-plus.net/blog/c264",
-    "https://agenda-note.com/brands/detail/id=3667&pno=1",
-    "https://www.cross-m.co.jp/column/marketing/mkc20260717",
+    "https://www.asmarq.co.jp/column/column-cat/researchercolumn/hypothesis_research_design_quality/",
     "https://project-facilitator.com/hypothesis-testing-cycle/",
     "https://www.profinanss.com/blog/hypothesis-thinking",
+    "https://www.cross-m.co.jp/column/marketing/mkc20260717",
+    "https://kaaan.jp/note/hypothesis-verification",
     "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ 事例",
    "results": [
     "https://diamond.jp/articles/-/290369",
     "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
-    "https://kaaan.jp/note/hypothesis-verification",
     "https://freeasy24.research-plus.net/blog/c264",
-    "https://www.gixo.jp/blog/4450/",
+    "https://kaaan.jp/note/hypothesis-verification",
+    "https://atsumori.shop/archives/2346",
     "https://www.asmarq.co.jp/column/column-cat/researchercolumn/hypothesis_research_design_quality/",
-    "https://note.com/masao_n/n/n230addb7a7f2",
-    "https://atsumori.shop/archives/2346",
-    "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "analysis of competing hypotheses limitations hypothesis mapping empirical evidence",
-   "results": [
-    "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "https://www.researchgate.net/publication/331942237_The_analysis_of_competing_hypotheses_in_intelligence_analysis",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
-    "https://philpapers.org/archive/JONCEF-2.pdf",
-    "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "https://www.foi.se/download/18.7fd35d7f166c56ebe0bffd5/1542623691441/A-tool-for-generating_FOI-S--4390--SE.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "site:note.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
-   "results": [
-    "https://note.com/haurix/n/ncc5a33f069f9",
-    "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://note.com/mikiok/n/nd435efef29b4",
-    "https://note.com/science_summary/n/n5cd076fea400",
-    "https://note.com/takahitosasaki83/n/n46a21dced431",
-    "https://note.com/analyticslab/n/n78c39c2f26a2",
-    "https://note.com/masao_n/n/n230addb7a7f2"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:x.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
-   "results": [
-    "https://x.com/tumada/status/1870356437257338906",
-    "https://x.com/kanawakakasuga/status/2116847720279466167",
-    "https://x.com/kanawakakasuga/status/2101280150524436850",
-    "https://x.com/ptreasoning_jp",
-    "https://x.com/Blackmaron3/status/2119636265440313558",
-    "https://x.com/MacopeninSUTABA/status/2088793363000783185",
-    "https://x.com/kamokita1/status/2116864890413687117"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
-   "results": [
-    "https://cy.linkedin.com/in/capo-hammy-882a24119",
-    "https://jp.linkedin.com/pulse/product-management-101-44-hypothesis-mapping-sebastian-straube-fp4cf?tl=ja",
-    "https://jp.linkedin.com/posts/takeshi-kiribuchi-ph-d-a08a73187_実験には仮説に取り込めていない事実がある-仮説は更新できない-仮説を立てる-activity-7449942110033678336-vvMG",
-    "https://www.linkedin.com/posts/ichitani_三菱電機さまと取り組む仮説検証型アジャイル開発の事例をインタビュー形式で記事にしました-activity-7079587480890445824-8n8d",
-    "https://www.linkedin.com/posts/一博-下簗-b5b44a236_仮説実証参入のステップを踏む-これをイントレプレナーの強みと掛け-activity-7165164786308108288-o38F",
-    "https://in.linkedin.com/in/shweta-shr7",
-    "https://jp.linkedin.com/pulse/mapping-your-riskiest-assumption-15-minutes-alex-howearth-seuec?tl=ja"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
-   "results": [
-    "https://graph.facebook.com/v2.8/10156689852808049/picture/",
-    "https://www.facebook.com/groups/247816822664827/",
-    "https://www.facebook.com/j.jitsugaku/photos/そもそも問題とは何か-仮説とは3月のテーマは課題解決力を上げるための構造思考スキル90分のセミナーではこんなことを学びますそもそも問題とは何か仮説の立て方解決の/488891986246641/",
-    "https://www.facebook.com/groups/poctalk/",
-    "https://www.facebook.com/groups/247816822664827/posts/1369289617184203/",
-    "https://www.facebook.com/kasetu.fes/",
-    "https://www.facebook.com/groups/247816822664827/posts/1494457258000771/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ note 社長",
-   "results": [
-    "https://note.com/analyticslab/n/n78c39c2f26a2",
-    "https://diamond.jp/articles/-/290369",
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
-    "https://agenda-note.com/brands/detail/id=3667&pno=1",
-    "https://note.com/data_teller/n/n2302ed5c9ae2",
-    "https://www.profinanss.com/blog/hypothesis-thinking",
-    "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ X 投稿",
-   "results": [
-    "https://diamond.jp/articles/-/290369",
-    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://agenda-note.com/brands/detail/id=3667",
-    "https://atsumori.shop/archives/2346",
+    "https://info.nano.globis.ac.jp/r/digital-glossary/article/293",
     "https://rde.ac/DOIx.php?id=10.5395/rde.2021.46.2.e29",
-    "https://tsunaweb.book.mynavi.jp/tsunaweb/tsuna/detail/id=6394",
-    "https://rihe.hiroshima-u.ac.jp/wp/wp-content/uploads/2021/06/13.Kagaku_201905_Kobayashi.pdf",
     "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
     "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/"
    ],
@@ -3937,21 +4071,146 @@
    "n_hits": 14
   },
   {
-   "query": "analysis of competing hypotheses limitations hypothesis mapping empirical evidence site:linkedin.com",
+   "query": "analysis of competing hypotheses limitations hypothesis mapping empirical evidence",
    "results": [
-    "https://www.linkedin.com/pulse/analysis-competing-hypotheses-ach-powerful-tool-aml-dami%C3%A1n",
-    "https://www.linkedin.com/pulse/intelligence-methodologies-nicolae-sfetcu-bvduf",
-    "https://www.linkedin.com/posts/jckelleher_im-always-looking-for-non-obvious-reading-activity-7390425110421286912-MPte",
-    "https://www.linkedin.com/posts/john-pyrik-6a589062_chatgpt-ach-analysis-assistant-activity-7323830755984379904-muAr",
-    "https://www.linkedin.com/pulse/how-artificial-intelligence-can-mitigate-cognitive-biases-ahmed-vegmf",
-    "https://www.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec",
-    "https://www.linkedin.com/pulse/navigate-uncertainty-strategy-execution-through-matthias-patzak-pimaf",
-    "https://www.linkedin.com/posts/alexsandypentland_proud-of-this-work-that-dives-into-and-unpacks-activity-7533546918073860096-1-nM",
-    "https://www.linkedin.com/pulse/towards-biomedical-superintelligence-from-ai-agents-jorge-reis-filho-xzhxe",
-    "https://www.linkedin.com/top-content/user-experience/multivariate-testing-in-ux/hypothesis-generation-in-ux-testing/"
+    "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "https://www.researchgate.net/publication/331942237_The_analysis_of_competing_hypotheses_in_intelligence_analysis",
+    "https://isc.sans.edu/diary/22460",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "https://www.foi.se/download/18.7fd35d7f166c56ebe0bffd5/1542623691441/A-tool-for-generating_FOI-S--4390--SE.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S1355030625000929",
+    "https://www.tandfonline.com/doi/full/10.1080/02684527.2024.2304934"
    ],
    "engines": [
     "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
+   "results": [
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "https://note.com/haurix/n/ncc5a33f069f9",
+    "https://note.com/mikiok/n/nd435efef29b4",
+    "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "https://note.com/analyticslab/n/n78c39c2f26a2",
+    "https://note.com/science_summary/n/n5cd076fea400",
+    "https://note.com/masao_n/n/n230addb7a7f2"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
+   "results": [
+    "https://x.com/tumada/status/1870356437257338906",
+    "https://x.com/kanawakakasuga/status/2101280150524436850",
+    "https://x.com/KUROKAWA_KKk/status/2089663057127719167",
+    "https://x.com/AxhrkTheSeeker/status/2094919757787230491",
+    "https://x.com/MacopeninSUTABA/status/2088793363000783185",
+    "https://x.com/Blackmaron3/status/2119636265440313558",
+    "https://x.com/ykamit/status/2097985922654695644"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
+   "results": [
+    "https://jp.linkedin.com/pulse/navigate-uncertainty-strategy-execution-through-matthias-patzak-pimaf?tl=ja",
+    "https://jp.linkedin.com/learning/getting-your-ideas-approved-2/778819",
+    "https://jp.linkedin.com/posts/nakajimakaichi_linkedin%E5%BA%83%E5%91%8A%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bab%E3%83%86%E3%82%B9%E3%83%88%E3%81%AF%E4%BB%AE%E8%AA%AC%E3%81%AE%E6%A4%9C%E8%A8%BC%E3%82%92%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E3%81%A6%E9%81%8B%E7%94%A8%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%82%92%E4%B8%8A%E3%81%92%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB-activity-7465314613996224512-Jdeo",
+    "https://www.linkedin.com/posts/tybulletballet_%E4%BB%AE%E8%AA%AC%E6%80%9D%E8%80%83%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AE%E4%BA%BA%E9%96%93%E3%81%A8ai%E3%81%AE%E5%BD%B9%E5%89%B2%E5%88%86%E6%8B%85-activity-7389450985418547200-CtEg",
+    "https://jp.linkedin.com/pulse/subpar-execution-bane-strategy-jp-castlin-2tkuf?tl=ja",
+    "https://jp.linkedin.com/pulse/strategy-execution-gap-the-okr-group?tl=ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:facebook.com 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ",
+   "results": [
+    "https://www.facebook.com/rashimbanclub/posts/%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E4%BB%AE%E8%AA%AC%E6%A4%9C%E8%A8%BC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E7%AC%AC4%E5%BC%BE-%E4%BB%8A%E5%9B%9E%E3%81%AF%E3%81%AA%E3%81%9C%E6%88%A6%E7%95%A5%E4%BB%AE%E8%AA%AC%E3%81%AE%E6%A4%9C%E8%A8%BC%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%AA%E3%81%AE%E3%81%8B%E3%81%9D%E3%81%AE%E5%85%B7%E4%BD%93%E7%9A%84%E7%90%86%E7%94%B1%E3%82%92%E8%A7%A3%E8%AA%AC%E3%81%97%E3%81%BE%E3%81%99-%E5%8A%B9%E8%83%BD%E3%81%AF%E5%A4%A7%E3%81%8D%E3%81%8F2%E3%81%A4-%E7%AC%AC%E4%B8%80%E3%81%AB%E8%AA%B2%E9%A1%8C%E4%BB%AE%E8%AA%AC%E6%89%93%E3%81%A1%E6%89%8B%E4%BB%AE%E8%AA%AC%E3%82%92%E6%A4%9C%E8%A8%BC%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7%E6%88%A6%E7%95%A5/1247255424178285/",
+    "https://www.facebook.com/media/set/?vanity&set=a.122106405332595390",
+    "https://www.facebook.com/100068207112532/posts/12%E6%9C%8818%E6%97%A5%E5%9C%9F%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%B7%9D%E4%B8%8A%E8%81%A1%E7%B5%8C%E6%B0%8F%E5%AE%AE%E6%88%B8%E6%B3%B0%E4%B8%89%E6%B0%8F%E3%81%AB%E3%82%88%E3%82%8B%E8%AC%9B%E6%BC%94%E3%81%AE%E6%A7%98%E5%AD%90%E3%82%92web%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%AC%A1%E5%9B%9E%E3%81%AE%E4%BA%A4%E6%B5%81%E4%BC%9A%E3%81%AF1%E6%9C%8815%E6%97%A5%E5%9C%9F%E3%81%AB%E6%9C%88%E4%BE%8B%E8%AC%9B%E6%BC%94%E4%BC%9A%E3%81%A8%E3%81%97%E3%81%A6%E5%9C%8B%E6%99%82%E6%99%AF%E5%AD%90%E6%B0%8F%E3%81%AB%E3%82%88%E3%82%8B%E5%85%88%E6%89%8B%E5%BF%85/1971656173034771/",
+    "https://www.facebook.com/bwg.press/posts/note%E6%9B%B4%E6%96%B0%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E8%BF%91%E8%97%A4%E6%98%87%E3%81%AE%E3%83%96%E3%83%AD%E3%82%B0%E6%9C%AA%E6%9D%A5%E3%82%92%E3%81%A4%E3%82%80%E3%81%90%E7%BE%85%E9%87%9D%E7%9B%A4-%E7%9F%A5%E3%81%A8%E7%B5%8C%E9%A8%93%E3%82%92%E6%9C%AA%E6%9D%A5%E3%81%AB%E3%81%A4%E3%81%AA%E3%81%90-%E3%81%8C%E6%9B%B4%E6%96%B0%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-ai%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%81%8B%E3%82%89%E5%81%BD%E7%89%A9%E3%81%AA%E3%81%AE%E3%81%8B-%E6%9C%AC%E7%89%A9%E3%81%A8%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E3%81%AE%E3%81%AF%E6%8A%80%E8%A1%93/1727023852756465/",
+    "https://www.facebook.com/akihisa.shiozaki/posts/10164202941907950/",
+    "https://www.facebook.com/664516062/posts/%E3%81%AA%E3%82%93%E3%81%98%E3%82%83%E3%81%93%E3%82%8A%E3%82%83%E7%A7%81%E3%81%AE%E9%81%8E%E5%8E%BB%E3%81%AE%E5%85%A8%E3%81%A6%E3%81%AE%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%82%92%E5%85%83%E3%81%AB%E7%A7%81%E3%81%AE%E6%83%B3%E5%83%8F%E5%9B%B3%E3%82%92%E6%8F%8F%E3%81%84%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E5%B9%B3%E9%87%8E%E5%8F%8B%E5%BA%B7%E3%81%A8%E3%81%84%E3%81%86%E7%8F%BE%E8%B1%A1%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%AE%E6%9C%80%E5%89%8D%E7%B7%9A%E3%82%92%E9%81%8A%E3%81%B3%E5%A0%B4%E3%81%AB%E3%81%97%E3%81%AA%E3%81%8C%E3%82%89%E7%B3%B8%E5%B3%B6%E3%81%A8%E3%81%84%E3%81%86%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%82%92%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%81%AA/10162543161441063/",
+    "https://www.facebook.com/groups/1155307841158207/posts/1963896383632678/",
+    "https://www.facebook.com/toshihiko.uriu/posts/10245062087224683/",
+    "https://www.facebook.com/kasetu.fes/",
+    "https://www.facebook.com/groups/247816822664827/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ note 社長",
+   "results": [
+    "https://note.com/analyticslab/n/n78c39c2f26a2",
+    "https://diamond.jp/articles/-/290369",
+    "https://note.com/data_teller/n/n2302ed5c9ae2",
+    "https://www.profinanss.com/blog/hypothesis-thinking",
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "https://note.com/trinias/n/na3043fa737d2",
+    "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "https://note.com/focusmarketing/n/n966c1f89a0b8"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ X 投稿",
+   "results": [
+    "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
+    "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "https://x.com/datachain_jp/media",
+    "https://www.youtube.com/watch?v=a-0PxakuRVI",
+    "https://www.nhk.or.jp/bunken/d/research/domestic/BUNA0000010740080001/",
+    "https://www.natureasia.com/ja-jp/nature/pr-highlights/15470",
+    "https://www.jst.go.jp/ristex/info/event/20251130_01.html",
+    "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "analysis of competing hypotheses limitations hypothesis mapping empirical evidence site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/adamgoss1_ach-evidence-decisionmaking-activity-7225402628510228481-4x6-",
+    "https://www.linkedin.com/pulse/analysis-competing-hypotheses-ach-powerful-tool-aml-dami%C3%A1n",
+    "https://www.linkedin.com/posts/john-pyrik-6a589062_chatgpt-ach-analysis-assistant-activity-7323830755984379904-muAr",
+    "https://www.linkedin.com/pulse/intelligence-methodologies-nicolae-sfetcu-bvduf",
+    "https://www.linkedin.com/posts/jckelleher_im-always-looking-for-non-obvious-reading-activity-7390425110421286912-MPte",
+    "https://www.linkedin.com/pulse/how-artificial-intelligence-can-mitigate-cognitive-biases-ahmed-vegmf",
+    "https://www.linkedin.com/posts/alcon-intelligence_analysis-ach-hypothesis-activity-7358315875663269888-NlRi",
+    "https://www.linkedin.com/pulse/navigate-uncertainty-strategy-execution-through-matthias-patzak-pimaf",
+    "https://www.linkedin.com/top-content/science/science-based-decision-making/hypothesis-testing-in-strategic-choices/",
+    "https://www.linkedin.com/posts/dae-woong-ham-37aa001a9_human-ai-powered-hypothesis-testing-cost-aware-activity-7508693290943266816-GiTu"
+   ],
+   "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -3959,647 +4218,267 @@
  ],
  "missing": {},
  "new_this_run": {
-  "突き合わせ・推定": [
-   {
-    "quote": "仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ACHの特徴は、仮説を「裏付ける証拠」ではなく、「否定する証拠」で評価する点にあります",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "どの仮説が正しいかを考えるのではなく、「どの仮説が成り立たないか」を消していくのです",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "まず、考えられる仮説を複数用意します",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そのうえで、それぞれの証拠について、各仮説との関係を一つずつ判断します",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "強く当てはまる場合はCC、明確に矛盾する場合はIIとします",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ここで重要なのは、「すべての仮説に当てはまる証拠」や「どの仮説にも影響しない証拠」は捨てることです",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "証拠を整理したら、各仮説について「不整合（IやII）」の数を数えます",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このとき、不整合が最も少ない仮説が、現時点で最も有力な仮説になります",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "逆に、不整合が多い仮説は除外されます",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、将来のシナリオを考える際にも、仮説の整理には使えます",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "仮説を立て、幅を持たせる",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "証拠で立証し、因果関係で検証する",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに前提そのものを疑い、仮説を並べて削り込む",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "前提を疑い、仮説を並べ、証拠で検証し、合わないものを捨てる",
-    "url": "https://atsumori.shop/archives/2346",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "example: \"忙しいエンジニアは週10時間以上をコードレビューに費やしている\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "example: \"50人のエンジニアにサーベイを実施する\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "example: \"コードレビューに費やす平均時間\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "example: \"70%以上が週8時間以上と回答\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "example: \"平均は週5時間だが、特定のチーム構成で12時間超\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "example: \"問題は全員ではなく、特定のセグメントに集中\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "example: \"大規模チームのリードエンジニアに絞って再検証\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "| テクニック | 説明 | 事例 | コスト |",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Pretotyping + Design Sprint の結果に基づいて、以下の判断を行います:",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "| 結果 | 判断 | 次のアクション |",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "8. 成功事例と失敗から学ぶ教訓",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "| 企業 | アプローチ | 検証方法 | 結果 |",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "以下の実験結果に基づいて、ピボットすべきか継続すべきか判断してください",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- We observed: [観察結果]",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- \"実験成功率（仮説通りの結果が出た割合）\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Cases, courts, and investigations",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "インテリジェンス分析官を対象とした実験の結果はまちまちである",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "One common example of analytic bias is confirmation bias. According to psychological research (e.g., Klayman,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The original source text on ACH offers both theory and practical examples. Essential reading for analysts across sectors.",
-    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "devastating intelligence failures too numerous to list. Examples of these are easily found in any period",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "私が抱えている悩みとして、『仮説検証』せずプロダクトを作り込んだり、先走ったアクションをしてしまう事で、何度も同じような失敗を重ねてきました",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "今後同じような失敗をしないという戒めと、同様の悩みを持つ方に届けば幸いです",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "スタートアップの失敗原因を分析したCB Insightsの調査によると、**42%が「市場ニーズがなかった」**を第一の理由に挙げています",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Y Combinatorの分析ではさらに厳しく、**67%のスタートアップが「誰も欲しがらない製品を作った」**ことで失敗しています",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- \"知り合いをインタビューする（バイアスが入る）\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "| 学習 | 成功/失敗の2択 | 相対的な優劣を学習 |",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "| バイアス | 確証バイアスに陥りやすい | 客観的比較が可能 |",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3. 想定されるバイアスと対策:",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "8. 成功事例と失敗から学ぶ教訓",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Cognitive bias field guide",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実験によれば、ACHは思考の整理には役立つが、バイアスを自動的に取り除くわけではない",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "厳密に感じられるが、実際には弁護であり、賢い人々が自信満々の誤りに自分を言いくるめてしまうのはこうしてである",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "バイアスを知っていても、それから身を守れるわけではない",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "かにも、何があるかと同じように注意を払う",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "：計画がすでに失敗したと仮定し、その理由を問う",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "認知バイアス：不確実性の中で決断しなければならないリーダーのためのガイド",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Effects of task structure and confirmation bias in alternative hypotheses evaluation - PMC",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Effects of task structure and confirmation bias in alternative hypotheses evaluation",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "We empirically examined the effectiveness of how the Analysis of Competing Hypotheses (ACH) technique structures task information to help reduce confirmation bias (Study 1) and the portrayal of intelligence analysts as suffering from such bias (Study 2). Study 1 (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Hypothesis evaluation, Confirmation bias, Intelligence analysis, Cognitive reflection, Additivity",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "One common example of analytic bias is confirmation bias. According to psychological research (e.g., Klayman,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ") argued that techniques teaching deliberative (critical) thinking skills and boosting this mode of cognition can help analysts overcome bias (see also Heuer & Pherson,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "More broadly, critics of SATs such as ACH point out that these ‘debiasing’ interventions are not informed by the relevant psychological evidence base and that their effectiveness is rarely rigorously tested (e.g., Belton & Dhami,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ") further note that SATs could potentially lead analysts to over-compensate for a bias thereby resulting in an opposing bias (e.g., over v. under-confidence). In addition, some have argued that the prevalence of cognitive bias in intelligence analysis is overstated (e.g., Dhami & Careless,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Relevant past research on analyst thinking, bias and ACH",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "There is as yet only a small body of research on analytic thinking, bias and SATs such as ACH. Much of the extant research is based on extremely small samples of analysts and/or non-analysts (e.g., Chin et al.,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Thus, the findings of Study 1 do not support the belief that an ACH-style matrix would improve analytic judgment by eliminating confirmation bias (e.g., Davies & Gustafson,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ") analyses of experimental data on ACH showed little evidence of confirmation bias in UK analysts. Rather, these studies demonstrated that analysts may apply a deliberative or more cognitively sophisticated strategy than that dictated by ACH. In addition, research has demonstrated that analysts are relatively good at other sorts of analytic tasks such as strategic forecasting (Mandel & Barnes,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "). The primary aim of Study 2 was therefore to reassess the assumption that analysts (untrained in ACH) will demonstrate confirmation bias when evaluating alternative hypotheses. We also determined if analysts are sensitive to evidence credibility. Study 2 builds on previous research by involving analysts from a different population to that studied previously (i.e., Dutch military).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "), and there is particular enthusiasm for ACH, which aims to help analysts overcome confirmation bias when evaluating alternative hypotheses (UK Ministry of Defence,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "In sum, a psychologically evidence-based approach could lead to more effective policies and practices in intelligence analysis, that could ultimately reduce the likelihood of biases and errors, while also increasing accountability processes (Dhami et al.,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "一次情報の探し方": [
    {
-    "quote": "https://web.stanford.edu/group/e145/cgi-bin/winter/drupal/upload/handouts/Four_Steps.pdf",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
+    "quote": "韓国の医療保障は社会保険の国民健康保険と公的扶助の医療給付に分かれます",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "quote": ". Center for the Study of Intelligence, CIA. https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "ある競合企業が過去2か月で、バッテリー技術者の求人を十数件出したとする",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "quote": "アメリカは高齢者と低所得者向けの公的保険を除けば民間保険が中心の制度です",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "通常の人員入れ替わりであり、求人にはあまり意味がない",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "quote": "韓国の基礎年金は、65歳以上で所得認定額が選定基準額以下の約70%の高齢者に毎月支給する公的現金給付です",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "最も目を引く証拠である求人の急増は、診断性が最も低いことがわかる",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Opinions can be expressed as beta PDFs (probability density functions). The beta-family of distributions",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "is a continuous family of distribution functions indexed by the two parameters and . The beta PDF",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The following mapping de\u0002nes how opinions can be represented as beta PDFs.",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "to a uniform PDF. It also means that a dogmatic opinion with ux = 0 which maps to beta (bx\u0011; dx\u0011)",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "where \u0011 ! 1 is equivalent to a spike PDF with in\u0002nitesimal width and in\u0002nite height. Dogmatic opinions",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "in Fig.2a. Then after r positive and s negative observations the a posteriori distribution is the beta PDF",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "with the parameters = r + 1 and = s + 1. For example the beta PDF after observing 7 positive and",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "(a) Uniform beta PDF: beta(1,1)",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "(b) Beta PDF: beta(8,2)",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Fig. 2. Beta PDF examples",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "A PDF of this type expresses the uncertain probability that a process will produce positive outcome",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "By de\u0002nition, the PDF and the corresponding opinion always have the same probability expectation",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "can be mapped to and interpreted as beta PDFs. While these two graphical representations give a concise",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "beta PDF need no further explanation, as they have been described in the previous sections.",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "the opinion triangle depending on the base rate, it will always correspond to the same range of beta PDFs.",
-    "url": "https://www.mn.uio.no/ifi/english/people/aca/josang/publications/pj2005-iccrts.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋｜Masao｜AI部署｜中小企業のAI実装｜OpenAIセレクトパートナー｜Prompthing｜広島",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "仮説検証の全工程を網羅する5つのアプローチ - 著名フレームワークに学ぶスタートアップの勝ち筋",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Eric Ries、Steve Blank、Alexander Osterwalder、Teresa Torres、Alberto Savo - 彼らが提唱するフレームワークには共通点があります",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "4. 検証方法の提案",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ": 「ステップバイステップで考えてください」",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3. アプローチ2: Customer Development 4ステップ（Steve Blank流）",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "の『The Four Steps to the Epiphany』(2005)は、Lean Startupの理論的基盤となった古典です",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Business Model CanvasとValue Proposition Canvasを統合し、仮説を構造化してテストする方法を提供します",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "し、**Opportunity Solution Tree (OST)**で意思決定を可視化するフレームワークです",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "method: \"コールドリーチ（知り合いは避ける）\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- To verify, we will: [実験方法]",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "市場に出す前に、それが正しい製品かどうかを知る方法がある」",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- step_1: \"Pretotyping（Fake Door）で関心度を計測\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- step_2: \"Design Sprint で5日間集中検証\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "- step_3: \"Lean Startup MVPで本格検証\"",
-    "url": "https://note.com/masao_n/n/n230addb7a7f2",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "競合仮説分析（ACH）とは：8つの手順と限界",
+    "quote": "ACHの8つの手順",
     "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Forecasting: methodology and our track record",
+    "quote": "ホイヤーはACHを8段階の手順として示した（",
     "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "競合仮説分析（ACH）：使い方と、うまくいかないとき",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "quote": "競合仮説分析（ACH）は、リチャーズ・ホイヤーが情報分析官のために開発した8段階の判断支援手順です（Heuer, 1999）",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "問題を分析する自然なやり方は、早い段階で見解を固め、それを支える証拠を集めることだ",
-    "url": "https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/",
+    "quote": "ある事象を説明しうる合理的な仮説をすべて明示し、一つずつ評価する代わりに証拠を基準に互いを競わせて、相対的な可能性を判断する8段階の分析手順",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "考えられる仮説をすべて挙げ、証拠で競わせて相対的な可能性を判断する8段階の手順です（Heuer, 1999）",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mastering the Analysis of Competing Hypotheses (ACH): A Practical Framework for Clear Thinking - SOS Intelligence",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mastering the Analysis of Competing Hypotheses (ACH): A Practical Framework for Clear Thinking",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "In this article, we’ll explore the foundational principles of ACH, guide you through its step-by-step methodology, and illustrate how to apply it in real-world scenarios. Whether you’re an analyst, decision-maker, or simply someone seeking to sharpen your critical thinking skills, this practical framework offers a powerful tool for navigating complexity with clarity and rigour.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This method stands in contrast to traditional analysis, where there is often a tendency to latch onto the most obvious explanation early on and seek only evidence that backs it up. That approach, while intuitive, is prone to cognitive pitfalls such as confirmation bias, groupthink, and premature closure.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "By explicitly laying out competing hypotheses and methodically evaluating each against the available evidence, ACH helps to minimise bias, highlight critical assumptions, and improve judgement, particularly in situations that are ambiguous, fast-moving, or laden with incomplete information.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The ACH Process Step-by-Step",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The Analysis of Competing Hypotheses is more than just a checklist – it’s a disciplined approach to structuring your thinking, challenging assumptions, and arriving at well-supported conclusions. Below is an expanded walkthrough of the seven core steps, each designed to promote clarity and rigour in decision-making.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A clear, unbiased problem statement is the foundation of effective analysis. This step is about narrowing the scope of inquiry and making sure the question does not contain built-in assumptions.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This framing encourages investigation without assuming intent, method, or actor.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This is the heart of the ACH method: building a",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Establish a plan for ongoing monitoring. This step ensures your conclusions remain grounded in reality as the situation unfolds and prevents analytical drift over time.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "To demonstrate the practical value of the Analysis of Competing Hypotheses, let’s walk through a realistic scenario involving a suspected cybersecurity incident at a mid-sized financial services firm. This example illustrates each step of the ACH process in context, showing how structured analysis can lead to clearer conclusions – even in the face of ambiguity.",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Step 1: Define the Question or Problem",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Step 2: List All Plausible Hypotheses",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Step 3: Identify Evidence and Arguments",
+    "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The following is an example of the final matrix from a post by Scott J. Roberts, where he applies ACH to understand whether or not the Republican National Committee and Donald J. Trump for President, Inc were victims of similar attacks as the Democratic National Committee [2]. In his post he goes step-by-step on how he created and refined his ACH matrix.",
+    "url": "https://isc.sans.edu/diary/22460",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Interesting idea for analysis methodology. I'll be looking forward to the second part. The image is missing.",
+    "url": "https://isc.sans.edu/diary/22460",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= 3.53, min = 17, max = 42), 90.1% were female, and 85.1% said the highest level of education they had reached to-date was ‘A level’ (i.e., educated up to 18 years). Twenty-three percent said they had been trained to use the scientific method of experimental design, and this knowledge was not associated with condition,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", p. 93) argues that ‘ACH is also an excellent framework for collaboration between analysts. The cross-fertilization of ideas helps analysts generate more and better ideas. The matrix can combine inputs from analysts with different specialties. When analysts disagree, the matrix can be used to highlight the precise area of disagreement.’",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The datasets generated and/or analyzed during the present research are available in the Open Science Framework repository at",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Faul F, Erdfelder E, Lang A-G, Buchner A. G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. Behavior Research Methods. 2007;39(2):175–191. doi: 10.3758/BF03193146.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mellers B, Stone E, Murray T, Minster A, Rohrbaugh N, et al. Identifying and cultivating superforecasters as a method of improving probabilistic predictions. Perspectives on Psychological Science. 2015;10(3):267–281. doi: 10.1177/1745691615577794.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Pennycook G, Cheyne JA, Koehler DJ, Fugelsang JA. Is the cognitive reflection test a measure of both reflection and intuition? Behavior Research Methods. 2016;48:341–348. doi: 10.3758/s13428-015-0576-1.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Analysis of Competing Hypotheses (ACH) is an intelligence analysis method based on",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "競合仮説分析（ACH）：認知バイアスを減らすヒューアーの手法",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "確証バイアスに対抗するために考案されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ダミら（2019）の実験では、ACHの確証バイアス低減効果は一様ではなく、判断の不一致や誤りが増える可能性も示されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ニッカーソン（1998）は、このように既存の信念に合う証拠を探し解釈する確証バイアスが広く見られることを示しました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ACHの訓練を受けた分析官もすべての段階を守らず、確証バイアス低減の証拠は一様ではなく、判断の不一致や誤りが増える可能性も示されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ダミら（2019）の実験では効果は一様でなく、判断の不一致や誤りが増える可能性も示されました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises.",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "交通事故処理特例法と12大重過失、刑事示談と保険示談の違い、2022年の刑事供託特例、示談金の算定と署名前の注意点をまとめました",
+    "url": "https://wiki.campusdown.com/ja/w/analysis-of-competing-hypotheses",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "https://x.com/datachain_jp/media https://x.com/datachain_jp/media X https://x.com > datachain_jp > media",
+    "url": "https://x.com/datachain_jp/media",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T08:57:29.974911+00:00"
 }

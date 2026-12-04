@@ -1,0 +1,498 @@
+{
+ "name": "HAMAI CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T06:47:25.613043+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "About Hamai | 浜井産業株式会社",
+    "url": "https://www.hamai.com/en/company",
+    "pass": 3
+   },
+   {
+    "quote": "5-5-15 Nishigotanda Shinagawa-ku Tokyo 141-0031 Japan",
+    "url": "https://www.hamai.com/en/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Hamai Co 2026 Company Profile: Valuation, Investors ...Hamai Industries (TYO:6497) Revenue - Stock AnalysisHamai Co Ltd Information - RocketReachHamai Company Ltd., Tokyo, Japan - North DataHAMAI Co., Ltd. (6131) 浜井産業株式会社 — Financial overview & ke...Hamai - Crunchbase Company Profile & Funding — Information on acquisition, funding, investors, and executives for Hamai Co. Use the PitchBook Platform",
+    "url": "https://pitchbook.com/profiles/company/165361-60",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kosuke Hamai - ‐ | LinkedInJAE HWAN LEE 님 - HAMAI KOREA CO.,LTD CEO | LinkedInNozom Hamai - CEO - nudge LLC | LinkedInKimie Hamai - Sazae Pty Ltd | LinkedIn ‐ · 職歴: Taiho Pharmaceutical Co., Ltd. · 学歴: 京都大学 · 場所: 広域東京エリア · LinkedInのつながり54人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでKosuke Hamaiさんのプロフィールを閲覧しましょう。 HAMAI KOREA CO.,LTD CEO · 학력: 부산대학교 · 지역: 대한민국 · LinkedIn의 1촌 2명. LinkedIn에서 JAE HWAN LE",
+    "url": "https://jp.linkedin.com/in/kosuke-hamai-683ba2161",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "【お客様紹介Vol.10～HAMAI... - 村田機械工作機械事業部_Muratec Mac... HAMAI KOREA CO., LTD. is a local affiliated company of HAMAI INDUSTRIES LIMITED, headquartered in Tokyo. Their brand “Hamai” is well known and represents high-performance valves by cutting-edge technology. They keep the top presence in LP gas valve market in Japan.",
+    "url": "https://www.facebook.com/muratec.machinetools/posts/お客様紹介vol10hamai-korea-coltd様今回は韓国からお越しいただいたhamai-korea-coltd様をご紹介しますコロナ禍以降初めて海外か/330672869139440/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E4%BA%95%E7%94%A3%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai-net.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai-net.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E4%BA%95%E7%94%A3%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai-net.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idema.org/hamai-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai-net.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai.com/en/company/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geartechnology.com/companies/hamai-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idema.org/hamai-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai-net.com/en/case-studies/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai-net.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hamai.com/en/company/goaisatsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theworldfolio.com/interviews/hamai-unparalleled-a/5365/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.shopify.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/hamai-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/165361-60",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tyo/6497/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/hamai-co-ltd-profile_b7745326c53cedfe",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kosuke-hamai-683ba2161",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/muratec.machinetools/posts/お客様紹介vol10hamai-korea-coltd様今回は韓国からお越しいただいたhamai-korea-coltd様をご紹介しますコロナ禍以降初めて海外か/330672869139440/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HAMAI CO., LTD.",
+   "results": [
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai-net.com/en/corporate-infomation/index.html",
+    "https://www.geartechnology.com/companies/hamai-co-ltd",
+    "https://www.bloomberg.com/profile/company/6131:JP",
+    "https://www.hamai.com/en/",
+    "https://www.hamai.com/",
+    "https://www.hamai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HAMAI CO., LTD.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/浜井産業",
+    "https://www.bloomberg.com/profile/company/6131:JP",
+    "http://www.hamai.com/",
+    "https://www.hamai-net.com/",
+    "https://www.hamai.com/en/",
+    "https://www.hamai.co.jp/",
+    "https://hamee.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/浜井産業",
+    "https://www.hamai.com/en/",
+    "https://www.hamai.co.jp/",
+    "https://hamee.co.jp/",
+    "http://www.hamai.com/",
+    "https://www.hamai-net.com/",
+    "https://www.hamai.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨＡＭＡＩ　ＣＯ．，　ＬＴＤ．",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HAMAICO.,LTD.",
+   "results": [
+    "https://find-and-update.company-information.service.gov.uk/company/07662323",
+    "https://vnbis.com/products/companies/hamico-ltd-832442/",
+    "https://www.instagram.com/hamaico.tech/",
+    "http://www.hamaco-ind.com/about/index.html",
+    "http://hamaco-ind.com/products/index.html",
+    "https://chongthamhamico.com/",
+    "https://hamaco.vn/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. Japan",
+   "results": [
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai.com/en/company/index",
+    "https://www.geartechnology.com/companies/hamai-co-ltd",
+    "https://idema.org/hamai-co-ltd/",
+    "https://www.hamai.com/en/",
+    "http://hamai-net.com/",
+    "https://www.hamai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/浜井産業",
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai.com/en/",
+    "https://www.hamai.co.jp/company/overview.html",
+    "http://www.hamai.com/",
+    "http://hamai-net.com/",
+    "https://www.hamai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. K.K.",
+   "results": [
+    "https://www.hamai.com/en/company/index",
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai-net.com/en/corporate-infomation/index.html",
+    "https://www.bloomberg.com/profile/company/6131:JP",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=I97826",
+    "https://www.powertransmission.com/companies/hamai-co-ltd",
+    "https://www.hamai.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/浜井産業",
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai-net.com/",
+    "http://www.hamai.com/",
+    "https://www.hamai.com/en/",
+    "https://www.hamai.co.jp/company/overview.html",
+    "https://www.hamai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/浜井産業",
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai.com/en/company",
+    "https://idema.org/hamai-co-ltd/",
+    "https://www.hamai.com/en/",
+    "http://hamai-net.com/",
+    "https://www.hamai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. Japan",
+   "results": [
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai.com/en/company/index",
+    "https://www.geartechnology.com/companies/hamai-co-ltd",
+    "https://idema.org/hamai-co-ltd/",
+    "https://www.hamai.com/en/",
+    "http://hamai-net.com/",
+    "https://www.hamai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.hamai-net.com/en/case-studies/index.html",
+    "http://www.hamai-net.com/en/",
+    "https://www.hamai.com/en/company/goaisatsu",
+    "https://www.theworldfolio.com/interviews/hamai-unparalleled-a/5365/",
+    "https://www.appsruntheworld.com/customers-database/customers/view/hamai-company-japan",
+    "https://www.hamai.com/en/",
+    "https://pr.mono.ipros.com/en/hamai-net/product/detail/2001546620/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.shopify.com/partners",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.unifyr.com/blog/the-reseller-channel-how-and-why-to-use-it"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.privco.com/company/hamai-co-ltd",
+    "https://pitchbook.com/profiles/company/165361-60",
+    "https://stockanalysis.com/quote/tyo/6497/revenue/",
+    "https://rocketreach.co/hamai-co-ltd-profile_b7745326c53cedfe",
+    "https://www.northdata.com/Hamai+Company+Ltd·,+Tokyo,+JP/_c5713817483083776",
+    "https://hachiquant.com/companies/6131",
+    "https://www.crunchbase.com/organization/hamai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HAMAI CO., LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com HAMAI CO., LTD.",
+   "results": [
+    "https://x.com/Hamaipho",
+    "https://about.x.com/",
+    "https://jf.x.com/images/media-preview/2123800535262433443",
+    "https://x.com/HvcgunsForte",
+    "https://x.com/TheLongHappy/status/2044362242418950202",
+    "https://x.com/Hamaipho/status/2126642175614276069",
+    "https://x.com/Hamaipho/status/2121715067632976048",
+    "https://jf.x.com/images/media-preview/2123910098754134141",
+    "https://x.com/ColbyJacke"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com HAMAI CO., LTD.",
+   "results": [
+    "https://www.linkedin.com/company/hamai-industries-ltd",
+    "https://www.linkedin.com/company/hamai-präzisionswerkzeuge",
+    "https://mx.linkedin.com/company/hamai-consulting",
+    "https://jp.linkedin.com/in/kosuke-hamai-683ba2161",
+    "https://kr.linkedin.com/in/jae-hwan-lee-2546a6114",
+    "https://jp.linkedin.com/in/nhamai",
+    "https://au.linkedin.com/in/kimie-hamai-301446231"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HAMAI CO., LTD.",
+   "results": [
+    "https://www.facebook.com/bikepartsmanufacturer/",
+    "https://www.facebook.com/p/Hamai-Appliance-100053443285082/",
+    "https://www.facebook.com/muratec.machinetools/posts/お客様紹介vol10hamai-korea-coltd様今回は韓国からお越しいただいたhamai-korea-coltd様をご紹介しますコロナ禍以降初めて海外か/330672869139440/",
+    "https://www.facebook.com/HamaiHomeHacks/",
+    "https://www.facebook.com/100082968625337/",
+    "https://www.facebook.com/takako.hamai/",
+    "https://www.facebook.com/hamai.color/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. note 社長",
+   "results": [
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=I97826",
+    "https://www.hamai-net.com/corporation/index.html",
+    "https://www.hamai-net.com/corporation/ir/ir-2025-02-28b.pdf",
+    "https://www.hamai.com/company/index",
+    "https://www.hamai.co.jp/company/",
+    "https://www.hamai.com/",
+    "https://hamee.co.jp/ir/management/ceo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HAMAI CO., LTD. X 投稿",
+   "results": [
+    "https://x.com/Hamaipho",
+    "http://www.hamai-net.com/en/",
+    "https://x.com/HAMAI",
+    "http://www.hamai.com/",
+    "https://www.hamai-net.com/",
+    "https://www.hamai.com/en/",
+    "https://www.hamaikorea.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

@@ -1,0 +1,909 @@
+{
+ "name": "Foundry Lab",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Casting / Digital Casting｜未接触",
+ "researched_at": "2026-12-04T07:03:54.753732+00:00",
+ "official_url": "https://foundrylab.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "FoundryLab delivers operational advantage for critical industries. Deploying automated foundries for defence, aerospace, automotive and beyond. From CAD to high-performance production parts in 72 hours.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rebuilding America’s industrial base with automated systems operated by a non-specialist workforce.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional foundries weren’t built for speed. Work directly with Foundry Lab to access on-demand metal casting. Eliminate long lead times, expensive tooling, and minimum order quantities. We deliver the speed, precision and alloy performance you need to move faster and outperform.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Submit your engineering files and specifications. Our team works directly from your CAD, providing design reviews to ensure your part is ready for casting.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Complex geometries produced directly from digital. Our patented process eliminates tooling delays, getting you to first article faster.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Properties that outperform - consistently",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal supremacy starts with superior castings. Lighter, stronger, and thinner sections are now possible - delivering a repeatable material advantage.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Responsive manufacturing without compromise",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FoundryLab's digital casting platform uses 3D-printed ceramic molds and an automated casting process to deliver production-grade parts with unmatched speed, precision and control.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From prototype to production volume",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A single trusted source from first prototype to full production run for sovereign capability and supply resilience. No minimum orders.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engage with FoundryLab to establish the production capability you can rely on. We partner with your team to deliver high-performance metal parts, without delay.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI systems integration, engineering, consulting, and solution development for enterprises and startups",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Labs designs, deploys, and scales custom AI systems for startups and enterprises. Emerging from Japan's most cross-disciplinary AI community, our Forward Deployed Engineers embed deeply with your team, transferring our capabilities as we deliver.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise AI transformation and workflow automation",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "A founder who connects research and business, a practitioner of enterprise deployment, and an operations leader with deep roots in Japan. Their experience comes together at Foundry Labs.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Ilya’s background spans business, finance and machine learning, with quantitative research and machine learning work across Europe, the US and Asia. Having built startups in Singapore and New York, he brings experience in company building to Foundry Labs’ AI strategy and product development.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "He also founded Tokyo AI (TAI), bringing entrepreneurs, researchers, investors and industry practitioners together. His community work connects Japan’s AI ecosystem with people and opportunities internationally.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Declan spent six years at Palantir Technologies, progressing from hands-on work as a Deployment Strategist to Enterprise Lead. He led teams of Forward Deployed Engineers and Deployment Strategists in the UK, Germany and Japan, delivering systems across healthcare, defence and manufacturing.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Before Palantir, he worked in digital transformation in the NHS. At Foundry Labs, he leads the FDE & DS Excellence Programme, drawing on experience doing the roles, hiring for them and running deployment teams.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "We build custom AI systems, data products, and the software around them. From discovery to deployment, our senior engineers work alongside your team.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Our product. Our programme.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "01 / Product",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Capture expertise from interviews, documents, and data. Connect it into a process model your team can use for training, insight, and automation.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Product demo · Illustrative scenario",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "02 / Programme",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore the programme",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Led by practitioners. Built from the field.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore the business problems, workflows and systems behind our work.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Startup building, enterprise AI deployment and decades of operating in Japan. Our founders bring experience across the business, engineering and operational sides of putting AI to work.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "From individual contributor to Enterprise Lead, Declan led teams of Forward Deployed Engineers and Deployment Strategists in the UK, Germany and Japan. His deployment experience spans healthcare, defence and manufacturing.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Tell us about your business, your team, and the problem you want to solve.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Rapidly produced metal part using Digital Foundry’s process [Source: Fabbaloo]",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "We spoke with Foundry Lab about their latest progress.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "The New Zealand company offers a unique sort-of 3D printing process to quickly create metal objects. I say “sort of” because they don’t actually 3D print the metal parts. Instead they have developed a digital casting process. It works like this:",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "These molds are 3D printed utilizing a binder jet process with ceramic powder, resulting in what are called “green” parts.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "After bolting, the mold is positioned upright with metal ingots placed on top where the sprue is expected.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "Finally, the part is extracted from the mold, the sprue is trimmed, and voila! You have a fully solid metal part in as little as five hours.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "It’s quite a different approach, and should be applicable to a variety of manufacturing operations. However, because it’s a new process many will require persuasion to ensure their understanding — and eventual sale.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "To that end, Foundry Labs now operates a demonstration center in Fremont, California, where interested parties can drop by for live demonstrations of the digital casting process. Because the process is so rapid, it’s almost possible to get parts while you wait.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "Because of this the company is now selling products to early adopters. That’s the right step at this stage in the company’s progress, but it will get tougher as they grow.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "The company then consulted with Foundry Labs to determine if their digital casting process would be a better way forward. When given the 3D model for the metal part, Foundry Lab was able to produce five metal parts meeting the design in only one week. That’s 50X faster turnaround time for this customer.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "That customer was happy with the results, as you can well imagine. But this is the process that Foundry Lab will have to follow for future sales: a demonstration to prove the technology for the application, and then possibly a sale.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "Kerry Stevenson, aka \"General Fabb\" has written over 8,000 stories on 3D printing at Fabbaloo since he launched the venture in 2007, with an intention to promote and grow the incredible technology of 3D printing across the world. So far, it seems to be working!",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Next generation platform for manufacturing",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FoundryLab delivers operational advantage for critical industries. Deploying automated foundries for defence, aerospace, automotive and beyond. From CAD to high-performance production parts in 72 hours.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rebuilding America’s industrial base with automated systems operated by a non-specialist workforce.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Responsive manufacturing at scale by deploying a modular network of digital foundries.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Outperforming legacy manufacturing on speed, part performance, cost.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Responsive manufacturing without compromise",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock advanced geometries and metal performance without the constraints of conventional tooling. Cast with alloys used across defense, aerospace, automotive and other critical industries.",
+    "url": "https://foundrylab.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Declan spent six years at Palantir Technologies, progressing from hands-on work as a Deployment Strategist to Enterprise Lead. He led teams of Forward Deployed Engineers and Deployment Strategists in the UK, Germany and Japan, delivering systems across healthcare, defence and manufacturing.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "From individual contributor to Enterprise Lead, Declan led teams of Forward Deployed Engineers and Deployment Strategists in the UK, Germany and Japan. His deployment experience spans healthcare, defence and manufacturing.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "It’s quite a different approach, and should be applicable to a variety of manufacturing operations. However, because it’s a new process many will require persuasion to ensure their understanding — and eventual sale.",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Foundry Labs 株式会社 (Foundry Labs K.K.)",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, Japan",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Labs designs, deploys, and scales custom AI systems for startups and enterprises. Emerging from Japan's most cross-disciplinary AI community, our Forward Deployed Engineers embed deeply with your team, transferring our capabilities as we deliver.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本で最も多様な専門分野が集まったAIコミュニティから生まれた私たちのForward Deployed Engineersは、あなたのチームに深く入り込み、プロジェクト遂行とともに当社の知見や技術も提供していきます",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "A founder who connects research and business, a practitioner of enterprise deployment, and an operations leader with deep roots in Japan. Their experience comes together at Foundry Labs.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "He also founded Tokyo AI (TAI), bringing entrepreneurs, researchers, investors and industry practitioners together. His community work connects Japan’s AI ecosystem with people and opportunities internationally.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Declan spent six years at Palantir Technologies, progressing from hands-on work as a Deployment Strategist to Enterprise Lead. He led teams of Forward Deployed Engineers and Deployment Strategists in the UK, Germany and Japan, delivering systems across healthcare, defence and manufacturing.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cedric has spent more than 20 years in Japan’s technology sector, with experience across Stability AI, TaskUs and Gengo. His work covers AI services, data strategy and team operations, including leading data strategy and operations at Stability AI.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "He brings experience leading cross-functional teams and operating within international AI businesses. That background combines an understanding of technology delivery with the organisational work needed to support it in Japan.",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "TOKYO, JP",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Startup building, enterprise AI deployment and decades of operating in Japan. Our founders bring experience across the business, engineering and operational sides of putting AI to work.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Startup founder. Tokyo AI founder.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Ilya brings a background in quantitative research and machine learning, with experience building startups in Singapore and New York. Through Tokyo AI, he connects Japan’s founders, researchers and investors with the global AI community.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "From individual contributor to Enterprise Lead, Declan led teams of Forward Deployed Engineers and Deployment Strategists in the UK, Germany and Japan. His deployment experience spans healthcare, defence and manufacturing.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "20+ years in Japan’s tech sector.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Cedric’s experience spans Stability AI, TaskUs and Gengo. He has led AI data strategy, operations and cross-functional teams, combining international AI experience with two decades of working in Japan’s technology ecosystem.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Rooted in the Tokyo AI community.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact@foundrylabs.co.jp",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "contact@foundrylabs.co.jp",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Company information — Foundry LabsAI導入を担う「FDE組織」の育成研修『FDE Excellence Program』を提供...Palantir Foundry / AIP 完全ガイド 2026｜エンタープライズ AI の本...JAPAN AI、Microsoft Foundryの活用を開始。日本マイクロソフトと協働...Foundry LabJAPAN AI、Microsoft Foundryの活用を開始。日本マイクロソフトと協働... — Foundry Labsは、スタートアップから大企業まで、カスタムAIシステムの設計、導入・展開、拡張を支援しています。 日本で最も多様な専門分野が集まったAIコミュニティから生まれた私たちのForward Deployed Engineersは、あなたのチームに深く入り込み ... Aug 17, 2026 ",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab — Prototype, iterate, and produce metal parts on demand. Digital Metal Casting, now available as a Domestic US service.",
+    "url": "https://foundrylab.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Labs — AI, built inside your business — Startup building, enterprise AI deployment and decades of operating in Japan. Our founders bring experience across the business, engineering and operational sides of putting AI to work.",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Company information — Foundry LabsFoundry Labs 株式会社 - LinkedInFoundry LabFoundry Labs — Japan AI companyFoundry : グローバルクオリティのB2Bマーケティング支援Foundry Labs — Company information for Foundry Labs K.K., Tokyo, Japan. Co-founder & CEO Ilya Kulyatin Ilya’s background spans business, finance and machine learning, with quantitative research and machine learning work across Europe, the US and Asia. Having buil",
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Labs 株式会社 - LinkedIn — Foundry Labs is a Tokyo-based AI systems integrator and product builder. We design, deploy, and scale AI systems. Emerging from Japan’s most cross-disciplinary AI community, our expertise spans ...",
+    "url": "https://www.linkedin.com/company/foundry-labs-kk",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Labs — Japan AI company — Foundry Labs is a Tokyo-based enterprise AI engineering firm that designs, builds, and scales production AI systems — from custom LLM fine-tuning to robotics and computer-vision deployment — for enterprises, governments, and consumer platforms.",
+    "url": "https://map.seranova.jp/company/foundry-labs-174/",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab — Outperforming legacy manufacturing on speed, part performance, cost. Traditional foundries weren’t built for speed. Work directly with Foundry Lab to access on-demand metal casting. Eliminate long lead times, expensive tooling, and minimum order quantities. We deliver the speed, precision and alloy performance you need to move faster and ...",
+    "url": "https://foundrylab.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From Concept to Metal in Hours: Foundry Lab’s Digital Casting — Feb 6, 2024 · Foundry Lab related one customer scenario to us that they had recently serviced. The customer required a particular metal part and had been told it would take most of a year to build molds and cast the parts. The company then consulted with Foundry Labs to determine if their digital casting process would be a better way ",
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab - WNT Ventures — Case Study Foundry Lab - David Moodie, CEO Digitally creating dense metal cast prototypes quickly and safely without pouring molten metal Prototyping has traditionally been a slow and expensive process for manufacturers.",
+    "url": "https://wntventures.co.nz/case-study/foundry-lab/",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab – Funding, Acquisitions & Key Rivals – 2026 — Discover Foundry Lab's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/foundry-lab",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab 2026 Company Profile: Valuation, Funding ...Foundry 2026 Company Profile: Valuation, Funding & Investors ...Foundry Lab - 2025 Company Profile, Team, Funding ... - TracxnFoundry Revenue, Funding & Valuation - prospeo.ioFoundry AI Labs Revenue, Funding & ValuationFoundry - 2026 Company Profile, Team, Funding, Competitors ... — Information on valuation, funding, cap tables, investors, an",
+    "url": "https://pitchbook.com/profiles/company/234971-56",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab - 2025 Company Profile, Team, Funding ... - Tracxn — Jul 28, 2025 · Foundry Lab is a series B company based in Wellington (New Zealand), founded in 2018 by David Moodie. It operates as a Production of metal parts using digital metal casting. Foundry Lab has raised $21.7M in funding. The company has 7 active competitors, including 2 that are funded. Its top competitor s include companie",
+    "url": "https://tracxn.com/d/companies/foundry-lab/__4qawAXi9VOScm0G8GRPtafF2oGcLKw1U3IP7wIdPvpA",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Part of something bigger",
+    "url": "https://www.foundrylabs.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Foundry (@xfoundrylab) / X The Foundry is three things at once: a global builder community, Gen Z-native content, and houses you can actually live and ship in. Site’s live. Come in through join. 11 11 44 Foundry @xfoundrylab 3h",
+    "url": "https://x.com/xfoundrylab",
+    "pass": 3
+   },
+   {
+    "quote": "BDFoundry (@BDFoundry) / X English Guides and Translated Global Lab Patch Notes for Black Desert Online",
+    "url": "https://x.com/BDFoundry",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Music Lab (@foundrymusiclab) / Posts / X Foundry Music Lab (@foundrymusiclab) - Posts - Professional Education Facility and Recording Studio in Scotland owned by Graeme Duffin, Sandy Jones... | X (formerly Twitter)",
+    "url": "https://x.com/foundrymusiclab",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry (@xfoundrylab) / X The Foundry is three things at once: a global builder community, Gen Z-native content, and houses you can actually live and ship in. Site’s live. Come in through join.",
+    "url": "https://x.com/xfoundrylab",
+    "pass": 3
+   },
+   {
+    "quote": "@FoundryLab_ | X The latest posts from @FoundryLab_",
+    "url": "https://x.com/FoundryLab_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Foundry Lab - LinkedIn Foundry Lab delivers real cast metal parts — in days, not months. No tooling. No foundry. No compromise. Our Digital Metal Casting (DMC) technology powers a first-of-its-kind casting service ...",
+    "url": "https://www.linkedin.com/company/foundrylab",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab - LinkedIn FOUNDRY is a non-profit artificial intelligence research lab dedicated to advancing AI through research, innovation, and practical problem-solving. We explore emerging technologies, develop ...",
+    "url": "https://www.linkedin.com/company/foundry-lab-2026",
+    "pass": 3
+   },
+   {
+    "quote": "David Moodie - Foundry Lab Ltd. | LinkedInHein Moller, PhD - Foundry Lab | LinkedInFOUNDRY LAB - LinkedInFoundry Labs - LinkedInFoundry Labs - LinkedIn Experience: Foundry Lab Ltd. · Location: Wellington · 500+ connections on LinkedIn. View David Moodie’s profile on LinkedIn, a professional community of 1 billion members. Experience: Foundry Lab · Education: University of Pretoria/Universiteit van",
+    "url": "https://nz.linkedin.com/in/david-moodie-b7b92ab",
+    "pass": 3
+   },
+   {
+    "quote": "Hein Moller, PhD - Foundry Lab | LinkedIn Experience: Foundry Lab · Education: University of Pretoria/Universiteit van Pretoria · Location: Wellington · 500+ connections on LinkedIn. View Hein Moller, PhD’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://nz.linkedin.com/in/hein-moller-phd-83865511",
+    "pass": 3
+   },
+   {
+    "quote": "David Moodie - Foundry Lab Ltd. | LinkedInFoundry Lab - LinkedIn山田裕一朗（CEO at Findy Inc.）｜note Experience: Foundry Lab Ltd. · Location: Wellington · 500+ connections on LinkedIn. View David Moodie’s profile on LinkedIn, a professional community of 1 billion members. Foundry Lab delivers real cast metal parts — in days, not months. No tooling. No foundry. No compromise. Our Digital Metal Casting (DM",
+    "url": "https://nz.linkedin.com/in/david-moodie-b7b92ab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Foundry Lab - Facebook Jul 8, 2025 · Foundry Lab. 2 likes. Faster, cost-effective metal casting driving manufacturing reshoring. Lock in supply chain resilience & sovereign capability.",
+    "url": "https://www.facebook.com/61576098035014/",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab (@foundry.lab.18) • Facebook, Connect with friends Foundry Lab is on Facebook. Join Facebook to connect with Foundry Lab and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/foundry.lab.18/",
+    "pass": 3
+   },
+   {
+    "quote": "Print Foundry Lab | London - FacebookFoundry Lab BD | Chittagong - Facebook方間冶所生活選品 | Taichung - FacebookFoundry Music Lab - FacebookFoundry Hyperbaric and Wellness Lab | Dallas TX - Facebook May 22, 2024 · Print Foundry Lab, London. 5,450 followers · 77 were here. Fine Art Printing and Products for Photographers, Artists, Galleries & Exhibitions Jul 20, 2026 · FOUNDRY is a non-profit artificial i",
+    "url": "https://www.facebook.com/PrintFoundryLab/",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry Lab BD | Chittagong - Facebook Jul 20, 2026 · FOUNDRY is a non-profit artificial intelligence research lab dedicated to exploring ideas, conducting research, and developing innovative AI solutions. This page showcases our projects, publications, and research activities.",
+    "url": "https://www.facebook.com/foundrylab2026/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://foundrylab.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ainow.jp/palantir-foundry-aip-guide-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan-ai.co.jp/news/press/2026/09/260911/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.foundryintl.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://foundryco.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bambulab.com/ja-jp/dealer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foundrylabs.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foundrylabs.co.jp/company-info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/foundry-labs-kk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://foundryco.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bqcfoundry.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-us/asset",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/foundry-lab",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/234971-56",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/93693-16",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/foundry-lab/__4qawAXi9VOScm0G8GRPtafF2oGcLKw1U3IP7wIdPvpA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xfoundrylab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BDFoundry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/foundrymusiclab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/foundrylab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/foundry-lab-2026",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nz.linkedin.com/in/david-moodie-b7b92ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nz.linkedin.com/in/hein-moller-phd-83865511",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61576098035014/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/foundry.lab.18/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PrintFoundryLab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/foundrylab2026/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nz.linkedin.com/in/david-moodie-b7b92ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xfoundrylab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FoundryLab_",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Foundry Lab 日本 導入",
+   "results": [
+    "https://www.foundrylabs.co.jp/company-info.html",
+    "https://ainow.jp/palantir-foundry-aip-guide-2026/",
+    "https://japan-ai.co.jp/news/press/2026/09/260911/",
+    "https://foundrylab.com/",
+    "https://prtimes.jp/main/html/rd/p/000000170.000124536.html",
+    "https://www.foundrylabs.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000187542.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Foundry Lab 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.foundryintl.com/",
+    "https://foundryco.com/contact-us/",
+    "https://bambulab.com/ja-jp/dealer",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://foundryltd.com/",
+    "https://www.yokogawa.com/jp-yfd/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Foundry Lab Japan",
+   "results": [
+    "https://www.foundrylabs.co.jp/",
+    "https://www.foundrylabs.co.jp/company-info.html",
+    "https://www.linkedin.com/company/foundry-labs-kk",
+    "https://foundrylab.com/",
+    "https://map.seranova.jp/company/foundry-labs-174/",
+    "https://www.foundrylabsdesign.com/",
+    "https://foundryco.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Foundry Lab manufacturing customer case study",
+   "results": [
+    "https://foundryco.com/resources/case-studies/",
+    "https://foundrylab.com/",
+    "https://www.fabbaloo.com/news/from-concept-to-metal-in-hours-foundry-labs-digital-casting",
+    "https://bqcfoundry.com/case-studies/",
+    "https://wntventures.co.nz/case-study/foundry-lab/",
+    "https://www.genfoundry.com/resources/case-studies",
+    "https://www.fndry.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Foundry Lab white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.microsoft.com/en-us/asset",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://nebius.com/nebius-partner-program",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Foundry Lab founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/foundry-lab",
+    "https://pitchbook.com/profiles/company/234971-56",
+    "https://pitchbook.com/profiles/company/93693-16",
+    "https://tracxn.com/d/companies/foundry-lab/__4qawAXi9VOScm0G8GRPtafF2oGcLKw1U3IP7wIdPvpA",
+    "https://prospeo.io/c/foundry-revenue",
+    "https://prospeo.io/c/foundry-ai-labs-revenue",
+    "https://tracxn.com/d/companies/foundry/__nncyS0Xn5yd7dhexdZJxGabcNwsmskXQ4_jak4tTXpI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Foundry Lab",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Foundry Lab",
+   "results": [
+    "https://x.com/xfoundrylab",
+    "https://x.com/BDFoundry",
+    "https://x.com/xfoundrylab/status/2105015513524945139",
+    "https://x.com/foundrymusiclab",
+    "https://x.com/TrendFoundryLab",
+    "https://x.com/FoundryLab_/status/1887637771533299996",
+    "https://x.com/PrintFoundryLab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Foundry Lab",
+   "results": [
+    "https://www.linkedin.com/company/foundrylab",
+    "https://www.linkedin.com/company/foundry-lab-2026",
+    "https://nz.linkedin.com/in/david-moodie-b7b92ab",
+    "https://nz.linkedin.com/in/hein-moller-phd-83865511",
+    "https://www.linkedin.com/company/foundrylabai",
+    "https://www.linkedin.com/company/foundry-labs-studio",
+    "https://www.linkedin.com/company/ucl-ai-foundry"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Foundry Lab",
+   "results": [
+    "https://www.facebook.com/61576098035014/",
+    "https://www.facebook.com/foundry.lab.18/",
+    "https://www.facebook.com/PrintFoundryLab/",
+    "https://www.facebook.com/foundrylab2026/",
+    "https://www.facebook.com/foundrylab.tw/",
+    "https://www.facebook.com/foundrymusiclab/",
+    "https://www.facebook.com/people/Foundry-Hyperbaric-and-Wellness-Lab/61590970820758/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Foundry Lab note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://foundrylab.com/",
+    "https://www.foundrylabs.co.jp/company-info.html",
+    "https://nz.linkedin.com/in/david-moodie-b7b92ab",
+    "https://www.linkedin.com/company/foundrylab",
+    "https://www.foundrylabs.co.jp/",
+    "https://note.com/yuichiro826"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Foundry Lab X 投稿",
+   "results": [
+    "https://x.com/xfoundrylab",
+    "https://foundrylab.com/",
+    "https://x.com/FoundryLab_",
+    "https://xfoundrylab.com/blog",
+    "https://www.foundrylab.me/",
+    "https://foundrylab.com/contact",
+    "https://xfoundrylab.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

@@ -1,0 +1,772 @@
+{
+ "name": "HGIT",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T07:03:46.840545+00:00",
+ "official_url": "http://www.hgcx.cn/",
+ "identified_by": "search:ddgs:bing:HGIT",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "info@hgcx.cn",
+    "url": "https://www.hgcx.cn",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@hgcx.cn",
+    "url": "https://www.hgcx.cn/index.php?p=about&lanmu=3",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@hgcx.cn",
+    "url": "https://www.hgcx.cn/index.php?p=about&id=2&lanmu=3",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@hgcx.cn",
+    "url": "https://www.hgcx.cn/index.php?p=about&id=1&lanmu=3",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@hgcx.cn",
+    "url": "https://www.hgcx.cn/index.php?p=about&id=6&lanmu=3",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@hgcx.cn",
+    "url": "https://www.hgcx.cn/index.php?p=about&id=7&lanmu=3",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@hgcx.cn",
+    "url": "https://www.hgcx.cn/index.php?p=about&id=8&lanmu=3",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "2025年7月時点で、西日本",
+    "url": "https://www.kuhp.kyoto-u.ac.jp/department/division/pdf/cgu/HGiT-N_20251008.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "遺伝性消化管腫瘍診療に対する多施設ネットワークの試み／日本臨床腫瘍学会｜医師向け医療ニュースはケアネット",
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "pass": 3
+   },
+   {
+    "quote": "日本語で検索できるPubMed、原著の管理・保存が簡単",
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "pass": 3
+   },
+   {
+    "quote": "日本の急性虫垂炎診療、10年間でどう変わったか？全国NDB解析／JDDW2026",
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "pass": 3
+   },
+   {
+    "quote": "冬の室温、「寒さ」より「○○」が血圧への影響大？／日本高血圧学会",
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "pass": 3
+   },
+   {
+    "quote": "遺伝性消化管腫瘍診療に対する多施設ネットワークの試み／日本臨床腫瘍学会",
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "pass": 3
+   },
+   {
+    "quote": "遺伝性消化器がん（HGC）における多施設多職種ネットワークの取り組みについて、第22回日本臨床腫瘍学会学術集会（JSMO2025）で富山大学の安藤 孝将氏が発表した",
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail：kyotocgu@gmail.com（遺伝子診療部）",
+    "url": "https://www.kuhp.kyoto-u.ac.jp/department/division/pdf/cgu/HGiT-N_20251008.pdf",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "乳がん診療Frontline ： 乳がん診療の最前線",
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "pass": 3
+   },
+   {
+    "quote": "over the twelve months to Sep 30, 2026, up 33.7% from the prior twelve months.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust reported a net loss of $41.7M over the trailing 12 months to September 30, 2026, and in fiscal year 2025 it reported a net income of $17.3M, with a net profit margin of 4.1%.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "FY2025's accounting profit returned",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "reported improvement is occurring alongside greater creditor financing",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Leverage and asset productivity therefore matter more than sales margin alone",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "of net profit, showing how financing costs absorb much of the accounting improvement.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust passes 6 of 8 computable financial strength tests (1 of the nine could not be computed from available data). All 4 profitability signals pass (positive income, cash flow, and earnings quality), 1 of 2 leverage/liquidity signals pass, 1 of 2 operating efficiency signals passes.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "For every $1 of reported earnings, Hines Global Income Trust generates $3.16 in operating cash flow ($54.7M OCF vs $17.3M net income). This indicates profits are well-supported by actual cash generation, not accounting adjustments.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust generated $137.2M in revenue in Q3 2026. This represents an increase of 28.7% from the same quarter a year earlier. Against the prior quarter it is up 5.7%.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust reported a net loss of $21.3M in Q3 2026. The change from the same quarter a year earlier is not meaningful, because that figure was zero or negative. The change from the prior quarter is not meaningful, because that quarter’s figure was zero or negative.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": ") in Q3 2026. The change from the same quarter a year earlier is not meaningful, because that figure was zero or negative. The change from the prior quarter is not meaningful, because that quarter’s figure was zero or negative.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "in Q3 2026, representing cash available after",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": ". The change from the same quarter a year earlier is not meaningful, because that figure was zero or negative. Against the prior quarter it is down 63.7%.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust had 326M shares outstanding in Q3 2026. This represents an increase of 10.4% from the same quarter a year earlier. Against the prior quarter it is up 2.0%.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "was 60.2% in Q3 2026, indicating the percentage of revenue retained after direct costs. This is down 1.0 percentage points from the same quarter a year earlier. Against the prior quarter it is down 0.6 percentage points.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "was -15.5% in Q3 2026, showing the share of revenue converted to profit. This is up 3.6 percentage points from the same quarter a year earlier. Against the prior quarter it is down 8.7 percentage points.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "was -1.0% in Q3 2026: one quarter's net income over shareholder equity, not annualized. That is unchanged from the same quarter a year earlier. Against the prior quarter it is down 0.6 percentage points.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust spent $67.3M on share buybacks in Q3 2026, returning capital to shareholders by reducing shares outstanding. This represents an increase of 20.4% from the same quarter a year earlier. Against the prior quarter it is down 3.5%.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "in Q3 2026, funding long-term assets and infrastructure. This represents a decrease of 73.2% from the same quarter a year earlier. Against the prior quarter it is down 16.7%.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Depreciation & Amortization",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust generated $425.2M in revenue in fiscal year 2025. This represents an increase of 21.9% from the prior fiscal year. Over the trailing 12 months, Q4 FY2025 through Q3 FY2026, the same line adds up to $523.7M in revenue. The table below carries 12 fiscal years, from 2014 to 2025, and the quarters Hines Global Income Trust has filed alongside them.",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HGIT【HGIT】会社概要・企業情報 - moomoo証券 — HGIT【HGIT】の企業情報・会社概要を掲載。 設立年、業種、事業内容、所在地、時価総額、従業員数など、投資判断に必要な基礎データをわかりやすく整理。 moomoo証券が提供する信頼性の高い銘柄情報です。",
+    "url": "https://www.moomoo.com/ja/stock/HGIT-US/company",
+    "pass": 3
+   },
+   {
+    "quote": "京大病院 遺伝性消化管腫瘍診療 ネットワークのご紹介 — 私たちは、多くの病院が協力する診療ネットワーク 〈HGiT-N〉を構築し、遺伝カウンセリングや遺伝学的検査、内視鏡検査や治療など、遺伝性消化器腫瘍に関する専門的医療を提供しています。 ぜひ 私たちにご相談ください。",
+    "url": "https://www.kuhp.kyoto-u.ac.jp/department/division/pdf/cgu/HGiT-N_20251008.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "山田敦先生が中心になって立ち上げた遺伝性消化器腫瘍診療ネットワー... — Oct 14, 2025 · お知らせ 山田敦先生が中心になって立ち上げた遺伝性消化器腫瘍診療ネットワーク Hereditary Gastrointestinal Tumor Network (HGiT-N)の案内ページが完成しました。 2025年10月14日 ホーム お知らせ",
+    "url": "https://oncology.kuhp.kyoto-u.ac.jp/post-2246/",
+    "pass": 3
+   },
+   {
+    "quote": "HGiT by RAMPF,Dispensing system, PU foam dispensing machine ... — RAMPF Dispensing Technology (Dalian) Co., Ltd. (HGiT by RAMPF) is a new high-tech enterprise devoting to innovation and research and development established in 2003 with business covering many countries all over the world.",
+    "url": "http://www.hgcx.cn/en/",
+    "pass": 3
+   },
+   {
+    "quote": "HGiT by RAMPF,Dispensing system, PU foam dispensing machine ... — Customer’s satisfaction is the most critical factor to determine our success. Only customer’s success can bring us a better future. We provide customers with rapid, complete, high-quality solutions and services. Due diligence is the base of our foundation. Innovation is an inexhaustible motive force of our development.",
+    "url": "http://www.hgcx.cn/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust (HGIT) Financials FY2025: Revenue ... — Sep 30, 2026 · Hines Global Income Trust (HGIT) reported $425.2M in revenue, $17.3M net income (EPS $0.06) and a 62.0% gross margin for FY2025, and a $41.7M net loss over the trailing 12 months to September 30, 2026.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust (HGIT) Revenue 2025: $425.2M, up 21 ... — Hines Global Income Trust (HGIT) reported $425.2M in revenue for fiscal year 2025, up 21.9% from the year before. The trailing 12 months come to $523.7M in revenue.",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust Inc. (HGIT) Financial Statements ... — Hines Global Income Trust Inc. reported revenue of $425.2M for fiscal 2025 (year ending December 2025), up 21.9% from $348.9M in fiscal 2024. Net income was $17.3M and diluted earnings per share $0.06.",
+    "url": "https://www.open10k.com/HGIT",
+    "pass": 3
+   },
+   {
+    "quote": "HGIT (Hines Global Income Trust, Inc.) Financial Statements ... — Hines Global Income Trust, Inc. reported $523.7M in revenue and a net loss of $41.70M for the trailing twelve months ended September 30, 2026 (up 28.7% year over year), with a 61.0% gross margin and a 7.6% operating margin.",
+    "url": "https://convexityos.com/fundamentals/HGIT",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Hines Global Income Trust (HGIT) Financials FY2025: Revenue $425.2M, Net Income $17.3M, TTM Net Loss $41.7M | Income Statement & Balance Sheet",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Each column of the statement tables below links to the filing it was taken from, and every filing is listed on the",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust (HGIT) reported $523.7M in revenue",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "while revenue increased",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust generated $137.2M in revenue in Q3 2026. This represents an increase of 28.7% from the same quarter a year earlier. Against the prior quarter it is up 5.7%.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "was 60.2% in Q3 2026, indicating the percentage of revenue retained after direct costs. This is down 1.0 percentage points from the same quarter a year earlier. Against the prior quarter it is down 0.6 percentage points.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "was -15.5% in Q3 2026, showing the share of revenue converted to profit. This is up 3.6 percentage points from the same quarter a year earlier. Against the prior quarter it is down 8.7 percentage points.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Figures in USD, abbreviated K (thousand), M (million), B (billion), T (trillion). Negative values carry a minus sign and red type. Each change compares the year with the year before it, and each quarter with the same quarter a year earlier.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Not reported in any period shown, so not listed: Cost of Revenue, R&D Expenses.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Not reported in any period shown, so not listed: Cost of Revenue, R&D Expenses, Operating Income, EBITDA.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Not reported in any period shown, so not listed: Current Assets, Short-Term Investments, Inventory, Accounts Receivable, Long-Term Investments, Goodwill, Current Liabilities, Non-Current Liabilities.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Not reported in any period shown, so not listed: Current Assets, Short-Term Investments, Inventory, Accounts Receivable, Long-Term Investments, Goodwill, Current Liabilities, Non-Current Liabilities, Retained Earnings.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Not reported in any period shown, so not listed: Stock-Based Compensation.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Not reported in any period shown, so not listed: Current Ratio.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Not reported in any period shown, so not listed: Operating Margin, Current Ratio.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Reported as filed but not readable as a share of revenue in the periods where the ratio runs further from zero than a revenue base allows; no change figure is given where either compared period is one of those: Operating Margin, Net Margin, FCF Margin.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Reported as filed but not readable as a share of revenue in the periods where the ratio runs further from zero than a revenue base allows; no change figure is given where either compared period is one of those: Net Margin.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Debt-to-equity was 1.20 for fiscal year 2025. We compute it as long-term debt divided by total shareholder equity, where long-term debt is the noncurrent part of the company’s borrowings, so debt due within the next twelve months is not counted.",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Top stocks by Revenue",
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust (HGIT) Revenue 2025: $425.2M, up 21.9% | Annual & Quarterly",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust (HGIT) Revenue by Year",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Hines Global Income Trust generated $425.2M in revenue in fiscal year 2025. This represents an increase of 21.9% from the prior fiscal year. Over the trailing 12 months, Q4 FY2025 through Q3 FY2026, the same line adds up to $523.7M in revenue. The table below carries 12 fiscal years, from 2014 to 2025, and the quarters Hines Global Income Trust has filed alongside them.",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "HGIT Revenue by Fiscal Year",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "HGIT Revenue by Quarter",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue is what the company earned from the goods and services it delivered over the period, which can differ from what it billed or collected in those months, and it is counted before any cost of running the business comes out of it.",
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dalian Huagong (@HGITHGIT) / Posts / X Apr 23, 2016 · Dalian Huagong (@HGITHGIT) - Posts - gasket sealing machine manufacture | X (formerly Twitter)",
+    "url": "https://x.com/HGITHGIT",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hgcx.cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgcx.cn/index.php?p=about&lanmu=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgcx.cn/index.php?p=about&id=2&lanmu=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgcx.cn/index.php?p=about&id=1&lanmu=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgcx.cn/index.php?p=about&id=6&lanmu=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgcx.cn/index.php?p=about&id=7&lanmu=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgcx.cn/index.php?p=about&id=8&lanmu=3",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.moomoo.com/ja/stock/HGIT-US/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuhp.kyoto-u.ac.jp/department/division/pdf/cgu/HGiT-N_20251008.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://oncology.kuhp.kyoto-u.ac.jp/post-2246/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carenet.com/news/general/carenet/60400",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%95%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ebay.com/str/hitjapanvideogamesandanime",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ebay.com/shop/hitjapan?_nkw=hit-japan",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/hit_japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://global.hitachi-solutions.com/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/products/it/case/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachivantara.com/en-us/company/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stocktitan.net/financials/HGIT/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/github/__v4z5awWwNuU3eztPR28GX_J2Z2nWaQqkEIbwSLUecQk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.open10k.com/HGIT",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HGITHGIT",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HGIT",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Hitomi",
+    "https://grokipedia.com/page/tnfsf18",
+    "http://www.hgcx.cn/en/",
+    "https://github.com/",
+    "https://www.hinesglobalincometrust.com/",
+    "https://git-scm.com/",
+    "https://github.com/login",
+    "https://www.hinesglobalincometrust.com/performance",
+    "https://git-scm.com/install/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HGIT 日本 導入",
+   "results": [
+    "https://www.moomoo.com/ja/stock/HGIT-US/company",
+    "https://www.kuhp.kyoto-u.ac.jp/department/division/pdf/cgu/HGiT-N_20251008.pdf",
+    "https://oncology.kuhp.kyoto-u.ac.jp/post-2246/",
+    "https://www.carenet.com/news/general/carenet/60400",
+    "https://dotai.jp/times/articles/251",
+    "https://japan-ai.co.jp/media/8637/",
+    "https://gitjapan.git-inc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HGIT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日立グローバルライフソリューションズ",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.toshin-dental.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HGIT Japan",
+   "results": [
+    "https://www.ebay.com/str/hitjapanvideogamesandanime",
+    "http://www.hgcx.cn/en/",
+    "https://www.ebay.com/shop/hitjapan?_nkw=hit-japan",
+    "https://www.instagram.com/hit_japan/",
+    "https://hit-japan.com/",
+    "https://www.ghitfund.org/",
+    "https://www.hinesglobalincometrust.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HGIT manufacturing customer case study",
+   "results": [
+    "https://global.hitachi-solutions.com/customer-stories/",
+    "https://www.hitachi.com/products/it/case/index.html",
+    "https://www.hitachivantara.com/en-us/company/customer-stories",
+    "http://www.hgcx.cn/en/",
+    "https://www.hitachi.com/en-us/insights/customer-stories/",
+    "https://www.hitachi-iesa.com/resources/client-success",
+    "https://www.microsoft.com/en/customers/story/18814-hitachi-solutions-microsoft-fabric"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HGIT white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HGIT founded funding employees revenue",
+   "results": [
+    "https://www.stocktitan.net/financials/HGIT/",
+    "https://tracxn.com/d/companies/github/__v4z5awWwNuU3eztPR28GX_J2Z2nWaQqkEIbwSLUecQk",
+    "https://www.stocktitan.net/financials/HGIT/revenue/",
+    "https://www.open10k.com/HGIT",
+    "https://convexityos.com/fundamentals/HGIT",
+    "https://prospeo.io/c/github-revenue",
+    "https://tickerfacts.com/stocks/HGIT",
+    "https://hub-equity.com/company/HGIT",
+    "https://companypaisa.com/company/HGIT",
+    "https://www.hinesglobalincometrust.com/performance"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com HGIT",
+   "results": [
+    "https://www.hinesglobalincometrust.com/",
+    "http://www.hgcx.cn/en/",
+    "https://www.hinesglobalincometrust.com/performance",
+    "https://github.com/",
+    "https://git-scm.com/",
+    "https://git-scm.com/install/",
+    "https://github.com/login"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HGIT",
+   "results": [
+    "https://www.hinesglobalincometrust.com/",
+    "http://www.hgcx.cn/en/",
+    "https://www.hinesglobalincometrust.com/performance",
+    "https://github.com/",
+    "https://git-scm.com/",
+    "https://git-scm.com/install/",
+    "https://github.com/login"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HGIT",
+   "results": [
+    "https://www.hinesglobalincometrust.com/",
+    "http://www.hgcx.cn/en/",
+    "https://www.hinesglobalincometrust.com/performance",
+    "https://github.com/",
+    "https://git-scm.com/",
+    "https://git-scm.com/install/",
+    "https://github.com/login"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HGIT",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HGIT note 社長",
+   "results": [
+    "https://ja.m.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://jp.linkedin.com/in/yoshihito-kita-625852100",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "HGIT X 投稿",
+   "results": [
+    "https://x.com/HGITHGIT",
+    "https://github.com/HGit-X/",
+    "https://x.com/",
+    "https://github.com/HaoChenXX/HIT-journal-tex",
+    "https://qiita.com/Taira0222/items/857177b14f469040d874",
+    "https://zenn.dev/masuda1112/articles/2024-10-27-post-x-by-github-actions",
+    "https://blog.csdn.net/weixin_39553363/article/details/104112561",
+    "https://qiita.com/Taira0222/items/9766a095785a467367b0",
+    "https://blog.csdn.net/pink/article/details/154762572",
+    "https://note.com/tsuchi278/n/nc8d73e342450"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索13回）"
+ }
+}

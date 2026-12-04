@@ -8,794 +8,8 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-02T07:47:32.506524+00:00",
+ "researched_at": "2026-12-04T06:42:53.327068+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "名寄せロジックは、現状把握→照合キー→前処理→アルゴリズムと閾値→検証の順に設計します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この順を飛ばしてアルゴリズムから選ぶと、自社のデータに合わない照合ルールができあがり、精度と運用の手間の両方で手戻りが出ます",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "so that they can estimate the performance of different matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "the performance estimated in this way is only meaningful if both",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "metrics and evaluation strategies that try to estimate matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "viations from the majority votes can be used to estimate the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "データ棚卸しから始め、判定を正解例で検証し、段階的に移行して定着させます",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "正解例での検証と段階移行を経ると、誤統合を抑えた共通ID基盤につながります",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "開発に入る前に、現状データを調べ、判定基準を検証しておくと安全です",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "完全一致、ルール一致、あいまい一致の判定を検証します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "業務担当者が正解ラベルを付け、結果と照合します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "データ棚卸し、正解例での判定検証、段階移行、運用定着の順に進めます",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "移行作業と継続システムでは費用の前提が異なるため、規模や追加作業を含めた推定レンジを確認します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：数万〜数十万件、CSV数本、標準的な氏名・住所・電話番号の正規化と候補リスト作成なら、50万〜300万円程度が推定レンジです",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "たとえば、小規模なら月5万〜30万円、中規模なら月30万〜100万円以上が予算上の推定レンジです",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "実際の料金は、必ず提案書の前提条件と照合します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "あわせて、安全な提供方法と検証用サンプルを準備します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "さらに、開発・検証・本番の分離や保持期限を確認します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そのため、相場は目安として扱い、プロファイリングとサンプル検証のあとに個別見積もりへ進みます",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、停車地の方向指示詞を別フィールド化し、検証を繰り返して精度を高めます",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "停車地の方向指示詞を別フィールド化し検証を繰り返す",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ロジスティック回帰は線形モデルで高速かつ解釈しやすく、データ量が少ない場合の初期検証に適しています",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "クロスバリデーションで精度を検証し、F1スコアやPrecision、Recallを指標に評価します",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "F1スコア、Precision、Recallで精度検証",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "具体的には、日次や週次でのデータ抽出後にクレンジングとマッチングを実施し、結果を検証して改善を繰り返します",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "今回は以前から温めていた課題「テキスト分類（名寄せ）作業、生成AIでなんとか楽にできないか？」を解決するため、Databricksを使っていろいろ検証した過程を記事にしました",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "fers are for the same real-world product) of the clusters estimated",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "pairs in total. Overall, the noise level in the sample is estimated",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "5つのアルゴリズムと照合キー戦略の組み合わせが、企業データ運用の上限を決めます",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "基本の仕組み・5つのマッチングアルゴリズム・設計5ステップ・前処理（正規化・クレンジング）・照合キー戦略・精度を高める運用ポイント・ツール活用・アルゴリズム別の精度コスト比較・ROBOT PAYMENT事例・SalesNow MCPによる自然言語実装・着手前チェックリストまでを順に扱います",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SFAやCRMの顧客データを企業データと突き合わせ、重複と表記ゆれを解消します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "名寄せロジックは、大きく分けて「前処理（正規化）」「照合（マッチング）」「判定（統合/非統合の決定）」の3層構造で成り立っています",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第2層：照合",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "完全一致方式とは、照合対象の文字列が一字一句同じ場合のみ「一致」と判定するマッチング方式です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "類似度スコアリング方式とは、複数の照合項目（企業名・住所・電話番号など）をそれぞれスコア化し、加重合計で総合スコアを算出するマッチング方式です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SalesNowの名寄せ機能では、独自のJCコードを基準に、企業名・法人番号・住所・電話番号などを組み合わせて照合しており、SFA連携時の名寄せ率は平均92%超です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "名寄せAIとは？機械学習による照合精度向上と活用法を解説",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "名寄せロジックの設計とは、自社のデータ特性に合わせて最適な照合ルールを構築するプロセスです",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "具体的には、レコード総数、重複の推定件数、表記ゆれの頻出パターン、欠損項目の割合を調査します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ2：照合キーの選定",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "レコード同士を比較するときに「どの項目を見るか」を決めるのが照合キーです",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "代表的な照合キーには、法人番号・企業名・住所・電話番号・メールアドレスのドメインなどがあります",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "照合キーの選定では、「一意性」「データ充足率」「表記安定性」の3つの基準で評価します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "so that they can estimate the performance of different matching",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the performance estimated in this way is only meaningful if both",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "metrics and evaluation strategies that try to estimate matching",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "viations from the majority votes can be used to estimate the",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Tejan Dargar - Head - Treasury & Capital Markets | LinkedInAsma Ahmed - Software Engineer | CS Sheridan | Full-Stack ...Entity Resolution at Scale: Probabilistic Matching Techniques ...How QA Strengthens Your Data Foundation Through Better MDM ...Advanced Entity Matching in Financial AI using LLM ... - LinkedIn Nov 1, 2018 · Head - Treasury & Capital Markets · I am a Capital Markets leader with a ",
-    "url": "https://in.linkedin.com/in/tejan-dargar",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "実践事例：ROBOT PAYMENTが名寄せ率を3倍に引き上げ、ハウスリストの掘り起こしの土台を整えた取り組み",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "あわせて従業員数・売上・業界の3項目では、比較した他3社の企業データベースツールの中でSalesNowの付与率が最も高い結果でした",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "figure shows the ground truth matches that Examplerun-1 found",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "and Examplerun-2 did not find.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "detect when a pair of records is a duplicate. An example rule in the",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "other hand, are trained by domain experts who label example pairs",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "To find the best matching solution for a specific use case and to help",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "having a high relevance for common use cases, such as fine-tuning",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "industry use cases with datasets lacking a ground truth.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "algorithm specific to the use case can be applied [20, 31].",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "about matching solutions in Section 4. Finally, we showcase Snow-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "tuality, sparsity, development set size , and corner cases [49]. Such",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ration dashboard to analyze matching results, for example the influ-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "its use-cases are rather limited, as it also does not allow general",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "called corner cases [49] to push matching solutions to their limits",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "be compatible with the objectives of the evaluation. For example,",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "the real-world scenario as defined by the use case (e.g., matching",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "業務担当者が正解ラベルを付け、結果と照合します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "12〜24か月以上のケースがあります",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "特に、データ調査と、名寄せ結果を各システムに戻す連携では、工数が増えやすくなります",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Hakkyの案件事例や提供するソリューションを確認する",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、住所の表記ゆれや名前の略称などを識別し、重複を排除します",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "単純な文字列比較では、例えば「丁目」や「番地」の違い、略称やスペースの有無などに対応できません",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "データの正確性を向上させ、効率的なマーケティング戦略を構築するための具体的な方法や成功事例も紹介しているので、ぜひ参考にしてください",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、停車地の方向指示詞を別フィールド化し、検証を繰り返して精度を高めます",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ChatGPTを活用した名寄せ手法｜業種別事例とAPI設計ポイント解説 | Hakky Handbook",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "表記揺れの正規化や多言語データ統合により作業時間を約80％削減した事例を紹介しています",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、Precisely Trilliumなどのツールを用いて全角・半角の統一や表記揺れの解消を行います",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特許スクリーニングをAIで効率化｜最大80％の工数削減事例と導入メリット | Hakky Handbook",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "実例として、1,000件の分析を40時間から8時間に短縮し80％の工数削減を実現した事例を紹介します",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、Jaccard係数とNGramを組み合わせることでF1スコアが約10%向上し、GridSearchでSVMのC値やgammaを最適化するとさらに7%改善します",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アンサンブル学習でkNNとSVMを組み合わせるとF1スコアが0.94に達する事例もあります",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "具体的には、日次や週次でのデータ抽出後にクレンジングとマッチングを実施し、結果を検証して改善を繰り返します",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Human-in-the-loopの活用により、機械処理で判別が難しいケースを人手で確認し、誤判定を減らすことが可能です",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "生成AIプラットフォームも注目されており、将来的な活用が期待されますが、具体的な数値事例はまだ少ない状況です",
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "tion of multiple factors such as the amount of corner-case pairs,",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "are (i) amount of corner-cases (ii) generalization to unseen enti-",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "training examples. Current benchmarks usually represent sin-",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ferent fractions of corner-cases. Such multi-dimensionality would",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "important role in many use cases, e.g. new products frequently",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3. Examples per Entity:Some of the widely used benchmarks",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "are matching use cases that do not require being able to match",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "use cases, it can be more appropriate to treat entity matching as",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "corner-cases, (ii) fraction of unseen entities in the test set, and (iii)",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Figure 1: Example of hard and easier matching and non-matching offer pairs from WDC Products. Hard matches (non-",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "simple variants containing only a low amount of corner-cases",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "system to match corner-cases involving unseen entities while",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "for the seen entities only a small amount of training examples",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "cially for modeling the corner-case and robustness dimensions,",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "gories. Figure 1 shows examples of hard and easy matches and",
-    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "実践事例：ROBOT PAYMENTが名寄せ率3倍に引き上げハウスリスト掘り起こしで成果を上げた取り組み",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "基本の仕組み・5つのマッチングアルゴリズム・設計5ステップ・前処理（正規化・クレンジング）・照合キー戦略・精度を高める運用ポイント・ツール活用・アルゴリズム別の精度コスト比較・ROBOT PAYMENT事例・SalesNow MCPによる自然言語実装・着手前チェックリストまでを順に扱います",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "BtoB営業の現場では、CRM・SFA・MAなど複数のシステムにデータが分散しているケースが一般的です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AI・機械学習方式とは、過去の名寄せ事例を学習データとして、同一判定のパターンをアルゴリズムに自動学習させるマッチング方式です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ある調査では、営業担当者がデータの重複確認や修正に1人あたり週平均2.5時間を費やしているという結果も出ています",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "法人番号は一意性が高く最も信頼性の高いキーですが、データベースに法人番号が含まれていないケースも多いため、複数のキーを組み合わせる設計が現実的です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第一・第二照合キーで判定できないケースには、補助照合キーを活用します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たとえば、グループ企業を誤って統合してしまうケースが多発する場合は、「社名に『グループ』『ホールディングス』を含む場合は住所一致を必須条件にする」といったルールを追加します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "名寄せロジックの高度化を起点とした掘り起こし施策の結果、新規受注企業の30%がハウスリストの掘り起こしから生まれるようになりました",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SalesNow導入事例 株式会社ROBOT PAYMENT",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SalesNow導入事例ページ（株式会社ROBOT PAYMENT）",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "figure shows the ground truth matches that Examplerun-1 found",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "and Examplerun-2 did not find.",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "detect when a pair of records is a duplicate. An example rule in the",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "other hand, are trained by domain experts who label example pairs",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "To find the best matching solution for a specific use case and to help",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "having a high relevance for common use cases, such as fine-tuning",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "industry use cases with datasets lacking a ground truth.",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "algorithm specific to the use case can be applied [20, 31].",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "about matching solutions in Section 4. Finally, we showcase Snow-",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "tuality, sparsity, development set size, and corner cases [49]. Such",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ration dashboard to analyze matching results, for example the influ-",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "its use-cases are rather limited, as it also does not allow general",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "called corner cases [49] to push matching solutions to their limits",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "be compatible with the objectives of the evaluation. For example,",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the real-world scenario as defined by the use case (e.g., matching",
-    "url": "https://d-nb.info/1351217534/34",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "partition. While this technique is unbiased, it may also only",
@@ -1092,6 +306,14 @@
     "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
     "first_seen": "2026-11-05"
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tejan Dargar - Head - Treasury & Capital Markets | LinkedInAsma Ahmed - Software Engineer | CS Sheridan | Full-Stack ...Entity Resolution at Scale: Probabilistic Matching Techniques ...How QA Strengthens Your Data Foundation Through Better MDM ...Advanced Entity Matching in Financial AI using LLM ... - LinkedIn Nov 1, 2018 · Head - Treasury & Capital Markets · I am a Capital Markets leader with a ",
+    "url": "https://in.linkedin.com/in/tejan-dargar",
+    "pass": 3,
+    "first_seen": "2026-11-06"
    }
   ],
   "手順・やり方": [
@@ -1581,387 +803,7 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/zephel01/n/n37a4b9cb8284",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/humble_dog9839/n/n6c559d5d96e2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nonoonenono/n/n4de1731386e6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/michibikugroup/n/n138dc00939ca",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/drunk_as_a_fish/n/nddc9b7e7c419",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/paguinu/n/n7fb9c4dbbaa0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/atstream/n/n15ddcade7e85",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/atstream/n/na4971a88118f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/humanome/n/n9e9b0f152c1b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.datarobot.com/jp/blog/inbalanceddata/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scisoken.com/t-00072/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.uis-inf.co.jp/products/dins/column/column_learning.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://annotation.brycen.co.jp/column-detail42",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/machine-learning-2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://usonar.co.jp/blog/6258.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://media.tcdigital.jp/ai-knowledge-flow/articles/ai-record-linkage-strategy/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://salesnow.jp/media/125/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ldbcouncil.org/post/elements-of-instance-matching-benchmarks-a-short-overview/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://arxiv.org/html/2511.22832",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.uni-mannheim.de/dws/news/billigerde-products-bilingual-entity-matching-benchmark-released/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://amperity.com/blog/three-commonly-overlooked-challenges-in-entity-matching-and-how-were-overcoming-them",
-    "status": "ok",
-    "method": "browser"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） site:note.com",
-   "results": [
-    "https://note.com/zephel01/n/n37a4b9cb8284",
-    "https://note.com/humble_dog9839/n/n6c559d5d96e2",
-    "https://note.com/nonoonenono/n/n4de1731386e6",
-    "https://note.com/michibikugroup/n/n138dc00939ca",
-    "https://note.com/drunk_as_a_fish/n/nddc9b7e7c419",
-    "https://note.com/paguinu/n/n7fb9c4dbbaa0",
-    "https://note.com/nonoonenono/n/n0ba7ecdd9da0",
-    "https://note.com/gati_suraimu/n/n1e02b198642e",
-    "https://note.com/frievea/n/nd4c7044918f4",
-    "https://note.com/tsukamoto/n/nde90adca6845"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） note",
-   "results": [
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://note.com/humanome/n/n9e9b0f152c1b",
-    "https://lab.ludashi.com/evaluation/article/54",
-    "https://note.com/lively_swan2582/n/n915bf36ed75c",
-    "https://note.com/gati_suraimu/n/n1e02b198642e",
-    "https://note.com/tender_hawk4482/n/ne99993b74788"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） やり方",
-   "results": [
-    "https://www.youtube.com/watch?v=OvZHAIZyV5c",
-    "https://www.datarobot.com/jp/blog/inbalanceddata/",
-    "https://scisoken.com/t-00072/",
-    "https://www.uis-inf.co.jp/products/dins/column/column_learning.html",
-    "https://annotation.brycen.co.jp/column-detail42",
-    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://data-viz-lab.com/machine-learning-2",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://milab.mi-6.co.jp/article/t0017",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） 事例",
-   "results": [
-    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://usonar.co.jp/blog/6258.html",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
-    "https://www.datarobot.com/jp/blog/inbalanceddata/",
-    "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
-    "https://media.tcdigital.jp/ai-knowledge-flow/articles/ai-record-linkage-strategy/",
-    "https://salesnow.jp/media/125/",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "entity matching benchmark corner cases threshold gold standard",
-   "results": [
-    "https://ldbcouncil.org/post/elements-of-instance-matching-benchmarks-a-short-overview/",
-    "https://arxiv.org/html/2511.22832",
-    "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
-    "https://www.uni-mannheim.de/dws/news/billigerde-products-bilingual-entity-matching-benchmark-released/",
-    "https://amperity.com/blog/three-commonly-overlooked-challenges-in-entity-matching-and-how-were-overcoming-them",
-    "https://www.greshamtech.com/blog/solving-the-entity-matching-challenge",
-    "https://parallel.ai/articles/entity-matching",
-    "https://www.youtube.com/watch?v=nlKE4gvJjMo",
-    "https://fuzzy.direct/build-gold-standard-dataset-entity-resolution"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:note.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
-   "results": [
-    "https://note.com/humble_dog9839/n/n6c559d5d96e2",
-    "https://note.com/nonoonenono/n/n4de1731386e6",
-    "https://note.com/michibikugroup/n/n138dc00939ca",
-    "https://note.com/nonoonenono/n/n0ba7ecdd9da0",
-    "https://note.com/drunk_as_a_fish/n/nddc9b7e7c419",
-    "https://note.com/paguinu/n/n7fb9c4dbbaa0",
-    "https://note.com/frievea/n/nd4c7044918f4",
-    "https://note.com/kagawatomo/n/n5425654d0f5d",
-    "https://note.com/shotar/n/n25128162862f",
-    "https://note.com/vivid_sheep6561/n/nd10555daaeca"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:x.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
-   "results": [
-    "https://x.com/shisyu_gaku/status/1811250497615269923",
-    "https://x.com/hhayashiss/status/2068967239894843745",
-    "https://x.com/matsuura_AI_oji/status/2078055480996565233",
-    "https://x.com/hiroki_daichi/status/2124416530964160546",
-    "https://x.com/shigoto_tools/status/2125555267282800847",
-    "https://x.com/IRASUTO_WAKARU/status/2040172493231808543",
-    "https://x.com/ai_neko6/status/2108760609450021073"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
-   "results": [
-    "https://www.linkedin.com/company/intelbras",
-    "https://jp.linkedin.com/pulse/why-data-definition-hard-md-aamir-iqbal?tl=ja",
-    "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7",
-    "https://jp.linkedin.com/posts/shoki-kato-22b505113_生成aiを活用したテキスト分類名寄せのアイデアdatabricks-qiita-activity-7199016694948773888-osWV",
-    "https://jp.linkedin.com/learning/microsoft-azure-ai-fundamentals-ai-900-machine-learning-fundamentals/4217106",
-    "https://jp.linkedin.com/posts/yutaro-endo_hubspotの名寄せと重複レコード統合マージで戻せないものと統合ルールの決め方-activity-7521394164933120000-uut9",
-    "https://jp.linkedin.com/learning/solidworks-2022-essential-training-the-basics-and-parts-modeling/3067554"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
-   "results": [
-    "https://www.facebook.com/nistep.japan/posts/humanities-and-social-sciences-communications%E3%81%AB%E8%AB%96%E6%96%87%E3%81%8C%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F49-%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E5%BD%93%E7%A0%94%E7%A9%B6%E6%89%80nistep%E7%AC%AC2%E7%A0%94%E7%A9%B6%E3%82%B0%E3%83%AB%E3%83%BC/1117883007050431/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 1
-  },
-  {
-   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） note 社長",
-   "results": [
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://note.com/note_tds/n/n595913f89c9f",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://researchmap.jp/nakashimay/presentations/55368050",
-    "https://data-viz-lab.com/machine-learning-2",
-    "https://usonar.co.jp/blog/b_1935.html",
-    "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://note.com/tender_hawk4482/n/ne99993b74788"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） X 投稿",
-   "results": [
-    "https://lab.ludashi.com/evaluation/article/59",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.amed.go.jp/content/000034153.pdf",
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://datachemeng.com/how_to_set_threshold_of_ad/",
-    "https://researchmap.jp/nakashimay/presentations/55368050",
-    "https://zenn.dev/seya/articles/ba06e37d226182",
-    "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2023/data/html/program/pdf/E-004.pdf",
-    "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2022/11/20221206.pdf",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "entity matching benchmark corner cases threshold gold standard site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/lorihe11",
-    "https://uk.linkedin.com/in/petarvelickovic",
-    "https://www.linkedin.com/posts/fernando-martinez-urrutia_acs-talks-you-missed-how-ai-is-transforming-activity-7507851848750391296-VZYJ",
-    "https://www.linkedin.com/in/drjuliapenfield",
-    "https://www.linkedin.com/in/josh-narode-442b2b6",
-    "https://www.linkedin.com/in/jahanvi-kolte",
-    "https://www.linkedin.com/in/julian-colbert-61b54619a",
-    "https://www.linkedin.com/in/soham-tiwari",
-    "https://www.linkedin.com/posts/akshay-pachaar_jev-vs-laya-clearly-explained-a-faster-activity-7513634624665849856-ZDVA",
-    "https://www.linkedin.com/in/krishnabc"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "突き合わせ・推定": [
    {
     "quote": "名寄せロジックは、現状把握→照合キー→前処理→アルゴリズムと閾値→検証の順に設計します",
@@ -2016,6 +858,270 @@
     "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
     "pass": 3,
     "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "データ棚卸しから始め、判定を正解例で検証し、段階的に移行して定着させます",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "正解例での検証と段階移行を経ると、誤統合を抑えた共通ID基盤につながります",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "開発に入る前に、現状データを調べ、判定基準を検証しておくと安全です",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "完全一致、ルール一致、あいまい一致の判定を検証します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "業務担当者が正解ラベルを付け、結果と照合します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "データ棚卸し、正解例での判定検証、段階移行、運用定着の順に進めます",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "移行作業と継続システムでは費用の前提が異なるため、規模や追加作業を含めた推定レンジを確認します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "：数万〜数十万件、CSV数本、標準的な氏名・住所・電話番号の正規化と候補リスト作成なら、50万〜300万円程度が推定レンジです",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "たとえば、小規模なら月5万〜30万円、中規模なら月30万〜100万円以上が予算上の推定レンジです",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "実際の料金は、必ず提案書の前提条件と照合します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "あわせて、安全な提供方法と検証用サンプルを準備します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "さらに、開発・検証・本番の分離や保持期限を確認します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そのため、相場は目安として扱い、プロファイリングとサンプル検証のあとに個別見積もりへ進みます",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、停車地の方向指示詞を別フィールド化し、検証を繰り返して精度を高めます",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "停車地の方向指示詞を別フィールド化し検証を繰り返す",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ロジスティック回帰は線形モデルで高速かつ解釈しやすく、データ量が少ない場合の初期検証に適しています",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "クロスバリデーションで精度を検証し、F1スコアやPrecision、Recallを指標に評価します",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "F1スコア、Precision、Recallで精度検証",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "具体的には、日次や週次でのデータ抽出後にクレンジングとマッチングを実施し、結果を検証して改善を繰り返します",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "今回は以前から温めていた課題「テキスト分類（名寄せ）作業、生成AIでなんとか楽にできないか？」を解決するため、Databricksを使っていろいろ検証した過程を記事にしました",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "fers are for the same real-world product) of the clusters estimated",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pairs in total. Overall, the noise level in the sample is estimated",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5つのアルゴリズムと照合キー戦略の組み合わせが、企業データ運用の上限を決めます",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "基本の仕組み・5つのマッチングアルゴリズム・設計5ステップ・前処理（正規化・クレンジング）・照合キー戦略・精度を高める運用ポイント・ツール活用・アルゴリズム別の精度コスト比較・ROBOT PAYMENT事例・SalesNow MCPによる自然言語実装・着手前チェックリストまでを順に扱います",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "SFAやCRMの顧客データを企業データと突き合わせ、重複と表記ゆれを解消します",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "名寄せロジックは、大きく分けて「前処理（正規化）」「照合（マッチング）」「判定（統合/非統合の決定）」の3層構造で成り立っています",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "第2層：照合",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "完全一致方式とは、照合対象の文字列が一字一句同じ場合のみ「一致」と判定するマッチング方式です",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "類似度スコアリング方式とは、複数の照合項目（企業名・住所・電話番号など）をそれぞれスコア化し、加重合計で総合スコアを算出するマッチング方式です",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "SalesNowの名寄せ機能では、独自のJCコードを基準に、企業名・法人番号・住所・電話番号などを組み合わせて照合しており、SFA連携時の名寄せ率は平均92%超です",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "名寄せAIとは？機械学習による照合精度向上と活用法を解説",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "名寄せロジックの設計とは、自社のデータ特性に合わせて最適な照合ルールを構築するプロセスです",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "具体的には、レコード総数、重複の推定件数、表記ゆれの頻出パターン、欠損項目の割合を調査します",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ステップ2：照合キーの選定",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "レコード同士を比較するときに「どの項目を見るか」を決めるのが照合キーです",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "代表的な照合キーには、法人番号・企業名・住所・電話番号・メールアドレスのドメインなどがあります",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "照合キーの選定では、「一意性」「データ充足率」「表記安定性」の3つの基準で評価します",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "so that they can estimate the performance of different matching",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the performance estimated in this way is only meaningful if both",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "dataset is unknown, these numbers have to be estimated. Heise",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "metrics and evaluation strategies that try to estimate matching",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Chaudhuri et al. [7] can estimate the quality of the whole match-",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "viations from the majority votes can be used to estimate the",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the ability to aggregate metrics. For example, to estimate costs, the",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
    }
   ],
   "実例": [
@@ -2120,213 +1226,754 @@
     "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
     "pass": 3,
     "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "partition. While this technique is unbiased, it may also only",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
    },
    {
-    "quote": "1. This technique has the advantage of unbiasedly representing",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "業務担当者が正解ラベルを付け、結果と照合します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "12〜24か月以上のケースがあります",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "特に、データ調査と、名寄せ結果を各システムに戻す連携では、工数が増えやすくなります",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "Hakkyの案件事例や提供するソリューションを確認する",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
+    "first_seen": "2026-11-06"
+   },
    {
-    "quote": "営業担当10人が各自1日1時間かけていた求人情報からのリスト作成も、SalesNowで自動で抽出できるようになっています",
+    "quote": "例えば、住所の表記ゆれや名前の略称などを識別し、重複を排除します",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "単純な文字列比較では、例えば「丁目」や「番地」の違い、略称やスペースの有無などに対応できません",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "データの正確性を向上させ、効率的なマーケティング戦略を構築するための具体的な方法や成功事例も紹介しているので、ぜひ参考にしてください",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、停車地の方向指示詞を別フィールド化し、検証を繰り返して精度を高めます",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ChatGPTを活用した名寄せ手法｜業種別事例とAPI設計ポイント解説 | Hakky Handbook",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "表記揺れの正規化や多言語データ統合により作業時間を約80％削減した事例を紹介しています",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、Precisely Trilliumなどのツールを用いて全角・半角の統一や表記揺れの解消を行います",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特許スクリーニングをAIで効率化｜最大80％の工数削減事例と導入メリット | Hakky Handbook",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "実例として、1,000件の分析を40時間から8時間に短縮し80％の工数削減を実現した事例を紹介します",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、Jaccard係数とNGramを組み合わせることでF1スコアが約10%向上し、GridSearchでSVMのC値やgammaを最適化するとさらに7%改善します",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アンサンブル学習でkNNとSVMを組み合わせるとF1スコアが0.94に達する事例もあります",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "具体的には、日次や週次でのデータ抽出後にクレンジングとマッチングを実施し、結果を検証して改善を繰り返します",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Human-in-the-loopの活用により、機械処理で判別が難しいケースを人手で確認し、誤判定を減らすことが可能です",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "生成AIプラットフォームも注目されており、将来的な活用が期待されますが、具体的な数値事例はまだ少ない状況です",
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "tion of multiple factors such as the amount of corner-case pairs,",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "are (i) amount of corner-cases (ii) generalization to unseen enti-",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "training examples. Current benchmarks usually represent sin-",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ferent fractions of corner-cases. Such multi-dimensionality would",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "important role in many use cases, e.g. new products frequently",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3. Examples per Entity:Some of the widely used benchmarks",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "are matching use cases that do not require being able to match",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "use cases, it can be more appropriate to treat entity matching as",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "corner-cases, (ii) fraction of unseen entities in the test set, and (iii)",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Figure 1: Example of hard and easier matching and non-matching offer pairs from WDC Products. Hard matches (non-",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "simple variants containing only a low amount of corner-cases",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "system to match corner-cases involving unseen entities while",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "for the seen entities only a small amount of training examples",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "cially for modeling the corner-case and robustness dimensions,",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "gories. Figure 1 shows examples of hard and easy matches and",
+    "url": "https://www.openproceedings.org/2024/conf/edbt/paper-14.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "実践事例：ROBOT PAYMENTが名寄せ率3倍に引き上げハウスリスト掘り起こしで成果を上げた取り組み",
     "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "with traditional profiling metrics and three new metrics for mea-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "solely on profiling benchmark datasets and grouped 21 benchmarks",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "according to five profiling metrics, namely schema complexity, tex-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "profiling metrics allow for better comparability of quality metrics",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "sidered. Moreover, profiling metrics that measure the difficulty or",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Frost supports a wide range of profiling metrics for measuring",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "dataset’s difficulty together with additional profiling dimensions.",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "real-world matching task. A suitability score based on profiling",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "[49] Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Benchmark",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "http://ceur-ws.org/Vol-1486/paper_43.pdf",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "データクレンジングとは？手順・Excelのやり方とAI活用の前提を解説",
+    "quote": "基本の仕組み・5つのマッチングアルゴリズム・設計5ステップ・前処理（正規化・クレンジング）・照合キー戦略・精度を高める運用ポイント・ツール活用・アルゴリズム別の精度コスト比較・ROBOT PAYMENT事例・SalesNow MCPによる自然言語実装・着手前チェックリストまでを順に扱います",
     "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "住所の表記ゆれとは？正規化の5つの手順とパターン一覧、社名（前株・後株）の統一ルール",
+    "quote": "BtoB営業の現場では、CRM・SFA・MAなど複数のシステムにデータが分散しているケースが一般的です",
     "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "formation on how to evaluate the performance. To answer the ques-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "AI・機械学習方式とは、過去の名寄せ事例を学習データとして、同一判定のパターンをアルゴリズムに自動学習させるマッチング方式です",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "the closure of such a result set could easily be created, this step",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "ある調査では、営業担当者がデータの重複確認や修正に1人あたり週平均2.5時間を費やしているという結果も出ています",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "consist of multiple steps [44]. Measuring the performance between",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "法人番号は一意性が高く最も信頼性の高いキーですが、データベースに法人番号が含まれていないケースも多いため、複数のキーを組み合わせる設計が現実的です",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "these steps, as supported by Frost, can provide useful insights for",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "第一・第二照合キーで判定できないケースには、補助照合キーを活用します",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "typically consists of the following steps:",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "たとえば、グループ企業を誤って統合してしまうケースが多発する場合は、「社名に『グループ』『ホールディングス』を含む場合は住所一致を必須条件にする」といったルールを追加します",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "duplicates [9, 18]. Typically, this step produces a final similarity",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "名寄せロジックの高度化を起点とした掘り起こし施策の結果、新規受注企業の30%がハウスリストの掘り起こしから生まれるようになりました",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "heterogeneity of datasets are a crucial step towards finding repre-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "SalesNow導入事例 株式会社ROBOT PAYMENT",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "framework [13] and provides 46 datasets, 20 matching solutions",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "SalesNow導入事例ページ（株式会社ROBOT PAYMENT）",
+    "url": "https://salesnow.jp/media/125/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "Some data matching execution frameworks also work as (par-",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "figure shows the ground truth matches that Examplerun-1 found",
+    "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "frameworks or do not use a framework at all. A newer approach to",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "and Examplerun-2 did not find.",
+    "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "et al. developed a method for this estimation [33].",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "detect when a pair of records is a duplicate. An example rule in the",
+    "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "provides a framework for aggregating soft KPIs and quality metrics",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "other hand, are trained by domain experts who label example pairs",
+    "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "To achieve this, Snowman optimizes every step of the evaluation",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "To find the best matching solution for a specific use case and to help",
+    "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "and Snowman a significant step in the direction of a standardized",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "having a high relevance for common use cases, such as fine-tuning",
+    "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "ing Record Linkage Methods . Technical Report wp-grlc-2012-01. German Record",
-    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "quote": "industry use cases with datasets lacking a ground truth.",
+    "url": "https://d-nb.info/1351217534/34",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "algorithm specific to the use case can be applied [20, 31].",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "about matching solutions in Section 4. Finally, we showcase Snow-",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "tuality, sparsity, development set size, and corner cases [49]. Such",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ration dashboard to analyze matching results, for example the influ-",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "its use-cases are rather limited, as it also does not allow general",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "called corner cases [49] to push matching solutions to their limits",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "be compatible with the objectives of the evaluation. For example,",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the real-world scenario as defined by the use case (e.g., matching",
+    "url": "https://d-nb.info/1351217534/34",
+    "pass": 3,
+    "first_seen": "2026-11-05"
    }
   ]
  },
- "runs": 17,
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/zephel01/n/n37a4b9cb8284",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/humble_dog9839/n/n6c559d5d96e2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gati_suraimu/n/n1e02b198642e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cafe_dogtor/n/n44a5c7b253d9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nonoonenono/n/n4de1731386e6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/michibikugroup/n/n138dc00939ca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/atstream/n/n15ddcade7e85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/atstream/n/na4971a88118f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-viz-lab.com/machine-learning-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amed.go.jp/content/000034153.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://lab.ludashi.com/evaluation/article/59",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2022/11/20221206.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://researchmap.jp/nakashimay/presentations/55368062",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://usonar.co.jp/blog/6258.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.tcdigital.jp/ai-knowledge-flow/articles/ai-record-linkage-strategy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesnow.jp/media/125/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ldbcouncil.org/post/elements-of-instance-matching-benchmarks-a-short-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://arxiv.org/html/2511.22832",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scitepress.org/Papers/2025/134837/134837.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pages.cs.wisc.edu/~anhai/papers1/sparkly-vldb2023.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） site:note.com",
+   "results": [
+    "https://note.com/zephel01/n/n37a4b9cb8284",
+    "https://note.com/humble_dog9839/n/n6c559d5d96e2",
+    "https://note.com/gati_suraimu/n/n1e02b198642e",
+    "https://note.com/cafe_dogtor/n/n44a5c7b253d9",
+    "https://note.com/nonoonenono/n/n4de1731386e6",
+    "https://note.com/michibikugroup/n/n138dc00939ca",
+    "https://note.com/kouseinen_note/n/nd598daee39ac",
+    "https://note.com/drunk_as_a_fish/n/nddc9b7e7c419",
+    "https://note.com/asadat_ryugaku/n/n89da55c79c8d",
+    "https://note.com/tsukamoto/n/nde90adca6845"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） note",
+   "results": [
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://note.com/atstream/n/na4971a88118f",
+    "https://book.st-hakky.com/business/automating-data-matching-and-feature-extraction-with-machine-learning-latest-methods-and-anomaly-detection-results",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://data-viz-lab.com/machine-learning-2",
+    "https://lab.ludashi.com/evaluation/article/54",
+    "https://note.com/humanome/n/n9e9b0f152c1b",
+    "https://info.nano.globis.ac.jp/r/digital-glossary/article/248",
+    "https://note.com/tender_hawk4482/n/ne99993b74788"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） やり方",
+   "results": [
+    "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
+    "https://www.amed.go.jp/content/000034153.pdf",
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://lab.ludashi.com/evaluation/article/59",
+    "https://note.com/atstream/n/na4971a88118f",
+    "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2022/11/20221206.pdf",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） 事例",
+   "results": [
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://usonar.co.jp/blog/6258.html",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
+    "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
+    "https://www.datarobot.com/jp/blog/inbalanceddata/",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/ai-record-linkage-strategy/",
+    "https://salesnow.jp/media/125/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "entity matching benchmark corner cases threshold gold standard",
+   "results": [
+    "https://ldbcouncil.org/post/elements-of-instance-matching-benchmarks-a-short-overview/",
+    "https://www.vldb.org/pvldb/vol15/p3292-panse.pdf",
+    "https://arxiv.org/html/2511.22832",
+    "https://www.scitepress.org/Papers/2025/134837/134837.pdf",
+    "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
+    "https://pages.cs.wisc.edu/~anhai/papers1/sparkly-vldb2023.pdf",
+    "https://uwo.scholaris.ca/bitstreams/1e6641af-b20b-42e9-b3b6-97ae098b6bcb/download",
+    "https://www.researchgate.net/publication/398136136_Structured_Multi-Step_Reasoning_for_Entity_Matching_Using_Large_Language_Model",
+    "https://kg-nesy.github.io/paper/kgnesy-paper9.pdf",
+    "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
+   "results": [
+    "https://note.com/tender_hawk4482/n/ne99993b74788",
+    "https://note.com/atstream/n/n4b6dd8a1e381",
+    "https://note.com/atstream/n/na4971a88118f",
+    "https://note.com/anomaly_inc/n/n15611efccadc",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
+    "https://note.com/anomaly_inc/n/n97a5977ecc26"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
+   "results": [
+    "https://x.com/toshizo2023ip/status/1782700797714964831",
+    "https://x.com/BtoBdata_Tech",
+    "https://x.com/edinetdb",
+    "https://x.com/triangle_chain/status/2123870600045433208/photo/2",
+    "https://x.com/TOKYOPROMarket",
+    "https://x.com/MHsupport3581",
+    "https://x.com/IA_okada",
+    "https://x.com/trade_off_LL",
+    "https://x.com/A_a_albifrons",
+    "http://x.com/sugeko_"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
+   "results": [
+    "https://jp.linkedin.com/pulse/rethinking-how-we-write-machine-learning-papers-lakpa-tamang-kejjc?tl=ja",
+    "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7",
+    "https://jp.linkedin.com/posts/shoki-kato-22b505113_生成aiを活用したテキスト分類名寄せのアイデアdatabricks-qiita-activity-7199016694948773888-osWV",
+    "https://www.linkedin.com/posts/ku2t_なぜ内製化はしくじりがちなのか成功に必須5つの極意をガートナー解説-activity-7230761851221946368-tXL3",
+    "https://jp.linkedin.com/learning/microsoft-azure-ai-fundamentals-ai-900-machine-learning-fundamentals/4217106",
+    "https://jp.linkedin.com/posts/yutaro-endo_hubspotの名寄せと重複レコード統合マージで戻せないものと統合ルールの決め方-activity-7521394164933120000-uut9",
+    "https://jp.linkedin.com/posts/博久-中水-43b0a8294_レガシーシステムのマイグレーションを詰めれば詰めるほど難しいのはコードを書くこと-activity-7507255482135461888-toal",
+    "https://jp.linkedin.com/posts/まゆみ-片山-78328122b_レガシー移行や刷新案件でいちばん難しいのは-コードでもuiでもなくて-現状-activity-7430192548742291456-JD_k"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方）",
+   "results": [
+    "https://www.facebook.com/nistep.japan/posts/humanities-and-social-sciences-communications%E3%81%AB%E8%AB%96%E6%96%87%E3%81%8C%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F49-%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E5%BD%93%E7%A0%94%E7%A9%B6%E6%89%80nistep%E7%AC%AC2%E7%A0%94%E7%A9%B6%E3%82%B0%E3%83%AB%E3%83%BC/1117883007050431/",
+    "https://www.facebook.com/saaskecloud/photos/おすすめコンテンツのご紹介マーケティングブログデータクレンジングと名寄せデータの質を高める実践方法を公開しましたデータクレンジングの重要性とビジネスへの影響とは/996842299114322/",
+    "https://www.facebook.com/nttcoms/photos/こんにちはmdmマスターデータマネジメントエバンジェリストの水谷です先日オンラインで開催したmdmセミナー多くの方にご視聴いただき画面越しにも熱気が伝わるセミナ/1133322442150325/",
+    "https://www.facebook.com/hashup.inc/posts/住所表記の名寄せがいかに難しいかが最近話題に上っていましたが弊社サービス楽単らくだの教員名でも同じような問題がありました昨年入社のエンジニア棚橋が早速この問題を/707457648054847/",
+    "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
+    "https://www.facebook.com/net.bizs/videos/セルフ名寄せサービスb-plusビープラスの紹介動画/2548219398804230/",
+    "https://www.facebook.com/masahiro.oyanagi/videos/件数の多さも驚きだが-本当に怖いのは名寄せだ９月２４日から１０月１６日までの２３日間国内の企業が公表した個人情報の流出恐れを含むは主要１２件だけで延べ１億件を超/1666935744848778/",
+    "https://www.facebook.com/wadai.hitparade/posts/油断すると間違える割合の基本問題/1359148553019952/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） note 社長",
+   "results": [
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
+    "https://doi.org/10.15017/7183617",
+    "https://note.com/tnishimaki/n/nafcd956884d7",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
+    "https://data-viz-lab.com/machine-learning-2",
+    "https://note.com/atstream/n/na4971a88118f",
+    "https://note.com/tender_hawk4482/n/ne99993b74788",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "名寄せの正解データの作り方（境目の例・難しい例の割合・閾値の決め方） X 投稿",
+   "results": [
+    "https://postd.cc/visualizing-machine-learning-thresholds-to-make-better-business-decisions/",
+    "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2023/data/html/program/pdf/CD-002.pdf",
+    "https://cryptul.co.jp/insights/articles/242-accuracy-baseline-imbalanced-data",
+    "https://user.competition.signate.jp/ja/competition/detail/?competition=e5e60bbebefd4226b7a77859080a50f6",
+    "https://x.com/SocialDog_JP/article/2087705727393767887",
+    "https://qiita.com/BlingBling_/items/4ff49e315bc1535f10ac",
+    "https://parsa.nan.ac/challenges/220452",
+    "https://researchmap.jp/mrs1226/presentations/55036300",
+    "https://blog.qualiteg.com/xlm-roberta-ner-continual-learning/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "entity matching benchmark corner cases threshold gold standard site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/bennett-hillenbrand-550068152_a-great-new-piece-from-mlcommons-a-non-profit-activity-7492975675004305409-L2xM",
+    "https://www.linkedin.com/pulse/fast-entity-resolution-system-one-models-shahar-luftig-ihiyf",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/challenges-with-ai-reasoning-benchmarks/",
+    "https://www.linkedin.com/posts/alexewerlof_a-master-of-systems-engineerings-take-on-activity-7530892935106723840-E5pQ",
+    "https://www.linkedin.com/in/lorihe11",
+    "https://www.linkedin.com/blog/engineering/feed/enhancing-homepage-feed-relevance-by-harnessing-the-power-of-lar",
+    "https://www.linkedin.com/posts/abdurrahmanbutler_legalhallucination-legalai-legaltech-activity-7398558120194600961-xN83",
+    "https://www.linkedin.com/blog/engineering/trust-and-safety/evolution-enforcing-our-professional-community-policies-at-scale",
+    "https://www.linkedin.com/blog/engineering/ab-testing-experimentation/a-b-testing-variant-assignment",
+    "https://www.linkedin.com/blog/engineering/infrastructure/faster-than-light-optimizing-generative-recommender-training-efficiency-at-linkedin"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {},
+ "new_this_run": {},
+ "runs": 18,
  "first_researched_at": "2026-11-05T22:56:47.894576+00:00"
 }

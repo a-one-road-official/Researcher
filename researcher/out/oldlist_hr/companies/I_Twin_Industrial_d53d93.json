@@ -1,0 +1,535 @@
+{
+ "name": "I-Twin Industrial",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T06:47:20.725381+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.techno-producer.com/ai-report/digital-twin_key-players-applications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://academy.impress.co.jp/event/dt-summit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://premioinc.com/ja/blogs/blog/why-digital-twins-matter-for-modern-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.penguinsolutions.com/ja-jp/resources/blog/why-is-digital-twin-attracting-attention-in-the-manufacturing-industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://i-twin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4772",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/categories/8722/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kamitsu.co.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bentley.com/en/products/itwin-platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cesium.com/blog/2025/08/21/introducing-itwin-platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itwin-button.com/index.aspx?lang=US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prevu3d.com/digital-twin-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://developer.bentley.com/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/0951192X.2022.2027014",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nist.gov/publications/case-study-digital-twin-manufacturing-process-involving-human-interactions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://developer.bentley.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newmarketpitch.com/blogs/news/digital-twin-top-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/570819-07",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/inc5000",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "I-Twin Industrial",
+   "results": [
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://www.itwin-button.com/",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html",
+    "https://in.kompass.com/c/i-twin-industrial-co-ltd/tw112992/",
+    "https://www.itwin-button.com/index.aspx?lang=US",
+    "https://www.bentley.com/en/products/itwin-platform/",
+    "https://tw.bizdirlib.com/node/14186",
+    "https://twinind.com/",
+    "https://www.irwin-ind.com/",
+    "https://www.cens.com/censv1/en/company_profile.jsp?SUP_ID=2936"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社I-Twin Industrial",
+   "results": [
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://i-twin.co.jp/",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html",
+    "https://exxar.co/blog/industrial-digital-twin/",
+    "https://eot.ai/industrial-digital-twin/",
+    "https://www.digitaltwinconsortium.org/pdf/IIC_Digital_Twins_Industrial_Apps_White_Paper_2020-02-18.pdf",
+    "https://www.adi.com/industrial-iot/industrial-iot-digital-twin/",
+    "https://www.twinthread.com/home",
+    "https://www.plantengineering.com/why-will-intelligent-digital-twins-become-an-industrial-manufacturing-must-have/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "I-Twin Industrial 株式会社",
+   "results": [
+    "https://www.bentley.com/en/products/itwin-platform/",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html",
+    "https://i-twin.co.jp/",
+    "https://www.digitaltwinconsortium.org/pdf/IIC_Digital_Twins_Industrial_Apps_White_Paper_2020-02-18.pdf",
+    "https://twinind.com/",
+    "https://www.siemens.com/ja-jp/products/electroingenieria-industrial-xclc-digital-twin-for-industrial-processes/",
+    "https://hexagon.com/company/divisions/manufacturing-intelligence/what-we-do/manufacturing-digital-twin",
+    "https://prtimes.jp/main/html/rd/p/000000178.000051016.html",
+    "https://i-twin.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ｉ－Ｔｗｉｎ　Ｉｎｄｕｓｔｒｉａｌ",
+   "results": [
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html",
+    "https://www.itwin-button.com/index.aspx?lang=US",
+    "https://twinind.com/",
+    "https://in.kompass.com/c/i-twin-industrial-co-ltd/tw112992/",
+    "https://tw.bizdirlib.com/node/14186",
+    "https://tytanintl.com/product-tag/industrial-twin/",
+    "https://www.itwin-button.com/",
+    "https://tw.bizdirlib.com/node/14187",
+    "https://www.findcompany.com.tw/en/I+TWIN+INDUSTRIAL+CO.,+LTD."
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "I-TwinIndustrial",
+   "results": [
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://twinind.com/",
+    "https://ieeexplore.ieee.org/document/10284310/",
+    "https://engineering.purdue.edu/IE/Research/Challenges/DigiT-IO",
+    "https://www.infor.com/industries/industrial-manufacturing/digital-twin-manufacturing",
+    "https://exxar.co/blog/industrial-digital-twin/",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html",
+    "https://www.siemens.com/en-us/company/digital-twin/comprehensive-digital-twin-for-industry/",
+    "https://www.twindustrial.ca/",
+    "https://twindustrial.de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "I-Twin Industrial Japan",
+   "results": [
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://www.bentley.com/en/products/itwin-platform/",
+    "https://cesium.com/blog/2025/08/21/introducing-itwin-platform/",
+    "https://www.itwin-button.com/index.aspx?lang=US",
+    "https://italmixsrl.it/en/products/professional-family/itwin-150",
+    "https://www.tandfonline.com/doi/full/10.1080/00472336.2024.2384704",
+    "https://www.hitachi.com/en/insights/articles/digital-twin/",
+    "https://www.linkedin.com/company/bentley-systems",
+    "https://www.cens.com/censv1/en/company_profile.jsp?SUP_ID=2936",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "I-Twin Industrial 日本",
+   "results": [
+    "https://www.bentley.com/en/products/itwin-platform/",
+    "https://cesium.com/blog/2025/08/21/introducing-itwin-platform/",
+    "https://www.youtube.com/watch?v=5f4J4FDBXAk",
+    "https://pr.www.ipros.com/ja_bentley/product/detail/2001541748/",
+    "https://manufacture.it-trend.jp/digital-twin/bentley-itwin/price/",
+    "https://www.mirukuru.co.jp/static/pdf/CC_Introduction.pdf",
+    "https://kyodonewsprwire.jp/release/201910242565",
+    "https://i-twin.co.jp/",
+    "https://www.bentley.com/en/products/itwin-capture-modeler/",
+    "https://i-twin.co.jp/column/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "I-Twin Industrial K.K.",
+   "results": [
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html",
+    "https://www.itwin-button.com/",
+    "https://www.youtube.com/channel/UCo0OHXPItME_zBg7QCHVtbA",
+    "https://www.itwin-button.com/index.aspx?lang=US",
+    "https://www.taiwankk.com.tw/industrial_products_department/",
+    "https://www.bentley.com/",
+    "https://www.harting.com/",
+    "https://www.cens.com/censv1/en/company_profile.jsp?SUP_ID=2936",
+    "https://www.linkedin.com/company/i-twin-industrial-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "I-Twin Industrial 日本 導入",
+   "results": [
+    "https://www.techno-producer.com/ai-report/digital-twin_key-players-applications/",
+    "https://academy.impress.co.jp/event/dt-summit/",
+    "https://premioinc.com/ja/blogs/blog/why-digital-twins-matter-for-modern-manufacturing",
+    "https://www.penguinsolutions.com/ja-jp/resources/blog/why-is-digital-twin-attracting-attention-in-the-manufacturing-industry",
+    "https://newscast.jp/smart/news/4573843",
+    "https://vtijapan.co.jp/digital-twins-technology-in-manufacturing",
+    "https://www.se.com/jp/ja/work/campaign/local/article/digital-twin/",
+    "https://openhub.ntt.com/journal/8759.html",
+    "https://www.youtube.com/watch?v=LvfxNvN7ekk",
+    "https://i-twin.co.jp/column/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "I-Twin Industrial 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://i-twin.co.jp/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4772",
+    "https://metoree.com/categories/8722/",
+    "https://www.kamitsu.co.jp/agency/",
+    "https://academy.impress.co.jp/event/dt-summit2025/exhibition.html",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://www.efinixinc.com/jp/company-distributors.html",
+    "https://www.rockwellautomation.com/ja-jp/company/partnernetwork/authorized-distributors.html",
+    "https://ai-elec.co.jp/prod/client/",
+    "https://www.imasen.co.jp/en/company/profile_office/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "I-Twin Industrial Japan",
+   "results": [
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://www.bentley.com/en/products/itwin-platform/",
+    "https://cesium.com/blog/2025/08/21/introducing-itwin-platform/",
+    "https://www.itwin-button.com/index.aspx?lang=US",
+    "https://italmixsrl.it/en/products/professional-family/itwin-150",
+    "https://www.tandfonline.com/doi/full/10.1080/00472336.2024.2384704",
+    "https://www.hitachi.com/en/insights/articles/digital-twin/",
+    "https://www.linkedin.com/company/bentley-systems",
+    "https://www.cens.com/censv1/en/company_profile.jsp?SUP_ID=2936",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_2936.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "I-Twin Industrial manufacturing customer case study",
+   "results": [
+    "https://www.prevu3d.com/digital-twin-case-studies/",
+    "https://developer.bentley.com/success-stories/",
+    "https://www.tandfonline.com/doi/full/10.1080/0951192X.2022.2027014",
+    "https://www.nist.gov/publications/case-study-digital-twin-manufacturing-process-involving-human-interactions",
+    "https://www.twinthread.com/success-stories",
+    "https://ismguide.com/ism-digital-twin-case-studies/",
+    "https://www.sciencedirect.com/science/article/pii/S2351978920320837",
+    "https://ifactoryapp.com/digital-twin-ai/digital-twin-ai-manufacturing",
+    "https://eprints.whiterose.ac.uk/id/eprint/183303/1/0951192X.2022.pdf",
+    "https://www.casestudies.com/company/twinthread/case-study/colgates-six-best-practices-in-deploying-digital-twins-in-industrial-manufacturing"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "I-Twin Industrial white label OR reseller OR partner program",
+   "results": [
+    "https://developer.bentley.com/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://intandem.vcita.com/partner-program",
+    "https://www.globalindustrial.com/reseller?srsltid=AY6E960Q2YzSkWHm_Cpx60ugcGXXBDfUg84vxq8j4TNAA4ohXxd_i9VK",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://www.intermedia.com/resellers",
+    "https://webinone.com/reseller-program",
+    "https://www.text.com/blog/saas-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "I-Twin Industrial founded funding employees revenue",
+   "results": [
+    "https://newmarketpitch.com/blogs/news/digital-twin-top-revenue",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=6243",
+    "https://pitchbook.com/profiles/company/570819-07",
+    "https://www.inc.com/inc5000",
+    "https://www.facebook.com/BfloBusinessFirst/posts/manufacturer-hits-67-employees-after-77m-investment-see-the-full-article-below/1651334526992116/",
+    "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-sleep-eight-scores-100m-twin-health-secures-53",
+    "https://en.wikipedia.org/wiki/Founders_Fund",
+    "https://www.facebook.com/forbes/posts/founded-by-two-sets-of-identical-twins-jeeter-lit-up-the-cannabis-industry-last/840668521256473/",
+    "https://bullfincher.io/",
+    "https://compworth.com/company/twin-disc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com I-Twin Industrial",
+   "results": [
+    "https://note.com/tanaka936/n/n524c4b23a211?hl=en",
+    "https://note.com/technoprodesign/n/ncf6e0bdc09b9?hl=en",
+    "https://note.com/jdsc/n/ne4104e2befa8?hl=en",
+    "https://note.com/chatgptexecutive/n/nae8005222976?hl=en",
+    "https://note.com/rui359/n/nbf45a40edf65?hl=en",
+    "https://note.com/chatgptexecutive/n/ne7e05150ae96?hl=en",
+    "https://note.com/shin_tigerjet/n/n437273e3cfb0?hl=en",
+    "https://note.com/first_hand_local/n/n722e45b1ab72?hl=en",
+    "https://note.com/lucid_quokka6797/n/nf47f56abce94?hl=en",
+    "https://note.com/tadah_fujimoto/n/nbf93bd2db466?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com I-Twin Industrial",
+   "results": [
+    "https://x.com/PalantirTech/status/2036471899597971681",
+    "https://x.com/IntrinsicAI",
+    "https://x.com/DilumSanjaya/status/2106426962738880879",
+    "https://x.com/Kevin_ODonovan",
+    "https://x.com/Metroxe/status/2044496303938539744?lang=ar",
+    "https://x.com/jinman",
+    "https://x.com/Xiaojie_Qiu/status/2044506078705037757",
+    "https://x.com/BedriTek",
+    "https://x.com/TrungTPhan/status/2098813556837986666",
+    "https://x.com/TheStalwart/all"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com I-Twin Industrial",
+   "results": [
+    "https://www.linkedin.com/company/i-twin-industrial-co-ltd",
+    "https://tw.linkedin.com/in/i-twin-buttons-276a0a124",
+    "https://www.linkedin.com/pub/dir/Industrial/Twin",
+    "https://tw.linkedin.com/in/chen-cathy-060331245",
+    "https://ca.linkedin.com/company/twinpro-industrial-chemicals",
+    "https://my.linkedin.com/company/itwin-technology",
+    "https://nl.linkedin.com/in/lihoybellissimo/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com I-Twin Industrial",
+   "results": [
+    "https://www.facebook.com/p/Industrial-Twin-100092600198700/",
+    "https://www.facebook.com/IrwinIndustrial/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/profile.php/?id=100092600198700",
+    "https://www.facebook.com/IrwinIndustrialInspection/",
+    "https://www.facebook.com/myitwinai/",
+    "https://www.facebook.com/twintechindustrial/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "I-Twin Industrial note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/itonceo",
+    "https://www.findcompany.com.tw/翊敦工業有限公司",
+    "https://www.findcompany.com.tw/en/I+TWIN+INDUSTRIAL+CO.,+LTD.",
+    "https://www.itwin-button.com/index.aspx?lang=US",
+    "https://i-twin.co.jp/",
+    "https://twinjp.com/news/20260115/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "I-Twin Industrial X 投稿",
+   "results": [
+    "https://www.ieee-ies.org/pubs/transactions-on-industrial-informatics",
+    "https://blog.csdn.net/m0_65840287/article/details/155039443",
+    "https://zhuanlan.zhihu.com/p/2080666982437873339",
+    "https://bbs.csdn.net/weixin_29213525/article/details/100474068",
+    "https://bbs.csdn.net/weixin_29213655/article/details/100474074",
+    "https://www.csdn.net/detail/webblog_62261766/104599",
+    "https://zhuanlan.zhihu.com/p/317281632"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

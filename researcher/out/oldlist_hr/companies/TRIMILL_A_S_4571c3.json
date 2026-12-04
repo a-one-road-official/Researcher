@@ -1,0 +1,465 @@
+{
+ "name": "TRIMILL A.S",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T07:13:21.625731+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TRIMILL | Zlín - FacebookTrimill a.s. - FacebookTRIMILL - Two installs in progress! USA: VM10035 with ...TRIMILL - TRIMILL, a.s. Celebrates 25 Years! In May, our ...TRIMILL - Precision is also a temperature game. A portal ...25 Years of TRIMILL – A Story of People, Passion ... - FacebookTRIMILL - How many control systems has TRIMILL, a.s ... TRIMILL, Zlín. 1,110 followers · 26 talking about this ·",
+    "url": "https://www.facebook.com/trimillmachinetools/",
+    "pass": 3
+   },
+   {
+    "quote": "Trimill a.s. - Facebook Trimill a.s.",
+    "url": "https://www.facebook.com/Trimill-as-410389049061013/",
+    "pass": 3
+   },
+   {
+    "quote": "TRIMILL - TRIMILL, a.s. Celebrates 25 Years! In May, our ... Mar 26, 2025 · TRIMILL, a.s. Celebrates 25 Years! In May, our company turns 25, and we couldn’t be prouder! Over the years, we have sold more than 540 portal milling machines to 30+ countries, serving 200+...",
+    "url": "https://www.facebook.com/trimillmachinetools/posts/trimill-as-celebrates-25-years-in-may-our-company-turns-25-and-we-couldnt-be-pro/1150789110076825/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AA%E3%83%B3%E3%83%96%E3%83%AB_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill-machines.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill-machines.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill.cz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill-machines.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill-machines.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill-machines.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill.cz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill-machines.com/references/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimill-machines.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycmalliance.com/trimill-vs1614-aerospace-blisk-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtdcnc.com/case-studies/mtdcnc/mtdcnc-visits-trimill-in-the-czech-republic-big-machines-bigger-insights/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trumpia.com/partner-programs/whitelabel-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.psprint.com/resources/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/503483-50",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/trimill",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/trimill-as-profile_b5dd79b6f42e54e8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/trimillmachinetools/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Trimill-as-410389049061013/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/trimillmachinetools/posts/trimill-as-celebrates-25-years-in-may-our-company-turns-25-and-we-couldnt-be-pro/1150789110076825/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TRIMILL A.S",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/company/",
+    "https://www.trimill.es/",
+    "https://www.trimill.cz/",
+    "https://www.trimill.es/empresa/",
+    "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "https://www.trimill.de/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社TRIMILL A.S",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/company/",
+    "https://www.machinetools.com/en/companies/317696-trimill-as",
+    "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "https://www.trimill.cz/",
+    "https://pdf.directindustry.com/ja/pdf/trimill-as-67056.html",
+    "https://jp.linkedin.com/company/trimill-a-s-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S 株式会社",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/company/",
+    "https://www.trimill-machines.com/products/",
+    "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "https://www.trimill-machines.com/category/vertical-milling-machines/",
+    "https://www.trimill-machines.com/contacts/",
+    "https://www.trimill.es/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＴＲＩＭＩＬＬ　Ａ．Ｓ",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/company/",
+    "https://www.trimill.cz/",
+    "https://www.trimill.de/",
+    "https://www.trimill.es/",
+    "https://www.directindustry.com/prod/trimill-as-67056.html",
+    "https://www.directindustry.com/soc/trimill-as-67056.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILLA.S",
+   "results": [
+    "https://www.names.org/n/trimilla/about",
+    "https://www.instagram.com/trizmilla/",
+    "https://www.facebook.com/trimilla.trimilla.9/",
+    "https://www.findagrave.com/memorial/67563425/leola_trimilla-burkett",
+    "https://www.tremila-advisory.com/",
+    "https://www.drugs.com/mtm/tri-mili-28-day.html",
+    "https://my.clevelandclinic.org/health/diseases/21803-trimalleolar-fracture"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S Japan",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/company/",
+    "https://www.trimill-machines.com/products/",
+    "https://www.trimill.cz/",
+    "https://www.trimill-machines.com/category/vertical-milling-machines/",
+    "https://pdf.directindustry.com/ja/pdf/trimill-as-67056.html",
+    "https://jp.linkedin.com/company/trimill-a-s-"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S 日本",
+   "results": [
+    "https://www.trimill-machines.com/products/",
+    "https://www.trimill-machines.com/",
+    "https://www.trimill.cz/",
+    "https://jp.linkedin.com/company/trimill-a-s-",
+    "https://www.machinetools.com/ja/brands/trimill",
+    "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "https://pdf.directindustry.com/ja/pdf/trimill-as-67056.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S K.K.",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/products/",
+    "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "https://www.machinetools.com/en/companies/317696-trimill-as",
+    "https://www.trimill.cz/",
+    "https://www.trimill.es/",
+    "https://www.directindustry.com/soc/trimill-as-67056.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/トリンブル_(企業)",
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/products/",
+    "https://www.trimill.cz/",
+    "https://www.machinetools.com/ja/brands/trimill",
+    "https://pdf.directindustry.com/ja/pdf/trimill-as-67056.html",
+    "https://www.ycmcnc.com/jp/new/1534147921760/1658280212382"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TRIMILL A.S Japan",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill-machines.com/company/",
+    "https://www.trimill-machines.com/products/",
+    "https://www.trimill.cz/",
+    "https://www.trimill-machines.com/category/vertical-milling-machines/",
+    "https://pdf.directindustry.com/ja/pdf/trimill-as-67056.html",
+    "https://jp.linkedin.com/company/trimill-a-s-"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S manufacturing customer case study",
+   "results": [
+    "https://www.trimill-machines.com/references/",
+    "https://www.trimill-machines.com/",
+    "https://www.ycmalliance.com/trimill-vs1614-aerospace-blisk-case-study/",
+    "https://mtdcnc.com/case-studies/mtdcnc/mtdcnc-visits-trimill-in-the-czech-republic-big-machines-bigger-insights/",
+    "https://abbba.cz/en/case-studies/en-trimill/",
+    "https://northsouthmachinery.com/inside-trimill/",
+    "https://mtdcnc.com/case-studies/mtdcnc/how-did-a-two-person-startup-become-a-global-machine-tool-powerhouse/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S white label OR reseller OR partner program",
+   "results": [
+    "https://www.trumpia.com/partner-programs/whitelabel-reseller",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://sketchup.trimble.com/en/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.mitel.com/partners/become-a-partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "https://pitchbook.com/profiles/company/503483-50",
+    "https://www.cbinsights.com/company/trimill",
+    "https://rocketreach.co/trimill-as-profile_b5dd79b6f42e54e8",
+    "https://www.cbinsights.com/company/trimill/financials",
+    "https://www.crunchbase.com/organization/trimill",
+    "https://www.trimill-machines.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TRIMILL A.S",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/akiman/n/n71cff9589662",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TRIMILL A.S",
+   "results": [
+    "https://x.com/Feinsand/status/2127877570679214582",
+    "https://x.com/TomPelissero/status/2127476573997613101",
+    "https://x.com/factsaccountt/status/2120143699623436349",
+    "https://x.com/atrupar/status/2109792747980800110",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/FloridaManPig/status/2118511187537141760",
+    "https://x.com/samueljrob/status/2116928933740298485"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TRIMILL A.S",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com TRIMILL A.S",
+   "results": [
+    "https://www.facebook.com/trimillmachinetools/",
+    "https://www.facebook.com/Trimill-as-410389049061013/",
+    "https://www.facebook.com/trimillmachinetools/posts/two-installs-in-progress-usa-vm10035-with-exchangeable-milling-heads-built-for-b/1302317931590608/",
+    "https://www.facebook.com/trimillmachinetools/posts/trimill-as-celebrates-25-years-in-may-our-company-turns-25-and-we-couldnt-be-pro/1150789110076825/",
+    "https://www.facebook.com/trimillmachinetools/videos/25-years-of-trimill-a-story-of-people-passion-precision-during-our-open-house-in/1268008914552140/",
+    "https://www.facebook.com/trimillmachinetools/posts/how-many-control-systems-has-trimill-as-integrated-so-farthis-year-trimill-celeb/1182988823523520/",
+    "https://www.facebook.com/trimillmachinetools/posts/precision-is-also-a-temperature-gamea-portal-milling-machine-can-be-rigid-strong/1564542972034768/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.trimill-machines.com/trimill-vita-novou-vykonnou-reditelku/",
+    "https://rocketreach.co/trimill-as-management_b5dd79b6f42e54e8",
+    "https://www.trimill-machines.com/important-notice-from-trimill/",
+    "https://www.trimill.cz/",
+    "https://www.emis.com/php/company-profile/CZ/Trimill_AS_en_7424043.html",
+    "https://cz.linkedin.com/in/andrea-krystkovȧ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRIMILL A.S X 投稿",
+   "results": [
+    "https://www.trimill-machines.com/",
+    "https://www.trimill.cz/",
+    "https://www.trimill-machines.com/products/",
+    "https://www.trimill.de/",
+    "https://www.youtube.com/channel/UCNTD1q7syd_XU8YGBxqp_eg",
+    "https://x.com/TRILL_staff/status/2128006513495261312",
+    "https://x.com/MilesTaylorUSA/status/2128187239167332679"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）"
+ }
+}

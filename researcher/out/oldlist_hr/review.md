@@ -3314,6 +3314,9 @@
 ## LITECON（https://liteconusa.com/）
 - 「From the Showa era to the mid-Heisei era, the entire Japanese society operated on the theory of lifetime employment and family-style management.」（https://note.com/harumaki0819/n/n8823688c0127?hl=en）
 
+## MAYER & MAYER（）
+- 「, is charming with its folky, simple melody that is reminiscent of early John Mayer. Emoji...? As in, emoji, right? (laughs). The word "emoji" doesn't appear in the lyrics, but it's typical of John, who loves Japan. One of the charms of this song is the beautiful harmony, which features Al Jardine o」（https://note.com/yuuichi2400/n/n54159eb17733?hl=en）
+
 ## Top Glass（https://www.topglass.com/）
 - 「が出来ない場合は、日本では誰もガラス修理出来ませんので諦めて下さい」（https://www.topglass.co.jp/）
 - 「日本でNO.1です」（https://www.topglass.co.jp/）
@@ -3826,6 +3829,10 @@
 - 「・Song Kang Japan Official Site: "My Demon" appearance information」（https://note.com/kpop_sonosaki/n/n3e5741b2d18d?hl=en）
 - 「While headquartered in Nanjing/China with R&D, Supply Chain Management and Manufacturing, Hansong today also operates R&D centers in Denmark and India, as well as manufacturing sites in Vietnam and the USA. With a global workforce of over 2,000 employees, including more than 300 R&D engineers, Hanso」（https://official.website.test.hansonggroup.com/about/company/）
 
+## HANKOOK MACHINE TOOLS（https://hankookamerica.com/）
+- 「. The rigid designs originated from a manufacturing collaboration with Dainichi Kinzoku Kogyo Co. Ltd. of Japan.」（https://hankookamerica.com/）
+- 「China,United Kingdom,Japan,Netherland,USA」（https://hanmachine.tradekorea.com/company.do）
+
 ## HAOZHI（https://www.haozhihs.net/）
 - 「Japan Haozhi Co Ltd | ImportGenius Company Profile」（https://www.importgenius.com/suppliers/japan-haozhi-co-ltd）
 - 「Related companies to Japan Haozhi Co Ltd」（https://www.importgenius.com/suppliers/japan-haozhi-co-ltd）
@@ -3840,6 +3847,12 @@
 ## HD EXPO SERVİCE TOURİST (HK) LIMITED（https://gateb2b.com/）
 - 「As I mentioned earlier, whether or not there is a bathtub makes an overwhelming difference in how well you recover from fatigue at Disney. Soaking in a bathtub is the best way to relieve physical fatigue. It is also a good idea to bring bath salts from Japan. Massage your feet and arms in the bath t」（https://note.com/rose_techno/n/n27b00d9b4a84?hl=en）
 - 「This is very important. The price should be 10,000 yen or more even for a room-only stay. You should definitely refer to the reviews. (Especially those from Japanese people) I think it is best to look for facilities, services, and hotel staff responses with 4 stars or more.」（https://note.com/rose_techno/n/n27b00d9b4a84?hl=en）
+
+## HGIT（http://www.hgcx.cn/）
+- 「2025年7月時点で、西日本」（https://www.kuhp.kyoto-u.ac.jp/department/division/pdf/cgu/HGiT-N_20251008.pdf）
+- 「遺伝性消化管腫瘍診療に対する多施設ネットワークの試み／日本臨床腫瘍学会｜医師向け医療ニュースはケアネット」（https://www.carenet.com/news/general/carenet/60400）
+- 「日本語で検索できるPubMed、原著の管理・保存が簡単」（https://www.carenet.com/news/general/carenet/60400）
+- 「Each column of the statement tables below links to the filing it was taken from, and every filing is listed on the」（https://www.stocktitan.net/financials/HGIT/）
 
 ## HINAKA FLUID POWER CO., LTD.（）
 - 「HINAKA 公司在氣動與液壓傳動領域有十五年以上的經驗，在成立之初與日本技術合作，率先生產氣動缸」（https://www.slideserve.com/aquila/hinaka-fluid-power-co-ltd）
@@ -3861,6 +3874,10 @@
 - 「578-0957 Yamanishi No. 2 Build No. 202, 1-1-3 Honnjyounaka, Higashiosaka Osaka, Japan.」（https://www.hpmt-industries.com/japan）
 - 「高精度な技術と蓄積された現場改善情報を御社で活用しませんか？ HPMTは、部品製造や金型製作の現場でお困りのお客様に、当社の蓄積されたソリューションをご提案するため、日本オフィスを開設する事に致しました」（https://www.hpmt-industries.com/）
 - 「Malaysia証券市場上場企業として、透明性・責任と安定した品質をお約束します」（https://www.hpmt-industries.com/）
+
+## HYUNDAI ROBOTICS（https://www.hd-hyundairobotics.com/）
+- 「Japan Robotics Market 2026」（https://www.roboticscenter.ai/robotics-market-south-korea）
+- 「The Doosan Robotics IPO set a valuation benchmark that has encouraged other Korean robotics startups to pursue public listings. Rainbow Robotics (KAIST humanoid spinout, already listed on KOSDAQ) and several others are expected to explore KOSPI listings in 2026–2027.」（https://www.roboticscenter.ai/robotics-market-south-korea）
 
 ## IMAO CLAMP（）
 - 「(Japan). IMAO’s Quarter Turn Fasteners are used on assembly fixtures for motor actuators.」（https://romheld.com.au/imao-quick-release-fastener-case-studies/）
@@ -4006,6 +4023,24 @@
 ## 長崎県金属工業協同組合（）
 - 「求職活動を公的にサポートしてくれる窓口として、正規雇用、パート、契約社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/4310005004291）
 - 「長崎県金属工業協同組合 is a cooperative with its head office in Isahaya, Nagasaki Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/4310005004291）
+
+## C＆G SYSTEMS INC.（）
+- 「長年にわたり培った独自のソフトウェア開発技術と、日本の多くのお客様から学んだCAD/CAM利用技術のノウハウを十分に生かし、高精度・高品質な量産モノづくりを強力にサポートいたします」（https://monoque.jp/kaisya-guide/kaisya-detail/?id=11837）
+- 「「JIMTOF2026／第33回 日本国際工作機械見本市」に出展します」（https://www.cgsys.co.jp/jp/products/）
+- 「（株）Ｃ＆Ｇシステムズ｜企業ガイドカテゴリ一覧｜日本物流新聞オンライン」（https://www.nb-shinbun.co.jp/kaisya-guide/cad/4e3d8452019e54457695a3c837eb67d1844e2fa6/）
+
+## IWASHITA INDUSTRIAL CO., LTD.（）
+- 「IWASHITA INDUSTRIAL CO., LTD. | Japan Machine Tool Builders' Association」（https://www.jmtba.or.jp/english/memberlists/iwashita-industrial-co-ltd/）
+- 「Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan」（https://www.jmtba.or.jp/english/memberlists/iwashita-industrial-co-ltd/）
+
+## KANZAKI KOKYUKOKI MFG. CO., LTD.（）
+- 「Kanzaki Kokyukoki Mfg. Co., Ltd. was established on 1 May 1947 in Amagasaki, Japan by Magokichi Yamaoka, the founder of Yanmar, and began producing gears and marine gears in 1948. The company is a member of the Yanmar Group; the hydraulic equipment, transmission and marine gear divisions were transf」（https://www.maritimepropulsion.com/companies/kanzaki-kokyukoki）
+- 「KANZAKI KOKYUKOKI MFG. CO., LTD. | Japan Machine Tool Builders' Association」（https://www.jmtba.or.jp/english/memberlists/kanzaki-kokyukoki-mfg-co-ltd/）
+- 「Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan」（https://www.jmtba.or.jp/english/memberlists/kanzaki-kokyukoki-mfg-co-ltd/）
+
+## KOMATSU NTC LTD.（）
+- 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
+- 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

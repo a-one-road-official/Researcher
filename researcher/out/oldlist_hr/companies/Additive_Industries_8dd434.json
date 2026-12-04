@@ -1,0 +1,1353 @@
+{
+ "name": "Additive Industries",
+ "aliases": [],
+ "context": "旧営業リスト｜LPBF Machine OEM / Automated Powder Handling / Build Processor｜未接触",
+ "researched_at": "2026-12-04T06:45:23.503600+00:00",
+ "official_url": "https://www.additiveindustries.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We help manufacturers with high-value, complex applications move from first article to reliable, cost-effective serial production — by combining a modular AM platform with structured application development programs and committed end-to-end support.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Step into a new era of additive manufacturing—where full automation, cutting‑edge laser technology, and uncompromising quality come standard for aerospace, space, and defense leaders.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Industries’ metal AM systems deliver the quality, reliability, and productivity mission‑critical applications demand. Our four‑laser platform, featuring full‑field coverage and precision calibration, sets a new industry benchmark.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With modular automation enabling up to eight consecutive builds without intervention, you can achieve industry-leading uptime and utilization rates in a single shift—redefining what’s possible in metal 3d printing.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Industries delivers automated, highly scalable metal additive manufacturing (AM) solutions that enable automotive companies to move beyond prototyping and truly industrialise their production. By accelerating manufacturing processes, we help you unlock faster time-to-market and sustained competitive advantage.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our metal AM systems empower you to push the boundaries of innovation—enhancing quality control, increasing production speed, and strengthening operational safety. All of this is supported by our proven, customer-focused service, ensuring you realise maximum uptime and long-term value.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We work together with our customers – from first part to full production – to make industrial AM production a certainty, not a challenge, for manufacturers with high-value, complex applications, by:",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling to production",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We ensure the platform, the process, and the support all hold up under real production conditions by providing:",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A structured path to production",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production economics and qualification readiness",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Application expertise, training and lifecycle support",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We support our customers through programs with measurable deliverables from building a business case or simulating and configuring production workflows to manufacturing demonstration parts and delivering world class training, we remain actively engaged across the full production journey.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our MetalFab systems are designed around cost-per-part, throughput, repeatability, and factory integration. The modular, multi-laser architecture is built to perform under real production conditions and to support qualification in the most demanding application families, delivery industrial production economics.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our process and application development, training and full lifecycle support services are built-in and core to our product offering – not add-ons. We work side-by-side with our customers and their teams to support them every step of the way to ensure smooth introduction of our technology and consistent production output throughout the entire lifecycle of the system.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A platform built for production economics and qualification readiness",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The modular, multi-laser architecture is designed to perform under real production conditions and to support qualification in the most demanding application families.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MetalFab systems can be configured in a way specific to your application needs, operational setup or production floor workflow.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our products",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on proven technology with 4 x 1kW full field lasers, MetalFab 420K is an automated, modular system that unlocks demanding AM materials and applications",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With 1-4 500W full field lasers, G2 is a flexible and scalable platform proven to take your applications to an industrial level",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The MetalFab 300 Flex, offers the unmatched performance and quality of our proven G2 technology in our most flexible and affordable package yet.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Want to know more about our products?",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Additive manufacturing plays a critical role in our manufacturing and production efforts”",
+    "url": "https://www.additiveindustries.com/partners/stoke/",
+    "pass": 1
+   },
+   {
+    "quote": "“The MetalFab 420K gives us the productivity, precision, and reliability we need to move quickly from design iteration to flight hardware. Additive Industries has been a strong partner throughout the beta program, and this next step reflects our confidence in the system’s readiness for production.”",
+    "url": "https://www.additiveindustries.com/partners/stoke/",
+    "pass": 1
+   },
+   {
+    "quote": "“With the integration of a MetalFab AM printer in Safran, we have the ambition to meet the challenge of performance at the right level of quality of raw material and productivity for Aluminium”",
+    "url": "https://www.additiveindustries.com/partners/safran/",
+    "pass": 1
+   },
+   {
+    "quote": "“Because of the integrated automatic powder extraction we have less manual effort, and this is a very important step forward for industrial processes”",
+    "url": "https://www.additiveindustries.com/partners/volkswagen/",
+    "pass": 1
+   },
+   {
+    "quote": "“NTS delivers industrial additive manufacturing for high-performance, quality-critical applications. Support from early design collaboration to validated series production.”",
+    "url": "https://www.additiveindustries.com/partners/nts/",
+    "pass": 1
+   },
+   {
+    "quote": "“We run our 4 machines with half an FTE (full time employee) which increases the productivity and on the other hand reduces the labour costs”",
+    "url": "https://www.additiveindustries.com/partners/sauber/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2012, Additive Industries is the world’s first industrial metal additive manufacturing (AM) systems developer with full automation at it’s core. Our mission is to help manufacturers with high-value, complex applications move from first application to reliable, cost-effective serial production",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a global team, located close to our customers to enable us to provide the best possible end to end support.",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve your metal additive manufacturing process with MetalFab",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Challenge us with your cutting edge application! Let’s discuss optimizing your part production to generate a winning business case. Ready to push the limits together and turn ideas into impact?",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The result for our customers? Faster time-to-production, reduced adoption risk, competitive cost-per-part, and a platform that scales as volumes and ambitions grow.",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Production ready platform",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "qualified output in demanding production environments.",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Knowledge accumulated across programs is captured, structured, and reused — making every",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "production. Our teams take shared ownership along the journey, staying involved long after",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "installation to ensure production success.",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a global team, located close to our customers to enable us to provide the best possible end to end support.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Each Additive Industries team member provides a distinctive fusion of skill, ambition, and vision to the table.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve developed long-lasting professional connections with one another via collaboration and effective dialogue that motivates us to challenge the limits of potential.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We appreciate and profit from one another’s complexity and are united by our love of the trade, precision, thoroughness, and never-ending desire for development.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "take place virtually (MS Teams). You will receive an access link prior to each interview, meaning there is no need to download the software to participate.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "recruitment@additiveindustries.com",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We are looking for a Production Engineer to support the Additive Industries’ Technology team. As a Production Engineer, you play a vital role in the production and quality improvement of the MetalFAB and related systems. You are a member of a team of Production Engineers and you own a specific part of the manufacturing process of a MetalFAB system.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "A proven technology partner for aerospace, space and defense companies",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team of Service Engineers are located globally, supporting Additive Industries MetalFab customers throughout the full lifecycle of the product, maintaining the high level of equipment operation synonymous with our technology to ensure the highest levels of system utilization can be achieved.",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The material and process in place to fit the application",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Our MetalFab technology delivers nickel based superalloy parts in alloys including IN718 and IN625 at industry leading productivity rates with proven and consistent material quality for the aviation and space sectors, with applications including:",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "“Additive manufacturing plays a critical role in our manufacturing and production efforts”",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "“The MetalFab 420K gives us the productivity, precision, and reliability we need to move quickly from design iteration to flight hardware. Additive Industries has been a strong partner throughout the beta program, and this next step reflects our confidence in the system’s readiness for production.”",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to push your industrial applications to the next level and transform your production with the MetalFab 420K?",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming semiconductor production",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "The semiconductor industry demands constant innovation to meet the complex challenges of microchip production. Companies that fail to integrate AM processes risk falling behind, compromising their competitive edge in the market.",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing end-to-end support and a technological edge for automotive and motorsport companies",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Industries support our partners in the high-tech and semiconductor industry – equipping them with the tools and knowledge to successfully deliver production parts",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "We take the time to understand your product portfolio, supporting through part selection and business case development.",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide full guidance in design for AM production and introduce techniques to optimise your parts, including common design tools and tailoring functional part design to the process.",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "3. Process",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by innovative leaders",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We help manufacturers with high-value, complex applications move from first article to reliable, cost-effective serial production — by combining a modular AM platform with structured application development programs and committed end-to-end support.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Step into a new era of additive manufacturing—where full automation, cutting‑edge laser technology, and uncompromising quality come standard for aerospace, space, and defense leaders.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read more about Aerospace & Defense",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The semiconductor industry is defined by relentless innovation—and standing still is not an option. Companies that fail to embrace additive manufacturing (AM) risk falling behind, losing both efficiency and competitive advantage in an increasingly demanding market.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Industries delivers automated, highly scalable metal additive manufacturing (AM) solutions that enable automotive companies to move beyond prototyping and truly industrialise their production. By accelerating manufacturing processes, we help you unlock faster time-to-market and sustained competitive advantage.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With state-of-the-art automation, industry-leading system reliability, and a uniquely modular architecture designed to scale with your needs, it’s clear why leading innovators such as Sauber Technologies and Volkswagen trust Additive Industries to power their additive manufacturing applications.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read more about Automotive",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We work together with our customers – from first part to full production – to make industrial AM production a certainty, not a challenge, for manufacturers with high-value, complex applications, by:",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We support our customers through programs with measurable deliverables from building a business case or simulating and configuring production workflows to manufacturing demonstration parts and delivering world class training, we remain actively engaged across the full production journey.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our MetalFab systems are designed around cost-per-part, throughput, repeatability, and factory integration. The modular, multi-laser architecture is built to perform under real production conditions and to support qualification in the most demanding application families, delivery industrial production economics.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a scalable manufacturing solution",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", MetalFab system architecture is designed around cost-per-part, throughput, repeatability, and factory integration.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Because the needs of any manufacturing operation can change over time, the modular architecture allows seamless and easy field upgrades to optimise that configuration – in-situ – with minimal operational disruption.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With 1-4 500W full field lasers, G2 is a flexible and scalable platform proven to take your applications to an industrial level",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Additive manufacturing plays a critical role in our manufacturing and production efforts”",
+    "url": "https://www.additiveindustries.com/partners/stoke/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Manager, Additive Manufacturing, Stoke Space",
+    "url": "https://www.additiveindustries.com/partners/stoke/",
+    "pass": 1
+   },
+   {
+    "quote": "Directeur général – Safran Additive Manufacturing Campus",
+    "url": "https://www.additiveindustries.com/partners/safran/",
+    "pass": 1
+   },
+   {
+    "quote": "“Because of the integrated automatic powder extraction we have less manual effort, and this is a very important step forward for industrial processes”",
+    "url": "https://www.additiveindustries.com/partners/volkswagen/",
+    "pass": 1
+   },
+   {
+    "quote": "What our customers say – NTS Additive Manufacturing",
+    "url": "https://www.additiveindustries.com/partners/nts/",
+    "pass": 1
+   },
+   {
+    "quote": "“NTS delivers industrial additive manufacturing for high-performance, quality-critical applications. Support from early design collaboration to validated series production.”",
+    "url": "https://www.additiveindustries.com/partners/nts/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2012, Additive Industries is the world’s first industrial metal additive manufacturing (AM) systems developer with full automation at it’s core. Our mission is to help manufacturers with high-value, complex applications move from first application to reliable, cost-effective serial production",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve your metal additive manufacturing process with MetalFab",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial scale — not just technical demonstration. It is engineered to deliver consistent,",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Looking for a career in metal additive manufacturing?",
+    "url": "https://www.additiveindustries.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing careers: be part of the team",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you enjoy working with cutting-edge technology, solving complex technical challenges, and working directly with customers around the world? At Additive Industries, you'll play a key role in ensuring our metal additive manufacturing systems perform at their very best.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We are looking for a Production Engineer to support the Additive Industries’ Technology team. As a Production Engineer, you play a vital role in the production and quality improvement of the MetalFAB and related systems. You are a member of a team of Production Engineers and you own a specific part of the manufacturing process of a MetalFAB system.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace & Defense - Additive Industries",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Launching a new era of additive manufacturing – powered by full automation, unmatched laser technology and our commitment to impeccable quality",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "A proven technology partner for aerospace, space and defense companies",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "We partner with leading aerospace, space and defense manufacturers to unlock the potential of metal additive manufacturing",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "A scalable manufacturing solution",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a scalable manufacturing solution. Our fully-automated, large-frame metal additive manufacturing system is a game-changer for the industry, bringing lower costs and shorter lead times to the entire supply chain for high-end components.",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "With the GRCop-42 alloy developed by NASA specifically for use by spaceflight companies to manufacture components in rocket engines, we have the foundation to unlock a wide range of applications for space rocket manufacturers where high strength at elevated temperatures along with excellent creep resistance is a must, the material offering:",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "“Additive manufacturing plays a critical role in our manufacturing and production efforts”",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Manager, Additive Manufacturing, Stoke Space",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to push your industrial applications to the next level and transform your production with the MetalFab 420K?",
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing (AM) allows for significantly higher design freedom, leading to faster and more accurate systems while driving down costs. This ensures you stay at the forefront of technological advancements and ever-evolving semiconductor industry demands.",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing end-to-end support and a technological edge for automotive and motorsport companies",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with you to optimise build set-up, developing application-specific parameters where needed, introduce process simulation tools and techniques, and offer guidance for advanced strategies such as hybrid AM manufacturing to further optimise your production workflow.",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you ready to take your semiconductor manufacturing to the next level?",
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive - Additive Industries",
+    "url": "https://www.additiveindustries.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionising industrial 3d printing",
+    "url": "https://www.additiveindustries.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing end-to-end support and a technological edge for automotive and motorsport companies",
+    "url": "https://www.additiveindustries.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive applications",
+    "url": "https://www.additiveindustries.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "“Because of the integrated automatic powder extraction we have less manual effort, and this is a very important step forward for industrial processes”",
+    "url": "https://www.additiveindustries.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to push your industrial applications to the next level and transform your production with the MetalFab 420K?",
+    "url": "https://www.additiveindustries.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "We support our customers through programs with measurable deliverables from building a business case or simulating and configuring production workflows to manufacturing demonstration parts and delivering world class training, we remain actively engaged across the full production journey.",
+    "url": "https://www.additiveindustries.com/services/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our range of services to make industrial metal AM work – end-to-end",
+    "url": "https://www.additiveindustries.com/services/",
+    "pass": 1
+   },
+   {
+    "quote": "A platform built for production economics and qualification readiness, MetalFab system architecture is designed around cost-per-part, throughput, repeatability, and factory integration.",
+    "url": "https://www.additiveindustries.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Because the needs of any manufacturing operation can change over time, the modular architecture allows seamless and easy field upgrades to optimise that configuration – in-situ – with minimal operational disruption.",
+    "url": "https://www.additiveindustries.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Combine this with our Powder Load Tool (PLT), where powder feedstock can be loaded directly at the production source under inert conditions and added to the factory workflow without exposure.",
+    "url": "https://www.additiveindustries.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "The automated laser calibration built into all MetalFab systems increases productivity and process scalability and ensures high-quality output by precisely matching each laser to the reference. This process dramatically reduces manual intervention, freeing technicians for other high value tasks and ensures core to core and system to system accuracy and consistency across the production floor.",
+    "url": "https://www.additiveindustries.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "With 1-4 500W full field lasers, G2 is a flexible and scalable platform proven to take your applications to an industrial level",
+    "url": "https://www.additiveindustries.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "It provides adaptive toolpath control, automated build preparation, and traceable, production‑ready outputs that improve part quality, consistency, and certification readiness for demanding industrial applications.",
+    "url": "https://www.additiveindustries.com/products/software-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Industries has the ambition to bring industrial additive manufacturing/3D printing for selected high tech markets from lab to fab. We believe direct digital manufacturing of functional parts in various metals and ceramics will transform the industrial value chain.",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In an open innovation environment Additive Industries unites world class equipment manufacturers, material suppliers, designers, engineers, knowledge institutes, industrial suppliers and end-users to design, experiment, build and connect the next generation additive manufacturing systems and solutions.",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "To achieve our vision of Additive Manufacturing 2.0, ... Industries beyond metalcasting are also set to take advantage of the S-Max Flex's...",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "How to Unlock Additive for Industrial Applications with Vapor Smoothing",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@additiveindustries.com",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Additive manufacturing careers: be part of the team",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We are looking for a Production Engineer to support the Additive Industries’ Technology team. As a Production Engineer, you play a vital role in the production and quality improvement of the MetalFAB and related systems. You are a member of a team of Production Engineers and you own a specific part of the manufacturing process of a MetalFAB system.",
+    "url": "https://www.additiveindustries.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "It controls all of the MetalFab internal functions relating to calibration, process conditioning, printing, data handling and automation as well as providing the operator with the functionality to intuitively carry out all manual operations.",
+    "url": "https://www.additiveindustries.com/products/software-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether producing jobs with multiple parts across the plate, or large single parts, DLA2.0 allows parts to be produced with completely balanced laser assignments whilst taking into account the system gas flow, ensuring the scanning of parts is not carried out in the direct plume or spatter path of the other lasers.",
+    "url": "https://www.additiveindustries.com/products/software-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Industries: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "According to QYResearch's Top Enterprise Research Center, major manufacturers in the metal powder market include Höganäs, Alcoa, Vale, Xiamen Tungsten, GKN Hoeganaes, Rio Tinto Metal Powders, GRIPM, GGP Metalpowder, Daido, and Jien Nickel. Based on 2023 revenue, the top 10 companies globally account for approximately 40.0% of the market share.",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Additive Assurance社と国内販売代理店契約を締結 | 株式会社NTTデータ ザムテクノロジーズ",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "2026.06.03 Additive Assurance社と国内販売代理店契約を締結",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Assurance社と国内販売代理店契約を締結",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "～ 金属３Dプリンティングの “ リアルタイム品質保証 ” を日本市場で本格展開 ～",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社NTTデータ ザムテクノロジーズ（本社：東京都、以下 当社）は、金属粉末積層造形向け品質保証ソフトウェアを提供するAdditive Assurance社（本社：オーストラリア）のリアルタイム品質保証ソリューション「AMiRIS」の",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内における販売を、2026年6月3日より開始します",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "、日本国内における販売代理店契約を締結しており、",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は日本国内において、以下のサービスを提供します",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本市場における豊富な実績と技術力を持つNTTデータ ザムテクノロジーズと提携できることを光栄に思います",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "本パートナーシップにより、日本のお客様に対して当社の革新的なソリューションを提供できることを期待しています",
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Address: 5F, Ginza Wall Building, 6-13-16 Ginza, Chuo-ku, Tokyo 104-0061",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "TEL: 050-5893-6232 (Japan); 0081-5058936232 (Global)",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home - Additive Industries — Step into a new era of additive manufacturing—where full automation, cutting‑edge laser technology, and uncompromising quality come standard for aerospace, space, and defense leaders. Additive Industries’ metal AM systems deliver the quality, reliability, and productivity mission‑critical applications demand.",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Additive Industries — Step into a new era of additive manufacturing—where full automation, cutting‑edge laser technology, and uncompromising quality come standard for aerospace, space, and defense leaders. Additive Industries’ metal AM systems deliver the quality, reliability, and productivity mission‑critical applications demand. Our four‑laser platform, featuring full‑field coverage and p",
+    "url": "https://www.additiveindustries.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Additive Manufacturing Market Value and Volume | 2030Company - Additive IndustriesTop 80 Food Additive Companies in Japan (2026) | ensunJapan Food Additives Companies - Top Players' List — Oct 14, 2026 · Explore Japan Additive Manufacturing Market trends, growth forecasts, and key industry insights driving expansion through 2030. Founded in 2012, Additive Industries is the world’s first indu",
+    "url": "https://www.nextmsc.com/report/japan-additive-manufacturing-market",
+    "pass": 3
+   },
+   {
+    "quote": "Company - Additive Industries — Founded in 2012, Additive Industries is the world’s first industrial metal additive manufacturing (AM) systems developer with full automation at it’s core. Our mission is to help manufacturers with high-value, complex applications move from first application to reliable, cost-effective serial production We are a global team, located close to our customers to enable ",
+    "url": "https://www.additiveindustries.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies & Whitepapers - Additive Industries — Showcase: Hybrid manufacturing of a turbine impeller Showcase: Die casting tooling Case Study: Semiconductor lithography machine wafer stage Case Study: Kepler-3 Rocket Engine – MetalFab parts enable innovative design Case Study: KICK Sauber F1® Team x Additive Industries",
+    "url": "https://www.additiveindustries.com/cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Industries 2026 Company Profile: Valuation, Funding ...Additive Industries - 2025 Company Profile, Team, Funding ...Additive Industries: Revenue, Competitors, Alternatives - GrowjoAdditive Industries — Company Profile | The Company CheckAdditive Industries - Crunchbase Company Profile & FundingAdditive Revenue, Funding & ValuationAdditive Industries Stock Price, Funding, Valuation, Revenu",
+    "url": "https://pitchbook.com/profiles/company/265371-67",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Industries - 2025 Company Profile, Team, Funding ...Additive Industries: Revenue, Competitors, Alternatives - GrowjoAdditive Industries — Company Profile | The Company CheckAdditive Industries - Crunchbase Company Profile & FundingAdditive Revenue, Funding & ValuationAdditive Industries Stock Price, Funding, Valuation, Revenue ... — Nov 13, 2025 · Additive Industries - About the company A",
+    "url": "https://tracxn.com/d/companies/additive-industries/__0CxQOB2u40EtEFAM3oCZdaA6iXvM8uwbbw99pMWVooE",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Industries: Revenue, Competitors, Alternatives - Growjo — Additive Industries has the ambition to bring industrial additive manufacturing/3D printing for selected high tech markets from lab to fab. We believe direct digital manufacturing of functional parts in various metals and ceramics will transform the industrial value chain. In an open innovation environment Additive Industries unite",
+    "url": "https://growjo.com/company/Additive_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Industries — Company Profile | The Company Check — Oct 15, 2026 · About Additive Industries Additive Industries is a company based in Eindhoven (Netherlands) founded in 2012.. Additive Industries has raised $15.26 million across 5 funding rounds from investors including European Union and BOM. Additive Industries offers products and services including MetalFabG2 Series, MetalFab 300 Flex,",
+    "url": "https://www.thecompanycheck.com/company/b/additive-industries/7gygs8lchfdimvtxb",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Industries - Crunchbase Company Profile & FundingAdditive Revenue, Funding & ValuationAdditive Industries Stock Price, Funding, Valuation, Revenue ... — Additive Industries has the ambition to bring industrial additive manufacturing/3D printing for selected high tech markets from lab to fab. Additive generates an estimated annual revenue of $1,711,100. This revenue figure reflects the com",
+    "url": "https://www.crunchbase.com/organization/additive-industries",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Metal Powder Market Analysis Report: 12.2 Billion USD by 2026 ... Metal powder is a foundational material supporting a wide range of industries, including powder metallurgy, additive manufacturing (AM), automotive, aerospace, medical, and electrical/electronic equipment. In recent years, the applications for metal powder have diversified due to the sophistication ...",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Metal Powder Market Analysis Report: 12.2 Billion USD by 2026, Growing at 4.5%｜QYResearch",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Metal Powder Market Analysis Report: 12.2 Billion USD by 2026, Growing at 4.5%",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Growth Forecast for the Metal Powder Market and Expanding Demand in Advanced Manufacturing Sectors",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Metal powder is a foundational material supporting a wide range of industries, including powder metallurgy, additive manufacturing (AM), automotive, aerospace, medical, and electrical/electronic equipment. In recent years, the applications for metal powder have diversified due to the sophistication of manufacturing processes, the need for product weight reduction, and the growing demand for high-p",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Definition of Metal Powder and Major Manufacturing Technologies",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Metal powder refers to materials made by processing metals such as iron, aluminum, copper, nickel, titanium, and stainless steel into fine powder form. It is primarily used in powder metallurgy, additive manufacturing, thermal spraying, and electronic materials, with application fields varying depending on the type of metal and particle characteristics.",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Representative manufacturing methods include gas atomization, water atomization, and plasma atomization. Since these technologies affect particle shape, particle size distribution, purity, and production efficiency, selecting a manufacturing process that meets the performance requirements of the final product is essential.",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Global Metal Powder Market Size and Growth Forecast",
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Additive Industries (@TeamAdditive) / Posts / X Feb 18, 2013 · Challenged to scale your Additive Manufacturing production from a single shift pattern? Find out how Additive Industries enables you to scale-up without scaling your labour costs.",
+    "url": "https://x.com/teamadditive",
+    "pass": 3
+   },
+   {
+    "quote": "3DX Industries Inc. (@3DXIndustries) / X Precision meets purpose. 🦴 This tibia plate connector is just one example of our work in the #medical #manufacturing space — proudly made right here in the USA. 🇺🇸 At 3DX Industries, we produce high-performance parts across industries using advanced additive manufacturing. 📈 Show more ...",
+    "url": "https://x.com/3DXIndustries",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Additive Industries - LinkedIn Additive Industries is a pioneer in industrial 3D metal printers offering cutting-edge technology that enable customers to industrialize and accelerate their manufacturing processes. As a company ...",
+    "url": "https://www.linkedin.com/company/additive-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Industries Jobs in Worldwide (19,000+ Open Roles ... Today’s top 19,000+ Additive Industries jobs in Worldwide. Leverage your professional network, and get hired. New Additive Industries jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/additive-industries-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Bart Horsten - Chief Operating Officer at Additive Industries ...Jordan Rosser - AM Process Architect at Additive Industries ...Additive 3D | LinkedInAndrew Hawkins - Additive Industries | LinkedInAlex Redwood - Head of Process & Application Development at ... Chief Operating Officer at Additive Industries · Working experience in the High-Tech industry Working experience in the Aerospace industry ",
+    "url": "https://nl.linkedin.com/in/bart-horsten-94453537",
+    "pass": 3
+   },
+   {
+    "quote": "Jordan Rosser - AM Process Architect at Additive Industries ...Additive 3D | LinkedInAndrew Hawkins - Additive Industries | LinkedInAlex Redwood - Head of Process & Application Development at ... AM Process Architect at Additive Industries · As a Process Engineer at Additive Industries, I specialize in optimizing process parameters to ensure high-quality and repeatable outcomes for our MetalFab sy",
+    "url": "https://nl.linkedin.com/in/jordanrosser",
+    "pass": 3
+   },
+   {
+    "quote": "Additiveindustries Note 社長 Jobs in United States (7,000+ Open .... Today’s top 7,000+ Additiveindustries Note 社長 jobs in United States. Leverage your professional network, and get hired. New Additiveindustries Note 社長 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/additiveindustries-note-社長-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Additive Industries b.v. | Eindhoven - Facebook Additive Industries b.v., Eindhoven. Local business",
+    "url": "https://www.facebook.com/p/Additive-Industries-bv-100064067558547/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Innovators | New Iberia LA - FacebookIdeal Additive for Plastic Industries - FacebookAdditive Plus | Gardena CA - FacebookKing Industries is an additive and chemical manufacturer with ...SLM Solutions | Wixom MI - Facebook Nov 4, 2026 · Additive Innovators, New Iberia. 1,082 followers · 1 talking about this. Additive Manufacturing / 3D Scanning Solutions Nov 25, 2026 · compounds — One add",
+    "url": "https://www.facebook.com/additiveinnovators/",
+    "pass": 3
+   },
+   {
+    "quote": "Ideal Additive for Plastic Industries - Facebook Nov 25, 2026 · compounds — One additive works across your entire cable portfolio. Reduces extrusion torque & energy consumption— Faster throughput, lower operating costs, better process stability.The result: PVC jackets that stay flexible, smooth, and durable — from production to installation to decades of service life.",
+    "url": "https://www.facebook.com/groups/2167855790459984/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.additiveindustries.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/partners/stoke/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/partners/safran/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/partners/volkswagen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/partners/swissto12/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/partners/nts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/partners/sauber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/industries/aerospace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/industries/high-tech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/products/software-solutions/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.additivejapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000173549.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.analog.com/jp/who-we-are/corporate-information.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additivejapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nextmsc.com/report/japan-additive-manufacturing-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tth.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.osti.gov/servlets/purl/1828245",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.target.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/265371-67",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/additive-industries/__0CxQOB2u40EtEFAM3oCZdaA6iXvM8uwbbw99pMWVooE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/Additive_Industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/additive-industries/7gygs8lchfdimvtxb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/teamadditive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3DXIndustries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/additive-industries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/additive-industries-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/bart-horsten-94453537",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/jordanrosser",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Additive-Industries-bv-100064067558547/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/additiveinnovators/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/2167855790459984/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/additiveindustries-note-社長-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/teamadditive",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Additive Industries 日本 導入",
+   "results": [
+    "https://www.additiveindustries.com/",
+    "https://www.additivejapan.com/",
+    "https://www.nttdata-xam.com/news/info/article_8906/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000173549.html",
+    "https://www.additivejapan.com/about",
+    "https://www.ckb.co.jp/manufacturer/ai/",
+    "https://www.paloaltoinsight.com/2026/03/04/anduril-industries02/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Industries 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.adm.com/en-us/standalone-pages/adm-japan/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Industries Japan",
+   "results": [
+    "https://www.additivejapan.com/",
+    "https://www.additiveindustries.com/",
+    "https://www.nextmsc.com/report/japan-additive-manufacturing-market",
+    "https://www.additiveindustries.com/company/",
+    "https://ensun.io/search/food-additive/japan",
+    "https://www.mordorintelligence.com/industry-reports/japan-food-additives-market/companies",
+    "https://www.additivejapan.com/about"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Industries manufacturing customer case study",
+   "results": [
+    "https://www.additiveindustries.com/cases/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "https://www.tth.com/resources/case-studies",
+    "https://www.osti.gov/servlets/purl/1828245",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://prespective-software.com/case-studies/case-study-additive-industries/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Industries white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.target.com/",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Industries founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/265371-67",
+    "https://tracxn.com/d/companies/additive-industries/__0CxQOB2u40EtEFAM3oCZdaA6iXvM8uwbbw99pMWVooE",
+    "https://growjo.com/company/Additive_Industries",
+    "https://www.thecompanycheck.com/company/b/additive-industries/7gygs8lchfdimvtxb",
+    "https://www.crunchbase.com/organization/additive-industries",
+    "https://prospeo.io/c/additive-revenue",
+    "https://www.cbinsights.com/company/additive-industries/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Additive Industries",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/qy_research/n/ne2187a3b9823?hl=en",
+    "https://note.com/tender_badger967/n/n393b6d071178?hl=en",
+    "https://note.com/indnews/n/nf2437bf76e6c?hl=en",
+    "https://note.com/witty_kudu9679/n/n348cf5fda8c2?hl=en",
+    "https://note.com/tsunezo_works/n/n9a9d5b1929cf?hl=en",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Additive Industries",
+   "results": [
+    "https://x.com/teamadditive",
+    "https://x.com/addmfgtoday",
+    "https://x.com/AdditiveWorld",
+    "https://x.com/3DXIndustries",
+    "https://x.com/fabbaloo",
+    "https://x.com/addaeromfg",
+    "https://x.com/AM_shows"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Additive Industries",
+   "results": [
+    "https://www.linkedin.com/company/additive-industries",
+    "https://www.linkedin.com/jobs/additive-industries-jobs-worldwide",
+    "https://nl.linkedin.com/in/bart-horsten-94453537",
+    "https://nl.linkedin.com/in/jordanrosser",
+    "https://in.linkedin.com/company/additive3d",
+    "https://uk.linkedin.com/in/andrew-hawkins-89418a60",
+    "https://uk.linkedin.com/in/alex-redwood-6598b44b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Additive Industries",
+   "results": [
+    "https://www.facebook.com/p/Additive-Industries-bv-100064067558547/",
+    "https://www.facebook.com/additive.industries/",
+    "https://www.facebook.com/additiveinnovators/",
+    "https://www.facebook.com/groups/2167855790459984/",
+    "https://www.facebook.com/additiveplus/",
+    "https://www.facebook.com/thewaterburyct/videos/why-king-industries-brought-their-headquarters-to-waterbury-ct/435522617449372/",
+    "https://www.facebook.com/slmsolutionsna/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Industries note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.linkedin.com/jobs/additiveindustries-note-社長-jobs",
+    "https://www.additiveindustries.com/",
+    "https://www.additiveindustries.com/company/",
+    "https://www.linkedin.com/company/additive-industries",
+    "https://jp.linkedin.com/in/thomas-h-pang-ph-d-（トーマス・パン）ceo-additivejapancorp-and-adjprof-nagaokauoftech",
+    "https://rocketreach.co/additive-industries-management_b5ed5d8ef42e7e7a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Industries X 投稿",
+   "results": [
+    "https://x.com/teamadditive",
+    "https://www.additiveindustries.com/",
+    "https://www.additive-x.com/",
+    "https://formnext.additiveindustries.com/",
+    "https://www.additiveindustries.com/about-us/",
+    "https://www.additiveindustries.com/company/",
+    "https://www.additiveindustries.com/cases/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

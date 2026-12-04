@@ -1,0 +1,317 @@
+{
+ "name": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T07:34:51.355988+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "SCHUNK INTEC BAGLAMA SISTEMLERI VE OTOMASYON SANAYI VE ...SCHUNK Intec Türkiye - ENOSADSCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.Locations - SCHUNKSCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. — Find company research, competitor information, contact details & financial data for SCHUNK INTEC BAGLAMA SISTEMLERI VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI of Istanbul (Anatolia), Istanbu",
+    "url": "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. — Contact +902163662277 Cumhuriyet Mahallesi Kartepe Sokak No: 4/1 34876 https://schunk.com/tr/en Return to Participant List",
+    "url": "https://maktekkonya.com/en/press-releases/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://schunk.com/tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Schunk_Intec_Baglama_Sistemleri_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_3351982.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://schunk.com/tr/en/company/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.avast.com/s/login/?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://about.kaiserpermanente.org/expertise-and-impact/public-policy/our-impact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Schunk_Intec_Baglama_Sistemleri_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_3351982.html",
+    "https://schunk.com/tr/en",
+    "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "https://enosad.org.tr/en/schunk",
+    "https://maktekkonya.com/en/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "https://schunktr.com/",
+    "https://www.maktekfuari.com/en/brand/schunk-intec-baglama-sisve-otomsanticltdsti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Schunk_Intec_Baglama_Sistemleri_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_3351982.html",
+    "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "https://enosad.org.tr/en/schunk",
+    "https://www.verif.com/en/company/SCHUNK-INTEC-BAGLAMA-SISTEMLERI-VE-OTOMASYON-SANAYI-VE-TICARET-LI-a6ff3a4c3113fc9c33ab39cd9fd4bc819279a2b8ab1213b32270d10f1d7357e3/",
+    "https://maktekkonya.com/en/press-releases/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "https://www.maktekfuari.com/en/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "https://schunk.com/tr/en",
+    "https://schunk.com/tr/en/company/locations"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://schunk.com/tr/en",
+    "https://www.emis.com/php/company-profile/TR/Schunk_Intec_Baglama_Sistemleri_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_3351982.html",
+    "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "https://enosad.org.tr/en/schunk",
+    "https://www.maktekfuari.com/en/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "https://maktekkonya.com/en/press-releases/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "https://schunktr.com/",
+    "https://www.firmatlas.com/schunk-intec-baglama-sistemleri-ve-otomasyon-san-ve-tic-ltd-sti/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ＳＣＨＵＮＫ　ＩＮＴＥＣ　ＢＡĞＬＡＭＡ　ＳİＳ．ＶＥ　ＯＴＯＭ．ＳＡＮ．ＴİＣ．ＬＴＤ．ŞＴİ．",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SCHUNKINTECBAĞLAMASİS.VEOTOM.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Schunk_Intec_Baglama_Sistemleri_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_3351982.html",
+    "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "https://www.volza.com/company-profile/schunk-intec-baglamast-and-otom-sanve-tic-ltd-sti-85336621/",
+    "https://www.volza.com/company-profile/schunk-intec-baglamizist-ve-otom-sanve-tic-ltd-sti-54500553/",
+    "https://www.trademo.com/companies/schunk-intec-baglamasist-ve-otom-sanve-ticaret-ltd-sti/47667595",
+    "https://panjiva.com/Schunk-Intec-Baglamasist-Ve-Otom-Sanve-Tic-Ltd-Sti/178118761",
+    "https://schunk.com/tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://schunk.com/tr/en",
+    "https://www.emis.com/php/company-profile/TR/Schunk_Intec_Baglama_Sistemleri_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_3351982.html",
+    "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "https://schunk.com/tr/en/company/locations",
+    "https://maktekkonya.com/en/press-releases/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "https://enosad.org.tr/en/schunk",
+    "https://www.maktekfuari.com/en/brand/schunk-intec-baglama-sisve-otomsanticltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://schunk.com/tr/en",
+    "https://www.emis.com/php/company-profile/TR/Schunk_Intec_Baglama_Sistemleri_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_3351982.html",
+    "https://www.dnb.com/business-directory/company-profiles.schunk_intec_baglama_sistemleri_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.3d73d6025e1d6e54c8a2efb8c0e71893.html",
+    "https://schunk.com/tr/en/company/locations",
+    "https://maktekkonya.com/en/press-releases/brand/schunk-intec-baglama-sisve-otomsanticltdsti",
+    "https://enosad.org.tr/en/schunk",
+    "https://www.maktekfuari.com/en/brand/schunk-intec-baglama-sisve-otomsanticltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://partners.avast.com/s/login/",
+    "https://about.kaiserpermanente.org/expertise-and-impact/public-policy/our-impact/news-perspectives-on-public-policy-georgia",
+    "https://translate.google.com/",
+    "https://www.stubhub.com/",
+    "https://www.ironman.com/races/im703-world-championship-2026/results",
+    "https://www.royalcaribbean.com/content/dam/royal/resources/pdf/crown-and-anchor-society-benefit-grid.pdf",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/crowncat/n/nff3e8f65436f",
+    "https://note.com/ryogo/n/n5678867bca28",
+    "https://note.com/reocoffee/n/n9744ca3ad878",
+    "https://note.com/quick_hawk2359/n/n4c119539c96b",
+    "https://note.com/draft_hakkutsu/n/nc5837ff147d7",
+    "https://note.com/cleverget/n/ne975340330c6",
+    "https://note.com/tolkoba/n/nda22252d59e4"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/SCHUNKInc",
+    "https://jf.x.com/images/media-preview/2106078722923057330",
+    "https://x.com/BNightengale/status/2127159007622410476",
+    "https://x.com/MarketsCapApp/status/2123843114779693095",
+    "https://x.com/mrrasmulan/status/2118587087179948337",
+    "https://x.com/TomPelissero/status/2119075347518091291",
+    "https://x.com/demirtakas/status/2035735550800375882",
+    "https://jf.x.com/images/media-preview/2106746317208986087",
+    "https://x.com/tisintecgroup",
+    "https://x.com/ekinsis"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/Schunk-Intec-As-765538730155391/",
+    "https://www.facebook.com/Schunk-Intec-Ltd-113884703314067/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/schunk.usa/",
+    "https://www.facebook.com/Schunk-Intec-PteLtd-101875500162750/",
+    "https://www.facebook.com/SCHUNK.HQ/",
+    "https://www.facebook.com/Schunk-Intec-SA-de-CV-599535860438130/",
+    "https://www.facebook.com/PROTEKNİK-OTOM-SİSSANTİCLTDŞTİ-1617630598459947/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SCHUNK INTEC BAĞLAMA SİS.VE OTOM.SAN.TİC.LTD.ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）"
+ }
+}

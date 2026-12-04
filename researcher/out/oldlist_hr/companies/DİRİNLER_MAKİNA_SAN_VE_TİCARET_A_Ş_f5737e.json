@@ -1,0 +1,369 @@
+{
+ "name": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T06:34:35.113365+00:00",
+ "official_url": "https://www.dirinler.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dirinler.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dirinler.com.tr/Uploads/tarihce/1955-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dirinlerdokum.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.drinns.com.tr/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oilfree-compressor.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dirinlerdokum.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.drinns.com.tr/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/dirinler-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.drinns.com.tr/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E963QQXLpGJHxu0Rv2oJcdIBFQuRRbSlJ0G-a0pijiHpMNElDLZty",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.drinns.com.tr/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.drinns.com.tr/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/dirinler-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mfa.gov.tr/data/ENFORMASYON/SSB-Katalog-EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.drinns.com.tr/institutional",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.drinns.com.tr/home",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. 日本 導入",
+   "results": [
+    "http://www.dirinler.com.tr/about-us",
+    "https://www.dirinlerdokum.com/en/",
+    "http://www.drinns.com.tr/home",
+    "https://oilfree-compressor.com/about.html",
+    "https://www.facebook.com/dirinlermakina/",
+    "https://www.dirinlerdokum.com/product-groups/1003/valve_industry.aspx",
+    "http://www.dirinler.com.tr/",
+    "https://subconturkey.com.tr/dirinler-makina-5-kitada-55-ulkeye-ihracat-yapiyor/",
+    "https://www.endustri.me/company/dirinler/",
+    "https://www.dirinler.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "https://www.dirinlerdokum.com/en/",
+    "http://www.dirinler.com.tr/about-us",
+    "http://www.drinns.com.tr/home",
+    "http://www.dirinler.com.tr/",
+    "https://www.dirinlerdokum.com/en/history.aspx",
+    "https://www.endustri.me/company/dirinler/",
+    "https://oilfree-compressor.com/about.html",
+    "https://www.pakkens.com/ja/dealers"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. Japan",
+   "results": [
+    "https://tr.linkedin.com/company/dirinler-makina",
+    "http://www.drinns.com.tr/home",
+    "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "http://www.dirinler.com.tr/our-vision-mission-and-core-company-values",
+    "https://www.dirinlerdokum.com/en/",
+    "https://www.youtube.com/channel/UCN4cbq_ZylGR7UXlrWheS6Q/videos",
+    "https://www.facebook.com/dirinlermakina/about/?locale=zh_CN",
+    "https://www.ostimsavunma.org/firmalar/dirinler-makina-san-ve-tic-as",
+    "https://en.industryarena.com/dirinler/imprint",
+    "https://www.drinns.com.tr/institutional"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E963QQXLpGJHxu0Rv2oJcdIBFQuRRbSlJ0G-a0pijiHpMNElDLZty",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "http://www.drinns.com.tr/home",
+    "https://www.dirinlerdokum.com/en/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.mceneryautomation.com/case-studies",
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.dirinler.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "http://www.drinns.com.tr/home",
+    "https://tr.linkedin.com/company/dirinler-makina",
+    "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "http://www.dirinler.com.tr/about-us",
+    "https://www.dirinlerdokum.com/en/",
+    "https://www.ilhamipektas.com/dirinlers-success-story-and-founder-cemal-dirin-dr-ilhami-pektas/",
+    "https://www.ostimsavunma.org/firmalar/dirinler-makina-san-ve-tic-as",
+    "https://en.industryarena.com/dirinler/imprint",
+    "https://www.youtube.com/channel/UCN4cbq_ZylGR7UXlrWheS6Q/videos",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.mfa.gov.tr/data/ENFORMASYON/SSB-Katalog-EN.pdf",
+    "https://www.dirinler.com.tr/",
+    "https://www.drinns.com.tr/institutional",
+    "http://www.drinns.com.tr/home",
+    "http://www.dirinler.com.tr/about-us",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/383319?stand=14C135",
+    "https://www.emis.com/php/company-profile/TR/Dirinler_Makina_AS_en_3314020.html",
+    "https://rocketreach.co/dirinler-profile_b662a381cb12014f",
+    "https://www.sahaistanbul.org.tr/en/firma/dirinler-mak-san-ve-tic-a-s",
+    "https://www.bloomberg.com/profile/company/6110983Z:TI"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:note.com DİRİNLER MAKİNA SAN.VE TİCARET A.Ş.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/fp_tax_note/n/n64645f20c992",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/hirotokawabata/n/na55fe2ffc4a8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DİRİNLER MAKİNA SAN.VE TİCARET A.Ş.",
+   "results": [
+    "https://x.com/ihsankocakas",
+    "https://x.com/eurodolar2023x/status/1340282472446251008",
+    "https://x.com/yerlimilli_tr/status/1852048048689680636/photo/4",
+    "https://x.com/kemalakr_",
+    "https://x.com/yerlimilli_tr/status/1865437569124548873",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/fp_tax_note/n/n64645f20c992",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/bold_python7608/n/na72dfe2e1491"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:linkedin.com DİRİNLER MAKİNA SAN.VE TİCARET A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/dirinler-makina",
+    "https://in.linkedin.com/company/dirinler-makina",
+    "https://tr.linkedin.com/company/dirinler-d%C3%B6k%C3%BCm",
+    "https://tr.linkedin.com/in/mustafa-oran",
+    "https://tr.linkedin.com/in/ay%C3%A7a-t%C3%BCfekci-035694345",
+    "https://tr.linkedin.com/in/berat-tuncay-dirin-09210963",
+    "https://tr.linkedin.com/in/mustafa-rebil-dirin-79421a204",
+    "https://tr.linkedin.com/in/turgay-elmas-12a066266",
+    "https://uk.linkedin.com/in/sinan-ustun",
+    "https://note.com/ready_guppy3801"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 26
+  },
+  {
+   "query": "site:facebook.com DİRİNLER MAKİNA SAN.VE TİCARET A.Ş.",
+   "results": [
+    "https://www.facebook.com/dirinlermakina/about/?locale=zh_CN",
+    "https://www.facebook.com/dirinlermakina/photos/",
+    "https://www.facebook.com/dirinlermakina/?locale=tr_TR",
+    "https://www.facebook.com/dirinlermakina/albums/364525630320337/",
+    "https://www.facebook.com/miborgtr/photos/%C3%BCyemiz-dirinler-makina-temsilcileri-halil-akg%C3%BCn-ve-berat-tuncay-dirin-ile-keyifl/2015717898646966/",
+    "https://www.facebook.com/dirinlermakina/posts/dirinlerden-kad%C4%B1nlar%C4%B1m%C4%B1za-mesaj%C4%B1m%C4%B1z-var-t%C3%BCm-kad%C4%B1n-emek%C3%A7ilerimizin-g%C3%BCn%C3%BCn%C3%BC-kutlar%C4%B1/4597196933719831/",
+    "https://www.facebook.com/dirinlermakina/posts/30-y%C4%B1ll%C4%B1k-makinelerimizin-halen-%C3%A7al%C4%B1%C5%9Ft%C4%B1%C4%9F%C4%B1-25-tondan-300-tona-ayn%C4%B1-fabrikada-diri/4671696669603190/",
+    "https://www.facebook.com/media/set/?vanity=dirinlermakina&set=a.471788446260721",
+    "https://www.facebook.com/dirinlerdokum/videos/12-metre-18-ton-tezgah-g%C3%B6vde-d%C3%B6k%C3%BCm%C3%BC/810333586461314/",
+    "https://note.com/ready_guppy3801"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. note 社長",
+   "results": [
+    "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "http://www.dirinler.com.tr/about-us",
+    "https://www.dirinlerdokum.com/en/",
+    "http://www.drinns.com.tr/home",
+    "https://tr.linkedin.com/company/dirinler-makina",
+    "https://www.ilhamipektas.com/dirinlers-success-story-and-founder-cemal-dirin-dr-ilhami-pektas/",
+    "https://www.ostimsavunma.org/firmalar/dirinler-makina-san-ve-tic-as",
+    "https://en.industryarena.com/dirinler/imprint",
+    "https://www.facebook.com/dirinlermakina/about/?locale=zh_CN"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DİRİNLER MAKİNA SAN.VE TİCARET A.Ş. X 投稿",
+   "results": [
+    "https://tr.linkedin.com/company/dirinler-makina",
+    "http://www.drinns.com.tr/home",
+    "https://www.youtube.com/channel/UCN4cbq_ZylGR7UXlrWheS6Q/videos",
+    "https://www.bayer-bg.com/represented-firms/dirinler/",
+    "http://www.dirinler.com.tr/",
+    "https://www.dirinlerdokum.com/en/",
+    "https://www.facebook.com/dirinlermakina/",
+    "https://idealmimarlik.com/en/customers/dirinler-makina-sanayi-ve-ticaret-as-r-118",
+    "https://www.ostimsavunma.org/firmalar/dirinler-makina-san-ve-tic-as"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

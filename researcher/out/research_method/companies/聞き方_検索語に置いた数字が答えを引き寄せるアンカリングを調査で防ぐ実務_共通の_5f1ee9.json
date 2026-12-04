@@ -8,7 +8,7 @@
  ],
  "context": "偏り",
  "kind": "market",
- "researched_at": "2026-12-02T07:50:17.488581+00:00",
+ "researched_at": "2026-12-04T06:40:08.958600+00:00",
  "evidence": {
   "手順・やり方": [
    {
@@ -439,68 +439,6 @@
    },
    {
     "quote": "QiQUMOのセルフ型調査なら設問設計をスピーディに修正できます",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "アンカリング効果は、採用においても大きな影響を与えます",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ブラインド選考を実施することで、公平な採用はもちろん、潜在能力の高い人材や異なる背景を持つ人材の採用ができ、新しいアイデアの創造にもつながります",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ブラインド採用とは？メリットとデメリット、実行の際のポイントを徹底解説！",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "認知心理学や行動経済学では、個人の判断が規範（論理・確率）から一定方向にズレる現象として扱われ、統計学・実験計画や疫学・臨床研究法では、",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "6) 統計学・実験計画",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "マーケティングリサーチの文脈でのバイアスは、心理学、統計学、HCIといった複数の学問領域に由来するバイアスが関わります",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "回答者は記憶の曖昧さや社会的望ましさに影響される「心理的側面」を持ち、調査自体はサンプリングや変数制御といった「統計的側面」の制約を受けます",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "p-hacking／データドレッジング（P-hacking / Data dredging）──“試して当たった有意差”を採用してしまう",
-    "url": "https://qiqumo.jp/contents/knowhow/7500",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "セグメントを細かく切っていき、有意になった切り口だけを採用して結論を作る",
     "url": "https://qiqumo.jp/contents/knowhow/7500",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -1531,6 +1469,68 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "アンカリング効果は、採用においても大きな影響を与えます",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ブラインド選考を実施することで、公平な採用はもちろん、潜在能力の高い人材や異なる背景を持つ人材の採用ができ、新しいアイデアの創造にもつながります",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ブラインド採用とは？メリットとデメリット、実行の際のポイントを徹底解説！",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "認知心理学や行動経済学では、個人の判断が規範（論理・確率）から一定方向にズレる現象として扱われ、統計学・実験計画や疫学・臨床研究法では、",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "6) 統計学・実験計画",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "マーケティングリサーチの文脈でのバイアスは、心理学、統計学、HCIといった複数の学問領域に由来するバイアスが関わります",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "回答者は記憶の曖昧さや社会的望ましさに影響される「心理的側面」を持ち、調査自体はサンプリングや変数制御といった「統計的側面」の制約を受けます",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "p-hacking／データドレッジング（P-hacking / Data dredging）──“試して当たった有意差”を採用してしまう",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "セグメントを細かく切っていき、有意になった切り口だけを採用して結論を作る",
+    "url": "https://qiqumo.jp/contents/knowhow/7500",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
@@ -1547,27 +1547,22 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kotamanyan/n/n3a0946b85e94",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/ready_honest8301/n/n671b4836d4a5",
     "status": "ok",
     "method": "http"
    },
    {
+    "url": "https://note.com/kotamanyan/n/n3a0946b85e94",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rd_analytics_hub/n/n4e16db5793ee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/osschina/n/n20cf7cdcf133",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/io_lab/n/ndb40b46b258f",
     "status": "ok",
     "method": "http"
    },
@@ -1582,13 +1577,23 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/rina_nomura/n/n321891c8bbac",
+    "url": "https://moshionline.net/blog/puzzle/?id=48",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
     "url": "https://www.issoh.co.jp/column/details/5458/",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lifehacker.jp/article/2302_book_to_read-1170/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nan.ac/solutions/23743",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -1597,9 +1602,9 @@
     "method": "http"
    },
    {
-    "url": "https://jfha-shokuei.learning-ware.jp/lesson/list",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://moshionline.net/blog/puzzle/?id=45",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://udai.c-learning.jp/s/class/index/cn46310620",
@@ -1607,22 +1612,17 @@
     "method": ""
    },
    {
-    "url": "https://teachme.jp/64917/f/roompOonlT4Q/sf/433924",
+    "url": "https://kisuki-e.esnet.ed.jp/json/blogs/saveLikeJson/1/67/3701",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://nsvs2.e-exams4.jp/pd1e/reasoning/main/main.asp",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://dime.jp/genre/1998588/",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://koga-e6.koga.ed.jp/json/blogs/saveLikeJson/5/48/6807",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://resbattle.jp/archives/632",
+    "url": "https://shinji.design/anchoring-effect-negotiation/",
     "status": "ok",
     "method": "http"
    },
@@ -1637,14 +1637,14 @@
     "method": "browser"
    },
    {
-    "url": "https://teachme.jp/64917/f/roompOonlT4Q/sf/354434",
+    "url": "https://teachme.jp/64917/f/roompOonlT4Q/sf/433924",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://shinji.design/anchoring-effect-negotiation/",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.itkaigo.jp/mamoru/assignments",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://note.com/tad_shimizu/n/n36afd517589f",
@@ -1652,7 +1652,7 @@
     "method": "http"
    },
    {
-    "url": "https://1-byte.com/blog/ux/anchoring-effect-research-summary",
+    "url": "https://eikaiwagakushu.com/lab/anchoring-effect/",
     "status": "ok",
     "method": "http"
    },
@@ -1673,16 +1673,16 @@
    },
    {
     "url": "https://medium.com/illumination/anchoring-bias-how-your-mind-tricks-you-into-wrong-decisions-c60b1ef8728e",
-    "status": "ok",
-    "method": "browser"
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "url": "https://www.lesswrong.com/posts/eXwpbnSeRHTahvJAx/is-anchoring-a-reliable-cognitive-bias",
+    "url": "https://en.wikipedia.org/wiki/Anchoring_effect",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.coglode.com/research/anchoring-bias",
+    "url": "https://www.lesswrong.com/posts/eXwpbnSeRHTahvJAx/is-anchoring-a-reliable-cognitive-bias",
     "status": "ok",
     "method": "http"
    }
@@ -1694,14 +1694,14 @@
    "results": [
     "https://note.com/_yoke/n/n9f356b713154",
     "https://note.com/victorconsulting/n/n0694ecc7c21a",
-    "https://note.com/kotamanyan/n/n3a0946b85e94",
     "https://note.com/ready_honest8301/n/n671b4836d4a5",
+    "https://note.com/kotamanyan/n/n3a0946b85e94",
+    "https://note.com/rd_analytics_hub/n/n4e16db5793ee",
     "https://note.com/structuring_labo/n/n19771a167659",
     "https://note.com/osschina/n/n20cf7cdcf133",
     "https://note.com/umaki11/n/n3a027b5b7e28",
-    "https://note.com/forest8810_miya/n/n2715a6cdf4a1",
-    "https://note.com/bakko_club/n/ne96e87de6465",
-    "https://note.com/ore_ore/n/n8a4b10cc8582"
+    "https://note.com/aritaweb_book/n/n01abedb45541",
+    "https://note.com/tad_shimizu/n/n36afd517589f"
    ],
    "engines": [
     "ddgs:google",
@@ -1712,33 +1712,35 @@
   {
    "query": "聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む） note",
    "results": [
-    "https://note.com/io_lab/n/ndb40b46b258f",
     "https://1-byte.com/blog/psychology-anchoring",
     "https://cr-cres.jp/cresight/sales/%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%B3%E3%82%B0%E5%8A%B9%E6%9E%9C%E3%82%92%E5%96%B6%E6%A5%AD%E3%81%A7%E4%BD%BF%E3%81%86%EF%BD%9C%E4%BE%A1%E6%A0%BC%E6%8F%90%E7%A4%BA%E3%81%A8%E4%BF%A1%E9%A0%BC/",
-    "https://note.com/rina_nomura/n/n321891c8bbac",
+    "https://moshionline.net/blog/puzzle/?id=48",
     "https://www.issoh.co.jp/column/details/5458/",
-    "https://hr-compass.mri.co.jp/glossary/anchoring-effect/",
-    "https://teachme.jp/64917/f/roompOonlT4Q/sf/433924",
-    "https://moshionline.net/blog/puzzle/?id=46",
-    "https://kitakatatooh-h.fcs.ed.jp/json/blogs/saveLikeJson/8/102/158"
+    "https://www.lifehacker.jp/article/2302_book_to_read-1170/",
+    "https://nan.ac/solutions/23743",
+    "https://kasahara-e.fukuroi.ed.jp/json/blogs/saveLikeJson/1/2/10702",
+    "https://udai.c-learning.jp/s/class/index/cn43589237",
+    "https://dime.jp/genre/1998588/",
+    "https://note.com/tad_shimizu/n/n36afd517589f"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む） やり方",
    "results": [
     "https://1-byte.com/blog/psychology-anchoring",
     "https://cr-cres.jp/cresight/sales/%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%B3%E3%82%B0%E5%8A%B9%E6%9E%9C%E3%82%92%E5%96%B6%E6%A5%AD%E3%81%A7%E4%BD%BF%E3%81%86%EF%BD%9C%E4%BE%A1%E6%A0%BC%E6%8F%90%E7%A4%BA%E3%81%A8%E4%BF%A1%E9%A0%BC/",
-    "https://jfha-shokuei.learning-ware.jp/lesson/list",
     "https://hr-compass.mri.co.jp/glossary/anchoring-effect/",
+    "https://www.issoh.co.jp/column/details/5458/",
+    "https://moshionline.net/blog/puzzle/?id=45",
     "https://udai.c-learning.jp/s/class/index/cn46310620",
-    "https://teachme.jp/64917/f/roompOonlT4Q/sf/433924",
-    "https://nsvs2.e-exams4.jp/pd1e/reasoning/main/main.asp",
-    "https://koga-e6.koga.ed.jp/json/blogs/saveLikeJson/5/48/6807",
-    "https://resbattle.jp/archives/632",
+    "https://kisuki-e.esnet.ed.jp/json/blogs/saveLikeJson/1/67/3701",
+    "https://nan.ac/solutions/23743",
+    "https://dime.jp/genre/1998588/",
     "https://shinji.design/anchoring-effect-negotiation/"
    ],
    "engines": [
@@ -1752,13 +1754,13 @@
    "results": [
     "https://cr-cres.jp/cresight/sales/%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%B3%E3%82%B0%E5%8A%B9%E6%9E%9C%E3%82%92%E5%96%B6%E6%A5%AD%E3%81%A7%E4%BD%BF%E3%81%86%EF%BD%9C%E4%BE%A1%E6%A0%BC%E6%8F%90%E7%A4%BA%E3%81%A8%E4%BF%A1%E9%A0%BC/",
     "https://1-byte.com/blog/psychology-anchoring",
-    "https://www.issoh.co.jp/column/details/5458/",
     "https://hr-compass.mri.co.jp/glossary/anchoring-effect/",
     "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://jfha-shokuei.learning-ware.jp/lesson/list",
-    "https://nsvs2.e-exams4.jp/pd1e/reasoning/main/main.asp",
+    "https://www.issoh.co.jp/column/details/5458/",
+    "https://udai.c-learning.jp/s/class/index/cn46310620",
     "https://www.nier.go.jp/surveys/2022/elementary/japanese/major-questions/1/questions/3/",
-    "https://teachme.jp/64917/f/roompOonlT4Q/sf/354434",
+    "https://teachme.jp/64917/f/roompOonlT4Q/sf/433924",
+    "https://www.itkaigo.jp/mamoru/assignments",
     "https://shinji.design/anchoring-effect-negotiation/"
    ],
    "engines": [
@@ -1773,16 +1775,16 @@
     "https://thedecisionlab.com/biases/anchoring-bias",
     "https://www.koji.so/docs/anchoring-bias-research",
     "https://arxiv.org/html/2412.06593v2",
-    "https://www.youtube.com/watch?v=JLeyIdWv2Q8",
     "https://medium.com/illumination/anchoring-bias-how-your-mind-tricks-you-into-wrong-decisions-c60b1ef8728e",
+    "https://en.wikipedia.org/wiki/Anchoring_effect",
     "https://www.lesswrong.com/posts/eXwpbnSeRHTahvJAx/is-anchoring-a-reliable-cognitive-bias",
     "https://www.coglode.com/research/anchoring-bias",
     "https://barnumfinancialgroup.com/5-practical-tips-to-mitigate-the-effects-of-anchoring-bias/",
-    "https://www.reddit.com/r/todayilearned/comments/7vofeg/til_about_the_anchoring_bias_the_tendency_to_use/",
-    "https://en.wikipedia.org/wiki/Anchoring_effect"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8860899/",
+    "https://link.springer.com/article/10.1007/s42001-021-00158-0"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -1791,13 +1793,13 @@
    "query": "site:note.com 聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む）",
    "results": [
     "https://note.com/40dai_machi_hon/n/n4555275119ee",
+    "https://note.com/t2x/n/n915f927d2009",
     "https://note.com/tad_shimizu/n/n36afd517589f",
     "https://note.com/takoyaki_kamo3/n/n7dfca02b8bd1",
+    "https://note.com/corporatelawer/n/nd8ad2eacb3c7",
     "https://note.com/lifeoraclejp/n/n2fe8cce3a546",
     "https://note.com/sekamoto_home615/n/n0020396a4d9e",
-    "https://note.com/t2x/n/n915f927d2009",
-    "https://note.com/corporatelawer/n/nd8ad2eacb3c7",
-    "https://note.com/ore_ore/n/n8a4b10cc8582"
+    "https://note.com/dandy_egret4751/n/n62b01970c9a6"
    ],
    "engines": [
     "ddgs:google",
@@ -1810,13 +1812,13 @@
    "results": [
     "https://x.com/CMLAB_NSPC",
     "https://x.com/sasaki_sanshiro",
-    "https://x.com/kou_nakano/status/2072454060272427133",
+    "https://x.com/akiokondo1976/status/2126814596103114789",
     "https://x.com/raven202635/status/2099295921679040696",
-    "https://x.com/MakeAI_CEO/status/2054517040711626798",
-    "https://x.com/kawai_design/status/2062051658973237706",
     "https://x.com/takua_scientist/status/2048158268036669469",
-    "https://x.com/h_nakatsugawa/status/2065020008544325726",
-    "https://x.com/seiri_gakari/status/2091340635764904355"
+    "https://x.com/MakeAI_CEO/status/2054517040711626798",
+    "https://x.com/seiri_gakari/status/2091340635764904355",
+    "https://x.com/kawai_design/status/2062051658973237706",
+    "https://x.com/h_nakatsugawa/status/2065020008544325726"
    ],
    "engines": [
     "ddgs:google",
@@ -1828,12 +1830,12 @@
    "query": "site:linkedin.com 聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む）",
    "results": [
     "https://www.linkedin.com/news/story/いつのまにか引き寄せる法則-6039818/",
+    "https://jp.linkedin.com/pulse/32-strategy-anchoring-effect-young-chul-kim?tl=ja",
     "https://jp.linkedin.com/pulse/mastering-decision-making-overcoming-anchoring-bias-ann-srivastava--y2hmf?tl=ja",
     "https://jp.linkedin.com/pulse/mastering-anchoring-effect-how-strategic-first-impressions-arun-nair-vqc9c?tl=ja",
     "https://www.linkedin.com/feed/update/urn:li:activity:7469358340771434496/",
     "https://jp.linkedin.com/pulse/psychology-behind-anchoring-b2b-pricing-why-its-steve-wilkins-v6zyc?tl=ja",
-    "https://jp.linkedin.com/pulse/thinking-traps-explained-part-3-anchoring-bias-andrew-de-bruyn-pdbbc?tl=ja",
-    "https://jp.linkedin.com/pulse/how-overcome-anchoring-bias-cognitive-abhi-garg?tl=ja"
+    "https://jp.linkedin.com/pulse/thinking-traps-explained-part-3-anchoring-bias-andrew-de-bruyn-pdbbc?tl=ja"
    ],
    "engines": [
     "ddgs:yahoo"
@@ -1843,339 +1845,84 @@
   {
    "query": "site:facebook.com 聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む）",
    "results": [
+    "https://www.facebook.com/media/set/?set=a.222347551113198.72041.162841310397156",
+    "https://www.facebook.com/61594720173665/videos/%E3%81%9F%E3%81%A0%E3%81%AE%E6%A0%BC%E5%AD%90%E6%A8%A1%E6%A7%98%E9%9A%A0%E3%82%8C%E3%81%9F%E6%95%B0%E5%AD%97%E3%81%8C%E8%A6%8B%E3%81%88%E3%81%BE%E3%81%99%E3%81%8B/4136306653338537/",
     "https://www.facebook.com/hidezero/videos/aiの答えを引き出す聞き方7選-aiにお知らせ文を書いてと頼んだら文章はきれいなのに肝心の持ち物が抜けていたそんなときに使いたいのがaiに先に質問してもらう聞き/4073098442996025/",
     "https://www.facebook.com/DiamondOnline2007/posts/chatgptを使ってアイデアを出したあとに頭のいい人がやっているすごい聞き方とは発売たちまち５万部突破ai回答の質が目に見えて変わったと話題沸騰中の書籍aiを/631355230046097/",
     "https://www.facebook.com/reel/565565396632457/",
-    "https://www.facebook.com/188634327823098/posts/アンカリング効果例えば大特価️️5000円️500円10分の1の値段になんて言われたら安と思いますよねその前になぜそんな値下がりしたのかという疑問が来る気はする/3499167410103090/",
     "https://www.facebook.com/kaoruozawa.icingcookies/videos/マーケティングや行動経済学でいうフレーミング効果見せ方によって印象が変わるアンカリング効果比較対象によって価値の感じ方が変わるっていうんだって絶対覚えらんないわ/1597650841715807/",
     "https://www.facebook.com/sho.yokota2/videos/店舗集客の方法無料チケットやサンプリング施策を成功に導くアンカリング効果と返報性の原理を解説していますマーケティング-行動経済学-アンカリング-返報性の原理-横/1793223132040280/",
-    "https://www.facebook.com/groups/207330889759078/permalink/2527185771106900/"
+    "https://www.facebook.com/188634327823098/posts/アンカリング効果例えば大特価️️5000円️500円10分の1の値段になんて言われたら安と思いますよねその前になぜそんな値下がりしたのかという疑問が来る気はする/3499167410103090/",
+    "https://www.facebook.com/SuKattoHell/posts/先生うちの子の答え本当に間違っているんですか小学2年生の息子が持ち帰った算数のテストに私は思わず目を疑った問題は1階から5階まで20秒かかるエレベーターの話では/1453421383631531/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む） note 社長",
    "results": [
     "https://note.com/io_lab/n/ndb40b46b258f",
     "https://note.com/rina_nomura/n/n321891c8bbac",
-    "https://www.youtube.com/shorts/OtrFNHLVvSk",
-    "https://www.youtube.com/shorts/gexwbEcBsKQ",
-    "https://www.youtube.com/shorts/CjuAAeN8sus",
-    "https://s.keibabook.co.jp/chihou/nittei/2026120110",
-    "https://www.nedo.go.jp/content/100935449.pdf",
-    "https://github.com/pfnet-research/pfgen-bench/blob/main/result/line-corporation/japanese-large-lm-3.6b-instruction-sft/4db2bf8/README.md",
-    "https://note.com/40dai_machi_hon/n/n4555275119ee",
+    "https://note.com/info/n/n8e21d15ecd70",
+    "https://resbattle.jp/archives/632",
+    "https://teachme.jp/64917/f/roompOonlT4Q/sf/433924",
+    "https://moshi.sawakenweb.com/user/lectures/1714/detail",
+    "https://note.com/tsunobuchi/n/n8a38e368c99c",
+    "https://moshionline.net/blog/puzzle/?id=46",
+    "https://note.com/tad_shimizu/n/n36afd517589f",
     "https://shinji.design/anchoring-effect-negotiation/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む） X 投稿",
-   "results": [
-    "https://cir.nii.ac.jp/crid/1390001205676631808",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.inter-bee.com/2012/common/book/review2012ja/m/textindex/index.html",
-    "https://nan.ac/solutions/23743",
-    "https://moshionline.net/blog/puzzle/?id=45",
-    "https://sumaho-study.com/anchoring/",
-    "https://hr-compass.mri.co.jp/glossary/anchoring-effect/",
-    "https://kasahara-e.fukuroi.ed.jp/json/blogs/saveLikeJson/1/2/8915",
-    "https://dime.jp/genre/1998588/",
-    "https://ja.wikipedia.org/wiki/アンカリング"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "anchoring bias research question design avoid numeric anchors common-mode bias trust the delta site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/vrayate",
-    "https://www.linkedin.com/in/anatolyshilman",
-    "https://in.linkedin.com/in/aman-dalmia",
-    "https://www.linkedin.com/top-content/career/salary-negotiation-tactics/competitive-wage-increase-strategies/",
-    "https://id.linkedin.com/in/reyhanauzan",
-    "https://nl.linkedin.com/in/sejal-budholiya",
-    "https://sg.linkedin.com/in/zhihaohong52",
-    "https://br.linkedin.com/in/yuri-verges",
-    "https://ng.linkedin.com/in/godswill-ekwughaonu",
-    "https://ca.linkedin.com/in/coreensol"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 15
+  },
+  {
+   "query": "聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む） X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=Fwm6vi1Wna8",
+    "https://www.youtube.com/watch?v=AN-9Lo2FMEs",
+    "https://x.com/ni_mo1028",
+    "https://nan.ac/solutions/24030",
+    "https://resbattle.jp/archives/632",
+    "https://hr-compass.mri.co.jp/glossary/anchoring-effect/",
+    "https://www.japangreen.tv/journal/cheat_neutral03.html",
+    "https://www.issoh.co.jp/column/details/5458/",
+    "https://shinji.design/anchoring-effect-negotiation/",
+    "https://note.com/tad_shimizu/n/n36afd517589f"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "anchoring bias research question design avoid numeric anchors common-mode bias trust the delta site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/learning/overcoming-cognitive-bias-2022/anchoring-bias",
+    "https://www.linkedin.com/pulse/how-anchoring-bias-affects-way-you-make-decisions-vivek-gambhir",
+    "https://www.linkedin.com/posts/mona-shiri_surveyanalysis-anchoringbias-cx-activity-7298690906902220801-9Cf-",
+    "https://www.linkedin.com/in/anatolyshilman",
+    "https://in.linkedin.com/in/aman-dalmia",
+    "https://ca.linkedin.com/in/coreensol",
+    "https://www.linkedin.com/in/vrayate",
+    "https://nl.linkedin.com/in/sejal-budholiya",
+    "https://ng.linkedin.com/in/godswill-ekwughaonu",
+    "https://br.linkedin.com/in/yuri-verges"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   }
  ],
  "missing": {},
- "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ1：概念の設計図を先に作る",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ2：質問項目の“使途”を明記する",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ3：ワーディング／順序のバイアス対策",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ4：スケールの設計（ここ、結構奥が深い）",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ5：パイロット",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ1：比較の作り込み（設計段階が8割）",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ2：PAP（Pre-Analysis Plan：事前分析計画）を書く",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "固定する項目：主要KPI／副次KPI／統制共変量／除外基準／ロバストネス手順",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ3：分析は二段構えで",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ4：ロバストネス & 反証可能性",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ5：品質管理を二重化",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ1：母集団の定義を先に固定",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ2：抽出設計（サンプリング）をちゃんとやる",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ3：回収と補正",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "、質問順や項目の表示順がバイアスをかけてしまっていないか、",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "欠測・サンプルサイズ不足による測定誤差・選択バイアス・観測期間・再現性",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "質問順序を深く考えない → 前の質問が後の回答にバイアスをかけまくる",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ3：ワーディング／順序のバイアス対策",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "→ 自分では気づかないバイアスは必ずある（とても重要）",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フレーム欠落（Coverage bias）",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "選択バイアス（Selection / Self-selection）",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "バイアスとか多変量解析とか、面白いですよね",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "定量調査であれば設計段階から母集団の推定のため調査をすることが大原則だと思いますが、",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "意思決定は不確実性の下で行われるため、Factベースだけでは不十分で、そのファクトが生成された背景まで考慮しないと将来の結果を正しく予想できません",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "誰にも将来のことは分からないため、意思決定で求められるのはFactだけに基づいた必然性ではなく、意思決定の結果どうなる可能性が高そうかという蓋然性になります",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは心理学の概念ですが、つまり取りたい情報が取れるような設計になっているか（または結果として取れたのか）ということです",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば新商品のコンセプトや価格などを調査する際に、",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "リサーチの結果や解釈がファクトベースになっているかということです",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "よりラフに言えば、「分析の結果や解釈に思い込みや設計・設定のミスがない」ということです",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "リサーチで得られた結果・解釈はあくまでその限定された対象から得られた結果ですが、それを想定する母集団や時間的にどこまで一般化して適用できるかということです",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ここを設計から詰めておかないと、肝心の母集団や時間軸で先の将来では全く異なる結果になってしまいます",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "リサーチの設計・実査・分析・結果の解釈や一般化における制約のことです",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "①意思決定の蓋然性を上げるにはどの様にすればいいのか、②腹落ちするように結果を説明するにはどうすればいいのか、この2点について考えたいと思います",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "」ってなるパターンは、クライアントに指摘された場合、やり直しがきかないため最悪なケースです",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "100枚とかの結果",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ラフに言えば、「本当にデータと結果が結びついていると言えるのか？」を詰めるということです",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "分析は、やろうと思えば良い結果や恣意的な見せ方を作れてしまいます",
-    "url": "https://note.com/structuring_labo/n/n19771a167659",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 13,
+ "new_this_run": {},
+ "runs": 14,
  "first_researched_at": "2026-11-06T18:53:56.820753+00:00"
 }

@@ -1,0 +1,885 @@
+{
+ "name": "Laser Melting Innovations",
+ "aliases": [],
+ "context": "旧営業リスト｜LPBF / SLM｜未接触",
+ "researched_at": "2026-12-04T06:51:51.646796+00:00",
+ "official_url": "https://www.lm-innovations.com/en-gb/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Aachen, DE | view all locations",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Follow us in the social media and get informed.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical design, PLC, high-level programming and commissioning from a single source",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "from 3D printing to the test run",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Research - Development - Production",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "As a development service provider for machines, devices and systems in laser material processing, LMI offers all specialist skills along the development process chain.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team supports you in your project right from the start. We can provide professional and technical support right from the planning stage, in all areas of commissioning and process development, right through to results analysis.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Together we implement your product idea. Be it the development of a new process, a special machine or specially required peripherals for your process.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "You benefit from our experience in machine development from the prototype to the production-ready product. Thanks to our in-house expertise in all key development areas such as design, PLC and software development as well as simulation and process know-how, we increase the efficiency of your implementation.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "With our headquarters in close proximity to leading institutes in the field of laser technology and additive manufacturing, to research-intensive universities and innovative companies, you too can benefit from our first-class network.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "This close cooperation enables us to always be at the cutting edge of technology and to integrate innovative approaches into our services.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Together with our partners and your team, we keep product development times short and find a solution for every problem.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk directly to our team and take advantage of the opportunities to keep your product development short",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Follow us in the social media and get informed.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser Melting Innovations („LMI“) has dedicated itself to significantly simplify the access to metal 3d-printing. We believe that companies should have access to 3d-metal-printing technology regardless of their size and or the sector they are active.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "With more than 20 years of experience in additive manufacturing, our team possess profound expertise in the installation and process engineering as well as training & consulting. Our diverse competence builds the base that allows us to regularly challenge the status quo and to set new standards.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "In the mid-1990s selective laser melting is developed and patented at the Fraunhofer ILT in Aachen. Since then it has been continuously developed and adapted to the scientific and technical progress.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Founding of the cooperative project \"Aachener center for 3D-Printing\". The aim of the project is to simplify the access to additive manufacturing technologies for SME.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Successful completion of the build phase and first exhebition of the prototype at the formnext in Frankfurt.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Transfer of the prototype to an industry-compatible system and founding of LMI – Laser Melting Innovations.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Expansion of the service portfolio in the development of machines, systems and devices in laser material processing and general mechanical engineering.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "zur Hauptnavigation springen",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "zum Inhaltsbereich springen",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "Protection only license",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "CodeMeter Protection Suite",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "Product and Solution Insights",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "Apprenticeship / Students",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "R&D Project – ProCloud3D",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "Imprint - Laser Melting Innovations",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations specializes in additive manufacturing and engineering within the laser material processing sector. The company offers services including machine support, in-house prototyping, and process development. They utilize a network of research, development, and production institutions to integrate approaches into their services. It is based in Aachen, Germany.",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 6, 2024",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "ProCloud3D offers secure, decentralized AM",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "3DPrint.com’s Top 10 Most Popular 3D Printing Stories of 2021",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 20, 2021",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Cooperation between Kurtz Ersa and LMI promotes small- and medium-size additive manufacturing",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "3D Microprint",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Beta2Shape operates within the 3D printing industry and offers services including 3D printing, 3D scanning, and CAD design to create 3D models for production. The company also has a platform for 3D printing hardware and materials, and provides training and support services. It was founded in 2019 and is based in München, Germany.",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 8 categories",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Laser Melting Innovations – Additive Manufacturing",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "With our headquarters in close proximity to leading institutes in the field of laser technology and additive manufacturing, to research-intensive universities and innovative companies, you too can benefit from our first-class network.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser Melting Innovations (\"LMI\") is dedicated to making it easier for companies of all types and sizes to access innovative additive manufacturing technologies.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "With more than 20 years of experience in additive manufacturing, our team possess profound expertise in the installation and process engineering as well as training & consulting. Our diverse competence builds the base that allows us to regularly challenge the status quo and to set new standards.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Founding of the cooperative project \"Aachener center for 3D-Printing\". The aim of the project is to simplify the access to additive manufacturing technologies for SME.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "LMI offers customised development services in the field of additive manufacturing.",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations specializes in additive manufacturing and engineering within the laser material processing sector. The company offers services including machine support, in-house prototyping, and process development. They utilize a network of research, development, and production institutions to integrate approaches into their services. It is based in Aachen, Germany.",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Cooperation between Kurtz Ersa and LMI promotes small- and medium-size additive manufacturing",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Public funding (€286,977): AddMamBa - Additive manufacturing of 3D fasteners in construction, subproject: Development of a cost-effective laser powder bed fusion machine.",
+    "url": "https://www.northdata.com/LMI+-+Laser+Melting+Innovations+GmbH,+Aachen/HRB+21339",
+    "pass": 3
+   },
+   {
+    "quote": "Public funding (€196,257): Slicing for industrial 3D printing in a protected cloud environment (ProCloud3D), subproject: Development and integration of a machine interface for additive manufacturing …",
+    "url": "https://www.northdata.com/LMI+-+Laser+Melting+Innovations+GmbH,+Aachen/HRB+21339",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations (LMI) is a development service provider for machines, devices, and systems in laser material processing. It caters to the industrial sector.",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing equipment",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Laser Melting Innovations – Additive Manufacturing — Laser Melting Innovations aims to simplify access to innovative additive manufacturing processes for companies of all types and sizes.",
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations - Wibu-Systems — Website Headquarters: Aachen, Germany Field of operation: Additive Manufacturing More Information: R&D Project – ProCloud3D 戻る To top",
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業向け持続可能な技術ソリューションの紹介 - Bridges Maga... — 同社はまた、Laser Melting Innovations GmbH & Co. と提携し、付加製造印刷への迅速かつコスト効率の高い参入を模索している中規模企業向けに、金属 3D レーザー印刷ソリューションを開発しています。",
+    "url": "https://sms-bridges.com/ja/introducing-sustainable-technology-solutions-for-japanese-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Legal Notice – Laser Melting Innovations — Laser Melting Innovations aims to simplify access to innovative additive manufacturing processes for companies of all types and sizes.",
+    "url": "https://www.lm-innovations.com/en-gb/legal-notice/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations - Profiles & Contacts - Crunchbase — We're working on getting contact data for Laser Melting Innovations",
+    "url": "https://www.crunchbase.com/organization/laser-melting-innovations/profiles_and_contacts",
+    "pass": 3
+   },
+   {
+    "quote": "Contact – Laser Melting Innovations — Laser Melting Innovations aims to simplify access to innovative additive manufacturing processes for companies of all types and sizes.",
+    "url": "https://www.lm-innovations.com/en-gb/career/",
+    "pass": 3
+   },
+   {
+    "quote": "Imprint - Laser Melting Innovations — Laser Melting Innovations Imprint - Purpose of processing We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR. Recipie",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "The company LMI – Laser Melting InnovationsLaser Melting Innovations - Products, Competitors, Financials ...Home - Laser Melting Innovationsレーザと光の専門商社.光源,計測機器から加工装置まで-日本レーザーEtherCAT Technology Group | 会员相关Colibrium Additive a GE Aerospace Company — Laser Melting Innovations aims to simplify access to innovative additive manufacturing processes for companies of all types and sizes. About Laser Melt",
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations - Products, Competitors, Financials ... — About Laser Melting Innovations Laser Melting Innovations specializes in additive manufacturing and engineering within the laser material processing sector. The company offers services including machine support, in-house prototyping, and process development. They utilize a network of research, development, and production instituti",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Laser Melting Innovations — About Laser Melting Innovations LMI has dedicated itself tosignificantly simplify the access to metal 3d-printing . We believe that companies should have access to metal innovative additive manufacturing technology regardless of their size and or the sector they are active.With more than 20 years of experience in additive manufacturing, our team possess profound ",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Services of Laser Melting Innovations GmbHAdvances in Manufacturing, Laser Additive Techniques: Case StudyCase Studies | Who We Work With - ThinklaserFusion Customer Stories - Laser Melting Industries - YouTube — Laser Melting Innovations aims to simplify access to innovative additive manufacturing processes for companies of all types and sizes. Apr 27, 2021 · Additive manufacturing is in the cate",
+    "url": "https://www.lm-innovations.com/en-gb/completed-projects/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations - Crunchbase Company Profile & FundingLMI - Laser Melting Innovations GmbH, Aachen, GermanyLaser Melting Innovations Stock Price, Funding, Valuation ...Laser Melting Innovations Company Profile - Office Locations ...Laser Melting Innovations - Products, Competitors, Financials ...Preco – Financials, Industry Trends & Funding Info – 2026Laser Innovations Revenue, Funding &",
+    "url": "https://www.crunchbase.com/organization/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "LMI - Laser Melting Innovations GmbH, Aachen, Germany — LMI - Laser Melting Innovations GmbH, Aachen, Germany, District Court of Aachen HRB 21339: Network, Financial information Corporate purpose The object of the company is plant development up to market maturity, plant construction and component development, research and development in mechanical and plant engineering including software developm",
+    "url": "https://www.northdata.com/LMI+-+Laser+Melting+Innovations+GmbH,+Aachen/HRB+21339",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations Stock Price, Funding, Valuation ... — See Laser Melting Innovations funding rounds, investors, investments, exits and more. Evaluate their financials based on Laser Melting Innovations's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations Company Profile - Office Locations ...Laser Melting Innovations - Products, Competitors, Financials ...Preco – Financials, Industry Trends & Funding Info – 2026Laser Innovations Revenue, Funding & Valuation — Laser Melting Innovations has 5 employees at their 1 location. See insights on Laser Melting Innovations including office locations, competitors, revenue, financials",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations - Products, Competitors, Financials ... — About Laser Melting Innovations Laser Melting Innovations specializes in additive manufacturing and engineering within the laser material processing sector. The company offers services including machine support, in-house prototyping, and process development.",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "pass": 3
+   },
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/lm-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/LMI+-+Laser+Melting+Innovations+GmbH,+Aachen/HRB+21339",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Laser Melting Innovations - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Melting Innovations Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/laser-melting-innovations",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "LMI - Laser Melting Innovations GmbH - LinkedIn LMI - Laser Melting Innovations GmbH | 160 followers on LinkedIn. Als Entwicklungsdienstleister für die Entwicklung von Maschinen, Geräte und Anlagen in der Laser-Materialbearbeitung bietet LMI ...",
+    "url": "https://www.linkedin.com/company/lmi-laser-melting-innovations-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "LMI - Laser Melting Innovations: Simplifying Metal 3D ... 🚀 Company Spotlight 🚀 LMI - Laser Melting Innovations - Simplifying access to innovative metal 3D printing technologies by reducing cost and complexity. 🔍 Company Overview - CEO: - Year ...",
+    "url": "https://www.linkedin.com/posts/ampulse-daily_innovation-ai-startups-activity-7369936049374023680-7uEG",
+    "pass": 3
+   },
+   {
+    "quote": "Dawid Ziebura – Leiter Forschung und Entwicklung bei LMI ...Markus Ratert – Werkstudent bei Laser Melting Innovations ...IMTIYAZ AHMED MOHAMMED - Director Pruna Industries Pvt Ltd ...Artisific - LinkedInLASIT Group - Laser Innovation - LinkedIn Leiter Forschung und Entwicklung bei LMI - Laser Melting Innovations GmbH · Berufserfahrung: LMI - Laser Melting Innovations GmbH · Standort: Aachen · 500+",
+    "url": "https://de.linkedin.com/in/dawid-ziebura-8b15a829a",
+    "pass": 3
+   },
+   {
+    "quote": "Markus Ratert – Werkstudent bei Laser Melting Innovations ... Werkstudent bei Laser Melting Innovations GmbH · Berufserfahrung: Laser Melting Innovations GmbH · Ausbildung: Aachen University of Applied Sciences - FH Aachen · Standort: Aachen · 58 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Markus Ratert auf LinkedIn, einer professionellen Community mit mehr als 1 Milliarde Mitgliedern, an",
+    "url": "https://de.linkedin.com/in/markus-ratert-a2b5a2198",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.lm-innovations.com/en-gb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lm-innovations.com/en-gb/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.lm-innovations.com/site/assets/files/1047/laser-melting-innovations-logo-header.2yfnsf.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lm-innovations.com/site/assets/files/1047/laser-melting-innovations-logo-footer-color.2yfnsf.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.dmgmori.co.jp/products/machine/id=7726",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sms-bridges.com/ja/introducing-sustainable-technology-solutions-for-japanese-manufacturers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/laser-melting-innovations/profiles_and_contacts",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/lm-innovations/imprint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/lm-innovations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S1755581720300924",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/9783527825233.ch10",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xtool.com/pages/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/laser-melting-innovations",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/LMI+-+Laser+Melting+Innovations+GmbH,+Aachen/HRB+21339",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/laser-melting-innovations/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/laser-melting-innovations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/lmi-laser-melting-innovations-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ampulse-daily_innovation-ai-startups-activity-7369936049374023680-7uEG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/dawid-ziebura-8b15a829a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/markus-ratert-a2b5a2198",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Laser Melting Innovations 日本 導入",
+   "results": [
+    "https://www.lm-innovations.com/en-gb/",
+    "https://www.dmgmori.co.jp/products/machine/id=7726",
+    "https://www.wibu.com/jp/research-and-development/partners/detail/laser-melting-innovations.html",
+    "https://sms-bridges.com/ja/introducing-sustainable-technology-solutions-for-japanese-manufacturers/",
+    "https://prtimes.jp/main/html/rd/p/000000005.000159386.html",
+    "https://jp.linkedin.com/pulse/製造レーザーオートメーションで知っておきたい10社-roventiqz-drnzf",
+    "https://kdmfab.com/ja/選択的レーザー溶融/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Laser Melting Innovations 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.lm-innovations.com/en-gb/legal-notice/",
+    "https://www.crunchbase.com/organization/laser-melting-innovations/profiles_and_contacts",
+    "https://www.lm-innovations.com/en-gb/career/",
+    "https://en.industryarena.com/lm-innovations/imprint",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.qcc.com/firm/ddd74c0eae1b66e5005d3d3fc42ac723.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Laser Melting Innovations Japan",
+   "results": [
+    "https://www.lm-innovations.com/en-gb/",
+    "https://www.lm-innovations.com/en-gb/company/",
+    "https://www.cbinsights.com/company/laser-melting-innovations",
+    "https://en.industryarena.com/lm-innovations",
+    "https://www.japanlaser.co.jp/",
+    "https://www.ethercat.org/cn/members/members_B9B84BE33E8444C7A4C6CC70ECD1E65D.htm",
+    "https://www.colibriumadditive.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Laser Melting Innovations manufacturing customer case study",
+   "results": [
+    "https://www.lm-innovations.com/en-gb/",
+    "https://www.sciencedirect.com/science/article/pii/S1755581720300924",
+    "https://www.lm-innovations.com/en-gb/completed-projects/",
+    "https://onlinelibrary.wiley.com/doi/10.1002/9783527825233.ch10",
+    "https://thinklaser.com/casestudy/",
+    "https://www.youtube.com/watch?v=J6fQOoZaFLA",
+    "https://www.sciencedirect.com/science/article/pii/S1526612518318693"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Laser Melting Innovations white label OR reseller OR partner program",
+   "results": [
+    "https://www.xtool.com/pages/reseller",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.ibm.com/partnerplus",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Laser Melting Innovations founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/laser-melting-innovations",
+    "https://www.northdata.com/LMI+-+Laser+Melting+Innovations+GmbH,+Aachen/HRB+21339",
+    "https://www.cbinsights.com/company/laser-melting-innovations/financials",
+    "https://craft.co/laser-melting-innovations",
+    "https://www.cbinsights.com/company/laser-melting-innovations",
+    "https://compworth.com/company/preco",
+    "https://prospeo.io/c/laser-innovations-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Laser Melting Innovations",
+   "results": [
+    "https://note.com/izumori_yukiharu/n/nf1f4269eec33?hl=en",
+    "https://note.com/diparururun",
+    "https://note.com/seigo77",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Laser Melting Innovations",
+   "results": [
+    "https://x.com/Lasers4MaaS/status/2056641890720604185",
+    "https://x.com/The_InnovationJ/status/2098598906741264422",
+    "https://x.com/lelandmcfarland",
+    "https://x.com/innovativeweld",
+    "https://x.com/ayadedokun/status/2037226609783025811",
+    "https://x.com/innovationinc4",
+    "https://x.com/ldiinnovation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Laser Melting Innovations",
+   "results": [
+    "https://www.linkedin.com/company/lmi-laser-melting-innovations-gmbh",
+    "https://www.linkedin.com/posts/ampulse-daily_innovation-ai-startups-activity-7369936049374023680-7uEG",
+    "https://de.linkedin.com/in/dawid-ziebura-8b15a829a",
+    "https://de.linkedin.com/in/markus-ratert-a2b5a2198",
+    "https://in.linkedin.com/in/imtiyaz-ahmed-mohammed-0b578a130",
+    "https://za.linkedin.com/company/laser-innovations-sa",
+    "https://uk.linkedin.com/company/lasit-spa"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Laser Melting Innovations",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Laser Melting Innovations note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.cbinsights.com/company/laser-melting-innovations/people",
+    "https://www.lm-innovations.com/en-gb/",
+    "https://www.crunchbase.com/person/mirjam-henkel",
+    "https://www.lm-innovations.com/en-gb/company/",
+    "https://craft.co/laser-melting-innovations/executives",
+    "https://www.companyhouse.de/p/Dawid-Krzysztof-Ziebura-VX4Fw8Dppkqto2BBUCHqEkicTk4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Laser Melting Innovations X 投稿",
+   "results": [
+    "https://www.lm-innovations.com/en-gb/",
+    "https://www.lm-innovations.com/en-gb/company/",
+    "https://www.youtube.com/channel/UCngXk895TtJrwDT0_iePnXg",
+    "https://www.sciencedirect.com/science/article/pii/S1359645424002283",
+    "https://www.sciencedirect.com/science/article/pii/S223878542401353X",
+    "https://en.industryarena.com/lm-innovations",
+    "https://x.com/The_InnovationJ/status/2098598906741264422"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）"
+ }
+}

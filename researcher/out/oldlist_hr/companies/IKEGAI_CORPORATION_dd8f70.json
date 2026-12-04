@@ -1,0 +1,467 @@
+{
+ "name": "IKEGAI CORPORATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T06:59:30.962245+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Lei Ye - IKEGAI CORPORATION | LinkedIn IKEGAI CORPORATION · 職歴: IKEGAI CORPORATION · 学歴: 美国哈佛大学 · 場所: 広域東京エリア · LinkedInのつながり13人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでLei Yeさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/lei-ye-112725289",
+    "pass": 3
+   },
+   {
+    "quote": "MIYAUCHI TAKAO - IKEGAI Corporation | LinkedIn10+ \"Ikegai\" profiles | LinkedInIkigai Nairobi - LinkedInikg inc. | LinkedInHidenori Kanno - IKEGAI - 社員 | LinkedInSam Ushio - Ikigai Lab | LinkedIn IKEGAI Corporation · 品質保証 ISO監査 購買、調達、図面処理、画像処理、交渉 情報処理 パソコン操作、修理、ネットワーク構築、 · 職歴: 株式会社 池貝 · 学歴: 玉造工業高等学校 · 場所: 茨城県 · LinkedInのつながり102人。 View the profiles of professionals named \"Ikegai\" on LinkedIn. There ",
+    "url": "https://jp.linkedin.com/in/miyauchi-takao-b47296131",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ikigai Language and Training Service Corporation | Davao CityIkegai - FacebookIkegai | Manila - FacebookIkegai America Corp. former employee - FacebookFacebookIkigai engineering - Facebook 1 day ago · Ikigai Language and Training Service Corporation, Davao City. 24,717 followers · 44 talking about this · 59 were here. An established Japanese Language... Feb 13, 2021 · Ikegai. 163 likes. Kindly hit",
+    "url": "https://www.facebook.com/ikigaimaindavao/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%B2%9D",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/en/industrial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ikigaicorporation.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikaigp.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/en/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ikegai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikegai.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ikegai-diesel-corp-profile_b446c7e1faeadcfb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/lei-ye-112725289",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/miyauchi-takao-b47296131",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ikigaimaindavao/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IKEGAI CORPORATION",
+   "results": [
+    "https://www.ikegai.co.jp/en/",
+    "https://www.ikegai.co.jp/",
+    "https://www.bloomberg.com/profile/company/6102:JP",
+    "https://ikigaicorporation.com/",
+    "https://ikigaicorporation.jp/",
+    "http://ikegai.com/",
+    "https://www.ikigai-corporation.com/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社IKEGAI CORPORATION",
+   "results": [
+    "https://www.ikegai.co.jp/",
+    "https://ikigaicorporation.com/",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikigai-corporation.com/about",
+    "https://www.ikegai.co.jp/en/",
+    "https://ikigaiinc.com/jp",
+    "https://ikigai-corp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/池貝",
+    "https://www.ikegai.co.jp/",
+    "https://ikigaiinc.com/jp",
+    "https://ikigaicorporation.com/",
+    "https://ikigaicorporation.jp/",
+    "https://ikigai-corp.com/",
+    "https://www.ikegai.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＩＫＥＧＡＩ　ＣＯＲＰＯＲＡＴＩＯＮ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/池貝",
+    "https://www.ikegai.co.jp/en/",
+    "https://www.ikegai.co.jp/",
+    "https://ikigaicorporation.com/",
+    "https://www.bloomberg.com/profile/company/6102:JP",
+    "https://www.ikigai-corporation.com/about",
+    "https://www.dnb.com/business-directory/company-profiles.ikegai_corp.c8f84827580a5d990202967348b16263.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAICORPORATION",
+   "results": [
+    "https://www.ikegai.co.jp/en/",
+    "https://ikigaicorporation.com/",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikegai.co.jp/en/products/",
+    "https://www.ikigai-corporation.com/about",
+    "https://ikg.ne.jp/",
+    "https://www.bloomberg.com/profile/company/6102:JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION Japan",
+   "results": [
+    "https://www.ikegai.co.jp/en/",
+    "https://www.ikegai.co.jp/",
+    "https://www.ikegai.co.jp/en/products/",
+    "https://www.ikegai.co.jp/en/company/",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikegai.co.jp/en/industrial/",
+    "https://www.ikegai.co.jp/en/networks/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/池貝",
+    "https://www.ikegai.co.jp/",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikegai.co.jp/en/",
+    "https://ikg.ne.jp/",
+    "https://ikigai-corp.com/",
+    "https://ikigaiinc.com/jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION K.K.",
+   "results": [
+    "https://www.ikegai.co.jp/en/",
+    "https://ikigaicorporation.com/",
+    "https://www.ikegai.co.jp/",
+    "https://www.bloomberg.com/profile/company/6102:JP",
+    "https://www.dnb.com/business-directory/company-profiles.ikegai_corp.c8f84827580a5d990202967348b16263.html",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikigai-corporation.com/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/池貝",
+    "https://www.ikegai.co.jp/en/industrial/",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikegai.co.jp/en/",
+    "https://www.snkc.co.jp/tax_brand_products/ikegai/",
+    "https://ikg.ne.jp/",
+    "https://ikigai-corp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ikaigp.co.jp/company/about/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.ikegai.co.jp/",
+    "https://kikaiya.shop/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION Japan",
+   "results": [
+    "https://www.ikegai.co.jp/en/",
+    "https://www.ikegai.co.jp/",
+    "https://www.ikegai.co.jp/en/products/",
+    "https://www.ikegai.co.jp/en/company/",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikegai.co.jp/en/industrial/",
+    "https://www.ikegai.co.jp/en/networks/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "IKEGAI CORPORATION white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.youtube.com/watch?v=-wi_jJDI4H8",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/ikegai",
+    "https://www.ikegai.co.jp/en/company/",
+    "https://www.ikegai.co.jp/en/",
+    "https://rocketreach.co/ikegai-diesel-corp-profile_b446c7e1faeadcfb",
+    "https://pitchbook.com/profiles/company/665966-35",
+    "https://www.dnb.com/business-directory/company-profiles.ikegai_corp.c8f84827580a5d990202967348b16263.html",
+    "https://www.ikigai-corporation.com/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com IKEGAI CORPORATION",
+   "results": [
+    "https://note.com/ikegai",
+    "https://note.com/ikegai/all",
+    "https://note.com/ikegai/n/nee5db0cfa1fa?hl=en",
+    "https://note.com/ikegai/n/n7562c78e8ab3?hl=en",
+    "https://note.com/ikegai/n/na4a0a91ef148?hl=en",
+    "https://note.com/ikegai/n/nac762db297c7",
+    "https://note.com/ikegai/n/n9691804a5ba0?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com IKEGAI CORPORATION",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com IKEGAI CORPORATION",
+   "results": [
+    "https://jp.linkedin.com/in/lei-ye-112725289",
+    "https://jp.linkedin.com/in/miyauchi-takao-b47296131",
+    "https://www.linkedin.com/pub/dir/+/Ikegai",
+    "https://www.linkedin.com/company/ikigai-nairobi",
+    "https://www.linkedin.com/company/ikg-inc",
+    "https://jp.linkedin.com/in/hidenori-kanno-61a9ab157",
+    "https://www.linkedin.com/in/samushio"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com IKEGAI CORPORATION",
+   "results": [
+    "https://www.facebook.com/IkigaiEC/",
+    "https://www.facebook.com/ikigaimaindavao/",
+    "https://www.facebook.com/teamikegai/",
+    "https://www.facebook.com/ikegaiofficial/",
+    "https://www.facebook.com/Ikegai-America-Corp-former-employee-807049762736961/",
+    "https://www.facebook.com/ikigaiengineering/",
+    "https://www.facebook.com/ikigai.roa/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/池貝",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.ikegai.co.jp/en/company/",
+    "https://www.ikegai.co.jp/en/",
+    "https://www.ikigai-corporation.com/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IKEGAI CORPORATION X 投稿",
+   "results": [
+    "https://x.com/IKEGAI3",
+    "https://www.ikegai.co.jp/",
+    "https://ikigaicorporation.jp/",
+    "https://www.ikegai.co.jp/en/",
+    "https://www.ikegai.co.jp/en/company/",
+    "https://x.com/ikegai/status/2103071832467517865",
+    "https://x.com/Kei_Igarashi/status/2127425338619961426"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）"
+ }
+}

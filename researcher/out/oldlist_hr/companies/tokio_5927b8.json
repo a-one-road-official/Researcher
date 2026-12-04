@@ -1,0 +1,1594 @@
+{
+ "name": "tokio",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T07:08:35.539647+00:00",
+ "official_url": "https://tokio.rs/",
+ "identified_by": "search:ddgs:google:tokio",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Build reliable network applications without compromising speed.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokio is an asynchronous runtime for the Rust programming language. It provides the building blocks needed for writing network applications. It gives the flexibility to target a wide range of systems, from large servers with dozens of cores to small embedded devices.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokio's APIs are memory-safe, thread-safe, and misuse-resistant. This helps prevent common bugs, such as unbounded queues, buffer overflows, and task starvation.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "Building on top of Rust, Tokio provides a multi-threaded, work-stealing scheduler. Applications can process hundreds of thousands of requests per second with minimal overhead.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "The needs of a server application differ from that of an embedded device. Although Tokio comes with defaults that work well out of the box, it also provides the knobs needed to fine tune to different cases.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "Applications aren't built in a vacuum. The Tokio stack includes everything needed to ship to production, fast.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "An HTTP client and server library supporting both the HTTP 1 and 2 protocols.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "Unified insight into the application and libraries. Provides structured, event-based, data collection and logging.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "At the core, networking applications manipulate byte streams. Bytes provides a rich set of utilities for manipulating byte arrays.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "8月から11月にかけて20周年記念ライブ「JRA 60th presents TOKIO 20th Anniversary Live Tour HEART」を開催",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "で深刻な被害を受けた福島県への恩返しを込めて、同県の農産物PRCMに2011年からノーギャラで出演していることが明かされている",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO FIRST LIVE VIDEO 〜BAD BOYS BOUND '95〜",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO VIDEO CLIP SELECTION",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO VIDEO CLIPS 2000",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "「Presario」（1999年 - 2001年）",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO SPRING CONCERT WILD & MILD（3/20‐4/6）",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "SPRING CONCERT'99 君を想うとき〜Heaven TOUR（3/26‐6/18）",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "JR東海presents TOKIO Live Tour 2004 AMBITIOUS JAPAN!（1/31‐3/28）",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "JRA 60th presents TOKIO 20th Anniversary Live Tour HEART （8/1‐11/2）",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "』blueprint、2017年10月30日",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "J-Storm > ARTISTS > TOKIO > Profile > 長瀬智也",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "1973–present",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Contemporary (1946–present)",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Primary and secondary education",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "\"Tokyo Prefecture\" redirects here. For a former use, see",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Prefecture (1868–1943)",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "4 subprefectures",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". Although most of the world recognizes Tokyo as a city, since 1943 its governing structure has been more akin to that of a prefecture, with an accompanying",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "taking precedence over the smaller municipal governments that make up the metropolis. Special wards in Tokyo include",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", rose to political prominence in 1603 when it became the seat of the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", with a 2022 gross metropolitan product estimated at US$2.08 trillion.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", an alternative pronunciation for the same characters representing \"Tokyo\", making it a",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "however, this pronunciation is now obsolete.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "(around 40,000–16,000 BC) sites found in present-day Tokyo.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", during which agriculture spread across the country, is named after the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "(provincial governor) by",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", most of present-day Tokyo was part of",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "ruled the country in practice, the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", the city enjoyed a prolonged period of peace known as the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", and in the presence of such peace, the shogunate adopted a stringent policy of seclusion, which helped to perpetuate the lack of any serious military threat to the city.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "However, this prolonged period of seclusion ended with the arrival of American Commodore",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Social unrest mounted in the wake of these higher prices and culminated in widespread rebellions and demonstrations, especially in the form of the \"smashing\" of rice establishments.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Meanwhile, supporters of the Emperor leveraged the disruption caused by widespread rebellious demonstrations to further consolidate power, which resulted in the overthrow of the last Tokugawa shōgun,",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "On the other hand, the destruction provided an opportunity to reconsider the planning of the city, which had changed its shape hastily after the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". The high survival rate of concrete buildings promoted the transition from timber and brick architecture to modern, earthquake-proof construction.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "福島県の農産物PRに無償で出演するなど、支援を継続",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "ザテレビジョン表紙はKing & Prince！ 「俺の家の話」が4冠達成！第107回ドラマアカデミー賞を発表!!",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "Coach Content Collaboration",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio has approximately",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO's crown program 'The! Tetsuwan! DASH!!'",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "At the core, networking applications manipulate byte streams. Bytes provides a rich set of utilities for manipulating byte arrays.",
+    "url": "https://tokio.rs/",
+    "pass": 1
+   },
+   {
+    "quote": "「TOKIO」子会社設立！長瀬だけ独立 残る3人“出向”城島が社長 事務所が“特例”許可か",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": ", Tokyo is part of the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", Tokyo is home to 26 of the world's 500 largest companies, as listed in the annual",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", most of present-day Tokyo was part of",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "However, this prolonged period of seclusion ended with the arrival of American Commodore",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "are a group of volcanic islands and form part of the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", was originally built to commemorate the marriage of a shogun's daughter into the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", placing it last among the nation's prefectures. The farmland is concentrated in Western Tokyo. Perishables such as vegetables, fruits, and flowers can be conveniently shipped to the markets in the eastern part of the prefecture.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "does not own any part of the railway network but operates freight trains on the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", which operates Toei lines. Tokyo Metro is a listed private company, although the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". Although each operator directly owns its railway lines, services that travel across different lines owned by different operators are common.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo is home to a wide array of museums, art galleries, and libraries, catering to various interests.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "and stores 42 train carriages and locomotives of historical importance.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo offers a diverse array of leisure and entertainment options. The city is home to numerous theatres. The",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "have used Tokyo as the backdrop for narratives that examine postwar change and the complexities of modern society. In the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, with a diverse array of sports, is home to two professional baseball teams, the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "List of most expensive cities for expatriate employees",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Barry, Roger Graham & Richard J. Chorley.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Tokio",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Tokio?",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Tokio have?",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "1994年11月2日、CDデビューからわずか2か月で日本武道館でのコンサートを行った",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "』（日本テレビ系列）において、初めてパーソナリティを務めた",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "収録されている「宙船」は、長瀬が主演した日本テレビの土曜ドラマ『",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "同日夜の日本武道館ライブでファンに報告した",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "7月に松岡が主演を務める日本テレビのドラマ『",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "一筆書きで日本一周」を7年かけてスタート地点の東京・",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "』で7度目の主演を務め、日本テレビ",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "2012年9月23日に『TOKIO LIVE TOUR 1718』 の最終公演（日本武道館）がライブシネマとして、和歌山県・鳥取県を除く全国45都道府県94ヶ所の映画館で同時生中継される",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "6月1日に東京・東京競馬場で行われた「第81回",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "その後、株式会社TOKIOからも同様の理由で国分の無期限活動休止が発表された",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "松岡は取材にて、株式会社TOKIOを立ち上げる際に「今後、もし一人でも欠ける時があれば、その時はもう終わりだな」というような話があったことを明かした",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "また解散は、日本テレビの降板会見を受けた城島と松岡の二人による話し合いですぐに決まり、自宅で謹慎する国分も松岡から電話連絡を受けると「大変申し訳ございません",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "『ザ!鉄腕!DASH!!』については解散後も日本テレビが放送継続を発表しており、城島と松岡には引き続き出演を依頼する方針とした",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "同年12月1日、日本テレビ社長の",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "2021年4月1日には公式Webサイトが公開され、株式会社TOKIOとしての事業等が発表された",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "2022年5月4日付で新プロジェクト「TOKIO-BA（トキオバ）」の始動と、国分が関連会社として設立した株式会社TOKIO-BA（トキオバ）の取締役社長に、城島と松岡が取締役副社長に就任したことが発表された",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "』において、「原資も全部3人で100％」として株式会社ジャニーズ事務所から資本的にも独立することを表明、一方ジャニーズ事務所の事業を引き継ぐ新会社（",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社TOKIOとSTARTO社との資本関係はないと表明している",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "また、株式会社TOKIO設立後の2021年4月1日には、",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO 1999 LIVE IN 日本武道館 〜君を想うとき〜",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO LIVE TOUR 2002 5 AHEAD in 日本武道館",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO STATION II ～東京ドライブ編～",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "2004年3月28日 TOKIO Live Tour 2004 AMBITIOUS JAPAN! 日本武道館公演のダブルアンコールで披露",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "日本テレビ系『ザ!鉄腕!DASH!!』エンディングテーマ",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "日本テレビ系『ザ!鉄腕!DASH!!』テーマソング",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "Capital and most populous city of Japan",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo (disambiguation)",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "\"Tokyo Prefecture\" redirects here. For a former use, see",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Prefecture (1868–1943)",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "\"東京\" redirects here. For other uses, see",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Capital city and metropolis in Kantō, Japan",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Anthem: \"Tokyo Metropolitan Song\"",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Interactive map outlining Tokyo",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Metropolitan Government",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "45th in Japan",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", which includes Tokyo and parts of six neighboring",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", Tokyo is part of the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", Japan's largest island. It is Japan's economic center and the seat of the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "administers Tokyo's central",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". Although most of the world recognizes Tokyo as a city, since 1943 its governing structure has been more akin to that of a prefecture, with an accompanying",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "taking precedence over the smaller municipal governments that make up the metropolis. Special wards in Tokyo include",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Imperial Palace",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, originally known as",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "was moved to Edo, and the city was renamed Tokyo (",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "). Tokyo was greatly damaged by the 1923",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". Beginning in the late 1940s, Tokyo underwent rapid reconstruction and expansion, which fueled the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese economic miracle",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", Tokyo is home to 26 of the world's 500 largest companies, as listed in the annual",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo was the first city in Asia to host the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". Tokyo is an international hub of",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "世界中でmade in japanが伝わる名前として",
+    "url": "https://tokio.tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本から来た世界一のシステムトリートメント」",
+    "url": "https://tokio.tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIOという存在が、日本のテレビ文化や社会に何を残したのか──31年の歩みとともに、その功績をたどります",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "2011年の東日本大震災で、福島県浪江町にあったDASH村は壊滅的な被害を受けました",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の自然や環境に真正面から向き合う企画を次々と展開",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社TOKIOでは、番組出演だけでなく、地域と連携したプロジェクト「",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "農業や林業など、日本のものづくりを支える現場と関わりながら、社会との接点を広げていきます",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "メンバーがそれぞれ取締役に就任し、自分たちの言葉と責任で未来を切り拓いていく「株式会社TOKIO」",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社KADOKAWA（本社：東京都千代田区、代表取締役社...",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "グループ名は昔の東京の英語表記（音訳）であるTokioに由来する",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Meanwhile, supporters of the Emperor leveraged the disruption caused by widespread rebellious demonstrations to further consolidate power, which resulted in the overthrow of the last Tokugawa shōgun,",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", spread, the 1930s saw an economic downturn caused by the",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". Due to the country's political isolation on the international stage caused by its",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", 下町), an area with a high concentration of factories and working-class houses. Two-fifths of the city were completely burned, more than 276,000 buildings were destroyed, 100,000 civilians were killed, and 110,000 more were injured.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "in 1985, which aimed to depreciate the US dollar, had a devastating effect on Japan's manufacturing sector, particularly affecting small to mid-size companies based in Tokyo.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "\" for those working in central Tokyo, some of them also have a local commercial and industrial base, such as",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "ha of green space was created and 220,000 trees were planted, bringing the total to 700,000.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "and encourage citizens to get involved in pond cleaning, tree planting, and working as park guides.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "trains and subways run by a variety of operators, with buses, monorails and trams playing a secondary feeder role. There are up to 62 electric train lines and more than 900 train stations in Tokyo.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Other major railway operators in Tokyo include",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ". Although each operator directly owns its railway lines, services that travel across different lines owned by different operators are common.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "while Narita was used by 25.4 million international passengers and 7.7 million domestic passengers.",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": ", who depicted life in Tokyo during the industrialization period in famous novels such as",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Bureau of Industrial and Labor Affairs, Tokyo",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": ", all based in Tokyo, are the country's largest advertising agencies. All three major telecommunications companies in Japan, namely",
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TOKIO - Wikipedia — TOKIO （トキオ）は、 日本 の 男性アイドルグループ [4] 、 ロックバンド [2]。 1994年 （平成 6年） 9月21日 にデビューし、 2025年 （令和 7年） 6月25日 に解散した [5]。所属事務所は株式会社TOKIO（後述） [注 1][6] 、所属 レコード会社 は ストームレーベルズ であった。",
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ - tokio.tokyo — 世界中でmade in japanが伝わる名前として \"TOKIO\"は生まれました。 その言葉通り、2015年 フランス・パリを皮切りに、世界に進出。 海外のプロフェッショナルやメディアからは 「日本から来た世界一のシステムトリートメント」 と絶賛されています。",
+    "url": "https://tokio.tokyo/",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO、解散。バンドアイドル31年の歴史と功績を振り返る – トレタメ — Jun 25, 2025 · 国分太一さんの活動休止を受けての突然の発表に、ファンをはじめ多くの人々から驚きと惜しむ声が上がりました。 TOKIOという存在が、日本のテレビ文化や社会に何を残したのか──31年の歩みとともに、その功績をたどります。",
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "pass": 3
+   },
+   {
+    "quote": "沢田研二の名曲「TOKIO」が口火を切った、80年代という「遊び」に満ち... — Nov 8, 2022 · 1980年代という沢田研二「TOKIO」が口火を切った時代について、社会学者で著述家の太田省一さんが振り返ります。",
+    "url": "https://urbanlife.tokyo/post/27148/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Marine - Wikipedia — Tokio Marine Holdings, Inc.[2], is a multinational insurance holding company headquartered in Tokyo, Japan. It is the largest property / casualty insurance group in Japan in terms of revenue and is the parent company for the Tokio Marine Group which employs 39,000 [3] people in 38 countries worldwide. The main business of Tokio Marine is Management of non-life insurance ",
+    "url": "https://en.wikipedia.org/wiki/Tokio_Marine",
+    "pass": 3
+   },
+   {
+    "quote": "総代理店とは何か？代理店、販売店との違いと英語契約書の場合 – KATH...Tokio Marine - Wikipedia運営会社 — TOKI総代理店とは？一般的な代理店との違い | 代理店本舗総代理店 – 英語への翻訳 – 日本語の例文 | Reverso ContextNihon Alps Electronics Co., Ltd. Tokyo - u-blox — 総代理店とは独占販売権を持つ代理店（販売店）のことです。 「輸入総代理店」や「日本総代理店」のように、輸入ブランド品を販売する場面で目にすることが多い言葉でしょう。 総代理店はメーカー（もしくは販売元）と独占販売契約を結び、メーカーは決めたエリア・商品では総代理店だけに販売します。 See full list on kathalo.com 総代理店と似ている言葉との違いを見ながら、総代理店の意味を確認していきましょう",
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio – Wikipedia — Tokio ist heute das Industrie-, Handels-, Bildungs- und Kulturzentrum Japans mit zahlreichen Universitäten, Hochschulen, Forschungsinstituten, Theatern und Museen. Mit den Flughäfen Narita und Haneda und als Ausgangspunkt der meisten Shinkansen -Linien ist es auch das Verkehrszentrum des Landes.",
+    "url": "https://de.wikipedia.org/wiki/Tokio",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio - Wikipedia, la enciclopedia libre — Tokio (東京 Tōkyō ⓘ?), oficialmente Metrópolis de Tokio (東京都, Tōkyō-to), es la capital de facto 7 de Japón, ubicada en el centro este de la isla de Honshu, concretamente en la región de Kantō.",
+    "url": "https://es.wikipedia.org/wiki/Tokio",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo | Japan, Population, Map, History, & Facts | BritannicaHome | Tokyo Tokyo Official Website |Tokio - Wikipedia, la enciclopedia libreTop 15 Things to Do in Tokyo, Japan - Tokyo Attractions — Oct 19, 2026 · Tokyo, city and capital of Tokyo ‘to’ (metropolis) and of Japan. It is located at the head of Tokyo Bay on the Pacific coast of central Honshu. It is the focus of the vast metropolitan area",
+    "url": "https://www.britannica.com/place/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Marine - Wikipedia — Tokio Marine Holdings, Inc.[2], is a multinational insurance holding company headquartered in Tokyo, Japan. It is the largest property / casualty insurance group in Japan in terms of revenue and is the parent company for the Tokio Marine Group which employs 39,000 [3] people in 38 countries worldwide.",
+    "url": "https://en.wikipedia.org/wiki/Tokio_Marine",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Revenue, Funding & Valuation - prospeo.io — Tokio has revenue of $256,665, estimated valuation of $821,328. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Marine America 2026 Company Profile: Valuation, Funding ...TOKiO - Crunchbase Company Profile & FundingAnnual Reporting Publications | Investor Relations | Tokio ... — Information on valuation, funding, cap tables, investors, and executives for Tokio Marine America. Use the PitchBook Platform to explore the full profile. TOKiO manufactures, sells, and installs electrical equipment and lighti",
+    "url": "https://pitchbook.com/profiles/company/437823-73",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "1990年代にデビューした男性アイドルバンド『TOKIO』について Dec 10, 2024 · 『TOKIO』は、1994年にジャニーズ事務所からデビューした男性アイドルグループ。グループ名は昔の東京の英語表記（音訳）であるTokioに由来する。男闘呼組に続いて登場したアイドルバンド型コンセプトのグループであり、当時のバンドブームの影響を受けて結成された。先輩グループである ...",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO解散の真相：国分太一に何があったのか？｜Saori Blog Nov 26, 2025 · 2025年6月、日本テレビによる突然の緊急会見とTOKIOの解散発表は、長年応援してきたファンに大きな衝撃を与えました。 だが、記者会見では“何が起きたのか”がほとんど語られず、むしろ謎が深まる結果に。 本記事では、報道で浮上した国分太一氏の行為、TOKIO解散までの経緯、そして今後の ...",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "About the male idol band 'TOKIO' that debuted in the 1990s \" TOKIO \" is a male idol group that debuted from Johnny & Associates in 1994. The group name is derived from 'Tokio,' the old English spelling (transliteration) of Tokyo. They were an idol band-style group that appeared following Otokogumi, and were formed under the influence of the band boom at the time. While their senior group Otokogumi",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "｢TOKIO｣全データ｜エンタメの殿堂 Mar 13, 2023 · 【｢TOKIO｣全データ】 このnoteはTOKIOさんの｢シングル売上枚数ランキング｣を収録。 ｢エンタメの殿堂｣では様々なnoteを配信中。 ｢エンタメ倶楽部｣メンバーシップ会員募集中!! 『歴代シングル売上枚数ランキング』 1位 ｢LOVE YOU ONLY｣52万0020枚 2位 ｢宙船/do!do!do!｣48万3545枚 3位 ｢メッセージ ...",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "1990年代にデビューした男性アイドルバンド『TOKIO』について｜Entertainment Recording Media（ERM）",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "1990年代にデビューした男性アイドルバンド『TOKIO』について",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "Entertainment Recording Media（ERM）",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "』は、1994年にジャニーズ事務所からデビューした男性アイドルグループ。グループ名は昔の東京の英語表記（音訳）であるTokioに由来する。男闘呼組に続いて登場したアイドルバンド型コンセプトのグループであり、当時のバンドブームの影響を受けて結成された。先輩グループである男闘呼組は、アメリカのロックバンドBon Joviをベンチマークして本格派ロックバンドをコンセプトとしていた一方でTOKIOの場合は、1990年代は1970年代からの20年周期ということで「1990年代のグループ・サウンズ」・「平成のGSグループ」を目指した路線で売り出された。一般的に音楽面での評価は低い方だが、グループの認知度はSMAPや嵐に匹敵するほど高い。代表曲は『LOVE YOU ONLY』・『宙船』・『AMBITIOUS JAPAN!』。総売り上げ枚数は約800万枚を記録している。",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "デビュー前、6人組体制だった頃のTOKIOのメンバー",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "1989年、テレビ朝日のバラエティ番組『アイドル共和国』内で「平家派」のメンバーだった城島 茂と山口達也が「城島茂バンド」というユニットを結成。 その後、社長のジャニー喜多川が「TOKIO BAND」というバンド名を与え、このTOKIO BANDがTOKIOの前身に当たる。1990年4月、山口が一旦メンガーから外れ、国分太一と松岡昌宏が合流して3人で最初のTOKIOを結成。 少し遅れて小島 啓が加入し4人組となる。 しばらくこの4人での活動が続いたが、城島がジャニー喜多川に交渉した事により、山口がTOKIOメンバーに復帰して5人組編成となる。最後に1992年頃から、ジャニーズJr.の中で頭角を現していた長瀬智也が時折サポートメンバーとして加入するようになる。それ以降デビューまで雑誌・ラジオ・CM等では長瀬を除く5人、テレビやライブでは長瀬を含む6人といった変則的な構成で活動していた。また6",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "デビュー曲「LOVE YOU ONLY」のCDジャケット",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "アイドルバンドであるため、あまり知られていないが、メンバーの運動神経は抜群でバク転やバク宙などもできる。TOKIOが踊っている姿はデビュー前に光GENJI 、やSMAPのバックダンサーを務めていた時代によく見られる。さらにライブなどではメンバー全員、楽器交換演奏も可能で自分の担当以外の楽器も演奏できる。1994年、CDデビューを目前に控えた時期に小島 啓が突然TOKIOを脱退。ジャニーズ事務所からも退所したため、長瀬が正式なメンバーに昇格し、5人組体制となって同年9月に『LOVE YOU ONLY』でCDデビューした。「バンド型コンセプトのアイドルグループ」というとてもユニークな位置で活動し、同世代の男性アイドルとの差別化を図った。また歌手活動よりもバラエティ番組に出演しているイメージのほうが強いグループである。",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO解散の真相：国分太一に何があったのか？｜Saori Blog",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO解散の真相：国分太一に何があったのか？",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "2025年6月、日本テレビによる突然の緊急会見とTOKIOの解散発表は、長年応援してきたファンに大きな衝撃を与えました。",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "だが、記者会見では“何が起きたのか”がほとんど語られず、むしろ謎が深まる結果に。",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、報道で浮上した国分太一氏の行為、TOKIO解散までの経緯、そして今後の芸能界への影響を、複数の信頼できる情報をもとに徹底的に整理していきます。",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "国分太一をめぐる疑惑の発端：日本テレビの「沈黙会見」",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "まず注目すべきは、6月20日に行われた日本テレビの会見です。",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "同局の福田社長は、「国分太一氏による複数のコンプライアンス違反行為が確認された」と発表しましたが、具体的な内容については一切明かしませんでした。",
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "pass": 3
+   },
+   {
+    "quote": "About the male idol band 'TOKIO' that debuted in the 1990s｜Entertainment Recording Media（ERM）",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "About the male idol band 'TOKIO' that debuted in the 1990s",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Entertainment Recording Media（ERM）",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\" is a male idol group that debuted from Johnny & Associates in 1994. The group name is derived from 'Tokio,' the old English spelling (transliteration) of Tokyo. They were an idol band-style group that appeared following Otokogumi, and were formed under the influence of the band boom at the time. While their senior group Otokogumi was conceptualized as an authentic rock band benchmarked after the",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO members during their 6-member lineup before debut",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In 1989, Shigeru Joshima and Tatsuya Yamaguchi, who were members of the 'Heike-ha' within the TV Asahi variety show 'Idol Kyowakoku,' formed a unit called the 'Shigeru Joshima Band.' Later, the company president Johnny Kitagawa gave them the band name 'TOKIO BAND,' and this TOKIO BAND became the predecessor to TOKIO. In April 1990, Yamaguchi temporarily left the members, and Taichi Kokubun and Mas",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "CD jacket for their debut song 'LOVE YOU ONLY'",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Because they are an idol band, it is not widely known, but the members have excellent athletic ability and can perform backflips and back handsprings. TOKIO's dancing can often be seen in the era when they served as backup dancers for Hikaru Genji and SMAP before their debut. Furthermore, in live performances and the like, all members are capable of instrument-swapping performances and can play in",
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "このnoteはTOKIOさんの｢シングル売上枚数ランキング｣を収録。",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   },
+   {
+    "quote": "1位 ｢LOVE YOU ONLY｣52万0020枚",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   },
+   {
+    "quote": "2位 ｢宙船/do!do!do!｣48万3545枚",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   },
+   {
+    "quote": "3位 ｢メッセージ/ひとりぼっちのハブラシ｣42万9170枚",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   },
+   {
+    "quote": "7位 ｢ハートを磨くっきゃない｣27万0210枚",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   },
+   {
+    "quote": "8位 ｢君を想うとき/Oh!Heaven｣23万8900枚",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   },
+   {
+    "quote": "9位 ｢AMBITIOUS JAPAN!｣20万9717枚",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   },
+   {
+    "quote": "11位 ｢MAGIC CHANNEL｣20万0430枚",
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Tokio (@tokio_rs) / X Would you attend a Tokio conference focused on back-end development with Rust? 1 or 2 days, assuming tickets are $250 / day, located in the pacific NW (Portland or Seattle).",
+    "url": "https://x.com/tokio_rs",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Hotel (@tokiohotel) / X Official Tokio Hotel website providing all band news, tour dates, releases, and updates. Access the official Tokio Hotel shop for verified merchandise, apparel, accessories, vinyls, and limited-edi...",
+    "url": "https://x.com/tokiohotel",
+    "pass": 3
+   },
+   {
+    "quote": "#TOKIO - Search / X Tokio Marine HCC International, a member of the Tokio Marine HCC group of companies based in Houston, Texas, has announced the establishment of TMHCC International (DIFC) Limited, a new Dubai-based entity.",
+    "url": "https://x.com/hashtag/TOKIO",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO TOKYO (@TOKIOTOKYO_) / X 《 本日のTOKIO TOKYO 》 二身一体 11/26（木） OPEN 18:00 / START 18:30 ADV ：¥ 5000+ 1D（¥600） DOOR：¥ 5500+ 1D（¥600） 《出演》 KAKURIYO PANDA. @kakuriyopandaheidi. @heidi_staff入場時、ドリンク代¥600頂きます。 お気をつけてお越しください ...",
+    "url": "https://x.com/TOKIOTOKYO_",
+    "pass": 3
+   },
+   {
+    "quote": "TOKIO+トキプラ TOKIOのコピバンプロジェクト運営アカウント on X: \"... TOKIO+トキプラ TOKIOのコピバンプロジェクト運営アカウント on X: \"【無料ライブ配信URL】 本日の #トキプラ ライブの配信URLはこちら！ リアタイ勢のみなさまはぜひコメントで盛り上げてください🙌 アーカイブも残ります！ お忙しい方もこの投稿をブックマークしておくとあとで見るのが楽に ...",
+    "url": "https://x.com/ACT_TKO_Pro2024/status/2126858688631635997",
+    "pass": 3
+   },
+   {
+    "quote": "tokio on X: \"PiPiの投稿動画を楽しみましょう！#TikTok Lite https:/... PiPiの投稿動画を楽しみましょう！ #TikTok Lite TikTok · PiPi From tiktok.com 7:04 AM · Nov 5, 2026 · 3 Views",
+    "url": "https://x.com/tokiomaus3/status/2118237964157452355",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tokio Marine America - LinkedIn Tokio Marine America | 28,345 followers on LinkedIn. Tokio Marine has been conducting business in the U.S. market for over a century and we are licensed in all states, Puerto Rico and the District ...",
+    "url": "https://www.linkedin.com/company/tokio-marine-management",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Marine Group - LinkedIn Tokio Marine Group | 370,243 followers on LinkedIn. Tokio Marine Group is one of the world's largest global insurance and risk management companies, with operations across Japan and 57 countries ...",
+    "url": "https://www.linkedin.com/company/tokio-marine-holdings",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Marine Compañía de Seguros, S.A. de C.V. | LinkedIn Tokio Marine México Compañía de Seguros (TMX) forma parte del grupo “Tokio Marine Holdings”, una Compañía Japonesa con presencia en 38 países con más de 30,000 empleados alrededor del mundo. En el mercado local se fundó en 1994 y comenzó operaciones en el sector asegurador ofreciendo productos y servicios de alta calidad y nivel de especial",
+    "url": "https://mx.linkedin.com/company/tokio-marine-compania-de-seguros-sa-de-cv",
+    "pass": 3
+   },
+   {
+    "quote": "Iva Dimova - Tokio Marine Group | LinkedInEmma Ross - Tokio Marine Kiln | LinkedInIFFCO Tokio General Insurance Co. Ltd. | LinkedInDesmond Yeo - Tokio Marine Group | LinkedIn Experience: Tokio Marine Group · Education: Massachusetts Institute of Technology · Location: London · 500+ connections on LinkedIn. View Iva Dimova’s profile on LinkedIn, a professional community of 1 billion members. Experi",
+    "url": "https://uk.linkedin.com/in/iva-dimova-001b9b56",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Tokio Hotel - FacebookTokio Productions - FacebookFacebook - log in or sign upTokio Japanese Restaurant | Mangaldan - FacebookTokio Store | West TX - FacebookInstituto TOKIO | Pucallpa - FacebookTOKIO | Denver CO - Facebook 1 day ago · Tokio Hotel. 3,045,955 followers · 54,278 talking about this. NEW SINGLE ‘1990s’ OUT NOW! ‘ENCORE’ EXTENDED + VINYL • DEC 4 ️ PODCAST • DE/EN/ES ️ ON TOUR IN 2027! ",
+    "url": "https://www.facebook.com/tokiohotel/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Productions - FacebookFacebook - log in or sign upTokio Japanese Restaurant | Mangaldan - FacebookTokio Store | West TX - FacebookInstituto TOKIO | Pucallpa - FacebookTOKIO | Denver CO - Facebook Nov 7, 2026 · Tokio Productions. 6,863 followers · 2 talking about this. *WELCOME to Tokio Productions' Facebook Page / A Place where Music meets Wisdom / Powered by Tokio Fujiyama's Ying Yang Unive",
+    "url": "https://www.facebook.com/TokioProductions/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokio Japanese Restaurant | Mangaldan - Facebook Nov 5, 2026 · Tokio Japanese Restaurant, Mangaldan. 5,527 followers · 94 talking about this · 2,341 were here. AUTHENTIC JAPANESE CUISINE",
+    "url": "https://www.facebook.com/p/Tokio-Japanese-Restaurant-100064725859088/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tokio.rs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://tokio.rs/img/logos/linkerd.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tokio.rs/img/logos/aws.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tokio.rs/img/logos/discord.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tokio.rs/img/logos/azure.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/TOKIO",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokio.tokyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toretame.jp/tokio-kaisan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tokio_Marine",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toki.tokyo/company-jpn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tokyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Tokio",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://es.wikipedia.org/wiki/Tokio",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-guide.com/e/e2164.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/378291359_Case_Study_Analysis_of_Toyota_Company_and_make_time_to_market",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://themarketingagency.ca/blog/toyota-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/516424110/Group2-Toyota",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/725158718/toyota-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tokio_Marine",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tokio-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tokyo-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/tokyo",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/saoriblog/n/ne09548b6b283",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tokio_rs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tokiohotel",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/TOKIO",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TOKIOTOKYO_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tokio-marine-management",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tokio-marine-holdings",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/tokio-marine-compania-de-seguros-sa-de-cv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/iva-dimova-001b9b56",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tokiohotel/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TokioProductions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Tokio-Japanese-Restaurant-100064725859088/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ACT_TKO_Pro2024/status/2126858688631635997",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tokiomaus3/status/2118237964157452355",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "tokio",
+   "results": [
+    "https://ja.wikipedia.org/wiki/TOKIO",
+    "https://en.wikipedia.org/wiki/Tokyo",
+    "https://tokio.rs/",
+    "https://github.com/tokio-rs/tokio",
+    "https://docs.rs/tokio/latest/tokio/",
+    "https://grokipedia.com/page/scramble_formation",
+    "https://www.japan-guide.com/e/e2164.html",
+    "https://www.britannica.com/place/Tokyo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "tokio 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/TOKIO",
+    "https://en.wikipedia.org/wiki/Tokyo",
+    "https://tokio.tokyo/",
+    "https://toretame.jp/tokio-kaisan/",
+    "https://urbanlife.tokyo/post/27148/",
+    "https://gamo-kansai.jp/store/magazine/haircare/18203/",
+    "https://www.tokiomarine-nichido.co.jp/company/release/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "tokio 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Tokio_Marine",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.toki.tokyo/company-jpn",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "tokio Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Tokyo",
+    "https://de.wikipedia.org/wiki/Tokio",
+    "https://es.wikipedia.org/wiki/Tokio",
+    "https://www.japan-guide.com/e/e2164.html",
+    "https://www.britannica.com/place/Tokyo",
+    "https://www.tripadvisor.com/Attractions-g298184-Activities-Tokyo_Tokyo_Prefecture_Kanto.html",
+    "https://tokyotokyo.jp/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "tokio manufacturing customer case study",
+   "results": [
+    "https://www.researchgate.net/publication/378291359_Case_Study_Analysis_of_Toyota_Company_and_make_time_to_market",
+    "https://themarketingagency.ca/blog/toyota-case-study/",
+    "https://www.scribd.com/document/516424110/Group2-Toyota",
+    "https://www.scribd.com/document/725158718/toyota-case-study",
+    "https://studylib.net/doc/25817378/individual-case-analysis---sagar-taneja",
+    "https://www.jobaaj.com/blog/toyota-s-lean-manufacturing-model-a-case-study-of-efficiency-and-innovation",
+    "https://www.studocu.com/en-ca/document/the-university-of-british-columbia/ceramics/case-study-5-toyota-motor-manufacturing-usa-analysis/142849607"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "tokio white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "tokio founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Tokio_Marine",
+    "https://prospeo.io/c/tokio-revenue",
+    "https://prospeo.io/c/tokyo-revenue",
+    "https://compworth.com/company/tokyo",
+    "https://pitchbook.com/profiles/company/437823-73",
+    "https://www.crunchbase.com/organization/tokio",
+    "https://www.tokiomarinehd.com/en/ir/download/annual_report.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com tokio",
+   "results": [
+    "https://note.com/werty1tym/n/n02b823f20e2d",
+    "https://note.com/saoriblog/n/ne09548b6b283",
+    "https://note.com/werty1tym/n/n02b823f20e2d?hl=en",
+    "https://note.com/entamenodendo/n/ne7b81edaae9d",
+    "https://note.com/tokiotokyo",
+    "https://note.com/pisuke0921/n/n1090527408d4",
+    "https://note.com/nodaayako/n/na884edd82f68"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com tokio",
+   "results": [
+    "https://x.com/tokio_rs",
+    "https://x.com/tokiohotel",
+    "https://x.com/hashtag/TOKIO",
+    "https://x.com/TOKIOTOKYO_",
+    "https://x.com/tokio0131",
+    "https://x.com/aoitokio",
+    "https://x.com/hashtag/tokyo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com tokio",
+   "results": [
+    "https://www.linkedin.com/company/tokio-marine-management",
+    "https://www.linkedin.com/company/tokio-marine-holdings",
+    "https://mx.linkedin.com/company/tokio-marine-compania-de-seguros-sa-de-cv",
+    "https://uk.linkedin.com/in/iva-dimova-001b9b56",
+    "https://uk.linkedin.com/in/emma-ross-99ab6452",
+    "https://in.linkedin.com/company/iffco-tokio-general-insurance-co-ltd-",
+    "https://sg.linkedin.com/in/deyeo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com tokio",
+   "results": [
+    "https://www.facebook.com/tokiohotel/",
+    "https://www.facebook.com/TokioProductions/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/p/Tokio-Japanese-Restaurant-100064725859088/",
+    "https://www.facebook.com/p/Tokio-Store-61556461716446/",
+    "https://www.facebook.com/institutoTokioPeru/",
+    "https://www.facebook.com/mytokiodenver/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "tokio note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "tokio X 投稿",
+   "results": [
+    "https://x.com/ACT_TKO_Pro2024/status/2126858688631635997",
+    "https://search.yahoo.co.jp/realtime/search/＃TOKIO/",
+    "https://x.com/tokiomaus3/status/2118237964157452355",
+    "https://jp.xhamster.com/search/japanese+素人+投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索13回）"
+ }
+}

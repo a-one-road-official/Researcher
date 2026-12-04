@@ -1,0 +1,542 @@
+{
+ "name": "HANWA SEMITECH Republic Of Korea",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T06:37:42.403152+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwhasemitech.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://visitors.emo-hannover.de/exhibitor/hanwha-semitech/068947",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hanwhasemitech.com/en-mo/policy.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwhasemitech.com/en/company/location.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwhasemitech.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwhasemitech.com/en/company/info.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwhasemitech.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thelec.net/news/articleView.html?idxno=14977",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/news/161935-hanwha-semitech-raises-37-2m-from-parent-as-chip-pivot-stalls-at-1-margi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwha.com/assets/download/Hanwha-Profile-2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.thelec.net/news/articleView.html?idxno=15742",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HANWA SEMITECH Republic Of Korea",
+   "results": [
+    "https://www.hanwhasemitech.com/",
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://komachine.com/en/companies/hanwha-precision-machinery",
+    "https://www.hanwhasemitech.com/en/company/info.asp",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=235131",
+    "https://www.koreaherald.com/article/10416395",
+    "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "https://www.komachine.com/en/companies/hanwha-precision-machinery"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社HANWA SEMITECH Republic Of Korea",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.hanwhasemitech.com/",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://www.thelec.net/news/articleView.html?idxno=6071",
+    "https://visitors.emo-hannover.de/exhibitor/hanwha-semitech/068947",
+    "https://www.koreaherald.com/article/10682137",
+    "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%95%E3%82%A1%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "https://www.hwam.co.kr/en/company/global-network.do",
+    "https://www.hanwhasemitech.com/en/company/info.asp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea 株式会社",
+   "results": [
+    "https://www.hanwhasemitech.com/",
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.hanwhasemitech.com/en/company/info.asp",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwha-japan.com/",
+    "https://www.hanwhasemitech.com/en/company/location.asp",
+    "https://www.mk.co.kr/jp/business/11237502",
+    "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%95%E3%82%A1%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "https://www.hanwha.com/",
+    "https://www.hanwhasemitech.com/en-mo/company/info.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ＨＡＮＷＡ　ＳＥＭＩＴＥＣＨ　Ｒｅｐｕｂｌｉｃ　Ｏｆ　Ｋｏｒｅａ",
+   "results": [
+    "https://www.hanwhasemitech.com/",
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwhasemitech.com/en/company/info.asp",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=235131",
+    "https://www.koreaherald.com/article/10416395",
+    "https://samsungsecurity.com/en/product/semiconductor/panel.asp",
+    "https://pulse.mk.co.kr/news/english/11237111",
+    "https://en.wikipedia.org/wiki/Hanwha_Group"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HANWASEMITECHRepublicOfKorea",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.hanwhasemitech.com/en/company/info.asp",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://www.hanwhasemitech.com/",
+    "https://www.koreaherald.com/article/10416395",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=235131",
+    "https://brand.com/brandpedia/hanwha-semitech-co-ltd",
+    "https://www.thelec.net/news/articleView.html?idxno=6071",
+    "https://www.hanwhasemitech.com/en-mo/company/info.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea Japan",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwhasemitech.com/",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "https://www.koreaherald.com/article/10416395",
+    "https://www.hanwha-energy.com/en/company/network",
+    "https://www.hanwha.com/",
+    "https://smta.org/members/?id=64385938",
+    "https://www.hanwa.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea 日本",
+   "results": [
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.hanwhasemitech.com/",
+    "https://www.thelec.net/news/articleView.html?idxno=6071",
+    "https://www.koreaherald.com/article/10682137",
+    "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "https://www.hanwha-japan.com/",
+    "https://www.hwam.co.kr/en/index.do",
+    "https://www.hanwhasolutions.com/en/",
+    "https://www.hanwhasemitech.com/en-mo/company/info.asp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea K.K.",
+   "results": [
+    "https://www.hanwhasemitech.com/",
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://www.koreaherald.com/article/10416395",
+    "https://visitors.emo-hannover.de/exhibitor/hanwha-semitech/068947",
+    "https://www.thelec.net/news/articleView.html?idxno=15742",
+    "https://www.hanwhasemitech.com/en-mo/policy.asp",
+    "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "https://www.hanwhasemitech.com/en/company/info.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea 日本 導入",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwhasemitech.com/",
+    "https://visitors.emo-hannover.de/exhibitor/hanwha-semitech/068947",
+    "https://www.thelec.net/news/articleView.html?idxno=13494",
+    "https://www.hanwha-japan.com/",
+    "https://www.hwam.co.kr/en/company/global-network.do",
+    "https://www.hanwhasemitech.com/en-mo/policy.asp",
+    "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "https://www.hanwhasemitech.com/en/company/history.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.hanwhasemitech.com/en-mo/policy.asp",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.hanwhasemitech.com/en/company/location.asp",
+    "https://hanwa-usa.com/about/",
+    "https://www.hanwa.co.jp/company/network",
+    "https://www.bellexinternational.com/products/hanwa/pdf/E_GeneralCatalog_110928.pdf",
+    "https://www.semitec.co.jp/corporate/sales/",
+    "https://www.hanwha-japan.com/about-hanwha-q-cells-japan/company-profile/",
+    "https://www.indexpro.co.jp/distributor/search-distributor"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea Japan",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwhasemitech.com/",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "https://www.koreaherald.com/article/10416395",
+    "https://www.thelec.net/news/articleView.html?idxno=15742",
+    "https://visitors.emo-hannover.de/exhibitor/hanwha-semitech/068947",
+    "https://www.hanwha-energy.com/en/company/network",
+    "https://www.hanwa.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea manufacturing customer case study",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwhasemitech.com/en/company/info.asp",
+    "https://www.youtube.com/watch?v=dvhSxiGvOHg",
+    "https://www.thelec.net/news/articleView.html?idxno=14977",
+    "https://www.koreaherald.com/article/10416395",
+    "https://www.hanwhavision.com/global/solutions/customer-stories",
+    "https://www.gmfus.org/news/south-korea-case-study-us-techno-economic-statecraft",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=235131",
+    "https://valuerepo.onrender.com/customers/hanwha/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea white label OR reseller OR partner program",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwhasemitech.com/",
+    "https://www.thelec.net/news/articleView.html?idxno=14977",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=235131",
+    "https://www.hanwhavision.com/us/partners/become-a-partner",
+    "https://www.hanwhasemitech.com/en-mo/policy.asp",
+    "https://www.hanwhasystems.com/en/company/win-win.do",
+    "https://kr.linkedin.com/company/hanwha-group"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hanwha_Group",
+    "https://dealroom.co/news/161935-hanwha-semitech-raises-37-2m-from-parent-as-chip-pivot-stalls-at-1-margi/",
+    "https://www.hanwha.com/assets/download/Hanwha-Profile-2025.pdf",
+    "https://www.thelec.net/news/articleView.html?idxno=15742",
+    "https://www.hanwhasystems.com/en/investment/financial-info.do",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.hanwhasemitech.com/",
+    "https://finance.biggo.com/news/f03e29da-0671-4f88-8d74-ea351f09cc0d",
+    "https://www.hanwhasolutions.com/en/company/investors/financial-information-tab1",
+    "https://prospeo.io/c/hanwha-semitech-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com HANWA SEMITECH Republic Of Korea",
+   "results": [
+    "https://note.com/sen_syuukatu/n/neceba2165dc2?hl=en",
+    "https://note.com/ideal_impala5739/n/n1d5c8f2b2940?hl=en",
+    "https://note.com/kabutabi2000/n/n9caefa642061?hl=en",
+    "https://note.com/kabutabi2000/n/na993bcd056d1?hl=en",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/loyal_myrtle1528/n/nd3205bcac19e",
+    "https://note.com/loyal_myrtle1528/n/nd3205bcac19e?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HANWA SEMITECH Republic Of Korea",
+   "results": [
+    "https://x.com/jukan05/status/2064649200961495248",
+    "https://jf.x.com/images/media-preview/2126085267769729056",
+    "https://x.com/jukan05/status/2064649697697083867",
+    "https://x.com/jukan05/status/2123277382178000982",
+    "https://x.com/jukan05/status/2024632373430952433",
+    "https://x.com/hanwha_official",
+    "https://x.com/antfeedapp/status/2123265920709857326"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HANWA SEMITECH Republic Of Korea",
+   "results": [
+    "https://www.linkedin.com/company/hanwha-semitech-americas",
+    "https://kr.linkedin.com/company/hanwha-semitech",
+    "https://kr.linkedin.com/company/hanwha-group",
+    "https://www.linkedin.com/company/hanwha-precision-machinery-machine-tool",
+    "https://www.linkedin.com/posts/hanwha-semitech_activity-7300019363560988672-t4qa",
+    "https://kr.linkedin.com/company/hanwha-defense-international",
+    "https://www.linkedin.com/company/hanwha-corporation",
+    "https://kr.linkedin.com/in/%EC%A7%84%EC%98%81-%EC%A0%84-b30b54bb",
+    "https://www.linkedin.com/posts/hanwha-vision_hanwhavision-leadership-ai-activity-7310631773195882496-VuUH",
+    "https://kr.linkedin.com/company/hanwhasystems"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com HANWA SEMITECH Republic Of Korea",
+   "results": [
+    "https://www.facebook.com/designelectronics/posts/-%F0%9D%90%8F%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%9D%F0%9D%90%AE%F0%9D%90%9C%F0%9D%90%AD-%F0%9D%90%8B%F0%9D%90%9A%F0%9D%90%AE%F0%9D%90%A7%F0%9D%90%9C%F0%9D%90%A1-%F0%9D%90%80%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%AE%F0%9D%90%A7%F0%9D%90%9C%F0%9D%90%9E%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AD-%F0%9D%90%92%F0%9D%90%92%F0%9D%90%8F%F0%9D%90%80-%F0%9D%9F%90%F0%9D%9F%8E%F0%9D%9F%90%F0%9D%9F%93-%F0%9D%90%92%F0%9D%90%AE%F0%9D%90%B0%F0%9D%90%A8%F0%9D%90%A7-%F0%9D%90%8A%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9E%F0%9D%90%9Awere-excited-to-unveil-the-nex/1114682024033639/",
+    "https://www.facebook.com/HanwhaVisionAmerica/",
+    "https://www.facebook.com/HanwhaVision/posts/-exciting-news-alert-we-are-thrilled-to-unveil-our-renewed-experience-center-in-/722231063253423/",
+    "https://www.facebook.com/HanwhaVision/",
+    "https://www.facebook.com/sustainablehanwha/",
+    "https://www.facebook.com/Hanwhaaerospace/",
+    "https://www.facebook.com/HanwhaVision/mentions/",
+    "https://www.facebook.com/HanwhaCorp/",
+    "https://www.facebook.com/258891681535302",
+    "https://www.facebook.com/media/set/?vanity&set=a.122123252073271045"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea note 社長",
+   "results": [
+    "https://www.digitaltoday.co.kr/jp/view/123043/hanwha-semitec-taps-kim-jin-woo-as-new-ceo-to-speed-up-tc-bonder-expansion",
+    "https://www.thelec.net/news/articleView.html?idxno=15429",
+    "https://biz.chosun.com/en/en-it/2026/11/09/FZXWDNJBKRACXOUVQ5D7VM4EBQ/",
+    "https://www.fntimes.com/html/view.php?ud=202611110756281044141825007d_18",
+    "https://finance.biggo.jp/news/1ea02fde-38fb-4b16-88ae-5a58eda81350",
+    "https://www.mk.co.kr/jp/business/11237502",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008682751",
+    "https://biz.chosun.com/en/en-industry/2025/10/28/YU7XAMJZNFDY5JSRVE6RLHGQZE/",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008682852",
+    "https://www.hanwhasemitech.com/en/company/info.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HANWA SEMITECH Republic Of Korea X 投稿",
+   "results": [
+    "https://www.hanwha.com/companies/hanwha-semitech.do",
+    "https://www.hanwhasemitech.com/en-mo/policy.asp",
+    "https://www.semi.org/en/resources/member-directory/hanwha-semitech-coltd",
+    "https://www.thelec.net/news/articleView.html?idxno=15742",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=235131",
+    "https://pulse.mk.co.kr/news/english/12062494",
+    "https://www.hanwhasemitech.com/en/media/gallery/list.asp",
+    "https://www.hwam.co.kr/en/index.do",
+    "https://www.thelec.net/news/articleView.html?idxno=15242",
+    "https://www.komachine.com/en/companies/hanwha-precision-machinery"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

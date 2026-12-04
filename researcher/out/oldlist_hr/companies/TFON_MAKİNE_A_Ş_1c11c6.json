@@ -1,0 +1,455 @@
+{
+ "name": "TFON MAKİNE A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T07:01:08.996136+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/tfon-makine-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TFON MAKİNE A.Ş. | Machineer | B2B Supplier Platform — TFON MAKİNE A.Ş. - Machining Machinery - Karatay, Konya. A B2B supplier platform for Türkiye's metalworking and supporting industries: companies, products an...",
+    "url": "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "pass": 3
+   },
+   {
+    "quote": "TFON MAKİNE A.Ş. - maktekfuari.com — TFON MACHINE CO. was established in 2019 under Telefoncular Group Company. Telefoncular Group that has been giving service in metal sector since 1977, took a step metal working machine for prevent problems that straightened, deburring and edge rounding after thermal cutting. Since the day it was founded, it has remained loyal to the understanding of limitless s",
+    "url": "https://www.maktekfuari.com/en/brand/tfon-makine-as",
+    "pass": 3
+   },
+   {
+    "quote": "TFON MAKİNE A.Ş.: Manufacturer in Türkiye | FactoryFox — Supplier websiteThe TFON Leveltech® XS-3520 levels thin sheet and cut parts from 0.3 to 5 mm thick, from a minimum part length of 35 mm, by mechanical roller leveling. The leveling gap is servo-mechanically controlled TFON MAKİNE A.Ş. website Checked 30 Oct 2026",
+    "url": "https://getfactoryfox.com/companies/tfon-makine-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "TFON Machine Success Story: Our Production Line Solutions for ...Çapak Alma, Kenar Yuvarlama ve Doğrultma Makineleri | TFONTFON Machine - Home Page - TFON MachineTFON MAKİNE A.Ş. | Machineer | B2B Supplier PlatformTFON Makine Başarı Hikayesi. SAMPA Otomotiv Üretim Hattı ...TFON MAKİNE A.Ş. — During our visit, we heard firsthand about the performance of our technologies in real production environme",
+    "url": "https://www.youtube.com/watch?v=VmfVcVRmcdo",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tfon.com.tr/en/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/tfon-machine-4567419.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://autoline24.jp/tfon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tfon.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tfon.com.tr/en/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://tfonusa.com/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/tfon-makine-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tfon.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VmfVcVRmcdo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tfon.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tfonusa.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verizon.com/business/resources/partner-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Tfon_Makine_AS_en_13417490.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/tfon-makine",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/tfon-machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/tfon-machine/547215209",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TFON MAKİNE A.Ş.",
+   "results": [
+    "https://tfon.com.tr/",
+    "https://tfonusa.com/en/about-us",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "http://www.tfonmachine.com/",
+    "https://www.maktekfuari.com/brand/tfon-makine-as",
+    "https://www.facebook.com/tfonmakina/",
+    "https://tfon.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社TFON MAKİNE A.Ş.",
+   "results": [
+    "https://tfon.com.tr/",
+    "http://www.tfonmachine.com/",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "https://www.facebook.com/tfonmakina/",
+    "https://getfactoryfox.com/companies/tfon-makine-a-s",
+    "https://tfonusa.com/en/about-us",
+    "https://tfon.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. 株式会社",
+   "results": [
+    "https://tfon.com.tr/en/contact",
+    "https://tfonusa.com/en/about-us",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "https://www.emis.com/php/company-profile/TR/Tfon_Makine_AS_en_13417490.html",
+    "http://www.tfonmachine.com/",
+    "https://en.industryarena.com/tfon-makine",
+    "https://tfon.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＴＦＯＮ　ＭＡＫİＮＥ　Ａ．Ş．",
+   "results": [
+    "https://tfon.com.tr/",
+    "https://tfon.com.tr/en",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "https://www.maktekfuari.com/brand/tfon-makine-as",
+    "http://www.tfonmachine.com/",
+    "https://tfonusa.com/en/about-us",
+    "https://www.facebook.com/tfonmakina/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFONMAKİNEA.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. Japan",
+   "results": [
+    "https://tfon.com.tr/en/contact",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "https://tfonusa.com/en/about-us",
+    "https://www.maktekfuari.com/en/brand/tfon-makine-as",
+    "https://getfactoryfox.com/companies/tfon-makine-a-s",
+    "https://tfon.com.tr/en",
+    "https://pdf.directindustry.com/ja/pdf/tfon-machine-4567419.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. 日本",
+   "results": [
+    "https://tfon.com.tr/en/contact",
+    "https://www.machinetools.com/ja/brands/tfon-machine",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "https://pdf.directindustry.com/ja/pdf/tfon-machine-4567419.html",
+    "https://autoline24.jp/tfon/",
+    "https://tfonusa.com/en/about-us",
+    "https://tfon.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. K.K.",
+   "results": [
+    "https://tfon.com.tr/en/contact",
+    "https://tfonusa.com/en/about-us",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "http://www.tfonmachine.com/",
+    "https://www.emis.com/php/company-profile/TR/Tfon_Makine_AS_en_13417490.html",
+    "https://www.facebook.com/tfonmakina/",
+    "https://tfon.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. 日本 導入",
+   "results": [
+    "https://tfon.com.tr/en/contact",
+    "https://pdf.directindustry.com/ja/pdf/tfon-machine-4567419.html",
+    "https://autoline24.jp/tfon/",
+    "https://tfon.com.tr/",
+    "https://www.machinetools.com/ja/brands/tfon-machine",
+    "https://tfonusa.com/en/about-us",
+    "https://tfon.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. Japan",
+   "results": [
+    "https://tfon.com.tr/en/contact",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "https://tfonusa.com/en/about-us",
+    "https://www.maktekfuari.com/en/brand/tfon-makine-as",
+    "https://getfactoryfox.com/companies/tfon-makine-a-s",
+    "https://tfon.com.tr/en",
+    "https://pdf.directindustry.com/ja/pdf/tfon-machine-4567419.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. manufacturing customer case study",
+   "results": [
+    "https://tfon.com.tr/en",
+    "https://www.youtube.com/watch?v=VmfVcVRmcdo",
+    "https://tfon.com.tr/",
+    "https://tfonusa.com/",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "https://www.youtube.com/watch?v=KKiwKNl0vjQ",
+    "https://www.maktekfuari.com/en/brand/tfon-makine-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.vizrt.com/partner-program/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.verizon.com/business/resources/partner-network/",
+    "https://partner.vw.com/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.verizon.com/business/wholesale/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Tfon_Makine_AS_en_13417490.html",
+    "https://www.crunchbase.com/organization/tfon-makine",
+    "https://www.cbinsights.com/company/tfon-machine",
+    "https://www.zoominfo.com/c/tfon-machine/547215209",
+    "https://www.zoominfo.com/c/tfon-machine/1316977036",
+    "https://tfon.com.tr/en/board-of-management",
+    "https://tfon.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TFON MAKİNE A.Ş.",
+   "results": [
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/pei_umapro",
+    "https://note.com/diparururun",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TFON MAKİNE A.Ş.",
+   "results": [
+    "https://x.com/tfon_tr",
+    "https://x.com/MakineSalmak",
+    "https://x.com/AtronmacMakine",
+    "https://x.com/yanmar_turkey",
+    "https://x.com/tcktu1955/status/2117270514301333759",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/MKEgovtr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TFON MAKİNE A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com TFON MAKİNE A.Ş.",
+   "results": [
+    "https://www.facebook.com/tfonmakina/",
+    "https://www.facebook.com/TFONMachine/",
+    "https://www.facebook.com/tfonmakina/posts/tr-tfon-makineleri-türkiyeden-tüm-dünyaya-ulaşıyorher-bir-makinemiz-mühendisliği/680190528331989/",
+    "https://www.facebook.com/TFONMachine/videos/620433852997901/",
+    "https://www.facebook.com/tfonmakina/photos/tfon-makine-maktek-konya-fuarında-tfon-makine-olarak-11-14-ekim-2023-tarihleri-a/242462432104803/",
+    "https://www.facebook.com/tfonmakina/posts/tr-benzersiz-güç-üstün-performansüretim-süreçlerinizde-yüzey-işlem-kalitesini-en/981098958241143/",
+    "https://www.facebook.com/tfonmakina/videos/tr-metal-işlemenin-geleceğine-maktek-istanbulda-tanıklık-edintfon-olarak-metal-i/1721859125704251/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. note 社長",
+   "results": [
+    "https://tfon.com.tr/yonetim-kurulu",
+    "https://tfon.com.tr/en/board-of-management",
+    "https://tfonusa.com/en/board-of-management",
+    "https://tfonusa.com/en/about-us",
+    "https://tr.linkedin.com/in/m-nevzat-harmankaya-07871872",
+    "https://tr.linkedin.com/in/ali-gulelma-04769a326",
+    "https://www.emis.com/php/company-profile/TR/Tfon_Makine_AS_en_13417490.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TFON MAKİNE A.Ş. X 投稿",
+   "results": [
+    "https://tfon.com.tr/",
+    "https://tfon.com.tr/en/contact",
+    "https://www.instagram.com/tfonmachine/",
+    "https://www.facebook.com/tfonmakina/",
+    "https://www.facebook.com/TFONMachine/",
+    "https://www.machineer.com.tr/en/firmalar/tfon-makine",
+    "http://www.tfonmachine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

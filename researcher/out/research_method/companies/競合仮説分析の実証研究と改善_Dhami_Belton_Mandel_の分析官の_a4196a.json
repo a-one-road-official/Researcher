@@ -8,91 +8,155 @@
  ],
  "context": "手法・情報分析",
  "kind": "market",
- "researched_at": "2026-12-02T06:32:57.868607+00:00",
+ "researched_at": "2026-12-04T06:33:28.739276+00:00",
  "evidence": {
-  "一次情報の探し方": [
+  "突き合わせ・推定": [
    {
-    "quote": "https://www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "quote": "). Moreover, individual differences in the coherence of individuals’ judgments can be exploited as a basis for performance weighting contributions to aggregated estimates, making the “crowds wiser” than they would tend to be if each member’s contribution had equal weight (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "quote": "As described previously, more often than not, individuals produce probability estimates that are incoherent and violate probability axioms, and there is evidence that more coherent estimates are associated with more accurate estimates (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Rassin E. Reducing tunnel vision with a pen-and-paper tool for the weighting of criminal evidence. Journal of Investigative Psychology and Offender Profiling. 2018;15:227–233. doi: 10.1002/jip.1504.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "quote": ", respectively, these estimates are incoherent because they sum to a value greater than 1 and thus violate the unitarity constraint. Using the CAP and (if needed) quadratic programming (see",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/Tradecraft%20Primer-apr09.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "quote": "’s raw estimates, while in the latter case the weighting function is nondiscriminatory and equivalent to taking the arithmetic average across individuals.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "PDF (1.3 MB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "quote": "imply that set of all coherent probabilities is a convex set, and any linear combination of elements from a convex set is again an element of the same set. Therefore, the aggregated estimates must also be coherent and do not have to be coherentized again.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "native‐Analysis_FINAL.pdf",
-    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "quote": "calculated over the four estimates. Although there was a significant degree of inaccuracy in both the control condition (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "tions/books‐and‐monographs/Tradecraft%20Primer‐apr09.pdf",
-    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "quote": "= .14. Nevertheless, as the effect-size estimate reveals, there was a medium-sized effect of tradecraft that, once again, favored the control group.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "One common example of analytic bias is confirmation bias. According to psychological research (e.g., Klayman,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "a case they make in identifying the most likely hypothesis. Also say",
-    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "quote": "as well as on the average Spearman correlation between the aggregated estimates and the vector of values from the naïve Bayes model. As a benchmark, we also examined the effect of these aggregation methods on random responses, where each data point is based on 1,000 simulations of probability judgments from a uniform distribution over the [0, 1] interval.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "of, for example, the completeness and coverage of their belief search,",
-    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "quote": "using ACH in the present research task, it is helpful to convert the effect size into a stochastic superiority or probability of superiority estimate equal to the area under the receiver-operator characteristic curve in signal detection theory (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "information explaining the bias along with examples, and provided",
-    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "quote": "= 0.45, yields a probability of superiority estimate equal to .62 favoring the control condition. That is, if one analyst were randomly drawn from the ACH condition and another randomly drawn from the control condition, there would be a 62% chance of the former having",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Jervis, R. (2006). Reports, politics and intelligence failures: The case of Iraq.",
-    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "quote": "Aggregating disparate estimates of chance.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "diagnostic, and how compelling a case they make in identifying the most likely hypothesis. Also say why alternative hypotheses were",
+    "quote": "failures such as the Iraq weapons of mass destruction mis ‐estimate",
     "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
   ],
   "失敗・落とし穴": [
+   {
+    "quote": "showed that intelligence analysts’ strategic forecasts were underconfident, but that much of this bias could be eliminated by recalibrating their judgments to make them more extreme (also see",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Moreover, virtually all published studies have omitted critical, quantitative measures of judgment accuracy, focusing instead on distal considerations such as whether ACH reduces (the highly equivocal notion of) “confirmation bias” (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "find that ACH reduced confirmation bias in non-analysts, it had no effect on analysts.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "(i.e., absolute bias), which necessarily involves a fair balance between under- and over-estimations of correct values (i.e., any imbalance is part of",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Square brackets show bootstrapped 95% confidence intervals from 1,000 bias-corrected and accelerated samples, Δ denotes the mean difference between conditions, and",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Cognitive biases and debiasing in intelligence analysis.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). A game-based experimental protocol for identifying and overcoming judgment biases in forensic decision analysis.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Confirmation bias in complex analyses.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Confirmation bias: A ubiquitous phenomenon in many guises.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Reduce bias in analysis: Why should we care?",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "http://sourcesandmethods.blogspot.com/2014/03/reduce-bias-in-analysis-why-should-we.html",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Cognitive bias in workplace investigation: Problems, perspectives and proposed solutions",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Effects of task structure and confirmation bias in alternative hypotheses evaluation - PMC",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
@@ -274,15 +338,195 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "突き合わせ・推定": [
+  "実例": [
    {
-    "quote": "failures such as the Iraq weapons of mass destruction mis ‐estimate",
+    "quote": ") sum to 1.0, although support theory predicts agreement with the axiom in the case of binary complements. Some studies find agreement with support theory’s prediction for binary complements (e.g.,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Participants read about a fictitious case in which they were required to assess the tribe membership of a randomly selected person from a region called Zuma.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") a coherent set of recalibrated probabilities can be obtained, which minimizes the Euclidean distance between the point {.2, .3, .4, .3} and all quartet vectors with values between 0 and 1, such that the sum of the four values is 1. For this example, the probabilities of .15, .25, .35, and .25 represent the closest coherent set, with minimum distance as follows:",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= 0 or if β = 0. In the former case, this is due to the perfect coherence of",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "’s raw estimates, while in the latter case the weighting function is nondiscriminatory and equivalent to taking the arithmetic average across individuals.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "clarifies that there was a significantly greater the proportion of cases where",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Comparable probabilities of superiority favoring the control condition likewise are obtained in tests of unitarity and additivity. In each case, coherence violations conformed to the unpacking effect predicted by support theory (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). As noted earlier, the unpacking effect refers to the tendency for people to assign greater total probability to the sum of a MECE partition of a disjunctive event (in the case of additivity) or an event space (in the case of unitarity). The unpacking effect has been shown to undermine the logical coherence of geopolitical assessments (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "To conclude, we argue that the intelligence community should look to recent examples of research that illustrate how organizations could better integrate recalibration and aggregation methods pioneered in decision science into day-to-day analytic practices. One example involves the systematic monitoring of probabilistic forecast accuracy within intelligence organizations (e.g.,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Another example is the introduction in the US intelligence community of a classified prediction market that poses forecasting questions not unlike those worked on by strategic analysts as part of their routine assessment responsibilities.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "One common example of analytic bias is confirmation bias. According to psychological research (e.g., Klayman,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "a case they make in identifying the most likely hypothesis. Also say",
+    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "of, for example, the completeness and coverage of their belief search,",
+    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "information explaining the bias along with examples, and provided",
+    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Jervis, R. (2006). Reports, politics and intelligence failures: The case of Iraq.",
+    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "diagnostic, and how compelling a case they make in identifying the most likely hypothesis. Also say why alternative hypotheses were",
     "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "ACH is not a normative method for probabilistic belief revision or hypothesis testing, but it has become an institutionalized heuristic that intelligence organizations have deemed to be effective without compelling reasons or evidence (for additional critiques, see",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). As already noted, ACH disregards useful information about evidential support for hypotheses and it requires analysts to self-assess information utility without providing a clear definition of utility, let alone a computational method for estimating such utility. Perhaps even more fundamental is the omission of a clear definition of",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", p. 377). This conclusion is unwarranted not only because of the methodological weaknesses noted earlier, but also because the extant findings are at best equivocal. For instance, whereas",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Our interest in this issue was two-fold: First, we aimed to assess the external validity of earlier findings in this nascent area of research on coherentization and coherence-weighted aggregation. Second, we aimed to test whether these post-judgment methods hold promise for organizations, such as intelligence agencies, that generate expert judgment as a product or service.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "< .001. An alternative method of assessing chance is to define it in terms of all possible permutations of the probabilities actually provided by each participant, rather than as a uniform distribution. Using this definition, the superiority of the analysts over chance was still apparent but not as large: 0.16 for chance, 0.13 for the participants (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "as well as on the average Spearman correlation between the aggregated estimates and the vector of values from the naïve Bayes model. As a benchmark, we also examined the effect of these aggregation methods on random responses, where each data point is based on 1,000 simulations of probability judgments from a uniform distribution over the [0, 1] interval.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "was lower for a group size of two than for single individuals (i.e., the probability of improvement), and likewise the stepwise increase in group size from two to three significantly increased the proportion with lower",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "scores. However, no additional stepwise increase in group size yielded significant improvements.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Accuracy of probability judgments by group size and aggregation method.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "We also respond to SAT proponents by noting that “doing nothing” is not the only alternative to using conventional analytic tradecraft techniques such as ACH. In this research, we examined two promising statistical methods that intelligence organizations could use to improve probability judgments after analysts had provided judgments — methods we accordingly describe as",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ". One method, coherentization, exploits the logical structure of related queries by recalibrating probability assessments so that they conform to one or more axioms of probability calculus. As noted earlier,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", Study 2). This method (as noted in Section 3.4) would have yielded even slightly better accuracy than CAP-based coherentization (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= 0.13 for normalization, vs. 0.15 for CAP). Our study is clearly not designed to examine such competitions given it relies on a single vector of values defining probabilistic accuracy. However, our findings suggest that research comparing optimization methods using such techniques under a broad range of task conditions are needed.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Moreover, we found that a simple equal-weighted aggregate of analysts’ judgments yielded comparable benefit to the more complex coherence-weighted aggregation method. This result was unexpected given the superior performance coherence weighting afforded over equal weighting in recent studies (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "To conclude, we argue that the intelligence community should look to recent examples of research that illustrate how organizations could better integrate recalibration and aggregation methods pioneered in decision science into day-to-day analytic practices. One example involves the systematic monitoring of probabilistic forecast accuracy within intelligence organizations (e.g.,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "= 3.53, min = 17, max = 42), 90.1% were female, and 85.1% said the highest level of education they had reached to-date was ‘A level’ (i.e., educated up to 18 years). Twenty-three percent said they had been trained to use the scientific method of experimental design, and this knowledge was not associated with condition,",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
@@ -409,6 +653,50 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "https://www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "http://www.pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Rassin E. Reducing tunnel vision with a pen-and-paper tool for the weighting of criminal evidence. Journal of Investigative Psychology and Offender Profiling. 2018;15:227–233. doi: 10.1002/jip.1504.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/Tradecraft%20Primer-apr09.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PDF (1.3 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "native‐Analysis_FINAL.pdf",
+    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "tions/books‐and‐monographs/Tradecraft%20Primer‐apr09.pdf",
+    "url": "https://strathprints.strath.ac.uk/69049/1/Dhami_etal_ACP_2019_The_analysis_of_competing_hypotheses_in_intelligence.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
@@ -435,12 +723,132 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/takahitosasaki83/n/n46a21dced431",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/anozaki/n/nd511373e2117",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/saekimasao/n/n356ba9670e1a",
+    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.202",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://diamond.jp/articles/-/290369",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2721/2015",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/finalvent/n/n265e0b3c3c31",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opac.agulin.aoyama.ac.jp/iwjs0011opc/bdyview.do?bodyid=TF01320892&elmid=Body&fname=49507.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www2.kobe-u.ac.jp/~bunji/files/lecture/bayes/bayes-08-MCMC3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.note.kanekoshobo.co.jp/n/nf836d37b7f10?gs=27e5b764ee9b5cf4249a5708e8c4c8c8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-csam.org/jcsamen/article/html/090738",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://advances.in/psychology/10.56296/aip00058/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://chuo-u.repo.nii.ac.jp/records/2003500",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401875/1378403.url",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/99606893-ad8d-4d81-aedb-864f44281482/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048812810680111535",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jlt.ac/home/article/view/206/116",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jissen.repo.nii.ac.jp/records/2000234",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/acp.3550",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/331942237_The_analysis_of_competing_hypotheses_in_intelligence_analysis",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://strathprints.strath.ac.uk/69049/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.academia.edu/47828252/The_Analysis_of_Competing_Hypotheses_in_Intelligence_Analysis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
     "status": "ok",
     "method": "http"
    }
@@ -454,47 +862,7 @@
     "https://note.com/ia_wake/n/ne7dcc8132cdf",
     "https://note.com/kronos1229/n/n3c926b00859c",
     "https://note.com/econeconecon/n/n97b2ede71b9d",
-    "https://note.com/anozaki/n/nd511373e2117",
-    "https://note.com/saekimasao/n/n356ba9670e1a",
-    "https://note.com/yama_note_365/n/n9d98dff2211d"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "analysis of competing hypotheses empirical study base rates Dhami Mandel intelligence analysts",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:note.com 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）",
-   "results": [
-    "https://note.com/haurix/n/ncc5a33f069f9",
-    "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://note.com/econeconecon/n/n97b2ede71b9d",
-    "https://note.com/kronos1229/n/n3c926b00859c",
-    "https://note.com/yama_note_365/n/n9d98dff2211d",
+    "https://note.com/takahitosasaki83/n/n46a21dced431",
     "https://note.com/anozaki/n/nd511373e2117",
     "https://note.com/glassheart/n/nb46a2c82d049"
    ],
@@ -504,31 +872,89 @@
    "n_hits": 7
   },
   {
-   "query": "site:x.com 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）",
+   "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） note",
    "results": [
-    "https://x.com/nekonoizumi/status/1143865827952775170",
-    "https://x.com/NoriYoshitomi/status/2111970361424466149",
-    "https://x.com/kakunichi02/status/2103790444584870364",
-    "https://x.com/nekobuta33/status/2099863940549488751",
-    "https://x.com/OZlzOpMaDTl0XQo/status/2109801512612634879",
-    "https://x.com/deskrex/status/2099755099178631512",
-    "https://x.com/AxiomPartner/status/2103771744490397792"
+    "https://rde.ac/DOIx.php?id=10.5395/rde.202",
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "https://diamond.jp/articles/-/290369",
+    "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2721/2015",
+    "https://note.com/finalvent/n/n265e0b3c3c31",
+    "https://opac.agulin.aoyama.ac.jp/iwjs0011opc/bdyview.do?bodyid=TF01320892&elmid=Body&fname=49507.pdf",
+    "https://note.com/haurix/n/ncc5a33f069f9",
+    "https://chuo-u.repo.nii.ac.jp/records/13401"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
-   "query": "site:linkedin.com 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）",
+   "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） やり方",
    "results": [
-    "https://www.linkedin.com/posts/peter-de-werd-5a6875aa_effects-of-task-structure-and-confirmation-activity-7207445006528196608-bh52",
-    "https://ca.linkedin.com/in/kirandhami0811",
-    "https://jp.linkedin.com/pulse/how-conduct-market-research-competitor-analysis-gregory-brown-vexnc?tl=ja",
-    "https://www.linkedin.com/posts/mandeep-k-dhami-881793211_effects-of-task-structure-and-confirmation-activity-7207396570151972864-8EiB",
-    "https://ar.linkedin.com/posts/dilek-önkal-22b99026_the-value-of-experiments-in-futures-and-foresight-activity-7004086731301900288-rAQq",
-    "https://jp.linkedin.com/pulse/understanding-competitor-analysis-product-management-oginni-jeremiah-r0vye?tl=ja",
-    "https://es.linkedin.com/posts/megan-crawford_the-value-of-experiments-in-futures-and-foresight-activity-7047209635157565440-_FbH"
+    "https://www2.kobe-u.ac.jp/~bunji/files/lecture/bayes/bayes-08-MCMC3.pdf",
+    "https://www.note.kanekoshobo.co.jp/n/nf836d37b7f10",
+    "https://www.j-csam.org/jcsamen/article/html/090738",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://advances.in/psychology/10.56296/aip00058/ja/",
+    "https://doi.org/10.15017/7183617",
+    "https://nan.ac/solutions/23743",
+    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "https://kitasato-ahs.e-campus.gr.jp/public/syllabus/2021/show/3923"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） 事例",
+   "results": [
+    "https://rde.ac/DOIx.php?id=10.5395/rde.202",
+    "https://chuo-u.repo.nii.ac.jp/records/2003500",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401875/1378403.url",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/99606893-ad8d-4d81-aedb-864f44281482/",
+    "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048812810680111535",
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "https://jlt.ac/home/article/view/206/116",
+    "https://jissen.repo.nii.ac.jp/records/2000234",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401944/1378472.url"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "analysis of competing hypotheses empirical study base rates Dhami Mandel intelligence analysts",
+   "results": [
+    "https://onlinelibrary.wiley.com/doi/full/10.1002/acp.3550",
+    "https://www.researchgate.net/publication/331942237_The_analysis_of_competing_hypotheses_in_intelligence_analysis",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169332/",
+    "https://strathprints.strath.ac.uk/69049/",
+    "https://www.academia.edu/47828252/The_Analysis_of_Competing_Hypotheses_in_Intelligence_Analysis",
+    "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "https://www.semanticscholar.org/paper/The-%E2%80%9Canalysis-of-competing-hypotheses%E2%80%9D-in-analysis-Dhami-Belton/7259921c0524f064138c8d971cec2bab687ab6b6",
+    "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
+    "https://onlinelibrary.wiley.com/doi/pdf/10.1002/acp.3550"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）",
+   "results": [
+    "https://note.com/haurix/n/ncc5a33f069f9",
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "https://note.com/econeconecon/n/n97b2ede71b9d",
+    "https://note.com/glassheart/n/nb46a2c82d049",
+    "https://note.com/kronos1229/n/n3c926b00859c",
+    "https://note.com/yama_note_365/n/n9d98dff2211d",
+    "https://note.com/anozaki/n/nd511373e2117"
    ],
    "engines": [
     "ddgs:google"
@@ -536,14 +962,46 @@
    "n_hits": 7
   },
   {
+   "query": "site:x.com 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）",
+   "results": [
+    "https://x.com/deskrex/status/2099755099178631512",
+    "https://x.com/nekonoizumi/status/1143865827952775170",
+    "https://x.com/kakunichi02/status/2103790444584870364",
+    "https://x.com/NoriYoshitomi/status/2111970361424466149",
+    "https://x.com/OZlzOpMaDTl0XQo/status/2109801512612634879",
+    "https://x.com/horino_ec/status/2102894389182013708",
+    "https://x.com/nekobuta33/status/2099863940549488751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）",
+   "results": [
+    "https://jp.linkedin.com/posts/nakajimakaichi_linkedinにおける競合分析は単にライバルの動きを追うことではなく市場に眠-activity-7451804373560758273-bdYd",
+    "https://www.linkedin.com/posts/peter-de-werd-5a6875aa_effects-of-task-structure-and-confirmation-activity-7207445006528196608-bh52",
+    "https://ca.linkedin.com/in/kirandhami0811",
+    "https://jp.linkedin.com/pulse/how-conduct-market-research-competitor-analysis-gregory-brown-vexnc?tl=ja",
+    "https://www.linkedin.com/posts/mandeep-k-dhami-881793211_effects-of-task-structure-and-confirmation-activity-7207396570151972864-8EiB",
+    "https://ar.linkedin.com/posts/dilek-önkal-22b99026_the-value-of-experiments-in-futures-and-foresight-activity-7004086731301900288-rAQq",
+    "https://es.linkedin.com/posts/megan-crawford_the-value-of-experiments-in-futures-and-foresight-activity-7047209635157565440-_FbH"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "site:facebook.com 競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ）",
    "results": [
-    "https://www.facebook.com/kasetu.fes/",
-    "https://www.facebook.com/p/活動分析研究会-100057013009387/",
     "https://www.facebook.com/groups/247816822664827/",
+    "https://www.facebook.com/kasetu.fes/",
+    "https://www.facebook.com/groups/247816822664827/permalink/1619021795544316/",
+    "https://www.facebook.com/groups/247816822664827/posts/1485938392185991/",
     "https://www.facebook.com/groups/poctalk/",
-    "https://www.facebook.com/groups/247816822664827/posts/1558427394937090/",
-    "https://www.facebook.com/ishihara.kg/posts/研究者ネタ実証研究からの脱皮-パソコンitaiなどの発展で過去40年ほどの間に定性定量ともに様々な研究手法research-method-がいとも簡単にできるよ/26217684991242092/",
+    "https://www.facebook.com/groups/247816822664827/posts/1924208388358987/",
     "https://www.facebook.com/groups/247816822664827/posts/1349672795812552/"
    ],
    "engines": [
@@ -553,35 +1011,357 @@
   },
   {
    "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://philarchive.org/archive/KAMTAS-6",
+    "https://www.note.kanekoshobo.co.jp/n/nf836d37b7f10",
+    "https://jpna.org/index.php/jpna/article/download/913/512",
+    "https://doi.org/10.15017/7183617",
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
+    "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/1513/904",
+    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
+    "https://moshi.sawakenweb.com/user/lectures/1766/detail"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "競合仮説分析の実証研究と改善（Dhami・Belton・Mandel の分析官の実験・基準率を捨てる問題・一貫した規則・Arg-ACH・ベイズ） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://philarchive.org/archive/KAMTAS-6",
+    "https://jasr.or.jp/wp/asr/asrpdf/asr25/asr25_020.pdf",
+    "https://rde.ac/DOIx.php?id=10.5395/rde.202",
+    "https://www.note.kanekoshobo.co.jp/n/nd29308a7cefa",
+    "https://www.alphaxiv.org/ja/abs/1010.0300",
+    "https://diamond.jp/articles/-/290369",
+    "https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf",
+    "https://chuo-u.repo.nii.ac.jp/records/2003500",
+    "https://opac.agulin.aoyama.ac.jp/iwjs0011opc/bdyview.do?bodyid=TF01308222&elmid=Body&fname=49686.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "analysis of competing hypotheses empirical study base rates Dhami Mandel intelligence analysts site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/davidrmandel_critical-review-of-the-analysis-of-competing-activity-7146287866447282176-phMz",
+    "https://www.linkedin.com/posts/mandeep-k-dhami-881793211_effects-of-task-structure-and-confirmation-activity-7207396570151972864-8EiB",
     "https://www.linkedin.com/learning/advanced-strategic-threat-intelligence-research-and-reporting/analysis-of-competing-hypotheses-ach",
     "https://zw.linkedin.com/posts/david-semp_psychology-of-intelligence-analysis-richards-activity-7024383730471378944-Qmow",
     "https://in.linkedin.com/posts/davidrmandel_communicating-uncertainty-using-words-and-activity-6917816626981548032-JAiK",
-    "https://in.linkedin.com/in/mandeep-dhami-3b562216",
-    "https://www.linkedin.com/posts/davidrmandel_critical-review-of-the-analysis-of-competing-activity-7146287866447282176-phMz",
-    "https://www.linkedin.com/learning/advanced-cyber-threat-intelligence/analysis-of-competing-hypothesis",
-    "https://www.linkedin.com/posts/mandeep-k-dhami-881793211_effects-of-task-structure-and-confirmation-activity-7207396570151972864-8EiB"
+    "https://www.linkedin.com/posts/davidrmandel_critical-review-of-the-analysis-of-competing-activity-7160683466123042819-wtwi",
+    "https://www.linkedin.com/learning/advanced-cyber-threat-intelligence/analysis-of-competing-hypothesis"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
    "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 6,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "). Moreover, individual differences in the coherence of individuals’ judgments can be exploited as a basis for performance weighting contributions to aggregated estimates, making the “crowds wiser” than they would tend to be if each member’s contribution had equal weight (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As described previously, more often than not, individuals produce probability estimates that are incoherent and violate probability axioms, and there is evidence that more coherent estimates are associated with more accurate estimates (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", respectively, these estimates are incoherent because they sum to a value greater than 1 and thus violate the unitarity constraint. Using the CAP and (if needed) quadratic programming (see",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "’s raw estimates, while in the latter case the weighting function is nondiscriminatory and equivalent to taking the arithmetic average across individuals.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "imply that set of all coherent probabilities is a convex set, and any linear combination of elements from a convex set is again an element of the same set. Therefore, the aggregated estimates must also be coherent and do not have to be coherentized again.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "calculated over the four estimates. Although there was a significant degree of inaccuracy in both the control condition (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= .14. Nevertheless, as the effect-size estimate reveals, there was a medium-sized effect of tradecraft that, once again, favored the control group.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "as well as on the average Spearman correlation between the aggregated estimates and the vector of values from the naïve Bayes model. As a benchmark, we also examined the effect of these aggregation methods on random responses, where each data point is based on 1,000 simulations of probability judgments from a uniform distribution over the [0, 1] interval.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "using ACH in the present research task, it is helpful to convert the effect size into a stochastic superiority or probability of superiority estimate equal to the area under the receiver-operator characteristic curve in signal detection theory (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= 0.45, yields a probability of superiority estimate equal to .62 favoring the control condition. That is, if one analyst were randomly drawn from the ACH condition and another randomly drawn from the control condition, there would be a 62% chance of the former having",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Aggregating disparate estimates of chance.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "showed that intelligence analysts’ strategic forecasts were underconfident, but that much of this bias could be eliminated by recalibrating their judgments to make them more extreme (also see",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Moreover, virtually all published studies have omitted critical, quantitative measures of judgment accuracy, focusing instead on distal considerations such as whether ACH reduces (the highly equivocal notion of) “confirmation bias” (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "find that ACH reduced confirmation bias in non-analysts, it had no effect on analysts.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "(i.e., absolute bias), which necessarily involves a fair balance between under- and over-estimations of correct values (i.e., any imbalance is part of",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Square brackets show bootstrapped 95% confidence intervals from 1,000 bias-corrected and accelerated samples, Δ denotes the mean difference between conditions, and",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Cognitive biases and debiasing in intelligence analysis.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). A game-based experimental protocol for identifying and overcoming judgment biases in forensic decision analysis.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Confirmation bias in complex analyses.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Confirmation bias: A ubiquitous phenomenon in many guises.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Reduce bias in analysis: Why should we care?",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "http://sourcesandmethods.blogspot.com/2014/03/reduce-bias-in-analysis-why-should-we.html",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Cognitive bias in workplace investigation: Problems, perspectives and proposed solutions",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": ") sum to 1.0, although support theory predicts agreement with the axiom in the case of binary complements. Some studies find agreement with support theory’s prediction for binary complements (e.g.,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Participants read about a fictitious case in which they were required to assess the tribe membership of a randomly selected person from a region called Zuma.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") a coherent set of recalibrated probabilities can be obtained, which minimizes the Euclidean distance between the point {.2, .3, .4, .3} and all quartet vectors with values between 0 and 1, such that the sum of the four values is 1. For this example, the probabilities of .15, .25, .35, and .25 represent the closest coherent set, with minimum distance as follows:",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= 0 or if β = 0. In the former case, this is due to the perfect coherence of",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "’s raw estimates, while in the latter case the weighting function is nondiscriminatory and equivalent to taking the arithmetic average across individuals.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "clarifies that there was a significantly greater the proportion of cases where",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Comparable probabilities of superiority favoring the control condition likewise are obtained in tests of unitarity and additivity. In each case, coherence violations conformed to the unpacking effect predicted by support theory (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). As noted earlier, the unpacking effect refers to the tendency for people to assign greater total probability to the sum of a MECE partition of a disjunctive event (in the case of additivity) or an event space (in the case of unitarity). The unpacking effect has been shown to undermine the logical coherence of geopolitical assessments (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "To conclude, we argue that the intelligence community should look to recent examples of research that illustrate how organizations could better integrate recalibration and aggregation methods pioneered in decision science into day-to-day analytic practices. One example involves the systematic monitoring of probabilistic forecast accuracy within intelligence organizations (e.g.,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Another example is the introduction in the US intelligence community of a classified prediction market that poses forecasting questions not unlike those worked on by strategic analysts as part of their routine assessment responsibilities.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "ACH is not a normative method for probabilistic belief revision or hypothesis testing, but it has become an institutionalized heuristic that intelligence organizations have deemed to be effective without compelling reasons or evidence (for additional critiques, see",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). As already noted, ACH disregards useful information about evidential support for hypotheses and it requires analysts to self-assess information utility without providing a clear definition of utility, let alone a computational method for estimating such utility. Perhaps even more fundamental is the omission of a clear definition of",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", p. 377). This conclusion is unwarranted not only because of the methodological weaknesses noted earlier, but also because the extant findings are at best equivocal. For instance, whereas",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Our interest in this issue was two-fold: First, we aimed to assess the external validity of earlier findings in this nascent area of research on coherentization and coherence-weighted aggregation. Second, we aimed to test whether these post-judgment methods hold promise for organizations, such as intelligence agencies, that generate expert judgment as a product or service.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "< .001. An alternative method of assessing chance is to define it in terms of all possible permutations of the probabilities actually provided by each participant, rather than as a uniform distribution. Using this definition, the superiority of the analysts over chance was still apparent but not as large: 0.16 for chance, 0.13 for the participants (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "as well as on the average Spearman correlation between the aggregated estimates and the vector of values from the naïve Bayes model. As a benchmark, we also examined the effect of these aggregation methods on random responses, where each data point is based on 1,000 simulations of probability judgments from a uniform distribution over the [0, 1] interval.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "was lower for a group size of two than for single individuals (i.e., the probability of improvement), and likewise the stepwise increase in group size from two to three significantly increased the proportion with lower",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "scores. However, no additional stepwise increase in group size yielded significant improvements.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Accuracy of probability judgments by group size and aggregation method.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "We also respond to SAT proponents by noting that “doing nothing” is not the only alternative to using conventional analytic tradecraft techniques such as ACH. In this research, we examined two promising statistical methods that intelligence organizations could use to improve probability judgments after analysts had provided judgments — methods we accordingly describe as",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ". One method, coherentization, exploits the logical structure of related queries by recalibrating probability assessments so that they conform to one or more axioms of probability calculus. As noted earlier,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", Study 2). This method (as noted in Section 3.4) would have yielded even slightly better accuracy than CAP-based coherentization (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "= 0.13 for normalization, vs. 0.15 for CAP). Our study is clearly not designed to examine such competitions given it relies on a single vector of values defining probabilistic accuracy. However, our findings suggest that research comparing optimization methods using such techniques under a broad range of task conditions are needed.",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). Moreover, we found that a simple equal-weighted aggregate of analysts’ judgments yielded comparable benefit to the more complex coherence-weighted aggregation method. This result was unexpected given the superior performance coherence weighting afforded over equal weighting in recent studies (",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "To conclude, we argue that the intelligence community should look to recent examples of research that illustrate how organizations could better integrate recalibration and aggregation methods pioneered in decision science into day-to-day analytic practices. One example involves the systematic monitoring of probabilistic forecast accuracy within intelligence organizations (e.g.,",
+    "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/boosting-intelligence-analysts-judgment-accuracy-what-works-what-fails/1530E9DAE8F42B2E8FC2B5FE374DB50F",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
+ },
+ "runs": 7,
  "first_researched_at": "2026-11-08T09:46:27.689025+00:00"
 }

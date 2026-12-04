@@ -8,871 +8,33 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T07:52:08.392739+00:00",
+ "researched_at": "2026-12-04T06:48:21.726009+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "勧告の0.05%と矛盾すると見られうる、と協議文書自身が認めている",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "市場全体の大きさを示す数字は、企業の推計に限られた",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "nippon.com が2025年9月7日に伝えたサントリーの推計では、2024年のノンアルコール飲料市場は4,584万ケースで、前年比11%増だった",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "同総説は、IWSR、GlobalData、Mordor Intelligence などの市場情報を、市場規模や成長の推計を示すためだけに使ったと方法の節に書く",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "各社の方法は独自のものなので、そこから引いた数字は「目安の推計」として示す、とも断っている",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "英国では、勧告の0.05%と免許法の0.5%が並び、協議文書自身がその食い違いを認めていた",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "サントリーの推計から「nippon.com の報道による」を外せば、一次資料を確かめた数字のように見える",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "4,584万ケースの範囲と、ケースという単位の中身は、報道を通した推計としてしか読めていない",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "食い違いの多くを目的の違いとして読む見方は、ただの写し違いを見逃すおそれがある",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "nippon.com「ノンアル市場10年前の1.6倍に―サントリー推計」（2025年9月7日",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この記事では市場規模を調べる⽅法だけでなく、フェルミ推定などの⽅法を",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "市場規模は、新規事業を⽴ち上げるときには、どの程度の売り上げが⾒込めるかを推定するための基礎的な情報です",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フェルミ推定で算出する3-2",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フェルミ推定で算出する2.",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フェルミ推定とは、実際に計測したり、綿密な調査をしたりせずに、いくつかの⼿がかりをベースに論理的に計算して、ざっくりと量を推",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フェルミ推定の⽅法は決まった⽅式があるわけではなく、どういう道筋で算出をするかは分析者次第です",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "市場規模をフェルミ推定で算出する際の⼀般的な⽅法は、いくつかあります",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このようにして算出された市場規模は、あくまで概算の推定値であると考えてください",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このように、⼿に⼊る情報を⼿掛かりにして、論理的に、およその規模感を計算するのがフェルミ推定です",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "複数の⽅法でトライすることが可能であれば、両⽅やってみて近い値になるか検証してみると精度があがりますのでやってみてください",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "上記のように推定しようと思っても、ある商品の使⽤量について検討がつかない、あるいは⾃信がないという場合もあるかもしれません",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その期間で減った量が使⽤量となりますので、それをベースに年間使⽤量を推定します",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "年間では52週をかけて1040g程度を使⽤することが推定されます",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このカテゴリーの商品の多くが80g⼊りで売られていると仮定すると、⼀⼈当たりの年間消費個数は 1040g÷80g＝13個と推定できま",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "We can improve our estimate by weighting. A weight is computed for every respondent in a sample, and it is computed by dividing the correct proportion by the observed proportion. The correct proportion of males in our population is 50% and the observed proportion is 20%, so the weight for each male is 50%/20%=2.5 and the weight for each female is 50%/80%=0.625. Thus, our data becomes:",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "We now compute our estimate of the proportion of people to have Brad Pitt as their favorite celebrity by summing up the weights of each of the respondents to prefer Brad Pitt and dividing this by the sum of all of the respondents’ weights:",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "市場規模の調べ方｜国内の無料データソースと推計手順 | ネクストイノベーションベース",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "市場規模の調べ方｜国内の無料データソースと推計手順",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第三者が再計算できる経路を残すことが、細かな一点推計より重要です",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この記事では、市場規模の推計に必要な基礎数値を無料の公的統計からどう探し、どうそろえ、2つの経路で計算して差を検証するところまでを追います",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "市場規模は外部にある確定値ではなく、意思決定のために置く仮説でもあります",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "何が分かれば推計を更新し、何が崩れたら対象市場を見直すかまで、調査前に決めておきます",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "市場規模の調べ方はトップダウンとボトムアップを照合する",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2つの推計が一致する必要はありません",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "市場規模をそのまま掲載した資料が見つからなくても、推計に必要な母集団や支出額は公開されていることがあります",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "調査会社や業界メディアの数字は、無料公開部分で定義・推計方法・基準年・地域を確認できなければ計算根拠に置きません",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "公開統計で埋まらない導入率、利用頻度、支払意思は、顧客候補への聞き取りや販売検証へ渡します",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "公開統計から取った値と、一次調査で置いた仮説は、同じ強さの根拠として扱いません",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "市場規模調査は、定義、変数分解、分類照合、原典取得、正規化、2系統の計算、差分検証の7工程で進めます",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "7工程は、国内の公的統計を初期推計へつなぎ、第三者が同じ計算をたどれる状態にするための手順です",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "7工程では、推計レンジと、定義・原典・式・未確認事項がつながった計算経路を一組で残します",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "What role does triangulation play in resolving conflicting market research findings?",
-    "url": "https://hrfraternity.com/marketing-excellence/navigating-conflicting-market-research-results-how-to-identify-the-most-accurate-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Triangulation involves comparing multiple data sources or methods to validate findings, helping to identify consistent patterns and reduce bias.",
-    "url": "https://hrfraternity.com/marketing-excellence/navigating-conflicting-market-research-results-how-to-identify-the-most-accurate-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "その数字は、誰が計ったのか ― 発酵食品市場規模のデータ検証 ―｜Sun&R.Lab合同会社",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その数字は、誰が計ったのか ― 発酵食品市場規模のデータ検証 ―",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "報告書自身が、これを保守的な推計と呼ぶ",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "第二に、同じページの中に、食い違いがある",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "URLと閲覧日の付いた引用は、読者に検証の入口を手渡す",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SNS Insiderの2026年6月4日付のページは、2025年を3,022.8億ドルと推計する",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "GMIのページは、2022〜2035年の推計を、金額（億ドル）と数量（キロトン）の両方で行うと書く",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "読者が検証できる形では、示されていない",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そのうえで、保守的な推計だと、報告書自身が断る",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "だが、人目を引くことと、検証できることは、別の性質である",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この検証には、ほかにも限界がある",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "決めていたのは、検証の入口が付いているかどうかだった",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "脚注の番号とURLと閲覧日は、読者に検証の権利を手渡す行為である",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "GFIは、自分の数字を保守的な推計と書き、集計元の替わりも注記した",
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2010年に棚から消えた瓶、2016年の買収、2020年の売上の記録、調査会社が出す市場規模の推計、そして2021年に動いた発酵への資金である",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "第三者による検証は、本稿では確認していない",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ところが、2020年の記事の2.4%増から逆算すると、2019年7月までの1年は約6億8,700万ドル（約1,084億円）になる",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この食い違いは、本稿の計算で見つけたものだ",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2026年の推計は55億ドル（約8,684億円）、2033年の予測は91億ドル（約1兆4,368億円）である",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2025年10月の分析要約は、この業界の売上が、2025年に推定29億ドル（約4,579億円）に達したと書く",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "IBISWorldの米国だけの推定29億ドルは、その北米の逆算より大きい",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "時期も範囲も違うため、矛盾とは断じられない",
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本の市場規模は複数の推計で2026年に11億ドル前後とされ、絶対規模ではまだ小さい",
-    "url": "https://note.com/tomohironakagawa/n/n66a9824ad706",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この構造を理解すれば、数字の食い違いは混乱の材料ではなく、意思決定の解像度を上げる材料になる",
-    "url": "https://note.com/tomohironakagawa/n/n66a9824ad706",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "市場予測は各社独自の推定フレームワークに基づくものであり、前提条件により変動します",
-    "url": "https://note.com/tomohironakagawa/n/n66a9824ad706",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ご自身で算出可能な方法は、既存データで調査する（購入が必要な場合もある）手法とご自身で推計する方法の2つです",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ネットリサーチ（Webアンケート）を実施し、そのデータを必要に応じて拡大推計する形で推計します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "市場規模を把握することは、市場の成長性や参入余地の見極め、売上目標や投資額の妥当性の検証など、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "短期間で実施しやすく、同じ方法で再検証しやすい",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "まずは信頼できるデータを集め、定義や対象範囲を整理しながら、複数の情報源を突き合わせて検証するのが基本です",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "資料内には出荷量や生産量、事業所数、売上高など、市場規模の推計に直結する指標が数多く掲載されています",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これらの公開データを土台にして前提条件を整理すれば、推計の客観的な根拠を明確に示せるようになります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "し、他の情報源と突き合わせることでデータの信頼性をさらに高めることができます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "産業調査を専門とする調査会社の調査データや民間データベースの強みは、市場規模の推計だけでなく、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "どの企業やチャネルを対象にしているのか、どのような推計ロジックを用いているのか、単なる二次引用が重なったデータではないか、といった点を確認しなければ、見た目は精密でも「根拠の薄い引用」になってしまいます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "市場規模の算出方法（専門調査会社に依頼して推計する）",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "自社の課題や目的に合わせた「オーダーメイドの市場規模推計」が可能",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ネットリサーチ（Webアンケート）を用いた市場規模の推計",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この調査手法を用いた市場規模の推計では、主に需要側（消費者・ユーザー起点）のアプローチを活用し、以下のような計算式で市場規模を拡大推計",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Many articles did not include information on whether discrepancies were disclosed, which version of a registration they compared publications to and whether the registration was prospective. Thus, our estimates represent discrepancies broadly, rather than our target of",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For pooled estimates, we report both CIs and prediction intervals. Whereas researchers are likely more familiar with CIs, interpreting CIs can be unintuitive,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "and their pooled-estimate does not incorporate uncertainty due to the between-article heterogeneity. If we assume that we could resample from our population, 95% of the resampled",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "would yield a 95% CI that contains the true value of the parameter being estimated (eg, proportion of articles with at least one primary outcome discrepancy). Alternatively, if we are interested in the results that would come from another",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "An estimated 29% to 37% (95% CI) of the population of studies contained at least one primary outcome discrepancy (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Meta-analytical estimates for the proportion of studies that contain various types of outcome discrepancies",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "An estimated 50% to 75% (95% CI) of the population of studies contained at least one secondary outcome discrepancy (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Meta-analytical estimates for the proportion of studies that contain various types of non-outcome discrepancies",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "結果を受け取るために近いうちにまた訪れてほしい、と短い一文が続く",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "nippon.com が2025年9月7日に伝えたサントリーの推計では、2024年のノンアルコール飲料市場は4,584万ケースで、前年比11%増だった",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "4,584万ケースの範囲と、ケースという単位の中身は、報道を通した推計としてしか読めていない",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "厚生労働省「令和6年国民健康・栄養調査結果の概要」",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "また、例えば⾃社の売上が好調で、同時に市場規模も⼤きく伸びていたとします",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、将来的な⾃社の展開を広く考えるために「ヘルスケア産業」の市場規模といった広い括りで調べる場合もあれば、⾃社の具体的な",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば経済産業省のホームページから【統計】という箇所 をみると、公表された調査結果の⼀覧がでてきます",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例を挙げたらきりがありませんが、例えば以下のような団体が市場規模を公開しています",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、ある地域における商品の年間消費量を調べようとした場合は、以下のような計算式になります",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えばBtoBのビジネスで、「ある商品に使われている部品を作るための⾦型」の市場規模が知りたい場合は、最終的な商品の年間⽣産数量",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに会社を継いだ経営者のインタビューや売り上げアップ、経営改⾰に役⽴つ事例など、次の時代を勝",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Data tidying involves manipulating the way that data is set up to make it easier to interpret. For example, changing birth dates into age categories, or removing ‘don’t know’ categories.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is called the raw data. The table below shows raw data for ten households (from a larger data file). Each row in a table of raw data represents the data from an individual respondent, and there are no blank rows. In this case, each respondent was a household. Each column is referred to as a variable. Each variable is a measure of some characteristic of the respondents.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". For example, note that the last three variables, Q1a, Q1b and Q1c are related and form a part of a single question (which asked people which of the companies they had heard of); a good data file will contain metadata showing that these are linked together.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Versioning. For example, changes to question wording that occurred during the data collection process and different translations.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Many of the important features of the survey will not be evident in the data file. For example, if you have asked a question getting people to give ratings from 0 to 10, when you create a table in a text file they will be ordered as: 0, 1, 10, 2, 3, …. Similarly,",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This is generally the best of the text file formats (although this is very much a case of being the tallest dwarf). It uses a comma to separate each variable.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Obtaining a good data file is not just a case of specifying the desired format. In particular, in the case of the SPSS",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The term ‘data file’ is a bit misleading, as files are only useful if they contain data in the appropriate format. For example, the data shown below is largely useless. Yes, it shows some results from the survey. However, it is impossible to use this data to compute many useful things. For example, this data cannot be used to work out if males were more likely to be satisfied than females.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is often incorrect and the first step in analyzing data is often to correct these errors. Where there are a substantial amount of errors in metadata it is often the case that the best solution is to try and get a better data file. This page lists the most common problems and their remedies.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Each category of the question appears as a separate summary table, with two categories (hence the term ‘binary’). For example, the following shows a part of a MarketSight Summary Report, which reveals that a question titled",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Most of the more modern survey analysis programs (e.g., R, Q, Displayr and MarketSight) use metadata to automate how they produce summary tables. For example, in the following output from MarketSight, the average is shown for",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "In addition to allowing the user to change from numeric to categorical and back, Q and Displayr also allow the user to change between different question types. Consider the table from Displayr below on the left. The metadata in this example has treated this table as a",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Commonly data files will either refer to questions by their question number (for example, a question showing age data may be referred to as",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(which in this case is a total) is 100% and that this corresponds to 718 respondents (",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ") by the total sample size. For example, the 5% for Manager/administrator is computed as 33 / 718. The first row on this table shows that 54% (389) of the respondents have missing data, which in this case was because they were students, retired, unemployed or home-makers.",
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "架空ケース｜2経路の差から次の検証項目を決める",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "以下は計算経路を示すための、法人向け研修予約サービスの架空ケースです",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このケースでは36億〜48億円を初期の仮説レンジとし、対象用途の比率、導入割合、実際の年間契約額を次の検証変数にします",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一点推計を避けるには、根拠が最も強い値で基準シナリオを作り、結果を大きく動かす変数を一つずつ振る方法が有効です",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "判断要約には、対象市場の定義、推計レンジ、トップダウンとボトムアップの結果、差の主因、投資判断への影響を書きます",
-    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これらの前提を事前に整理しておくことで、調査結果の説得力は格段に向上します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "＜関連コラム＞ 商品開発のフェーズとは？事例と各フェーズの進め方を解説",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この記事では、商品開発における主要なフェーズの進め方について、具体的な事例を交えながら解説します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "人材紹介大手3社転職実績集計結果",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、人材紹介大手3社転職実績集計結果では、転職紹介実績の推移や転職紹介人数推移などが確認できます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "たとえば、新規参入の判断においては、市場全体の把握よりも、価格帯別・顧客業種別の構成や、勝ち筋に直結する「顧客の購買プロセス」といった具体的なデータの方が、価値が高いケースも多々あります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "既存のレポートが存在していても、地域や用途、販売チャネルなどの切り口が自社の想定と異なれば、そのまま実務に活用できないケースが多いためです",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "前提条件の置き方によって結果が大きく変動します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その反面、元データの定義が自社の狙いと少しでもズレていると、最終的な算出結果に大きな誤差が生じるリスクも含んでいます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "東京都内の小売店舗数 × 1店舗あたりの平均冷凍ショーケース（扉）数 × 1扉あたりの平均陳列パック数 × 1日の棚回転率（％） × 1パックあたりの平均単価 × 1年の営業日",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "結果を左右する重要なパラメータを見極めること",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "※ 感度分析とは、前提条件や入力変数（パラメータ）を変化させた際に、それが最終的な出力結果（利益、解析の結論など）にどの程度の影響を与えるかを定量的に確認・評価する手法です",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "複数社で同様の逆算を行い、結果が近いレンジに収束するかを確認する",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", for examples. We use the term",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "commencing a study, or in some cases, before viewing the data or removing the blind. They are in contrast to",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Box 1. Examples of discrepancies.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "We coded 10 types of outcome discrepancies and 10 types of non-outcome discrepancies. The degree to which the information in a registration is discrepant with the information in a publication can range widely. The associated concern about risk of bias can also range widely and often requires domain expertise to assess. We present two examples verbatim from the study by Calméjane",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "in this box. Many more examples are available in the appendix of Calméjane",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Won J, Kim S, Bae I, et al. Trial registration as a safeguard against outcome reporting bias and spin? A case study of randomized controlled trials of Acupuncture. PLoS ONE",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "失敗・落とし穴": [
+   {
+    "quote": "(2015), and argued that, when the OSC results are corrected for error, power, and bias, the data would lead",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "diagnosis of self-selection bias as a cause of why their finding contradicts past research,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "research: Significance tests & mistaken inference. Strategic Management Journal, 37:",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Bias in Research Findings (3rd ed.). Thousand Oaks, CA: Sage.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "主体の違う数字が食い違うとき、その多くは誤りであるより、目的の違いの表れではないか",
     "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
@@ -1658,6 +820,108 @@
   ],
   "手順・やり方": [
    {
+    "quote": "Issues below (again!) $$$ analysis Issues below, plus Expertise Experience Track record + analysis Issues below, plus Methodology + primary research Aggregated Varying definitions Varying quality Gaps Dispersed",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Fisheries Abundance Estimates and Depletion Methods",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "PRACTICES? A METHODOLOGY FOR EVALUATING CUMULATIVE",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "confront the discrepancies. Yet, the field does not have a methodology for diagnosing the",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "propose a methodology that uses abductive reasoning in the evaluation of discrepancies.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "methodology may aid not only authors, but also journal editors and reviewers, in",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "can be reproduced based on the articles’ published methods and data, the field appears",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "and similar methods deliver conflicting findings and interpretations. These studies report",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "from the methodological description.2 It is important to note that the journal editor who",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "variables, modifying functional form, using different econometric methods)? How would",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "established a standardized methodology to answer these questions.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As a first step toward answering these questions, we offer abduction as a form of",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "step and learning from empirical surprises (Heckman & Singer, 2017: 298).",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "methodological considerations and preferences of the community (ibid: 74).",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "initial observation such as alternative measures, models, and methods.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Discrepancies are not unique to a particular type of methodological approach,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "methods approaches. The use of abductive reasoning in accounting for the discrepancies,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
     "quote": "同総説は、IWSR、GlobalData、Mordor Intelligence などの市場情報を、市場規模や成長の推計を示すためだけに使ったと方法の節に書く",
     "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
     "pass": 3,
@@ -2185,405 +1449,134 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hirokimiyano/n/na819e182770b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tango_lab/n/nfd3d2e70c3c1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sun_r_lab/n/n9e639092f52c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/oh1ta/n/nbe59fdb76e4f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_datamimi/n/nb5ed46476574",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_datamimi/n/na7eff46a487c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://corp.neo-m.jp/column/marketing-research_145_marketing-size",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/serene_laelia202/n/n79dc63f28100",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rjc.co.jp/column/262",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.prizma-link.com/press/blog/RI6bTgZm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mdb-biz.jmar.co.jp/column/57",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.surece.co.jp/column/03/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.intage.co.jp/gallery/marketsize/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.dm-insight.jp/column/market-size/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cyber-synapse.com/consulting/features/whatismarketresearch/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://prtimes.com/magazine/market-size/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://biz.loyalty.co.jp/column/083/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://proffit.jp/column/1/4FNysU9V",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://teikoku-no1.jp/industry-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.surveymonkey.com/learn/market-research/market-research-report/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.scienceandmedicinegroup.com/resource/secondary-market-research-7-tips-for-effective-market-sizing/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://quizlet.com/861700335/marketing-research-final-flash-cards/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.acquisition.gov/far/part-10",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "調査会社の市場規模推計の食い違いと見分け方 site:note.com",
-   "results": [
-    "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "https://note.com/hirokimiyano/n/na819e182770b",
-    "https://note.com/tango_lab/n/nfd3d2e70c3c1",
-    "https://note.com/sun_r_lab/n/n9e639092f52c",
-    "https://note.com/tsunobuchi/n/n3656d445a626",
-    "https://note.com/shijochosa_labo/n/n668acbaf00dc",
-    "https://note.com/sun_r_lab/n/n6e40d70b6c91",
-    "https://note.com/tomiryu2025/n/na03f14b75cf3"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "調査会社の市場規模推計の食い違いと見分け方 note",
-   "results": [
-    "https://note.com/oh1ta/n/nbe59fdb76e4f",
-    "https://note.com/ai_datamimi/n/nb5ed46476574",
-    "https://insight.rakuten.co.jp/knowledge/column/column034/",
-    "https://note.com/ai_datamimi/n/na7eff46a487c",
-    "https://corp.neo-m.jp/column/marketing-research_145_marketing-size",
-    "https://note.com/serene_laelia202/n/n79dc63f28100",
-    "https://www.rjc.co.jp/column/262",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "https://www.consulnote.com/articles/strategy/market-sizing/",
-    "https://note.com/jpreportocean/n/n9ad285aab3dc"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "調査会社の市場規模推計の食い違いと見分け方 やり方",
-   "results": [
-    "https://www.prizma-link.com/press/blog/RI6bTgZm",
-    "https://mdb-biz.jmar.co.jp/column/57",
-    "https://insight.rakuten.co.jp/knowledge/column/column034/",
-    "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "https://www.youtube.com/watch?v=J8jE60kgKyg",
-    "https://www.surece.co.jp/column/03/",
-    "https://corp.neo-m.jp/column/marketing-research_145_marketing-size",
-    "https://www.intage.co.jp/gallery/marketsize/",
-    "https://www.rjc.co.jp/column/262",
-    "https://www.dm-insight.jp/column/market-size/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "調査会社の市場規模推計の食い違いと見分け方 事例",
-   "results": [
-    "https://www.prizma-link.com/press/blog/RI6bTgZm",
-    "https://mdb-biz.jmar.co.jp/column/57",
-    "https://insight.rakuten.co.jp/knowledge/column/column034/",
-    "https://corp.neo-m.jp/column/marketing-research_145_marketing-size",
-    "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "https://cyber-synapse.com/consulting/features/whatismarketresearch/",
-    "https://prtimes.com/magazine/market-size/",
-    "https://biz.loyalty.co.jp/column/083/",
-    "https://proffit.jp/column/1/4FNysU9V",
-    "https://www.dm-insight.jp/column/market-size/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "market research report estimates discrepancy how to evaluate",
-   "results": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
-    "https://www.surveymonkey.com/learn/market-research/market-research-report/",
-    "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
-    "https://www.scienceandmedicinegroup.com/resource/secondary-market-research-7-tips-for-effective-market-sizing/",
-    "https://quizlet.com/861700335/marketing-research-final-flash-cards/",
-    "https://www.acquisition.gov/far/part-10",
-    "https://www.kidwelltax.com/blog/7-effective-ways-to-evaluate-a-market/",
-    "https://conjointly.com/blog/market-research-report/",
-    "https://www.investopedia.com/terms/m/market-research.asp",
-    "https://pulse.marcglocal.com/insights/evaluate-market-research-report/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:note.com 調査会社の市場規模推計の食い違いと見分け方",
-   "results": [
-    "https://note.com/sun_r_lab/n/n495b9a988be5",
-    "https://note.com/sun_r_lab/n/n46a73223c4d4",
-    "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "https://note.com/tango_lab/n/nfd3d2e70c3c1",
-    "https://note.com/sun_r_lab/n/n9e639092f52c",
-    "https://note.com/shijochosa_labo/n/n668acbaf00dc",
-    "https://note.com/sun_r_lab/n/n6e40d70b6c91",
-    "https://note.com/tomiryu2025/n/na03f14b75cf3",
-    "https://note.com/kagawatomo/n/n0881a758d4a5",
-    "https://note.com/sun_r_lab/n/n90eecec2073e"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 調査会社の市場規模推計の食い違いと見分け方",
-   "results": [
-    "https://x.com/KagawaTomo/article/2080578592044724258",
-    "https://x.com/terakoyayasube",
-    "https://x.com/KagawaTomo/status/2117390282467787057",
-    "https://x.com/fujikawa/status/2124633830934065233",
-    "https://x.com/LBEMagazine/status/2099845728604393484",
-    "https://x.com/otemachiprep/status/2127271414260437358",
-    "https://x.com/nicosokufx/status/2108445397244879137",
-    "https://x.com/morihiroaki/status/2107944535900954805",
-    "https://x.com/Rucyinthefire/status/2125899867533041982",
-    "https://x.com/research98492/status/2091056461296336943"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 11
-  },
-  {
-   "query": "site:linkedin.com 調査会社の市場規模推計の食い違いと見分け方",
-   "results": [
-    "https://jp.linkedin.com/pulse/google-product-manager-interview-guide-2023-questions-nikita-gupta?tl=ja",
-    "https://jp.linkedin.com/in/ryota-takeya",
-    "https://jp.linkedin.com/in/shogaku-morii",
-    "https://jp.linkedin.com/in/tomohiro-oshikata-7192b61a8",
-    "https://www.linkedin.com/news/story/食い違いの解消にはまず傾聴-5538530/",
-    "https://jp.linkedin.com/company/idcjapan",
-    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c",
-    "https://jp.linkedin.com/posts/祐太-惠良-恵良祐太331b_市場規模の数字を作るたびに推計の但し書きが増えていませんか-調査会社のレポート-activity-7522492645907193856-B69A",
-    "https://jp.linkedin.com/posts/woo-seop-shin-0b23251a0_新規事業におけるtamsamsom推定audit-modeが不可欠な理由-activity-7373892778302488576-N3ug",
-    "https://www.linkedin.com/posts/masayoshi-ogawa1980_昨年の半導体売上高18増生成ai追い風調査会社が推計-共同通信-activity-7308078069531992064-q_bO"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 11
-  },
-  {
-   "query": "site:facebook.com 調査会社の市場規模推計の食い違いと見分け方",
-   "results": [
-    "https://www.facebook.com/koichan88/",
-    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリー惣菜中食米飯市場に関する調査を実施2026年2025年度の日配惣菜米飯市場は前年度比1026の10兆5218億円加工惣菜米飯市場は前年度比1/1592051452936948/",
-    "https://www.facebook.com/KankyoJpn.gov/posts/環境省は環境産業の市場規模雇用規模等の推計結果をまとめた環境産業の市場規模雇用規模等に関する報告書を毎年公表していますこの度令和７年度報告書2024年調査結果を/1348211457402361/",
-    "https://www.facebook.com/adic.corporation/posts/食違い仕口ずれの計測器最新版katohゲージ-ミニを販売開始しました使いやすい手頃なサイズです/886861173134791/",
-    "https://www.facebook.com/euromonitor.japan/posts/市場調査会社ユーロモニターの推計では来年は米国だけでモバイル電子商取引市場の規模が４００億ドルに達するという/673114026033716/",
-    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリー靴履物市場に関する調査を実施2026年2024年度の国内靴履物小売市場規模は前年度比1008の1兆2367億円と推計スポーツスニーカー需要の/1301459578662805/",
-    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリーインターネット広告市場に関する調査を実施2025年2024年度の国内インターネット広告市場規模は3兆5834億円2029年度には5兆6768/1301249212017175/",
-    "https://www.facebook.com/tokushimashimbun/posts/那賀町地籍調査に不備-完了の一部実は未測量-町と業者の言い分が食い違いhttpswwwtopicsorjparticles-490115-那賀町が201314年/3707870479308705/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "調査会社の市場規模推計の食い違いと見分け方 note 社長",
-   "results": [
-    "https://note.com/oh1ta/n/nbe59fdb76e4f",
-    "https://note.com/ai_datamimi/n/nb5ed46476574",
-    "https://www.prizma-link.com/press/blog/RI6bTgZm",
-    "https://note.com/ai_datamimi/n/na7eff46a487c",
-    "https://www.mysource.jp/knowledge/ai-market-research",
-    "https://insight.rakuten.co.jp/knowledge/column/column034/",
-    "https://note.intimatemerger.com/n/n8e62c0d1f2ed",
-    "https://mdb-biz.jmar.co.jp/column/57",
-    "https://note.com/tag/%E5%B8%82%E5%A0%B4%E8%AA%BF%E6%9F%BB",
-    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "調査会社の市場規模推計の食い違いと見分け方 X 投稿",
-   "results": [
-    "https://www.prizma-link.com/press/blog/RI6bTgZm",
-    "https://insight.rakuten.co.jp/knowledge/column/column034/",
-    "https://prtimes.com/magazine/market-size/",
-    "https://www.rjc.co.jp/column/262",
-    "https://www.mysource.jp/knowledge/ai-market-research",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "https://www.cross-m.co.jp/column/marketing/util51",
-    "https://www.research-company-100.com/marketing-types/market-size.html",
-    "https://corp.neo-m.jp/column/marketing-research_114_market-size",
-    "https://www.dm-insight.jp/column/market-size/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "market research report estimates discrepancy how to evaluate site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/top-content/marketing/understanding-marketing-funnel-stages/market-research-and-analysis/",
-    "https://www.linkedin.com/top-content/sales/market-research-for-sales/how-to-measure-market-demand-accurately/",
-    "https://www.linkedin.com/pulse/market-research-vs-user-whats-real-difference-glow-team-sl08e",
-    "https://www.linkedin.com/top-content/consulting/conducting-market-research-for-clients/common-mistakes-in-client-market-research/",
-    "https://www.linkedin.com/pulse/market-research-dead-what-replaces-much-harder-dr-elena-zhukovskaya-qgo5f",
-    "https://www.linkedin.com/posts/utkarshabarabde_marketresearch-analytics-consumerinsights-activity-7483020272384618496-OrZP",
-    "https://www.linkedin.com/pulse/market-sizing-top-down-vs-bottom-up-when-use-which-kashish-malhotra-tkdjc",
-    "https://www.linkedin.com/top-content/finance/financial-planning-for-startups/how-to-determine-market-size-for-startups/",
-    "https://www.linkedin.com/pulse/how-research-niche-market-practical-approach-success-retro-inquiry-hbjme",
-    "https://www.linkedin.com/pulse/market-sizing-techniques-accurate-business-forecasting-munish-syal-cqgpf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "Business Research Frustrations & Market Estimates Discrepancy PPT | SlideOrbit",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Business Research Frustrations & Market Estimates Discrepancy",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Business research challenges encompass marketing, strategy topics, and information gaps filled with primary research. Delve into the discrepancies in market size estimates, the importance of…",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "vs Well-Founded Estimates Build a good foundation by asking many related questions and searching widely Imperfection requires evaluation communication citation Click the image above to link out to the video.",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Overview of Occupational Requirements Survey (ORS) and 2020 Estimates",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Maryland Revenue Estimates & Economic Outlook March 2022",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Analyzing Deepwater Disaster: Inaccurate Oil Spill Estimates",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Provisional Gross Domestic Product (GDP) Estimates Presentation April 11, 2018",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Guidelines for Acceptable Estimates in Online Applications",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Best Practices for Contractors: Examples of Acceptable and Non-Acceptable Estimates and Bids",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Fisheries Abundance Estimates and Depletion Methods",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Multiyear Estimates from the American Community Survey",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Abundance Estimates in Fisheries Management",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Postharvest Loss Estimates for Cereals and Crops: A Practical Guide",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Lake Washington PCB/PBDE Study Estimates and Loading Pathways",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "divergent estimates suggesting an association that may be positive and linear, spurious,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "discern the cause of conflicting “findings.” How would estimates have changed if",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "different reliability)—can contribute to the discrepancies between an initial estimate and",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "subsequent estimates. Using a simulation, Stanley and Spence (2014) show that",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "estimate how likely we would obtain the results that were reported in a publication if the",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "major departure from the conventional NHST paradigm of point estimate (see Gelman,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "勧告の0.05%と矛盾すると見られうる、と協議文書自身が認めている",
     "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
@@ -2727,9 +1720,525 @@
     "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
     "pass": 3,
     "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "We can improve our estimate by weighting. A weight is computed for every respondent in a sample, and it is computed by dividing the correct proportion by the observed proportion. The correct proportion of males in our population is 50% and the observed proportion is 20%, so the weight for each male is 50%/20%=2.5 and the weight for each female is 50%/80%=0.625. Thus, our data becomes:",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "We now compute our estimate of the proportion of people to have Brad Pitt as their favorite celebrity by summing up the weights of each of the respondents to prefer Brad Pitt and dividing this by the sum of all of the respondents’ weights:",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "市場規模の調べ方｜国内の無料データソースと推計手順 | ネクストイノベーションベース",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "市場規模の調べ方｜国内の無料データソースと推計手順",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "第三者が再計算できる経路を残すことが、細かな一点推計より重要です",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事では、市場規模の推計に必要な基礎数値を無料の公的統計からどう探し、どうそろえ、2つの経路で計算して差を検証するところまでを追います",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "市場規模は外部にある確定値ではなく、意思決定のために置く仮説でもあります",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "何が分かれば推計を更新し、何が崩れたら対象市場を見直すかまで、調査前に決めておきます",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "市場規模の調べ方はトップダウンとボトムアップを照合する",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2つの推計が一致する必要はありません",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "市場規模をそのまま掲載した資料が見つからなくても、推計に必要な母集団や支出額は公開されていることがあります",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "調査会社や業界メディアの数字は、無料公開部分で定義・推計方法・基準年・地域を確認できなければ計算根拠に置きません",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "公開統計で埋まらない導入率、利用頻度、支払意思は、顧客候補への聞き取りや販売検証へ渡します",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "公開統計から取った値と、一次調査で置いた仮説は、同じ強さの根拠として扱いません",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "市場規模調査は、定義、変数分解、分類照合、原典取得、正規化、2系統の計算、差分検証の7工程で進めます",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "7工程は、国内の公的統計を初期推計へつなぎ、第三者が同じ計算をたどれる状態にするための手順です",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "7工程では、推計レンジと、定義・原典・式・未確認事項がつながった計算経路を一組で残します",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "What role does triangulation play in resolving conflicting market research findings?",
+    "url": "https://hrfraternity.com/marketing-excellence/navigating-conflicting-market-research-results-how-to-identify-the-most-accurate-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Triangulation involves comparing multiple data sources or methods to validate findings, helping to identify consistent patterns and reduce bias.",
+    "url": "https://hrfraternity.com/marketing-excellence/navigating-conflicting-market-research-results-how-to-identify-the-most-accurate-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "その数字は、誰が計ったのか ― 発酵食品市場規模のデータ検証 ―｜Sun&R.Lab合同会社",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その数字は、誰が計ったのか ― 発酵食品市場規模のデータ検証 ―",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "報告書自身が、これを保守的な推計と呼ぶ",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "第二に、同じページの中に、食い違いがある",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "URLと閲覧日の付いた引用は、読者に検証の入口を手渡す",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SNS Insiderの2026年6月4日付のページは、2025年を3,022.8億ドルと推計する",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "GMIのページは、2022〜2035年の推計を、金額（億ドル）と数量（キロトン）の両方で行うと書く",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "読者が検証できる形では、示されていない",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そのうえで、保守的な推計だと、報告書自身が断る",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "だが、人目を引くことと、検証できることは、別の性質である",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この検証には、ほかにも限界がある",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "決めていたのは、検証の入口が付いているかどうかだった",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "脚注の番号とURLと閲覧日は、読者に検証の権利を手渡す行為である",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "GFIは、自分の数字を保守的な推計と書き、集計元の替わりも注記した",
+    "url": "https://note.com/sun_r_lab/n/n495b9a988be5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2010年に棚から消えた瓶、2016年の買収、2020年の売上の記録、調査会社が出す市場規模の推計、そして2021年に動いた発酵への資金である",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "第三者による検証は、本稿では確認していない",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ところが、2020年の記事の2.4%増から逆算すると、2019年7月までの1年は約6億8,700万ドル（約1,084億円）になる",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この食い違いは、本稿の計算で見つけたものだ",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2026年の推計は55億ドル（約8,684億円）、2033年の予測は91億ドル（約1兆4,368億円）である",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2025年10月の分析要約は、この業界の売上が、2025年に推定29億ドル（約4,579億円）に達したと書く",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "IBISWorldの米国だけの推定29億ドルは、その北米の逆算より大きい",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "時期も範囲も違うため、矛盾とは断じられない",
+    "url": "https://note.com/sun_r_lab/n/n46a73223c4d4",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "日本の市場規模は複数の推計で2026年に11億ドル前後とされ、絶対規模ではまだ小さい",
+    "url": "https://note.com/tomohironakagawa/n/n66a9824ad706",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この構造を理解すれば、数字の食い違いは混乱の材料ではなく、意思決定の解像度を上げる材料になる",
+    "url": "https://note.com/tomohironakagawa/n/n66a9824ad706",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "市場予測は各社独自の推定フレームワークに基づくものであり、前提条件により変動します",
+    "url": "https://note.com/tomohironakagawa/n/n66a9824ad706",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ご自身で算出可能な方法は、既存データで調査する（購入が必要な場合もある）手法とご自身で推計する方法の2つです",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ネットリサーチ（Webアンケート）を実施し、そのデータを必要に応じて拡大推計する形で推計します",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "市場規模を把握することは、市場の成長性や参入余地の見極め、売上目標や投資額の妥当性の検証など、",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "短期間で実施しやすく、同じ方法で再検証しやすい",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "まずは信頼できるデータを集め、定義や対象範囲を整理しながら、複数の情報源を突き合わせて検証するのが基本です",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "資料内には出荷量や生産量、事業所数、売上高など、市場規模の推計に直結する指標が数多く掲載されています",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これらの公開データを土台にして前提条件を整理すれば、推計の客観的な根拠を明確に示せるようになります",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "し、他の情報源と突き合わせることでデータの信頼性をさらに高めることができます",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "産業調査を専門とする調査会社の調査データや民間データベースの強みは、市場規模の推計だけでなく、",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "どの企業やチャネルを対象にしているのか、どのような推計ロジックを用いているのか、単なる二次引用が重なったデータではないか、といった点を確認しなければ、見た目は精密でも「根拠の薄い引用」になってしまいます",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "市場規模の算出方法（専門調査会社に依頼して推計する）",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "自社の課題や目的に合わせた「オーダーメイドの市場規模推計」が可能",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ネットリサーチ（Webアンケート）を用いた市場規模の推計",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この調査手法を用いた市場規模の推計では、主に需要側（消費者・ユーザー起点）のアプローチを活用し、以下のような計算式で市場規模を拡大推計",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Many articles did not include information on whether discrepancies were disclosed, which version of a registration they compared publications to and whether the registration was prospective. Thus, our estimates represent discrepancies broadly, rather than our target of",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For pooled estimates, we report both CIs and prediction intervals. Whereas researchers are likely more familiar with CIs, interpreting CIs can be unintuitive,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "and their pooled-estimate does not incorporate uncertainty due to the between-article heterogeneity. If we assume that we could resample from our population, 95% of the resampled",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "would yield a 95% CI that contains the true value of the parameter being estimated (eg, proportion of articles with at least one primary outcome discrepancy). Alternatively, if we are interested in the results that would come from another",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "An estimated 29% to 37% (95% CI) of the population of studies contained at least one primary outcome discrepancy (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Meta-analytical estimates for the proportion of studies that contain various types of outcome discrepancies",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "An estimated 50% to 75% (95% CI) of the population of studies contained at least one secondary outcome discrepancy (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Meta-analytical estimates for the proportion of studies that contain various types of non-outcome discrepancies",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
    }
   ],
   "実例": [
+   {
+    "quote": "Case Competition Training Program Speedy & Structured Research",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Do you agree or disagree with the following statements? 1. Perfect answers to case questions are probably published. I just need to find them. 2. The judges are interested in my creativity and strategic thinking, so I only need to think of an imaginative solution to their problem; research isn t necessary.",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Launching in New Markets Small Business Accelerator: Coffee Shops Guide Research guide on Starbucks & innovation (Fall 2024) Sage Business Cases: case studies on similar topics SimplyAnalytics + ArcGIS Online: Business Analyst",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Best Practices for Contractors: Examples of Acceptable and Non-Acceptable Estimates and Bids",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1 As an example, Gilbert et al. (2016) criticized three statistical errors in Open Science Collaboration",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "type, we provide an example of a critique that has been offered about such discrepancies.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "research questions of strategic management. As an example, a replication study on the",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "We showcase three discrepancies in the literature on corporate governance where",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "offered the rank-size distribution of city populations in the United States as an example",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "unconvincing that the phenomena are ‘really’ linear in the limiting cases. The phenomena",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As shown in the example that Simon illustrated, retroduction generates a plausible",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "these conditions do not hold, as in the examples that Simon gave such as Austria after",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "for the discrepancies (see Van Bavel et al., 2016 for an example of exploring contextual",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "that observations are nested within, for example, papers, studies, groups of subjects, and",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "study conditions (see McShane & Böckenholt, 2018 for an example of a multilevel",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "At least two sources of error—sampling error (in cases where subsequent studies use new",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "samples) and measurement error (in cases where subsequent studies use a measure with",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "process in inductive case research and transparency in analogical reasoning in",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "between data and empirical generalizations. For example, Golden-Biddle and Locke",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "結果を受け取るために近いうちにまた訪れてほしい、と短い一文が続く",
     "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
@@ -2795,207 +2304,936 @@
     "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
     "pass": 3,
     "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Data tidying involves manipulating the way that data is set up to make it easier to interpret. For example, changing birth dates into age categories, or removing ‘don’t know’ categories.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is called the raw data. The table below shows raw data for ten households (from a larger data file). Each row in a table of raw data represents the data from an individual respondent, and there are no blank rows. In this case, each respondent was a household. Each column is referred to as a variable. Each variable is a measure of some characteristic of the respondents.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". For example, note that the last three variables, Q1a, Q1b and Q1c are related and form a part of a single question (which asked people which of the companies they had heard of); a good data file will contain metadata showing that these are linked together.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Versioning. For example, changes to question wording that occurred during the data collection process and different translations.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Many of the important features of the survey will not be evident in the data file. For example, if you have asked a question getting people to give ratings from 0 to 10, when you create a table in a text file they will be ordered as: 0, 1, 10, 2, 3, …. Similarly,",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This is generally the best of the text file formats (although this is very much a case of being the tallest dwarf). It uses a comma to separate each variable.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Obtaining a good data file is not just a case of specifying the desired format. In particular, in the case of the SPSS",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The term ‘data file’ is a bit misleading, as files are only useful if they contain data in the appropriate format. For example, the data shown below is largely useless. Yes, it shows some results from the survey. However, it is impossible to use this data to compute many useful things. For example, this data cannot be used to work out if males were more likely to be satisfied than females.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is often incorrect and the first step in analyzing data is often to correct these errors. Where there are a substantial amount of errors in metadata it is often the case that the best solution is to try and get a better data file. This page lists the most common problems and their remedies.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Each category of the question appears as a separate summary table, with two categories (hence the term ‘binary’). For example, the following shows a part of a MarketSight Summary Report, which reveals that a question titled",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Most of the more modern survey analysis programs (e.g., R, Q, Displayr and MarketSight) use metadata to automate how they produce summary tables. For example, in the following output from MarketSight, the average is shown for",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "In addition to allowing the user to change from numeric to categorical and back, Q and Displayr also allow the user to change between different question types. Consider the table from Displayr below on the left. The metadata in this example has treated this table as a",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Commonly data files will either refer to questions by their question number (for example, a question showing age data may be referred to as",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "(which in this case is a total) is 100% and that this corresponds to 718 respondents (",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ") by the total sample size. For example, the 5% for Manager/administrator is computed as 33 / 718. The first row on this table shows that 54% (389) of the respondents have missing data, which in this case was because they were students, retired, unemployed or home-makers.",
+    "url": "https://www.qresearchsoftware.com/market-research-guide-data-preparation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "架空ケース｜2経路の差から次の検証項目を決める",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "以下は計算経路を示すための、法人向け研修予約サービスの架空ケースです",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このケースでは36億〜48億円を初期の仮説レンジとし、対象用途の比率、導入割合、実際の年間契約額を次の検証変数にします",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一点推計を避けるには、根拠が最も強い値で基準シナリオを作り、結果を大きく動かす変数を一つずつ振る方法が有効です",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "判断要約には、対象市場の定義、推計レンジ、トップダウンとボトムアップの結果、差の主因、投資判断への影響を書きます",
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "これらの前提を事前に整理しておくことで、調査結果の説得力は格段に向上します",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "＜関連コラム＞ 商品開発のフェーズとは？事例と各フェーズの進め方を解説",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この記事では、商品開発における主要なフェーズの進め方について、具体的な事例を交えながら解説します",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "人材紹介大手3社転職実績集計結果",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、人材紹介大手3社転職実績集計結果では、転職紹介実績の推移や転職紹介人数推移などが確認できます",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "たとえば、新規参入の判断においては、市場全体の把握よりも、価格帯別・顧客業種別の構成や、勝ち筋に直結する「顧客の購買プロセス」といった具体的なデータの方が、価値が高いケースも多々あります",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "既存のレポートが存在していても、地域や用途、販売チャネルなどの切り口が自社の想定と異なれば、そのまま実務に活用できないケースが多いためです",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "前提条件の置き方によって結果が大きく変動します",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その反面、元データの定義が自社の狙いと少しでもズレていると、最終的な算出結果に大きな誤差が生じるリスクも含んでいます",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "東京都内の小売店舗数 × 1店舗あたりの平均冷凍ショーケース（扉）数 × 1扉あたりの平均陳列パック数 × 1日の棚回転率（％） × 1パックあたりの平均単価 × 1年の営業日",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "結果を左右する重要なパラメータを見極めること",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "※ 感度分析とは、前提条件や入力変数（パラメータ）を変化させた際に、それが最終的な出力結果（利益、解析の結論など）にどの程度の影響を与えるかを定量的に確認・評価する手法です",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "複数社で同様の逆算を行い、結果が近いレンジに収束するかを確認する",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", for examples. We use the term",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "commencing a study, or in some cases, before viewing the data or removing the blind. They are in contrast to",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Box 1. Examples of discrepancies.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We coded 10 types of outcome discrepancies and 10 types of non-outcome discrepancies. The degree to which the information in a registration is discrepant with the information in a publication can range widely. The associated concern about risk of bias can also range widely and often requires domain expertise to assess. We present two examples verbatim from the study by Calméjane",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "in this box. Many more examples are available in the appendix of Calméjane",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Won J, Kim S, Bae I, et al. Trial registration as a safeguard against outcome reporting bias and spin? A case study of randomized controlled trials of Acupuncture. PLoS ONE",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10551944/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
    }
-  ],
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/jpreportocean/n/n9ad285aab3dc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shijochosa_labo/n/n7648b1cfab60",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shijochosa_labo/n/n8cac054490c1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ai_datamimi/n/ndb66cfb9d566",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/oh1ta/n/nbe59fdb76e4f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=c7c202ef1c06fdc603896c6692b40ea5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dm-insight.jp/column/market-size/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://teikoku-no1.jp/industry-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crexgroup.com/ja/data/column/research-bpo/market-size-research-companies-comparison/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.com/magazine/market-size/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rjc.co.jp/column/262",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.spready.co.jp/how-to-estimate-market-size/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crex-consulting.com/column/research/major-market-research-firms-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Conjoint_analysis",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pulse.marcglocal.com/insights/evaluate-market-research-report/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kentleyinsights.com/how-to-evaluate-market-research-reports-2026/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/00220973.2025.2513243",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "調査会社の市場規模推計の食い違いと見分け方 site:note.com",
+   "results": [
+    "https://note.com/jpreportocean/n/n9ad285aab3dc",
+    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "https://note.com/shijochosa_labo/n/n7648b1cfab60",
+    "https://note.com/shijochosa_labo/n/n8cac054490c1",
+    "https://note.com/ai_datamimi/n/ndb66cfb9d566",
+    "https://note.com/oh1ta/n/nbe59fdb76e4f",
+    "https://note.com/kakizaway/n/n0922fa9c4878"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査会社の市場規模推計の食い違いと見分け方 note",
+   "results": [
+    "https://note.com/jpreportocean/n/n9ad285aab3dc",
+    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "https://note.intimatemerger.com/n/n8e62c0d1f2ed",
+    "https://www.dm-insight.jp/column/market-size/",
+    "https://insight.rakuten.co.jp/knowledge/column/column034/",
+    "https://teikoku-no1.jp/industry-research",
+    "https://crexgroup.com/ja/data/column/research-bpo/market-size-research-companies-comparison/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査会社の市場規模推計の食い違いと見分け方 やり方",
+   "results": [
+    "https://www.dm-insight.jp/column/market-size/",
+    "https://insight.rakuten.co.jp/knowledge/column/column034/",
+    "https://teikoku-no1.jp/industry-research",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "https://prtimes.com/magazine/market-size/",
+    "https://www.rjc.co.jp/column/262",
+    "https://media.spready.co.jp/how-to-estimate-market-size/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査会社の市場規模推計の食い違いと見分け方 事例",
+   "results": [
+    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "https://www.dm-insight.jp/column/market-size/",
+    "https://teikoku-no1.jp/industry-research",
+    "https://www.rjc.co.jp/column/262",
+    "https://insight.rakuten.co.jp/knowledge/column/column034/",
+    "https://crexgroup.com/ja/data/column/research-bpo/market-size-research-companies-comparison/",
+    "https://crex-consulting.com/column/research/major-market-research-firms-guide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "market research report estimates discrepancy how to evaluate",
+   "results": [
+    "https://en.wikipedia.org/wiki/Conjoint_analysis",
+    "https://pulse.marcglocal.com/insights/evaluate-market-research-report/",
+    "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "https://www.kentleyinsights.com/how-to-evaluate-market-research-reports-2026/",
+    "https://www.tandfonline.com/doi/full/10.1080/00220973.2025.2513243",
+    "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "https://www.researchgate.net/publication/311457202_An_Investigation_of_Discrepancies_between_Qualitative_and_Quantitative_Findings_in_Survey_Research"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 調査会社の市場規模推計の食い違いと見分け方",
+   "results": [
+    "https://note.com/jpreportocean/n/n9ad285aab3dc",
+    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "https://note.com/shijochosa_labo/n/n7648b1cfab60",
+    "https://note.com/shijochosa_labo/n/n8cac054490c1",
+    "https://note.com/oh1ta/n/nbe59fdb76e4f",
+    "https://note.com/ai_datamimi/n/ndb66cfb9d566",
+    "https://note.com/ai_datamimi/n/n79ef6ad36c15"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 調査会社の市場規模推計の食い違いと見分け方",
+   "results": [
+    "https://x.com/LBEMagazine/status/2099845728604393484",
+    "https://x.com/otemachiprep/status/2127271414260437358",
+    "https://x.com/nicosokufx/status/2108445397244879137",
+    "https://x.com/aiwalk_walker/article/2112799196621488530",
+    "https://x.com/Rucyinthefire/status/2125899867533041982",
+    "https://x.com/morihiroaki/status/2107944535900954805",
+    "https://x.com/kate_sekkei/status/2110687130943156228"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 調査会社の市場規模推計の食い違いと見分け方",
+   "results": [
+    "https://www.linkedin.com/news/story/食い違いの解消にはまず傾聴-5538530/",
+    "https://jp.linkedin.com/company/idcjapan",
+    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c",
+    "https://jp.linkedin.com/posts/祐太-惠良-恵良祐太331b_市場規模の数字を作るたびに推計の但し書きが増えていませんか-調査会社のレポート-activity-7522492645907193856-B69A",
+    "https://jp.linkedin.com/posts/woo-seop-shin-0b23251a0_新規事業におけるtamsamsom推定audit-modeが不可欠な理由-activity-7373892778302488576-N3ug",
+    "https://www.linkedin.com/posts/taito-sugishima-b0b8652b_imd-世界デジタル競争力ランキング2022-発表に合わせて日本のデジタル競争力-activity-6985778512313933824-KpyS",
+    "https://jp.linkedin.com/pulse/市場の成長期と縮小期では戦い方がまったく異なる-勝敗を分ける要因と戦略に必要な視点とは-michio-okazaki-kqk6f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 調査会社の市場規模推計の食い違いと見分け方",
+   "results": [
+    "https://www.facebook.com/office.mikata/posts/働き方改革のしわ寄せは管理職へ現場の管理職と人事の間で起こっている課題の食い違いhttpsofficenomikatajpnews10793/1298177150362569/",
+    "https://www.facebook.com/KankyoJpn.gov/posts/環境省は環境産業の市場規模雇用規模等の推計結果をまとめた環境産業の市場規模雇用規模等に関する報告書を毎年公表していますこの度令和７年度報告書2024年調査結果を/1348211457402361/",
+    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリー惣菜中食米飯市場に関する調査を実施2026年2025年度の日配惣菜米飯市場は前年度比1026の10兆5218億円加工惣菜米飯市場は前年度比1/1592051452936948/",
+    "https://www.facebook.com/adic.corporation/posts/食違い仕口ずれの計測器最新版katohゲージ-ミニを販売開始しました使いやすい手頃なサイズです/886861173134791/",
+    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリー靴履物市場に関する調査を実施2026年2024年度の国内靴履物小売市場規模は前年度比1008の1兆2367億円と推計スポーツスニーカー需要の/1301459578662805/",
+    "https://www.facebook.com/euromonitor.japan/posts/市場調査会社ユーロモニターの推計では来年は米国だけでモバイル電子商取引市場の規模が４００億ドルに達するという/673114026033716/",
+    "https://www.facebook.com/yanoresearch/posts/市場調査結果サマリーインターネット広告市場に関する調査を実施2025年2024年度の国内インターネット広告市場規模は3兆5834億円2029年度には5兆6768/1301249212017175/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査会社の市場規模推計の食い違いと見分け方 note 社長",
+   "results": [
+    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "https://note.com/shijochosa_labo/n/n8cac054490c1",
+    "https://note.intimatemerger.com/n/n8e62c0d1f2ed",
+    "https://www.dm-insight.jp/column/market-size/",
+    "https://insight.rakuten.co.jp/knowledge/column/column034/",
+    "https://prtimes.com/magazine/market-size/",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査会社の市場規模推計の食い違いと見分け方 X 投稿",
+   "results": [
+    "https://www.dm-insight.jp/column/market-size/",
+    "https://teikoku-no1.jp/industry-research",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "https://insight.rakuten.co.jp/knowledge/column/column034/",
+    "https://dataimpulse.com/ja-jp/blog/market-research-data-sources/",
+    "https://prtimes.com/magazine/market-size/",
+    "https://crexgroup.com/ja/data/column/research-bpo/market-size-research-companies-comparison/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "market research report estimates discrepancy how to evaluate site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/advice/0/how-do-you-address-discrepancies-between-qualitative-dy73e",
+    "https://www.linkedin.com/advice/1/how-do-you-handle-resolve-data-conflicts-discrepancies",
+    "https://business.linkedin.com/content/dam/lem/business/en/advertise/resources/b2b-institute/b2b-research/LIN_B2B-Marketing-Report-Digital-v02.pdf",
+    "https://www.linkedin.com/advice/0/youre-facing-data-discrepancies-your-market-research-azhkf",
+    "https://www.linkedin.com/advice/0/youre-facing-data-integrity-discrepancies-market-os01e",
+    "https://www.linkedin.com/advice/0/youre-facing-data-analysis-report-discrepancies-8jkef",
+    "https://no.linkedin.com/pulse/pooled-data-mmm-borrowed-strength-shared-noise-james-walker-h67pe?tl=no"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {},
+ "new_this_run": {
   "失敗・落とし穴": [
    {
-    "quote": "主体の違う数字が食い違うとき、その多くは誤りであるより、目的の違いの表れではないか",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
+    "quote": "(2015), and argued that, when the OSC results are corrected for error, power, and bias, the data would lead",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "このように計算する場合の注意点は、A社が公表している売上⾦額がどこまでを含んでいるか確認することです",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
+    "quote": "diagnosis of self-selection bias as a cause of why their finding contradicts past research,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "若年層とは？若者への調査方法や傾向、実施/分析での注意点について解説",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "quote": "research: Significance tests & mistaken inference. Strategic Management Journal, 37:",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "界隈消費とは？界隈を捉える実践的アプローチと落とし穴・対処法を紹介",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "quote": "Bias in Research Findings (3rd ed.). Thousand Oaks, CA: Sage.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "今週の線を引いていたのは、法律、業界の自主基準、行政の勧告、連邦の規則、外国政府の渡航情報、調査会社、世論調査会社、そして官庁の統計だった",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "第四に、日本の若い世代で飲む人が減っているかどうかを示す、公的な一次資料の時系列を、本連載は今週も確認できなかった",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "確かめたのは他者の条文、統計、発表であって、私たちの一杯の来歴ではない",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この二つは、統計を読む作法であると同時に、食卓で一杯を説明する作法でもありうる、とSun&R.Labは考える",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "今週の第3週は、線がいまどこに引かれ、誰がそれを数えているのかを、条文と統計の言葉で確かめた",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "条文も統計も発表も、他者が自分の目的で引いた線だった",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://www.brewers.or.jp/contents/self-pdf/Self-Regulatory_jap.pdf",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://www.mhlw.go.jp/content/10900000/001603146.pdf",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://www.kirinholdings.com/jp/newsroom/release/2024/0410_02.pdf",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "業界団体が発⾏する資料から調べる2-2",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "それらの政府による統計調査は、ホ",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば経済産業省のホームページから【統計】という箇所 をみると、公表された調査結果の⼀覧がでてきます",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "財務省では「法⼈企業統計調査 」が実施されており、その中でも市場規模を公開しています",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "上記のように事業分野によって扱う省庁が違いますが、どこで調べるか不明な場合は、e-Stat という政府統計の総合窓⼝となるホーム",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "それなり程度の規模がある業界は、⼀般社団法⼈である業界団体が存在し、関連情報を無料公開している場合があります",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "⾃分が知りたい製品分野を扱う直接的な団体がなかったとしても、関連する業界団体の情報をあたれば参考となるデータが⾒つかることが",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "業界団体が発⾏する資料から調べる2.",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "業界団体がなかったり、あるいは⾃分の知りたい規模で提供されているデータがない場合は、⾃分で算出する⽅法もあります",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "⼈⼝や世帯数は、統計局が公表している国勢調査の正確なデータを利⽤することをおすすめします",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "使⽤率、および1世帯当たりの保有数などがわからなければ、調査会社や業界団体、企業が発表している場合があるので、検索して調べて",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "同総説は、IWSR、GlobalData、Mordor Intelligence などの市場情報を、市場規模や成長の推計を示すためだけに使ったと方法の節に書く",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
+    "quote": "Issues below (again!) $$$ analysis Issues below, plus Expertise Experience Track record + analysis Issues below, plus Methodology + primary research Aggregated Varying definitions Varying quality Gaps Dispersed",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "各社の方法は独自のものなので、そこから引いた数字は「目安の推計」として示す、とも断っている",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
+    "quote": "Fisheries Abundance Estimates and Depletion Methods",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "範囲、単位、年、定義、方法の五つである",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
+    "quote": "PRACTICES? A METHODOLOGY FOR EVALUATING CUMULATIVE",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Gallup は調査の方法の欄で、標本誤差のほかに、質問の文面や調査の実務上の困難が誤差や偏りを生みうると書く",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
+    "quote": "confront the discrepancies. Yet, the field does not have a methodology for diagnosing the",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "だから地図の上の数字には、範囲、単位、年、定義、方法に加えて、主体と宛先の札が要る",
-    "url": "https://note.com/sun_r_lab/n/n1a5c4394f985",
+    "quote": "propose a methodology that uses abductive reasoning in the evaluation of discrepancies.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "市場規模を知ることは、事業環境を理解する最初のステップです",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
+    "quote": "methodology may aid not only authors, but also journal editors and reviewers, in",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "例えばBtoBのビジネスで、「ある商品に使われている部品を作るための⾦型」の市場規模が知りたい場合は、最終的な商品の年間⽣産数量",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
+    "quote": "can be reproduced based on the articles’ published methods and data, the field appears",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "に、1製品当たりに使われる当該部品の数や、1つの型で何個の部品を作れるかなどの数字を使って計算していきます",
-    "url": "https://p.potaufeu.asahi.com/smbiz/case/marketsize.pdf",
+    "quote": "and similar methods deliver conflicting findings and interpretations. These studies report",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "from the methodological description.2 It is important to note that the journal editor who",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "variables, modifying functional form, using different econometric methods)? How would",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "established a standardized methodology to answer these questions.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As a first step toward answering these questions, we offer abduction as a form of",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "step and learning from empirical surprises (Heckman & Singer, 2017: 298).",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "methodological considerations and preferences of the community (ibid: 74).",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "initial observation such as alternative measures, models, and methods.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Discrepancies are not unique to a particular type of methodological approach,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "methods approaches. The use of abductive reasoning in accounting for the discrepancies,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Business Research Frustrations & Market Estimates Discrepancy PPT | SlideOrbit",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Business Research Frustrations & Market Estimates Discrepancy",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Business research challenges encompass marketing, strategy topics, and information gaps filled with primary research. Delve into the discrepancies in market size estimates, the importance of…",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "vs Well-Founded Estimates Build a good foundation by asking many related questions and searching widely Imperfection requires evaluation communication citation Click the image above to link out to the video.",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Overview of Occupational Requirements Survey (ORS) and 2020 Estimates",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Maryland Revenue Estimates & Economic Outlook March 2022",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Analyzing Deepwater Disaster: Inaccurate Oil Spill Estimates",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Provisional Gross Domestic Product (GDP) Estimates Presentation April 11, 2018",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Guidelines for Acceptable Estimates in Online Applications",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Best Practices for Contractors: Examples of Acceptable and Non-Acceptable Estimates and Bids",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Fisheries Abundance Estimates and Depletion Methods",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Multiyear Estimates from the American Community Survey",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Abundance Estimates in Fisheries Management",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Postharvest Loss Estimates for Cereals and Crops: A Practical Guide",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Lake Washington PCB/PBDE Study Estimates and Loading Pathways",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "divergent estimates suggesting an association that may be positive and linear, spurious,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "discern the cause of conflicting “findings.” How would estimates have changed if",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "different reliability)—can contribute to the discrepancies between an initial estimate and",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "subsequent estimates. Using a simulation, Stanley and Spence (2014) show that",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "estimate how likely we would obtain the results that were reported in a publication if the",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "major departure from the conventional NHST paradigm of point estimate (see Gelman,",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Case Competition Training Program Speedy & Structured Research",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Do you agree or disagree with the following statements? 1. Perfect answers to case questions are probably published. I just need to find them. 2. The judges are interested in my creativity and strategic thinking, so I only need to think of an imaginative solution to their problem; research isn t necessary.",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Launching in New Markets Small Business Accelerator: Coffee Shops Guide Research guide on Starbucks & innovation (Fall 2024) Sage Business Cases: case studies on similar topics SimplyAnalytics + ArcGIS Online: Business Analyst",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Best Practices for Contractors: Examples of Acceptable and Non-Acceptable Estimates and Bids",
+    "url": "https://www.slideorbit.com/slide/business-research-frustrations-market-estimates-discrepancy/329302",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1 As an example, Gilbert et al. (2016) criticized three statistical errors in Open Science Collaboration",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "type, we provide an example of a critique that has been offered about such discrepancies.",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "research questions of strategic management. As an example, a replication study on the",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "We showcase three discrepancies in the literature on corporate governance where",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "offered the rank-size distribution of city populations in the United States as an example",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "unconvincing that the phenomena are ‘really’ linear in the limiting cases. The phenomena",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As shown in the example that Simon illustrated, retroduction generates a plausible",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "these conditions do not hold, as in the examples that Simon gave such as Austria after",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "for the discrepancies (see Van Bavel et al., 2016 for an example of exploring contextual",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "that observations are nested within, for example, papers, studies, groups of subjects, and",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "study conditions (see McShane & Böckenholt, 2018 for an example of a multilevel",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "At least two sources of error—sampling error (in cases where subsequent studies use new",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "samples) and measurement error (in cases where subsequent studies use a measure with",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "process in inductive case research and transparency in analogical reasoning in",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "between data and empirical generalizations. For example, Golden-Biddle and Locke",
+    "url": "https://strategicmanagementreview.net/assets/articles/Lee.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 26,
+ "runs": 27,
  "first_researched_at": "2026-11-05T00:49:22.795751+00:00"
 }
