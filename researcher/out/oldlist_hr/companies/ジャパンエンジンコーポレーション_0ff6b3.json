@@ -1,0 +1,1016 @@
+{
+ "name": "ジャパンエンジンコーポレーション",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T22:10:27.139186+00:00",
+ "official_url": "https://www.j-eng.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒674-0093 兵庫県明石市二見町南二見1番地38 TEL: 078-949-0800（代表） MAP",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1910年11月1日",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "414名（2026年4月1日現在）",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "主な株主",
+    "value": "三菱重工業株式会社 株式会社名村造船所 株式会社シーケービー 株式会社カナックス 株式会社新来島どっく",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "最新の会社PR動画/New Technology for the Future",
+    "url": "https://www.j-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "舶用エンジンUEC-LSJの紹介（360°動画）/ Marine diesel engine UEC-LSJ, 360° video",
+    "url": "https://www.j-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Assembling process of UEC marine diesel engine/舶用ディーゼルエンジン 5UEC50LSJ-EGR組立工程",
+    "url": "https://www.j-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": ": 同一顧客名 (法人格 prefix/suffix 正規化後) の前年度行と紐付けて算出",
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "アンモニア燃料自動車専用船4隻向け主機関「6UEC60LSJA-HPSCR」を受注 ～「ALL JAPAN」で推進するプロジェクトに純国産アンモニア燃料エンジンを供給～",
+    "url": "https://www.j-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "社長メッセージ | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本発、世界の海へ",
+    "url": "https://www.j-eng.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "海運・造船業界を取り巻く環境が日々変化する中、当社は2017年4月1日に神戸発動機株式会社と三菱重工マリンマシナリ株式会社（旧三菱重工舶用機械エンジン株式会社）のエンジン部門が事業統合し、世界で唯一「開発から、設計、製造、販売、サービスまでの一貫体制」を備えたグローバルライセンサー「株式会社ジャパンエンジンコーポレーション」として新たに船出を迎えました",
+    "url": "https://www.j-eng.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区新橋3丁目1番11号 長友ランディックビル4階",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "難波良太郎、鞍田竹太郎、大林幸吉3名共同で合名会社神戸発動機製造所を創立、日本最初のボーリンダ—型石油発動機の製造を開始",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "大阪証券取引所(現東京証券取引所) に上場",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "UEエンジン初号機となる9UEC 75/150機関が完成、日本郵船向け「讃岐丸」に搭載",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "超ロングストローク低燃費型エンジン初号機となる8UEC75LSII機関が完成、東京タンカー向け大型原油タンカー「日石丸」に搭載",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "4月1日、神戸発動機と三菱重工舶用機械エンジンの舶用エンジン事業が事業統合し、商号を株式会社ジャパンエンジンコーポレーションに変更",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "経営理念・ビジョン | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "工場・機械設備紹介 | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "コーポレートガバナンス | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/company/governance.html",
+    "pass": 1
+   },
+   {
+    "quote": "アンモニア燃料自動車専用船4隻向け主機関「6UEC60LSJA-HPSCR」を受注 ～「ALL JAPAN」で推進するプロジェクトに純国産アンモニア燃料エンジンを供給～ | 株式会社ジャパンエンジンコーポレーション",
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "pass": 1
+   },
+   {
+    "quote": "アンモニア燃料自動車専用船4隻向け主機関「6UEC60LSJA-HPSCR」を受注 ～「ALL JAPAN」で推進するプロジェクトに純国産アンモニア燃料エンジンを供給～",
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ジャパンエンジンコーポレーション（以下、J-ENG）は、今治造船株式会社、川崎汽船株式会社、旭洋造船株式会社、株式会社JERA、株式会社新来島どっく、日本郵船株式会社、日本シップヤード株式会社の7社が2026年10月27日に合同記者会見で発表したアンモニア燃料自動車専用船の建造・運航プロジェクト向けに、同船4隻の主機関となる純国産アンモニア燃料エンジン「6UEC60LSJA-HPSCR」4台を受注しました",
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "pass": 1
+   },
+   {
+    "quote": "アンモニア燃料の調達・供給から船舶の建造・運航までを一体的に整備する「ALL JAPAN」の取り組みに、当社は主機関メーカーとして参画し、「6UEC60LSJA-HPSCR」の開発・設計・製造からアフターサービスまでの一貫体制のもと、安全かつ安定的な運航を支えてまいります",
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、NEDO「グリーンイノベーション基金事業/次世代船舶の開発」プロジェクトのもと、長時間にわたる検証運転を通じて環境性能・信頼性・安全性を確認し、2025年8月に世界に先駆けて、フルスケールの純国産アンモニア燃料エンジン初号機「7UEC50LSJA-HPSCR」を完成させ、同エンジンは日本郵船株式会社がジャパンマリンユナイテッド株式会社で建造中のアンモニア燃料アンモニア輸送船（AFMGC；Ammonia-Fueled Medium Gas Carrier）に搭載されました",
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "pass": 1
+   },
+   {
+    "quote": "J-ENGは、次世代燃料エンジンのファーストムーバーとして、本受注を足がかりに、アンモニア燃料エンジンの更なる普及拡大を基盤とする事業成長を推進するとともに、GHG（温室効果ガス）排出量の削減と国際海運の2050年ネットゼロ達成、ならびに日本の海事産業の国際競争力強化に貢献してまいります",
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "pass": 1
+   },
+   {
+    "quote": "新製品や技術紹介、使い方や導入事例、市況や業界分析など、製造業・ものづくり産業に携わる人向けのセミナー・イベント情報をお届けします",
+    "url": "https://www.automation-news.jp/2026/04/102764/",
+    "pass": 3
+   },
+   {
+    "quote": "1975年創刊 日本のFA・製造業を応援する専門メディア | オートメーション新聞WEB／AutomationNews",
+    "url": "https://www.automation-news.jp/2026/04/102764/",
+    "pass": 3
+   },
+   {
+    "quote": "日本ピージーエム、秋田県秋田市に白金族リサイクルの新拠点を開設",
+    "url": "https://www.automation-news.jp/2026/04/102764/",
+    "pass": 3
+   },
+   {
+    "quote": "日本ものづくりワールド特集 (30)",
+    "url": "https://www.automation-news.jp/2026/04/102764/",
+    "pass": 3
+   },
+   {
+    "quote": "オートメーション新聞WEB／AutomationNews. ものづくり.jp株式会社",
+    "url": "https://www.automation-news.jp/2026/04/102764/",
+    "pass": 3
+   },
+   {
+    "quote": "「夜間PTS」はJ-Marketの夜間取引を指し、東京証券取引所と同様の営業日で、毎営業日17時から翌朝6時まで取引が行われています",
+    "url": "https://finance.yahoo.co.jp/quote/6016.T",
+    "pass": 3
+   },
+   {
+    "quote": "「東証終値比」は、東京証券取引所の終値に対し、夜間PTSの取引値がどれだけ変動したかを指す指標です",
+    "url": "https://finance.yahoo.co.jp/quote/6016.T",
+    "pass": 3
+   },
+   {
+    "quote": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（非連結）",
+    "url": "https://finance.yahoo.co.jp/quote/6016.T",
+    "pass": 3
+   },
+   {
+    "quote": "Yahoo! JAPAN IDにログインするとご覧になれます",
+    "url": "https://finance.yahoo.co.jp/quote/6016.T",
+    "pass": 3
+   },
+   {
+    "quote": "閲覧者数が急上昇した、今まさに注目されている日本株をランキング形式でご紹介します",
+    "url": "https://finance.yahoo.co.jp/quote/6016.T",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジャパンエンジンコーポレーションの主要販売先 | EDINET DB",
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "pass": 3
+   },
+   {
+    "quote": "国策・脱炭素・造船ルネサンスが交差する舶用エンジンの深層｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "日本で最初期の内燃機関メーカーのひとつであり、ここから百年を超える舶用エンジン製造の蓄積が始まる",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジャパンエンジンコーポレーションの決算・従業員データ｜平均年収・勤続年数・業績推移 - 会社のかたち",
+    "url": "https://kaisha-katachi.com/company/E01474/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（以下、J-ENG）は、日本唯一の大型船舶用エンジン専門メーカーであり、舶用低速ディーゼルエンジンの開発・設計から製造、販売、アフターサービスまで一貫して手掛ける点を強みとしています",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "その独自ブランド「UEエンジン」は、世界の舶用低速2ストロークエンジンにおける3大ブランドの一つであり、1910年創業以来培ってきた高度な内燃機関技術によって、日本の造船・海運業界を支えてきました",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期 第2四半期（中間期）決算短信〔日本基準・単体〕",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "2,215百万円（東証スタンダード市場上場）",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 1
+   },
+   {
+    "quote": "大阪証券取引所(現東京証券取引所) に上場",
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、NEDO「グリーンイノベーション基金事業/次世代船舶の開発」プロジェクトのもと、長時間にわたる検証運転を通じて環境性能・信頼性・安全性を確認し、2025年8月に世界に先駆けて、フルスケールの純国産アンモニア燃料エンジン初号機「7UEC50LSJA-HPSCR」を完成させ、同エンジンは日本郵船株式会社がジャパンマリンユナイテッド株式会社で建造中のアンモニア燃料アンモニア輸送船（AFMGC；Ammonia-Fueled Medium Gas Carrier）に搭載されました",
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "pass": 1
+   },
+   {
+    "quote": ": 顧客が EDINET DB に登録されてる上場社の場合、企業ページへ内部リンク (リンク先で逆方向の取引関係も追える)",
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "pass": 3
+   },
+   {
+    "quote": "このマガジンでは、上場・未上場企業を問わず、財務分析から…",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "企業集団は当社、子会社1社、関連会社1社で構成される",
+    "url": "https://kaisha-katachi.com/company/E01474/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ジャパンエンジンコーポレーション - Wikipedia — 日本における最初のボーリンダ―型石油発動機の製造を開始。 1920年 6月 - 株式会社神戸発動機製造所に組織変更。 1952年 6月 - 神戸発動機株式会社に商号変更。 1961年 10月 - 大阪証券取引所 上場。 1985年 10月 - 来島グループに入る。",
+    "url": "https://ja.wikipedia.org/wiki/ジャパンエンジンコーポレーション",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジャパンエンジンコーポレーション — 舶用低速エンジンライセンサー・ジャパンエンジンコーポレーションのオフィシャルサイトです。 当社は、舶用低速エンジンの開発から設計、製造、販売、アフターサービスまでの一貫体制を整えた世界唯一の会社です。",
+    "url": "https://www.j-eng.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション、兵庫県明石市でアンモニア燃料エ... — ジャパンエンジンコーポレーション（J-ENG）は、兵庫県明石市の本社工場内にアンモニア燃料エンジン専用工場を建設する。 建物は鉄骨造で、延床面積は約5475㎡。 新工場の建設により、今後見込まれる新燃料エンジンの需要増に応える体制を整えるととも",
+    "url": "https://www.automation-news.jp/2026/04/102764/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年 | 株式会社ジャパンエンジンコーポレーション — Nov 16, 2026 · J-ENG、赤阪鐵工所とUEエンジンのライセンス契約を更改 ～ アンモニア燃料エンジンのライセンスも供与、脱炭素社会の実現に向けた取り組みを推進 ～ 2026.02.19 お知らせ",
+    "url": "https://www.j-eng.co.jp/news/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）徹底分析──「世界唯一」の... — Feb 23, 2026 · 1910年、神戸で合名会社神戸発動機製造所として創業した。 日本で最初期の内燃機関メーカーのひとつであり、ここから百年を超える舶用エンジン製造の蓄積が始まる。 第二の転換点は、三菱重工業との関係深化である。",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション - Wikipedia — 株式会社ジャパンエンジンコーポレーション （英: Japan Engine Corporation）は、 兵庫県 明石市 に本社を置く発動機メーカー。 主力製品は 主機用大型ディーゼル機関。 旧社名は 神戸発動機株式会社 （こうべはつどうき、Kobe Diesel Co., Ltd.）。",
+    "url": "https://ja.wikipedia.org/wiki/ジャパンエンジンコーポレーション",
+    "pass": 3
+   },
+   {
+    "quote": "(株)ジャパンエンジンコーポレーション【6016】：株価・株式情報（夜... — (株)ジャパンエンジンコーポレーション【6016】の株価、チャート、最新の関連ニュース、掲示板、みんなの評価などをご覧いただけます。 前日終値、高値、安値はもちろんのこと年初来高値/安値もご覧いただけます。",
+    "url": "https://finance.yahoo.co.jp/quote/6016.T",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジャパンエンジンコーポレーションの主要販売先 | EDINET DB — 株式会社ジャパンエンジンコーポレーションの主要販売先一覧。EDINET 有価証券報告書「主要な顧客ごとの情報」セクションから 当社の環境で動かす言語モデル で構造化。販売先名・売上金額・セグメント・売上構成比を表示。",
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）徹底分析──「世界唯一」の... — Feb 23, 2026 · アンモニア燃料エンジンと水素燃料エンジンの開発に国の支援を受けながら取り組むことで、同社は「重油エンジン屋」から「次世代燃料エンジンのファーストムーバー」へと自らの位置づけを変え始めた。",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社ジャパンエンジンコーポレーションIRニュース | 株式会社ジャパンエンジンコーポレーションJapan Engine 6016株式会社ジャパンエンジンコーポレーションJapan Engine Corporation (6016) 株式会社ジャパンエンジンコーポレ...株式会社ジャパンエンジンコーポレーションの決算・従業員データ｜平...ジャパンエンジンコーポレーション（6016）の沿革・平均年収・大株主...株式会社ジャパンエンジンコーポレーション（6016）の従業員数・平均... — 「First Mover」とは、時代の波に先行して技術を開発し、イノベーションを起こす者であり、自ら市場を切り拓く者のことです。 当社ならではの、営業から開発、製造、販売、アフターサービスまでの一貫体制と、これに携わる人材やネットワークは唯一無二の企業価値です。 さらに、会社と ... ",
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "pass": 3
+   },
+   {
+    "quote": "IRニュース | 株式会社ジャパンエンジンコーポレーション — 株式会社ジャパンエンジンコーポレーションのIRニュースをご紹介します。",
+    "url": "https://www.j-eng.co.jp/investors/ir-information.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Engine 6016株式会社ジャパンエンジンコーポレーション — Founded 1910-11 Employees 394 parent · average age 41.2 · tenure 9.5 yrs · pay ¥7.02M Officers 10 officers, 0 women (0.0%) Auditor 東陽監査法人 資本金 Share capital ¥2,215m Shares 8,400,000 shares issued Group 1 subsidiaries · 1 affiliates Market segment Standard Internal control effective · 2026-06-23 More details · 6 more ...",
+    "url": "https://japanfinsight.com/company/6016-japan-engine",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジャパンエンジンコーポレーションの決算・従業員データ｜平... — 株式会社ジャパンエンジンコーポレーション（スタンダード・6016）の平均年収7,021千円、平均勤続年数9.5年、従業員数394名。 有価証券報告書のデータを会計知識なしで読める形にまとめました。",
+    "url": "https://kaisha-katachi.com/company/E01474/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）の沿革・平均年収・大株主... — Jun 23, 2026 · ジャパンエンジンコーポレーション（6016）の売上高は297億円（2026年3月期）、平均年間給与は702.1万円、従業員数（提出会社）は394人、筆頭株主は三菱重工業株式会社（14.8%）、1株配当は88円。",
+    "url": "https://corpolog.jp/6016/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Guangzhou Diesel Engine Factory Co., Ltd.",
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "pass": 3
+   },
+   {
+    "quote": "Guangzhou Diesel Engine Factory Co., Ltd.2,896,406舶用内燃機関及び付随業務",
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "pass": 3
+   },
+   {
+    "quote": "Guangzhou Diesel Engine Factory Co., Ltd.2,832,894舶用内燃機関及び付随業務",
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）の事業分析と経済的モート Nov 17, 2025 · 企業概要と事業内容 ジャパンエンジンコーポレーション（以下、J-ENG）は、日本唯一の大型船舶用エンジン専門メーカーであり、舶用低速ディーゼルエンジンの開発・設計から製造、販売、アフターサービスまで一貫して手掛ける点を強みとしています 。",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）株価・今後の見通し・予想... ジャパンエンジンコーポレーション（6016）は買い？ 売り？ 投資家がnoteで書いた評価、値動きの分析、今後の動向などが集まっています。 業績や関連ニュースもあわせて確認できます。",
+    "url": "https://note.com/tag/vm/investment_money/company-6016",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄分析： （6016）ジャパンエンジンコーポレーション（J-ENG） Nov 13, 2025 · （6016）ジャパンエンジンコーポレーション（J-ENG） UEブランドの舶用大型ディーゼルエンジンを中核に、設計・製造・販売・アフターサービス・ライセンス供与まで一気通貫で展開する国内唯一の純粋プレイヤーだ。",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）徹底分析──「世界唯一」の... Feb 23, 2026 · アンモニア燃料エンジンと水素燃料エンジンの開発に国の支援を受けながら取り組むことで、同社は「重油エンジン屋」から「次世代燃料エンジンのファーストムーバー」へと自らの位置づけを変え始めた。",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）の事業分析と経済的モート｜ようじ",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）の事業分析と経済的モート",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（以下、J-ENG）は、日本唯一の大型船舶用エンジン専門メーカーであり、舶用低速ディーゼルエンジンの開発・設計から製造、販売、アフターサービスまで一貫して手掛ける点を強みとしています  。その独自ブランド「UEエンジン」は、世界の舶用低速2ストロークエンジンにおける3大ブランドの一つであり、1910年創業以来培ってきた高度な内燃機関技術によって、日本の造船・海運業界を支えてきました 。1955年に初号機を製造して以来、世界唯一の開発〜サービス一貫体制を整えたライセンサーとして独自技術を蓄積し、半世紀以上にわたり船舶の安全運航を支えてきた実績があります 。この一貫体制により、顧客のニーズに迅速かつ的確に応え、各プロセスで得た知見をノウハウとして蓄積できるため、長年にわたり培われた高い信頼性と合わせて同社の競争力の源泉となっています  。",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "同社の主力事業は舶用低速大型エンジン事業であり、タンカー・バルク船・自動車運搬船・コンテナ船など大型外航船の主機関となるディーゼルエンジン「UEエンジン」の開発・製造・販売・ライセンス供与および保守サービスが中心です  。UEエンジンは三菱重工業が開発した「三菱UEディーゼル」に端を発し、舶用低速エンジンでは唯一の国産エンジンブランドとして進化を続けており、国内外の多くの船舶に採用されています 。シリーズとしては、過去のLSⅡ、LSEシリーズから最新鋭のLSHシリーズ、そして独自の「層状水噴射技術」を搭載し燃費性能をさらに高めたLSJシリーズへと主機の改良を重ね、シリンダ径のバリエーション拡充によって様々な船型に適合するラインナップを揃えています  。電子制御式エンジン（カムレス機関）を開発後も、なお一部の顧客ニーズに応え機械式カム駆動方式のエンジンも製造・提供しており、幅広い製品ポートフ",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "加えて、J-ENGはエンジン事業で培ったエンジニアリング力を活かし、シールドマシン（トンネル掘削機）や射出成形機、各種試験装置といった大型産業機械部品の機械加工・組立請負事業も展開しています  。特に地下鉄・道路トンネル向けのシールドマシン主要部品の製造組立ではインフラ整備に貢献しており、エンジン以外の分野でも収益機会を広げています 。もっとも同社売上の大部分は舶用エンジン関連事業が占めており、こうした大型部品加工組立事業は多角化による補完的位置づけと考えられます。",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "UEエンジン（低速二ストロークエンジン）はJ-ENGの独自ブランドであり、その最大の特徴は燃費性能の優秀さです。長年にわたる改良努力により機械的損失（メカロス）の低減や燃焼最適化を追求し、業界最高水準の低燃費を実現しており、この点で競合他社を遥かに凌駕すると自負しています 。1955年の初号機以来一貫して燃費向上を目標に掲げ、現在の最新モデルでも従来比で燃費改善を達成し続けています 。低燃費・高効率を誇るUEエンジンは国内外の船主・造船所から高い評価を受けており、運航コスト削減や環境規制対応の面で付加価値の高いエンジンとして差別化されています  。",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "次に、環境対応技術における強みが挙げられます。UEエンジンは国際海事機関（IMO）の厳しい排出ガス規制（NOx規制やSOx規制、将来的なCO2削減目標）をクリアするため、J-ENG独自の先進技術をいち早く適用しています。例えば、低圧EGRシステム（排ガス再循環）や低圧SCRシステム（選択触媒還元）といった独自技術を組み合わせ、NOxやSOxを削減しつつメンテナンス性も確保したソリューションを提供しています  。これらの技術により、IMO TierIII規制にも対応可能な環境性能を実現し、環境規制強化に伴う需要にも応えています。また、UEエンジンの構造は可能な限りシンプルかつコンパクトに設計されており、エンジン寸法の小型化によって船の貨物搭載量を増やすメリットや、整備箇所を減らしメンテナンス容易性を高める配慮がなされています 。部品交換サイクルの長寿命化も図られており、トータルライフサイクル",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、J-ENGは伝統的な機械式エンジンだけでなく電子制御エンジン（カムレスエンジン）も開発済みであり、燃料噴射や排気タイミングを電子制御することでさらなる性能向上と柔軟な運航を可能にしています 。一方で、一部ユーザーの嗜好に合わせ機械駆動式モデルも継続生産するなど、市場ニーズに応じた選択肢を提供できる柔軟性も強みです 。最新のLSHシリーズでは従来燃料（重油・軽油）での究極の低燃費を追求し、続くLSJシリーズではJ-ENG独自開発の層状水噴射技術を搭載することで燃費をさらに向上させています 。この水噴射技術は燃焼時に微細な水粒子を噴射しシリンダ内温度を制御することでNOx排出を低減しつつ効率を上げる革新的技術で、競合他社にはない強みとなっています。LSJシリーズは燃料としてA重油またはマリンガスオイル（MGO）のみを用いながら、LSHシリーズを上回る燃費性能を実現しており、燃料費高騰時",
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-6016",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄分析： （6016）ジャパンエンジンコーポレーション（J-ENG）｜いまりお",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄分析： （6016）ジャパンエンジンコーポレーション（J-ENG）",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "本資料は、筆者が個人的な知見の整理と備忘を目的として作成したものであり、第三者への投資勧誘や投資助言を意図したものではありません。",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "記載された内容は、公開情報等をもとにした個人的な見解や分析の一部を記録したものであり、特定の金融商品や有価証券の取得、売却、保有等を推奨・助言するものではありません。",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "本資料に記載された情報、意見、予測等はあくまで筆者個人の見解に基づくものであり、将来の市場動向や価格変動等を保証するものではありません。",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "また、記載内容は作成時点のものであり、今後予告なく変更される場合があります。",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "本資料は学術的・研究的な目的での情報整理の一環として作成しており、有償・無償を問わず第三者への配布、販売、提供を前提としておりません。",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "万一、第三者が本資料を閲覧・利用した場合であっても、その結果生じたいかなる損失・損害についても、筆者は一切責任を負いません。",
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）徹底分析──「世界唯一」の看板は本物か。国策・脱炭素・造船ルネサンスが交差する舶用エンジンの深層｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（6016）徹底分析──「世界唯一」の看板は本物か。国策・脱炭素・造船ルネサンスが交差する舶用エンジンの深層",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "大型船舶の心臓部である低速ディーゼルエンジンを開発から製造・販売・アフターサービスまで一貫して手がける、国内唯一かつ世界でも唯一のライセンサー兼メーカーである。最大の武器は、欧州2社が支配する市場で独自ブランド「UEエンジン」を持ち、ライセンス収入という高収益構造を併せ持つ点にある。最大のリスクは、世界シェアが依然として小さく、次世代燃料エンジンへの移行で先行投資が嵩む一方、MAN Energy Solutionsという圧倒的な王者がアンモニア・メタノール対応でも開発を進めている点だ。",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション（以下、J-ENG）の事業構造と、なぜ「世界唯一」と名乗れるのかの根拠",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "舶用低速エンジンという特殊な業界の仕組みと、ライセンサーモデルがもたらす収益の性格",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "高市政権が推し進める「造船業再生」国策の中身と、同社への恩恵の具体的な経路",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "次世代アンモニア・水素燃料エンジン開発の進捗と、それが事業をどう変えるか",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   },
+   {
+    "quote": "競合であるMAN Energy SolutionsやWinGDとの勝ち方の違い",
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ジャパンエンジンコーポレーション on X: \"当社は、株主の皆様に当社... ジャパンエンジンコーポレーション on X: \"当社は、株主の皆様に当社事業内容へのご理解を一層深めていただく機会として、株主様向け工場見学会を開催いたします。 多くの皆様のご応募をお待ちしております。 1.見学場所：本社工場 (兵庫県明石市) 2.実施日時：2027年2月19日 (金) 山陽電鉄西 ...",
+    "url": "https://x.com/J_ENG_official/status/2128015473241723016",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション on X: \"【プレスリリース】株主様... 【プレスリリース】株主様向け工場見学会のお知らせ 株式会社ジャパンエンジンコーポレーション(J-ENG)は、株主の皆様に当社事業内容へのご理解を一層深めていただく機会として、株主様向け工場見学会を開催いたします。 多くの皆様のご応募をお待ちしております。 1.見学場所：本社工場 ...",
+    "url": "https://x.com/J_ENG_official/status/2128014219497074935",
+    "pass": 3
+   },
+   {
+    "quote": "\"#ジャパンエンジンコーポレーション\" - Results on X | Live Posts &... Results for \"#ジャパンエンジンコーポレーション\" on X (Twitter). Find the latest posts, discussions, and updates about #ジャパンエンジンコーポレーション. 17 results found.",
+    "url": "https://x.com/hashtag/ジャパンエンジンコーポレーション",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション のグリーンイノベーション基金事業... 【#ジャパンエンジンコーポレーション のグリーンイノベーション基金事業の成果が受賞しました🚢】 海運の脱炭素に大きく貢献する低速2ストロークアンモニア燃料エンジンを世界に先駆け完成したことが高く評価され、Marine Engineering of the Year （土光記念 ...",
+    "url": "https://x.com/nedo_info/status/2078019396107378867",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション on X: \"当社は、株主の皆様に当社... 2 days ago · ジャパンエンジンコーポレーション on X: \"当社は、株主の皆様に当社事業内容へのご理解を一層深めていただく機会として、株主様向け工場見学会を開催いたします。 多くの皆様のご応募をお待ちしております。 1.見学場所：本社工場 (兵庫県明石市) 2.実施日時：2027年2月19日 (金) 山陽電鉄西 ...",
+    "url": "https://x.com/J_ENG_official/status/2128015473241723016",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）ジャパンエンジンコーポレーション | LinkedIn （株）ジャパンエンジンコーポレーション 機械製造業 明石市二見町、兵庫県 6人のフォロワー 概要 ウェブサイト https://www.j-eng.co.jp （株）ジャパンエンジンコーポレーションの外部リンク",
+    "url": "https://jp.linkedin.com/company/（株）ジャパンエンジンコーポレーション",
+    "pass": 3
+   },
+   {
+    "quote": "宮本 錬三 - 株式会社ジャパンエンジンコーポレーション - メーカー |...山口 秀美 - （株）ジャパンエンジンコーポレーション - 総務 | Linke...ふくい かつのり - （株）ジャパンエンジンコーポレーション - 事技 |...Kentaro Kuroda - ジャパンエンジンコーポレーション - 品質保証部門 ...世界初、大型商船向け水素燃料エンジンの陸上運転試験に成功しました ...J-ENG completes world’s first domestically developed ammonia ... 株式会社ジャパンエンジンコーポレーション - メーカー · 職歴: 株式会社ジャパンエンジンコーポレーション · 場所: 川崎区。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで宮本 錬三さんのプロフィールを閲覧しましょう。 ",
+    "url": "https://jp.linkedin.com/in/錬三-宮本-b2b40b179",
+    "pass": 3
+   },
+   {
+    "quote": "山口 秀美 - （株）ジャパンエンジンコーポレーション - 総務 | Linke...ふくい かつのり - （株）ジャパンエンジンコーポレーション - 事技 |...Kentaro Kuroda - ジャパンエンジンコーポレーション - 品質保証部門 ...世界初、大型商船向け水素燃料エンジンの陸上運転試験に成功しました ...J-ENG completes world’s first domestically developed ammonia ... （株）ジャパンエンジンコーポレーション - 総務 · 職歴: （株）ジャパンエンジンコーポレーション · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで山口 秀美さんのプロフィールを閲覧しましょう。 （株）ジャパンエンジンコーポレーション - 事技 · 職歴: （株）ジャパンエンジンコーポ",
+    "url": "https://jp.linkedin.com/in/秀美-山口-07577b185",
+    "pass": 3
+   },
+   {
+    "quote": "ふくい かつのり - （株）ジャパンエンジンコーポレーション - 事技 |...Kentaro Kuroda - ジャパンエンジンコーポレーション - 品質保証部門 ...世界初、大型商船向け水素燃料エンジンの陸上運転試験に成功しました ...J-ENG completes world’s first domestically developed ammonia ... （株）ジャパンエンジンコーポレーション - 事技 · 職歴: （株）ジャパンエンジンコーポレーション · 場所: 神戸。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでふくい かつのりさんのプロフィールを閲覧しましょう。 ジャパンエンジンコーポレーション - 品質保証部門 統括部長 · 職歴: ジャパンエンジンコーポレーション · 学歴: 東京理科大学 · 場所: 兵庫県。10億人のメンバ",
+    "url": "https://jp.linkedin.com/in/かつのり-ふくい-71a71b1a3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ジェイ・エンジン | Kawaguchi-shi Saitama - Facebookジャパンエンジンコーポレーション... - NEDO 新エネルギー・産業技術...GM corporation | Koshigaya-shi Saitama - Facebookジャパンエンジンコーポレーション... - NEDO 新エネルギー・産業技術...神戸新聞 - ジャパンエンジンが中国・上海に現地法人 現地メーカーへ...American Engineering Corporation (AEC Japan) | Ginowan-shi ...神戸新聞 - CO2排出ゼロのアンモニア燃料エンジン、新工場を建設へ 船... Oct 9, 2026 · しばらく大掛かりなメンテナンスをしてない車両や、 初めてジェイエンジンでメンテしていただく車両は、 事前に確認できない為、想定外の部分もあり、どう",
+    "url": "https://www.facebook.com/jenginejengine/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション... - NEDO 新エネルギー・産業技術... 【#ジャパンエンジンコーポレーション のグリーンイノベーション基金事業の成果が受賞しました🚢】 海運の脱炭素に大きく貢献する低速2ストロークアンモニア燃料エンジンを世界に先駆け完成したことが高く評価され、Marine Engineering of the Year （土光記念 ...",
+    "url": "https://www.facebook.com/nedo.fb/posts/ジャパンエンジンコーポレーション-のグリーンイノベーション基金事業の成果が受賞しました海運の脱炭素に大きく貢献する低速2ストロークアンモニア燃料エンジンを世界に/1036626132068306/",
+    "pass": 3
+   },
+   {
+    "quote": "GM corporation | Koshigaya-shi Saitama - Facebookジャパンエンジンコーポレーション... - NEDO 新エネルギー・産業技術...神戸新聞 - ジャパンエンジンが中国・上海に現地法人 現地メーカーへ...American Engineering Corporation (AEC Japan) | Ginowan-shi ...神戸新聞 - CO2排出ゼロのアンモニア燃料エンジン、新工場を建設へ 船... Oct 31, 2026 · 足回りや駆動系は、安心してお乗りいただくためにも 定期的な点検・整備が大切です👌🏻 年式を重ねたアメ車も、しっかりと状態を確認し必要 な整備を行い長く乗れるようサポートいたします😉 各種修理・メンテナンスお気軽にご相談くださいませ ♪ 🇺🇸GMコーポレーション🇺🇸 株式会社GIMMIC 埼玉県越谷市神明町2-3",
+    "url": "https://www.facebook.com/gmcorporation/",
+    "pass": 3
+   },
+   {
+    "quote": "ジャパンエンジンコーポレーション... - NEDO 新エネルギー・産業技術... Sep 2, 2025 · ～ #グリーンイノベーション基金事業 において (株) ジャパンエンジンコーポレーションが開発したアンモ ニア燃料エンジン初号機が完成しました。 2026年に就 航予定のアンモニア燃料アンモニア輸送船に搭載され ます。",
+    "url": "https://www.facebook.com/nedo.fb/posts/ジャパンエンジンコーポレーション-からnedo事業の取り組みが発表されましたアンモニア燃料-純国産エンジン商用機を世界に先駆け完成グリーンイノベーション基金事業/785287360535519/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.j-eng.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/corporate.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/machine.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/company/governance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-eng.co.jp/news/20261029.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automation-news.jp/2026/04/102764/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.co.jp/quote/6016.T",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://edinetdb.jp/company/E01474/main-customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/partners/programs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.hp.com/documents/46678/362954959/HP_Partner+Registration+Process_NA.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://japanfinsight.com/company/6016-japan-engine",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kaisha-katachi.com/company/E01474/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-6016",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/imario_go/n/n88c463b51f5e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/J_ENG_official/status/2128015473241723016",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/J_ENG_official/status/2128014219497074935",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ジャパンエンジンコーポレーション",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nedo_info/status/2078019396107378867",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/（株）ジャパンエンジンコーポレーション",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/錬三-宮本-b2b40b179",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/秀美-山口-07577b185",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/かつのり-ふくい-71a71b1a3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/jenginejengine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nedo.fb/posts/ジャパンエンジンコーポレーション-のグリーンイノベーション基金事業の成果が受賞しました海運の脱炭素に大きく貢献する低速2ストロークアンモニア燃料エンジンを世界に/1036626132068306/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gmcorporation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nedo.fb/posts/ジャパンエンジンコーポレーション-からnedo事業の取り組みが発表されましたアンモニア燃料-純国産エンジン商用機を世界に先駆け完成グリーンイノベーション基金事業/785287360535519/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ジャパンエンジンコーポレーション",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/J_ENG_official/status/2128015473241723016",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ジャパンエンジンコーポレーション 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジャパンエンジンコーポレーション",
+    "https://www.j-eng.co.jp/",
+    "https://www.automation-news.jp/2026/04/102764/",
+    "https://www.j-eng.co.jp/news/index.html",
+    "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "https://kigyo-hyakka.com/companies/japan-engine/",
+    "https://www.jpmac.or.jp/data/maritime_commission_no03/document04.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジャパンエンジンコーポレーション 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ジャパンエンジンコーポレーション Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジャパンエンジンコーポレーション",
+    "https://www.j-eng.co.jp/",
+    "https://www.j-eng.co.jp/en/index.html",
+    "https://finance.yahoo.co.jp/quote/6016.T",
+    "https://japanir.jp/en/company/company-6016/",
+    "https://kigyo-hyakka.com/companies/japan-engine/",
+    "https://www.reuters.com/jp/markets/companies/6016.T/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジャパンエンジンコーポレーション manufacturing customer case study",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジャパンエンジンコーポレーション",
+    "https://www.j-eng.co.jp/",
+    "https://edinetdb.jp/company/E01474/main-customers",
+    "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "https://www.j-eng.co.jp/en/index.html",
+    "https://www.kaijipress.com/news/shipbuilding/2026/06/202095/",
+    "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai10/shiryou12.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジャパンエンジンコーポレーション white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.autodesk.com/partners/programs",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://partner.hp.com/documents/46678/362954959/HP_Partner+Registration+Process_NA.pdf",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.synology.com/en-us/partner-with-synology",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジャパンエンジンコーポレーション founded funding employees revenue",
+   "results": [
+    "https://www.j-eng.co.jp/company/corporate.html",
+    "https://www.j-eng.co.jp/investors/ir-information.html",
+    "https://japanfinsight.com/company/6016-japan-engine",
+    "https://kaisha-katachi.com/company/E01474/",
+    "https://corpolog.jp/6016/",
+    "https://j-lic.com/companies/6016/employee-and-salary",
+    "https://hachiquant.com/companies/6016"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ジャパンエンジンコーポレーション",
+   "results": [
+    "https://note.com/kakuka0904/n/n1264d0a88e00",
+    "https://note.com/tag/vm/investment_money/company-6016",
+    "https://note.com/imario_go/n/n88c463b51f5e",
+    "https://note.com/tatsuya_sabato/n/n0d93f83352a7",
+    "https://note.com/kabu_times/n/n3f1e5ac6a616",
+    "https://note.com/tea_sino/n/n6fed1e921987",
+    "https://note.com/pocoa_420/n/nce34d9ffd8f7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ジャパンエンジンコーポレーション",
+   "results": [
+    "https://x.com/J_ENG_official/status/2128015473241723016",
+    "https://x.com/J_ENG_official/status/2128014219497074935",
+    "https://x.com/hashtag/ジャパンエンジンコーポレーション",
+    "https://x.com/nedo_info/status/2078019396107378867",
+    "https://x.com/jkio1049442/status/2122624928717685058",
+    "https://x.com/quickdisclosure/status/2085252322855420135",
+    "https://x.com/G4KSAOYCbOcCPLU/status/2041475045361664137"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ジャパンエンジンコーポレーション",
+   "results": [
+    "https://jp.linkedin.com/company/（株）ジャパンエンジンコーポレーション",
+    "https://jp.linkedin.com/in/錬三-宮本-b2b40b179",
+    "https://jp.linkedin.com/in/秀美-山口-07577b185",
+    "https://jp.linkedin.com/in/かつのり-ふくい-71a71b1a3",
+    "https://jp.linkedin.com/in/kentaro-kuroda-755252172",
+    "https://www.linkedin.com/posts/hirofumi-yamamoto-maritime-bridge_j-eng-completes-worlds-first-domestically-activity-7368554801309106176-s5vQ",
+    "https://jp.linkedin.com/posts/雅樹-遠藤-43939523_世界初大型商船向け水素燃料エンジンの陸上運転試験に成功しました-温室効果ガス-activity-7505409230623936512-U7wY"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ジャパンエンジンコーポレーション",
+   "results": [
+    "https://www.facebook.com/jenginejengine/",
+    "https://www.facebook.com/nedo.fb/posts/ジャパンエンジンコーポレーション-のグリーンイノベーション基金事業の成果が受賞しました海運の脱炭素に大きく貢献する低速2ストロークアンモニア燃料エンジンを世界に/1036626132068306/",
+    "https://www.facebook.com/gmcorporation/",
+    "https://www.facebook.com/nedo.fb/posts/ジャパンエンジンコーポレーション-からnedo事業の取り組みが発表されましたアンモニア燃料-純国産エンジン商用機を世界に先駆け完成グリーンイノベーション基金事業/785287360535519/",
+    "https://www.facebook.com/KobeShimbun/posts/co2排出ゼロのアンモニア燃料エンジン新工場を建設へ-船舶用にジャパンエンジン-httpswwwkobe-npcojpnewseconomy2025050018/1274499728010578/",
+    "https://www.facebook.com/KobeShimbun/posts/ジャパンエンジンが中国上海に現地法人-現地メーカーへのサポート体制拡充へ-船舶用エンジンのジャパンエンジンコーポレーション兵庫県明石市は中国上海に現地法人を設立/1456794619781087/",
+    "https://www.facebook.com/aecjapan/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジャパンエンジンコーポレーション note 社長",
+   "results": [
+    "https://www.j-eng.co.jp/company/corporate.html",
+    "https://kigyo-scope.jp/company/6016/ceo/",
+    "https://www.j-eng.co.jp/company/message.html",
+    "https://www.kaijipress.com/news/shipbuilding/2026/09/203937/",
+    "https://www.kaijipress.com/person/logbook/2026/09/204150/",
+    "https://shachojp.com/p/japan-engine",
+    "https://www.jmd.co.jp/article.php?no=320553"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジャパンエンジンコーポレーション X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジャパンエンジンコーポレーション",
+    "https://x.com/hashtag/ジャパンエンジンコーポレーション",
+    "https://x.com/J_ENG_official/status/2128015473241723016",
+    "https://finance.yahoo.co.jp/quote/6016.T/forum",
+    "https://www.j-eng.co.jp/news/index.html",
+    "https://www.j-eng.co.jp/news/20261116.html",
+    "https://wolf-fun.secret.jp/?cmd=trader_stock&twid=3311769642&code=6016"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

@@ -1,0 +1,826 @@
+{
+ "name": "Stöckel Werkzeugmaschinen GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T21:59:10.641660+00:00",
+ "official_url": "https://www.stoeckel.de/",
+ "identified_by": "search:ddgs:bing:Stöckel Werkzeugmaschinen GmbH",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Flach- und Profilschleifmaschinen",
+    "url": "https://www.stoeckel.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Flach- und Profilschleifen im High-End-Bereich",
+    "url": "https://www.stoeckel.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Abrichten und Profilieren",
+    "url": "https://www.stoeckel.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Profilieren mit WinWOP",
+    "url": "https://www.stoeckel.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir freuen uns, bekannt zu geben, dass unser Entwicklungsprojekt für eine neue, kompakte und energieeffiziente Flach- und Profilschleifmaschine gestartet ist. Das Projekt wird",
+    "url": "https://www.stoeckel.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "im Rahmen des EFRE-Programms 2021–2027. Ziel ist die Entwicklung einer hochpräzisen Maschine mit modernster Steuerungstechnik, die eine flexible und nachhaltige Fertigung ermöglicht. Durch innovative Automatisierung und digitale Assistenzsysteme setzen wir neue Maßstäbe für Effizienz und Zukunftsfähigkeit.",
+    "url": "https://www.stoeckel.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Seit Jahren ist der Maschinenraum-Podcast von Dennis Rathmann eine feste Größe in der Welt des Maschinenbaus. Daher haben wir uns sehr gefreut unser Unternehmen und unsere Produkte ausführlich vorstellen zu dürfen. Am besten direkt reinhören unter:",
+    "url": "https://www.stoeckel.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "1 Product / 11 categories",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "For 25 years we have been manufacturing precision surface and profile grinding machines based on granite. Our core competence includes the construction of standardized surface and profile grinding machines as well as the construction of special machines. The individual adaptation of our controls to your requirements is possible in almost all control variants.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "„Qualität rechnet sich!“ – Stöckel setzt für hochpräzises Schleifen auf Vollformguss - Römheld & Moelle",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Stöckel Werkzeugmaschinen GmbH in Herborn, Hessen, baut Schleifmaschinen für Hochpräzisionsanwendungen. In der klimakontrollierten Fertigung werden pro Jahr 25 bis 30 Anlagen für eine Marktnische produziert, in der bis auf den Mikrometer genau geschliffen werden muss (zum Vergleich, ein menschliches Haar misst im Schnitt ungefähr 80 Mikrometer im Durchmesser).",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Für maximale Steifigkeit und Temperaturstabilität bietet Stöckel Portalschleifmaschinen, bei denen das „Portal“, das den Spindelkasten hält, aus Granit gefertigt ist. Dazu kommt ein Arbeitstisch aus Sphäroguss, der sich an der Stabilität und Präzision von Granit messen lassen muss.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Nach der Zusammenarbeit mit verschiedenen Gussanbietern im Laufe der letzten Jahre bezieht das Unternehmen seine Schleiftische aus Guss für Maschinen mit Schleifbereich von 1200 mm bis 3000 mm seit zwei Jahren von Römheld & Moelle. Wir sprachen mit Geschäftsführer Felix Kämpfer über Guss mit Präzision.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Zusammen mit dem Granitportal und dem Granitbett, auf dem er aufliegt, stellt der Arbeitstisch das Herzstück der Anlage dar. Er stellt sicher, dass über die gesamte Arbeitsfläche hinweg präzise und eben geschliffen werden kann.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Römheld & Moelle produziert durch sehr homogenes, sehr kontrolliertes Abkühlen in der Form ein Gussteil ohne Eigenspannungen. Die Gussqualität ist sehr hoch, was sich auch beim Bearbeiten zeigt. Es geht schneller und leichter.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Und obwohl es bei unseren Stückzahlen und dem Stellenwert, den der Arbeitstisch für die Performance der Maschine hat, weniger auf den Euro und viel mehr auf die Qualität ankommt, können wir dank der Präzision der von Römheld & Moelle gelieferten Gussteile auch etwas Geld sparen.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Herr Kämpfer, vielen Dank für das Gespräch.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Mehr zu Präzisionsschleifmaschinen von Stöckel gibt es hier:",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Now with Scope 3: castings plus carbon footprint",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "With remberg, we no longer have a paper chaos in service, but a central software with which everything from the inquiry to the solution ends up in the digital lifecycle file of the respective machine with just a few clicks. The best thing is that we can invite our customers to the remberg software and thus provide them with a modern service portal in our company design.",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "Felix Kämpfer did not want isolated solutions with piecemeal and isolated changes to processes, such as the introduction of a single ticket system for processing inquiries. With a sense of process optimization and foresight, Felix Kämpfer saw that all service processes are connected and should therefore ideally be integrated and standardized on a single software.",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "The implementation took place within a few weeks, with the Customer Success Team from remberg providing support in close cooperation. This ensured that everyone was involved and could use all of the system's functionalities to their full extent",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, digital forms were introduced for service reports, preliminary and final inspection reports and geometry reports. This enables the seamless, prompt and digital capture and processing of all documentation.",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to inspiring content, trends & news.",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "Our customers' core competence includes both the construction of standardised machines and the planning and production of special machines. Production manager Felix Kämpfer explains in this exclusive interview with our senior manager (and son of our founder) Christopher Reitz how the long-standing cooperation with STÖCKEL has developed.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Hello Felix, and a warm welcome to the REITZ Tec blog. It's lovely to have you with us. Today we're celebrating not just one, but two premières. One is that for once I'm actually the moderator, and the other is that this is the first episode in which we are in dialogue with a customer – and I can't wait to see how it goes.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "We're a family-run company from Herborn, employ about 35 people, and we manufacture high-precision grinding machines for surface and profile grinding. We've been active in this industry for about 40 years now. And among other things, we've been using granite as the construction material for our machines for almost 25 years now.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Can you tell me what kind of backgrounds your customers are from, just to give our audience an impression of where you are active?",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Well, about half of our customers are traditionally from the world of tool and mould construction, so wherever high-precision tools need to be made. Others are in machine construction, gearbox construction, and also in the growing industry of medical technology.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Our speciality is tailor-made machines, and in particular machines that are precisely adapted to a customer's needs, from design to software.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "has all the departments from design to project management and acceptance, right?",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Felix, now tell me – how does a complete project work? As you can probably imagine, as the manufacturer of granite I am extremely interested in how a complete process is planned, from start to finish.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Well, it mainly depends on the size of the machine. For smaller machines, at REITZ you often already have blocks in stock that we can then use. They are then made up as required. For larger machines, we usually phone you in advance to let you know. After decades of cooperation, this works smoothly because everyone involved on both sides is extremely familiar with the other's processes.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "It works wonderfully well. And when it comes to new developments, we're always happy to seek advice from the REITZ designers. Our last major project was for a machine bed measuring 13.5 metres in length. When you're talking about a machine of that kind of size, aspects such as stability and, of course, transportability are entirely different from those of a smaller one.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "That was also one of the biggest beds we've made so far. It was a very exciting project, I thought. Just planning the transportation for such a large machine bed was a challenge. So tell us: what was the project used for? What do you do with the machines, or what do your customers do with the machines?",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "This bed was for a machine with a grinding area of six metres in length and 800 millimetres in width. So the bed had to be just over twice the length because a grinding table was going to be moving back and forth on it. It was going to be used for the construction of particularly long pressing or bending tools – ideal for sheet metal production where very long sheets are processed.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Plus, of course, you can't just screw in threads. Instead, we glue metal inserts into the places where something needs to be screwed.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "The thermal properties are our main advantage. We've already recorded an episode on this in our video and audio blog. Viewers are most welcome to listen to them. Do you think our granite has any other advantages?",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, that's right; your machine beds are always adjusted individually. There's only ever a repeat effect with the quills, where we can almost speak of a standard product.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "You've shared quite a bit of information with us. We'll be recording a second part on this subject in which you give us an insight into other projects. Many thanks in advance for that.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "Small companies are not required to publish a profit-and-loss statement (§ 326 (1) HGB). The figure shown is the statutory ceiling under § 267 HGB where the balance-sheet total makes it binding — a company may exceed at most one of the three size criteria.",
+    "url": "https://firmendata.com/en/company/wetzlar/HRB4130/stoeckel-werkzeugmaschinen-gmbh",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "For 25 years we have been manufacturing precision surface and profile grinding machines based on granite. Our core competence includes the construction of standardized surface and profile grinding machines as well as the construction of special machines. The individual adaptation of our controls to your requirements is possible in almost all control variants.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Stöckel Werkzeugmaschinen | remberg",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "Service reports on paper only, technicians scheduled from folders",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "Technicians open work orders on their phone or tablet and file reports digitally",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "Felix, now tell me – how does a complete project work? As you can probably imagine, as the manufacturer of granite I am extremely interested in how a complete process is planned, from start to finish.",
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "pass": 3
+   },
+   {
+    "quote": "UK standard industrial classification of economic activities (",
+    "url": "https://www.northdata.com/Heinz+St%C3%B6ckel+Werkzeugmaschinen+GmbH,+Herborn/Amtsgericht+Frankfurt+am+Main+HRB+18887",
+    "pass": 3
+   },
+   {
+    "quote": "International Standard Industrial Classification (United Nations industry classification system) (",
+    "url": "https://www.northdata.com/Heinz+St%C3%B6ckel+Werkzeugmaschinen+GmbH,+Herborn/Amtsgericht+Frankfurt+am+Main+HRB+18887",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With 35 employees we deliver about 30 machines per year and service about 800 machines.",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: email address, phone number, revenue estimate, headcount estimate, and 4 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "A revenue and a headcount estimate are on file for this company, in the full profile.",
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result and equity across every available year",
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "info@roemheld-moelle.de",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Requests came in by phone, email and fax and were jotted down on notes",
+    "url": "https://remberg.com/references/case-study-stockel",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: email address, phone number, revenue estimate, headcount estimate, and 4 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.",
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.",
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "Email notifications for new publications, people, addresses",
+    "url": "https://www.northdata.com/Heinz+St%C3%B6ckel+Werkzeugmaschinen+GmbH,+Herborn/Amtsgericht+Frankfurt+am+Main+HRB+18887",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "info@roemheld-moelle.de",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "en Stöckel Werkzeugmaschinen GmbH — Seit mehr als 20 Jahren vertrauen unsere Kunden den Präzisions-Flach- und Profilschleifmaschinen von STÖCKEL. Unsere Kernkompetenz umfasst sowohl den Bau standardisierter Flach- und Profilschleifmaschinen als auch den Bau von Sondermaschinen.",
+    "url": "https://www.stoeckel.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Products Stöckel Werkzeugmaschinen GmbH - stoeckel.de — Seit mehr als 20 Jahren vertrauen unsere Kunden den Präzisions-Flach- und Profilschleifmaschinen von STÖCKEL. Unsere Kernkompetenz umfasst sowohl den Bau standardisierter Flach- und Profilschleifmaschinen als auch den Bau von Sondermaschinen.",
+    "url": "https://www.stoeckel.de/en/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Stöckel — Supplier Stöckel Werkzeugmaschinen GmbH Herborner Straße 47 35745 Herborn +49 2772 9400-0 +49 2772 9400-0 Phone Message HomepageChatImprint",
+    "url": "https://en.industryarena.com/stoeckel",
+    "pass": 3
+   },
+   {
+    "quote": "„Qualität rechnet sich!“ – Stöckel setzt für hochpräzises ... — Jun 12, 2023 · Stöckel Werkzeugmaschinen GmbH in Herborn, Hessen, baut Schleifmaschinen für Hochpräzisionsanwendungen. In der klimakontrollierten Fertigung werden pro Jahr 25 bis 30 Anlagen für eine Marktnische produziert, in der bis auf den Mikrometer genau geschliffen werden muss (zum Vergleich, ein menschliches Haar misst im Schnit",
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "pass": 3
+   },
+   {
+    "quote": "Stöckel Werkzeugmaschinen GmbH — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/stockel-werkzeugmaschinen-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Technology Stöckel Werkzeugmaschinen GmbH — Seit mehr als 20 Jahren vertrauen unsere Kunden den Präzisions-Flach- und Profilschleifmaschinen von STÖCKEL. Unsere Kernkompetenz umfasst sowohl den Bau standardisierter Flach- und Profilschleifmaschinen als auch den Bau von Sondermaschinen.",
+    "url": "https://www.stoeckel.de/en/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Stöckel Werkzeugmaschinen - LinkedIn — Stöckel Werkzeugmaschinen | 545 followers on LinkedIn. Ihr Partner mit Schliff | Stöckel Werkzeugmaschinen GmbH is a machinery company based out of 47 Herborner Straße, Herborn, Germany.",
+    "url": "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Stöckel Werkzeugmaschinen GmbH - Implisense — Discover Stöckel Werkzeugmaschinen GmbH on Implisense, the B2B company information portal. Profile, contact details, news - everything at a glance!",
+    "url": "https://implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "en Stöckel Werkzeugmaschinen GmbH — The project is co-financed by the European Union under the ERDF program 2021–2027. Its goal is to create a highly precise machine with state-of-the-art control technology, enabling flexible and sustainable manufacturing. Through innovative automation and digital assistance systems, we are setting new standards for efficiency and future readiness.",
+    "url": "https://www.stoeckel.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Stöckel Werkzeugmaschinen GmbH: Register & Financials ... — Jul 13, 2022 · About Stoeckel Werkzeugmaschinen GmbH, based in Herborn, operates in the wholesale trade of machine tools and tools of all kinds. The company reports a balance sheet total of approximately 4.02 million euros for the 2024 fiscal year. The equity base was strengthened to 1,086,764.43 euros during the reporting year. Current a",
+    "url": "https://firmendata.com/en/company/wetzlar/HRB4130/stoeckel-werkzeugmaschinen-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Stöckel Werkzeugmaschinen GmbH - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements. The last published balance sheet total of the Stöckel Werkzeugmaschinen GmbH is 2021 at 4 M €. The difference compared to the previous year is +43.0%.",
+    "url": "https://implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-DE8RD1GF7205",
+    "pass": 3
+   },
+   {
+    "quote": "Heinz Stöckel Werkzeugmaschinen GmbH, Herborn, Germany — Cash on hand Cost of materials Earnings Earnings CAGR Employee number Equity Equity ratio Liabilities Number of public fundings per year Patents per year Pension provisions Real estate Receivables Return on equity Return on sales Revenue Revenue CAGR Revenue per employee Taxes Tax ratio Total assets Total public funding per year Trademarks p",
+    "url": "https://www.northdata.com/Heinz+Stöckel+Werkzeugmaschinen+GmbH,+Herborn/Amtsgericht+Frankfurt+am+Main+HRB+18887",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Stöckel Werkzeugmaschinen - LinkedIn Stöckel Werkzeugmaschinen | 545 followers on LinkedIn. Ihr Partner mit Schliff | Stöckel Werkzeugmaschinen GmbH is a machinery company based out of 47 Herborner Straße, Herborn, Germany.",
+    "url": "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Emanuel Hübler – Stöckel Werkzeugmaschinen | LinkedInStöckl Maschinen- und Gerätebau GmbH | LinkedInStöckel Werkzeugmaschinen on LinkedIn: #amb #grinding #stoeckelStöckel Werkzeugmaschinen on LinkedIn: #grinding #stoeckelStöckel Werkzeugmaschinen on LinkedIn: #grinding #stoeckel # ... Berufserfahrung: Stöckel Werkzeugmaschinen · Ort: Eschenburg · 71 Kontakte auf LinkedIn. Sehen Sie sich das Profil",
+    "url": "https://de.linkedin.com/in/emanuel-hübler-32a18b1b8",
+    "pass": 3
+   },
+   {
+    "quote": "Stöckel Werkzeugmaschinen - LinkedIn Stöckel Werkzeugmaschinen GmbH is a machinery company based out of 47 Herborner Straße, Herborn, Germany.",
+    "url": "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.stoeckel.de/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.industryarena.com/stoeckel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://sycotec.eu/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Liste_von_Werkzeugmaschinenherstellern",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://remberg.com/references/case-study-stockel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/remberg-gmbh/case-study/digital-asset-history-of-machines-in-service",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://firmendata.com/en/company/wetzlar/HRB4130/stoeckel-werkzeugmaschinen-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-herborn--DE8RD1GF7205",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Heinz+St%C3%B6ckel+Werkzeugmaschinen+GmbH,+Herborn/Amtsgericht+Frankfurt+am+Main+HRB+18887",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/emanuel-hübler-32a18b1b8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH",
+   "results": [
+    "https://www.stoeckel.de/de/",
+    "https://www.stoeckel.de/en/products/",
+    "https://implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-DE8RD1GF7205",
+    "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "https://firmeneintrag.creditreform.de/35745/6110052752/STOECKEL_WERKZEUGMASCHINEN_GMBH",
+    "https://www.wlw.de/de/firma/stoeckel-werkzeugmaschinen-gmbh-401141",
+    "https://www.maktekfuari.com/en/brand/stockel-werkzeugmaschinen-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH 日本 導入",
+   "results": [
+    "https://www.stoeckel.de/en/",
+    "https://www.stoeckel.de/en/products/",
+    "https://en.industryarena.com/stoeckel",
+    "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "https://www.maktekfuari.com/en/brand/stockel-werkzeugmaschinen-gmbh",
+    "https://stahlwille.com/ja_jp",
+    "https://schunkjapan.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.stoeckel.de/en/",
+    "https://www.stoeckel.de/en/technology/",
+    "https://sycotec.eu/en/",
+    "https://www.stollemachinery.com/",
+    "https://www.metso.com/contact/locations/",
+    "https://www.bausch-stroebel.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH Japan",
+   "results": [
+    "https://de.wikipedia.org/wiki/Liste_von_Werkzeugmaschinenherstellern",
+    "https://www.stoeckel.de/en/",
+    "https://www.stoeckel.de/en/products/",
+    "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "https://implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-DE8RD1GF7205",
+    "https://www.maktekfuari.com/en/brand/stockel-werkzeugmaschinen-gmbh",
+    "https://www.machinetools.com/ja/brands/stockel"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH manufacturing customer case study",
+   "results": [
+    "https://remberg.com/references/case-study-stockel",
+    "https://www.stoeckel.de/en/",
+    "https://www.casestudies.com/company/remberg-gmbh/case-study/digital-asset-history-of-machines-in-service",
+    "https://www.reitz-natursteintechnik.de/en/blog/customer-success-story-stoeckel-werkzeugmaschinen-1",
+    "https://remberg.com/de/kundenreferenzen/case-study-stockel",
+    "https://www.reitz-natursteintechnik.de/en/blog/success-story-stoeckel-part2",
+    "https://www.stoeckel.de/de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.servicenow.com/partners.html",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH founded funding employees revenue",
+   "results": [
+    "https://firmendata.com/en/company/wetzlar/HRB4130/stoeckel-werkzeugmaschinen-gmbh",
+    "https://implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-DE8RD1GF7205",
+    "https://www.northdata.com/Heinz+Stöckel+Werkzeugmaschinen+GmbH,+Herborn/Amtsgericht+Frankfurt+am+Main+HRB+18887",
+    "https://www.stoeckel.de/en/",
+    "https://rocketreach.co/stockel-gmbh-management_b419e749ff3856e6",
+    "https://www.stoeckel.de/en/about-us/",
+    "https://prospeo.io/c/stoeckel-grimmler-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Stöckel Werkzeugmaschinen GmbH",
+   "results": [
+    "https://note.com/topic/language_learning",
+    "https://note.com/tag/料理エッセイ",
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Stöckel Werkzeugmaschinen GmbH",
+   "results": [
+    "https://x.com/SHW_WM_Gmbh",
+    "https://x.com/",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/JULIANSTOECKEL",
+    "https://x.com/Fredstoeckel2",
+    "https://x.com/ChrisCotillo/status/2127945178929643538",
+    "https://x.com/financialjuice/status/2122407228061966687"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Stöckel Werkzeugmaschinen GmbH",
+   "results": [
+    "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "https://www.linkedin.com/company/stöckel-gmbh",
+    "https://de.linkedin.com/in/emanuel-hübler-32a18b1b8",
+    "https://de.linkedin.com/company/stöckl-maschinen-und-gerätebau-gmbh",
+    "https://www.linkedin.com/posts/stoeckel-werkzeugmaschinen-gmbh_grinding-stoeckel-granite-activity-6971362514039103488-Pl4x",
+    "https://www.linkedin.com/posts/stoeckel-werkzeugmaschinen-gmbh_amb-grinding-stoeckel-activity-6977224713781575680-u9S6",
+    "https://www.linkedin.com/posts/stoeckel-werkzeugmaschinen-gmbh_grinding-stoeckel-activity-6940998672914497536-BAS-"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Stöckel Werkzeugmaschinen GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH note 社長",
+   "results": [
+    "https://www.stoeckel.de/en/",
+    "https://www.stoeckel.de/de/ueber-uns/",
+    "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "https://implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-DE8RD1GF7205",
+    "https://www.xing.com/pages/stockelgmbh/employees",
+    "https://firmeneintrag.creditreform.de/35745/6110052752/STOECKEL_WERKZEUGMASCHINEN_GMBH",
+    "https://www.globalbankingandfinance.com/markets/note-st/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stöckel Werkzeugmaschinen GmbH X 投稿",
+   "results": [
+    "https://www.stoeckel.de/en/",
+    "https://www.stoeckel.de/en/products/",
+    "https://www.linkedin.com/company/stoeckel-werkzeugmaschinen-gmbh",
+    "https://www.roemheld-moelle.de/qualitaet-rechnet-sich-stoeckel-setzt-fuer-hochpraezises-schleifen-weiter-auf-guss/",
+    "https://implisense.com/en/companies/stoeckel-werkzeugmaschinen-gmbh-DE8RD1GF7205",
+    "https://en.industryarena.com/stoeckel",
+    "https://www.instagram.com/xtool.official/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）"
+ }
+}

@@ -1,0 +1,855 @@
+{
+ "name": "Tapmatic Corporation",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T22:27:29.548960+00:00",
+ "official_url": "https://www.tapmatic.com/",
+ "identified_by": "search:ddgs:google:Tapmatic",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "info@tapmatic.com",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@tapmatic.co.uk",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "info@tapmatic.com",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "label": "E-mail",
+    "value": "info@tapmatic.co.uk",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$950,000",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "802 W Clearwater Loop Rd, Post Falls, Idaho , US",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1952",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Tension Compression Tapping",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "has been the world leader in tapping attachments and tap holders, helping customers boost production, enhance thread quality, and extend tap life.",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer solutions for CNC self-reversing tapping, synchronized tapping, and high production tapping on automated or conventional milling and drilling machines.",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Products for Deburring",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", floating tool holder for CNC deburring works in both compression and extension allowing the cutting tool to follow the top edges or underside edges of the part. Eliminate tedious hand work for consistent results.",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Angle Heads, Spindle Speeders, Variable Axis Multi-Spindle Heads, Fixed Multi-Spindle Heads, and Specials.",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mark Johnson, President",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tapmatic Corporation’s Quality Management System is certified to the ISO 9001-2015 standard. Our Quality Policy... \"Tapmatic is a quality driven company, committed to total customer satisfaction, through teamwork, innovative design, and continuous improvement.\" describes our focus and commitment.",
+    "url": "https://www.tapmatic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tension Compression Tap Chucks",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Self-Reversing Manually Controlled Tapping Heads",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Cross Reference Discontinued Products",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Products Below By O.M.G.",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Coarse Vs Fine Threads",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Class of Threads, H Limits",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Find A Representative",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Tapmatic products are represented through an extensive agent network in more than 40 countries.",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Tapmatic Corporation’s Quality Management System is certified to the ISO 9001:2015 standard. Our Quality Policy: Tapmatic is a quality driven company, committed to total customer satisfaction, through teamwork, innovative design, and continuous improvement.",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "Find products, send an RFQ or purchase online.",
+    "url": "https://jp.raptorsupplies.com/c/machining/p/tapmatic-tapping-heads",
+    "pass": 3
+   },
+   {
+    "quote": "Tension Compression Tap Chucks",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Self-Reversing Manually Controlled Tapping Heads",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Cross Reference Discontinued Products",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Products Below By O.M.G.",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Coarse Vs Fine Threads",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Class of Threads, H Limits",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Find A Representative",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Today, Tapmatic products are represented through an extensive agent network in more than 40 countries.",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic Corporation’s Quality Management System is certified to the ISO 9001:2015 standard. Our Quality Policy: Tapmatic is a quality driven company, committed to total customer satisfaction, through teamwork, innovative design, and continuous improvement.",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Today, Tapmatic products are represented through our agents in more than 40 countries.",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our Tapping Attachments and Tap Holders are produced using highly automated equipment. Tapmatic Corporation is an ISO 9001 certified company. This guarantees you of our continued commitment to offering products of the highest quality.",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic Corporation has approximately",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Millers Close Industrial Estate",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "- Conversational Commerce for Industrial Parts",
+    "url": "https://jp.raptorsupplies.com/c/machining/p/tapmatic-tapping-heads",
+    "pass": 3
+   },
+   {
+    "quote": "Millers Close Industrial Estate",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail: info@tapmatic.com",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@tapmatic.co.uk",
+    "url": "https://www.tapmatic.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@tapmatic.com",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail: info@tapmatic.co.uk",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "TAPMATIC タッピングヘッド | Japan",
+    "url": "https://jp.raptorsupplies.com/c/machining/p/tapmatic-tapping-heads",
+    "pass": 3
+   },
+   {
+    "quote": "タップマチック社（TAPMATIC） | 株式会社六浦本店｜コーポレートサイト",
+    "url": "https://www.mutsuura-honten.co.jp/items/items-321/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Tapmatic Corporation - Tapmatic Corporation — \"Tapmatic is a quality driven company, committed to total customer satisfaction, through teamwork, innovative design, and continuous improvement.\" describes our focus and commitment.",
+    "url": "https://www.tapmatic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "TAPMATIC タッピングヘッド | 日本 — TAPMATIC タッピングヘッド オンラインで注文、または今すぐ見積もりをご依頼ください！ | NET30の支払い条件に対応 | 日本全国へ配送 | jp@raptorsupplies.com | +050 5865-4107",
+    "url": "https://jp.raptorsupplies.com/c/machining/p/tapmatic-tapping-heads",
+    "pass": 3
+   },
+   {
+    "quote": "TAPMATIC タップライター（TapWriter®） | 商品情報｜株式会社キャプ... — TAPMATIC タップライター（TapWriter®） TAPMATIC タップライター（TapWriter®） ドットマーキングタイプ CNCマーキングツール 特長 タップライターは工作機械上でマーキングをする工具です。 ワークの識別、トレーサビリティ向上の目的で開発されました。",
+    "url": "https://www.capind.co.jp/product/detail.php?id=102",
+    "pass": 3
+   },
+   {
+    "quote": "タップマチック社（TAPMATIC） | 株式会社六浦本店｜コーポレートサイ... — 当サイトの内容、テキスト、画像等の無断転載・無断使用・再複写を固く禁じます。",
+    "url": "https://www.mutsuura-honten.co.jp/items/items-321/",
+    "pass": 3
+   },
+   {
+    "quote": "TAPMATIC — 注 常用で連続使用の場合は、各モデルとも最高回転数の約 80%以内での使用を推奨します。また、ロールタップの場合は各モデルとも能力を 20 ~ 25%ダウンさせて選定する。",
+    "url": "https://meiyu-co.jp/wp-content/themes/httpdocs/assets/pdf/tapmaticxspdsm.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic Corporation - Tapmatic Corporation — Tapmatic, the world leader in the design and development of tapping attachments and tap holders, has been helping our customers increase production, improve thread quality and achieve the longest possible tap life since 1952.",
+    "url": "https://www.tapmatic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Company - Tapmatic Corporation — Our Quality Policy: Tapmatic is a quality driven company, committed to total customer satisfaction, through teamwork, innovative design, and continuous improvement. Quality and economic efficiency, innovation and reliability are what have made Tapmatic one of the world’s most recognized names for Tapping.",
+    "url": "https://tapmatic.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "TAPMATICモデル、販売、オークション、探し求める、販売店、販売代理... — ブランド TAPMATIC 会社 TIC AG - TAPMATIC International Corporation 場所 Schanzweg 1 Postfach 256 Pfäffikon ZH, Zurich 8330 スイス 向こうのローカル時間 この場所を地図で見る お問い合わせ担当販売員 お問い合わせ担当販売員 新しいツーリングモデル28 ツーリングは、もはやなさ ...",
+    "url": "https://www.machinetools.com/ja/brands/tapmatic",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Machining | Tapmatic self-reversing tapping heads ... — Jul 25, 2015 · Hello, I have been looking at these Tapmatic self reversing heads - Self-reversing CNC tapping attachments :: Tapmatic Does anyone on here have any experience - good/bad/indifferent - about them they would care to share? The idea of not needing to reverse the spindle on each hole would...",
+    "url": "https://www.practicalmachinist.com/forum/threads/tapmatic-self-reversing-tapping-heads.306845/",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic® #1 Gold - ITWProBrands — LPS® Instant Super Degreaser 2.0 - Automotive Shocks Manufacturing LPS® PreSolve® Rubber Molding Case Study LPS® DETEX® FoodLube Sugar Dissolving Fluid - Bakery (Cookies) LPS 1® Greaseless Lubricant - Industrial Knitting and Sewing LPS® BFX All Purpose Cleaner - Plastic Molding LPS® DETEX® Food Grade 3H Spray Grease - Food Production",
+    "url": "https://www.itwprobrands.com/product/tapmatic-1-gold",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic Corporation Revenue, Funding & Valuation — Tapmatic Corporation has revenue of $14,300,000, estimated valuation of $45,600,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic - Overview, News & Similar companies | ZoomInfo.com — View Tapmatic (www.tapmatic.com) location in Idaho, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/tapmatic-corp/37536071",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic - Crunchbase Company Profile & FundingTapmatic’s Competitors, Revenue, Number of Employees, Funding ...Annual Report on Tapmatic's Revenue, Growth, SWOT Analysis ...Tapmatic Corporation Information - RocketReachTapmatic Corporation - Tapmatic Corporation — Tapmatic is the world leader in the design and development company that offers a complete program of tools for CNC marking. Tapmatic’s",
+    "url": "https://www.crunchbase.com/organization/tapmatic",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic’s Competitors, Revenue, Number of Employees, Funding ... — Tapmatic’s Profile, Revenue and Employees. Tapmatic’s primary competitors include FlexArm, Wesco Production Tools, Roscamat Usa and 3 more.",
+    "url": "https://www.owler.com/company/tapmatic",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Report on Tapmatic's Revenue, Growth, SWOT Analysis ... — What is the company's size? (Annual sales and employees) Tapmatic's annual revenues are $1 - $10 million (see exact revenue data) Tapmatic's annual revenues are $1 - $10 million (see exact revenue data) What industry is the company in? Tapmatic is classified as operating in the Machine Shops; Turned Product; & Screw, Nut & Bolt Manuf",
+    "url": "https://incfact.com/company/tapmatic-postfalls-id/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Tapmatic Corporation Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic Corporation Revenue",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Tapmatic Corporation",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Tapmatic Corporation?",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic Corporation generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Tapmatic Corporation have?",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tapmatic Corporation | LinkedIn Tapmatic Corporation is a 3rd generation, family-owned manufacturing company. Since our establishment in 1952, Tapmatic has manufactured Tapping Attachments of the highest quality and efficiency. Our focus on Tapping Attachments and Tap Holders, and our commitment to research and development, have led to the granting of more than 30 patents in countries all over the",
+    "url": "https://in.linkedin.com/company/tapmatic-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Tapmatic UK Ltd - LinkedIn Tapmatic UK Ltd | 3 followers on LinkedIn. العربية (Arabic) বাংলা (Bangla) Čeština (Czech) Dansk (Danish) Deutsch (German) Ελληνικά (Greek ...",
+    "url": "https://www.linkedin.com/company/tapmatic-uk-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Tapping & Tooling Supplies Ltd | LinkedIn Tapping & Tooling Supplies Ltd | 4 followers on LinkedIn. UK master distributor of Tapmatic products providing a comprehensive repair service. We also supply spare parts, cutting fluid, arbors ...",
+    "url": "https://www.linkedin.com/company/tapping-&-tooling-supplies-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Tapmatic Corporation | Post Falls ID - FacebookTapping and Tooling Supplies t/a Tapmatic UK | FakenhamQuimatic Tapmatic | São Paulo SP - FacebookTAPMATIC 30X REVERSIBLE TAPPING HEAD - Hand Tools - FacebookTapmatic - The fastest way to tap on a manual machine... Try ...The Tapmatic Drill-n-Tap 50. A self-reversing tapping ...Tapmatic - Power Tools - Burlington, Connecticut - Facebook Jan 3, 2026 · ",
+    "url": "https://www.facebook.com/tapmaticcorp/",
+    "pass": 3
+   },
+   {
+    "quote": "Tapping and Tooling Supplies t/a Tapmatic UK | FakenhamQuimatic Tapmatic | São Paulo SP - FacebookTAPMATIC 30X REVERSIBLE TAPPING HEAD - Hand Tools - FacebookTapmatic - The fastest way to tap on a manual machine... Try ...The Tapmatic Drill-n-Tap 50. A self-reversing tapping ...Tapmatic - Power Tools - Burlington, Connecticut - Facebook Jan 3, 2025 · Tapping and Tooling Supplies t/a Tapmatic UK, F",
+    "url": "https://www.facebook.com/TapmaticUK1/",
+    "pass": 3
+   },
+   {
+    "quote": "Quimatic Tapmatic | São Paulo SP - FacebookTAPMATIC 30X REVERSIBLE TAPPING HEAD - Hand Tools - FacebookTapmatic - The fastest way to tap on a manual machine... Try ...The Tapmatic Drill-n-Tap 50. A self-reversing tapping ...Tapmatic - Power Tools - Burlington, Connecticut - Facebook Quimatic Tapmatic, São Paulo. 37,566 followers · 151 talking about this · 1 was here. Especialista na fabricação de ",
+    "url": "https://www.facebook.com/Quimatic.Tapmatic/",
+    "pass": 3
+   },
+   {
+    "quote": "TAPMATIC 30X REVERSIBLE TAPPING HEAD - Hand Tools - Facebook TAPMATIC 30X REVERSIBLE TAPPING HEAD - $150, in Bullhead City, Arizona. Browse similar Tools or message the seller to buy locally.",
+    "url": "https://www.facebook.com/marketplace/item/1081654078023625/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tapmatic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tapmatic.com/company.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.raptorsupplies.com/c/machining/p/tapmatic-tapping-heads",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capind.co.jp/product/detail.php?id=102",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mutsuura-honten.co.jp/items/items-321/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%BF%E3%82%BF%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B7%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.advics.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tapmatic.com/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capind.co.jp/product/detail.php?id=102",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/tapmatic",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tapmatic.com/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.practicalmachinist.com/forum/threads/tapmatic-self-reversing-tapping-heads.306845/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/tapmatic-corp/37536071",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/tapmatic",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/tapmatic",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/tapmatic-corp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tapmatic-uk-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tapping-&-tooling-supplies-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tapmaticcorp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TapmaticUK1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Quimatic.Tapmatic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/marketplace/item/1081654078023625/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Tapmatic",
+   "results": [
+    "https://www.tapmatic.com/",
+    "https://tapmatic.com/self-reversing-manually-controlled-tapping-heads.php",
+    "https://www.mcmaster.com/products/tapping-heads/manufacturer~tapmatic/",
+    "https://www.tapmatic.co.uk/index.php",
+    "https://www.amazon.com/tapmatic/s?k=tapmatic",
+    "https://www.mscdirect.com/product/details/90969023",
+    "https://www.tapematic.com/",
+    "https://ja.wikipedia.org/wiki/TRAUMATIC_極東探偵団"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Tapmatic 日本 導入",
+   "results": [
+    "https://www.tapmatic.com/",
+    "https://jp.raptorsupplies.com/c/machining/p/tapmatic-tapping-heads",
+    "https://www.capind.co.jp/product/detail.php?id=102",
+    "https://www.mutsuura-honten.co.jp/items/items-321/",
+    "https://meiyu-co.jp/wp-content/themes/httpdocs/assets/pdf/tapmaticxspdsm.pdf",
+    "https://www.capind.co.jp/product/search.php?mcd=TAPMATIC",
+    "https://www.tapematic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tapmatic 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ",
+    "https://www.tapmatic.com/",
+    "https://en.advics.co.jp/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.netapp.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tapmatic Japan",
+   "results": [
+    "https://www.tapmatic.com/",
+    "https://tapmatic.com/company.php",
+    "https://www.capind.co.jp/product/detail.php?id=102",
+    "https://www.machinetools.com/ja/brands/tapmatic",
+    "https://www.mutsuura-honten.co.jp/items/items-321/",
+    "https://www.capind.co.jp/product/search.php?mcd=TAPMATIC",
+    "https://www.tapematic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tapmatic manufacturing customer case study",
+   "results": [
+    "https://www.tapmatic.com/",
+    "https://tapmatic.com/company.php",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.practicalmachinist.com/forum/threads/tapmatic-self-reversing-tapping-heads.306845/",
+    "https://www.itwprobrands.com/product/tapmatic-1-gold",
+    "https://www.practicalmachinist.com/forum/threads/tapmatic-opinions.119499/",
+    "https://www.tapematic.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tapmatic white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.bartendersoftware.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tapmatic founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/tapmatic-corporation-revenue",
+    "https://www.zoominfo.com/c/tapmatic-corp/37536071",
+    "https://www.crunchbase.com/organization/tapmatic",
+    "https://www.owler.com/company/tapmatic",
+    "https://incfact.com/company/tapmatic-postfalls-id/",
+    "https://rocketreach.co/tapmatic-corporation-profile_b451681afc71a97c",
+    "https://www.tapmatic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Tapmatic",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/draft_bancho/n/n3bc0227529fd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Tapmatic",
+   "results": [
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/JonHeyman/status/2127483215006839099",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://help.x.com/zh-cn/using-x",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Tapmatic",
+   "results": [
+    "https://in.linkedin.com/company/tapmatic-corp",
+    "https://www.linkedin.com/company/tapmatic-uk-ltd",
+    "https://br.linkedin.com/company/quimatic-tapmatic-brasil",
+    "https://www.linkedin.com/company/tapping-&-tooling-supplies-ltd",
+    "https://br.linkedin.com/in/pacheco-quimatic-347575379",
+    "https://www.linkedin.com/in/mark-johnson-44a84049",
+    "https://uk.linkedin.com/in/chris-haynes-90908931"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Tapmatic",
+   "results": [
+    "https://www.facebook.com/tapmaticcorp/",
+    "https://www.facebook.com/TapmaticUK1/",
+    "https://www.facebook.com/Quimatic.Tapmatic/",
+    "https://www.facebook.com/marketplace/item/1081654078023625/",
+    "https://www.facebook.com/tapmaticcorp/photos/the-fastest-way-to-tap-on-a-manual-machine-try-one-for-yourselfwhohandtapsanymor/1751967788212260/",
+    "https://www.facebook.com/PennTool/videos/the-tapmatic-drill-n-tap-50-a-self-reversing-tapping-attachment-for-drilling-and/777750512632536/",
+    "https://www.facebook.com/marketplace/item/1129295213247455/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tapmatic note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tapmatic X 投稿",
+   "results": [
+    "https://www.tapmatic.com/",
+    "https://www.manualslib.com/manual/3768991/Tapmatic-30x.html",
+    "https://www.tapmatic.com/catalog_standard_chinese/index.html",
+    "https://www.mscdirect.com/product/details/00447441",
+    "https://x.com/L5_layton/status/2128800379022540983",
+    "https://x.com/twitcasting_jp/status/2100831269575868441",
+    "https://note.com/misosoup1853/n/n8836ce28f0b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索13回）"
+ }
+}

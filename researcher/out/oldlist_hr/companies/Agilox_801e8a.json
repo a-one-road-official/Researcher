@@ -1,0 +1,1259 @@
+{
+ "name": "Agilox",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-04T21:59:42.109336+00:00",
+ "official_url": "https://www.agilox.net/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Gewerbepark 3, Neukirchen bei Lambach, Oberösterreich 4671, AT",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Alle unsere Produkte verbindet, dass sie auf einer einzigartigen Software und Technologie Plattform basieren. Unabhängig vom Fahrzeugtyp profitieren AGILOX Nutzer daher von einer perfekten Abstimmung von Software, Mechanik, Sensorik und Aktorik.",
+    "url": "https://www.agilox.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Datenanalyse ist ein Schlüsselfaktor für den Betrieb und die Optimierung in der Industrie 4.0. AGILOX Analytics bietet Ihnen die Möglichkeit, Performance-Evaluierungen durchzuführen und so mögliche Herausforderungen im Prozess frühzeitig zu erkennen. Auch Wartungen gehen so einfach und schnell von der Hand.",
+    "url": "https://www.agilox.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Der AGILOX ONE ist der Allrounder unter den Autonomous Mobile Robots von AGILOX und ist besonders für Produktionsunternehmen, die Ihre Prozesse in der Intralogistik hochflexibel, aber trotzdem sicher und stabil organisieren müssen, die ideale Unterstützung. AGILOX AMRs bestechen mit dem omnidirektionalen Fahrkonzept, sodass sich der ONE auch durch schmale Gänge bewegen kann.",
+    "url": "https://www.agilox.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Der AGILOX OFL erweitert Ihre Möglichkeiten den Materialfluss zu automatisieren. Als wendiger und omnidirektionaler Freihub-AMR befördert er Paletten und kundenspezifische Ladungsträger bis zu 800 kg auf erhöhte Stationen mit bis zu 1,2 m Höhe. Dank der intelligenten Navigation kann er sich sicher in dynamischen Umgebungen bewegen und komplexe Materialflussprozesse autonom bewältigen.",
+    "url": "https://www.agilox.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie suchen eine Lösung zum Transport Ihrer Kleinladungsträger, die bis zu 300 kg wiegen? Wir haben genau das passende Produkt für Ihre Anforderungen. Der AGILOX ODM ist mit dem omnidirektionalen Fahrsystem geschaffen für den Kleinladungstransport und bewegt z.B. Dollies von A nach B. Überzeugen Sie sich selbst von unserem kleinsten AMR für ein Maximum an Flexibilität und höchste Effizienz.",
+    "url": "https://www.agilox.net/",
+    "pass": 1
+   },
+   {
+    "quote": "für praktische Demos, ausführliche AMR-Schulungskurse und kundenspezifische Live-Demos",
+    "url": "https://www.agilox.net/standorte/",
+    "pass": 1
+   },
+   {
+    "quote": "HR-, Finanz- und Marketing-Teams",
+    "url": "https://www.agilox.net/standorte/",
+    "pass": 1
+   },
+   {
+    "quote": "Im Januar 2024 eröffnete AGILOX einen neuen Standort in Paris, Frankreich, um die steigende Nachfrage nach autonomen mobilen Robotern (AMRs) zu bedienen. Diese Expansion stärkt die Präsenz von AGILOX im europäischen Raum, insbesondere in Westeuropa um flexibel auf die dynamischen Märkte der Region zu reagieren.",
+    "url": "https://www.agilox.net/standorte/",
+    "pass": 1
+   },
+   {
+    "quote": "Finden Sie Ihren persönlichen Ansprechpartner in Ihrer Nähe!",
+    "url": "https://www.agilox.net/standorte/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere autonomen und selbstgesteuerten Roboter sind echte Teamplayer, die permanent, selbstständig und proaktiv ihre Routen in Echtzeit für die gesamte Flotte optimieren. Einfache Bedienbarkeit und Skalierbarkeit stehen im Vordergrund der AGILOX-Idee. Möchten auch Sie ein Teamplayer bei AGILOX werden und uns im Vertrieb unserer einzigartigen Fahrzeuge mit X-SWARM TECHNOLOGY unterstützen?",
+    "url": "https://www.agilox.net/standorte/",
+    "pass": 1
+   },
+   {
+    "quote": "You are currently viewing a placeholder content from",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": ". To access the actual content, click the button below. Please note that doing so will share data with third-party providers.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Accept required service and unblock content",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "The Findustrial platform provides pricing logic, contract handling and fully automated billing – ensuring a smooth experience for both customers and the AGILOX team.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Predictable monthly costs",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Recurring, predictable revenue streams",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Easy scalability across product lines",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Recurring revenue now accounts for 45% of total revenue, up from 0%. Company valuation increased by 2.5x due to predictable cash flows.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Average customer lifetime value increased by 400%. Customer satisfaction scores improved from 7.2 to 9.1 out of 10.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "EaaS model enabled entry into 12 new countries where upfront capital requirements had previously been a barrier for customers.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide the operating system that enables manufacturers to build and scale Equipment-as-a-Service by connecting industry and finance.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX is a technology leader for Autonomous Mobile Robots (AMRs) for transportation processes in warehouse and production logistics. With over 1,600 AMRs in the field and a global customer base that includes Siemens, BMW, Bosch, and Daimler, AGILOX is one of the leading providers for small and large fleets of driverless transport systems.",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX has approximately",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of autonomous mobile robots designed to optimize warehouse transportation processes.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of autonomous mobile robots designed to optimize warehouse transportation processes. The company's technology utilizes decentralized swarm intelligence and omnidirectional drive systems, enabling automotive and logistics operations to automate material transport without central control infrastructure.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Other Commercial Products",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "This information is available in the PitchBook Platform. To explore AGILOX‘s full profile, request access.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "25-Apr-2023",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX’s primary industry is Machinery (B2B).",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Is AGILOX a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about PitchBook’s research process and data sources.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Source: PitchBook data plus approved external public sources.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "Value for Japanese Business Professionals",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX Analytics visualizes utilization rates and bottlenecks. Geberit discovered process issues early and improved efficiency by 15%.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While the specific founders are not public, AGILOX Services GmbH is a group of experts in logistics and robotics. The R&D team in Linz leads the technological innovation.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Led North American expansion since 2018. Unveiled the new OCF 750 product at MODEX 2024.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Automated pallet transport with AGILOX ONE. Achieved ROI in less than 2 years and improved logistics flexibility by 30% (per Andreas Fink).",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社関東機械センターは、AGILOX製品の日本国内における唯一の販売代理店です",
+    "url": "https://agilox.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東京・中央区に本社を置き、特殊車両の販売・リース・メンテナンスを中心に事業を展開しています",
+    "url": "https://agilox.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区晴海1丁目8-12",
+    "url": "https://agilox.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0053 東京都中央区晴海1丁目8-12 晴海アイランドトリトンスクエア オフィスタワーZ棟5階",
+    "url": "https://evort.jp/presenters/kantokikai/agilox",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東機械センターの担当より回答いたします",
+    "url": "https://evort.jp/presenters/kantokikai/agilox",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0053 東京都中央区晴海1丁目8-12 晴海アイランドトリトンスクエア オフィスタワーZ棟5階",
+    "url": "https://evort.jp/presenters/kantokikai/agilox/agilox-one",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社関東機械センターの担当より回答いたします",
+    "url": "https://evort.jp/presenters/kantokikai/agilox/agilox-one",
+    "pass": 3
+   },
+   {
+    "quote": "Value for Japanese Business Professionals",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese automakers can streamline parts supply. Retailers can automate inventory movement between stores. Public warehouses can compensate for labor shortages.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kiva Systems and Locus Robotics specialize in specific tasks. AGILOX has an advantage with its omnidirectional movement and infrastructure-free versatility. Unlike WEWO (for rugged environments), AGILOX is highly efficient on smooth floor surfaces. For Japanese companies, the ease of implementation and scalability are attractive.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Application to Japanese business",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本のビジネスマンにとって、労働力不足や物流コスト削減の課題解決に役立つソリューションです",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "日本の物流市場は、2024年問題（運転手労働時間規制）で労働力不足が深刻",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業（例：トヨタ）、物流企業（日本通運）、小売（イオン）は、運用コストを20％削減（Geberit事例）",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "日本語対応のウェブインターフェース（要確認）で、技術知識が少なくても操作可能",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "日本の自動車メーカーは、部品供給を効率化",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業にとって、導入の簡単さとスケーラビリティが魅力",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業は、AGILOXで倉庫や工場の物流を自動化",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "2025年秋のLogis-Tech Tokyoでデモ確認可能",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "パートナー（日本代理店未確認）経由のサポートも期待",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AGILOX（アギロックス） | AGF 無人フォークリフト | 関東機械センタ... — AGILOX（アギロックス）は群知能X-SWARMを搭載した自律移動ロボット（AMR）・無人フォークリフト。 中央サーバー不要のPlug & Perform設計で物流搬送を自動化します。 日本総代理店・関東機械センターが導入をサポート。",
+    "url": "https://agilox.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX社について | AGILOX（アギロックス） — AGILOXの導入コンサルティングから、デモンストレーション、設置・運用サポート、アフターサービスまで、ワンストップでサポートいたします。 名古屋・千葉に展示会場を設け、実機によるデモンストレーションをご覧いただけます。",
+    "url": "https://agilox.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX（アギロックス）「群知能」を備えた自動フォークリフト | 関東... — 通常のAGV導入では、ルートを確保するため、反射板や磁気テープ/誘導テープ等を貼り付ける必要がありますが、AGILOXは、反射板や磁気テープ等は一切必要とせず、初期導入時間を大幅削減、また、レイアウト変更に際しても柔軟に対応可能です。",
+    "url": "https://evort.jp/presenters/kantokikai/agilox",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX ONE | AGILOX（アギロックス）「群知能」を備えた自動フォーク... — 自動搬送ロボットシステム「AGILOX（アギロックス）」は、群知能による分散型の制御原理に従って自らの経路を計画することで、従来のAGVよりもはるかに高い柔軟性を実現します。",
+    "url": "https://evort.jp/presenters/kantokikai/agilox/agilox-one",
+    "pass": 3
+   },
+   {
+    "quote": "スリム型次世代AGF AMR式自動フォークリフト『AGILOX ONE』 — 中央制御サーバー不要で即運用可能な全方向駆動の自動フォークリフト 『AGILOX ONE』は、AMR式自動フォークリフトです 。 スワームインテリジェンス（群知能）を使用しているため、ソフトウェアのインストールや中央制御用サーバーの設置は不要です 。",
+    "url": "https://products.kanaden.co.jp/product/detail/1565/",
+    "pass": 3
+   },
+   {
+    "quote": "AMR & AGV: Autonomous Mobile Robots | AGILOX — To interact with AGILOX AMRs, it is not necessary to install an application. Using a conventional web browser, you can smartly and simply connect to any robot at any time, granting you full control over your fleet.",
+    "url": "https://www.agilox.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "製品一覧 | AGILOX（アギロックス） — AGILOX（アギロックス）AMR・無人フォークリフトの製品一覧。 万能型ONE、パワー型OCF、俊敏型ODM、多用途型OFLの4機種から、用途に合わせて最適なモデルをお選びいただけます。",
+    "url": "https://agilox.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Driverless Lifting system: Single & Double Scissor Lift | AGILOX — Available with various fork lengths, it meets a variety of specific requirements. As an all-rounder among AGILOX’s autonomous mobile robots, it provides production companies with ideal support in the flexible, safe, and stable organization of their intralogistics processes.",
+    "url": "https://www.agilox.net/en/product/agilox-one/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX（アギロックス）「群知能」を備えた自動フォークリフト | 関東... — 自動搬送ロボットシステム「AGILOX（アギロックス）」は、群知能による分散型の制御原理に従って自らの経路を計画することで、従来のAGVよりもはるかに高い柔軟性を実現します。",
+    "url": "https://evort.jp/presenters/kantokikai/agilox",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Agilox Uses Software & Services — Explore case studies featuring Agilox as the customer — learn how vendors and partners helped Agilox solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/agilox",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX Case Study: Movement-as-a-Service with EaaS — Many customers wanted flexible automation without upfront investments or maintenance risks. Traditional purchasing models slowed adoption and limited scalability. AGILOX needed a way to offer movement – not machinery – and reduce entry barriers for users.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX Case Study | Free Download — Discover how AGILOX, a global tech leader, is revolutionizing Automated Guided Vehicles with X-SWARM Technology. Download the case study how GrowthSquare accelerates their success!",
+    "url": "https://download.growthsquare.com/case-study-agilox",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: AGILOX achieves global, transparent AMR service ... — As a result, remberg provided Agilox with a transparent, global overview of all robots, leading to significantly accelerated service processes and higher customer satisfaction.",
+    "url": "https://www.casestudies.com/company/remberg-gmbh/case-study/from-paper-based-to-globally-connected-service",
+    "pass": 3
+   },
+   {
+    "quote": "AMR & AGV: Autonomous Mobile Robots | AGILOX — The AGILOX ONE is the all-rounder of the AGILOX Autonomous Mobile Robots and is the ideal solution for production companies that need to organize their material handling processes in a highly flexible, yet safe and stable way.",
+    "url": "https://www.agilox.net/en/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX Revenue, Funding & Valuation - prospeo.ioAGILOX 2026 Company Profile: Valuation, Funding & Investors ...AGILOX - 2026 Company Profile, Team, Funding, Competitors ...Agilox: Revenue, Competitors, Alternatives - growjo.comAgilox – Competitor List & Expansion Signals – 2026Agilox Stock Price, Funding, Valuation, Revenue & Financial ...Agilox - Crunchbase Company Profile & Funding — Funding Dat",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX 2026 Company Profile: Valuation, Funding & Investors ...AGILOX - 2026 Company Profile, Team, Funding, Competitors ...Agilox: Revenue, Competitors, Alternatives - growjo.comAgilox – Competitor List & Expansion Signals – 2026Agilox Stock Price, Funding, Valuation, Revenue & Financial ...Agilox - Crunchbase Company Profile & Funding — Information on valuation, funding, acquisitions, investors,",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX - 2026 Company Profile, Team, Funding, Competitors ... — Jul 23, 2026 · AGILOX was founded in 2017 and raised its 1st funding round 4 years after it was founded. Where is AGILOX located? AGILOX is headquartered in Vorchdorf, Austria.",
+    "url": "https://tracxn.com/d/companies/agilox/__VlFxlSQO5-Pw4PSSHBEgHZizbObTVOJVjWN_iC8gPIw",
+    "pass": 3
+   },
+   {
+    "quote": "Agilox: Revenue, Competitors, Alternatives - growjo.com — Agilox top competitors are wecotek, Sarcos Robotics and Prodomax Automation and they have annual revenue of $88.9M and 229 employees.",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "Agilox – Competitor List & Expansion Signals – 2026 — Discover Agilox's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/agilox",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AGILOX Case Study: Movement-as-a-Service with EaaS",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "How AGILOX Built Movement-as-a-Service with Findustrial",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Together with Findustrial, AGILOX created a subscription-based model that bundles hardware, service, updates and IoT monitoring into a single monthly fee.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "The Findustrial platform provides pricing logic, contract handling and fully automated billing – ensuring a smooth experience for both customers and the AGILOX team.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Value for manufacturers",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Partnering with Findustrial enables us to democratize both the technology and the access to it, ensuring that businesses of all sizes can leverage the benefits of autonomous robotics.\"",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner with Findustrial",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide the operating system that enables manufacturers to build and scale Equipment-as-a-Service by connecting industry and finance.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "For Equipment Operators",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "This platform is tailored for equipment buyers and operators who want to apply for flexible asset financing.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Findustrial specializes in EaaS | flexible-finanzierung.at covers all financing services beyond EaaS.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX Case Study | Free Download",
+    "url": "https://download.growthsquare.com/case-study-agilox",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX is a technology leader for Autonomous Mobile Robots (AMRs) for transportation processes in warehouse and production logistics. With over 1,600 AMRs in the field and a global customer base that includes Siemens, BMW, Bosch, and Daimler, AGILOX is one of the leading providers for small and large fleets of driverless transport systems.",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of autonomous mobile robots designed to optimize warehouse transportation processes.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of autonomous mobile robots designed to optimize warehouse transportation processes. The company's technology utilizes decentralized swarm intelligence and omnidirectional drive systems, enabling automotive and logistics operations to automate material transport without central control infrastructure.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese automakers can streamline parts supply. Retailers can automate inventory movement between stores. Public warehouses can compensate for labor shortages.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "450 Employees",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Recurring Revenue",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Many customers wanted flexible automation without upfront investments or maintenance risks. Traditional purchasing models slowed adoption and limited scalability. AGILOX needed a way to offer movement – not machinery – and reduce entry barriers for users.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Recurring, predictable revenue streams",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Recurring revenue now accounts for 45% of total revenue, up from 0%. Company valuation increased by 2.5x due to predictable cash flows.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "EaaS model enabled entry into 12 new countries where upfront capital requirements had previously been a barrier for customers.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "Join companies like AGILOX in building sustainable, recurring revenue through Equipment-as-a-Service.",
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At AGILOX",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of AGILOX?",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AGILOX have?",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX has 250 total employees.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "What is AGILOX’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for AGILOX is",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "Agilox: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX ONE, OCF, ODM, and OFL navigate narrow aisles (minimum 1m) with 360° rotation and translational movement. The OCF can lift up to 1500kg to a height of 1.6m.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Agilox",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AGILOX is an Austrian company revolutionizing logistics with ... May 11, 2025 · AGILOX is an Austrian company that is revolutionizing logistics with AI-driven Autonomous Mobile Robots (AMRs). Founded in 2008, it automates material transport in warehouses and factories, improving efficiency and safety.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOXは、AI駆動の自律移動ロボット（AMR）で物流を革新する企業 May 11, 2025 · AGILOXは、AI駆動の自律移動ロボット（AMR）で物流を革新するオーストリアの企業です。 2008年に設立され、倉庫や工場での資材運搬を自動化し、効率と安全性を向上。",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AGILOX is an Austrian company revolutionizing logistics with AI-driven Autonomous Mobile Robots (AMRs)🇦🇹｜MasaT. 武富 正人",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX is an Austrian company revolutionizing logistics with AI-driven Autonomous Mobile Robots (AMRs)🇦🇹",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX is an Austrian company that is revolutionizing logistics with AI-driven Autonomous Mobile Robots (AMRs). Founded in 2008, it automates material transport in warehouses and factories, improving efficiency and safety. For Japanese business professionals, it is a solution that helps address challenges such as labor shortages and logistics cost reduction. This guide provides an easy-to-understa",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX was founded in 2008 in Neukirchen bei Lambach, Austria (Headquarters: Upper Austria). It developed Intelligent Guided Vehicles (IGVs) in 2017, gaining attention in the AMR market. In 2023, it opened a new office in Linz (Techbase Linz) and also has a base in North America (Atlanta, Georgia). It raised tens of millions of euros in Series B funding (from Raiffeisen Invest, etc.). Global compa",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Value for Japanese Business Professionals",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese logistics market faces a severe labor shortage due to the 2024 problem (driver labor hour regulations). The AMR market is projected to grow to approximately 900 billion yen by 2030 (Yano Research Institute). AGILOX's AMRs transport pallets and small items in narrow aisles and dynamic environments. Operations start within 12 hours of installation, and additional vehicles can be set up ",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AMRs share their position and status in real-time, and the optimal vehicle automatically selects tasks. No central control is required, and obstacles are detected and avoided. Bosch has achieved zero logistics downtime.",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Omnidirectional Movement",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOXは、AI駆動の自律移動ロボット（AMR）で物流を革新する企業🇦🇹｜MasaT. 武富 正人",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOXは、AI駆動の自律移動ロボット（AMR）で物流を革新する企業🇦🇹",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOXは、AI駆動の自律移動ロボット（AMR）で物流を革新するオーストリアの企業です。2008年に設立され、倉庫や工場での資材運搬を自動化し、効率と安全性を向上。日本のビジネスマンにとって、労働力不足や物流コスト削減の課題解決に役立つソリューションです。この案内では、AGILOXの概要、特徴、ビジネス価値をわかりやすく解説します。",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOXは、2008年にオーストリア・ノイキルヒェン・バイ・ランバッハ（本社：Oberösterreich）に設立。2017年にIntelligent Guided Vehicles（IGV）を開発し、AMR市場で注目を集める。2023年にリンツ（Techbase Linz）に新オフィスを開設し、北米（アトランタ、ジョージア州）にも拠点。シリーズBで数千万ユーロを調達（Raiffeisen Invest等）。Geberit、Bosch、MAHLEなどグローバル企業が採用。2023年、AGILOX ODMがIFOY Awardを受賞。X-SWARM技術で、インフラ不要の柔軟な物流を実現する。",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "日本の物流市場は、2024年問題（運転手労働時間規制）で労働力不足が深刻。AMR市場は2030年までに約9000億円に成長予測（矢野経済研究所）。AGILOXのAMRは、狭い通路や動的環境でパレットや小型荷物を運搬。導入12時間以内で稼働開始、追加車両は15分で設定完了（MAHLE事例）。日本の製造業（例：トヨタ）、物流企業（日本通運）、小売（イオン）は、運用コストを20％削減（Geberit事例）。日本語対応のウェブインターフェース（要確認）で、技術知識が少なくても操作可能。",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "AMRsがリアルタイムで位置や状態を共有し、最適な車両がタスクを自動選択。中央制御不要で、障害物を検知・回避。Boschは、物流のダウンタイムをゼロに。",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX ONE、OCF、ODM、OFLは、360°回転と並進移動で狭い通路（最小1m）を航行。OCFは最大1500kgを1.6mまで持ち上げ。",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   },
+   {
+    "quote": "インフラ不要（Wi-Fiと電源のみ）。ウェブブラウザで制御、SAPや火災報知器と統合。Spitzは「マスターPC不要が決め手」と評価。",
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Machine Maker on X: \"Rockwell Automation to Acquire AGILOX to ... Rockwell Automation to Acquire AGILOX to Expand Autonomous Mobile Robot Business Rockwell Automation, has signed a definitive agreement to acquire Austria-based AGILOX, a manufacturer of autonomous mobile robots.",
+    "url": "https://x.com/themachinemaker/status/2124015873031888941",
+    "pass": 3
+   },
+   {
+    "quote": "amitush on X: \"$ROK acquires Austrian robotics firm AGILOX ... $ROK acquires Austrian robotics firm AGILOX, more than doubling its autonomous mobile robot business.",
+    "url": "https://x.com/NGLSHMUELI/status/2123026603068232041",
+    "pass": 3
+   },
+   {
+    "quote": "alldaystocks on X: \"$ROK Rockwell Automation to Acquire ... • Expansion: Combining AGILOX's autonomous forklifts with Rockwell's OTTO platform will expand its industrial robotics portfolio across North America and Europe. • Closing: Expected in fiscal Q2 2027, subject to regulatory approval and customary conditions. Financial terms were not disclosed.\"",
+    "url": "https://x.com/allday_stocks/status/2123024860448268556",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Agilox Profiles - Facebook View the profiles of people named Agilox. Join Facebook to connect with Agilox and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/public/Agilox/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILOX | Neukirchen bei Lambach - Facebook Oct 31, 2025 · Happy Halloween aus Neukirchen bei Lambach! 👻 Unser AGILOX OFL tauscht die übliche Routine gegen eine Grusel-Tour und hat sich mit Kürbissen und Spinnweben angefreundet.",
+    "url": "https://www.facebook.com/agiloxAMR/",
+    "pass": 3
+   },
+   {
+    "quote": "Agilox (@gilstones.2025) • Facebook, Connect with friends Agilox is on Facebook. Join Facebook to connect with Agilox and others you may know. Facebook gives people the power to share and makes the world more...",
+    "url": "https://www.facebook.com/gilstones.2025/",
+    "pass": 3
+   },
+   {
+    "quote": "Agilox è un sistema intelligente e modulare che può essere ... Non soltanto carichi di grandi dimensioni: grazie all'AGILOX Box Carrier One (BCO), è possibile movimentare in maniera del tutto autonoma anche box e carichi di dimensioni ridotte.",
+    "url": "https://www.facebook.com/CLSlogistica/videos/agilox-bco/2563230110604466/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agilox.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilox.net/standorte/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilox.net/standorte/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://agilox.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agilox.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evort.jp/presenters/kantokikai/agilox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evort.jp/presenters/kantokikai/agilox/agilox-one",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agilox.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agilox.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/agilox",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://download.growthsquare.com/case-study-agilox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/remberg-gmbh/case-study/from-paper-based-to-globally-connected-service",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/agilox-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/434880-46",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/agilox/__VlFxlSQO5-Pw4PSSHBEgHZizbObTVOJVjWN_iC8gPIw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/Agilox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/themachinemaker/status/2124015873031888941",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NGLSHMUELI/status/2123026603068232041",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/allday_stocks/status/2123024860448268556",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Agilox/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/agiloxAMR/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gilstones.2025/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CLSlogistica/videos/agilox-bco/2563230110604466/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Agilox 日本 導入",
+   "results": [
+    "https://agilox.jp/",
+    "https://agilox.jp/company/",
+    "https://evort.jp/presenters/kantokikai/agilox",
+    "https://evort.jp/presenters/kantokikai/agilox/agilox-one",
+    "https://products.kanaden.co.jp/product/detail/1565/",
+    "https://www.agilox.net/en/",
+    "https://www.mightycar.co.jp/agilox/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilox 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://agilox.jp/",
+    "https://agilox.jp/contact/",
+    "https://prtimes.jp/main/html/rd/p/000000018.000059827.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Agilox Japan",
+   "results": [
+    "https://agilox.jp/",
+    "https://www.agilox.net/en/",
+    "https://agilox.jp/products/",
+    "https://www.agilox.net/en/product/agilox-one/",
+    "https://evort.jp/presenters/kantokikai/agilox",
+    "https://www.rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+    "https://products.kanaden.co.jp/product/detail/1565/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilox manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/agilox",
+    "https://findustrial.io/en/reference/case-studies-agilox-movement-as-a-service/",
+    "https://download.growthsquare.com/case-study-agilox",
+    "https://www.casestudies.com/company/remberg-gmbh/case-study/from-paper-based-to-globally-connected-service",
+    "https://www.agilox.net/en/",
+    "https://remberg.com/references/agilox",
+    "https://growthsquare.com/case-studies/agilox-going-global/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilox white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.nutanix.com/partners/resellers",
+    "https://partner.vw.com/partner",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilox founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/agilox-revenue",
+    "https://pitchbook.com/profiles/company/434880-46",
+    "https://tracxn.com/d/companies/agilox/__VlFxlSQO5-Pw4PSSHBEgHZizbObTVOJVjWN_iC8gPIw",
+    "https://growjo.com/company/Agilox",
+    "https://compworth.com/company/agilox",
+    "https://www.cbinsights.com/company/agilox/financials",
+    "https://www.crunchbase.com/organization/agilox"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Agilox",
+   "results": [
+    "https://note.com/vueloo_blog/n/n032c4bf0c53d?hl=en",
+    "https://note.com/vueloo_blog/n/n032c4bf0c53d",
+    "https://note.com/dashboard",
+    "https://note.com/topic/language_learning",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/inuro/n/n4c0e865e210f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Agilox",
+   "results": [
+    "https://x.com/themachinemaker/status/2124015873031888941",
+    "https://x.com/NGLSHMUELI/status/2123026603068232041",
+    "https://x.com/allday_stocks/status/2123024860448268556",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/lukas_m_ziegler/status/2123115542105964684",
+    "https://x.com/lukas_m_ziegler/status/2124960788280426630"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Agilox",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Agilox",
+   "results": [
+    "https://www.facebook.com/public/Agilox/",
+    "https://www.facebook.com/agiloxAMR/",
+    "https://www.facebook.com/gilstones.2025/",
+    "https://www.facebook.com/CLSlogistica/videos/agilox-bco/2563230110604466/",
+    "https://www.facebook.com/techinsightspk/videos/agilox-has-unveiled-an-ai-powered-robot-that-can-automatically-load-pallets-into/1648043679593642/",
+    "https://www.facebook.com/agiloxAMR/photos/ihr-wollt-hinter-die-kulissen-von-agilox-blicken-und-seid-an-business-themen-int/1716903755808431/",
+    "https://www.facebook.com/aryzeautomation/videos/agilox-one-product-video/370489961364803/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilox note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.agilox.net/media/03-agilox_press-release_managment-change_en.pdf",
+    "https://www.agilox.net/en/",
+    "https://www.cbinsights.com/company/agilox/people",
+    "https://agilox.jp/",
+    "https://www.rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+    "https://agilox.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilox X 投稿",
+   "results": [
+    "https://www.agilox.net/en/",
+    "https://agilox.jp/",
+    "https://www.agilox.net/",
+    "https://www.rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+    "https://experience.agilox.tech/",
+    "https://agilox.jp/products/one/",
+    "https://x.com/AilogDesigne/status/2127886709228470564"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

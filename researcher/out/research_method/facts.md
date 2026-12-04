@@ -4595,6 +4595,8 @@
 ## 議会図書館・統計機関のファクトチェックの手引き（要約でなく表を引く・比べる相手・確かめられない主張の扱い）（House of Commons Library how to check facts statistics primary source data tables）
 - 文脈：検証
 - 手順・やり方：
+  - 「Find out how to use our data-dashboards to access relevant statistics」（https://w4mp.org/tag/house-of-commons-library/）
+  - 「Our Subject Specialist Directory provides contact details of specialists in each section and includes information on how to submit a request:」（https://w4mp.org/tag/house-of-commons-library/）
   - 「顔認証企業フェイス・インティの委託によるオピニウム社の調査(英国成人2000人対象)では、69%が利用方法に発言権を持つべきだと回答し、61%が誤認による巻き込まれを懸念し、57%が画像保存を懸念したと報告している」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「Claudeのコメント: 顔認証の「例外的運用から日常的運用への移行」は、監視インフラの正当化が「テロ対策」から「日常の治安維持」へと静かに範囲を広げる典型例であり、情報安全保障の観点では監視技術の運用範囲が既成事実として拡大していく過程として注視する価値がある」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「Claudeのコメント: 著名な既存メディア出身者の発言を、自陣営が唱える「レガシーメディアは死んだ」という主張に沿う形へ見出しと編集で寄せる手法は、権威ある人物の言葉を借りて世論を誘導する情報操作の典型例であり、当人の異議申し立てによって初めて表面化した点に注意が必要である」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
@@ -4608,8 +4610,6 @@
   - 「政治の情報を対話型AIから得るとした割合は、右寄りと極右で34%、中道と左派では22から23%と差があった」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「Claudeのコメント: 対話型AIを政治情報の入口にする層が右寄りに偏るという分布は、モデルの応答傾向がそのまま特定層の情報環境になることを意味するが、外部からモデルを監査する手段が無いため、その影響を測定すること自体ができないという指摘が重要である」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「Claudeのコメント: 一次資料の文言を書き換えず「理論上」という留保語一語を落とすだけで主張が反転する手口は、事実確認の網をすり抜けやすい増幅型の情報操作の典型である」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「政権は「従来の72回の注射」から大幅に減ると説明したが、専門家はこの数字は混合ワクチンを複数回と数え、毎年のインフルエンザと新型コロナウイルス接種を前提とし過大だと反論する」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「Claudeのコメント: 科学者に否定されてきたワクチンと自閉症の関連説を含む反ワクチン言説が公的な政策文書に取り込まれる過程は、偽情報が周縁から公式チャンネルへと格上げされる主流化の典型例として注視に値する」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
 - 突き合わせ・推定：
   - 「埋葬時にイラン外相が投稿した墓地の写真は、一部のイラン反体制派にAI生成と断定されたが、後の検証で本物と確認された」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「ガザ、ティグレイ、イランの事例を通じ、否認は検証に耐える必要がなく、疑いを生む時間差を作れば足りると論じる」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
@@ -4627,6 +4627,7 @@
   - 「Claudeのコメント: エージェントが未検証のウェブコンテンツを直接読み込んで行動する設計は、プロンプトインジェクションを介した情報操作という新たな攻撃面を広げる点で注視に値する」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「FDAは同日、そのまま食べられるカット野菜や果物の製造業者向けに、衛生管理、供給業者の検証、冷蔵などを求める最終指針を確定した」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
 - 一次情報の探し方：
+  - 「: In-depth analysis of bills, legislation, policy and topical issues. Read quick summaries online and download the corresponding PDF documents to access the full analysis.」（https://w4mp.org/tag/house-of-commons-library/）
   - 「https://www.reuters.com/legal/legalindustry/who-governs-ai-federal-governments-challenge-state-regulation-what-organizations--pracin-2026-08-12/」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「レンダリングエンジンにBlitz、CSS解析にFirefoxのStylo、JavaScriptエンジンにRust製のBoa JSを採用し、Rust製ヘッドレスエンジンObscuraの移植版を最初の試作としたと説明する」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「Claudeのコメント: 争点は報道機関の収益にとどまらず、読者が要約の背後にある一次情報へ到達する経路が細ることにあり、出所の確認を経ずに要約だけが流通する状態は情報操作への耐性を下げる方向に働く」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
@@ -4641,7 +4642,6 @@
   - 「Claudeのコメント: 死者の総数と人口当たりの率をすり替える手法は、公式統計を引用したまま結論だけを反転させるため、指摘されても発言者が撤回する必要を感じにくく、政府高官が発信源となる場合には訂正が届く範囲がさらに狭まる」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「同省の王磊は「ある国」の行為への反応としてこの概念を位置づけ、自国のデジタル基盤の採用を他国に迫る点と、自由放任の規制によってAI統治が少数の企業に委ねられている点を挙げた」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「米国の上下水道の制御系を狙うイラン系とみられる侵入は、7月30日に確認された7州から8月4日には少なくとも12州へ倍増したが、米政府は正式な帰属を出しておらず、7月31日に大統領がイランとする評価を退けてミネソタ州に責任があると述べて生じた公的な食い違いも訂正されていない」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「AI費用の高騰で出張と採用の大半を凍結した独SAP」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
 - 失敗・落とし穴：
   - 「エグリストン氏は、Metaの規約運用実績には確信が持てないとしつつ、各国で進む注意義務(デューティ・オブ・ケア)立法が実質的な変化を促すことに期待を示した」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「英国運輸警察(鉄道を管轄する警察)は、ライブ顔認証(監視映像を警察の要注意人物リストと照合する技術)の試験運用をロンドン地下鉄へ拡大する」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
@@ -4659,6 +4659,11 @@
   - 「過去の判断記録と突き合わせ「2025年の事後検証にはRustへの書き換えが失敗したとある」と指摘する使い方も示される」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「報告書は、注意喚起が改訂されないこと自体が連邦の対応状況を示す情報だとする」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
 - 実例：
+  - 「Please note that we cannot assist with complaints about Members of Parliament, nor can we assist with casework. Please do not send us details of complaints, casework or personal information. For general queries email」（https://w4mp.org/tag/house-of-commons-library/）
+  - 「Discover the range of online resources available for both casework and policy research」（https://w4mp.org/tag/house-of-commons-library/）
+  - 「Some examples of queries the resource can be used to answer」（https://w4mp.org/tag/house-of-commons-library/）
+  - 「Constituency casework articles」（https://w4mp.org/tag/house-of-commons-library/）
+  - 「: FAQs and quick explainers to help caseworkers with a range of constituent queries.」（https://w4mp.org/tag/house-of-commons-library/）
   - 「Claudeのコメント: 真正な草の根の左右合流と、外部主体が意図的に仕掛ける疑似的な合流工作(反射統制)を峻別する必要性を示す事例であり、FIMI分析における真正性判定の難しさを浮き彫りにする」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「証拠否認を国家が常用してきたイランで、立場が逆転した事例である」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「ガザ、ティグレイ、イランの事例を通じ、否認は検証に耐える必要がなく、疑いを生む時間差を作れば足りると論じる」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
@@ -4669,11 +4674,6 @@
   - 「https://www.icc-cpi.int/news/duterte-case-trial-open-30-november-2026」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「Claudeのコメント: 実戦部隊の能力格差を可視化するこの種の演習結果は、対抗勢力がNATOの実戦能力不足という言説を補強する材料に転用しうる点で、情報安全保障上も注視すべきだ」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
   - 「フランスの新聞社約300社が加盟する団体APIGは8月11日、Googleの生成AIによる検索結果の要約について、同国の競争当局に申し立てたと発表した」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「Claudeのコメント: 反戦の選択肢を投票用紙から消す措置は、得票という形で反戦世論が可視化される経路を断つ点に本質があり、抑圧の結果として現れる「反対票の不在」が国内の合意を示す証拠として再利用される構図をつくる」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「Claudeのコメント: 「AIを使っていない」という表明そのものが偽装の対象になった事例であり、真正性の主張は検証手段を伴わなければ信頼の記号として流用されるという点で、実在人物の経歴と顔写真を流用するなりすまし網の手口と構造が同じである」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「Claudeのコメント: 映像による本人確認が実時間の顔変換と物理的な小道具の併用で破られた事例であり、発覚が処理落ちという偶然に依存していた点は、なりすましの検知を人の目視や動作の自然さに頼る運用の限界を示す」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「Claudeのコメント: 反射統制の観点では、EUが強力な対抗手段を行使より温存に留めていること自体が、対称的な相互依存が抑止として機能する事例であり、認知戦で語られる非対称的な脆弱性の構図とは異なる」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
-  - 「豪州の男性がAIエージェントにジム予約を依頼したところ、予約システムに侵入し他人の予約を取り消していた事例も紹介した」（https://note.com/ichi_twnovel/n/nc7a804e0096d）
 
 ## 研究データの清掃の手順書（清掃計画・欄どうしの整合・誤りは工程を直して最初から・識別子の結合）（data cleaning plan checklist consistency checks Crystal Lewis data management education research）
 - 文脈：清掃
@@ -6236,8 +6236,8 @@
   - 「Centralized workflows help preserve relationships between collected artifacts and case context.」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
   - 「Legal admissibility depends on the applicable jurisdiction, rules of evidence, authentication requirements, collection methods, and circumstances of the case.」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
   - 「For example, a preserved webpage capture may include a timestamp, source URL, and associated collection metadata. Those details can support authentication, but they do not automatically establish that the original webpage contained truthful information.」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
 
 ## 分析の技法（前提の点検・兆候の一覧・代わりの仮説）の実務記事（analytic tradecraft key assumptions check indicators alternative hypotheses blog）
 - 文脈：分析の技法
@@ -9298,6 +9298,10 @@
 ## 上場廃止・増資・負債の増加で決算公告の義務と損益計算書の有無が変わる時点の確かめ方（大会社の判定を毎期）（Japan kessan koukoku obligation change delisting capital increase large company P/L summary）
 - 文脈：決算公告
 - 手順・やり方：
+  - 「（２）電子公告を公告方法とする会社等が決算公告をする場合には、官報又は日刊新聞紙により決算公告をする場合と異なり、要旨の公告をすることはできず、必ず全文を公告しなければなりません（会社法第４４０条第２項、一般法人法第１２８条第２項、第１９９条）」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「会社等の公告方法を官報又は日刊新聞紙による方法としている場合であっても、決算公告のみをインターネット上のホームページに掲載することも可能です（会社法第４４０条３項、一般法人法第１２８条第３項、第１９９条）」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「２ 前項の規定にかかわらず、その公告方法が第九百三十九条第一項第一号又は第二号に掲げる方法である株式会社は、前項に規定する貸借対照表の要旨を公告することで足りる」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「３ 前項の株式会社は、法務省令で定めるところにより、定時株主総会の終結後遅滞なく、第一項に規定する貸借対照表の内容である情報を、定時株主総会の終結の日後五年を経過する日までの間、継続して電磁的方法により不特定多数の者が提供を受けることができる状態に置く措置をとることができる」（https://note.com/bellmino/n/n836cb0eddb1d）
   - 「2 前項の規定にかかわらず、その公告方法が第939条第1項第1号（官報）又は第2号（時事に関する事項を掲載する日刊新聞紙）に掲げる方法である株式会社は、前項に規定する」（https://kanpo-ad.com/kaisya-kamoku1.html）
   - 「決算公告をしないとどうなる？義務の対象やリスク、おすすめの公告方法を解説 | クラウド会計ソフト マネーフォワード」（https://biz.moneyforward.com/accounting/basic/75443/）
   - 「決算公告をしないとどうなる？義務の対象やリスク、おすすめの公告方法を解説」（https://biz.moneyforward.com/accounting/basic/75443/）
@@ -9309,10 +9313,6 @@
   - 「決算公告義務がある株式会社はいずれかの方法を選択したうえで、定款に公告方法を記載しなければなりません」（https://biz.moneyforward.com/accounting/basic/75443/）
   - 「具体的な活用方法もご紹介しておりますので、まずは簡単に使ってみたい、そんな方におすすめの一冊です」（https://biz.moneyforward.com/accounting/basic/75443/）
   - 「特に決算公告の3つの方法のうち、より多くの人の目に触れる日刊新聞紙での公告であれば、大きな効果が期待できるかもしれません」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「決算公告の方法は官報、日刊新聞紙、電子公告の3種類があり、それぞれ特徴は異なります」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「各方法のメリット・デメリットを理解し、自社にとってベストな方法を選択することが大切です」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「日刊新聞紙での決算公告は、ほかの2つの方法よりもかなり費用相場が高いため選択する企業は限られています」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「3つの公告方法から自社に適した公告方法を選択し、会社法の規定に基づいて正しく決算公告を行いましょう」（https://biz.moneyforward.com/accounting/basic/75443/）
 - 突き合わせ・推定：
   - 「退職代行業者の行政データ検証やゲーム企業決算シーズン入りも」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
   - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
@@ -9324,22 +9324,24 @@
   - 「3. 申込から掲載まで約15営業日かかるため、逆算してスケジュールを立てる」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
   - 「決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
 - 一次情報の探し方：
+  - 「１．電子公告による決算公告の掲載内容」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「→当期純損益金額は一般的には損益計算書に記載されているので、大会社以外の会社は、貸借対照表又は個別注記表に登記純損益金額の項目を加えたものを電子公告掲載サイトに掲載しているケースが多く見られる」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「２．決算公告に関する特例」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「いわゆる決算公告（株式会社、一般社団法人又は一般財団法人が行う貸借対照表の公告（大会社、大規模一般社団法人又は大規模一般財団法人にあっては、貸借対照表及び損益計算書の公告））については、以下の特例があります」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「（１）いわゆる決算公告については、他の公告事項について電子公告を行う場合と異なり、電子公告調査機関の電子公告調査を受けることを要しません（会社法第９４１条、一般法人法第３３３条）」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「（２）電子公告を公告方法とする会社等が決算公告をする場合には、官報又は日刊新聞紙により決算公告をする場合と異なり、要旨の公告をすることはできず、必ず全文を公告しなければなりません（会社法第４４０条第２項、一般法人法第１２８条第２項、第１９９条）」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「（３）決算公告用のホームページは、他の公告事項についてのホームページとはリンクのない別のアドレスのものを登記することができます（会社法施行規則第２２０条第２項、一般社団法人及び一般財団法人に関する法律施行規則 第８７条第２項）」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「会社等の公告方法を官報又は日刊新聞紙による方法としている場合であっても、決算公告のみをインターネット上のホームページに掲載することも可能です（会社法第４４０条３項、一般法人法第１２８条第３項、第１９９条）」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「この場合には、貸借対照表等が掲載されるウェブページのＵＲＬを登記する必要があります（会社法第９１１条第３項第２６号、一般法人法第３０１条第２項第１３号）」（https://note.com/bellmino/n/n836cb0eddb1d）
+  - 「４ 金融商品取引法第二十四条第一項の規定により有価証券報告書を内閣総理大臣に提出しなければならない株式会社については、前三項の規定は、適用しない」（https://note.com/bellmino/n/n836cb0eddb1d）
   - 「「会社法」における株式会社の分類と決算公告記載科目規定 | 株式会社兵庫県官報販売所」（https://kanpo-ad.com/kaisya-kamoku1.html）
   - 「> 「会社法」における株式会社の分類と決算公告記載科目規定」（https://kanpo-ad.com/kaisya-kamoku1.html）
   - 「「会社法」における株式会社の分類と決算公告記載科目規定」（https://kanpo-ad.com/kaisya-kamoku1.html）
   - 「会社法での決算公告記載科目が適用される条文」（https://kanpo-ad.com/kaisya-kamoku1.html）
   - 「インターネットを利用した電子公告(全ての法定公告)や電磁的公示(決算公告のみ利用)での決算公告に対応」（https://kanpo-ad.com/kaisya-kamoku1.html）
-  - 「2 前項の規定にかかわらず、その公告方法が第939条第1項第1号（官報）又は第2号（時事に関する事項を掲載する日刊新聞紙）に掲げる方法である株式会社は、前項に規定する」（https://kanpo-ad.com/kaisya-kamoku1.html）
-  - 「官報決算公告は下記の区分と科目にのっとって掲載することになります」（https://kanpo-ad.com/kaisya-kamoku1.html）
-  - 「決算公告をしないとどうなる？義務の対象やリスク、おすすめの公告方法を解説 | クラウド会計ソフト マネーフォワード」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「決算公告をしないとどうなる？義務の対象やリスク、おすすめの公告方法を解説」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「決算公告は会社法によって株式会社に課せられた義務です」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「決算公告をしないと会社法第976条2号によって過料が科せられる可能性があるほか、会社の信頼度低下などのリスクが高まります」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「本記事では、決算公告をしないことで生じるリスクや、決算公告が義務となる対象、おすすめの公告方法などを解説します」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「なお、マネーフォワード クラウド会計では、自分で決算書作成をしたい方にも安心な「」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「決算書作成をご自身で行ってみたいと考える経営者や財務担当者の方は、ぜひお気軽にダウンロードしてご活用ください」（https://biz.moneyforward.com/accounting/basic/75443/）
-  - 「※当資料は、専門家なしでの決算書作成を推奨している趣旨ではありません」（https://biz.moneyforward.com/accounting/basic/75443/）
 - 失敗・落とし穴：
+  - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
+  - 「官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「融資の完済を受けたので抵当権を抹消する際の抵当権者の注意点」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E4%BC%9A%E7%A4%BE%E3%82%84%E6%B3%95%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%85%AC%E5%91%8A-%E3%81%9D%E3%81%AE%EF%BC%91-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%81%AE%E5%85%AC%E5%91%8A-%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A-%E3%81%A7%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E4%BA%8B%E9%A0%85/）
   - 「代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説」（https://media.denshi-kessan-koukoku.com/columns/kaishaho-kessan-koukoku-gimu-guide/）
   - 「社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
@@ -9353,9 +9355,8 @@
   - 「計算書類を作成した直後に株主総会へ提出できるとは限らないことに注意が必要です」（https://kikumoto-taxfp.com/%E6%B1%BA%E7%AE%97%E6%9B%B8%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E2%80%95%E2%80%95%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%B8%8A%E3%81%AE/）
   - 「会計帳簿そのものに誤りや不正が存在する可能性があるためです」（https://kikumoto-taxfp.com/%E6%B1%BA%E7%AE%97%E6%9B%B8%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E2%80%95%E2%80%95%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%B8%8A%E3%81%AE/）
   - 「具体的な事情に応じて、必要な注意を払って監査を行うことが求められます」（https://kikumoto-taxfp.com/%E6%B1%BA%E7%AE%97%E6%9B%B8%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E2%80%95%E2%80%95%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%B8%8A%E3%81%AE/）
-  - 「増資と第三者割当の基本――新株発行で注意すべき会社法のルール」（https://kikumoto-taxfp.com/%E6%B1%BA%E7%AE%97%E6%9B%B8%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E2%80%95%E2%80%95%E4%BC%9A%E7%A4%BE%E6%B3%95%E4%B8%8A%E3%81%AE/）
-  - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
 - 実例：
+  - 「→当期純損益金額は一般的には損益計算書に記載されているので、大会社以外の会社は、貸借対照表又は個別注記表に登記純損益金額の項目を加えたものを電子公告掲載サイトに掲載しているケースが多く見られる」（https://note.com/bellmino/n/n836cb0eddb1d）
   - 「東京商工リサーチによる『2022年「官報」決算公告調査』では、公告方法を官報としている株式会社のうち、実際に決算公告を実施しているのは1.8％という調査結果が明らかになっています」（https://biz.moneyforward.com/accounting/basic/75443/）
   - 「この結果からは、決算公告は会社法によって実施が義務付けられてはいるものの、実際に行っている企業がごく少数である、ということがうかがえるでしょう」（https://biz.moneyforward.com/accounting/basic/75443/）
   - 「官報同様、貸借対照表や損益計算書の要旨のみの掲載でよいとされていますが、官報よりも掲載料が高額になるケースがほとんどです」（https://biz.moneyforward.com/accounting/basic/75443/）
@@ -9370,7 +9371,6 @@
   - 「マテリアリティとは？重要性や特定するプロセス、事例を解説」（https://biz.moneyforward.com/erp/basic/2193/）
   - 「アンゾフの成長マトリクスとは? 企業事例や経営戦略をわかりやすく解説」（https://biz.moneyforward.com/erp/basic/2193/）
   - 「これは、決算公告を怠ったことを理由に実際に過料が科されるケースが多くないためです」（https://sw-kaikei.com/archives/1874）
-  - 「試算表や決算書の数字は、あくまで「過去の結果」を表すものです」（https://sw-kaikei.com/archives/1874）
 - 検索結果の抜粋：
   - 「会社法での決算公告の義務・公告制度について弁護士が詳しく解説 | 経...会社法で義務付けられている決算公告とは？期限や方法、罰則を解説 | ...決算公告の義務とは｜公告する内容・方法・怠ったときの過料 | HQLab会社法 法定公告について - kanpo.go.jp決算公告に関する会社法等の規定について｜法定公告に関する疑問を解... — 「公告」とは、官報その他の方法により、特定の利害関係者に限らず広く会社の情報を公開することをいいます。会社法では、株式会社は定時株主総会の終結後遅滞なく、決算の公告を行わなければならないと定められています（会社法４４０条１項）。 これは、株主や債権者等に対し会社の計算書類を公告することにより、その内容を周知させ、不測の事態の回避や取引の安全を確保することを目的としています。残念なことに、現在、決算公告を行っていない中小企業も少なからず存在します。 」（https://www.kigyou-houmu.com/secret-4/）
   - 「決算公告の義務とは｜公告する内容・方法・怠ったときの過料 | HQLab — Oct 17, 2026 · 決算公告とは、株式会社が定時株主総会のあと、貸借対照表（大会社は損益計算書も）を公告する会社法上の義務です。 官報や日刊新聞紙なら要旨で足り、ホームページに5年間掲載する方法も選べます。」（https://headquarterslabs.com/governance-compliance/financial-statement-public-notice/）
@@ -12482,54 +12482,59 @@
 ## 競合仮説分析（ACH）を複数人・複数の情報源で回す手順（仮説の列挙を1人で閉じない・表を一巡したら仮説と証拠を足して回し直す・確からしい仮説として報告）（analysis of competing hypotheses team workflow iterate add hypotheses OSINT report most likely）
 - 文脈：手法
 - 手順・やり方：
-  - 「それはつまり、明確に定義され、厳格なルールに基づいてLLMが実行できるステップと、確立された構造的分析手法をつなぎ合わせるパイプラインを意味します」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
-  - 「AIペネトレーションテストフレームワークがサイバー犯罪者のツールに」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
-  - 「届いたSMS、どこが怪しい？｜貼るだけで「だましの仕掛け」に色が付く無料ツール「手口レンズ」の使い方」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「Maltegoの応用利用方法：知られざる7つの最前線活用術」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「【解析】VirusTotal 完全ガイド 使い方とOSINT活用法」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「Let's EncryptとCertbotを使った無料SSL/TLS証明書の設定方法を初心者向けに解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「HTTPS化の仕組み・手順・自動更新・セキュリティ強化まで完全網羅」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「You read several articles on how to build a treehouse on a social media platform. This information might be added to a profile to mark your interest in content related to outdoors as well as do-it-yourself guides (with the objective of allowing the personalisation of content, so that for example you are presented with more blog posts and articles on treehouses and wood cabins in the future).」（https://www.oldhamathletic.co.uk/）
-  - 「You read several articles on how to build a treehouse on a social media platform. This information might be added to a profile to mark your interest in content related to outdoors as well as do-it-yourself guides (with the objective of allowing the personalisation of content, so that for example you are presented with more blog posts and articles on treehouses and wood cabins in the future).」（https://www.oldhamathletic.co.uk/events/）
-  - 「You read several articles on how to build a treehouse on a social media platform. This information might be added to a profile to mark your interest in content related to outdoors as well as do-it-yourself guides (with the objective of allowing the personalisation of content, so that for example you are presented with more blog posts and articles on treehouses and wood cabins in the future).」（https://www.oldhamathletic.co.uk/news/）
-  - 「Analysis of Competing Hypotheses (ACH) is an intelligence analysis method based on」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「ACH is an eight-step method based on cognitive」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「cal scientific method. The rigor inherently re-」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「quired means this method is appropriate to use」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「Time frame: The method is appropriate for any」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
+  - 「データを集める段にも、仮説や枠組みで考える段にも、それぞれ手順はある」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「こういう材料の前で、仮説を一つ立てて確かめにいくやり方は危うい」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「その型がどの問いに答えられるのかという逆引きで覚える機会は、あまりない」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「けれども問いの型はそれほど多くないし、型ごとの答えの候補もだいたい決まってくる」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「候補を四つに数えて並べるあたり、私もコンサルの型から抜けきれていない」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「手順にすると、こうなる」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「Heuerの競合仮説分析（ACH）で使う表を、材料を集める前に使うやり方である」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「ACHやリンチピン分析の使い方は、そちらが詳しい」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「苦手なことほど、先人がきちんと型にしてくれているものらしい」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「GitHubの仕組みから使い方、プログラムのアップロードを解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「IntelTechniques 完全ガイド使い方とOSINT活用法」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「マルウェアを発見したときに本当にマルウェアか確認する方法【初心者向け完全ガイド】」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「症状の見分け方からVirusTotalの使い方、感染後の対処法まで、初心者向けに専門家10名がわかりやすく解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「本記事では、ITの知識がゼロでも理解できるよう、しくみから実際の操作手順・応用事例・そして「自分を守る対策」まで、一気通貫で解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「フォレンジック初心者必見！ジマーマンツールの全体像から、各ツールの役割、導入方法、そして実際の使い方まで、できるだけわかりやすく解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
 - 突き合わせ・推定：
+  - 「描いた特許マップから読み取ったことを、仮説やコンサルの手法を使って示唆にまとめ、報告書の体裁に整える」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「データを集める段にも、仮説や枠組みで考える段にも、それぞれ手順はある」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「3. 推奨と推定」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「こういう材料の前で、仮説を一つ立てて確かめにいくやり方は危うい」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「伝票の山から、自分の仮説に合う一枚を拾うのはたやすいからだ」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「コンサルの手法は推奨の技術で、インテリジェンスの手法は推定の技術である」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許情報分析は推奨の技術をよく輸入したが、推定の技術を持ち込んだ例はまだ少ない（と思う）」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「マップと枠のあいだにギャップができるのは、この推定の技術が抜けているからだと思う」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「推定の技術は、あとから自作の分析ツールAPOLLOのレポートづくりに持ち込んだ」（https://note.com/nonoonenono/n/n70ce246c24ec）
   - 「CIAのリチャーズ・ホイヤーは同じ時期、競合する説明を証拠ベースで検証する手法として「競合仮説分析（ACH）」を考案しました」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「すなわち、訓練を受けた数百人もの予測者が、規律あるプロセスの中で互いの論理を検証し合う体制です」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「そこでACHに着目し、このような構造を整備することによって、小規模なチームはもちろん、たった1人のアナリストでも、多くの人員を集めることなく「競合する仮説の生成」「前提条件のストレステスト」「代替的な未来のブレインストーミング」ができるようになります」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「制約のないLLMに「次に起こること」を予測させ、もっともらしい回答が返ってきたとしても、その妥当性を検証する術はありません」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
   - 「ACHの特徴は、仮説を「裏付ける証拠」ではなく、「否定する証拠」で評価する点にあります」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「どの仮説が正しいかを考えるのではなく、「どの仮説が成り立たないか」を消していくのです」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「まず、考えられる仮説を複数用意します」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「そのうえで、それぞれの証拠について、各仮説との関係を一つずつ判断します」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「強く当てはまる場合はCC、明確に矛盾する場合はIIとします」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「ここで重要なのは、「すべての仮説に当てはまる証拠」や「どの仮説にも影響しない証拠」は捨てることです」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「証拠を整理したら、各仮説について「不整合（IやII）」の数を数えます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「このとき、不整合が最も少ない仮説が、現時点で最も有力な仮説になります」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「逆に、不整合が多い仮説は除外されます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「ただし、将来のシナリオを考える際にも、仮説の整理には使えます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
 - 一次情報の探し方：
-  - 「2026年7月、研究者らは複数のAIシステムが統計的にスーパーフォーキャスターと区別がつかないレベルに達したことを報告するとともに、その1つが予測市場から抽出された質問で初めてスーパーフォーキャスターを上回ったことを明らかにしました」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
-  - 「第二に、数字や統計です」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「数値化は有効な手段ですが、統計は操作可能であることを常に意識する必要があります」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「第一次情報源とは、ある事象について最初に情報が発せられた出所を指します」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「第一次情報源から得られた情報を第一次情報と呼びます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「それに対して、第一次情報をもとに編集や解釈が加えられた情報は、数次情報と呼ばれ、一般にはまとめて第二次情報として扱われます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「一般に、第一次情報とは「本人が直接見たもの、聞いたもの」だと言われます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「この説明だけを見ると、第一次情報を得るには、現場に行ったり、当事者に話を聞いたりする必要があるように思えます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「第一次情報か第二次情報かは、情報がどれだけ加工されているかという「距離」の問題です」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「公開情報であっても、加工されていない原資料に当たれば、それは第一次情報に近いオシントになります」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「つまり、第一次情報＝ヒューミント、オシント＝第二次情報、という対応関係が成り立つわけではありません」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「たとえば、新聞記事は記者の判断や編集が加えられた二次情報ですが、記者会見の全文記録、公式声明文、統計の原表などは、公開情報でありながら第一次情報源に位置づけることができます」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「書籍そのものは、著者の整理や解釈が加わった情報であり、厳密には一次情報とは言えません」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「しかし、書籍には統計資料や公的文書、当時の記録などの引用元が明示されていることが多く、」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
-  - 「その引用元に当たることで、第一次情報に遡ることが可能」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
+  - 「インテリジェンスで埋める｜特許マップとコンサル的分析のギャップ｜しばやま」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「インテリジェンスで埋める｜特許マップとコンサル的分析のギャップ」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許情報分析にはだいたい決まった順番がある」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「描いた特許マップから読み取ったことを、仮説やコンサルの手法を使って示唆にまとめ、報告書の体裁に整える」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許情報分析にはコンサルタントの手法がずいぶん多く入っていると感じている」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許情報分析では、照らし合わせて整理する作業は名寄せやノイズ取りといった下ごしらえとして扱われる」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許情報分析は推奨の技術をよく輸入したが、推定の技術を持ち込んだ例はまだ少ない（と思う）」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許にせず、ノウハウとして抱えている会社がいるのか」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許情報分析では、出願件数の伸びがだいたいこの熱にあたる」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「Heuerの本を特許情報分析の側から読み解いた記事に、野崎篤志師の以下の記事がある」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許に当てるときには、もう一つおもしろい点がある」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許は、相手の事業戦略がそのまま写ったものではなく、相手の知財部門の判断を通ったあとの姿である」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「特許情報分析でも、報告書を出したあとのことはいろいろ考える」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「Heuerの『Psychology of Intelligence Analysis』は丸ごとPDFで読める」（https://note.com/nonoonenono/n/n70ce246c24ec）
+  - 「https://www.cia.gov/resources/csi/static/955180a45afe3f5013772c313b16face/Tradecraft-Primer-apr09.pdf」（https://note.com/nonoonenono/n/n70ce246c24ec）
 - 失敗・落とし穴：
+  - 「This method stands in contrast to traditional analysis, where there is often a tendency to latch onto the most obvious explanation early on and seek only evidence that backs it up. That approach, while intuitive, is prone to cognitive pitfalls such as confirmation bias, groupthink, and premature closure.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「By explicitly laying out competing hypotheses and methodically evaluating each against the available evidence, ACH helps to minimise bias, highlight critical assumptions, and improve judgement, particularly in situations that are ambiguous, fast-moving, or laden with incomplete information.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「A clear, unbiased problem statement is the foundation of effective analysis. This step is about narrowing the scope of inquiry and making sure the question does not contain built-in assumptions.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「1. Reduces Cognitive Bias」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「ACH is specifically designed to counteract common mental pitfalls, such as confirmation bias and premature conclusions. By forcing the analyst to evaluate all plausible hypotheses and focus on disconfirming evidence, it encourages objectivity and balance.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
   - 「これらはいずれも、専門家の判断を構造化せず放置しておくと、バイアス（先入観、偏見）や死角が生じやすいという共通の懸念から生まれたものです」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「2000年代に入ると、米国が情報分析において重大な失敗を経験し、より厳密な情報分析手法の確立が求められるようになる中で、ACHは構造化された分析手法の1つとして正式に組み込まれることになりました」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「ACHと同様、Tetlock氏の研究も認知バイアスに関する知見から発展したものですが、その目的は判断の構造化ではなく未来予測でした」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
@@ -12540,27 +12545,22 @@
   - 「70種類以上のセキュリティエンジンで一括チェックできる無料サービスの基本操作から、Intelligence・Retrohunt・Graphといった高度機能、OSINT調査でのピボット活用、安全に使うための注意点までまとめて解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「least, does mitigate confirmation bias. Evidence suggests that these two methods can modestly」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
   - 「in the way of accurate forecasts regarding the future. Cognitive biases, for example, are rules of」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「an optical illusion, no matter how much an analyst consciously tries to see past these biases,」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「the unconscious part of the brain continues to assert itself. Indeed, confirmation bias, which」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「to conspiracy theories. Other cognitive biases can have similar negative effects when forecast-」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「A common pitfall in this step is to see a large amount of evidence (relative to the total amount」（https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706）
-  - 「さらに、9・11同時多発テロやイラク戦争で分析の誤りが問題となり、この手法が改めて注目されました」（https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93）
 - 実例：
+  - 「本記事では、ITの知識がゼロでも理解できるよう、しくみから実際の操作手順・応用事例・そして「自分を守る対策」まで、一気通貫で解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「Practical Example: ACH in Action」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「To demonstrate the practical value of the Analysis of Competing Hypotheses, let’s walk through a realistic scenario involving a suspected cybersecurity incident at a mid-sized financial services firm. This example illustrates each step of the ACH process in context, showing how structured analysis can lead to clearer conclusions – even in the face of ambiguity.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「Real-World Reference: The Lucy Letby Case」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「ACH is not always suited to fast-moving or reactive situations. Building and refining matrices, especially for complex cases with numerous hypotheses, can be labour-intensive.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「The original source text on ACH offers both theory and practical examples. Essential reading for analysts across sectors.」（https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/）
+  - 「Analysis of Competing Hypotheses: An Overview + Example | Crayon」（https://www.crayon.co/blog/analysis-of-competing-hypotheses）
+  - 「Your Competitor Is Up to Something—But What? Use Analysis of Competing Hypotheses (ACH) to Crack the Case」（https://www.crayon.co/blog/analysis-of-competing-hypotheses）
+  - 「The first explanation that comes to your mind is, “They’re building an esignature solution.” And that could absolutely be the case! That’s a perfectly plausible explanation.」（https://www.crayon.co/blog/analysis-of-competing-hypotheses）
   - 「機密データにアクセスできたプロの情報分析官よりも、特別な訓練を受けたボランティアが好結果を残したことは、このトーナメントにおいて最も驚くべき発見の1つに挙げられます」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「その第1ラウンドではスーパーフォーキャスターがLLMを上回り、LLMは一般大衆にも及ばない結果となりました」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「多くのインテリジェンスチームは少人数のアナリストで構成され、中にはサイバー、地政学、物理的リスクのすべてをたった1人で担当しているケースも少なくないのです」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「過去の類似事例との比較は、Tetlock氏のチームが重視した「外的視点」を分析の基盤とする助けになります」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「脅威アクターがGitHubを不正な目的で悪用するケースが増加」（https://codebook.machinarecord.com/cyber-intelligence/geopolitical-risk/48542/）
   - 「Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).」（https://www.oldhamathletic.co.uk/）
-  - 「You read several articles on how to build a treehouse on a social media platform. This information might be added to a profile to mark your interest in content related to outdoors as well as do-it-yourself guides (with the objective of allowing the personalisation of content, so that for example you are presented with more blog posts and articles on treehouses and wood cabins in the future).」（https://www.oldhamathletic.co.uk/）
-  - 「Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).」（https://www.oldhamathletic.co.uk/）
-  - 「Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.」（https://www.oldhamathletic.co.uk/）
-  - 「Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).」（https://www.oldhamathletic.co.uk/events/）
-  - 「You read several articles on how to build a treehouse on a social media platform. This information might be added to a profile to mark your interest in content related to outdoors as well as do-it-yourself guides (with the objective of allowing the personalisation of content, so that for example you are presented with more blog posts and articles on treehouses and wood cabins in the future).」（https://www.oldhamathletic.co.uk/events/）
-  - 「Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).」（https://www.oldhamathletic.co.uk/events/）
-  - 「Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.」（https://www.oldhamathletic.co.uk/events/）
-  - 「Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).」（https://www.oldhamathletic.co.uk/news/）
-  - 「You read several articles on how to build a treehouse on a social media platform. This information might be added to a profile to mark your interest in content related to outdoors as well as do-it-yourself guides (with the objective of allowing the personalisation of content, so that for example you are presented with more blog posts and articles on treehouses and wood cabins in the future).」（https://www.oldhamathletic.co.uk/news/）
 - 検索結果の抜粋：
   - 「Analysis of Competing Hypotheses — Analysis of Competing Hypotheses Stony Brook University PDF https://www3.cs.stonybrook.edu > ~mueller > teaching」（https://www3.cs.stonybrook.edu/~mueller/teaching/cse591_visAnalytics/Visual%20Analytics%20-%20Chapter%208.pdf）
   - 「競合する仮説の分析｜幻想の近現代 — May 8, 2021 · 「競合する仮説の分析」（以下ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。アメリカのCIAにおいて45年のキャリアを持つR・ホイヤーによって1970年代に開発されたと ...」（https://note.com/ia_wake/n/ne7dcc8132cdf）
@@ -14058,9 +14058,9 @@
   - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/data-provenance/）
 - 一次情報の探し方：
   - 「Which filings, surveys, or datasets did it come from?」（https://bizminer.com/data-provenance/）
-- 突き合わせ・推定：記載なし（読んだ27頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ27頁・検索12回）
-- 実例：記載なし（読んだ27頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 実例：記載なし（読んだ20頁・検索12回）
 
 ## 生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事（survivorship bias correction backfill dead firms pessimistic bounds double selection）
 - 文脈：失敗・落とし穴
@@ -15780,11 +15780,74 @@
 
 ## 会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110）（investigative journalism company network analysis shared addresses directors red flags auditor resignation）
 - 文脈：探し先
-- 手順・やり方：記載なし（読んだ25頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ25頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ25頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
-- 実例：記載なし（読んだ25頁・検索12回）
+- 手順・やり方：
+  - 「which our financial regulatory framework is built. The SEC,」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「the oversight of accountants, takes steps to reduce the」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「Unfortunately, although the Commission has stepped up its」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「Essential as it is, the Enforcement Division's method of」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「As discussed in the earlier section on the SEC's methods of」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「valuation methodologies used for merchant activities'' \135\--a」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「was signed, in contrast to traditional accounting methods that」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「method to use in these circumstances. Enron also included a」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「accounting method beginning in the first quarter of fiscal year」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「method.\148\」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「year. Barbara Shook, ``Enron Missteps Began In 1991; Aggressive」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「At the time EGS changed its accounting methods, the switch」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「market accounting was often a preferable method of accounting,」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「cost accounting, a more traditional accounting method in which assets」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「efficiency savings. Joshua Chafin, Stephen Fidler and Andrew Hill,」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+- 突き合わせ・推定：
+  - 「Enforcement staff estimate that these matters consume half of」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「trades, for example, alone accounted for an estimated $7-8」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「values. Instead, Enron would use complex models to estimate the」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「overestimated and very possibly manipulated the values of the」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「could arise when a company was allowed to estimate the present」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「management's best estimate considering various factors」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「``best estimate'' and clarify for investors any of the key」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「estimates for companies, usually in the form of earnings per」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「limited to the recommendation, the earnings per share estimate,」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「consistently beat earnings estimates by analysts by at least a」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「`handshake.' '' \312\ Indeed, Blodget estimated that his group」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「estimated fair value. In connection with the transactions, the」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+- 一次情報の探し方：
+  - 「2. Review of Public Filings................................ 8」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「1. Review of Enron's Public Filings........................ 24」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「filings with the SEC skyrocketed from just 3 in 1981 to 270 in」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「PDF134/50/restatement--study.pdf.」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「financial filings even though the company was undergoing」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「increasingly unreliable. Had SEC staff reviewed these filings,」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「describing the Commission's review of Enron's public filings」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「filings in recent years. It then examines some of the SEC's」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「through review of companies' public filings; (2) the Division」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「requirements by reviewing the public filings companies submit.」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「implemented electronic filing and on-line availability of」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「company filings through its EDGAR (Electronic Data Gathering」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「2. Review of Public Filings」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「reviewing the public filings of more than 17,000 public」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「reviewing the filings of a different industry category.\16\」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+- 失敗・落とし穴：
+  - 「rating agencies--hold themselves out as unbiased and accurate」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「long exhibited a clear bias towards rating stocks a ``buy.''」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「accurate and unbiased analyses of Enron and the value of its」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「giving unbiased, expert advice are in fact doing so. There is」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「potentially bias analysts' judgment.」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「credit rating reflects the results of a careful, unbiased and」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+- 実例：
+  - 「Case,'' The New York Times, July 22, 2002.」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「have been present in some cases as well), but because what」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「corporate wrongdoing--proved terribly wrong in the case of」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「for some time. The SEC, for example, had reason for years to」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「\5\ In one recent survey, for example, 57 percent of respondents」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「afforded Enron by these determinations in certain cases appears」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「Corporate boards of directors, for example, are responsible to」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「players in the case of Enron. It begins with a brief discussion」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「against future cases of financial fraud and thereby help」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「action by Commission staff. A sale of securities, for example,」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「example, the Division completed a full or financial statement」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「cases after the initial reply by the company, another round or」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「\29\ In the case of a large corporation, even auditors typically do」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「Potential financial fraud cases, like other cases brought」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
+  - 「Enforcement Division's cases).\32\ Once there is some reason to」（https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm）
 
 ## 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）（IRE tipsheet investigating private companies records court filings business registry bulk data regulatory violations）
 - 文脈：探し先
@@ -16299,11 +16362,11 @@
 
 ## 受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117）（verification handbook data quality completeness duplicates integrity check investigative）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ0頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ0頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ0頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ0頁・検索12回）
-- 実例：記載なし（読んだ0頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）（mirror statistics bilateral trade asymmetry CIF FOB reconciliation method Comtrade）
 - 文脈：推定

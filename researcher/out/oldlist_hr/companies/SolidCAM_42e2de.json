@@ -1,0 +1,1182 @@
+{
+ "name": "SolidCAM",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T21:46:39.892866+00:00",
+ "official_url": "https://www.solidcam.com/",
+ "identified_by": "search:ddgs:google:SolidCAM",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都千代田区飯田橋2-18-4",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "207 Pheasant Run, Newtown, Pennsylvania 18940, US",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1984",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Training Courses & Resources",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SolidCAM delivers CAM software for CNC machining in one integrated system built to support faster programming and more consistent output.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by more than 22,000 manufacturers worldwide, it supports milling, turning, mill-turn, and Swiss machining while helping reduce cycle time and improve tool life through patented iMachining technology.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SolidCAM runs directly inside SOLIDWORKS, Solid Edge, and Autodesk Inventor, so that programmers can create machining operations in the same CAD environment as the model. Full associativity in CAD design enables model changes to automatically update related CAM operations, reducing rework.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SolidCAM Post-Processors generate customized, ready-to-run G-code for the target machine, controller, and format. With support for controller-specific formats, machine kinematics, and built-in machine simulation, they help reduce manual edits and improve output consistency before machining begins.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "View Custom CNC Post Processors",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SolidCAM supports turning and advanced mill-turn workflows in the same CAM system, helping shops program combined operations without splitting milling and turning into separate environments.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SolidCAM also supports Swiss-type machining with tools for synchronized operations, simulation, and the control needed for complex small-part production.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get direct access to certified U.S.-based CAD/CAM professionals with hands-on machining experience and practical CNC programming knowledge.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Awesome product! Period. Gives you total control over tool paths without any manual editing. Been programming...",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SolidCAM is an awesome product that we use every day. iMachining in particular is very efficient and...",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I have to say, I have had many software products over the years — CAE, CAD, CAM as well as advanced technical...",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "JIMTOF 2026 in Tokyo provided an excellent opportunity for the SolidCAM team to connect with leadingCNC machine-tool manufacturers and technology partners, explore the latest manufacturing innovations,and strengthen industry…",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3DEXPERIENCE World 2027 is the premier annual user event for designers, engineers, manufacturers, and b...",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CNC lathe programming begins with controlling cutting tools around a rotating workpiece, but modern machines often add live tooling, sub-spindles, multiple turrets, and Swiss-type configurations.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "（https://www.cadjapan.com/products/items/solidcam/）",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "参照元：CAD Japan.com／大塚商会（https://www.cadjapan.com/products/items/solidcam/user_case.html）",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.cadjapan.com/products/items/solidcam/",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.openmind-tech.com/jp/cam/product-overview/",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.autodesk.com/jp/products/fusion-360/overview",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "引用元：SprutCAM Tech公式サイト",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://sprutcam.com/ja/",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "Windows11 Pro",
+    "url": "https://tactx.co.jp/fs/solidcam/",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercam is one of the oldest companies in the PC-based CAD/CAM industry. The company was built on the concept of providing an inexpensive PC-based CAM system at a time when …",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "GibbsCAM® is a state-of-the-art, PC-based computer-aided manufacturing (CAM) system for programming computer numerically controlled (CNC) machine tools. GibbsCAM is organized as a single application. The base package's capabilities can be …",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "NCG CAM Solutions Ltd Established in Cambridge, UK, NCG CAM Solutions Ltd provides CAM software solutions, offering all the tools needed to manufacture prototypes, models, moulds, dies, patterns and finished …",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM Start Up Programme",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Cimco Edit – Professional",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Cimco DNC – Professional",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM UK Helps Astec Precision Engineering Unlock Full Potential of Their Powerful Sliding Head Lathes.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "“By integrating SolidCAM into our manufacturing workflow, we’ve unlocked the full performance potential of our Sliding Head machines. SolidCAM’s advanced manufacturing technology allows us to run optimised high efficiency toolpaths that maximise metal removal rates while maintaining exceptional process stability.”",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM UK Empowers High‑Precision D.A.R.L Engineering to Machine Faster, Smarter, and Without Compromise.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "“The software is practical and has plenty of functionality. This was a must due to the complexity of the parts to be machined . . .”,",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM UK Helps Olympus Engineering Produce Ventilator Parts in the Fight Against COVID-19.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "“By using strategies such as iMachining, we have been able to produce parts faster and get more parts to the customer . . .”,",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Tom Pedley, Head of Offline Programming,",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "“Ease of use has been proven by how quickly our programmers have implemented SolidCAM 5 axis Simultaneous milling in practice. Using SolidCAM Machine Simulation has also enabled us to increase the safety of 5 axis toolpaths; we can first simulate machining on a PC with the virtual model. I cannot fault SolidCAM; I think it’s fantastic!”,",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing the ‘Best-in-Class’ CAM Solution for Education.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Engineering Company Reduces Cycle Time Using iMachining by SolidCAM.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "“We have found iMachining to be a very powerful tool in reducing programming and cycle times, especially since upgrading to 3D. To see the increased metal removal rates is most encouraging and greatly increases our competitiveness in the industry.”",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Dawson Precision Components Ltd",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "“IMachining has enabled us to make parts that we would otherwise have really struggled with due to the nature of their shape and lack of workholding options. Before using iMachining we used to get through lots of this type of cutter, because much of our work demands the use of them to cut intricate features, but it was always very unpredictable as to when the cutter would break . . . ”",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Professional Supply Chain Partner sees SolidCAM as an Asset to their Business.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Sheet Metal Work Sub-Contractor Reduces Cycle Time Using iMachining by SolidCAM.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Rob Wilks, Production Engineering Manager,",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM's growth is driven by its unmatched dedication to successful customers and providing the most advanced machining technology in the industry. Founded in 1984 by Dr. Emil Somekh, SolidCAM's strategy of integrating with the most popular CAD systems has created tremendous growth and established SolidCAM as the ultimate solution for integrated CAM systems.",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SERVPRO of Winter Park",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Beco Soluciones De Aire Comprimido Sl",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM USA has approximately",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Shop Floor Management Software",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by more than 22,000 manufacturers worldwide, it supports milling, turning, mill-turn, and Swiss machining while helping reduce cycle time and improve tool life through patented iMachining technology.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real Machinists. Real Results. Real Reviews.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From small shops to global manufacturers, see what our customers are saying about SolidCAM.",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "JIMTOF 2026 in Tokyo provided an excellent opportunity for the SolidCAM team to connect with leadingCNC machine-tool manufacturers and technology partners, explore the latest manufacturing innovations,and strengthen industry…",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3DEXPERIENCE World 2027 is the premier annual user event for designers, engineers, manufacturers, and b...",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "JIT Manufacturing, Inc.社",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "GibbsCAM® is a state-of-the-art, PC-based computer-aided manufacturing (CAM) system for programming computer numerically controlled (CNC) machine tools. GibbsCAM is organized as a single application. The base package's capabilities can be …",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM Shop Floor Suite",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "“By integrating SolidCAM into our manufacturing workflow, we’ve unlocked the full performance potential of our Sliding Head machines. SolidCAM’s advanced manufacturing technology allows us to run optimised high efficiency toolpaths that maximise metal removal rates while maintaining exceptional process stability.”",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Richard Hogg, Manufacturing Leader,",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Krastimir Popov, Senior Lecturer in Manufacturing at CES (Computing & Engineering Science),",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Break and Clutch Manufacturer sees SolidCAM as an Asset to their Business.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Surgical and Orthopaedic Instrument Manufacturer Reduces Cycle Time Using iMachining by SolidCAM.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading Designer and Manufacturer of Competition Clutches and Flywheel Kits Reduces Cycle Time Using iMachining by SolidCAM.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Fall Bank Industrial Estate",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Cnc Machining, Additive Manufacturing, Swiss Machining, Cam Software, Imachining",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "SolidCAM Strengthens Industry Partnerships at JIMTOF 2026 in Tokyo",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "JIMTOF 2026 in Tokyo provided an excellent opportunity for the SolidCAM team to connect with leadingCNC machine-tool manufacturers and technology partners, explore the latest manufacturing innovations,and strengthen industry…",
+    "url": "https://us.solidcam.com/",
+    "pass": 1
+   },
+   {
+    "quote": "引用元HP：CAD Japan.com（大塚商会）",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "（https://www.cadjapan.com/products/items/solidcam/）",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "参照元：CAD Japan.com／大塚商会（https://www.cadjapan.com/case/solidcam/yoshiizumi.html）",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "参照元：CAD Japan.com／大塚商会（https://www.cadjapan.com/products/items/solidcam/user_case.html）",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "販売代理店である大塚商会を通じて、",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区飯田橋2-18-4",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.cadjapan.com/products/items/solidcam/",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM - タクテックス株式会社",
+    "url": "https://tactx.co.jp/fs/solidcam/",
+    "pass": 3
+   },
+   {
+    "quote": "機能の詳細を確認したい場合は、画面右上の「？」マークをクリックすることで、わかりやすい日本語ヘルプが表示されます",
+    "url": "https://tactx.co.jp/fs/solidcam/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM 機能紹介（ソリッドキャム 機能紹介） | CAD Japan.com（大塚商会） | 製品",
+    "url": "https://www.cadjapan.com/products/items/solidcam/function.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SolidCAM - CNCプログラミング用のCAMソフトウェア。 — SolidCAM - SolidWorksのためのCAM SolidCAMは、主要なCADプラットフォームとのシームレスなシングルウィンドウCAMソフトウェア統合を提供します：SOLIDWORKS®、Solid Edge®、Autodesk Inventor®。すべての加工オペレーションは、使い慣れたCAD環境で直接定義、計算、検証することができ、時間のかかるエラーの ...",
+    "url": "https://www.solidcam.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAMの評判と導入前に知っておきたい機能について紹介｜CAD/CAM-Z — SolidCAMの導入事例 吉泉産業（株） 導入前 自社で部品加工まで一貫して対応していましたが、CNC機の操作盤による手打ちプログラム作成に時間がかかり、生産性が課題だったため、多品種部品への対応や稼働率の向上を目的に、CAMの導入を検討していました。 導入後 iMachiningの導入により、 加工 ...",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM - タクテックス株式会社日本 - SolidCAM中小企業から大手まで！SolidCAM導入で生産性を向上させる方法SolidCAM（ソリッドキャム） | CAD Japan.com（大塚商会） | 製品SolidCAM（ソリッドキャム） | 大塚商会 — SOLIDWORKS認定ゴールド製品 CAMシステムSolidCAMは、国内で最も活用されている3D CADである「SOLIDWORKS」と完全一体化したCAMシステムです。 My SolidCAM の使い始め お客様アカウントの登録 販売代理店／パートナー／スタッフアカウントの登録 Telephone Country --- Please Select --- Afghanistan Åland Islands Albania Algeria American Samoa Andorra Angola Anguill",
+    "url": "https://tactx.co.jp/fs/solidcam/",
+    "pass": 3
+   },
+   {
+    "quote": "日本 - SolidCAM — My SolidCAM の使い始め お客様アカウントの登録 販売代理店／パートナー／スタッフアカウントの登録 Telephone Country --- Please Select --- Afghanistan Åland Islands Albania Algeria American Samoa Andorra Angola Anguilla Antarctica Antigua and Barbuda Argentina Armenia Aruba Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Barbados Belarus Belgium ...",
+    "url": "https://www.solidcam.com/ja/reseller-network/日本/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業から大手まで！SolidCAM導入で生産性を向上させる方法 — Mar 10, 2025 · 以下では、企業規模別の目線から、導入の注意点や効果を最大化するためのアプローチ、そしてトレーニングとサポートについて点検していきます。 どの企業に最適か？ 中小企業から大手企業まで SolidCAMの導入メリットは企業規模を問いません。",
+    "url": "https://www.capa.co.jp/archives/48103",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAMと当社のCAMソリューションについてもっと知るSolidCAM - タクテックス株式会社SolidCAM 機能紹介（ソリッドキャム 機能紹介） | CAD Japan.com（大...SolidCAM（ソリッドキャム） | CAD Japan.com（大塚商会） | 製品企業情報 | ソリッドキャムジャパン - Powered by イプロスものづくりSOLID JAPAN — どうする？ SolidCAMの開発とサポートにおける37年以上の経験により、私たちはあなたのCNCマシンを最大の生産性へと導く最も強力なCAMソリューションを創造しました。今日、当社は250人以上の専属開発者、アプリケーションエンジニア、営業スタッフ、そして世界中にグローバルな再販 ... SOLIDWORKS認定ゴールド製品 CAMシステムSolidCAMは、国内で最も活用されている3D CADで",
+    "url": "https://www.solidcam.com/ja/会社概要/solidcamについて/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM - タクテックス株式会社SolidCAM 機能紹介（ソリッドキャム 機能紹介） | CAD Japan.com（大...SolidCAM（ソリッドキャム） | CAD Japan.com（大塚商会） | 製品企業情報 | ソリッドキャムジャパン - Powered by イプロスものづくりSOLID JAPAN — SOLIDWORKS認定ゴールド製品 CAMシステムSolidCAMは、国内で最も活用されている3D CADである「SOLIDWORKS」と完全一体化したCAMシステムです。 SolidCAMは形状を自動判別・認識する機能を搭載しています。輪郭加工、ポケット加工において「壁」「開形状」「閉形状」をソリッドより自動判別。この機能は島形状の認識、穴形状回避にも対応しています。 SOLIDWORKSとAutodesk Inventorにシームレスに統合されたCAMシ",
+    "url": "https://tactx.co.jp/fs/solidcam/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM 機能紹介（ソリッドキャム 機能紹介） | CAD Japan.com（大... — SolidCAMは形状を自動判別・認識する機能を搭載しています。輪郭加工、ポケット加工において「壁」「開形状」「閉形状」をソリッドより自動判別。この機能は島形状の認識、穴形状回避にも対応しています。",
+    "url": "https://www.cadjapan.com/products/items/solidcam/function.html",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM（ソリッドキャム） | CAD Japan.com（大塚商会） | 製品 — SOLIDWORKSとAutodesk Inventorにシームレスに統合されたCAMシステム、SolidCAM。アドインならではの機能と連動性が強み。",
+    "url": "https://www.cadjapan.com/products/items/solidcam/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM B2B Case Studies & Customer Successes — See how SolidCAM solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/solidcam",
+    "pass": 3
+   },
+   {
+    "quote": "128 SolidCAM Case Studies, Success Stories, & Customer ... — SolidCAM has a 4.8/5 star rating. Learn what their customers think, get 128 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - SolidCAM UK Ltd — SolidCAM’s advanced manufacturing technology allows us to run optimised high efficiency toolpaths that maximise metal removal rates while maintaining exceptional process stability.” Richard Hogg, Manufacturing Leader, Astec Precision.",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM Case Study: AR-EL – iMachining savings of 45 seconds ... — AR-EL partnered with SolidCAM (Computer Software) to solve key challenges. \"iMachining savings of 45 seconds made the difference needed for an existing customer to ultimately increase profit margins\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/solidcam/case-study/imachining-savings-of-45-seconds-made-the-difference-needed-for-an-existing-customer-to-ultimately-increase-profit-margins",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Reviews & Testimonials | SolidCAM — See what real customers say about SolidCAM. Explore success stories and testimonials from manufacturers using our CAM software in North America....",
+    "url": "https://us.solidcam.com/customer-reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM – Industry Ranking & Company Valuation – 2026 — About This Data Revenue, valuation, and funding figures for SolidCAM are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While we ",
+    "url": "https://compworth.com/company/solidcam",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM USA Revenue, Funding & Valuation - prospeo.io — SolidCAM USA has revenue of $769,995, estimated valuation of $2,500,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM - Overview, News & Similar companies | ZoomInfo.com — View SolidCAM (www.solidcam.com) location in Pennsylvania, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/solidcam/73515823",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM 2026 Company Profile: Valuation, Investors ...SolidCAM Information - RocketReachSolidCAM USA Information - RocketReachSolidCAM - 2026 Company Profile, Team & Competitors - Tracxn — Information on acquisition, funding, investors, and executives for SolidCAM. Use the PitchBook Platform to explore the full profile. SolidCAM is a Software, Computer Software, and Engineering Software company l",
+    "url": "https://pitchbook.com/profiles/company/131760-73",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM Information - RocketReachSolidCAM USA Information - RocketReachSolidCAM - 2026 Company Profile, Team & Competitors - Tracxn — SolidCAM is a Software, Computer Software, and Engineering Software company located in Barnsley, South Yorkshire with $52.5 million in revenue and 194 employees. Find top employees, contact details and business statistics at RocketReach. SolidCAM USA is a Software ",
+    "url": "https://rocketreach.co/solidcam-profile_b5cd8373f42e0b6b",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "“Having used SolidCAM for nearly ten years , we find it to be an integral part of our business and look forward to our continuous work with SolidCAM UK Ltd in helping us further reduce our cycle times.”",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM USA Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SolidCAM USA",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SolidCAM USA?",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM USA generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SolidCAM USA have?",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Email: info@solidcamuk.com",
+    "url": "https://solidcamuk.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【第5回】「結局、ウチに合うのはどれ？」ータイプ別CAM選定マトリク... May 16, 2025 · この記事では下記CAM製品のマトリクスを作成しております。 ・Mastercam・SolidCAM・FUSION 360 ・FeatureCAM・hyperMILL・PowerMILL ・NX CAM・ESPIRIT・VISI ・TopSolid’Cam・WorkNC・Cimatron ・CAM-TOOL 📌 「うちに合うCAMってどれ？」という質問、何百回と聞かれました。 そのたびに現場を見て、加工の流れを確認して ...",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【第5回】「結局、ウチに合うのはどれ？」ータイプ別CAM選定マトリクス公開ー▶ 業種／規模別に合うCAM傾向を整理。アルミ大量加工 vs 金型／1人職人町工場 vs 工程分担の量産系 など。｜CAM裏道案内人｜kagemusha",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   },
+   {
+    "quote": "【第5回】「結局、ウチに合うのはどれ？」ータイプ別CAM選定マトリクス公開ー▶ 業種／規模別に合うCAM傾向を整理。アルミ大量加工 vs 金型／1人職人町工場 vs 工程分担の量産系 など。",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では下記CAM製品のマトリクスを作成しております。",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   },
+   {
+    "quote": "・Mastercam・SolidCAM・FUSION 360",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   },
+   {
+    "quote": "・FeatureCAM・hyperMILL・PowerMILL",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   },
+   {
+    "quote": "・TopSolid’Cam・WorkNC・Cimatron",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   },
+   {
+    "quote": "「うちに合うCAMってどれ？」という質問、何百回と聞かれました。",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   },
+   {
+    "quote": "そのたびに現場を見て、加工の流れを確認して、実際にサンプルを流してようやく答えを出す。",
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SolidCAM (@solidcam) / X SolidCAM & iMachining - The Unique, Unbeatable CAM Solution that Provides You with the Best Value & Makes You the Most Money!",
+    "url": "https://x.com/solidcam",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM USA (@SolidCAMUSA) / Posts / X Shops using SolidCAM’s iMachining 2D are achieving major cycle-time reductions and longer tool life, all thanks to smarter toolpaths and controlled cutting conditions.",
+    "url": "https://x.com/SolidCAMUSA",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAMUK (@SolidCAMUK) / Posts / X SolidCAMUK (@SolidCAMUK) - Posts - This is the official Twitter account of SolidCAM UK Ltd, managed by the SolidCAM UK team | X (formerly Twitter)",
+    "url": "https://x.com/SolidCAMUK",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM USA (@SolidCAMUSA) / Posts / X Sep 23, 2025 · Shops using SolidCAM’s iMachining 2D are achieving major cycle-time reductions and longer tool life, all thanks to smarter toolpaths and controlled cutting conditions.",
+    "url": "https://x.com/SolidCAMUSA",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SolidCAM - LinkedIn SolidCAM | 53,442 followers on LinkedIn. The Ecosystem for Digital Manufacturing | SolidCAM's CAM software, for all CNC applications, is seamlessly integrated in SolidWorks and with full ...",
+    "url": "https://www.linkedin.com/company/solidcam",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM USA - LinkedIn SolidCAM's growth is driven by its unmatched dedication to successful customers and providing the most advanced machining technology in the industry. Founded in 1984 by Dr. Emil Somekh, SolidCAM's ...",
+    "url": "https://www.linkedin.com/company/solidcam-usa-inc",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM Advanced Mill-Turn & Swiss-Type CAM | LinkedIn SolidCAM Advanced Mill-Turn & Swiss-Type CAM | Get the Most Out of Your High-End Multi-Tasking CNC Machines, including Swiss-Type SolidCAM is the perfect solution for your present or future multi-tasking machining needs, with the ultimate in programming flexibility and configurability. Program multi-turret and multi-spindle operations, with f",
+    "url": "https://li.linkedin.com/products/solidcam-india1-solidcam-advanced-millturn-swisstype-cam/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM INDIA | LinkedIn SolidCAM INDIA | 19,713 followers on LinkedIn. The Leaders in Integrated CAM | SolidCAM's CAM software, for all CNC applications, is seamlessly integrated into SOLIDWORKS and with full tool path associativity to the SOLIDWORKS model. SolidCAM has the Certified Gold Product status from SOLIDWORKS. SolidCAM supports all CAM software CNC applications, including 2.5D Mill, 3D",
+    "url": "https://in.linkedin.com/company/solidcam-india1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SolidCAM - FacebookSolidCAM for Education - FacebookSolidcam USA - FacebookSolidcam UK Ltd - FacebookSolidCAM ANZ - FacebookSolidCAM success at Boombastic 2025 - FacebookSolidCAM - Mark your calendar! For SolidCAM World 2025 ... Oct 19, 2026 · SolidCAM. 345,450 followers · 228 talking about this. SolidCAM, the Integrated CAM for SolidWorks, revolutionizes CNC milling with iMachining - saves 70% ma",
+    "url": "https://www.facebook.com/SolidCAM/",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM for Education - Facebook Jul 29, 2026 · Great manufacturing careers don't happen by chance - they begin with the right education and the right tools. SolidCAM for Education bridges the gap between engineering classrooms and modern manufacturing by combining theoretical knowledge with practical, industry-relevant CAM skills. Students gain hands-on experience in CNC programming, machining w",
+    "url": "https://www.facebook.com/SolidCAMforEducation/",
+    "pass": 3
+   },
+   {
+    "quote": "Solidcam USA - Facebook Mar 9, 2026 · Our next SolidCAM Night Class is happening this week, focusing on Automating Hole Machining Workflows with SolidCAM. This session is designed for programmers looking to streamline hole-making processes, eliminate repetitive work, and strengthen design-to-manufacture associativity.",
+    "url": "https://www.facebook.com/SolidCAMUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "Solidcam UK Ltd - FacebookSolidCAM ANZ - FacebookSolidCAM success at Boombastic 2025 - FacebookSolidCAM - Mark your calendar! For SolidCAM World 2025 ... Solidcam UK Ltd. 536 followers · 35 talking about this · 11 were here. SolidCAM UK Ltd, is the UK and Ireland reseller of SolidCAM and InventorCAM, suite of CAD/CAM software for manufacturing from... 1 day ago · SolidCAM ANZ. 529 followers · 13 t",
+    "url": "https://www.facebook.com/solidcamukltd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://us.solidcam.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://us.solidcam.com/wp-content/uploads/2024/05/SolidCAM_TheEcosystemForDigitalManufacturing.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://us.solidcam.com/wp-content/uploads/2025/01/CustomerSupport-768x512.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://solidcam.com/wp-content/uploads/2026/11/JMT-2026-300x225.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tactx.co.jp/fs/solidcam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tactx.co.jp/fs/solidcam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cadjapan.com/products/items/solidcam/function.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/solidcam",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://solidcamuk.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/solidcam/case-study/imachining-savings-of-45-seconds-made-the-difference-needed-for-an-existing-customer-to-ultimately-increase-profit-margins",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/solidcam",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/solidcam-usa-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/solidcam/73515823",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/131760-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/solidcam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SolidCAMUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SolidCAMUK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/solidcam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/solidcam-usa-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://li.linkedin.com/products/solidcam-india1-solidcam-advanced-millturn-swisstype-cam/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/solidcam-india1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SolidCAM/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SolidCAMforEducation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SolidCAMUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solidcamukltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/solidcam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SolidCAMUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SolidCAM",
+   "results": [
+    "https://ja.wikipedia.org/wiki/SOLIDEMO",
+    "https://grokipedia.com/page/SolidCAM_vs_Fusion_360_3-axis_CAM",
+    "https://www.solidcam.com/",
+    "https://www.solidcam.com/login/",
+    "https://us.solidcam.com/maker-registration/",
+    "https://us.solidcam.com/documentation/",
+    "https://www.solidworks.com/partner-product/solidcam",
+    "https://support.solidcam.com/",
+    "https://portal.us.solidcam.com/portal-landing-page"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SolidCAM 日本 導入",
+   "results": [
+    "https://www.solidcam.com/ja/",
+    "https://www.cadcam-z.com/cadcam-software-vendors-list/solidcam.html",
+    "https://tactx.co.jp/fs/solidcam/",
+    "https://www.solidcam.com/ja/reseller-network/日本/",
+    "https://www.capa.co.jp/archives/48103",
+    "https://www.cadjapan.com/products/items/solidcam/",
+    "https://www.otsuka-shokai.co.jp/products/cad/cam/super.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SolidCAM 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SolidCAM Japan",
+   "results": [
+    "https://www.solidcam.com/ja/",
+    "https://www.solidcam.com/ja/会社概要/solidcamについて/",
+    "https://tactx.co.jp/fs/solidcam/",
+    "https://www.cadjapan.com/products/items/solidcam/function.html",
+    "https://www.cadjapan.com/products/items/solidcam/",
+    "https://www.solid-japan.com/",
+    "https://pr.mono.ipros.com/solidcam/information/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SolidCAM manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/solidcam",
+    "https://www.featuredcustomers.com/vendor/solidcam/case-studies",
+    "https://solidcamuk.com/case-studies/",
+    "https://www.casestudies.com/company/solidcam/case-study/imachining-savings-of-45-seconds-made-the-difference-needed-for-an-existing-customer-to-ultimately-increase-profit-margins",
+    "https://us.solidcam.com/customer-reviews/",
+    "https://www.solidcam.com/success-stories/solidcam-customer-ratings/",
+    "https://www.solidcam.com/success-story/efficient-cad-cam-programming-for-ambitious-5x-machining/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SolidCAM white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.autodesk.com/support/partners",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.verkada.com/partners/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SolidCAM founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/solidcam",
+    "https://prospeo.io/c/solidcam-usa-revenue",
+    "https://www.zoominfo.com/c/solidcam/73515823",
+    "https://pitchbook.com/profiles/company/131760-73",
+    "https://rocketreach.co/solidcam-profile_b5cd8373f42e0b6b",
+    "https://rocketreach.co/solidcam-usa-profile_b6aaaffdc86db81b",
+    "https://tracxn.com/d/companies/solidcam/__mjoGH8xNzH7iVEkzaJpH4ibswbYrkiLlANIfLh6mK6Y"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SolidCAM",
+   "results": [
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SolidCAM",
+   "results": [
+    "https://x.com/solidcam",
+    "https://x.com/SolidCAMUSA",
+    "https://x.com/SolidCAMUK",
+    "https://x.com:8443/imachining",
+    "https://x.com/SolidCAMUK/status/2128125337628504129",
+    "https://x.com/TeAMSolidSQUAD/status/1820686548762804233",
+    "https://x.com/emilsomekh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SolidCAM",
+   "results": [
+    "https://www.linkedin.com/company/solidcam",
+    "https://www.linkedin.com/company/solidcam-usa-inc",
+    "https://li.linkedin.com/products/solidcam-india1-solidcam-advanced-millturn-swisstype-cam/",
+    "https://in.linkedin.com/company/solidcam-india1",
+    "https://uk.linkedin.com/showcase/products-solidcam-uk-ltd-advanced-millturn-sliding-head-cam/",
+    "https://br.linkedin.com/company/solidcam-latam",
+    "https://li.linkedin.com/products/solidcam-india1-solidcam-turning/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SolidCAM",
+   "results": [
+    "https://www.facebook.com/SolidCAM/",
+    "https://www.facebook.com/SolidCAMforEducation/",
+    "https://www.facebook.com/SolidCAMUSA/",
+    "https://www.facebook.com/solidcamukltd/",
+    "https://www.facebook.com/solidcamanz/",
+    "https://www.facebook.com/SolidCAM/posts/1275859974583802/",
+    "https://www.facebook.com/SolidCAM/posts/1070037065166095/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SolidCAM note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.solidcam.com/ja/会社概要/solidcamについて/",
+    "https://www.solidcam.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.crunchbase.com/person/emil-somekh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SolidCAM X 投稿",
+   "results": [
+    "https://x.com/solidcam",
+    "https://x.com/SolidCAMUSA",
+    "https://www.solidcam.com/",
+    "https://www.solidcam.com/ja/",
+    "https://zhuanlan.zhihu.com/p/2060338945070838328",
+    "https://us.solidcam.com/documentation/",
+    "https://portal.us.solidcam.com/portal-landing-page"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部30頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部30頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部30頁・検索13回）"
+ }
+}

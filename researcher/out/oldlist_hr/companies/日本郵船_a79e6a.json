@@ -1,0 +1,1442 @@
+{
+ "name": "日本郵船",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T22:00:22.468768+00:00",
+ "official_url": "https://www.nyk.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "東京都港区虎ノ門4-1-28 \n虎ノ門タワーズオフィス9F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000054.000010818.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "東京都千代田区",
+    "url": "https://www.kke.co.jp/solution/casestudy/14768",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2021年10月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000054.000010818.html",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "28,810億円 24,237億円 +18.9%",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "24,237億円 100.0%",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "label": "売上原価",
+    "value": "19,943億円 82.3%",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "label": "売上総利益",
+    "value": "4,294億円 17.7%",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "非支配株主持分等",
+    "value": "8,580億円 16.5%",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "ＮＳユナイテッド海運株式会社の普通株式に対する公開買付けの開始について",
+    "url": "https://www.nyk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ＮＳユナイテッド海運株式会社株式（証券コード：9110）に対する公開買付けの開始に関するお知らせ",
+    "url": "https://www.nyk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LNG船 ― 「気化する貨物」がエンジンを進化させた 日本郵…",
+    "url": "https://www.nyk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船グループが描く環インド洋サプライチェーン戦略——イン…",
+    "url": "https://www.nyk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「海を利用する会社」から「海を支える会社」へ 日本郵船が描く…",
+    "url": "https://www.nyk.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "海を越えて価値を届ける、日本郵船のリアルストーリーを紹介するオウンドメディアです",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "LNG船 ― 「気化する貨物」がエンジンを進化させた 日本郵…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "「海を利用する会社」から「海を支える会社」へ 日本郵船が描く…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "安全文化をつなぐ使命—日本で活躍するフィリピン人船長の視座",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "（前編）船でロケット回収、日本郵船が切り拓く新しい宇宙インフラ",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "（後編）日本郵船が大切にする「船内融和」 ―乗組員インタビュ…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "（前編）日本郵船が大切にする「船内融和」―乗組員インタビュー…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船グループが描く環インド洋サプライチェーン戦略——イン…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "（後編）日本郵船はなぜ大型M&Aに踏み切ったのか──世界最大…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "（前編）日本郵船はなぜ大型M&Aに踏み切ったのか──世界最大…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "オールジャパンで日本造船業の国際競争力復活へ 次世代船の開発…",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "海運会社の森づくり――100年先を見据えた現在地 | BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船が静岡県御殿場市で進める森林再生プロジェクト「ゆうのもり」は、2024年5月のオープンから2年が経過し、プロジェクト開始から5年目を迎えました",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "こうした森林整備活動に、日本郵船グループ社員がボランティアとして参加しています",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "最初の例は、当社が所有し、郵船不動産（株）が運営する「御成門郵船ビルディング」（東京都港区、2025年5月竣工）のエントランスでした",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、グループの運動施設として親しまれている「日本郵船飛田給体育場」（東京都調布市）の新クラブハウス（2027年春頃竣工予定）でも、エントランスのほか、食堂やテラスなどに使われる予定です",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、日本郵船の本社機能を移転する横濱ビルディングでも、活用方法を設計者の方々と検討しており、「ゆうのもり」を紹介する展示や説明も予定されています",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "興田：ある日の活動では、たまたま日本郵船の役員とグループ各社の若手社員が一緒になりました",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船グループが掲げる「海への恩返し」に、自分たちも少しでも役立てたという実感を持ってもらっているようです",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "ゆうのもりは、日本郵船グループ社員が森林整備ボランティアを通じて環境・社会課題に向き合う意識の向上や、一体感を醸成していくことも目的の一つとしていました",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "海運・物流会社である日本郵船グループが、森づくりを通じて自然の循環や環境との関わりを学ぶ",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "その積み重ねが、将来的に「地球や環境にやさしい日本郵船グループ」と言われることにつながればうれしいですね",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "ただ、地元紙やローカルラジオなどで取り上げていただき、日本郵船のホームページでの発信や御殿場市の広報もあって、少しずつ理解が広がってきました",
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "pass": 1
+   },
+   {
+    "quote": "環境保全 | BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "LNG船 ― 「気化する貨物」がエンジンを進化させた 日本郵…",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "「海を利用する会社」から「海を支える会社」へ 日本郵船が描く…",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "アンモニア燃料船 ー温室効果ガス削減に向けて日本郵船が取り組…",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "モジュール船 ―巨大かつ重い“モジュール”を運ぶ特殊船 日本…",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船は未来志向！持続可能なシップリサイクルへの挑戦",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船が脱炭素の公平・中立な国際ルールづくりに果たす役割",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "VLCC ―原油を運ぶ巨大タンカー 日本郵船これくしょん#2",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "タグボート —小さな船の大きなちから！ 日本郵船これくしょん…",
+    "url": "https://www.nyk.com/stories/24/",
+    "pass": 1
+   },
+   {
+    "quote": "地域社会 | BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/43/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船が「飛鳥Ⅱ」で子どもたちに届ける創造体験―NYKデジ…",
+    "url": "https://www.nyk.com/stories/43/",
+    "pass": 1
+   },
+   {
+    "quote": "飛鳥クルーズ×日本工芸会コラボレーションが生み出す価値の広がり",
+    "url": "https://www.nyk.com/stories/43/",
+    "pass": 1
+   },
+   {
+    "quote": "社内交流 | BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/29/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船の社員寮が支える女性のキャリア形成――若手社員が語る…",
+    "url": "https://www.nyk.com/stories/29/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船 伝統の水上運動会2025──ボートがつなぐ、チーム…",
+    "url": "https://www.nyk.com/stories/29/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船グループのクラブ活動「二引会」のすゝめ",
+    "url": "https://www.nyk.com/stories/29/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船グループの多彩なクラブ活動、“二引会”をご紹介！",
+    "url": "https://www.nyk.com/stories/29/",
+    "pass": 1
+   },
+   {
+    "quote": "船と陸の司令塔―チームワークで築くLNG船の安全運航 | BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "本船の指揮を執った日本郵船の西村遥船長と、NYK LNGシップマネージメントの鈴木麻実ベッセルマネージャーに、LNG船を動かす仕事の現場と、船と陸のチームワークについて聞きました",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "最初の1年は海務グループで、航海計器の選定や国際ルール改正への対応、航海情報の共有など、日本郵船関係船の安全運航をサポートする役割を担いました",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後、グループ会社の日本海洋科学に出向し、自動運航船の社会実装に向けた技術開発やリスクアセスメントなどを担当しました",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "NYK LNGシップマネージメント株式会社 第二船舶管理グループ・第一船舶管理チーム 鈴木麻実",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後、日本郵船のOB訪問を経て、船乗りの道に進むことを決意しました",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "LNG船 ― 「気化する貨物」がエンジンを進化させた 日本郵船これくしょん#12 | BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "先日、東京湾に入る際に、水先人（港や航路の事情に精通し、船長に操船の助言をする専門家）に乗船してもらったのですが、その方が入社当時にお世話になった大先輩の船長でした",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "鈴木：LNG輸送は、エネルギーを運ぶという意味で、日本に欠かせません",
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "pass": 1
+   },
+   {
+    "quote": "航海士 | BVTL Magazine | 日本郵船株式会社",
+    "url": "https://www.nyk.com/stories/13/",
+    "pass": 1
+   },
+   {
+    "quote": "（後編）日本郵船が大切にする「船内融和」 ―乗組員インタビュ…",
+    "url": "https://www.nyk.com/stories/13/",
+    "pass": 1
+   },
+   {
+    "quote": "（前編）日本郵船が大切にする「船内融和」―乗組員インタビュー…",
+    "url": "https://www.nyk.com/stories/13/",
+    "pass": 1
+   },
+   {
+    "quote": "安全文化をつなぐ使命—日本で活躍するフィリピン人船長の視座",
+    "url": "https://www.nyk.com/stories/13/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船・女性海技者が語る、船上と陸上を行き来しながら築くキ…",
+    "url": "https://www.nyk.com/stories/13/",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Ocean Network Express",
+    "url": "https://www.nyk.com/stories/29/",
+    "pass": 1
+   },
+   {
+    "quote": "NYK Privacy Policy (GDPR)",
+    "url": "https://www.nyk.com/stories/29/",
+    "pass": 1
+   },
+   {
+    "quote": "MarCoPay Inc. President Director, CEO",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/nyk-accenture/",
+    "pass": 3
+   },
+   {
+    "quote": "海運代理店部門では、「Professional・Pride・Passion」の3つのPをスローガンに掲げ、日々の業務を通じて実践しています",
+    "url": "https://www.ycsco.com/service/shipping-agency/",
+    "pass": 3
+   },
+   {
+    "quote": "加えて、内閣府が推進する経済安全保障重要技術育成プログラム（KProgram）や、総合科学技術・イノベーション会議（CSTI）が実施するBRIDGEの枠組みにおいても、船舶DX、次世代造船用AIロボット、AIシミュレーション基盤の研究開発に取り組んでいます",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "BRUNHILDE LNG LTD.※7BAHAMAS50千US$エネルギー事業100.00 無－CENTRE SPECIALITES PHARMACEUTIQUES BENELUX SPRL※7BELGIUM2,548千EURO物流事業100.00(100.00)無－ 名称住所資本金（百万円）主要な事業の内容議決権の所有割合（％）役員の兼任等営業上の取引、設備の賃貸借、その他CENTRE SPECIALITES PHARMACEUTIQUES S.A.S.※7FRANCE3,015千EURO物流事業100.00(100.00)無－COMPASS ENTERPRISE LTD.※8ISLE OF MAN3,720千US$その他事業100.00 有当社の資産に関する保険ないしは再保険の引き受け",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "NYK LNG FINANCE CO., LTD.※1CAYMAN ISLANDS10千US$エネルギー事業100.00 無－NYK LNG SHIPMANAGEMENT (UK) LTD. U.K.1,886千US$エネルギー事業100.00(100.00)有－NYK LNG SHIPPING NO.1 LTD.※1CYPRUS2千US$エネルギー事業100.00 有当社に船舶管理業務委託",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "NYK LNG SHIPPING NO.2 LTD.※1CYPRUS2千US$エネルギー事業100.00 有当社に船舶管理業務委託",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "・COMPASS INSURANCE COMPANY LTD.は、2026年３月３日をもって、COMPASS ENTERPRISE LTD.に変更しています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "2024年度以降は、その進捗状況について毎年Progress Reportを開示し、報告しています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "グループ全体及び国内外での人材交流を活発化させ、組織内で人材の 多様化を進めます ２) グループ経営を担う次世代リーダーを戦略的に育成します ３) 事業に精通した海外人材を登用することでグループ会社経営の現地化を推進し、多様な視点を組み入れた 意思決定を実現します ４) 海技者が船上にとどまらず陸上でも活躍する領域を拡大するなど、職種を超えて人材を登用し、人材の持 つポテンシャルを最大限引き出します ５) 2024年度に日本郵船グループのD＆Iに関する姿勢を示す「D＆I Promise」を制定し、グループ全体でダイ バーシティ＆インクルージョンを進める上での行動規範としました ６) 女性活躍推進をグループ全体で進め、女性社員比率や女性管理職比率を向上し意思決定層の多様化を図り ます",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "※１ Remote Diagnostic Center：デジタル船舶管理の一環として、2020年８月にフィリピンの船員研修所内に設立されたもので、SIMS搭載船を対象に機関プラントのモニタリングを陸上から実施※２ ICP（Internal Carbon Pricing）：投資判断の参考情報として活用する内部炭素価格制度 「安全」は、当社グループのすべての事業活動の基盤であり、何よりも優先すべき事項であることは言うまでもありません",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "主な関係会社㈱ユニエツクスNCT、㈱新日本海洋社、旭運輸㈱、郵船港運㈱、日本コンテナ輸送㈱、内海曳船㈱、㈱ホンマ、大分臨海興業㈱、OCEAN NETWORK EXPRESS PTE. LTD. （物流事業） 当社及び当社の関係会社が倉庫業、貨物運送取扱業、沿海貨物海運業をグローバルに展開し、海・陸・空の総合物流ネットワークを提供しています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "2025年12月にはノルウェーの大手船主であるOcean Yield ASと協業し、米国の大手LNG生産事業者であるCheniere Energy Inc.の完全子会社であるCheniere Marketing International LLPに複数隻の新造LNG運搬船を長期定期傭船する契約を締結しました",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "うち、当社持分法適用会社であるOCEAN NETWORK EXPRESS PTE. LTD.（“ONE社”）からの持分法による投資利益計上額は190億円となりました",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "11月24日19時00分、持分法適用会社のOCEAN NETWORK EXPRESS（ONE）から約379百万米ドル（約598億円）の配当金を受け取る見込みになったと発表しました",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船はコンテナ船事業を、他社との合弁会社であるOcean Network Express(ONE社)に統合しており、その持分利益が経常段階で乗ってくる",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "も存在していないこと、④法第27条の11第１項ただし書に定める対象者又はその子会社の業務若",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "公開買付者は、本日現在、東京証券取引所プライム市場に上場している上場会社であり、同じく東京証券",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "取引所プライム市場に上場している対象者株式4,324,725株（所有割合（注１） ：18.35％）を直接所有する",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "対象者の第２位の株主であり、公開買付者の完全子会社である内海曳船株式会社（以下「内海曳船」といい",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "）を取得し、対象者を連結子会社とすること、",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "対外公表以前に、公開買付者の完全子会社である内海曳船への本両公開買付けに関する説明は行っておらず、",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "法第27条の22の２第２項において準用する法第27条の13第５項及び発行者による上場株券等の公開買付",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "所に、それぞれ上場しました",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "との市場統合に伴い、2020年12月に名古屋証券取引所を、それぞれ上場廃止しました",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "在は東京証券取引所プライム市場のみに上場しております",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "その後、2010年 10月に新日本製鐵株式會社の海運子会社である日鉄海運株式会社と合併し、現在のＮＳ",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "大阪証券取引所及び神戸証券取引所に上場し、1957年８月に名古屋証券取引所及び福岡証券取引所に上場",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "い、それぞれ上場廃止したとのことです",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "り東京証券取引所プライム市場に移行し、現在は東京証券取引所プライム市場のみに上場しているとのこと",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "対象者は、子会社67社及び関連会社５社（以下、対象者と併せて「対象者グループ」といいます",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "しかしながら、対象者が上場会社であり、かつ、公開買付者の持分法適用関連会社に留まり、資本関係",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "想定されることから、対象者株式の上場を維持したままでは、それらの施策を実施することについて、一般",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "めには、公開買付者は、対象者を公開買付者の連結子会社とし、かつ対象者株式を非公開化することが望ま",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（LPG）二元燃料VLGC（Very Large Gas Carrierの略称であり、大型LPG運搬船を指します",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "連結子会社となることについて、上記（ⅰ）から（ⅳ）までに記載のシナジーが実現されることで、対象者",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "月 28日から2026年５月 18日までに公表された公開買付け事例のうち、持分法適用関連会社である上場会",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "用すべき算定手法を検討の上、市場株価が存在することから市場株価平均法を、対象者と比較可能な上場会",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "類似会社比較法では、対象者と類似する事業を営む上場会社の市場株価や収益性等を示す財務指標との",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "関連会社である上場会社の非公開化を企図したものであって、成立した事例）のプレミアム水準、 （e）",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "油ガス（LPG）二元燃料VLGC（Very Large Gas Carrierの略称であり、大型LPG運搬船を指します",
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "その取り組みの一つとして、本社および国内外の子会社（船舶保有のための特別目的会社を含む）約350社の会計基幹システムをパブリック版のSAP S/4HANA Cloudへ移行し、全社業務の標準化を行いました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000054.000010818.html",
+    "pass": 3
+   },
+   {
+    "quote": "SAP（NYSE:SAP）は、エンタープライズアプリケーションとビジネスAIのグローバルリーダーとして、ビジネスとテクノロジーの融合を推進しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000054.000010818.html",
+    "pass": 3
+   },
+   {
+    "quote": "「EDINET 全体平均」は EDINET DB API が返す上場企業全体（中小・赤字含む）の平均で、ROE と営業利益率のみ提供されます",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "子会社については、対面またはオンライン形式で子会社の取締役及び監査役等との情報交換を図り、必要に応じて事業報告を受けるとともに、業務及び財産の状況を調査いたしました",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "④ 監査報酬の内容等a.監査公認会計士等に対する報酬区分前連結会計年度当連結会計年度監査証明業務に基づく報酬（百万円）非監査業務に基づく報酬（百万円）監査証明業務に基づく報酬（百万円）非監査業務に基づく報酬（百万円）提出会社21242234連結子会社12001180計33243414(前連結会計年度) 当社が報酬を支払っている非監査業務の内容は、合意された手続業務等です",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社における非監査業務の内容は、会計に関する助言・指導業務です",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "上記以外に2024年度の当社の監査に係る追加報酬10百万円を当社より、及び連結子会社の監査に係る追加報酬０百万円を当社子会社より、会計監査人である有限責任監査法人トーマツへ2025年度中に支払っています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "b.監査公認会計士等と同一のネットワーク（デロイト トーマツ グループ）に対する報酬（a.を除く）区分前連結会計年度当連結会計年度監査証明業務に基づく報酬（百万円）非監査業務に基づく報酬（百万円）監査証明業務に基づく報酬（百万円）非監査業務に基づく報酬（百万円）提出会社－2－21連結子会社4086042719計4086242741(前連結会計年度) 当社が報酬を支払っている非監査業務の内容は、会計・税務に関する助言・指導業務等です",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社における非監査業務の内容は、税務申告書の作成及び税務アドバイザリー業務等です",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "上記以外に2023年度の監査に係る追加報酬21百万円を当社子会社より、監査公認会計士等と同一のネットワーク（デロイト トーマツ グループ）へ2024年度中に支払っています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "３．航空運送事業は、2023年７月10日の取締役会において決議した当社の連結子会社である日本貨物航空株式会社の全株式の株式交換を、2025年８月１日に実施しました",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "５．航空運送事業は、2023年７月10日の取締役会において決議した当社の連結子会社である日本貨物航空株式会社の全株式の株式交換を、2025年８月１日に実施しました",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "2016年度末に56銘柄保有していた上場株式は、当事業年度末までに36銘柄減り、20銘柄になっています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "４【関係会社の状況】(1）連結子会社名称住所資本金（百万円）主要な事業の内容議決権の所有割合（％）役員の兼任等営業上の取引、設備の賃貸借、その他旭運輸㈱ 名古屋市港区100 定期船事業100.00(100.00)有当社の船舶代理店業務受託",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "KNUTSEN NYK CARBON CARRIERS AS NORWAY5,548千US$エネルギー事業50.00 有当社に情報収集や営業・マーケティング活動を業務委託",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "UNITED EUROPEAN CAR CARRIERS B.V. NETHERLANDS62,490千EURO自動車事業50.00(12.95)有当社より定期借船",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "５．※２：特定子会社に該当します",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "７．※４：持分は100分の50以下であるが、実質的に支配しているため子会社としたものです",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "９．※６：オーシャンネットワークエクスプレスホールディングス㈱の100％子会社です",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "10．※７：当連結会計年度より新たに連結子会社または持分法適用関連会社となった会社です",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、 １) 約140年の歴史に紐づいたミッションムービーを作成し、グループ内外への浸透を図るとともに、ミッシ ョンの自分ゴト化を促すためのワークショップをグループ内で開催します ２) NYKグループミッション「Bringing value to life.」の意義や背景を補足し、グループ社員全員の正しい 理解と浸透を促すため、その考え方を分かりやすく示す「Narrative &amp; Compass」を制定しました ３) エンゲージメントサーベイの結果を分析し、各組織においてアクションプランを策定、実行に移します ４) グローバルでエンゲージメントサーベイを定期的に実施し、PDCAを継続することで組織改善を図ります (３）リスク管理 ①サステナビリティに関するリスク管理 サステナビリティ戦略本部は、気候変動を含むサステナビリティに関するリスク及び機会を特定しています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "(注2) 2024年度からはすべての主要連結子会社、並びに主要持分法適用会社に範囲を広げ、更にScope３の全カテ ゴリーで排出量を収集しました",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "３．国内・在外子会社において社員（海上職）が所属している場合には、その社員（海上職）を当該会社の従業員数に含めています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "４．航空運送事業は、2023年７月10日の取締役会において決議した当社の連結子会社である日本貨物航空株式会社の全株式の株式交換を、2025年８月１日に実施したため、航空機を主要な設備から除外しています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "イ 被保険者の範囲 当社又は国内子会社等の役員（執行役員等を含む",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、 １) 約140年の歴史に紐づいたミッションムービーを作成し、グループ内外への浸透を図るとともに、ミッシ ョンの自分ゴト化を促すためのワークショップをグループ内で開催します ２) NYKグループミッション「Bringing value to life.」の意義や背景を補足し、グループ社員全員の正しい 理解と浸透を促すため、その考え方を分かりやすく示す「Narrative &amp; Compass」を制定しました ３) エンゲージメントサーベイの結果を分析し、各組織においてアクションプランを策定、実行に移します ４) グローバルでエンゲージメントサーベイを定期的に実施し、PDCAを継続することで組織改善を図ります",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "航空運送事業は、2023年７月10日の取締役会において決議した当社の連結子会社である日本貨物航空株式会社の全株式の株式交換を、2025年８月１日に実施しました",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本郵船、SAP S/4HANA® Cloud Public Editionを国内最大規模で導入 — Nov 27, 2025 · 日本郵船、SAP S/4HANA® Cloud Public Editionを国内最大規模で導入のページです。 日本郵船グループは、総合物流企業の枠を超え、中核事業の深化と新規事業の成長で、未来に必要な価値を共創します。",
+    "url": "https://www.nyk.com/news/2025/20251127_02.html",
+    "pass": 3
+   },
+   {
+    "quote": "AWS 導入事例：日本郵船株式会社 — 日本郵船は MarCoPay の戦略策定から、システムやネットワークの構築において、金融業界で多くの導入実績を誇り、デジタルテクノロジーに関して最先端の知見を備えたアクセンチュア株式会社と共同で開発を進めました。",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/nyk-accenture/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船、SAP S/4HANA® Cloud Public Editionを国内最大規模で導入 — Nov 27, 2025 · 日本郵船株式会社（本店：東京都千代田区、以下「日本郵船」）は、AI活用による経営の高度化を実現するため、会計基幹システムをSAP S/4HANA® Cloud Public Editionへ移行し、社内システム基盤を刷新しました。",
+    "url": "https://news.sap.com/japan/2025/11/1127_nyk-line-adopts-sap-s-4hana-cloud-public-edition-at-japans-largest-scale/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船、SAP S/4HANA® Cloud Public Editionを国内最大規模で導入 — Nov 27, 2025 · 日本郵船株式会社（本店：東京都千代田区、以下「日本郵船」）は、AI活用による経営の高度化を実現するため、会計基幹システムをSAP S/4HANA ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000054.000010818.html",
+    "pass": 3
+   },
+   {
+    "quote": "海運×AI活用 完全ガイド｜商船三井・川崎汽船・日本郵船の最新事例と... — May 31, 2026 · 海運のAI活用を、商船三井の配乗計画（作業時間約7割削減見込み）や日本IBMとの生成AI運航判断、川崎汽船の約300隻の運航データ解析と川崎重工との最適運航支援、日本郵船のAI配船・遠隔診断の事例から整理しました。",
+    "url": "https://ai-revolution.co.jp/media/ai-in-shipping/",
+    "pass": 3
+   },
+   {
+    "quote": "海運代理店 - 郵船コーディアルサービス株式会社 — 情勢変化や規制動向を捉え、 価値創出につなげる情報力 世界情勢や各国の規制動向を踏まえ、お客様に必要な情報をタイムリーに提供し、最適な輸送提案につなげています。 特に、日本郵船株式会社が運航する自動車専用RORO船では、空きスペースを活用した新興国向け中古車の戦略的な ...",
+    "url": "https://www.ycsco.com/service/shipping-agency/",
+    "pass": 3
+   },
+   {
+    "quote": "関係会社｜企業情報｜郵船商事株式会社 — ボイラの燃焼効率を向上させるボイラ制御最適化システム「ULTY-V plus（アルティ ヴィ プラス）」を出光興産株式会社、日本郵船株式会社、郵船商事株式会社の3社で共同開発。また、「ULTY-V plus」で得たノウハウを生かし、お客様のニーズに合わせた「制御コンサルティング」や「新技術開発 ...",
+    "url": "https://www.nyk-trading.com/corporate/partner.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船 - Wikipedia — 日本郵船 「NYK」はこの項目へ 転送 されています。 NYKの略語で表記されるバスケットボール球団については「ニューヨーク・ニックス」をご覧ください。 「昭和海運」はこの項目へ 転送 されています。",
+    "url": "https://ja.wikipedia.org/wiki/日本郵船",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船株式会社 — （第1回）巨大船を動かす、海技士の世界——航海士・機関士の役… 2026年10月08日 # 航海士 # 機関士 # 就活生へ（海上職） # 船上から 日本郵船「ツウ」の方へ 挑戦する企業",
+    "url": "https://www.nyk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "グループ会社一覧 | 日本郵船株式会社 — 近海郵船（株） 近海郵船北海道（株） 近郵船舶管理（株） （株）サンユウ ジャパンオフショアサポート（株） 太平洋沿海汽船（株） 太平洋汽船（株） （株）ペガサスマリタイム NYKバルク・プロジェクト（株） NYKバルクシップパートナーズ（株）",
+    "url": "https://www.nyk.com/profile/group/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 日本郵船株式会社｜構造計画研究所 — 世界中の拠点にて海上運送業を中心とする総合物流事業を展開する日本郵船では、国際競争力を高めるために全社規模の業務改善プロジェクトに取り組んでいる。そのうちの1つ、コンテナ輸送の最適化を行う「EAGLEプロジェクト」にて、同社は構造計画研究所とともにオペレーションズ ...",
+    "url": "https://www.kke.co.jp/solution/casestudy/14768",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループ CX Story - nyk.com — 日本郵船グループ CX Story CX における長期ビジョンにおいて、「A Japanese Company Operating Globally」(海外で幅広く事業展開しているが、主要な意思決定は日本でなされている組織)から「A Global Company Headquartered in Japan」(本社は日本にあるが、多様なバックグラウンドを持った社員が意思決定に参画する ...",
+    "url": "https://www.nyk.com/sustainability/pdf/social003.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "BVTL Magazine | 日本郵船株式会社 — 企業理念は“Bringing value to life.”。 BVTL Magazineは海を越えて価値を届ける、日本郵船のリアルストーリーを紹介するオウンドメディアです。日本郵船は、1885年の創業以来、海洋国家である日本の歴史とともに歩んできました。総合物流企業の枠を超え、中核事業の深化と新規事業の成長で、未来 ...",
+    "url": "https://www.nyk.com/stories/",
+    "pass": 3
+   },
+   {
+    "quote": "業績・財務情報 | 日本郵船株式会社 — 業績・財務情報のページです。日本郵船グループの株主・投資家情報を紹介します。",
+    "url": "https://www.nyk.com/ir/financial/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船株式会社（9101）の業績・財務分析 | 日経225企業分析 — Oct 9, 2026 · 日本郵船株式会社（証券コード: 9101）の売上高・利益推移、ROE、配当利回り等の財務分析。2026年度の有価証券報告書データ ...",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船の売上高2兆4,237億円・68カ年の推移 — 日本郵船2.42兆円 2026/3 エーアイテイー556億円 2025/2 ケイヒン505億円 2025/3 トレーディア167億円 2025/3 タカセ83.5億円 2025/3",
+    "url": "https://the-shashi.com/tse/9101/financials/sales/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船株式会社の決算・財務情報 | 開示ワイヤー — 最近の公告・開示 直近90日・決算短信と定期報告書を除く 2026.11.16 EDINET [大量保有報告書] 株式会社三菱UFJフィナンシャル・グループ -> 日本郵船株式会社 株券等保有割合（合算）は5.01%（新規の報告） 2026.11.06 開示 （訂正）「NSユナイテッド海運株式会社株式（証券コード:9110）に対する公開 ...",
+    "url": "https://kaijiwire.jp/companies/7010001023785",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船 売上/利益/業績推移の決算グラフで経営分析 | グラフで決算 — 5 days ago · 国内首位の海運会社、日本郵船、2026年3月期までの通期本決算の、業績の推移や財務を紹介します。 東京証券取引所などの適時開示情報（上場企業など）、官報、WEBサイト上の電子公告などに（未上場企業など）、過去に公開された、財務諸表、計算書類、決算公告などの決算書の数値データを ...",
+    "url": "https://gurafu.net/jpn/nipponyusen",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "主な関係会社INTERNATIONAL CAR OPERATORS N.V.、NYK INDIA PVT. LTD.、NYK TDG PHILIPPINES INC.、UNITED EUROPEAN CAR CARRIERS B.V. （ドライバルク事業） 当社及び当社の関係会社が運賃、貸船料、運航受託手数料等の収受を目的として、ドライバルカー等による国際的な海上貨物輸送、船舶貸渡業、その他海運事業等を行っています",
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "日本郵船（9101）株価・今後の見通し・予想｜noteマネー 【日本郵船】（9101）投資家向け分析レポート｜ONEから約598億円の配当受領へ、3回の上方修正と株価下落のギャップを検証 ¥300 株Times （カブタイムズ） 3日前",
+    "url": "https://note.com/tag/vm/investment_money/company-9101",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船企業分析レポート｜海運会社から「海の総合インフラ企業」へ... Aug 7, 2026 · 日本郵船は、自律運航、AI配船、遠隔監視、次世代燃料船、LNG・アンモニア輸送、物流会社の買収などを通じて、市況に左右されやすい海運会社から、長期契約型の収益を持つ総合物流・海洋インフラ企業へ変わろうとしている。",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "【日本郵船】（9101）投資家向け分析レポート｜ONEから約598億円の配... Nov 25, 2026 · こんにちは、株Timesです。 本日1本目の分析レポートは、総合海運大手の日本郵船（9101）です。11月24日19時00分、持分法適用会社のOCEAN NETWORK EXPRESS（ONE）から約379百万米ドル（約598億円）の配当金を受け取る見込みになったと発表しました。受領予定日は11月30日で、2027年3月期第3四半期の個別 ...",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船の年収｜30歳で1057万は本当か【2027年最新】 Jun 8, 2026 · 日本郵船の有価証券報告書を開くと、単体の平均年収は1,555万円とある。海運という、普段は名前を意識しない業種で、この数字だ。商社や金融に並ぶ、日本でも屈指の高給企業ということになる。 ところが、転職市場の調査で見る日本郵船の30歳時点の年収相場は、約1,057万円。十分すぎる ...",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "日本郵船（9101）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-9101",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船企業分析レポート｜海運会社から「海の総合インフラ企業」へ｜企業を構造で読む｜AI企業分析レポート",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船企業分析レポート｜海運会社から「海の総合インフラ企業」へ",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "本レポートは、公開情報をもとに日本郵船の事業構造・業績・成長要因・リスクを整理した分析資料です。特定銘柄の売買を推奨するものではありません。",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "：日本郵船株式会社（証券コード：9101）",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船は、船でモノを運ぶ会社として知られている。しかし、現在の事業構造を詳しく見ると、自動車船、ドライバルク船、LNG船、タンカー、国際物流、港湾、クルーズ、海洋事業までを抱える、巨大な物流・インフラ企業である。",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期は、コンテナ船市況の正常化や持分法利益の減少によって、売上高2兆4,236億円、営業利益1,386億円、純利益2,117億円と前期から減益となった。一方、2027年3月期第1四半期は、売上高7,276億円、営業利益577億円、純利益671億円と前年同期を上回り、会社は通期予想を売上高2兆8,810億円、営業利益1,850億円、純利益2,400億円へ上方修正した。",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "重要なのは、短期の運賃市況だけではない。日本郵船は、自律運航、AI配船、遠隔監視、次世代燃料船、LNG・アンモニア輸送、物流会社の買収などを通じて、市況に左右されやすい海運会社から、長期契約型の収益を持つ総合物流・海洋インフラ企業へ変わろうとしている。",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "：世界規模の船隊、顧客基盤、運航ノウハウを、長期契約・デジタル技術・脱炭素投資に変換できること。",
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "pass": 3
+   },
+   {
+    "quote": "【日本郵船】（9101）投資家向け分析レポート｜ONEから約598億円の配当受領へ、3回の上方修正と株価下落のギャップを検証｜株Times （カブタイムズ）",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "【日本郵船】（9101）投資家向け分析レポート｜ONEから約598億円の配当受領へ、3回の上方修正と株価下落のギャップを検証",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "本日1本目の分析レポートは、総合海運大手の日本郵船（9101）です。11月24日19時00分、持分法適用会社のOCEAN NETWORK EXPRESS（ONE）から約379百万米ドル（約598億円）の配当金を受け取る見込みになったと発表しました。受領予定日は11月30日で、2027年3月期第3四半期の個別決算で営業外収益に計上します。11月4日に発表した約204百万米ドル（約322億円）とあわせると、ONEからの配当は今期だけで約583百万米ドル・約920億円になります（株Times計算）。",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "本レポートでは、開示資料をもとに、ONEからの配当の中身、中間決算とセグメント、3回の上方修正を経た通期予想、株主還元、NSユナイテッド海運への公開買付け、株価の反応、株価指標の比較、今後のシナリオを整理します。",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事は情報提供を目的としたもので、特定銘柄の売買を推奨するものではありません。",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "：約379百万米ドル（約598億円、1米ドル＝157.54円換算）を11月30日に受領予定。個別決算の営業外収益に計上し、持分法適用会社からの配当のため連結業績への影響はない",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "：11月4日にも約204百万米ドル（約322億円）の受領を発表しており、合計は約920億円（株Times計算）",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "：2027年3月期中間期の経常利益は2,132.62億円（＋79.8％）。通期予想は10月29日に経常利益3,350億円、純利益3,300億円へ上方修正済み",
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船の年収｜30歳で1057万は本当か【2027年最新】｜企業スコープ_ハイクラス向け企業分析",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船の年収｜30歳で1057万は本当か【2027年最新】",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船の有価証券報告書を開くと、単体の平均年収は1,555万円とある。海運という、普段は名前を意識しない業種で、この数字だ。商社や金融に並ぶ、日本でも屈指の高給企業ということになる。",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   },
+   {
+    "quote": "ところが、転職市場の調査で見る日本郵船の30歳時点の年収相場は、約1,057万円。十分すぎるほど高いが、平均1,555万円という数字とは、体感が500万円ほどずれている。",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   },
+   {
+    "quote": "このずれには、海運という業種ならではのからくりがある。1,555万円が指しているのは連結3万9,830人の平均ではなく、提出会社である",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   },
+   {
+    "quote": "だ。しかもその1,370人の中に、陸で働く社員と、4〜6ヶ月続けて船に乗る社員が同居している。本記事では、最新の有価証券報告書、IR資料、社員の証言という一次データから、平均1,555万円と30歳1,057万円の落差の正体、そして陸上で働く総合職が実際にいくら受け取るのかを、順を追って読み解いていく。",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船は、三菱財閥の祖業として生まれた、日本最大手の海運会社だ。だが「船で荷物を運ぶ会社」というイメージだけでは、決算書の姿は見えてこない。",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   },
+   {
+    "quote": "連結売上は約2兆4,237億円。連結従業員は約3万9,830人。世界中の海に船を浮かべ、コンテナから自動車、鉄鉱石、LNGまであらゆるものを運ぶ。だが、この会社の本当の体力が表れるのは売上ではなく、利益の方だ。当期純利益は約2,118億円、経常利益は約2,111億円で、前期(2025年3月期)の経常利益4,908億円・純利益4,777億円から、いずれも半分以下まで縮小した。前期は営業利益2,108億円に対し経常利益が4,908億円まで膨らみ、営業利益より下の段階で利益が跳ね上がるのが日本郵船の特徴だったが、今期はその上乗せ分も含めて利益水準そのものが大きく落ちている。この差を生んでいるのが、後で詳しく見る持分法による投資利益、つまりコンテナ船の合弁会社からの取り分だ。",
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "日本郵船 / NYK Line Official (@nyklineofficial) / X 🚢 アンモニア燃料船「AFAGC」の実現に向けて、プロジェクトに携わる担当者はどんな想いで挑んでいるのか。 日本郵船公式YouTubeでは、担当者へのインタビューを通じて、新たな船をつくり上げていく挑戦と、その裏側をご紹介しています🎥🌱 Show more",
+    "url": "https://x.com/nyklineofficial",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nyk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/01/01/20261203.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/24/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/43/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/29/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/02/01/20261120.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/16/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/33/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/01/01/20261116.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/22/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/42/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/01/04/20261110.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/12/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nyk.com/ir/news/2026/__icsFiles/afieldfile/2026/11/30/20261130jpn_2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/nyk-accenture/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sap.com/japan/2025/11/1127_nyk-line-adopts-sap-s-4hana-cloud-public-edition-at-japans-largest-scale/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000054.000010818.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycsco.com/service/shipping-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sendaikyo.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sa3.shippingaccess.com/resource/?todo=agentlist&COMPANY_ID=55&sort=countryname",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E9%83%B5%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusen-logistics.com/jp_en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kke.co.jp/solution/casestudy/14768",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.palantir.com/docs/foundry/use-case-examples/optimizing-production-with-erp-data-across-the-supply-chain",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nikkei225.doand.tech/company/9101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://the-shashi.com/tse/9101/financials/sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaijiwire.jp/companies/7010001023785",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabu_times/n/nd3a6c7131627",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n9110ac077a54",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nyklineofficial",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日本郵船 日本 導入",
+   "results": [
+    "https://www.nyk.com/news/2025/20251127_02.html",
+    "https://aws.amazon.com/jp/solutions/case-studies/nyk-accenture/",
+    "https://news.sap.com/japan/2025/11/1127_nyk-line-adopts-sap-s-4hana-cloud-public-edition-at-japans-largest-scale/",
+    "https://prtimes.jp/main/html/rd/p/000000054.000010818.html",
+    "https://ai-revolution.co.jp/media/ai-in-shipping/",
+    "https://logishift.net/2026/07/08/post-6696/",
+    "https://www.nyk.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本郵船 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ycsco.com/service/shipping-agency/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.sendaikyo.org/",
+    "http://sa3.shippingaccess.com/resource/?todo=agentlist&COMPANY_ID=55&sort=countryname",
+    "https://www.nyk-trading.com/corporate/partner.html",
+    "https://www.ycsco.com/",
+    "https://www.yusen-koun.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本郵船 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本郵船",
+    "https://www.nyk.com/",
+    "https://www.yusen-logistics.com/jp_en/",
+    "https://www.nyk.com/profile/group/",
+    "https://www.yusen-logistics.com/jp_ja/",
+    "https://www.jmuc.co.jp/",
+    "https://www.nykline.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本郵船 manufacturing customer case study",
+   "results": [
+    "https://www.kke.co.jp/solution/casestudy/14768",
+    "https://www.nyk.com/sustainability/pdf/social003.pdf",
+    "https://www.nyk.com/stories/",
+    "https://www.palantir.com/docs/foundry/use-case-examples/optimizing-production-with-erp-data-across-the-supply-chain",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.ey.com/en_gl/insights/supply-chain/how-a-manufacturer-gained-supply-chain-agility-by-land-air-and-sea",
+    "https://www.skillupai.com/success_stories/nippon-yusen/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本郵船 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本郵船 founded funding employees revenue",
+   "results": [
+    "https://www.nyk.com/ir/financial/",
+    "https://nikkei225.doand.tech/company/9101",
+    "https://the-shashi.com/tse/9101/financials/sales/",
+    "https://kaijiwire.jp/companies/7010001023785",
+    "https://gurafu.net/jpn/nipponyusen",
+    "https://irbank.net/E04235/bs",
+    "https://www.nyk.com/ir/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日本郵船",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-9101",
+    "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "https://note.com/kabu_times/n/nd3a6c7131627",
+    "https://note.com/company_scope/n/n9110ac077a54",
+    "https://note.com/news_knowledge/n/n5c5b54077ff2",
+    "https://note.com/ijnrdx/n/n7d0ac12b3905",
+    "https://note.com/dataneko/n/n42ee4b678a1e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日本郵船",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-9101",
+    "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "https://note.com/kabu_times/n/nd3a6c7131627",
+    "https://note.com/company_scope/n/n9110ac077a54",
+    "https://note.com/news_knowledge/n/n5c5b54077ff2",
+    "https://note.com/ijnrdx/n/n7d0ac12b3905",
+    "https://note.com/dataneko/n/n42ee4b678a1e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 日本郵船",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-9101",
+    "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "https://note.com/kabu_times/n/nd3a6c7131627",
+    "https://note.com/company_scope/n/n9110ac077a54",
+    "https://note.com/news_knowledge/n/n5c5b54077ff2",
+    "https://note.com/ijnrdx/n/n7d0ac12b3905",
+    "https://note.com/dataneko/n/n42ee4b678a1e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 日本郵船",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-9101",
+    "https://note.com/bright_crab2267/n/n7a07887efec8",
+    "https://note.com/kabu_times/n/nd3a6c7131627",
+    "https://note.com/company_scope/n/n9110ac077a54",
+    "https://note.com/news_knowledge/n/n5c5b54077ff2",
+    "https://note.com/ijnrdx/n/n7d0ac12b3905",
+    "https://note.com/dataneko/n/n42ee4b678a1e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本郵船 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/曽我貴也",
+    "https://the-shashi.com/tse/9101/ceo/",
+    "https://shachojp.com/p/nippon-yusen-kabushiki-kaisha",
+    "https://project.nikkeibp.co.jp/bpi/atcl/column/19/012300456/",
+    "https://www.nyk.com/profile/directors/",
+    "https://the-shashi.com/tse/9101/executives/",
+    "https://www.nyk.com/profile/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本郵船 X 投稿",
+   "results": [
+    "https://x.com/nyklineofficial",
+    "https://search.yahoo.co.jp/realtime/search/日本郵船/",
+    "https://search.yahoo.co.jp/realtime/search/コンテナ船+日本郵船/",
+    "https://www.nyk.com/",
+    "https://www.nyk.com/stories/",
+    "https://x.com/nyklineofficial/status/2118584255533990201",
+    "https://help.x.com/ja/using-x/types-of-posts"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部35頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像1件／外部35頁・検索12回）"
+ }
+}

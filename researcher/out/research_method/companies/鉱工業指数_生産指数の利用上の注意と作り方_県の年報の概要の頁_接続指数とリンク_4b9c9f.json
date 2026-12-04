@@ -8,216 +8,8 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T16:10:07.449386+00:00",
+ "researched_at": "2026-12-04T21:34:59.774716+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "各基準におけるウエイトや品目などの違いは考慮されていないため、ご利用の際はご注意ください",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "１ 利用上の注意‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ １",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "利用上の注意、用語",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "利用上の注意、用語",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/index.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "discusses potential IIP calculation errors, biases and incompatibilities between",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "の指数と比較し、年間の動態を把握できる（基準年により計算方法が異なるため、長期系列比較にな",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "季節調整の方法は米国センサス局の X-12-ARIMA を採用している",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "arima {model=(011)(011)} ARIMA モデルの型は(011)(011)",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "usertype=holiday ユーザ定義変数の型は祝祭日型",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "なお、平成 27年基準指数とのリンク係数の算出方法は次のとおりである",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "金型 30.0 -",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "金型 kg 資 30.0 - 経済産業省",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "小型バスボデー 台 生・鉱 7.4 - 県",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "大型バスボデー 台 生・鉱 80.1 - 県",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "大型紙袋 千袋 非耐 2.8 8.6 県",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "輸送 機械 60 0 0 6 小型バスボデー",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "パル プ・ 132 0 2 大型紙袋 11 製紙パルプ 情報用紙",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "５ 算出の方法",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "季節調整の方法は、センサス局法（X-ARIMA-12）を採用している",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "advises interested Governments on the ways and means of translating policy frameworks",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "manual published by the United Nations in 1950. It takes into account methodological",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and describes new recommended methodological standards for the compilation of index",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The updated methodology described in this publication, used with the Manual for an",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In addition to outlining the standard methodology, this publication also provides practical",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "guidance for actual steps in the index number calculation and presents recommended",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "methods for each industry in its scope to assist countries in producing high-quality short-",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "methodology related to the compilation of index numbers for the services sector of the",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1.5.3 Sources and methods .................................................................................................... 17",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Chapter 4: Sources and Methods .................................................................................. 38",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "4.2 Methods to obtain industrial production volumes ...................................................... 44",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "4.3 Recommended variables and methods to obtain industrial production volumes........ 46",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "5.5.1 A step-by-step guide to compiling the index ................................................................ 83",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Appendix 5 (c): Using the volume extrapolation method to calculate the IIP .................... 125",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "7.2 Evaluating the suitability of data variables and methods.......................................... 142",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "estimate {save=(mdl) mdl ファイル出力",
@@ -317,122 +109,6 @@
    },
    {
     "quote": "overlap period or, if not available, some estimate made.",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "※最新結果の詳細は以下のPDFファイルをご覧ください",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この結果を引用する際は、 「富山県鉱工業生産の動き」による旨を注記してください",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "2025年年間補正結果の公表時期について",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2025年年間補正結果の公表時期について",
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/index.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3.2.2 Classification of statistical units – a special case: Outsourcing / activities on a fee or",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Appendix 5 (b): Fixed weight versus chain approach (example) ........................................ 122",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "GDP for example) and its detailed activity breakdown.",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3 In this case the goods and services are classified according to their position in the chain of production.",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "4 In this case IIPs are produced for intermediate goods, energy, consumer goods and capital goods.",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "data examples to demonstrate statistical practice. In addition, chapter 7 provides",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "done in steps, in the case of ISIC through each level of ISIC, using the existing",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "used to identify these in-scope units. In the case of this publication, the",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "One example of this was the suggestion to group the activities of ISIC Rev. 3.1",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "some advantages. For example, non-additivity21 due to chain linking and the",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "A specific example is the analysis of relative changes in productivity, measured as",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "have gaps in coverage that may need supplementary sources, for example, particular",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "units in the case of outsourcing is also discussed in this chapter. The key principles",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "example, a workshop, factory, warehouse, office, mine or depot), which",
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "As compared to the establishment, in the case of such a unit, there is no",
     "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -619,408 +295,6 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/matrixflow/n/n079a8261157e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/edger_signal/n/n282a89a1263d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tatsuya_sabato/n/nb4eb490d79ec",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/efl/n/n58b28e4d1aa6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shuichichiba/n/n9fa452f4f967",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/akiyoshitakumori/n/n5057d4b8c25a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/todobuono/n/n9852cee20310",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data.bodik.jp/dataset/3d674aac-7c03-47ba-949e-97e0df46c3cf/resource/35bcdb8f-bd59-4952-892a-24afd0d05787/download",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.ehime.jp/page/3015.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www5.cao.go.jp/keizai3/discussion-paper/dp162.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/statistics/00550300",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.mie.lg.jp/DATABOX/27022003395.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/library/faq/faq08/faq08c01.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/result-4.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.buffett-code.com/articles/glossary-2603",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.marubeni.com/jp/research/report/archives/2009/pdf/090810ando.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.federalreserve.gov/releases/g17/revisions/current/defaultrev.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.unido.org/sites/default/files/2014-07/IIP_HERBEL_NEW_0.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.bls.gov/ppi/faqs/questions-and-answers.htm",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://scad.gov.ae/documents/20122/322279/Industrial+Production+Index+Methodology.pdf/eaa078e0-70b3-e1ae-b7af-b97cca5feca7?version=1.0&t=1654146771687",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.bea.gov/resources/guide-interactive-gdp-industry-accounts-tables",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） site:note.com",
-   "results": [
-    "https://note.com/matrixflow/n/n079a8261157e",
-    "https://note.com/edger_signal/n/n282a89a1263d",
-    "https://note.com/tatsuya_sabato/n/nb4eb490d79ec",
-    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
-    "https://note.com/efl/n/n58b28e4d1aa6",
-    "https://note.com/shuichichiba/n/n9fa452f4f967",
-    "https://note.com/shiga_being/n/n700e52efaed4",
-    "https://note.com/nifty_swift3711/n/nb504b618f413",
-    "https://note.com/nagi_cpa_tax/n/neb297e1c4899",
-    "https://note.com/seikahaibun/n/nbe552cedb537"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 12
-  },
-  {
-   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） note",
-   "results": [
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
-    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
-    "https://note.com/akiyoshitakumori/n/n5057d4b8c25a",
-    "https://note.com/todobuono/n/n9852cee20310",
-    "https://data.bodik.jp/dataset/3d674aac-7c03-47ba-949e-97e0df46c3cf/resource/35bcdb8f-bd59-4952-892a-24afd0d05787/download",
-    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
-    "https://www.pref.mie.lg.jp/DATABOX/27022003395.htm",
-    "https://note.com/todobuono/n/nd4d618e047f2",
-    "https://www.pref.saitama.lg.jp/documents/264718/12nen_riyou.pdf",
-    "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/04sankouR7.pdf"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） やり方",
-   "results": [
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
-    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
-    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
-    "https://www.pref.ehime.jp/page/3015.html",
-    "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
-    "https://data.bodik.jp/dataset/3d674aac-7c03-47ba-949e-97e0df46c3cf/resource/35bcdb8f-bd59-4952-892a-24afd0d05787/download",
-    "https://www5.cao.go.jp/keizai3/discussion-paper/dp162.pdf",
-    "https://www.e-stat.go.jp/statistics/00550300",
-    "https://www.pref.mie.lg.jp/DATABOX/27022003395.htm",
-    "https://www.stat.go.jp/library/faq/faq08/faq08c01.htm"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） 事例",
-   "results": [
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
-    "https://www.meti.go.jp/statistics/tyo/iip/result-4.html",
-    "https://www.pref.mie.lg.jp/DATABOX/27022003395.htm",
-    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
-    "https://www.buffett-code.com/articles/glossary-2603",
-    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
-    "https://www5.cao.go.jp/keizai3/discussion-paper/dp162.pdf",
-    "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "https://www.marubeni.com/jp/research/report/archives/2009/pdf/090810ando.pdf",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou-2.pdf"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "how to use industrial production index base year linking annual revision weights coverage guide",
-   "results": [
-    "https://www.federalreserve.gov/releases/g17/revisions/current/defaultrev.htm",
-    "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
-    "https://www.unido.org/sites/default/files/2014-07/IIP_HERBEL_NEW_0.pdf",
-    "https://www.bls.gov/ppi/faqs/questions-and-answers.htm",
-    "https://scad.gov.ae/documents/20122/322279/Industrial+Production+Index+Methodology.pdf/eaa078e0-70b3-e1ae-b7af-b97cca5feca7?version=1.0&t=1654146771687",
-    "https://www.bea.gov/resources/guide-interactive-gdp-industry-accounts-tables",
-    "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/chainlinkinginbusinessprices/2020-07-20/pdf",
-    "https://www.imf.org/-/media/files/data/cpi/chapter-9-updating-the-weights-and-linking-series.pdf",
-    "https://w3.unece.org/Stories/2025/04/cpi_class_n/webpage6.html",
-    "https://www.federalreserve.gov/releases/g17/current/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:note.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
-   "results": [
-    "https://note.com/edger_signal/n/n282a89a1263d",
-    "https://note.com/tatsuya_sabato/n/nb4eb490d79ec",
-    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
-    "https://note.com/shuichichiba/n/n9fa452f4f967",
-    "https://note.com/nagi_cpa_tax/n/neb297e1c4899",
-    "https://note.com/shiga_being/n/n700e52efaed4",
-    "https://note.com/nifty_swift3711/n/nb504b618f413",
-    "https://note.com/seikahaibun/n/nbe552cedb537",
-    "https://note.com/miura_finance/n/n09a75b8b5ad1",
-    "https://note.com/rei_blog/n/naad9c176e39c"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:x.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
-   "results": [
-    "https://x.com/JEconomicRJP/status/2089351549919043820",
-    "https://x.com/indbgraphreport/status/2049665300162035920",
-    "https://x.com/I3Xv3t4me684451/status/2070901641952534573",
-    "https://x.com/JEconomicRJP/status/2099483313929134505",
-    "https://x.com/indbgraphreport/status/2049645945554686131",
-    "https://x.com/meti_Kanto/status/2089895124943650997",
-    "https://x.com/meti_Kanto/status/2081560205838409893"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
-   "results": [
-    "https://www.linkedin.com/login/learning",
-    "https://www.linkedin.com/feed/update/urn:li:share:7526016483215327233",
-    "https://pe.linkedin.com/feed/update/urn:li:activity:7334134444322103296/",
-    "https://jp.linkedin.com/pulse/技術者こそ企業経営トップを目指せ-ー-第2章-生産性向上への考え方ビット生産性bと量子ビット生産性q-mitsunobu-koshiba",
-    "https://jp.linkedin.com/learning/generative-ai-and-workplace-transformation-24863116/4638022",
-    "https://cn.linkedin.com/pulse/铁矿29铁矿石价格是如何形成的市场上有几个定价指数其发布商背景是什么主要特点是什么-tim-sun",
-    "https://jp.linkedin.com/posts/koji1974_株浜銀総合研究所の遠藤裕基様が提唱された赤ちゃん物価指数と物価指数総合-activity-7173605254943457280-1qbk"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
-   "results": [
-    "https://www.facebook.com/groups/335876377687020/",
-    "https://www.facebook.com/groups/335876377687020/posts/1600772011197444/",
-    "https://www.facebook.com/ibaraki.tokei/posts/茨城県鉱工業指数令和７年2025年９月分を公表今月の動き生産指数1005前月比57上昇出荷指数960前月比08上昇在庫指数990前月比22上昇〇生産指数は前月比/1279570794215610/",
-    "https://www.facebook.com/oita.toukei/posts/大分県鉱工業指数2024年11月分を公表しました生産指数季節調整済指数は１０２６前月比３９となり３ヶ月ぶりに低下しました業種別に生産動をみると上昇に主に寄与した/1048780070626679/",
-    "https://www.facebook.com/ibaraki.tokei/posts/茨城県鉱工業指数令和８年2026年６月分を公表今月の動き生産指数1019前月比67上昇出荷指数-964前月比34上昇在庫指数-934前月比48上昇〇生産指数は前/1513565740816113/",
-    "https://www.facebook.com/kanpo.kagoshima/posts/新刊のご案内です指数の作成と利用の改訂版が入荷しております指数の作成に携わる方々実際に指数を利用して経済分析を行う方々へ指数の作成と利用-鉱工業指数読本-第９版/1090384012534768/",
-    "https://www.facebook.com/itwno/posts/米国の鉱工業生産指数と設備稼働率の読み解き方を解説した実務にも役立つ入門記事です指数は生産量稼働率は生産能力に対する割合といった基礎知識から始め総合と内訳の違い/1456135513374811/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） note 社長",
-   "results": [
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
-    "https://note.com/akiyoshitakumori/n/n5057d4b8c25a",
-    "https://note.com/todobuono/n/n9852cee20310",
-    "https://note.com/akiyoshitakumori/n/nc443007d3a8a",
-    "https://note.com/akiyoshitakumori/n/nd128ca237c79",
-    "https://note.com/kabu_usa/n/n818924a7f52c",
-    "https://www.nochuri.co.jp/report/pdf/f0404ks1.pdf",
-    "https://www.mri.co.jp/knowledge/insight/dep/2020/dia6ou000001ut0e-att/dep20200131.pdf",
-    "https://www.esri.cao.go.jp/jp/stat/di/di3.html",
-    "https://www.chubu.meti.go.jp/a51chosa/iip.html"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） X 投稿",
-   "results": [
-    "https://www.meti.go.jp/statistics/tyo/iip/index.html",
-    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
-    "https://www.pref.ehime.jp/page/3015.html",
-    "https://x.com/meti_NIPPON/status/1808863332704866422",
-    "https://www.e-stat.go.jp/statistics/00550300",
-    "https://www.youtube.com/watch?v=U8cpsb3nzyc",
-    "https://www.meti.go.jp/statistics/tyo/iip/result-4.html",
-    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/659367.pdf",
-    "https://www.stat.go.jp/library/faq/faq08/faq08c01.html",
-    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "how to use industrial production index base year linking annual revision weights coverage guide site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/pc-agrawal-78569614_dmisp-policy-amendment-2026-activity-7493109895731269632-MLh9",
-    "https://www.linkedin.com/in/weirong-tian-02409b72",
-    "https://www.linkedin.com/pulse/quantity-over-quality-paradigm-how-modern-production-andre-ad5oe",
-    "https://www.linkedin.com/in/miltonvicenteno",
-    "https://www.linkedin.com/pulse/complete-guide-revenue-forecasting-best-practices-pfeffer-cma-3smkf",
-    "https://www.linkedin.com/pulse/full-automation-guide-frp-heavy-duty-manhole-cover-3t40t-sana-r2yac",
-    "https://www.linkedin.com/in/lebby",
-    "https://www.linkedin.com/in/henrythe9th",
-    "https://www.linkedin.com/in/bleditaska",
-    "https://www.linkedin.com/pulse/sap-licensing-guide-enterprise-cios-2025-redresscompliancellc-srdvf"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  }
- ],
- "missing": {},
- "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "各基準におけるウエイトや品目などの違いは考慮されていないため、ご利用の際はご注意ください",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "１ 利用上の注意‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ １",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
   ],
   "手順・やり方": [
    {
@@ -1106,20 +380,128 @@
     "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
     "pass": 3,
     "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "advises interested Governments on the ways and means of translating policy frameworks",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "manual published by the United Nations in 1950. It takes into account methodological",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and describes new recommended methodological standards for the compilation of index",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The updated methodology described in this publication, used with the Manual for an",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In addition to outlining the standard methodology, this publication also provides practical",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "guidance for actual steps in the index number calculation and presents recommended",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "methods for each industry in its scope to assist countries in producing high-quality short-",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "methodology related to the compilation of index numbers for the services sector of the",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1.5.3 Sources and methods .................................................................................................... 17",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Chapter 4: Sources and Methods .................................................................................. 38",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "4.2 Methods to obtain industrial production volumes ...................................................... 44",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "4.3 Recommended variables and methods to obtain industrial production volumes........ 46",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "5.5.1 A step-by-step guide to compiling the index ................................................................ 83",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Appendix 5 (c): Using the volume extrapolation method to calculate the IIP .................... 125",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "7.2 Evaluating the suitability of data variables and methods.......................................... 142",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
    }
   ],
-  "突き合わせ・推定": [
+  "失敗・落とし穴": [
    {
-    "quote": "estimate {save=(mdl) mdl ファイル出力",
+    "quote": "各基準におけるウエイトや品目などの違いは考慮されていないため、ご利用の際はご注意ください",
+    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "１ 利用上の注意‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ １",
     "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "maxiter=500} ARMA パラメータ推定の最大反復回数は 500",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "利用上の注意、用語",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "利用上の注意、用語",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/index.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "discusses potential IIP calculation errors, biases and incompatibilities between",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
    }
   ],
   "実例": [
@@ -1134,173 +516,500 @@
     "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
     "pass": 3,
     "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "令和２年基準採用品目一覧表",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
    },
    {
-    "quote": "※最新結果の詳細は以下のPDFファイルをご覧ください",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
+    "quote": "2025年年間補正結果の公表時期について",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "PDF形式の文書の閲覧、印刷には、Adobe Readerが必要です",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/index.html",
+    "quote": "2025年年間補正結果の公表時期について",
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "４ 採用品目一覧表‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ １１",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "3.2.2 Classification of statistical units – a special case: Outsourcing / activities on a fee or",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "また、「Ⅱ 鉱工業指数の動向」は年、四半期の特徴を記述し、「Ⅲ 統計表」には年、",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "Appendix 5 (b): Fixed weight versus chain approach (example) ........................................ 122",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "また鉱工業指数は、経済統計の中では速報性（例",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "GDP for example) and its detailed activity breakdown.",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "分類は、日本標準産業分類（第 14回改定）（令和５年６月統計基準設定）の中分類に",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "3 In this case the goods and services are classified according to their position in the chain of production.",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "※ふくらましとは、採用品目（業種）に非採用品目（業種）分のウェイトを付加し、採用品目（業種）によって非",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "4 In this case IIPs are produced for intermediate goods, energy, consumer goods and capital goods.",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "採用品目（業種）の動きを代表させることをいう（「鉱工業指数の解説」P84 以下を参照）",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "data examples to demonstrate statistical practice. In addition, chapter 7 provides",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "（５）採用品目",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "done in steps, in the case of ISIC through each level of ISIC, using the existing",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "採用品目の選定にあたっては、「経済産業省生産動態統計調査」、「経済センサス－活",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "used to identify these in-scope units. In the case of this publication, the",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "総合的に判断し、次のとおりとしている（採用品目一覧表は P11～P14）",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "One example of this was the suggestion to group the activities of ISIC Rev. 3.1",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "るため、在庫指数の採用品目数は生産指数より少なくなっている",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "some advantages. For example, non-additivity21 due to chain linking and the",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "（６）採用単位",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "A specific example is the analysis of relative changes in productivity, measured as",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "含まれ、このままでは価格の変動にも影響されてしまうため、金額単位の採用において",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "have gaps in coverage that may need supplementary sources, for example, particular",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "採用単位は、次のとおりである",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "units in the case of outsourcing is also discussed in this chapter. The key principles",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "令和２年基準採用品目数",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "example, a workshop, factory, warehouse, office, mine or depot), which",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "決算月の増産やお盆休み等による減産など 1 年を周期として一定の変動パターンを",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2025/01gaiyouR7.pdf",
+    "quote": "As compared to the establishment, in the case of such a unit, there is no",
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "４ 採用品目とウェイト算定基準",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "採用単位は、数量単位及び製品固有単位を基本としている",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ない品目があるため、在庫指数の採用品目数は、生産指数より少ない",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "分類と特殊分類(財別)では採用品目数が一致していない",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※出典：経済産業省大臣官房調査統計グループ編「指数の作成と利用（第８版） 」",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "季節調整の方法は、センサス局法（X-ARIMA-12）を採用している",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "７ 統計表の見方",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "富山県 経営管理部 統計調査課 商工係 TEL：０７６－４４４－３１９３(直通)",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "とやま統計ワールド（http://www.pref.toyama.jp/sections/1015/index2.html）",
-    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/_news/toukeihyo/%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F%EF%BC%88%E8%A9%B3%E7%B4%B0%E7%89%88%EF%BC%89.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-11-08"
    }
   ]
  },
- "runs": 5,
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/shuichichiba/n/n9fa452f4f967",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabu_usa/n/n818924a7f52c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fx_shunya/n/n8f66e0f205b5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E9%89%B1%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/matrixflow/n/n079a8261157e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/edger_signal/n/n282a89a1263d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/todobuono/n/n33a05aa48f11",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/akiyoshitakumori/n/n5533f24ef06e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.ehime.jp/page/3015.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://data.bodik.jp/dataset/3d674aac-7c03-47ba-949e-97e0df46c3cf/resource/35bcdb8f-bd59-4952-892a-24afd0d05787/download",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www5.cao.go.jp/keizai3/discussion-paper/dp162.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pref.mie.lg.jp/DATABOX/27022003395.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crea-lp.com/lab/industrial-production-index/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://glossary.hub.hit-u.ac.jp/faq/show/345/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2024/04sankouR6.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.buffett-code.com/articles/glossary-2603",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/176530.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.dlri.co.jp/report/macro/666106.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rakuten-sec.co.jp/web/market/dictionary/j/ka/koukougyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.federalreserve.gov/releases/g17/current/default.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dsbb.imf.org/sddsplus/dqaf-base/country/USA/category/IND00",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://microdata.gov.in/NADA/index.php/catalog/148",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1779857844835_f8e09093-f2ef-4fb3-9890-6149d4162032_FAQ_for_new_IIP_series_with_base_year_2022-23.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unido.org/sites/default/files/2014-07/IIP_HERBEL_NEW_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） site:note.com",
+   "results": [
+    "https://note.com/shuichichiba/n/n9fa452f4f967",
+    "https://note.com/kabu_usa/n/n818924a7f52c",
+    "https://note.com/fx_shunya/n/n8f66e0f205b5",
+    "https://note.com/tag/%E9%89%B1%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A3",
+    "https://note.com/matrixflow/n/n079a8261157e",
+    "https://note.com/edger_signal/n/n282a89a1263d",
+    "https://note.com/tatsuya_sabato/n/nb4eb490d79ec",
+    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
+    "https://note.com/hitokoma_lab/n/n0ec428558cca",
+    "https://note.com/nifty_swift3711/n/nb504b618f413"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） note",
+   "results": [
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
+    "https://note.com/todobuono/n/n33a05aa48f11",
+    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
+    "https://note.com/akiyoshitakumori/n/n5533f24ef06e",
+    "https://www.pref.ehime.jp/page/3015.html",
+    "https://data.bodik.jp/dataset/3d674aac-7c03-47ba-949e-97e0df46c3cf/resource/35bcdb8f-bd59-4952-892a-24afd0d05787/download",
+    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
+    "https://note.com/todobuono/n/n9852cee20310",
+    "https://www5.cao.go.jp/keizai3/discussion-paper/dp162.pdf",
+    "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2021/04sankouR3.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） やり方",
+   "results": [
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
+    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
+    "https://data.bodik.jp/dataset/3d674aac-7c03-47ba-949e-97e0df46c3cf/resource/35bcdb8f-bd59-4952-892a-24afd0d05787/download",
+    "https://www5.cao.go.jp/keizai3/discussion-paper/dp162.pdf",
+    "https://www.pref.mie.lg.jp/DATABOX/27022003395.htm",
+    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
+    "https://www.pref.ehime.jp/page/3015.html",
+    "https://crea-lp.com/lab/industrial-production-index/",
+    "https://glossary.hub.hit-u.ac.jp/faq/show/345/",
+    "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2024/04sankouR6.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） 事例",
+   "results": [
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
+    "https://www5.cao.go.jp/keizai3/discussion-paper/dp162.pdf",
+    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
+    "https://www.buffett-code.com/articles/glossary-2603",
+    "https://www.meti.go.jp/statistics/tyo/iip/index.html",
+    "https://crea-lp.com/lab/industrial-production-index/",
+    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/176530.pdf",
+    "https://www.dlri.co.jp/report/macro/666106.html",
+    "https://www.rakuten-sec.co.jp/web/market/dictionary/j/ka/koukougyo.html",
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou-2.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "how to use industrial production index base year linking annual revision weights coverage guide",
+   "results": [
+    "https://www.federalreserve.gov/releases/g17/current/default.htm",
+    "https://dsbb.imf.org/sddsplus/dqaf-base/country/USA/category/IND00",
+    "https://microdata.gov.in/NADA/index.php/catalog/148",
+    "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1779857844835_f8e09093-f2ef-4fb3-9890-6149d4162032_FAQ_for_new_IIP_series_with_base_year_2022-23.pdf",
+    "https://www.unido.org/sites/default/files/2014-07/IIP_HERBEL_NEW_0.pdf",
+    "https://unstats.un.org/unsd/statcom/doc10/bg-industrialstats.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267531&reg=3&lang=2",
+    "https://www.istat.it/wp-content/uploads/2023/10/Industrial-production-index-note.pdf",
+    "https://ies.gov.in/arthapedia/concept/index-industrial-production-iip-2011-12-series",
+    "https://www.federalreserve.gov/releases/g17/IpNotes.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
+   "results": [
+    "https://note.com/shuichichiba/n/n9fa452f4f967",
+    "https://note.com/kabu_usa/n/n818924a7f52c",
+    "https://note.com/fx_shunya/n/n8f66e0f205b5",
+    "https://note.com/tag/%E9%89%B1%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A3",
+    "https://note.com/edger_signal/n/n282a89a1263d",
+    "https://note.com/tatsuya_sabato/n/nb4eb490d79ec",
+    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
+    "https://note.com/hitokoma_lab/n/n0ec428558cca",
+    "https://note.com/nifty_swift3711/n/nb504b618f413",
+    "https://note.com/nagi_cpa_tax/n/neb297e1c4899"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
+   "results": [
+    "https://x.com/JEconomicRJP/status/2089351549919043820",
+    "https://x.com/I3Xv3t4me684451/status/2070901641952534573",
+    "https://x.com/indbgraphreport/status/2049665300162035920",
+    "https://x.com/meti_Kanto/status/2104405746100404370",
+    "https://x.com/indbgraphreport/status/2049645945554686131",
+    "https://x.com/meti_Kanto/status/2089895124943650997",
+    "https://x.com/nejikuru/status/2127539423520952743"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
+   "results": [
+    "https://jp.linkedin.com/pulse/fifty-ideas-how-mines-can-find-adjacent-growth-emergent-africa?tl=ja",
+    "https://www.linkedin.com/company/al-watania-for-industries",
+    "https://www.linkedin.com/login/learning",
+    "https://il.linkedin.com/posts/robert-callender-63024718_tuesday-may-9-2023-united-interdependent-activity-7061876695162613760-uegW",
+    "https://pe.linkedin.com/feed/update/urn:li:activity:7334134444322103296/",
+    "https://jp.linkedin.com/pulse/技術者こそ企業経営トップを目指せ-ー-第2章-生産性向上への考え方ビット生産性bと量子ビット生産性q-mitsunobu-koshiba",
+    "https://jp.linkedin.com/learning/generative-ai-and-workplace-transformation-24863116/4638022",
+    "https://cn.linkedin.com/pulse/铁矿29铁矿石价格是如何形成的市场上有几个定价指数其发布商背景是什么主要特点是什么-tim-sun"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）",
+   "results": [
+    "https://www.facebook.com/groups/335876377687020/",
+    "https://www.facebook.com/groups/335876377687020/posts/1600772011197444/",
+    "https://www.facebook.com/ibaraki.tokei/posts/茨城県鉱工業指数令和８年2026年２月分を公表今月の動き生産指数1061前月比11低下出荷指数997前月比07低下在庫指数972前月比14低下〇生産指数は前月比/1403626121810076/",
+    "https://www.facebook.com/ibaraki.tokei/posts/茨城県鉱工業指数令和７年2025年９月分を公表今月の動き生産指数1005前月比57上昇出荷指数960前月比08上昇在庫指数990前月比22上昇〇生産指数は前月比/1279570794215610/",
+    "https://www.facebook.com/ibaraki.tokei/posts/茨城県鉱工業指数令和８年2026年６月分を公表今月の動き生産指数1019前月比67上昇出荷指数-964前月比34上昇在庫指数-934前月比48上昇〇生産指数は前/1513565740816113/",
+    "https://www.facebook.com/kanpo.kagoshima/posts/新刊のご案内です指数の作成と利用の改訂版が入荷しております指数の作成に携わる方々実際に指数を利用して経済分析を行う方々へ指数の作成と利用-鉱工業指数読本-第９版/1090384012534768/",
+    "https://www.facebook.com/itwno/posts/米国の鉱工業生産指数と設備稼働率の読み解き方を解説した実務にも役立つ入門記事です指数は生産量稼働率は生産能力に対する割合といった基礎知識から始め総合と内訳の違い/1456135513374811/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） note 社長",
+   "results": [
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html",
+    "https://note.com/akiyoshitakumori/n/n5533f24ef06e",
+    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/136902.pdf",
+    "https://note.com/todobuono/n/n33a05aa48f11",
+    "https://data.bodik.jp/dataset/3d674aac-7c03-47ba-949e-97e0df46c3cf/resource/35bcdb8f-bd59-4952-892a-24afd0d05787/download",
+    "https://note.com/todobuono/n/n9852cee20310",
+    "https://www.jil.go.jp/kokunai/statistics/shozai/html/k19.html",
+    "https://www.pref.ehime.jp/page/3015.html",
+    "https://www.pref.mie.lg.jp/DATABOX/27022003395.htm",
+    "https://www.pref.toyama.jp/sections/1015/lib/iip/yb2021/04sankouR3.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110） X 投稿",
+   "results": [
+    "https://www.meti.go.jp/statistics/tyo/iip/index.html",
+    "https://www.pref.ehime.jp/page/3015.html",
+    "https://x.com/meti_NIPPON/status/1808863332704866422",
+    "https://www.e-stat.go.jp/statistics/00550300",
+    "https://www.stat.go.jp/library/faq/faq08/faq08c01.html",
+    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/659367.pdf",
+    "https://www.meti.go.jp/statistics/tyo/iip/result-4.html",
+    "https://www.youtube.com/watch?v=fctO8R6-7I0",
+    "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000313564",
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "how to use industrial production index base year linking annual revision weights coverage guide site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/ar5184_recalibrating-indias-industrial-yardstick-activity-7486997730687610880-ILQY",
+    "https://www.linkedin.com/posts/ideas-for-india-i4i_iip-base-year-revisions-small-statistical-activity-7503308406947065856-KhOy",
+    "https://www.linkedin.com/learning/economic-indicators/industrial-production",
+    "https://www.linkedin.com/pulse/index-industrial-production-iip-rashmi-shastry-cmt",
+    "https://www.linkedin.com/pulse/demystifying-iip-how-industrial-production-influences",
+    "https://www.linkedin.com/top-content/finance/analyzing-economic-indicators/economic-policy-insights-from-cpi-data/",
+    "https://www.linkedin.com/learning/economic-indicators/pulling-inflation-indicators-together",
+    "https://www.linkedin.com/in/weirong-tian-02409b72",
+    "https://www.linkedin.com/posts/wallstreetmojo_financialmodeling-valuation-equityresearch-activity-7503686589735383041-h0ff",
+    "https://www.linkedin.com/in/miltonvicenteno"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {},
+ "new_this_run": {},
+ "runs": 6,
  "first_researched_at": "2026-11-08T17:57:06.085680+00:00"
 }

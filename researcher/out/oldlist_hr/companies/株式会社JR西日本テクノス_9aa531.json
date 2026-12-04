@@ -1,0 +1,891 @@
+{
+ "name": "株式会社JR西日本テクノス",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T21:48:45.411009+00:00",
+ "official_url": "https://www.wjrtechnos.co.jp/",
+ "identified_by": "search:yahoo_jp:JR西日本テクノス",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "1,013名",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "980名(2024年10月1日時点)",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "1,016名",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "株主",
+    "value": "西日本旅客鉄道株式会社 川崎車両株式会社 近畿車輛株式会社 ナブテスコ株式会社 株式会社日立製作所 株式会社東芝",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "label": "主要 株主",
+    "value": "西日本旅客鉄道 川崎車両 近畿車輛 ナブテスコ 日立製作所 東芝",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1953年10月14日（創立）",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：1953年 （ 昭和 28年） （太陽工業株式会社）",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "大阪府大阪市北区豊崎三丁目19番3号 ピアスタワー10階",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "label": "本社 所在地",
+    "value": "日本 〒 531-0072 大阪府 大阪市 北区 豊崎三丁目19番3号 ピアスタワー 10階",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "JR西日本をはじめ、当社がメンテナンスに関わっている鉄道車両は、日々500万人を超えるお客さまにご利用いただいています",
+    "url": "https://www.wjrtechnos.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "経営理念・安全憲章｜株式会社JR西日本テクノス",
+    "url": "https://www.wjrtechnos.co.jp/company/philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業倫理・人権に関するJR西日本グループの考え方",
+    "url": "https://www.wjrtechnos.co.jp/company/philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "西日本旅客鉄道株式会社HP「企業倫理・人権」",
+    "url": "https://www.wjrtechnos.co.jp/company/philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "代表メッセージ｜株式会社JR西日本テクノス",
+    "url": "https://www.wjrtechnos.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1953年に創業し、JR西日本における鉄道車両部門の戦略的グループ会社として、鉄道車両の設計・製造からメンテナンスまでのライフサイクル全般、さらに、車両保守基地の設備機械等の設計やリニューアル工事、メンテナンスなど鉄道車両にかかわる業務を主として営む会社です",
+    "url": "https://www.wjrtechnos.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、JR西日本のみならず他の鉄道事業者とも広くかかわり、日々のメンテナンスのほか、老朽化した車両のリノベーションなどをご提案することで、付加価値の高い車両の提供に貢献しています",
+    "url": "https://www.wjrtechnos.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要・沿革｜株式会社JR西日本テクノス",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "WEST JAPAN RAILWAY TECHNOS CORPORATION",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "国鉄車両部品の修理、機械設備工事等の事業を行うため太陽工業株式会社を創立",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ジェイアール西日本テクノスに社名変更",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械事業部事業を新交工機株式会社に吸収分割、新幹線車両検修設備を株式会社ジェイアール西日本新幹線テクノスに吸収分割、在来線車両検修設備を新交工機株式会社から吸収分割および区所車両検修業務（岡山・広島エリア）を西日本旅客鉄道株式会社から受託",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "区所車両検修業務（京阪神エリア）を西日本旅客鉄道株式会社から受託",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "区所車両検修業務（金沢エリア）を西日本旅客鉄道株式会社から受託",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "拠点・関連会社一覧｜株式会社JR西日本テクノス",
+    "url": "https://www.wjrtechnos.co.jp/company/group.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ＪＲ西日本テクノサービス＆デザイン",
+    "url": "https://www.wjrtechnos.co.jp/company/group.html",
+    "pass": 1
+   },
+   {
+    "quote": "営業種目・各種登録許可｜株式会社JR西日本テクノス",
+    "url": "https://www.wjrtechnos.co.jp/company/operation.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社オリエンタルコンサルタンツグローバル",
+    "url": "https://www.wjrtechnos.co.jp/company/client.html",
+    "pass": 1
+   },
+   {
+    "quote": "三菱重工交通・建設エンジニアリング株式会社",
+    "url": "https://www.wjrtechnos.co.jp/company/client.html",
+    "pass": 1
+   },
+   {
+    "quote": "【JR西日本テクノス】鉄道の安全を守り楽しい車両を作る【THE LEADERS 関西#10】 - YouTube",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "【JR西日本テクノス】鉄道の安全を守り楽しい車両を作る【THE LEADERS 関西#10】",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア初潜入】鉄道運行の\"心臓部\"JR西日本の指令所「当たり前の日常」を守る現場の裏側に密着【スポットライト】",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "【取引条件あり】JR西日本、湖西線・小浜線を並行在来線とない旨を明言も、国交省との綱引きになるか？",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "【日本地理】栄光からの転落劇！実は倒産していた兵庫県発の有名企業15選 CMで見たあの企業も!?",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "電車オタクの息子が初めて日本の鉄道博物館に行った結果",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "【衝撃】山本KIDがグレイシーを失神KO！最強一族のプライドを砕いた日本人たちの逆襲【桜庭和志/須藤元気/五味隆典/KO/格闘技】",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "大阪の地下鉄が豪華すぎる！ 日本一美しい御堂筋線で各駅下車の旅",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "日本経済を支えるモノづくり企業のトップ（LEADER）は、次の10年に向け、どのような取り組みをしているのか",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "(株)JR西日本テクノス【JR西日本グループ】の採用データ | マイナビ2027",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "pass": 3
+   },
+   {
+    "quote": "(株)JR西日本テクノス【JR西日本グループ】",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "pass": 3
+   },
+   {
+    "quote": "JR西日本や、他の鉄道事業者の大規模な車両リニューアル、車両機器の設計・開発に関する業務等(大阪府吹田市、兵庫県姫路市を拠点とする設計室が勤務地)",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "pass": 3
+   },
+   {
+    "quote": "・一次：WEB面談・最終：対面(JR西日本テクノス本社にて)",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "pass": 3
+   },
+   {
+    "quote": "福利厚生：JR西日本グループ従業員持株会制度（奨励金あり）",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "pass": 3
+   },
+   {
+    "quote": "(株)JR西日本テクノス【JR西日本グループ】の画像と似た雰囲気の画像から企業をおすすめしています",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社JR西日本テクノスの会社概要|転職・求人・中途採用情報サイトのマイナビ転職",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "quote": "「株式会社JR西日本テクノス」の企業情報ページです",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "quote": "「株式会社JR西日本テクノス」の本社所在地・従業員数・企業ホームページなどの情報を掲載しています",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "quote": "JR西日本グループ従業員持株会制度（奨励金あり）",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェイアール西日本デイリーサービスネット",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェイアール西日本フードサービスネット",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェイアール西日本ファッショングッズ",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "THE OSAKA STATION HOTEL, Autograph Collection",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社JR西日本カスタマーリレーションズ",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "JR西日本フィナンシャルマネジメント株式会社",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェイアール西日本総合ビルサービス",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "© WEST JAPAN RAILWAY COMPANY",
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "pass": 3
+   },
+   {
+    "quote": "JR西日本テクノス - Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "WEST JAPAN RAILWAY TECHNOS CORPORATION",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "以後はJR西日本の関連会社として、JR西日本在来線車両の車両研修業務の受託や車両部品・保守用車等の設計・製造、体質改善工事などを手がけている",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "主にJR西日本の新幹線車両の検修・改修を行っている",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "前身は西鉄興産株式会社から独立した博新車両工業株式会社で、",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "主に中国・山陰地区で使用されるJR西日本や私鉄・第三セクターの車両の検修・改修を行っている",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "の車両部品の修理および機械設備工事等の事業を行う太陽工業株式会社として創立",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和45年）4月 - 商号を関西交通機械株式会社に変更",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "（平成3年）10月 - 商号を株式会社ジェイアール西日本テクノスに変更",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "（平成21年）10月 - 機械事業部を新交工機株式会社に統合、商号を",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社JR西日本テクノス 第70期決算公告",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "ＪＲ西日本テクノス 本社を大阪市北区に移転 新事務所の開所式",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "https://ja.wikipedia.org/w/index.php?title=JR西日本テクノス&oldid=109566851",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "1953年設立の日本企業",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "さらに、「WEST EXPRESS銀河」や大阪万博アクセス列車「JR WEST Parade Train」における車内空間演出といったさまざまな観光列車やイベント車両の部品製造や改造工事を担当し、鉄道における新たな旅の提案の一翼を担っています",
+    "url": "https://www.wjrtechnos.co.jp/company/message.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "マイナビ「お返事箱」、E-mail",
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 JR西日本テクノス — 株式会社 JR西日本テクノス 株式会社JR西日本テクノス https://www.wjrtechnos.co.jp",
+    "url": "https://www.wjrtechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "JR西日本テクノス - Wikipedia — JR西日本テクノス - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > JR西日本テクノス",
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "【 JR西日本テクノス 】鉄道の安全を守り楽しい車両を作る ... — 【 JR西日本テクノス 】鉄道の安全を守り楽しい車両を作る ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "pass": 3
+   },
+   {
+    "quote": "(株) JR西日本テクノス 【JR西日本グループ】の採用データ — (株) JR西日本テクノス 【JR西日本グループ】の採用データ マイナビ https://job.mynavi.jp > search > corp270825 > employment",
+    "url": "https://job.mynavi.jp/27/pc/search/corp270825/employment.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 - 株式会社JR西日本テクノス — 会社概要・沿革 - 株式会社JR西日本テクノス 株式会社JR西日本テクノス https://www.wjrtechnos.co.jp > company > history",
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 JR西日本テクノス の会社概要 - マイナビ転職 — 株式会社 JR西日本テクノス の会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 JR西日本テクノス 姫路製作所 - システム技研 — 株式会社 JR西日本テクノス 姫路製作所 - システム技研 システム技研 https://www.sys-giken.co.jp > works",
+    "url": "https://www.sys-giken.co.jp/works/04/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 JR西日本テクノス の企業情報 - 転職はアンドプロ — 株式会社 JR西日本テクノス の企業情報 - 転職はアンドプロ アンドプロ https://and-pro.jp > company-info-34370",
+    "url": "https://and-pro.jp/company-info-34370/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 JR西日本テクノス (@westjrtechnos_official) — 株式会社 JR西日本テクノス (@westjrtechnos_official) Instagram https://www.instagram.com > westjrtechnos_official",
+    "url": "https://www.instagram.com/westjrtechnos_official/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "TAKU on X: \"三岐鉄道の JR西日本テクノス が改造した元JR ... TAKU on X: \"三岐鉄道の JR西日本テクノス が改造した元JR ... X https://x.com > @RailTaku",
+    "url": "https://x.com/RailTaku/status/2086294441296597329",
+    "pass": 3
+   },
+   {
+    "quote": "\"改造請け負ってるのもしかして JR西日本テクノス かぁ  \" / X \"改造請け負ってるのもしかして JR西日本テクノス かぁ  \" / X X https://x.com > @narucmokeitetsu",
+    "url": "https://x.com/narucmokeitetsu/status/1880289520312312159",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "【感謝状を頂きました】 先日 JR西日本テクノス 様より ... 【感謝状を頂きました】 先日 JR西日本テクノス 様より ... Facebook https://www.facebook.com > posts > 感謝状を頂きました-...",
+    "url": "https://www.facebook.com/100048668743401/posts/%E6%84%9F%E8%AC%9D%E7%8A%B6%E3%82%92%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E5%85%88%E6%97%A5jr%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E6%A7%98%E3%82%88%E3%82%8A%E3%81%BE%E3%81%BB%E3%82%8D%E3%81%B0%E7%94%A8683%E7%B3%BB%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%E5%B7%A5%E4%BA%8B%E3%81%AE%E3%81%86%E3%81%A11%E7%B7%A8%E6%88%90%E7%9B%AE%E3%81%AE%E5%AE%89%E5%AF%A7%E3%81%8C%E5%AE%8C%E6%88%90%E3%81%97%E5%90%B9%E7%94%B0%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%8C%E5%86%85%E8%A3%85%E5%B7%A5%E4%BA%8B%E3%82%92%E7%84%A1%E4%BA%8B%E3%81%AB%E7%B5%82%E3%81%88%E3%81%9F%E4%BA%8B%E3%81%B8%E3%81%AE%E6%84%9F%E8%AC%9D%E7%8A%B6%E3%82%92%E9%A0%82/1193362898962657/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wjrtechnos.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/organization.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/group.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/operation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/certification.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/client.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wjrtechnos.co.jp/company/public_notice.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index?corpId=270825&recruitingCourseId=27007198",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/399277/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sys-giken.co.jp/works/04/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/westjrtechnos_official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jrautomation.com/ja/resources/casestudy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=s9z0g39g3SU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.westjr.co.jp/company/info/group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://media.jrw-ip.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.westjr.co.jp/global/en/ir/library/meeting/pdf/presen20250502.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/magic_swift2546/n/n424b346147c0?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.westjr.co.jp/global/en/ir/library/fact-sheets/2025/pdf/fact2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.westjr.co.jp/global/en/about-us/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RailTaku/status/2086294441296597329",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/narucmokeitetsu/status/1880289520312312159",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100048668743401/posts/%E6%84%9F%E8%AC%9D%E7%8A%B6%E3%82%92%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E5%85%88%E6%97%A5jr%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E6%A7%98%E3%82%88%E3%82%8A%E3%81%BE%E3%81%BB%E3%82%8D%E3%81%B0%E7%94%A8683%E7%B3%BB%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%E5%B7%A5%E4%BA%8B%E3%81%AE%E3%81%86%E3%81%A11%E7%B7%A8%E6%88%90%E7%9B%AE%E3%81%AE%E5%AE%89%E5%AF%A7%E3%81%8C%E5%AE%8C%E6%88%90%E3%81%97%E5%90%B9%E7%94%B0%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%8C%E5%86%85%E8%A3%85%E5%B7%A5%E4%BA%8B%E3%82%92%E7%84%A1%E4%BA%8B%E3%81%AB%E7%B5%82%E3%81%88%E3%81%9F%E4%BA%8B%E3%81%B8%E3%81%AE%E6%84%9F%E8%AC%9D%E7%8A%B6%E3%82%92%E9%A0%82/1193362898962657/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JR西日本テクノス",
+   "results": [
+    "https://www.wjrtechnos.co.jp/company/history.html",
+    "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "https://www.wjrtechnos.co.jp/",
+    "https://www.instagram.com/westjrtechnos_official/",
+    "https://job.mynavi.jp/27/pc/search/corp270825/employment.html",
+    "https://www.openwork.jp/company.php?m_id=a0910000000G1K6",
+    "https://www.wjrtechnos.co.jp/company/group.html",
+    "https://en-hyouban.com/company/00004918130/",
+    "https://www.wjrs-tech.co.jp/company/outline_history/",
+    "https://ja.wikipedia.org/wiki/JR西日本テクノス"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "JR西日本テクノス 日本 導入",
+   "results": [
+    "https://www.wjrtechnos.co.jp/",
+    "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "https://job.mynavi.jp/27/pc/search/corp270825/employment.html",
+    "https://www.wjrtechnos.co.jp/company/history.html",
+    "https://www.instagram.com/westjrtechnos_official/",
+    "https://www.sys-giken.co.jp/works/04/",
+    "https://www.wjrs-tech.co.jp/company/outline_history/",
+    "https://media.jrw-ip.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "JR西日本テクノス 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.wjrtechnos.co.jp/",
+    "https://tenshoku.mynavi.jp/company/399277/",
+    "https://www.westjr.co.jp/company/info/group/",
+    "https://www.sys-giken.co.jp/works/04/",
+    "https://and-pro.jp/company-info-34370/",
+    "https://www.wjrs-tech.co.jp/company/client_group/",
+    "https://www.instagram.com/westjrtechnos_official/",
+    "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "https://www.himeji-kougyo-danchi.jp/company/12_jr.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "JR西日本テクノス Japan",
+   "results": [
+    "https://www.wjrtechnos.co.jp/",
+    "https://www.wjrtechnos.co.jp/company/history.html",
+    "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "https://www.instagram.com/westjrtechnos_official/",
+    "https://www.wjrs-tech.co.jp/",
+    "https://www.wjrtechnos.co.jp/company/group.html",
+    "https://job.mynavi.jp/27/pc/search/corp270825/employment.html",
+    "https://www.openwork.jp/company.php?m_id=a0910000000G1K6",
+    "https://media.jrw-ip.jp/",
+    "https://ja.wikipedia.org/wiki/JR西日本テクノス"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "JR西日本テクノス manufacturing customer case study",
+   "results": [
+    "https://www.jrautomation.com/resources/casestudy",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.youtube.com/watch?v=s9z0g39g3SU",
+    "https://www.lattice3d.com/knowledge-center/customer-case-studies",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.japanunix.com/en/casestudy/",
+    "https://us.contec.com/pl-eu/blogs/case-studies?srsltid=AY6E961z8GHBqsyAuK8McjxdVNwQAu_NzloHzneplhrHO0KiQkVK9dpl",
+    "https://www.wjrtechnos.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "JR西日本テクノス white label OR reseller OR partner program",
+   "results": [
+    "https://www.wjrtechnos.co.jp/",
+    "https://www.westjr.co.jp/company/info/group/",
+    "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "https://media.jrw-ip.jp/",
+    "https://www.westjr.co.jp/global/en/ir/library/annual-report/2022/pdf/c08.pdf",
+    "https://www.wjrs-tech.co.jp/",
+    "https://www.instagram.com/westjrtechnos_official/",
+    "https://job.mynavi.jp/28/pc/corp270825/sem.html",
+    "https://appexchange.salesforce.com/appxConsultingListingDetail?listingId=b1028df0-2926-4448-a9c0-4ad3b1e56042",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "JR西日本テクノス founded funding employees revenue",
+   "results": [
+    "https://www.westjr.co.jp/global/en/ir/library/meeting/pdf/presen20250502.pdf",
+    "https://note.com/magic_swift2546/n/n424b346147c0?hl=en",
+    "https://www.westjr.co.jp/global/en/ir/library/fact-sheets/2025/pdf/fact2025.pdf",
+    "https://www.westjr.co.jp/global/en/about-us/overview/",
+    "https://iotnews.jp/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD%E4%B8%80%E8%A6%A7/",
+    "https://www.meti.go.jp/meti_lib/report/2021FY/000594.pdf",
+    "https://www.westjr.co.jp/global/en/ir/library/fact-sheets/2024/pdf/fact2024.pdf",
+    "https://www.doyukai.or.jp/policyproposals/uploads/docs/220428a.pdf",
+    "https://www.kagoshima-ct.ac.jp/kousenR/wp-content/uploads/2026/09/64c1b2ef03b61d7fac4c68e20e9771f1.pdf",
+    "https://www.wjrtechnos.co.jp/company/public_notice.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com JR西日本テクノス",
+   "results": [
+    "https://note.com/kyodonews_osaka/n/n9e104cae98e1",
+    "https://note.com/rail_ikaros/n/nc72a9186dfae",
+    "https://note.com/rail_ikaros/n/n65a32201ba7a",
+    "https://note.com/fuu_raillcd/n/n5fd57df72521",
+    "https://note.com/ijnrdx/n/nc267f6b0bcff",
+    "https://note.com/train_consul/n/ne8a727e88e00",
+    "https://note.com/train_consul/n/n058382cda644",
+    "https://note.com/open_azalea2045/n/n5669589bc13e",
+    "https://note.com/train_consul/n/n1ec55c23993a",
+    "https://note.com/tabitetsu/n/n363a0c840949"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com JR西日本テクノス",
+   "results": [
+    "https://x.com/sagano_kanko/status/1993592596846055498",
+    "https://x.com/RailTaku/status/2086294441296597329",
+    "https://x.com/narucmokeitetsu/status/1880289520312312159",
+    "https://x.com/17901_/status/1918916663212224955",
+    "https://x.com/imadegawa075/status/2068539659047817597",
+    "https://x.com/railil_app/status/1758446130885796221/photo/1",
+    "https://x.com/atiss331/status/2094376933249413235",
+    "https://x.com/4gousya_update/status/2066736695085506859",
+    "https://x.com/MimasakaYuka/status/2057100813965926837",
+    "https://x.com/hashtag/JR西日本テクノス"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com JR西日本テクノス",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%81%A5%E5%A4%AA-%E8%8B%A5%E5%B0%BE-473614290",
+    "https://www.linkedin.com/company/%E8%A5%BF%E6%97%A5%E6%9C%AC%E6%97%85%E5%AE%A2%E9%89%84%E9%81%93%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://www.linkedin.com/pub/dir/%E9%89%84%E5%A4%AB/+",
+    "https://www.linkedin.com/pub/dir/+/Akitomo",
+    "https://jp.linkedin.com/in/masahiko-kasuya-245b7497",
+    "https://www.linkedin.com/pub/dir/Kazutaka/Tanaka",
+    "https://jp.linkedin.com/in/shinji-mizokami-5b219687",
+    "https://jp.linkedin.com/in/mitsunori-uchida-76aaa2a5",
+    "https://www.linkedin.com/pub/dir/%E4%B8%80%E9%9A%86/+"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com JR西日本テクノス",
+   "results": [
+    "https://www.facebook.com/100048668743401/posts/%E6%84%9F%E8%AC%9D%E7%8A%B6%E3%82%92%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E5%85%88%E6%97%A5jr%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%E6%A7%98%E3%82%88%E3%82%8A%E3%81%BE%E3%81%BB%E3%82%8D%E3%81%B0%E7%94%A8683%E7%B3%BB%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%E5%B7%A5%E4%BA%8B%E3%81%AE%E3%81%86%E3%81%A11%E7%B7%A8%E6%88%90%E7%9B%AE%E3%81%AE%E5%AE%89%E5%AF%A7%E3%81%8C%E5%AE%8C%E6%88%90%E3%81%97%E5%90%B9%E7%94%B0%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%8C%E5%86%85%E8%A3%85%E5%B7%A5%E4%BA%8B%E3%82%92%E7%84%A1%E4%BA%8B%E3%81%AB%E7%B5%82%E3%81%88%E3%81%9F%E4%BA%8B%E3%81%B8%E3%81%AE%E6%84%9F%E8%AC%9D%E7%8A%B6%E3%82%92%E9%A0%82/1193362898962657/",
+    "https://www.facebook.com/jrwest.cs/",
+    "https://www.facebook.com/jrw.inv/",
+    "https://www.facebook.com/100069362353978/?locale=mk_MK",
+    "https://www.facebook.com/hiroshi.makihara.5/",
+    "https://www.facebook.com/public/%E9%87%8E%E5%85%83-%E5%A4%A7%E6%A8%B9/?locale=ja_JP",
+    "https://www.facebook.com/tokairengou/?locale=ja_JP",
+    "https://www.facebook.com/jrwest.cs/videos/",
+    "https://ja-jp.facebook.com/public/Nomoto-Daiki",
+    "https://www.facebook.com/JR西日本テクノス-128894147143402/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "JR西日本テクノス note 社長",
+   "results": [
+    "https://www.wjrtechnos.co.jp/company/organization.html",
+    "https://www.openwork.jp/company.php?m_id=a0910000000G1K6",
+    "https://job.mynavi.jp/27/pc/search/corp270825/outline.html",
+    "https://www.youtube.com/watch?v=uVCk2w7jO1U",
+    "https://www.westjr.co.jp/company/action/region/list/?enterprise=JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9&freeword=",
+    "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9",
+    "https://and-pro.jp/company-info-34370/",
+    "https://ja.wikipedia.org/wiki/長谷川一明",
+    "https://ja.wikipedia.org/wiki/JR西日本テクノス",
+    "https://www.wjrtechnos.co.jp/company/message.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "JR西日本テクノス X 投稿",
+   "results": [
+    "https://www.wjrtechnos.co.jp/",
+    "https://www.instagram.com/westjrtechnos_official/",
+    "https://x.com/sagano_kanko/status/1993592596846055498",
+    "https://www.westjr.co.jp/sns/",
+    "https://www.jr-odekake.net/railroad/traffic_twitter/",
+    "https://www.instagram.com/reel/C7oWfxFJFnv/",
+    "https://www.openwork.jp/company.php?m_id=a0910000000G1K6",
+    "https://x.com/hashtag/JR西日本テクノス",
+    "https://www.instagram.com/p/DbXIV-9Ee0f/",
+    "https://www.instagram.com/p/DWSobYvEawk/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部22頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部22頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部22頁・検索13回）"
+ }
+}

@@ -1,0 +1,552 @@
+{
+ "name": "株式会社整電社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T21:52:26.898283+00:00",
+ "official_url": "https://seiden-sha.co.jp/",
+ "identified_by": "search:yahoo_jp:整電社",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "<本店・テクノセンター> 〒144-0056 東京都大田区西六郷1-12-1 TEL：03-3733-9611 FAX：03-3733-9614 <本社・事務センター> 〒150-0002 東京都渋谷区渋谷1-1-11 青山SIビル7F TEL：03-3498-8271 FAX：03-3498-8244",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "東京都大田区西六郷1-12-1",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "174,585万円",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1951（昭和26）年  2月",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "360名",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "各鉄道事業者様より委託を受け、関東近県（東京都、神奈川県、埼玉県）の車両整備および清掃業務を行っております",
+    "url": "https://seiden-sha.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都大田区西六郷1-12-1",
+    "url": "https://seiden-sha.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都渋谷区渋谷1-1-11 青山SIビル7F",
+    "url": "https://seiden-sha.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都大田区西六郷1-12-1",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都渋谷区渋谷1-1-11 青山SIビル7F",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東日本旅客鉄道株式会社 及び グループ各社",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "西日本旅客鉄道株式会社 及び グループ各社",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都知事許可(般-7)第019441号",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "（本社：東京都台東区 資本金30万円）",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "車両洗浄用新型フィラメントを東日本旅客鉄道（株）と共同開発",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "車両洗浄装置 洗浄ブラシに関する特許を東日本旅客鉄道（株）と共同取得",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社整電社の会社概要|転職・求人・中途採用情報サイトのマイナビ転職",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都大田区西六郷1-12-1",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   },
+   {
+    "quote": "「株式会社整電社」の本社所在地・従業員数・企業ホームページなどの情報を掲載しています",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   },
+   {
+    "quote": "アプライド マテリアルズ ジャパン株式会社",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "整電社 — 整電社 整電社 https://seiden-sha.co.jp",
+    "url": "https://seiden-sha.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 整電社 — 会社概要 - 整電社 整電社 https://seiden-sha.co.jp > company",
+    "url": "https://seiden-sha.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "整備・清掃業務 - 整電社 — 整備・清掃業務 - 整電社 整電社 https://seiden-sha.co.jp > cleaning",
+    "url": "https://seiden-sha.co.jp/cleaning/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 整電社 （東京都）の会社概要・役員 - Compalyze — 株式会社 整電社 （東京都）の会社概要・役員 - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/8010801006096",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 整電社 の会社概要 - マイナビ転職 — 株式会社 整電社 の会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 整電社 の企業情報 - バフェット・コード — 株式会社 整電社 の企業情報 - バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/8r95n0skvj/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "整電社 - Facebook 整電社",
+    "url": "https://www.facebook.com/整電社-272801786773465/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社整電社 - Facebook 株式会社整電社",
+    "url": "https://www.facebook.com/株式会社整電社-271475442889680/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://seiden-sha.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seiden-sha.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%BB%8A%E4%B8%A1%E6%B4%97%E6%B5%84%E8%A3%85%E7%BD%AE_(%E9%89%84%E9%81%93)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aba-j.or.jp/info/industry/15171/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/8010801006096",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sdnsha.co.jp/maker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/446619/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/8010801006096",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cyient.com/insights/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ericsson.com/en/industries/manufacturing/manufacturing-customer-stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.electronicspcbs.com/case-studies/electronics-manufacturing-services-ems-for-a-connected-consumer-product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qtechpcba.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/white-label-business-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://licensesaas.com/white-label-saas-for-resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelsim.com/saas-backoffice",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datainterfaces.com/reseller-program/?srsltid=AY6E962sHBTN-FZg3hI33sFVyBcEIysI6j_gv0_MVf3oj63tgfC5ZLA0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/small-business/articles/3-japanese-founder-led-stocks-151700951.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/RobertKiyosaki/posts/zero-employees-15-million-in-revenue-80-million-cash-exit-six-months-meet-maor-s/1613076306850577/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.calcalistech.com/ctechnews/article/rk00dqrmdee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/整電社-272801786773465/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社整電社-271475442889680/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "整電社",
+   "results": [
+    "https://seiden-sha.co.jp/",
+    "https://tenshoku.mynavi.jp/company/446619/",
+    "https://compalyze.co.jp/company/8010801006096",
+    "https://jp.indeed.com/cmp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%95%B4%E9%9B%BB%E7%A4%BE/reviews",
+    "https://www.buffett-code.com/company/8r95n0skvj/",
+    "https://jp.stanby.com/r_26dbf7a87c18c4c8b8d3e664485ea5fc",
+    "https://pitact.com/companies/detail/134375_8010801006096",
+    "https://www.kensetumap.com/company/169586/profile.php",
+    "https://houjin.goo.to/corporations/9020001073423",
+    "https://seiden-sha.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "整電社 日本 導入",
+   "results": [
+    "https://seiden-sha.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E8%BB%8A%E4%B8%A1%E6%B4%97%E6%B5%84%E8%A3%85%E7%BD%AE_(%E9%89%84%E9%81%93)",
+    "https://seiden-sha.co.jp/company/",
+    "https://www.aba-j.or.jp/info/industry/15171/",
+    "https://www.kintetsu.jp/kouhou/kankyou/en_energysaving.html",
+    "https://www.telwel-west.co.jp/service/building_management/carbon_neutral/",
+    "https://mono.ipros.com/product/detail/2001246523/",
+    "https://www.re-products.co.jp/case/a24/",
+    "https://www.nihon-trim.co.jp/?srsltid=AY6E963a4bircL43lZUlIWNhz0YabuFMqdJRK7R1NK-4Iu-MugRfQDmx",
+    "https://ja.wikipedia.org/wiki/車両洗浄装置_(鉄道)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "整電社 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://seiden-sha.co.jp/cleaning/",
+    "https://compalyze.co.jp/company/8010801006096",
+    "https://tenshoku.mynavi.jp/company/446619/",
+    "https://www.sdnsha.co.jp/maker/",
+    "https://metoree.com/companies/41997/",
+    "https://www.yuden-net.co.jp/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=344",
+    "https://seiden-sha.co.jp/",
+    "https://www.ryodensya.co.jp/",
+    "https://b-seeds.com/column/sole-agency-agreement"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "整電社 Japan",
+   "results": [
+    "https://seiden-sha.co.jp/",
+    "https://tenshoku.mynavi.jp/company/446619/",
+    "https://compalyze.co.jp/company/8010801006096",
+    "https://seiden-sha.co.jp/company/",
+    "https://www.buffett-code.com/company/8r95n0skvj/",
+    "https://jp.indeed.com/cmp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%95%B4%E9%9B%BB%E7%A4%BE",
+    "https://jp.stanby.com/r_26dbf7a87c18c4c8b8d3e664485ea5fc",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8010801006096",
+    "https://tenshoku.mynavi.jp/jobinfo-446619-3-2-1/",
+    "https://salesnow.jp/db/companies/jcbe2645dfey0bn0v"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "整電社 manufacturing customer case study",
+   "results": [
+    "https://www.cyient.com/insights/casestudies",
+    "https://www.ericsson.com/en/industries/manufacturing/manufacturing-customer-stories",
+    "https://www.electronicspcbs.com/case-studies/electronics-manufacturing-services-ems-for-a-connected-consumer-product/",
+    "https://qtechpcba.com/case-studies/",
+    "https://www.tencent.com/en-us/articles/2201083.html",
+    "https://www.sitation.com/case-studies/",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/newsroom/2025/09/documents/ey-tmt-industry-futures-vol2.pdf",
+    "https://www.mizuhobank.co.jp/corporate/industry/sangyou/pdf/1075_all.pdf",
+    "https://www.jstage.jst.go.jp/article/inamori/5/1/5_47/_pdf/-char/ja",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "整電社 white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/white-label-business-software/",
+    "https://licensesaas.com/white-label-saas-for-resellers",
+    "https://whitelabelsim.com/saas-backoffice",
+    "https://datainterfaces.com/reseller-program/?srsltid=AY6E962sHBTN-FZg3hI33sFVyBcEIysI6j_gv0_MVf3oj63tgfC5ZLA0",
+    "https://partnerconnect.hpe.com/partner/innovative-incorporation-trading-llc122424917",
+    "https://sawamotor.com/partners/white-label",
+    "https://dealerbuilt.com/partners/certified-partners/",
+    "https://www.sce.com/ja/partners/partner-resources",
+    "https://electrifysocial.com/partners-white-labelers-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "整電社 founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/electric",
+    "https://finance.yahoo.com/small-business/articles/3-japanese-founder-led-stocks-151700951.html",
+    "https://www.facebook.com/RobertKiyosaki/posts/zero-employees-15-million-in-revenue-80-million-cash-exit-six-months-meet-maor-s/1613076306850577/",
+    "https://www.calcalistech.com/ctechnews/article/rk00dqrmdee",
+    "https://www.naw.org/mdm/news/instalily-raises-60m-launches-ai-engineer-for-enterprise-operations/",
+    "https://growjo.com/company/ITI",
+    "https://www.justice.gov/usao-sdny/pr/founder-and-former-ceo-artificial-intelligence-company-pleads-guilty-securities-fraud",
+    "https://tracxn.com/d/companies/stem/__GwDYyinLvjXuDRrVl1IBYI2pl8rkdoOWdj38-GNGud0",
+    "https://dealroom.co/news/150859-japan-s-ricoh-backs-singapore-s-intellect-in-debut-deal-from-20m-fund/",
+    "https://compworth.com/company/founded"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 整電社",
+   "results": [
+    "https://note.com/sumika12c/n/n710b9c142df8",
+    "https://note.com/seibii_official/n/n1044485e3266",
+    "https://note.com/soden_inc/n/n495442616724",
+    "https://note.com/soden_inc/n/n7ea51e65f1e1",
+    "https://note.com/sumisys",
+    "https://note.com/soden_inc/n/n3c35140afe9e",
+    "https://note.com/horieconsul/n/nc85454952f4b",
+    "https://note.com/taikennyusha/n/n6f04e8811330",
+    "https://note.com/tag/%E8%BB%8A%E4%B8%A1%E6%95%B4%E5%82%99",
+    "https://note.com/soden_inc/n/nb9a8e8e1fae5"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 整電社",
+   "results": [
+    "https://x.com/foujika/status/574187591861305344",
+    "https://x.com/hamabin1/status/735762612336492545",
+    "https://x.com/foujika/status/578537322972475392",
+    "https://x.com/perry_orthosurg?lang=gu",
+    "https://x.com/will_ensemble",
+    "https://x.com/foujika/status/639796772429148162",
+    "https://x.com/koukaon",
+    "https://x.com/yhayashifrtt/status/2085289855903527092",
+    "https://x.com/endoayumu",
+    "https://about.x.com/en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 整電社",
+   "results": [
+    "https://www.linkedin.com/company/715852/",
+    "https://www.linkedin.com/pub/dir/Seiichi/+/jp-7680-Osaka,-Japan",
+    "https://www.linkedin.com/in/yu-ting-cheng/en",
+    "https://www.linkedin.com/in/yvonne-wei-chun-chang",
+    "https://jp.linkedin.com/in/%E6%95%B4-%E6%9C%9B%E6%9C%88-b39940188",
+    "https://hk.linkedin.com/in/dale-gai-65b65011",
+    "https://hk.linkedin.com/in/seiko-l-57ba67128",
+    "https://tw.linkedin.com/in/egan-chen-91ba47125",
+    "https://au.linkedin.com/in/clar07ence",
+    "https://www.linkedin.com/company/mixerbox"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 整電社",
+   "results": [
+    "https://www.facebook.com/整電社-272801786773465/",
+    "https://www.facebook.com/株式会社整電社-271475442889680/",
+    "https://lite.facebook.com/",
+    "https://business.facebook.com/groups/115894345103925/",
+    "https://www.facebook.com/seidenshanet/",
+    "https://www.facebook.com/plumberjapan/",
+    "https://apps.facebook.com/groups/1081475492320061/posts/2648334462300815/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "整電社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://keisin.biz/13-019441/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://seiden-sha.co.jp/company/",
+    "https://seiden-sha.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "整電社 X 投稿",
+   "results": [
+    "https://pitact.com/companies/detail/134375_8010801006096",
+    "https://jp.indeed.com/cmp/株式会社整電社/reviews",
+    "https://en-hyouban.com/company/10010031989/user_kuchikomi/5606478/",
+    "https://seiden-sha.co.jp/",
+    "https://seiden-sha.co.jp/information/ホームページをリニューアルしました-2/",
+    "https://x.com/foujika/status/574187591861305344",
+    "https://x.com/hamabin1/status/735762612336492545"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）"
+ }
+}

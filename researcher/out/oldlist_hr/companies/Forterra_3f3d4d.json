@@ -1,0 +1,1118 @@
+{
+ "name": "Forterra",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-04T21:35:49.589839+00:00",
+ "official_url": "https://www.forterra.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$88,000",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "22521 Gateway Center Dr, Clarksburg, Maryland 20871, US",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2002",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The combat proven operating standard for the most complex, high-stakes environments.",
+    "url": "https://www.forterra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for proven, scaled production",
+    "url": "https://www.forterra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for proven scaled production",
+    "url": "https://www.forterra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra and May Mobility Advance to Phase III of DIU’s ROADS Challenge, Bringing Autonomous Rides to Soldiers on Military Bases",
+    "url": "https://www.forterra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra Secures Spot as the Systems Integration Partner for U.S. Army's Joint Readiness Training Center’s Unmanned Systems Program",
+    "url": "https://www.forterra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra doesn’t just automate, it amplifies. Our systems extend the reach, speed, and effectiveness of operators in contested environments, enabling missions that were previously too risky, complex, or resource-intensive. We enable end-to-end missions for operators.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra connects the edge to the enterprise. From a single vehicle to fleet-level deployments, we bring modular, plug-and-play autonomy that integrates effortlessly across platforms, payloads, and mission systems.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for the world’s most demanding environments, whether it's the front lines of national defense or the harshest industrial zones. Forterra’s systems are rugged, resilient, and ready to operate without compromise.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Josh Araujo is the Chief Executive Officer of Forterra. He previously served Forterra as Chief Operating Officer and in that role garnered key insights across all company operations, and now brings his dynamic experience in corporate development, finance, and operations to the CEO position.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Josh joined Forterra in 2021 and led the company’s successful Series A fundraising. Through that process, he became a trusted leader and advisor across all core disciplines of the company and helped spearhead development of Forterra's Autonomy as a Service business model.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Scott began his career as a researcher at MIT Lincoln Laboratory and the Applied Physics Laboratory at the University of Washington, contributing to early advances in sensor data fusion and signal processing. He holds a Ph.D. and M.S. in Electrical Engineering from the University of Washington and a B.S. in Electrical Engineering from the University of Vermont.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Kevin has devoted a significant portion of his career to government service. He served as General Counsel of the U.S. International Development Finance Corporation, the Overseas Private Investment Corporation, and the Export-Import Bank of the United States. He also served as Chief of Staff to U.S. Senator Luther Strange and Chief Deputy Attorney General of Alabama.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Taylor Smith Baisey is Chief People Officer at Forterra. She is responsible for driving Human Resources best practices and key initiatives, and for providing strategic direction and expertise for the full scope of the HR function. She also serves as a strategic partner and force multiplier to the executive team while supporting the execution of the Company’s HR strategy.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Taylor was previously Chief of Staff at Forterra, managing the cohesion and synchronization of Executive priorities, acting as a culture ambassador for the Company, and serving as an invaluable conduit of information to and from employees, c-suite, and the board.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "She joined the organization in 2019 and quickly emerged as a multifaceted leader with responsibilities including leading the company’s administrative team, serving as a primary point of contact with business partners and investors, leading the company’s marketing and communications, and ultimately supporting management through the Company’s record-breaking $228m Series A capital raise.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "President And founder",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Alberto Lacaze is Chairman of the Board and President of Forterra. He holds over 100 patents in the field of robotics and has penned hundreds of published articles. He is an internationally recognized leader in robotic engineering and frequently sought-after expert speaker at technology and industry forums around the world.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Today as Board Chair and President of Forterra, Alberto continues to mentor the engineering, development and leadership teams, and pursues greenfield innovations that will bring greater safety and security to defense customers, commercial OEMs, and public transit systems in years to come.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The Forterra team is a collection of engineers, designers, safety experts, and other talented professionals with a passion for disruptive innovation. Forterra has set out to change how autonomous technology is understood and utilized in both commercial and military defense applications on a global scale.",
+    "url": "https://www.forterra.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "With this goal in mind, prospective team members must be collaborative, curious, and vigorous in their approach to new challenges on the road to autonomous transformation.",
+    "url": "https://www.forterra.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize the mission - even when it means giving up credit, changing course, or taking hard feedback. No one’s pride is more important than the outcome.",
+    "url": "https://www.forterra.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Progress over Perfection",
+    "url": "https://www.forterra.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We don’t sit on the sidelines. If we see a problem, we take ownership. If we’re stuck, we ask for help. Everyone is here to build.",
+    "url": "https://www.forterra.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra Secures Spot as the Systems Integration Partner for U.S. Army's Joint Readiness Training Center’s Unmanned Systems Program | Forterra",
+    "url": "https://www.forterra.com/posts/forterra-secures-spot-as-the-systems-integration-partner-for-u-s-armys-joint-readiness-training-centers-unmanned-systems-program",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra Secures Spot as the Systems Integration Partner for U.S. Army's Joint Readiness Training Center’s Unmanned Systems Program",
+    "url": "https://www.forterra.com/posts/forterra-secures-spot-as-the-systems-integration-partner-for-u-s-armys-joint-readiness-training-centers-unmanned-systems-program",
+    "pass": 1
+   },
+   {
+    "quote": "JRTC is the first Combat Training Center to put this model into practice. To learn more about Forterra’s capabilities and Project LAUNCH Box go to",
+    "url": "https://www.forterra.com/posts/forterra-secures-spot-as-the-systems-integration-partner-for-u-s-armys-joint-readiness-training-centers-unmanned-systems-program",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra and May Mobility Advance to Phase III of DIU’s ROADS Challenge, Bringing Autonomous Rides to Soldiers on Military Bases",
+    "url": "https://www.forterra.com/posts/forterra-secures-spot-as-the-systems-integration-partner-for-u-s-armys-joint-readiness-training-centers-unmanned-systems-program",
+    "pass": 1
+   },
+   {
+    "quote": "Solution Professional",
+    "url": "https://smartsheet.dxable.com/casestudy/forterra-streamlining-operations-with-pmo-and-smartsheet",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra PLC, a leading manufacturer of building products",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "building products for the UK construction industry.",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "mix of brands, products, people, and expertise that combined",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and innovation, improved customer service, and greater",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to allow companies to future-proof their investment in their",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "produce over half a billion bricks each year, which is",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "range in size from 50 to 250 employees. Approximately",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The company is structured along product lines and",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "which includes half of the workforce",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "some specialty blocks, which includes products for",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Pre-cast business – Precast panels and floor beams",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in the space. Nearly 200 drivers comprise the",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "They provide a set of guidelines to help Forterra keep",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "improving its business. Those values are:",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Driving improvement",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "industry and product line – bricks and blocks – that seems,",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra Values: Safety, Customers, Continuous Improvement",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra had an EHS software system for 15 years prior to",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "implementing Intelex. However, that product didn’t grow",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "existing provider and it became his responsibility to own",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the process of choosing a new software system and lead",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "earlier, the previous system had no mobile capability; it",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Humphreys, there was a huge push internally to provide",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The project took time to implement in order to meet the",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and be able to provide the relevant customer data when required to do so. This",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra has approximately",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Resilient comms to connect operators, platforms and systems",
+    "url": "https://www.forterra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Forterra doesn’t just automate, it amplifies. Our systems extend the reach, speed, and effectiveness of operators in contested environments, enabling missions that were previously too risky, complex, or resource-intensive. We enable end-to-end missions for operators.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "True autonomy is about enabling humans to respond faster and with far greater force. Forterra designs for seamless interaction between operators and autonomous systems, unlocking faster decisions, more adaptive teams, and tighter command integration.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for the world’s most demanding environments, whether it's the front lines of national defense or the harshest industrial zones. Forterra’s systems are rugged, resilient, and ready to operate without compromise.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Case Studies from Forterra [the UK's Leading Brick Manufacturer]",
+    "url": "https://www.forterra.co.uk/about-us/resources/our-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra PLC, a leading manufacturer of building products",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "has established itself as one of the leading manufacturers of",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Defense and Space Manufacturing",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra’s primary industry is Aerospace and Defense.",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Today as Board Chair and President of Forterra, Alberto continues to mentor the engineering, development and leadership teams, and pursues greenfield innovations that will bring greater safety and security to defense customers, commercial OEMs, and public transit systems in years to come.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Taylor was previously Chief of Staff at Forterra, managing the cohesion and synchronization of Executive priorities, acting as a culture ambassador for the Company, and serving as an invaluable conduit of information to and from employees, c-suite, and the board.",
+    "url": "https://www.forterra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "efficiency as part of a 10-year investment plan. Intelex, which",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "long-term vision and strategy, has become part of Forterra’s",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "20 sites across England. Forterra’s 1,800 employees",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "range in size from 50 to 250 employees. Approximately",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "half of the employees work in the bricks side of the",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Of those 1,800 employees, 20 are dedicated to EHS",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "business has grown through mergers and acquisitions, so",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "be using the system. They wanted their employees to be able to use the company’s",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "was an easy implementation for a limited number of employees. Finally came the",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "implementation of Action Plan Management Software, since the data acquired",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Part of the focus at Forterra now is to instill the ethos of",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "their Roadmap to Zero Harm into all employees. Forterra’s",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "accountability at all levels of the business. Employees",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to all employees who need it and stores the data from their",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3. Only carry out work for which you are competent.",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "behaviour, and to ensure employees are accountable for",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "corporate targets and revenue,” says Humphreys.",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Forterra",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Forterra?",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Forterra have?",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "Investments & Acquisitions (2)",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "To view Forterra’s complete investments and acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra has 577 total employees.",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "What is Forterra’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Forterra is",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "導入事例：Forterra - Smartsheet 正規販売代理店 DXable",
+    "url": "https://smartsheet.dxable.com/casestudy/forterra-streamlining-operations-with-pmo-and-smartsheet",
+    "pass": 3
+   },
+   {
+    "quote": "Smartsheetの正規販売代理店「DXable」は、あらゆる業界で必要とされる最新のソフトウェアソリューションを調達し、経験豊富なインハウスエキスパートによるITコンサルティングの提供とあわせて、お客様の社内外の共同作業・自動化を進めるプロジェクト管理＆コラボレーションをサポートしています",
+    "url": "https://smartsheet.dxable.com/casestudy/forterra-streamlining-operations-with-pmo-and-smartsheet",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Autonomous Mission Systems | Forterra — From battlefields to distribution centers, AutoDrive enables people on the front lines to accomplish their mission. TerraLink is Forterra's modular autonomous vehicle management platform, built for command-and-control at scale and engineered for seamless ops across any environment.",
+    "url": "https://www.forterra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "フォルテラ（Forterra）｜militarist.jp（ミリタリスト） — Jun 24, 2026 · 防衛テック企業 フォルテラ（Forterra） 地上車両の自律化を手がける米企業。 公式： https://forterra.ai ｜出典：public reporting｜更新 2026-06-24",
+    "url": "https://militarist.jp/companies/forterra/",
+    "pass": 3
+   },
+   {
+    "quote": "Platforms | Forterra — Forterra’s products deliver autonomy, communications, edge compute, and mission control across contested environments. Built to operate independently or as an integrated ecosystem, they enable scalable autonomous operations with assured control at the tactical edge.",
+    "url": "https://www.forterra.com/platforms",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例：Forterra - Smartsheet 正規販売代理店 DXable — この理解は、変更を効果的に提供するためだけでなく、日常業務を維持しながら変更をビジネスに統合するためにも重要でした。 PMOの立ち上げから5力月後、Forterraのプロジェクトマネージャーは仕事に大きな変化を経験しました。",
+    "url": "https://smartsheet.dxable.com/casestudy/forterra-streamlining-operations-with-pmo-and-smartsheet",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous Mission Systems | Forterra — The operating standard for autonomous operations in complex, high-stakes environments. Integrated platforms for mobility, communications, sensing, and compute.",
+    "url": "https://www.forterra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous Mission Systems | Forterra — Forterra removes the friction of integration to strengthen systems, tighten networks and extend impact. The operating standard for autonomous operations in complex, high-stakes environments. Integrated platforms for mobility, communications, sensing, and compute.",
+    "url": "https://www.forterra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Forterra | Autonomous Systems for Complex Missions — Learn how Forterra is transforming autonomous operations for defense, industrial, and commercial missions. Meet our leadership team and discover our mission-driven culture.",
+    "url": "https://www.forterra.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies from Forterra [the UK's Leading Brick Manufacturer] — Jul 23, 2026 · Click here for inspirational case studies from Forterra - the UK's leading manufacturer and supplier of building supplies and materials.",
+    "url": "https://www.forterra.co.uk/about-us/resources/our-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra - Customer Case Study — Forterra (Building Materials) partnered with Upp B2B to solve key challenges. \"Forterra - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/upp-b2b/case-study/forterra-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY - intelex.com — Forterra PLC, a leading manufacturer of building products for the UK construction industry, has built a solid foundation based on traditional values and advanced technology solutions.",
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Forterra achieves faster FORS progression and ... — Forterra (Building Materials) partnered with Webfleet (Computer Software) to solve key challenges. \"Forterra - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/webfleet/case-study/forterra-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - mantecrefractories.com — Forterra is a leading UK manufacturer of clay and concrete building products. The company employs approximately 1,600– 1,800 people across around 15 manufacturing facilities in the UK.",
+    "url": "https://mantecrefractories.com/wp-content/uploads/2026/06/MTCL-Forterra-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra Revenue, Funding & Valuation - prospeo.io — Funding Data Explore Forterra 's funding history, including investment rounds, total capital raised, and key backers.",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra – Company Profile & Market Insights – 2026 – Irving — Revenue, valuation, and funding figures for Forterra are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/forterrabpcom",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra 2026 Company Profile: Valuation, Funding & Investors ...Forterra – Performance Metrics & Competitor Intelligence – 2026Forterra - 2026 Company Profile, Team, Funding & Competitors ...Forterra - 2026 Company Profile, Funding & Investors | The ...Forterra - 2026 Company Profile, Funding & Investors | The ... — Nov 12, 2025 · Information on valuation, funding, cap tables, investors, and exec",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra – Performance Metrics & Competitor Intelligence – 2026 — At Forterra, each employee is estimated to contribute about $47.4K in annual revenue. Forterra has secured approximately $649M through various funding rounds. Forterra is reportedly valued at about $1B. More than 700+ individuals currently work at Forterra. Forterra grew their employee count by 81% last year. Disclosed rounds shown ",
+    "url": "https://compworth.com/company/forterra-com",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra - 2026 Company Profile, Team, Funding & Competitors ... — Jun 4, 2026 · Forterra is a series C company based in Clarksburg (United States), founded in 2002 by Alberto Lacaze and Holger Dirksen. It operates as an Autonomous vehicle systems for defense and commercial use.",
+    "url": "https://tracxn.com/d/companies/forterra/__eRxhxr7Us6tcTNJul7UToZovCZeYzYkCooeegCF52nk",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Forterra - LinkedIn Forterra delivers autonomous mission systems for defense, building scalable hardware and software platforms—from self-driving land systems to coordinated robotic swarms—that act as force ...",
+    "url": "https://www.linkedin.com/company/forterra-autonomy",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra PLC - LinkedIn Forterra PLC Manufacturing Northampton, Northamptonshire 13,251 followers We create the bricks, blocks, precast concrete, paving & other vital products that help to create lasting legacies. About...",
+    "url": "https://www.linkedin.com/company/forterra-plc",
+    "pass": 3
+   },
+   {
+    "quote": "Ben Guyatt - Chief Financial Officer at Forterra PLC | LinkedInClare Hicks - Head of Tax and Treasury at Forterra PLC | LinkedInForterra - LinkedInForterra NW - LinkedInFortera - LinkedIn Chief Financial Officer at Forterra PLC · Commercially focused, experienced FTSE 250 CFO with PE, carve out and IPO experience alongside a strong technical background. Head of Tax and Treasury at Forterra PLC · E",
+    "url": "https://uk.linkedin.com/in/ben-guyatt-b853149",
+    "pass": 3
+   },
+   {
+    "quote": "Clare Hicks - Head of Tax and Treasury at Forterra PLC | LinkedInForterra - LinkedInForterra NW - LinkedInFortera - LinkedIn Head of Tax and Treasury at Forterra PLC · Experience: Forterra PLC · Location: Northampton · 157 connections on LinkedIn. View Clare Hicks’ profile on LinkedIn, a professional community of... Forterra | 23,182 followers on LinkedIn. Follow us at Rinker Materials: https://bi",
+    "url": "https://uk.linkedin.com/in/clare-hicks-166609257",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Forterra NW | Seattle WA - FacebookForterra Pest Control | Southlake TX - FacebookForterra - FacebookForTerra Realty Hub - FacebookForterra UK | Northampton - FacebookForterra Photography and Design - FacebookForterra Structural Precast | Salt Lake City UT - Facebook Forterra conserved that land between 2008 and 2017. Today, those protected areas are part of a broader effort to restore Gold Creek ",
+    "url": "https://www.facebook.com/ForterraNW/",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra Pest Control | Southlake TX - FacebookForterra - FacebookForTerra Realty Hub - FacebookForterra UK | Northampton - FacebookForterra Photography and Design - FacebookForterra Structural Precast | Salt Lake City UT - Facebook Oct 16, 2026 · Forterra Pest Control, Southlake. 220 followers · 1 talking about this · 1 was here. Pest control for DFW homes from local offices in Southlake, Dallas.",
+    "url": "https://www.facebook.com/Forterra/",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra - Facebook Dec 15, 2017 · Yesterday we were invited to an exclusive behind-the-scenes tour of Forterra’s Kings Dyke Brickworks – the proud home of the Original London Brick. …",
+    "url": "https://www.facebook.com/Forterra-532464930452299/",
+    "pass": 3
+   },
+   {
+    "quote": "ForTerra Realty Hub - Facebook Forterra provides property education, coordination and professional introductions. Licensed real-estate, legal, immigration, financial, healthcare and insurance services are delivered by independent qualified professionals.",
+    "url": "https://www.facebook.com/p/ForTerra-Realty-Hub-61578985590633/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Forterra (@ForterraDefense) / X Forterra CEO, Josh Araujo, joined Colin Demarest at the @axios Future of Defense Summit to discuss ground autonomy and the decisions that will determine how quickly it reaches the force.",
+    "url": "https://x.com/ForterraDefense",
+    "pass": 3
+   },
+   {
+    "quote": "Forterra (@ForterraDrive) / Posts / X Aug 25, 2009 · Our CEO Josh Araujo joined @Nasdaq live from Marketsite to talk about what’s next for Forterra following our Series C announcement. We work to protect the men and women who fight for our country, and we’re excited to be able to do more for them now.",
+    "url": "https://x.com/ForterraDrive",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.forterra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forterra.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forterra.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forterra.com/posts/forterra-secures-spot-as-the-systems-integration-partner-for-u-s-armys-joint-readiness-training-centers-unmanned-systems-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://militarist.jp/companies/forterra/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smartsheet.dxable.com/casestudy/forterra-streamlining-operations-with-pmo-and-smartsheet",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.faurecia-japan.jp/en",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fonterra.com/jp/en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forterra.co.uk/about-us/resources/our-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/upp-b2b/case-study/forterra-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/webfleet/case-study/forterra-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partnerportal.fortinet.com/English/?ReturnUrl=%2FEnglish%2FEMEAReseller%2Fhome.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fortinet.com/partners/partner-program/become-a-fortinet-partner",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/forterra-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/forterrabpcom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/264910-06",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/forterra-com",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/forterra-autonomy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/forterra-plc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/ben-guyatt-b853149",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/clare-hicks-166609257",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ForterraNW/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Forterra/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Forterra-532464930452299/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/ForTerra-Realty-Hub-61578985590633/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ForterraDefense",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ForterraDrive",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Forterra 日本 導入",
+   "results": [
+    "https://www.forterra.com/",
+    "https://militarist.jp/companies/forterra/",
+    "https://www.forterra.com/platforms",
+    "https://smartsheet.dxable.com/casestudy/forterra-streamlining-operations-with-pmo-and-smartsheet",
+    "https://www.fortinet.com/jp/customers",
+    "https://grandfleet.info/japan-related/acquisition-technology-logistics-agency-announces-four-demonstration-models-for-interceptor-drone-early-acquisition-program/",
+    "https://www.fonterra.com/jp/ja.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Forterra 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.forterra.com/",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Forterra Japan",
+   "results": [
+    "https://www.forterra.com/",
+    "https://www.forterra.com/about",
+    "https://www.faurecia-japan.jp/en",
+    "https://www.fonterra.com/jp/en.html",
+    "https://www.fonterra.com/jp/ja.html",
+    "https://forteraglobal.com/leadership/",
+    "https://forteraglobal.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Forterra manufacturing customer case study",
+   "results": [
+    "https://www.forterra.co.uk/about-us/resources/our-case-studies/",
+    "https://www.casestudies.com/company/upp-b2b/case-study/forterra-customer-case-study",
+    "https://www.intelex.com/wp-content/uploads/2022/07/CaseStudy_Forterra-2.pdf",
+    "https://www.casestudies.com/company/webfleet/case-study/forterra-customer-case-study",
+    "https://mantecrefractories.com/wp-content/uploads/2026/06/MTCL-Forterra-Case-Study.pdf",
+    "https://www.supplychainschool.co.uk/wp-content/uploads/2025/05/Forterra-Gold-Case-Study.pdf",
+    "https://encord.com/customers/forterra/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Forterra white label OR reseller OR partner program",
+   "results": [
+    "https://partnerportal.fortinet.com/English/EMEAReseller/home.aspx",
+    "https://partner.vw.com/",
+    "https://www.fortinet.com/partners/partner-program/become-a-fortinet-partner",
+    "https://partner.vw.com/partner",
+    "https://partners.spectrum.com/",
+    "https://www.verkada.com/partners/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Forterra founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/forterra-revenue",
+    "https://compworth.com/company/forterrabpcom",
+    "https://pitchbook.com/profiles/company/264910-06",
+    "https://compworth.com/company/forterra-com",
+    "https://tracxn.com/d/companies/forterra/__eRxhxr7Us6tcTNJul7UToZovCZeYzYkCooeegCF52nk",
+    "https://www.thecompanycheck.com/company/b/forterra/z6rq2ee0j1u8oy5r4",
+    "https://www.thecompanycheck.com/company/b/forterra/ma5p99fjzw5knqcb2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Forterra",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/inuro/n/n4c0e865e210f",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Forterra",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Forterra",
+   "results": [
+    "https://www.linkedin.com/company/forterra-autonomy",
+    "https://www.linkedin.com/company/forterra-plc",
+    "https://uk.linkedin.com/in/ben-guyatt-b853149",
+    "https://uk.linkedin.com/in/clare-hicks-166609257",
+    "https://www.linkedin.com/company/rinker-concrete-pipe",
+    "https://www.linkedin.com/company/forterra",
+    "https://www.linkedin.com/company/fortera"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Forterra",
+   "results": [
+    "https://www.facebook.com/ForterraNW/",
+    "https://www.facebook.com/Forterra/",
+    "https://www.facebook.com/Forterra-532464930452299/",
+    "https://www.facebook.com/p/ForTerra-Realty-Hub-61578985590633/",
+    "https://www.facebook.com/ForterraUK/",
+    "https://www.facebook.com/iforterra/",
+    "https://www.facebook.com/forterrastructuralprecast/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Forterra note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/koala_president",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.forterra.com/",
+    "https://www.forterra.com/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Forterra X 投稿",
+   "results": [
+    "https://x.com/ForterraDefense",
+    "https://x.com/ForterraDrive",
+    "https://www.forterra.com/about",
+    "https://www.youtube.com/watch?v=-6aAQq-T67Q",
+    "https://www.youtube.com/channel/UCyZV0C2_hSBInPsiIX46O0Q",
+    "https://www.forterra.com/",
+    "https://evolvingvillage.com/personal-brand-submit/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

@@ -1,0 +1,1301 @@
+{
+ "name": "BlueBotics",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-04T21:41:03.394517+00:00",
+ "official_url": "https://bluebotics.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$117,000",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Jordils 41B, St-Sulpice, VD CH-1025, CH",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2001",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our solution for tracking manual forklifts & their payloads",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our proven vehicle & mission configuration software",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve your vehicle automation knowledge with our expert guides.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The process of integrating autonomous navigation into your vehicle can be a real struggle.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We helped Esatroll develop several types of AGV, including the fleet shown here at Duka's shower production plant in Italy.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We helped ABB's team to automate semi-conductor production in Lenzburg, Switzerland.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "During this time we have helped numerous companies to navigate this process, leading to the launch of many automated guided vehicles (AGVs), automated forklifts, autonomous mobile robots (AMRs) and service robots.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SENIOR PROJECT MANAGER",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“BlueBotics’ ANT technology is very sound. Its ability to follow a path and follow it precisely was a game changer for us. And with the continuous improvements the team is making, the company has great potential. The way we're working together, it's effortless.\"",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Mapping and routing with ANT has significantly sped up our commissioning. One of our most successful projects involved deploying a fleet of AGVs for Toyota, an achievement made possible by BlueBotics’ ANT server fleet manager. And best of all, the support we’ve received throughout has been excellent.\"",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The ANT product allowed Stöcklin to enter the AGV market with a competitive, flexible vehicle, which is installed in days.”",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Manager at Dürr AG",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“By working with BlueBotics and using its ANT technology in our EcoProFleet AGVs, we gain a reliable navigation solution and our team can focus on our key business. The whole BlueBotics team has a great spirit and a great mindset, with a strong focus on common progress.\"",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our proven collaboration process is flexible enough to suit every project’s needs.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "View example projects",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Toyota Automated Logistics (prev. Bastian Solutions, US)",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At BlueBotics we help companies meet the challenge of vehicle automation. We provide the navigation technology and expert support they need to bring their AGV, automated forklift or mobile robot successfully to market.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Add BlueBotics as a preferred source on Google",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our solution for tracking manual forklifts & their payloads",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our proven vehicle & mission configuration software",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Improve your vehicle automation knowledge with our expert guides.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At BlueBotics we help companies meet the challenge of vehicle automation. We provide the navigation technology and expert support they need to bring their AGV, automated forklift or mobile robot successfully to market.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Pioneering technology is only useful if it is simple to use. We strive to make our products (and team) as easy to work with as possible.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our products are not only engineered in Switzerland, they are also produced here. Together with our network of suppliers, we deliver precise Swiss Made solutions, which guarantee your vehicles perform perfectly, both now and in the future.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "See how we evolved from EPFL start-up to the world's leading provider of natural feature navigation.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "First AGV pilot project signed with Esatroll.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "BlueBotics designs & manufactures a robotic mobile coffee machine for Nespresso.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "First ANT driven AGV (Esatroll Paquito) goes into operation 24/7 in the food production industry.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "- Growth of presence in China",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Pramac and BlueBotics have announced their partnership, which sees BlueBotics providing ANT navigation technology and fleet management software for Pramac’s new line of X-ACT mobile logistics robots.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "enables the precise tracking of manual forklifts.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Patrick has worked with BlueBotics for more than a decade, first as a project manager before moving into the role of VP of Operations. After gaining his diploma of Engineering from the EPFL in Lausanne, Patrick worked with companies focused on med-tech and lasers.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Pierre leads BlueBotics' R&D group and the software development team. He brings to the team technical skills in software and algorithms, including mapping, localization, calibration and outdoor robotics. While working towards his postdoc at the EPFL in Lausanne, Pierre led a project developing an autonomous smart car.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Matt joined BlueBotics in 2019 to head up the firm's growing marketing function. A well-travelled ex-journalist, he has a wealth of experience working with cutting-edge technology companies across the globe.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Tao is an expert roboticist with experience in China, France and Switzerland. He holds a Master’s degree in mechatronics from the University of Montpellier, with a focus on robotics and automation. At BlueBotics Tao focuses on process improvements to help clients get the best results.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Lisandro gained a degree in Engineering from ENSAM in France, with a special focus in mechatronics. Before joining the BlueBotics Systems Team, Lisandro worked as a mechatronics engineer in the defence industry. In his spare time, Lisandro enjoys tinkering with electronics and 3D printing, is an accomplished sky diver, and has an interest in street hypnosis.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Project Manager",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Alexandra has a wealth of experience, having worked within sectors ranging from ecommerce to the Swiss watch industry, with roles including customer experience, product and project management. Alexandra grew up in Spain, gained her MA in the USA, and has since returned to her mother country, Switzerland. A self-described epicurean, Alexandra enjoys food and wine, as well as travelling.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The most multilingual team member at BlueBotics, Sander puts his five perfectly-spoken languages to work driving the company's commercial growth across Europe. A highly experienced sales professional, he holds a Masters in International Business from Sorbonne University in Paris.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Fanny holds Master’s degrees in Materials Science, and in Management of Technology & Entrepreneurship from EPFL in Lausanne. Before joining BlueBotics, she worked in Sales & Business Development for high-tech SMEs in Switzerland and Shanghai. When not working, Fanny enjoys travelling and hiking in Switzerland and around the world.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Bruno has a very international background, having studied in Scotland and Germany and worked on projects in Czechia, Italy and UK. His background is in intralogistics and transport logistics, supporting projects all the way from identification to implementation. Outside of work he enjoys hiking, bouldering and a good Aperol.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Raphaël has lived and worked all over the world, spending time in Grenoble, Melbourne, Stuttgart, and Taipei. Outside of the office, Raphaël enjoys skiing, biking and hiking. Raphaël has a background in automated vehicle projects and switched to mobile robots for intralogistics automation in 2020.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Add BlueBotics as a preferred source on Google",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Iscrizione Registro Imprese di Reggio Emilia",
+    "url": "https://www.zapigroup.com/ja-jp/bluebotics",
+    "pass": 3
+   },
+   {
+    "quote": "Get our latest application, product and event updates!",
+    "url": "https://www.zapigroup.com/ja-jp/bluebotics",
+    "pass": 3
+   },
+   {
+    "quote": "Celebrating AGVs in production",
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "pass": 3
+   },
+   {
+    "quote": "April 29, 2026",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "“We’ve been able to meet our target headcount reduction, of approximately 73%, and it’s also led the way for us to explore other AGV possibilities.”",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Day: Celebrating AGVs in production",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Day celebrates modern manufacturing, including AGVs in production. #MFGday encourages new talent to enter manufacturing and celebrates skilled workers.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "about Manufacturing Day: Celebrating AGVs in production",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Project Genesis: ABB’s award-winning automation project",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturing of semiconductors is seriously complicated. Read how ABB’s Project Genesis automated every step of the process – including deploying AGVs – at its Lenzburg facility.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "about Meet Project Genesis: ABB’s award-winning automation project",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Natural navigation with ANT is known for its flexibility – driving projects from cleaning robots to automated forklifts, as well as much larger vehicles carrying huge payloads. Two such AGVs recently went into operation at Acerinox’s major steelworks in Palmones, Spain.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Estatroll proves that true automation can be achieved with an integrated AGV system. Their fleet of AGVs work together in complex environments, both indoors and out.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "At BlueBotics we help companies meet the challenge of vehicle automation. We provide the navigation technology and expert support they need to bring their AGV, automated forklift or mobile robot successfully to market.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "At BlueBotics we help companies meet the challenge of vehicle automation. We provide the ANT navigation technology and expert support they need to bring their AGV, automated forklift or mobile robot successfully to market.",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We helped Esatroll develop several types of AGV, including the fleet shown here at Duka's shower production plant in Italy.",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by companies around the world",
+    "url": "https://bluebotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabrice joins the BlueBotics team with a wealth of experience as a managing director at an international manufacturer, as well as in finance positions at a number of different companies and industries. On the weekends, Fabrice enjoys skiing, e-mountain biking, and a lot more.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Yann studied Robotics Engineering at EPFL in Lausanne. Before joining the BlueBotics team as a Systems Engineer, he worked for a car manufacturer in Alabama, USA and with a team dedicated to breaking the world speed record for sailing in Lausanne, Switzerland. Outside of the office, Yann enjoys calisthenics, DJing and spending time with friends.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Mehdi studied industrial design in Paris and worked in car manufacturing for a decade before pivoting into technical sales and business development for industrial and automotive companies. When not in the office, you’ll find Mehdi hiking, kitesurfing, or relaxing in nature or a good restaurant.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by companies around the world",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Day 2020",
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "pass": 3
+   },
+   {
+    "quote": "Why Choose BlueBotics – “They Opened up the Future” says Toyota Automated Logistics [Case Study]",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "about Why Choose BlueBotics – “They Opened up the Future” says Toyota Automated Logistics [Case Study]",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Day: Celebrating AGVs in production",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Day celebrates modern manufacturing, including AGVs in production. #MFGday encourages new talent to enter manufacturing and celebrates skilled workers.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "about Manufacturing Day: Celebrating AGVs in production",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturing of semiconductors is seriously complicated. Read how ABB’s Project Genesis automated every step of the process – including deploying AGVs – at its Lenzburg facility.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an autonomous navigation platform and vehicle automation software designed for industrial mobile robots.",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an autonomous navigation platform and vehicle automation software designed for industrial mobile robots. Th",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "Mobile Industrial Robots",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "BlueBotics signs distribution deals with ALTECH Co. Ltd. in Japan and Alumotion Srl in Italy.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "- Japanese forklift truck leader, Sumitomo NACCO, partners with BlueBotics to develop its latest automated vehicle.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Iven gained his bachelor’s degree at Shanghai University and then Master’s degrees at the University of Edinburgh and University College London. He speaks English, Mandarin, Japanese and a little Urdu. When not at work in BlueBotics’ Shanghai office, Iven enjoys learning languages.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Chuo-Ku, Tokyo 104-0042",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "アルテックはBlueBoticsの国内代理店として、ANTの提供だけでなく、自律走行ロボットの企画から車両への組み込み、プロトタイプ開発、現地でのセットアップ、試運転、操作トレーニングまで支援しています",
+    "url": "https://smart-logistics.altech.jp/amr/column/installation-ant.html",
+    "pass": 3
+   },
+   {
+    "quote": "監修：アルテック株式会社 物流システム営業部",
+    "url": "https://smart-logistics.altech.jp/amr/column/installation-ant.html",
+    "pass": 3
+   },
+   {
+    "quote": "自律走行ナビゲーションシステム（BlueBotics社） « アルテック株式会社",
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "pass": 3
+   },
+   {
+    "quote": "弊社はBlueBotics社唯一の国内販売代理店です(※)",
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "- BlueBotics acquired by Zapi Group",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Natural navigation with ANT is known for its flexibility – driving projects from cleaning robots to automated forklifts, as well as much larger vehicles carrying huge payloads. Two such AGVs recently went into operation at Acerinox’s major steelworks in Palmones, Spain.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At BlueBotics",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of BlueBotics?",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does BlueBotics have?",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics has 55 total employees.",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "What is BlueBotics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for BlueBotics is",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "When was BlueBotics acquired?",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics was acquired on 21-Dec-2021.",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "Who acquired BlueBotics?",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics was acquired by ZAPI.",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/bluebotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/bluebotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Acquired funding round",
+    "url": "https://www.cbinsights.com/company/bluebotics/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For all other countries, contact us direct.",
+    "url": "https://bluebotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Enter your email and select \"Sign me up!\" to receive emails from BlueBotics. You may opt out at any time.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BlueBotics Continues Asian Expansion with New Japanese ... — BlueBotics is further strengthening its footprint in the Asian market by announcing a new Japanese distribution agreement with ALTECH Co. Ltd.",
+    "url": "https://bluebotics.com/bluebotics-news/bluebotics-asian-expansion-japanese-distributor",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics - 車両ナビゲーションのパートナー — BlueBotics社の自動誘導車両（AGV）、自動フォークリフト、自律移動ロボット（AMR）向け自律航行技術（ANT）は、世界中で6,000台以上の車両を稼働させています。 貴社の車両もこの技術で稼働させませんか？",
+    "url": "https://www.zapigroup.com/ja-jp/bluebotics",
+    "pass": 3
+   },
+   {
+    "quote": "自律走行ロボットを簡単に開発できるBlueBotics ANTの導入方法解説 | ...自律走行ナビゲーションシステム（BlueBotics社） « アルテック株式会...BLUEBOTICS建立新的日本经销合作伙伴关系，继续在亚洲扩张事业版图！業界も認めた最先端の自律走行ナビゲーションシステムの販売を開始 « ...BlueBotics | スマート物流特設サイト — 自律走行ロボットのためのナビゲーションシステム（ロボットの脳）を開発し、AGVメーカーに技術提供しているスイスのメーカーがBlueBoticsです。 そのBlueBoticsが提供する主力製品「ANT®」は、一般的なROSをベースに手軽に開発できるナビゲーションシステムとは一線を画す産業グレードの精度・安定性・実用性を持ったナビゲーションシステムとして多くのAGVメーカーから賞賛されています。 弊社は日本初のBlueBot",
+    "url": "https://smart-logistics.altech.jp/amr/column/installation-ant.html",
+    "pass": 3
+   },
+   {
+    "quote": "自律走行ナビゲーションシステム（BlueBotics社） « アルテック株式会... — 自律走行ナビゲーションシステム（BlueBotics社） Bluebotics社のANT®（自律走行ナビゲーションテクノロジー）を、お客様がご使用の自動走行車両に搭載する事により、AGVやモバイルロボットを容易で短期間に、自律走行型システムに変更する事が可能です。",
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "pass": 3
+   },
+   {
+    "quote": "BLUEBOTICS建立新的日本经销合作伙伴关系，继续在亚洲扩张事业版图！ — BlueBotics 易于安装的自主导航技术 (ANT)在全球范围内越来越广泛采用，过去十年已经充分验证了Bluebotics在各种工业环境中的应用优势。 现在，该公司宣布与ALTECH Co. Ltd. 达成新的日本经销协议，进一步扩大其在亚洲市场的影响力。",
+    "url": "https://bluebotics.com/zh-cn/bluebotics-news/bluebotics-asian-expansion-japanese-distributor",
+    "pass": 3
+   },
+   {
+    "quote": "自律走行ナビゲーションシステム（BlueBotics社） « アルテック株式会... — Bluebotics社のANT（自律走行ナビゲーションシステム）の商品サイトです。",
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "pass": 3
+   },
+   {
+    "quote": "Why Choose BlueBotics - “They Opened up the Future” says ... — When customers of Toyota Automated Logistics (formerly Bastian Solutions) began to demand more flexibility than its magnetically guided AGVs could offer, its team turned to BlueBotics. The result?",
+    "url": "https://bluebotics.com/blog/why-choose-bluebotics-toyota-automated-logistics",
+    "pass": 3
+   },
+   {
+    "quote": "Success stories – BlueBotics — Apr 29, 2026 · When customers demanded more flexibility than its magnetically guided AGVs could offer, Toyota Automated Logistics (formerly Bastian Solutions) turned to BlueBotics. ANT has enabled new use cases to be addressed and new vehicle formats to be developed, leading to sustained long-term growth.",
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics - [Client Case Study] Today we're sharing a story ... — Dec 18, 2024 · Dr. Tomatis comments, “Consider the feedback we received recently from one customer, a North American AGV manufacturer. One of its customers, a tire manufacturer, previously operated a fleet of 37 AGVs, all of which used obstacle avoidance.",
+    "url": "https://www.facebook.com/BlueBotics/photos/client-case-study-today-were-sharing-a-story-from-one-of-our-clients-nipper-bvth/1083122527157950/",
+    "pass": 3
+   },
+   {
+    "quote": "Why Choose BlueBotics - “They Opened up the Future” says ... — Apr 29, 2026 · Learn why @toyota_automatedlogistics (formerly @BastianSolutions) partnered with BlueBotics to control its Toyota and Bastian-branded automated vehicles. The...",
+    "url": "https://www.youtube.com/watch?v=D6jsdKYJByA",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics Revenue, Funding & Valuation - prospeo.io — Funding Data Explore BlueBotics 's funding history, including investment rounds, total capital raised, and key backers.",
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics - 2026 Company Profile, Team, Funding ... - TracxnBlueBotics 2026 Company Profile: Valuation, Investors ...BlueBotics Stock Price, Funding, Valuation, Revenue ...BlueBotics - Crunchbase Company Profile & FundingBlueBotics Information - RocketReachBlueBotics - Products, Competitors, Financials, Employees ... — Mar 6, 2026 · BlueBotics - About the company BlueBotics is an acquired company",
+    "url": "https://tracxn.com/d/companies/bluebotics/__nUCdQFE30ab_DQA2FiAvrFuiNmwBI5uV6PGRfb1_Csw",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics 2026 Company Profile: Valuation, Investors ...BlueBotics Stock Price, Funding, Valuation, Revenue ...BlueBotics - Crunchbase Company Profile & FundingBlueBotics Information - RocketReachBlueBotics - Products, Competitors, Financials, Employees ... — Information on acquisition, funding, investors, and executives for BlueBotics. Use the PitchBook Platform to explore the full profile. Sep ",
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics Stock Price, Funding, Valuation, Revenue ... — Sep 26, 2018 · The company serves sectors that require workflow optimization, including life sciences, healthcare, grocery and retail, manufacturing, and education. It was founded in 2017 and is based in Boyds, Maryland.",
+    "url": "https://www.cbinsights.com/company/bluebotics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics - Crunchbase Company Profile & FundingBlueBotics Information - RocketReachBlueBotics - Products, Competitors, Financials, Employees ... — The company is a spin-off company of the Autonomous Systems Lab, EPFL. Founded in 2001 with the mission of marketing innovative and promising mobile robotics technologies, the company is now active in two segments: Industrial automation and service ro",
+    "url": "https://www.crunchbase.com/organization/bluebotics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Swiss company BlueBotics announces 'ANT everywhere', an ... Jul 15, 2023 · On June 20, 2023, Swiss autonomous navigation developer BlueBotics announced 'ANT everywhere,' an extension to its Autonomous Navigation Technology (ANT) that enables efficient outdoor operation for automated guided vehicles (AGVs) and autonomous mobile robots (AMRs).",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "スイスBlueBotics社、自立走行ナビゲーションテクノロジーの拡張製品... Jul 16, 2023 · 2023年6月20日、スイスの自律走行ナビゲーション開発会社 BlueBotics社は、無人搬送車（AGV）や自律走行搬送ロボット（AMR）の屋外での効率的な運用を可能にする自立走行ナビゲーションテクノロジー（ANT）の拡張製品「ANT everywhere」を発表した。",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "伊Pramac社、モバイルロボットソリューションに関してスイスBlueBotic... May 7, 2024 · 2024年3月13日、世界的なエネルギー技術ソリューションおよびマテリアルハンドリング機器を扱うイタリアのPramac社は、スイスの自律ナビゲーションのリーダーであるBlueBotics社と、モバイルロボットソリューションに関して提携したと発表した。",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Swiss company BlueBotics announces 'ANT everywhere', an extension to its autonomous navigation technology｜NPO法人ロボットビジネス支援機構",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss company BlueBotics announces 'ANT everywhere', an extension to its autonomous navigation technology",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On June 20, 2023, Swiss autonomous navigation developer BlueBotics announced 'ANT everywhere,' an extension to its Autonomous Navigation Technology (ANT) that enables efficient outdoor operation for automated guided vehicles (AGVs) and autonomous mobile robots (AMRs).",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Outdoor use has been a challenge for autonomous vehicles due to the lack of permanent features for accurate position calculation, and previous solutions have been expensive and complex, requiring temporary navigation add-ons or outdoor infrastructure. ANT everywhere solves this problem by incorporating Real-Time Kinematic (RTK) positioning using Global Navigation Satellite System (GNSS) data, crea",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANT everywhere-enabled vehicles recently successfully transported Qatar Airways cargo between a warehouse and BCN Terminal 1 during a three-month proof-of-concept trial at Barcelona Airport (BCN), demonstrating the potential of this technology in industries such as logistics, manufacturing, and aerospace. The vehicle used in the trial was a 25-ton SIMAI tow tractor AGV manufactured by the Spanish ",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics Press Release, June 20, 2023",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://bluebotics.com/agvs-amrs-outside-ant-everywhere/",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Robot Report, July 3, 2023",
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "スイスBlueBotics社、自立走行ナビゲーションテクノロジーの拡張製品「ANT everywhere」を発表｜NPO法人ロボットビジネス支援機構",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "スイスBlueBotics社、自立走行ナビゲーションテクノロジーの拡張製品「ANT everywhere」を発表",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "2023年6月20日、スイスの自律走行ナビゲーション開発会社 BlueBotics社は、無人搬送車（AGV）や自律走行搬送ロボット（AMR）の屋外での効率的な運用を可能にする自立走行ナビゲーションテクノロジー（ANT）の拡張製品「ANT everywhere」を発表した。",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "屋外での使用は、正確な位置計算のための恒久的な機能がないことから、自動運転車両にとって課題となっており、これまでのソリューションでは、暫定的なナビゲーション・アドオンや屋外インフラが必要で高価で複雑なものとなっていた。ANT everywhereは、全地球航法衛星システム（GNSS）データを使用したリアルタイム・キネマティック（RTK）測位を組み込むことでこの問題を解決し、屋内と屋外のシームレスなナビゲーション・システムを構築して、屋外でも屋内と同レベルの精度と信頼性を提供する。",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "ANT everywhere対応車両は先ごろ、バルセロナ空港（BCN）における3ヶ月に及ぶ概念実証試験において、カタール航空の貨物を倉庫とBCNターミナル1の間の輸送で成功し、物流、製造、航空宇宙などの産業におけるこの技術の可能性を実証した。試験で使用された車両は、スペインのMOVVO社製25トンの牽引トラクターAGV「SIMAI」。",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "2023年6月20日付 BlueBotics Press Release（英語）",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "https://bluebotics.com/agvs-amrs-outside-ant-everywhere/",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "2023年7月3日付 The Robot Report（英語）",
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "pass": 3
+   },
+   {
+    "quote": "伊Pramac社、モバイルロボットソリューションに関してスイスBlueBotics社と提携｜NPO法人ロボットビジネス支援機構",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   },
+   {
+    "quote": "伊Pramac社、モバイルロボットソリューションに関してスイスBlueBotics社と提携",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   },
+   {
+    "quote": "2024年3月13日、世界的なエネルギー技術ソリューションおよびマテリアルハンドリング機器を扱うイタリアのPramac社は、スイスの自律ナビゲーションのリーダーであるBlueBotics社と、モバイルロボットソリューションに関して提携したと発表した。",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   },
+   {
+    "quote": "本提携により、BlueBotics社は、Pramac社の新製品X-ACTモバイル物流ロボットにANTナビゲーション技術とフリート管理ソフトウェアを提供する。X-ACTは、倉庫や工場などの動的な環境でインテリジェントかつ安全に動作するように設計されており、ペイロードのサイズや形状を調整し、デッドロックを発生させない。現在3つのモデルが利用可能で、すべてBlueBotics社のANTナビゲーションによって駆動され、ANTサーバーフリート管理ソフトウェアで管理される。",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   },
+   {
+    "quote": "その他のソリューションとして、X-ACTの協働移動ロボットパレットトラック「HYBRIX」は、自律移動と荷降ろしを特徴とし、ロボットへのパレットの積み込みは手動で行う。Hybrixは、ANTナビゲーションソフトウェアにより、簡単に導入、プログラミング、使用が可能となっている。また、X-ACTの完全自律型パレットトラック「APTIX」は、ピッキングからドロップオフまで、倉庫内の商品を正確かつ効率的に自動的に移動できるように設計されている。X-ACTの完全自律型プラットフォームロボット「AMRIX」は、倉庫全体で箱、木枠、パレット、一般品を輸送するように設計されている。",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   },
+   {
+    "quote": "2024年3月13日付 Pramac Latest News（英語）",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   },
+   {
+    "quote": "https://corporate.pramac.com/future-proof-logistics-pramac-partners-with-bluebotics-to-launch-line-of-ant-driven-mobile-robots/",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   },
+   {
+    "quote": "2024年4月26日付 Robotics & Automation News（英語）",
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#BlueBotics - Search / X See posts about #BlueBotics on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/BlueBotics",
+    "pass": 3
+   },
+   {
+    "quote": "AI ????????? on X: \"BlueBotics puts manual forklifts and ... BlueBotics puts manual forklifts and mobile robots on one fleet-management platform. 22 Nov 2026 16:23:00",
+    "url": "https://x.com/kedaya/status/2124539150666014722",
+    "pass": 3
+   },
+   {
+    "quote": "4 Reasons to Choose ANT Feature Matching Navigation - The ... BlueBotics SA (@bluebotics). 4 Reasons to Choose ANT Feature Matching Navigation - The technology driving your AGV is key to your #automation project's success.",
+    "url": "https://x.com/bluebotics/status/1493644789300043776",
+    "pass": 3
+   },
+   {
+    "quote": "@bluebotics | X The latest posts from @bluebotics",
+    "url": "https://x.com/bluebotics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BlueBotics | LinkedIn At BlueBotics we help companies meet the challenge of vehicle automation. We provide the ANT navigation technology and expert support they need to bring their AGV, automated forklift or mobile...",
+    "url": "https://in.linkedin.com/company/bluebotics-sa",
+    "pass": 3
+   },
+   {
+    "quote": "ANTdriven by BlueBotics - LinkedIn About us ANTdriven.com by BlueBotics helps you to identify and source the right automated vehicle for your business.",
+    "url": "https://www.linkedin.com/company/antdriven/",
+    "pass": 3
+   },
+   {
+    "quote": "Bluebotics Jobs in Worldwide (21,000+ Open Roles) | LinkedIn Today’s top 21,000+ Bluebotics jobs in Worldwide. Leverage your professional network, and get hired. New Bluebotics jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/bluebotics-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Nicola Tomatis – BlueBotics SA | LinkedInANTdriven by BlueBotics | LinkedInGiovanni Lucia – VP Sales @ BlueBotics | Helping companies ...Meet the new BlueBotics Support Portal | BlueBotics - LinkedIn · Berufserfahrung: BlueBotics SA · Ort: Saint-Sulpice VD · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Nicola Tomatis Nicola Tomatis auf LinkedIn, einer professionellen... ANTdriven.com ",
+    "url": "https://ch.linkedin.com/in/nicolatomatis",
+    "pass": 3
+   },
+   {
+    "quote": "Nicola Tomatis – BlueBotics SA | LinkedInNicola Tomatis - CEO @ BlueBotics - Crunchbase Person ProfileNicola Tomatis - Robohub, Connecting the robotics community ...BlueBotics CEO, Founder, Key Executive Team, Board of ...Tomatis Nicola: Positions, Relations and Network - MarketScreenerNicola Tomatis Email & Phone Number | BlueBotics SA CEO ... · Berufserfahrung: BlueBotics SA · Ort: Saint-Sulpice",
+    "url": "https://ch.linkedin.com/in/nicolatomatis",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BlueBotics SA | Saint-Sulpice - FacebookBlueBotics SA - Are you a BlueBotics customer ... - FacebookBlueBotics SA - BlueBotics Support Portal - Stuck on an ...BlueBotics SA - Technical Support - Automating a vehicle...BlueBotics SA - How to Install an ANT Driven Vehicle in 5 ...Today we're proud to announce our #labautomation solutions ...BlueBotics - [Client Case Study] Today we're sharing a stor",
+    "url": "https://www.facebook.com/BlueBotics/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics SA - Are you a BlueBotics customer ... - Facebook Apr 8, 2023 · How does it work at BlueBotics? When shortlisting navigation and fleet management partners for your AGV or AMR project, it is important to assess not only their technology, but also how they will support you through the vehicle development process and beyond.",
+    "url": "https://www.facebook.com/BlueBotics/posts/-are-you-a-bluebotics-customer-looking-for-documentation-check-out-the-bluebotic/658473849622822/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics SA - BlueBotics Support Portal - Stuck on an ... Dec 9, 2023 · BlueBotics Support Portal - Stuck on an issue, need to track the status of a ticket, or looking for documentation? Our Support Portal brings all the resources you need into one place.",
+    "url": "https://www.facebook.com/BlueBotics/posts/bluebotics-support-portal-stuck-on-an-issue-need-to-track-the-status-of-a-ticket/815597713910434/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueBotics SA - Technical Support - Automating a vehicle... Technical Support - Automating a vehicle is difficult. But our team will be with yours every step of the way. BlueBotics offers close technical support - online, on the phone, and on-site - throughout your project.",
+    "url": "https://www.facebook.com/BlueBotics/posts/technical-support-automating-a-vehicle-is-difficult-but-our-team-will-be-with-yo/877232464413625/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bluebotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bluebotics.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bluebotics.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.zapigroup.com/ja-jp/bluebotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smart-logistics.altech.jp/amr/column/installation-ant.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altech.co.jp/item/bluebotics-3-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bluebotics-sa_case-study-what-would-you-do-one-manufacturing-activity-7525547521016770560-pGGg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlueBotics/photos/client-case-study-today-were-sharing-a-story-from-one-of-our-clients-nipper-bvth/1083122527157950/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/bluebotics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bluebotics/__nUCdQFE30ab_DQA2FiAvrFuiNmwBI5uV6PGRfb1_Csw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/145692-01",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/bluebotics/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robizy/n/n418227c73f3f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robizy/n/nc9de147bd4ad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/BlueBotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kedaya/status/2124539150666014722",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bluebotics/status/1493644789300043776",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/bluebotics-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/antdriven/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/bluebotics-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/nicolatomatis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlueBotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlueBotics/posts/-are-you-a-bluebotics-customer-looking-for-documentation-check-out-the-bluebotic/658473849622822/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlueBotics/posts/bluebotics-support-portal-stuck-on-an-issue-need-to-track-the-status-of-a-ticket/815597713910434/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlueBotics/posts/technical-support-automating-a-vehicle-is-difficult-but-our-team-will-be-with-yo/877232464413625/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/nicolatomatis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/BlueBotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bluebotics",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BlueBotics 日本 導入",
+   "results": [
+    "https://bluebotics.com/bluebotics-news/bluebotics-asian-expansion-japanese-distributor",
+    "https://www.zapigroup.com/ja-jp/bluebotics",
+    "https://smart-logistics.altech.jp/amr/column/installation-ant.html",
+    "https://www.altech.co.jp/item/bluebotics-3-2",
+    "https://bluebotics.com/zh-cn/bluebotics-news/bluebotics-asian-expansion-japanese-distributor",
+    "https://smart-logistics.altech.jp/maker/bluebotics.html",
+    "https://www.altech.co.jp/item_news/bluebotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BlueBotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.altech.co.jp/item/bluebotics-3-2",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://ja.wikipedia.org/wiki/BluE_Nexus",
+    "https://bluebotics.com/",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "BlueBotics Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BlueBotics manufacturing customer case study",
+   "results": [
+    "https://bluebotics.com/blog/why-choose-bluebotics-toyota-automated-logistics",
+    "http://bluebotics-belgium.flywheelsites.com/category/success-stories/",
+    "https://www.linkedin.com/posts/bluebotics-sa_case-study-what-would-you-do-one-manufacturing-activity-7525547521016770560-pGGg",
+    "https://www.facebook.com/BlueBotics/photos/client-case-study-today-were-sharing-a-story-from-one-of-our-clients-nipper-bvth/1083122527157950/",
+    "https://www.youtube.com/watch?v=D6jsdKYJByA",
+    "https://bluebotics.com/",
+    "https://www.scribd.com/document/671649921/BlueBotics-Success-Story-Meeting-Optimization-Goals-EN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BlueBotics white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://partners.spectrum.com/",
+    "https://upcloud.com/partner-program/",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BlueBotics founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/bluebotics-revenue",
+    "https://tracxn.com/d/companies/bluebotics/__nUCdQFE30ab_DQA2FiAvrFuiNmwBI5uV6PGRfb1_Csw",
+    "https://pitchbook.com/profiles/company/145692-01",
+    "https://www.cbinsights.com/company/bluebotics/financials",
+    "https://www.crunchbase.com/organization/bluebotics",
+    "https://rocketreach.co/bluebotics-profile_b5c7a83af42e0d53",
+    "https://www.cbinsights.com/company/bluebotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BlueBotics",
+   "results": [
+    "https://note.com/robizy/n/n418227c73f3f?hl=en",
+    "https://note.com/robizy/n/n418227c73f3f",
+    "https://note.com/dashboard",
+    "https://note.com/robizy/n/nc9de147bd4ad",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/inuro/n/n4c0e865e210f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BlueBotics",
+   "results": [
+    "https://x.com/hashtag/BlueBotics",
+    "https://x.com/kedaya/status/2124539150666014722",
+    "https://x.com/bluebotics/status/1493644789300043776",
+    "https://help.x.com/en",
+    "https://x.com/nicola_tomatis",
+    "https://x.com/therobotreport/status/1509995522156806144",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BlueBotics",
+   "results": [
+    "https://in.linkedin.com/company/bluebotics-sa",
+    "https://www.linkedin.com/company/antdriven/",
+    "https://www.linkedin.com/jobs/bluebotics-jobs-worldwide",
+    "https://ch.linkedin.com/in/nicolatomatis",
+    "https://ci.linkedin.com/company/antdriven",
+    "https://ch.linkedin.com/in/giovannilucia",
+    "https://www.linkedin.com/posts/bluebotics-sa_meet-the-new-bluebotics-support-portal-activity-7050558425751023616-fmdj"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BlueBotics",
+   "results": [
+    "https://www.facebook.com/BlueBotics/",
+    "https://www.facebook.com/BlueBotics/posts/-are-you-a-bluebotics-customer-looking-for-documentation-check-out-the-bluebotic/658473849622822/",
+    "https://www.facebook.com/BlueBotics/posts/bluebotics-support-portal-stuck-on-an-issue-need-to-track-the-status-of-a-ticket/815597713910434/",
+    "https://www.facebook.com/BlueBotics/posts/technical-support-automating-a-vehicle-is-difficult-but-our-team-will-be-with-yo/877232464413625/",
+    "https://www.facebook.com/BlueBotics/posts/659037642899776/",
+    "https://www.facebook.com/BlueBotics/photos/client-case-study-today-were-sharing-a-story-from-one-of-our-clients-nipper-bvth/1083122527157950/",
+    "https://www.facebook.com/BlueBotics/videos/today-were-proud-to-announce-our-labautomation-solutions-collaboration-with-jag/438502282128881/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BlueBotics note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/person/25709773",
+    "https://ch.linkedin.com/in/nicolatomatis",
+    "https://www.crunchbase.com/person/nicola-tomatis",
+    "https://www.cbinsights.com/company/bluebotics/people",
+    "https://rocketreach.co/nicola-tomatis-email_2870966",
+    "https://robohub.org/author/nicola-tomatis/",
+    "https://www.marketscreener.com/insider/TOMATIS-NICOLA-A2KKD5/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BlueBotics X 投稿",
+   "results": [
+    "https://x.com/hashtag/BlueBotics",
+    "https://x.com/bluebotics",
+    "https://bluebotics.com/",
+    "https://bluebotics.com/zh-hans/",
+    "https://academy.bluebotics.com/",
+    "https://www.xvideos.com/?k=素人投稿++無修正",
+    "https://www.xvideos.com/?k=、素人投稿"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

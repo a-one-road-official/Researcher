@@ -1,0 +1,1056 @@
+{
+ "name": "Augela",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-04T21:45:18.769155+00:00",
+ "official_url": "https://www.augela.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "human@augela.com Anything at all. A human replies within one working day.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Govern AI for your teams, create products for your customers, control rules, knowledge and spend. No specialist needed.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Provision agents with your rules built in",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Never: price promises",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Launch, one click",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hand an auditor proof, not a promise",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Renteden quotes live prices and availability with Augela.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. A 1.8 t mini excavator is free on Friday, from €89 a day. Shall I prepare an inquiry?",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inquiry, pre-filled",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your documents and systems, not general training data.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enjoy predictable stable pricing",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR-by-design architecture with full audit trail",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-tenant isolation per department or project",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Off, reactive or proactive. Hold a reply before it is sent.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Five pre-built: prompt injection, PII, toxicity, profanity, starter.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Governed handoffs, with approval checkpoints.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Any model, run where you choose: EU, on-premise or own hardware.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Point solutions (Botpress, Intercom AI)",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Any AI answer can be flagged and held for human approval before or after delivery",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See which source, document, or connector produced each answer",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chain agents together with a human approval checkpoint at critical handoffs",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One price for the whole team, with no per-seat or per-message charges",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Augela will fit into your tech stack regardless whether you are small business or enterprise.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EU or US hosted, on-premise on your infrastructure or as Augela box.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR, Regulation (EU) 2016/679",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Article 28 data processor, hosted in the EU, data processing agreement on request.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand. Your pricing. Your client relationships. Built for your name, not ours.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect a client's systems over MCP, so its website chat quotes live stock, prices and dates.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Your first deployment is a proof of concept for your own business. One client, 76%+ margin, under an hour to onboard. The model works before you scale it.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Your clients, your pricing. The gap between what you pay and what you charge is yours to keep. Most resellers start at 80% + margin rate.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "You provision. They operate.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Children now talk to AI, and a block list cannot police a conversation. Augela's governance can. You name it, price it and offer it to the schools and families you serve.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve designed the onboarding to be fast for you, and for every client you bring on after.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Brandable onboarding emails",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Regular product roadmap briefings",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-built agent templates",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Shareable client onboarding link",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "EU, US or on-premise deployment",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing shared on the call",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Vulnerability reports. See the Trust Center for the process.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "A flooring company in Prague, a medium sized energy venture in Singapore, an enterprise consulting firm in Dallas, they don’t need more AI tools. They need AI that fits how they work, or how they want to work.",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "You define the rules, the voice, the limits. You see what the AI knows and why it answered the way it did. No black boxes. No surprises. You stay in charge.",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Every response is grounded in your content, not guesswork. When something goes wrong, you can find it, fix it, and close the loop. Your customers trust your AI because you do.",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Built on principles we don’t compromise on.",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "1. Simplicity is a product decision",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We don’t ask customers to trust our AI blindly. We give them the tools to verify it, correct it, and understand it. An AI you can trust is more valuable than an AI that’s merely impressive.",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Generic AI makes everyone sound the same. Augela is built on the opposite premise: your expertise, your voice, your edge. We’re here to amplify what makes your business distinctive, not replace it.",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We might make mistakes. When we do, we’ll tell you, fix them, and make the product better. We’d rather be honest about our limitations than oversell what we’re not yet.",
+    "url": "https://www.augela.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing - Flat-Rate AI Platform from €89/mo | Augela",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring Your Own Key: connect your own AI model (Mistral, Gemini, Ollama, ...). Augela charges nothing for AI usage - you pay the provider directly.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Full infrastructure, hosted or on-premise",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "The price is not the question. What moves it is.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Price was the wrong question",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inherited AI profile and guidance across organisation",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Answer provenance on every response",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Local on-premise deployment available",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "What the flat price buys",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "The price stays predictable. The value grows.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing AI to your clients was never easier.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Is the price really per team?",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "The per-user figure under each price is that same number, at a full plan.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Used by every department",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "AI for resellers and agencies",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An admin or a reseller sets the palette and logo.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No. If you can use Google Docs, you can set up Augela. Works out-of-the-box, you can tailor it by connecting your docs and systems, filling a few fields about your brand and you’re live. Most customers are running within an hour.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Admins set up the company, Group admins run their teams, and Users work with the AI. Tutor is a permission: review answers, elevate insights, manage memory. Resellers add a Partner admin.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label AI Platform for Agencies & Resellers | Augela",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand. Your pricing. Your client relationships. Built for your name, not ours.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up free for Reseller account ⇢",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you sell to businesses or consumers, Augela gives you the infrastructure, the white-label layer, and the margin to make it work.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and AI Consultants",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Software Integrators and Value Added Resellers",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Your clients, your pricing. The gap between what you pay and what you charge is yours to keep. Most resellers start at 80% + margin rate.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Parental control for the AI world, under your brand",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Create reseller account ⇢",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Set up your reseller account",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with a group of reseller partners, agencies, consultants and integrators, who are serious about building a recurring AI revenue stream for their business.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "White-label from day one",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand from day one, with a 14-day free trial.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise and Reseller plans are subject to a specific business agreement which clearly describes all fees based on the business model agreed.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom pricing and business conditions are applicable to companies with specific needs in the Enterprise and Reseller plan.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Swap in your logo and colors, launch for a client in under an hour, and keep every account isolated. White-labelling is built into the platform, and a public website chat can answer from live systems, such as today's price or availability.",
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up free for Reseller account ⇢",
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, not ours",
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Starting reseller margin, yours to keep",
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full Reseller programme ⇢",
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your voice",
+    "url": "https://www.augela.com/features/security-assistant/",
+    "pass": 1
+   },
+   {
+    "quote": "the reseller programme",
+    "url": "https://www.augela.com/features/security-assistant/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Built to the AICPA Trust Services Criteria: access control, encryption, tenant isolation, audit logging, public uptime monitoring. SOC 2 audit available as part of an Enterprise agreement.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Access control, a full audit trail and encryption, with on-premise or air-gapped deployment so health data stays in your building. BAA as part of an Enterprise agreement.",
+    "url": "https://www.augela.com/",
+    "pass": 1
+   },
+   {
+    "quote": "And keep a recurring revenue stream.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Create your revenue stream now",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with a group of reseller partners, agencies, consultants and integrators, who are serious about building a recurring AI revenue stream for their business.",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Google Drive, OneDrive, GitHub, Slack, Gmail, HubSpot and Search Console, with more arriving",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Well-run system is part of the deal",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Per seat, per company, revenue share or per completed task.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "For the Team and Business plans, there are no setup or any additional hidden fees like usage based fees. All prices are listed on this page.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "And keep a recurring revenue stream.",
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every screen your client sees carries your logo and colors, not Augela's. You set the price. The starting margin is 76%+, and it's yours to keep. It isn't a revenue share that shrinks as you grow.",
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every item carries a name and a date.",
+    "url": "https://www.augela.com/features/company-memory/",
+    "pass": 1
+   },
+   {
+    "quote": "The answer arrives in your name, not ours.",
+    "url": "https://www.augela.com/features/security-assistant/",
+    "pass": 1
+   },
+   {
+    "quote": "No. It answers the moment a customer is unsure, in plain language. Blocking threats before they arrive is the job of the protection you sell, which is exactly what the assistant can recommend.",
+    "url": "https://www.augela.com/features/security-assistant/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Brandable onboarding emails",
+    "url": "https://www.augela.com/reseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. We are favourable to cooperation with such institutions, please contact us to asses how we can create a value together.",
+    "url": "https://www.augela.com/pricing/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "」(平成24年度)をもとに株式会社LIFULLが編集・加工",
+    "url": "https://www.homes.co.jp/archive/b-33490341/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スリーエイチ イースマイルJR久留米店",
+    "url": "https://www.homes.co.jp/archive/b-33490341/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ウィズザライフ WITH THE LIFE KURUME",
+    "url": "https://www.homes.co.jp/archive/b-33490341/",
+    "pass": 3
+   },
+   {
+    "quote": "※周辺情報は株式会社LIFULLが地図情報の提供事業者から提供を受けた情報と、LIFULL HOME'Sの物件情報を元に生成した参考情報であり、現況とは異なる場合があります",
+    "url": "https://www.homes.co.jp/archive/b-33490341/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Guides - Augela — Step-by-step guides for setting up and using Augela, starting with connecting Claude, ChatGPT and Copilot to your company's knowledge over MCP.",
+    "url": "https://www.augela.com/guides/",
+    "pass": 3
+   },
+   {
+    "quote": "Augela - Human Interface to your AI. — Register your account, and Augela’s setup wizard walks you through choosing an AI Service, building your AI Profile, and loading your first knowledge source. Most teams are up and running within an hour.",
+    "url": "https://www.augela.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Augela | AI Hunt — AugelaはAIモデルと事業を結ぶ制御レイヤー。 AIに自社を理解させ、ブランドボイスで話させ、誤りを修正します。 Knowledge HubとAIの振る舞い設定を組み合わせ、手動/自動修正を短期間で実現。 マルチテナント設計で顧客やチームに対応、ワンクリックで外部 ...",
+    "url": "https://www.ai-hunt.tech/posts/804a96e2-375b-4083-9c28-18d2168be5f8?view_type=weekly",
+    "pass": 3
+   },
+   {
+    "quote": "【ホームズ】Augela (久留米市)の賃貸情報 — Augela (久留米市東合川新町の他の地域)の建物情報。 間取り図や写真、家賃・価格・口コミや、建物内に賃貸や中古マンションの空室・売出し情報があるか確認できます。",
+    "url": "https://www.homes.co.jp/archive/b-33490341/",
+    "pass": 3
+   },
+   {
+    "quote": "Augela - Human Interface to your AI. — Govern AI and turn corrections and discoveries into permanent assets at the agent, fleet and organisation level. Flat pricing, human-curated, GDPR by design.",
+    "url": "https://www.augela.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Augela - Human Interface to your AI. — Augela is an AI control platform that lets businesses deploy, manage, and customise AI assistants for their teams, without writing a single line of code. You bring your content and brand; Augela handles the AI.",
+    "url": "https://www.augela.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Augela - Making AI Accessible & Accountable — Augela is built in the EU by a team that believes AI should be governed by humans, not the other way around.",
+    "url": "https://www.augela.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Governance Guides & Insights | Augela Resources — Oct 22, 2026 · Practical articles on AI governance, cost control, adoption and compliance for small and mid-sized businesses - from the team behind Augela.",
+    "url": "https://www.augela.com/resources/",
+    "pass": 3
+   },
+   {
+    "quote": "Augela - Crunchbase Company Profile & Funding — Augela - The Human AI Interface - helps small and mid-sized businesses organise their company's intelligence. Every correction and discovery from an AI agent can be reviewed by a tutor and turned into permanent knowledge, captured at the agent, team, or company level.",
+    "url": "https://www.crunchbase.com/organization/augela",
+    "pass": 3
+   },
+   {
+    "quote": "Augela - LinkedIn — About us Augela - the Human AI Interface - is an AI governance and control platform for small and mid-sized businesses.",
+    "url": "https://www.linkedin.com/company/augela-ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Augela (@augela_ai) / Posts / X Capturing your company’s AI knowledge – Augela – The Human AI Interface www.augela.com 💬 0 🔄 0 🤍 0",
+    "url": "https://x.com/augela_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Augela (@augela_ai) / Posts / X Jul 29, 2026 · Capturing your company’s AI knowledge – Augela – The Human AI Interface www.augela.com 💬 0 🔄 0 🤍 0",
+    "url": "https://x.com/augela_ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Augela - LinkedIn About us Augela - the Human AI Interface - is an AI governance and control platform for small and mid-sized businesses.",
+    "url": "https://www.linkedin.com/company/augela-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Augela Lyn - LAGOON TRADING COMPANY LIMITED | LinkedIn Experience: LAGOON TRADING COMPANY LIMITED · Location: 77469. View Augela Lyn’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://www.linkedin.com/in/augela-lyn-83a07235a",
+    "pass": 3
+   },
+   {
+    "quote": "Augela Solis - Revenue Operations, Senior Analyst at Zendesk ...Radek Štencl – Founder @ Augela - AI governance for SMBs ...Angela Horo - Bridging Policy & People | PGDM HR | Talent ...Angela Gómez Aiza - Ciudad de México, México | Perfil ...Angela Chen-Delantar - Upskill Development Foundation Inc ... Revenue Operations, Senior Analyst at Zendesk · Karanasan: Zendesk · Edukasyon: University of th",
+    "url": "https://ph.linkedin.com/in/augela-solis-43b595216",
+    "pass": 3
+   },
+   {
+    "quote": "Radek Štencl – Founder @ Augela - AI governance for SMBs ...Angela Horo - Bridging Policy & People | PGDM HR | Talent ...Angela Gómez Aiza - Ciudad de México, México | Perfil ...Angela Chen-Delantar - Upskill Development Foundation Inc ... Founder of Augela, the AI governance platform for small businesses. Teams use Augela to culture their AI - govern it and turn corrections and discoveries into p",
+    "url": "https://cz.linkedin.com/in/radekstencl",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Augela Mendez (@augelaaa) • Facebook, Connect with friends Augela Mendez is on Facebook. Join Facebook to connect with Augela Mendez and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/augelaaa/photos_albums/",
+    "pass": 3
+   },
+   {
+    "quote": "Augela Demonteverde-Eusuya - Facebook Augela Demonteverde-Eusuya added 11 new photos — with Reggie Tabara Eusuya. Happy Mother's day! 🌸 ️ Thank you so much papa Jek sa paadvance surprise 🥹 We love you always ️ Ingat ka dra permi! See you soon 😘🫶🏼 And to my daughter, thank you for making me a mother that i'll treasure forver.",
+    "url": "https://www.facebook.com/augela.demonteverde/",
+    "pass": 3
+   },
+   {
+    "quote": "Augela Angel - Facebook Augela Angel is on Facebook. Join Facebook to connect with Augela Angel and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/augela.angel/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.augela.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/tour/agentic-organisation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/tour/cascade-knowledge/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/tour/brand-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/features/company-memory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augela.com/features/security-assistant/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ai-hunt.tech/posts/804a96e2-375b-4083-9c28-18d2168be5f8?view_type=weekly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.homes.co.jp/archive/b-33490341/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unival.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eyelaworld.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Angel_(X_JAPAN%E3%81%AE%E6%9B%B2)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Angela_(%E9%9F%B3%E6%A5%BD%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0166497205001768",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.knowledgehut.com/blog/agile/agile-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/augela",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/augela-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/andela/__E1PXHC9P8FZIYXXtSuVnpAkicuHhCgIYzJxMNzz7DsQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/augela_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/augela-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/augela-lyn-83a07235a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/augela-solis-43b595216",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cz.linkedin.com/in/radekstencl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/augelaaa/photos_albums/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/augela.demonteverde/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/augela.angel/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/augela_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Augela 日本 導入",
+   "results": [
+    "https://www.augela.com/guides/",
+    "https://www.augela.com/",
+    "https://www.ai-hunt.tech/posts/804a96e2-375b-4083-9c28-18d2168be5f8?view_type=weekly",
+    "https://www.homes.co.jp/archive/b-33490341/",
+    "https://car.watch.impress.co.jp/docs/news/2161803.html",
+    "https://enehub.jp/news/esr_aquila-clean-energyを買収へ/",
+    "https://prtimes.jp/main/html/rd/p/000001579.000030684.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augela 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.augela.com/",
+    "https://www.unival.jp/",
+    "https://eyelaworld.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://jp.ext.hp.com/hp-information/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augela Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Angel_(X_JAPANの曲)",
+    "https://ja.wikipedia.org/wiki/Angela_(音楽ユニット)",
+    "https://www.augela.com/",
+    "https://www.augela.com/about/",
+    "https://www.augela.com/resources/",
+    "https://www.augela.com/guides/",
+    "https://www.augela.com/enterprise/",
+    "https://www.augela.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Augela manufacturing customer case study",
+   "results": [
+    "https://www.augela.com/",
+    "https://www.sciencedirect.com/science/article/pii/S0166497205001768",
+    "https://www.knowledgehut.com/blog/agile/agile-case-study",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://ekipa.co/case-studies/case-study-agile-manufacturing-enabling-a-dairy-giants-quest-for-growth/",
+    "https://agilemanufacturing.weebly.com/case-studies.html",
+    "https://www.augury.com/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augela white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://partners.spectrum.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.jabra.com/partners",
+    "https://www.verkada.com/partners/",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augela founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/augela",
+    "https://www.augela.com/",
+    "https://www.linkedin.com/company/augela-ai",
+    "https://tracxn.com/d/companies/andela/__E1PXHC9P8FZIYXXtSuVnpAkicuHhCgIYzJxMNzz7DsQ",
+    "https://compworth.com/company/founded",
+    "https://prospeo.io/c/angela-peacock-global-revenue",
+    "https://prospeo.io/c/angela-house-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Augela",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/seigo77",
+    "https://note.com/angela141414/n/n8b2c1a04a7ef?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Augela",
+   "results": [
+    "https://x.com/augela_ai",
+    "https://x.com/angelalevin1",
+    "https://x.com/angelaroosee",
+    "https://x.com/angelavmkd6",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/angela_marie123",
+    "https://x.com/_angelawhite"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Augela",
+   "results": [
+    "https://www.linkedin.com/company/augela-ai",
+    "https://www.linkedin.com/in/augela-lyn-83a07235a",
+    "https://ph.linkedin.com/in/augela-solis-43b595216",
+    "https://cz.linkedin.com/in/radekstencl",
+    "https://in.linkedin.com/in/angela-horo-030857283",
+    "https://mx.linkedin.com/in/angela-gomez-aiza",
+    "https://ph.linkedin.com/in/angelachendelantar"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Augela",
+   "results": [
+    "https://www.facebook.com/augelaaa/photos_albums/",
+    "https://www.facebook.com/augela.demonteverde/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/augela.angel/",
+    "https://www.facebook.com/p/Augela-Morgan-61593320914453/",
+    "https://www.facebook.com/augela.mendez.7/",
+    "https://www.facebook.com/augela.sequer/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augela note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.augela.com/about/",
+    "https://www.augela.com/",
+    "https://note.com/koala_president",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augela X 投稿",
+   "results": [
+    "https://x.com/augela_ai",
+    "https://www.augela.com/",
+    "https://www.tumblr.com/augela",
+    "https://www.augela.com/guides/",
+    "https://x.com/angela_atsuko",
+    "https://x.com/",
+    "https://x.com/angela_satou"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

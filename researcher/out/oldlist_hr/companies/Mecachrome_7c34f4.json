@@ -1,0 +1,829 @@
+{
+ "name": "Mecachrome",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T22:29:18.290649+00:00",
+ "official_url": "https://www.mecachrome.com/en/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$60,000",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$55,100,000",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "17 avenue Didier Daurat, bâtiment Aristote, Blagnac, Occitanie 31700, FR",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1937",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Created in 1937, the MECACHROME group, with its recognized DNA in automotive sport and Formula 1, has become a world leader in high-precision mechanics. Specializing in the machining of mechanical parts and high-precision assemblies, its traditional area of know-how, the group now has the capacity for sheet metal working and boiler making, and assembly of larger assemblies (batches).",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "MECACHROME is present in the aeronautical (aerostructure, aeroengine), automotive (premium and motorsport), defense, naval, energy and space (DNES) industries.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Its industrial potential, and its leading-edge technologies such as nanomechanics and HVOF thermal spraying, have allowed the group to forge an international reputation with its customers: AIRBUS, BOMBARDIER, the CEA, DASSAULT, EMBRAER, FERRARI, RENAULT ALPINE, SAFRAN, AIRBUS ATLANTIQUE, SPIRIT, THALES, PORSCHE, ROLLS ROYCE…",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A key partner of the leading engine manufacturers (SAFRAN, ROLLS ROYCE, PRATT & WHITNEY) MECACHROME produces technologically complex assemblies for civilian and military aircraft engines, and the engine drive shaft mechanisms for helicopters.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Automotive & Motorsport",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "MECACHROME specializes in cylinder heads and engines. Thanks to its technical skills and experienced teams, MECACHROME is able to provide an innovative, flexible and customized solution, the Focus Factory, to meet its customers’ requirements.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "For several decades now, MECACHROME has been developing its leading-edge skills for machining, forming and assembly of high-precision parts from as small as a nanometer to several dozen meters, in the defense, naval, energy and space industries.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Mecachrome embarks on a new chapter of growth with Thierry Francou appointed as President",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Secteur : industrie / mécanique de haute précision.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Expertises mobilisées : empreinte carbone / décarbonation / formation COMEX.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Déroulé de la formation : parcours hybride (présentiel & e-learning).",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "LE CLIENT : Mecachrome, un acteur majeur de la mécanique de haute précision",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Fondée en 1937, Mecachrome est une entreprise française spécialisée dans la fabrication de",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production dans cinq pays.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "dont les demandes augmentent, le COMEX de Mecachrome a exprimé le besoin d'une formation",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Renforcer la compréhension des membres du COMEX sur les enjeux climatiques et énergétiques.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Fournir des outils pour intégrer ces enjeux dans la stratégie globale de l'entreprise.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Initier une feuille de route pour la décarbonation alignée avec les objectifs de l'entreprise.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ligne et ateliers en présentiel :",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "les enjeux climat-énergie adaptées à la situation de leur entreprise.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Un webinaire de lancement pour présenter la formation et recueillir les attentes, questions et",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Deux ateliers en présentiel à Blagnac, visant à approfondir les thématiques abordées en ligne",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Webinaire de lancement : présentation de la formation, de ses objectifs et du dispositif",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Premier atelier en présentiel : focus sur l'empreinte carbone de Mecachrome, analyse des",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "résultats et identification des axes prioritaires de réduction des émissions.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Second atelier en présentiel : poursuite et conclusion des travaux collectifs sur la première feuille",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Comprendre les enjeux climat-énergie dans le contexte des activités de Mecachrome.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Identifier et prioriser les leviers d’action pour réduire les émissions de gaz à effet de serre.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Favoriser les échanges : les ateliers ont offert des espaces de discussion privilégiés pour partager",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "prioritaires à court et long terme pour atteindre les objectifs de décarbonation.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Grace à des atouts forts – expertise, efficacité, compétitivité, réactivité-, Mecachrome est devenu un leader mondial dans la mécanique de précision. Sa main d’œuvre hautement qualifiée, ses équipements ultra performants et sa surface de production mondiale supérieure à 125 000 m², lui permettent de créer toujours plus de valeur ajoutée pour ses clients.",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Intégrateur de premier rang, Mecachrome apporte une expertise globale à ses clients et se positionne comme le partenaire idéal pour la concrétisation des projets les plus ambitieux.",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe MECACHROME has approximately",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachrome Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Public-Private Partnership",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Homepage Mecachrome : aerostructure, aeroengine, automotive, DNES",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Created in 1937, the MECACHROME group, with its recognized DNA in automotive sport and Formula 1, has become a world leader in high-precision mechanics. Specializing in the machining of mechanical parts and high-precision assemblies, its traditional area of know-how, the group now has the capacity for sheet metal working and boiler making, and assembly of larger assemblies (batches).",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "MECACHROME is present in the aeronautical (aerostructure, aeroengine), automotive (premium and motorsport), defense, naval, energy and space (DNES) industries.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Its industrial potential, and its leading-edge technologies such as nanomechanics and HVOF thermal spraying, have allowed the group to forge an international reputation with its customers: AIRBUS, BOMBARDIER, the CEA, DASSAULT, EMBRAER, FERRARI, RENAULT ALPINE, SAFRAN, AIRBUS ATLANTIQUE, SPIRIT, THALES, PORSCHE, ROLLS ROYCE…",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A key partner of the leading engine manufacturers (SAFRAN, ROLLS ROYCE, PRATT & WHITNEY) MECACHROME produces technologically complex assemblies for civilian and military aircraft engines, and the engine drive shaft mechanisms for helicopters.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Automotive & Motorsport",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "MECACHROME specializes in cylinder heads and engines. Thanks to its technical skills and experienced teams, MECACHROME is able to provide an innovative, flexible and customized solution, the Focus Factory, to meet its customers’ requirements.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Aviation and Aerospace Component Manufacturing",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "メカクローム - Wikipedia — メカクローム (Mecachrome International) は、 フランス の 自動車 ・ 航空 部品メーカー。 1937年 創業。 近年は モータースポーツ との関係が深く、中でも ルノーF1 との関係は密接であるが、他の F1 コンストラクターである フェラーリ や BMWザウバー のために重要な エンジン 部品も製造している。",
+    "url": "https://ja.m.wikipedia.org/wiki/メカクローム",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage Mecachrome : aerostructure, aeroengine, automotive, DNES — For several decades now, MECACHROME has been developing its leading-edge skills for machining, forming and assembly of high-precision parts from as small as a nanometer to several dozen meters, in the defense, naval, energy and space industries.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachromeのすべてのカタログと技術パンフレット — Certificat MECACHROME 3 ページ Certificat TOULOUSE 2 ページ MK AUTOMOTIVE 1 ページ MECACHROME FRANCE 2 ページ",
+    "url": "https://pdf.directindustry.com/ja/pdf/mecachrome-198776.html",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe MECACHROME - LinkedIn 日本 — Aujourd’hui implanté en Europe, en Amérique du Nord et en Afrique du Nord sur 22 sites de production, Mecachrome est le partenaire des plus grands acteurs industriels de l’aéronautique, de...",
+    "url": "https://jp.linkedin.com/company/mecachrome",
+    "pass": 3
+   },
+   {
+    "quote": "【F1】長年支持Renault的引擎供應商Mecachrome轉投Audi陣營 - 賽車 | ... — May 2, 2025 · 配合Renault活動而相對獨立的賽車部門設立在巴黎市郊的內爾河畔奧比尼，而且除了Renault的F1與WEC項目外，Mecachrome還是兩大中層級方程式錦標賽F2、F3的指定引擎供應商，甚至還有與MotoGP車廠合作。",
+    "url": "https://www.sportsv.net/articles/119222",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage Mecachrome : aerostructure, aeroengine, automotive, DNES — Mecachrome is present in the sectors of aeronautics (aerostructure, aeroengine), premium automotive & Motorsport, DNES.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachrome - Wikipedia — The Mecachrome V8 GP2/F2 engines were jointly developed by Mecachrome and TEOS Engineering for design, tune-up, R&D, engine maintenance, arrangement and trackside support.",
+    "url": "https://en.wikipedia.org/wiki/Mecachrome",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage Mecachrome : aerostructure, aeroengine, automotive, DNES — Created in 1937, the MECACHROME group, with its recognized DNA in automotive sport and Formula 1, has become a world leader in high-precision mechanics.",
+    "url": "https://www.mecachrome.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Group - Mecachrome — Its capacity for innovation allows Mecachrome to implement solutions that create value for customers, and to distinguish itself from its competitors. The R&T organization rests on a dedicated multi-disciplinary team, located at the Océan Technocampus (Nantes).",
+    "url": "https://www.mecachrome.com/en/group-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe MECACHROME | LinkedIn — Aujourd’hui implanté en Europe, en Amérique du Nord et en Afrique du Nord sur 22 sites de production, Mecachrome est le partenaire des plus grands acteurs industriels de l’aéronautique, de...",
+    "url": "https://jp.linkedin.com/company/mecachrome",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachrome - Wikipedia — Mecachrome has acquired several specialist manufacturers and suppliers, most notably WeAre group in 2022, expanding its manufacturing capability. Through these acquisitions, Mecachrome has access to 20 manufacturing sites across 5 continents.",
+    "url": "https://en.m.wikipedia.org/wiki/Mecachrome",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Mecachrome achieves reliable NC transfers with ... — The customer, Mecachrome, a high-precision manufacturer for the aerospace and automotive sectors, faced challenges with unreliable NC program transfers over Wi-Fi, which resulted in signal losses and version uncertainty.",
+    "url": "https://www.casestudies.com/company/topsolid/case-study/mecachrome-ensures-the-reliability-of-its-nc-transfers-with-topsolidshopfloor",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Mecachrome Uses Software & Services — Explore case studies featuring Mecachrome as the customer — learn how vendors and partners helped Mecachrome solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/mecachrome",
+    "pass": 3
+   },
+   {
+    "quote": "Case study Mecachrome - carbone4.com — Conscient de l'importance croissante des enjeux climatiques notamment pour ses grands clients dont les demandes augmentent, le COMEX de Mecachrome a exprimé le besoin d'une formation synthétique et ciblée sur les leviers climat-énergie applicables au groupe.",
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachrome - Wikipedia — Mecachrome was founded in 1937 in Colombes, France. As a precision engineering company, Mecachrome focus their business on aerospace, automotive, motor racing, defence and energy sectors designing and manufacturing high value-added parts, systems and structural assemblies.",
+    "url": "https://en.wikipedia.org/wiki/Mecachrome",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe MECACHROME Revenue, Funding & Valuation — Groupe MECACHROME has raised a total of $55,100,000 across 1 funding rounds. This investment has helped the company grow and expand its operations. Groupe MECACHROME has revenue of $135,000,000, estimated valuation of $432,000,000, $55,100,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe Mecachrome 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, acquisitions, investors, and executives for Groupe Mecachrome. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/112698-73",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachrome Stock Price, Funding, Valuation, Revenue ... — Dec 8, 2025 · See Mecachrome funding rounds, investors, investments, exits and more. Evaluate their financials based on Mecachrome's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Présentation corporate - 2025 - Eng - mecachrome.com — Mecachrome believes in collective intelligence and aims to be a company in which each employee, customer and supplier contributes to achieving common goals. Mecachrome values trust above all else. We want to continue to build strong, lasting relationships with our entire ecosystem.",
+    "url": "https://www.mecachrome.com/wp-content/uploads/2025/06/Corporate-presentation-2025-SIAE2025.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Groupe MECACHROME Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe MECACHROME Revenue",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Groupe MECACHROME",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Groupe MECACHROME?",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe MECACHROME generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Groupe MECACHROME have?",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachrome Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "2019 revenue",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "to see revenue data from 2025, 2019 and more.",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": "3 Acquisitions",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   },
+   {
+    "quote": ". Their latest acquisition was",
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Fórmula 1 (@Mecachrome) / X 2 followers · 18 following. Joined Jul 2009. See the latest conversations with @Mecachrome",
+    "url": "https://x.com/MECACHROME",
+    "pass": 3
+   },
+   {
+    "quote": "Mecachrome Motorsport (@MecachromeMS) / X The official Twitter page for Mecachrome Motorsport - Renault F1's engine supplier, as well as F2, GP3 & new-for-2018 FIA WEC LMP1 engine developer.",
+    "url": "https://x.com/MecachromeMS",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mecachrome.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AB%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/mecachrome-198776.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mecachrome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AB%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mecachrome",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mecachrome",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/topsolid/case-study/mecachrome-ensures-the-reliability-of-its-nc-transfers-with-topsolidshopfloor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/mecachrome",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mecachrome",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/112698-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/mecachrome/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MECACHROME",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MecachromeMS",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mecachrome 日本 導入",
+   "results": [
+    "https://ja.m.wikipedia.org/wiki/メカクローム",
+    "https://www.mecachrome.com/en/",
+    "https://pdf.directindustry.com/ja/pdf/mecachrome-198776.html",
+    "https://jp.linkedin.com/company/mecachrome",
+    "https://www.sportsv.net/articles/119222",
+    "https://www.mecachrome.com/en/automotive-premium-and-motorsport/",
+    "https://astronavi.jp/companies/mecachrome/",
+    "https://response.jp/article/2026/11/18/419189.html",
+    "https://r.nikkei.com/article/DGXZQOUC041VU0U6A201C2000000/",
+    "https://formula1-data.com/article/alpine-racing-renews-partnership-with-mecachrome"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Mecachrome 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.mecachrome.com/en/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.n-denkei.co.jp/search/results/",
+    "https://japanesedistributors.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mecachrome Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/メカクローム",
+    "https://en.wikipedia.org/wiki/Mecachrome",
+    "https://www.mecachrome.com/en/",
+    "https://www.mecachrome.com/en/group-en/",
+    "https://jp.linkedin.com/company/mecachrome",
+    "https://pdf.directindustry.com/ja/pdf/mecachrome-198776.html",
+    "https://mektec.nokgrp.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mecachrome manufacturing customer case study",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Mecachrome",
+    "https://www.casestudies.com/company/topsolid/case-study/mecachrome-ensures-the-reliability-of-its-nc-transfers-with-topsolidshopfloor",
+    "https://www.casestudies.com/customer/mecachrome",
+    "https://carbone4.com/files/Case_study_Mecachrome_2f5c65c22a.pdf",
+    "https://www.mecachrome.com/en/",
+    "https://carbone4.com/en/case-studies/mecachrome",
+    "https://www.mecachrome.com/en/machining/",
+    "https://ubibliorum.ubi.pt/items/c25eaa18-befd-435c-9b73-f6e68a82e67a/request-a-copy",
+    "https://www.lesechos.fr/2008/11/mecachrome-une-success-story-qui-tourne-mal-1080685",
+    "https://aviationweek.com/aerospace/manufacturing-supply-chain/mecachrome-studies-improvements-leap-turbine-blade-factory"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Mecachrome white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.verkada.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mecachrome founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mecachrome",
+    "https://prospeo.io/c/groupe-mecachrome-revenue",
+    "https://pitchbook.com/profiles/company/112698-73",
+    "https://www.cbinsights.com/company/mecachrome/financials",
+    "https://www.mecachrome.com/wp-content/uploads/2025/06/Corporate-presentation-2025-SIAE2025.pdf",
+    "https://www.zoominfo.com/c/mecachrome/64619446",
+    "https://www.cbinsights.com/company/mecachrome"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Mecachrome",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/liberty0201/n/ne2b9cb01a832"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Mecachrome",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/liberty0201/n/ne2b9cb01a832"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Mecachrome",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/liberty0201/n/ne2b9cb01a832"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Mecachrome",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/liberty0201/n/ne2b9cb01a832"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mecachrome note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.mecachrome.com/mecachrome-ouvre-une-nouvelle-phase-de-developpement-avec-la-nomination-de-thierry-francou-a-sa-presidence/",
+    "https://www.mecachrome.com/en/mecachrome-embarks-on-a-new-chapter-of-growth-with-thierry-francou-appointed-as-president/",
+    "https://www.cbinsights.com/company/mecachrome/people",
+    "https://digitalmag.theceomagazine.com/christian-cornille/",
+    "https://www.theceomagazine.com/executive-interviews/automotive-aviation/christian-cornille/",
+    "https://the-shashi.com/tse/6787/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mecachrome X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/メカクローム",
+    "https://en.wikipedia.org/wiki/Mecachrome_V634_engine",
+    "https://x.com/MECACHROME",
+    "https://x.com/MecachromeMS",
+    "https://www.mecachrome.com/en/",
+    "https://www.mecachrome.com/",
+    "https://www.youtube.com/watch?v=ulAHqzrBJe8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

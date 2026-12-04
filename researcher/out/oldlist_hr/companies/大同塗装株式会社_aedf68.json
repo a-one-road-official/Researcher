@@ -1,0 +1,371 @@
+{
+ "name": "大同塗装株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T21:56:43.653880+00:00",
+ "official_url": "https://www.nichizou.or.jp/jobs/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "All contents of this site are written in English. Click here or tap to go to the English site.",
+    "url": "https://daidotoso.co.jp/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【公式】大同塗装株式会社［岡山県玉野市］ | 岡山県玉野市に本社を置く大同塗装株式会社の公式ホームページです",
+    "url": "https://daidotoso.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大同塗装株式会社はサステナブル（持続化可能）を常に意識し、３つの企業理念をもとに社会に貢献し続けます",
+    "url": "https://daidotoso.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "創業７０年 世田谷区を代表する改修工事業者 大同塗装工業株式会社",
+    "url": "http://www.daido-toso.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大同塗装工業株式会社は、大規模修繕工事や橋梁・プラント塗装工事を通して、地域を支え、地域の皆様の幸せを創っていきます",
+    "url": "http://www.daido-toso.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "〒155-0033 東京都世田谷区代田1丁目1-16",
+    "url": "http://www.daido-toso.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜創業７０年 世田谷区を代表する改修工事業者 大同塗装工業株式会社",
+    "url": "http://www.daido-toso.co.jp/publics/index/22/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都の同業者の中で一番を自負する弊社の実際の施工写真をチェック！",
+    "url": "http://www.daido-toso.co.jp/publics/index/22/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都世田谷区代田１丁目１−１６",
+    "url": "http://www.daido-toso.co.jp/publics/index/22/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【公式】大同塗装株式会社[岡山県玉野市] | 岡山県玉野市に本社を置く... — 大同塗装株式会社はサステナブル（持続化可能）を常に意識し、3つの企業理念をもとに社会に貢献し続けます 人間尊重 Humanity すべての従業員が快適に、意欲をもって働ける環境を作り出す 調 和 Harmony For the team の精神でいかなる難局も克服する",
+    "url": "https://daidotoso.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "創業70年 世田谷区を代表する改修工事業者 大同塗装工業株式会社 — 当社は、大規模修繕工事や橋梁・プラント塗装工事など、様々な大型プロジェクトの施工を行っています。 高い技術力と丁寧な仕事はもちろん、厳しい外部環境や耐薬品性などの特殊な条件をクリアする塗料などの新しい技術も積極的に取り入れています。",
+    "url": "http://www.daido-toso.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜創業70年 世田谷区を代表する改修工事業者 大同塗装工業株... — 建設業界における長年の知識、塗装を始めとする改修工事一筋で渡り歩いてきた経験、公共性の高い工事で磨かれた技術と厳しい品質管理体制のもと、お客様の力になることをお約束します。",
+    "url": "http://www.daido-toso.co.jp/publics/index/22/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nichizou.or.jp/jobs/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%90%8C%E5%A1%97%E6%96%99",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://daidotoso.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daido-toso.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daido-toso.co.jp/publics/index/22/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daido-toryo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daidotoso.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daido-toso.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daido-toso.co.jp/publics/index/22/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatung.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dovient.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/en_gl/insights/consulting/dow-bold-approach-to-customer-experience",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大同塗装 日本 導入",
+   "results": [
+    "https://ja.m.wikipedia.org/wiki/大同塗料",
+    "https://daidotoso.co.jp/",
+    "http://www.daido-toso.co.jp/",
+    "http://www.daido-toso.co.jp/publics/index/22/",
+    "https://daidotoso.co.jp/english/",
+    "https://daido-toryo.co.jp/",
+    "https://m.youtube.com/watch?v=9UG6QoyIPWE",
+    "https://www.dnt.co.jp/company/about/index.html",
+    "https://www.dnt.co.jp/",
+    "https://daido-toryo.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "大同塗装 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://daido-toryo.co.jp/",
+    "https://www.tatung.com/en/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.nipponpaint-holdings.com/company/group/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大同塗装 Japan",
+   "results": [
+    "https://daidotoso.co.jp/",
+    "http://www.daido-toso.co.jp/",
+    "http://www.daido-toso.co.jp/publics/index/22/",
+    "https://www.tatung.co.jp/",
+    "https://daido-toryo.co.jp/",
+    "https://daidotoso.co.jp/english/",
+    "https://www.did-daido.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大同塗装 manufacturing customer case study",
+   "results": [
+    "https://dovient.com/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.ey.com/en_gl/insights/consulting/dow-bold-approach-to-customer-experience",
+    "https://heartofthecustomer.com/wp-content/uploads/2024/02/Case-Study-Dows-Customer-Centric-Digital-Transformation-with-Heart-of-the-Customer.pdf",
+    "https://vgqezpzqhugtcntt.public.blob.vercel-storage.com/resources/avatier-case-study-cabot.pdf",
+    "https://www.microsoft.com/en/customers/story/26367-toyota-industries-corporation-azure/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大同塗装 white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.thenationalcouncil.org/get-involved/partner-with-us/partnership-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "大同塗装 founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 大同塗装",
+   "results": [
+    "https://note.com/otoeri/n/ne40c14acb763",
+    "https://note.com/coto_game/n/n58e5af84045c",
+    "https://note.com/ichitaka_kamiji/n/nd7adfeec06c7",
+    "https://note.com/kano__oh__/n/n815f28300bcb",
+    "https://note.com/nakano_senjoh/n/ne83faca909f4",
+    "https://note.com/topaz_2/n/n6557a946d252",
+    "https://note.com/id_yoshino/n/n7345739278b7"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大同塗装",
+   "results": [
+    "https://note.com/coto_game/n/n58e5af84045c",
+    "https://note.com/ichitaka_kamiji/n/nd7adfeec06c7",
+    "https://note.com/kano__oh__/n/n815f28300bcb",
+    "https://note.com/otoeri/n/ne40c14acb763",
+    "https://note.com/nakano_senjoh/n/ne83faca909f4",
+    "https://note.com/topaz_2/n/n6557a946d252",
+    "https://note.com/id_yoshino/n/n7345739278b7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大同塗装",
+   "results": [
+    "https://note.com/coto_game/n/n58e5af84045c",
+    "https://note.com/ichitaka_kamiji/n/nd7adfeec06c7",
+    "https://note.com/kano__oh__/n/n815f28300bcb",
+    "https://note.com/otoeri/n/ne40c14acb763",
+    "https://note.com/nakano_senjoh/n/ne83faca909f4",
+    "https://note.com/topaz_2/n/n6557a946d252",
+    "https://note.com/id_yoshino/n/n7345739278b7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 大同塗装",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "大同塗装 note 社長",
+   "results": [
+    "https://note.com/y02280423n/n/ne02293774bdd",
+    "http://www.daido-toso.co.jp/",
+    "https://daidotoso.co.jp/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/tosou_saiseikei",
+    "http://www.daido-toso.co.jp/publics/index/39/",
+    "https://gaiheki.bosui.net/blog/p12662/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大同塗装 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

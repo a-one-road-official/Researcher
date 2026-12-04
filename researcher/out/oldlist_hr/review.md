@@ -3624,6 +3624,15 @@
 - 「Over 5,000 Kings 3D printers — including SLA, SLM, SLS, and FGF models — were sold in more than 40 countries worldwide, such as Germany, the UK, France, Italy, Turkey, Japan, South Korea, the US, and Brazil, supporting industries from automotive and aerospace to healthcare, molds, and cultural desig」（https://www.kings3dprinter.com/）
 - 「Over 5,000 Kings 3D printers — including SLA, SLM, SLS, and FGF models — were sold in more than 40 countries worldwide, such as Germany, the UK, France, Italy, Turkey, Japan, South Korea, the US, and Brazil, supporting industries from automotive and aerospace to healthcare, molds, and cultural desig」（https://www.kings3dprinter.com/about-us/）
 
+## Maintmaster（https://www.maintmaster.com）
+- 「機器効果ソフトウェア市場全体レポートの対象国は、オーストラリア、ブラジル、中国、フランス、ドイツ、インド、インドネシア、日本、ロシア、韓国、英国、米国、カナダ、イタリア、スペインである」（https://blitzportal.com/market-reports/5b22958b-c2cf-4b0d-9ada-2d5051be7ffe/Overall-Equipment-Effectiveness-Software-Global-Market）
+- 「14.日本市場」（https://blitzportal.com/market-reports/5b22958b-c2cf-4b0d-9ada-2d5051be7ffe/Overall-Equipment-Effectiveness-Software-Global-Market）
+- 「14.1.日本市場の分析」（https://blitzportal.com/market-reports/5b22958b-c2cf-4b0d-9ada-2d5051be7ffe/Overall-Equipment-Effectiveness-Software-Global-Market）
+- 「RE:FI STHLM advises lenders in connection with Verisure’s IPO on Nasdaq Stockholm」（https://refisthlm.se/news/refi-sthlm-advises-maintmaster-on-annual-recurring-revenue-arr-financing/）
+
+## SalesLabel（https://sales-label.com/）
+- 「Multilingual Japanese online doctor consultations for travelers and overseas patients.」（https://startupproject.org/startups/）
+
 ## rxglobal.com（https://rxglobal.com）
 - 「Since our establishment in 1986, we have contributed to the development of various industries, as well as the revitalisation of the Japanese economy by organising professional tradeshows where exhibitors and visitors conduct serious business discussions.」（https://rxglobal.com/rx-japan）
 - 「By organising valuable international exhibitions, we are fully committed to promoting the business between Japan and the world. Our goal is to expand our role, building on our flagship events and leveraging our capabilities in data and technology to create all year round communities that support bus」（https://rxglobal.com/rx-japan）
@@ -3660,6 +3669,11 @@
 - 「Astrix Japan - YouTube」（https://www.youtube.com/watch?v=O_esWMqGqsk）
 - 「Astrix - Scientific Reality - Japan 2002 - YouTube」（https://www.youtube.com/watch?v=vnMEvex1YF8）
 - 「Astrix - Scientific Reality - Japan 2002」（https://www.youtube.com/watch?v=vnMEvex1YF8）
+
+## Arcads（https://www.arcads.ai）
+- 「米国のD2Cブランドが、現地の撮影クルーを雇うことなく、フランス語やポルトガル語、日本語のネイティブな広告動画を即日展開します」（https://note.com/gen_ai/n/na14dc197fbf9）
+- 「変更後の日本語の読み方と口の動きは、書き出す前に確認できますか」（https://note.com/mionohako/n/n554bc11560f6）
+- 「Arcadsで日本語のせりふを変更したときに、口の動きや前後の間がどう変わるかは試していません」（https://note.com/mionohako/n/n554bc11560f6）
 
 ## Anyware Robotics（https://anyware-robotics.com/）
 - 「2024年3月5日付 Anyware Robotics Press Release（日本語）」（https://note.com/robizy/n/n6e39427c9888）
@@ -3705,6 +3719,12 @@
 ## Agentz（https://www.agentz.ai/）
 - 「日本はなぜここまで落ちぶれたのか?失われた30年の全貌」（https://agentz.jp/）
 - 「日本の1人あたりの生産性を伸ばすことが私たちのビジョンで、まずは多くの方にお使いいただくことを優先しています」（https://agentz.jp/）
+
+## 75F（https://www.75f.io/）
+- 「参入する際には、ビジネス拡大を支援してくださる日本企業のパートナーが必要です」（https://techblitz.com/startup-interview/75f/）
+- 「シンガポール市場は、ある意味、日本市場と似ているところがありますので、シンガポールでの経験が日本市場に参入する時に活かせると考えています」（https://techblitz.com/startup-interview/75f/）
+- 「*as from the date on which Japan Fishing Tackle hands over the parcel to the carrier.(We normally handle witin 24 hours on weekdays and do not ship on weekends and Japanese public holidays.)」（https://jpnfishingtackle.com/products/3798_bnew）
+- 「The Clean Fight New York is supported by the New York State Energy Research and Development Authority (NYSERDA) and powered by New Energy Nexus, an international not-for-profit that connects diverse entrepreneurs to drive innovation and build equity into the global clean energy economy.」（https://www.75f.io/case-studies/brightpower/）
 
 ## 1Mind（https://www.1mind.com）
 - 「Annie traveled further than a website widget, too. Birdsall has taken her on the road, presenting her in Japanese at Alteryx on Tour: Tokyo, and Adam appeared live on-site at Alteryx Inspire, answering attendee questions in front of customers.」（https://www.1mind.com/case-study/alteryx）
@@ -4035,8 +4055,14 @@
 - 「SWJapanは、ITシステムの企画・導入・運用を一貫して支援する」（https://www.swjapan.tokyo/）
 - 「SWJapanは、2025年11月に創業したITコンサルティングファームです」（https://www.swjapan.tokyo/）
 
+## SYIL（https://syil.com/）
+- 「The machines, equipped with European and Japanese technology, are assembled in our own and OEM factories in the Ningbo metropolitan area. SYIL benefits from direct access to the best suppliers, raw materials and young, creative talent necessary for lasting success.」（https://syil.com/about-us）
+
 ## TAITRA TAIWAN EXTERNAL TRADE DEVELOPMENT COUNCIL（）
 - 「: Strengthening Taiwan’s position as a vital partner in the global supply chain through specialized Trade and Investment Centers in the U.S., Europe, and Japan.」（https://www.taitra.org.tw/en/cp.aspx?n=148）
+
+## TAIZHOU HONGYI FURNITURE MANUFACTURING CO.LTD.（https://www.chinahyf.cn/）
+- 「Our products are mainly exported to the US, Germany, Japan, Spain, Italy, the UK, south Korea, Australia, Canada, etc.」（https://www.chinahyf.cn/about/）
 
 ## TUNGALOY-NTK（https://tsr.tungaloy.com/）
 - 「2808 Iwazaki Komaki-City, Aichi 485-8510, Japan [」（https://ntkcuttingtools.com/about/network/）
@@ -4141,6 +4167,27 @@
 - 「Japan Address: 5F Ginza Wall Building, 6-13-16 Ginza, Chuo-ku, Tokyo 104-0061」（https://note.com/qy_research/n/n19a0aec398e1?hl=en）
 - 「TEL: 050-5893-6232 (Japan); 0081-5058936232 (Global)」（https://note.com/qy_research/n/n19a0aec398e1?hl=en）
 - 「WEGMANN automotive is the global market leader in wheel balancing weights and battery bushings. Part of a globally operating group of companies, it supplies tire service products to all major automotive manufacturers and leading aftermarket organizations worldwide. WEGMANN automotive is part of the 」（https://www.contact-software.com/en/news/2026/09/wegmann-automotive-accelerates-digital-transformation-with-contact-elements/）
+
+## Pfaudler Germany（https://www.gmmpfaudler.com/）
+- 「※グラスライニング本来の機能である耐食性以外の機能を有したグラス（機能性グラス）を製品化している日本、欧州のグラスライニングメーカーのホームページ情報に基づく神鋼環境ソリューション調べ」（https://www.kobelco-eco.co.jp/product/process/glasslining/）
+
+## Rudolf Schmid（https://www.ford-schmid-waldkirch.de//impressum/）
+- 「Kräuchi joined in March 2012 after decades of experience with the likes of UBS, AIG and Clariden Leu in Switzerland, Luxembourg, Japan and the U.S.」（https://www.finews.asia/people/35696-hsz-group-founder-retires）
+- 「Citi appoints financial sector analyst Japan」（https://www.finews.asia/people/35696-hsz-group-founder-retires）
+
+## Voss Automotive（https://www.voss.net/de/）
+- 「Von den USA über Europa bis nach Indien, Südkorea, Japan und China – unsere Vertriebspartner für hydraulische Verbindungstechnik sind in über 50 Ländern präsent und bilden ein dichtes Netzwerk, das schnelle Lieferzeiten und lokal angepasste, erstklassige Services ermöglicht.」（https://www.voss.net/de/vertriebspartner-finden/）
+- 「The center of attention was the miniature VOSS car display, which was shipped in from Japan just in time for the start of the event. The 24/7 availability from the on-site Exponents Supervision team added to the seamless event experience for the exhibitor.」（https://www.exponents.com/case-study/voss-automotive/）
+
+## Dassault Aviation（https://dassault.fr/）
+- 「Japan Coast Guard Acquires Fifth Falcon 2000 MSA - Dassault Falcon」（https://www.dassaultfalcon.com/news/japan-coast-guard-acquires-fifth-falcon-2000-msa/）
+- 「Japan Coast Guard Acquires Fifth Falcon 2000 MSA」（https://www.dassaultfalcon.com/news/japan-coast-guard-acquires-fifth-falcon-2000-msa/）
+- 「New orders from Japan, France and Germany underscore Dassault Aviation’s rapidly expanding inroads into the multi-mission business jet market.」（https://www.dassaultfalcon.com/news/japan-coast-guard-acquires-fifth-falcon-2000-msa/）
+- 「(AMD-BA). In 1990, the company was renamed Dassault Aviation, and is a subsidiary of the」（https://en.wikipedia.org/wiki/Dassault_Aviation）
+
+## LISI Aerospace（https://www.lisi-aerospace-am.com/）
+- 「・日本:約6%」（https://note.com/r_i1356/n/n673a818e8d0d）
+- 「The LISI AEROSPACE division achieved sales of €838.9 million in 2023, with over 5,800 employees and 19 sites in 8 countries.」（https://prospeo.io/c/lisi-aerospace-revenue）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

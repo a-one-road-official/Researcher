@@ -1,0 +1,821 @@
+{
+ "name": "Zimmer Group",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T22:20:39.859710+00:00",
+ "official_url": "https://www.zimmer.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Zimmer MedizinSysteme | Excellence in Medicine – und das seit 50 Jahren für Sie in Ihrer Praxis.",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Medizinische Trainingsgeräte",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "unterstützen Ärzte und Therapeuten weltweit – zuverlässig, präzise und innovativ.",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Forschung, Entwicklung & Produktion in Deutschland",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Qualität, Sicherheit und Präzision",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ergonomische Therapieliegen, Trainingsgeräte und Komplettlösungen für Physiotherapie, Reha und Medizinische Fitness – Funktion und Design perfekt kombiniert.",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzise Diagnostiksysteme für EKG, Spirometrie, Blutdruck- und Ultraschallmessung. Modernste Technologie für zuverlässige Ergebnisse in Praxis und Klinik.",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Praxiswissen, das Sie weiterbringt",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erhalten Sie relevante Studien, Anwendungstipps, Produktneuheiten und Fortbildungstermine aus der Medizintechnik – kompakt, etwa einmal pro Monat.",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Etwa einmal pro Monat · Kein Spam · Jederzeit abbestellbar",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Weltweit finden Sie Zimmer Medizinsysteme auf Messen, Kongressen und Tagungen. Wir freuen uns, Ihnen hier vor Ort unsere Produktneuheiten präsentieren zu dürfen. Alle Termine weltweit sind unten aufgelistet.",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro Sport Chiropractic",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Baseball Athletic Trainers Society",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Kundenstimme aus der Praxis: Tim Gulde über den emField",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Kundenstimme aus der Praxis: Marc Vetter über Reizstrom- und Ultraschalltherapie mit dem Soleo SonoStim",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Für unsere Produkte suchen wir weltweit nach neuen Partnern. Rufen Sie einfach unsere Exportabteilung an (+49 731 9761-291) oder senden Sie uns eine E-Mail (",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie möchten mehr über unsere Produkte erfahren oder eine persönliche Beratung?",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Impressum und Datenschutzerklärung",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner | Zimmer MedizinSysteme",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Medizinische Trainingsgeräte",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Procurement & Supply Chain Management",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Procurement & Supply Chain Management",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Praxiswissen, das Sie weiterbringt",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Erhalten Sie relevante Studien, Anwendungstipps, Produktneuheiten und Fortbildungstermine aus der Medizintechnik – kompakt, etwa einmal pro Monat.",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Etwa einmal pro Monat · Kein Spam · Jederzeit abbestellbar",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Impressum und Datenschutzerklärung",
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Tool changer series WPR5000",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "The WPR5000 series tool changers feature a flat design, exceptional repeat accuracy and maximum tightening stroke. The compact engineering minimizes the load on the robot, so smaller robots can be used.",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "In the 5000 product family, the series equipped with Aluminum Linear Guide offer you maximum variety and flexibility at fair prices. Series GPP5000AL and GPD5000AL offer a combination of technological and economic advantages, helping you to achieve the best balance between performance and costs.",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "SERIAL PRODUCTION OF COMPLEX COMPONENTS",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "State-of-the-art manufacturing technologies and precise production processes",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Individual, process-optimizing system solutions",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Electric rotary modules – precision in motion",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Adjustment without stopping production",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision meets dynamics",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Series WPR5000",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Heavy-duty axis compensation modules: Precision meets durability",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "New installation sizes of the proven collision protection system",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Expansion of the installation size range for the proven shock absorber series",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "With our comprehensive range of services, we accompany you through the entire product life cycle – from consulting and development to commissioning, maintenance and after-sales support. Fast, reliable and professional.",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "With our intelligent product finders, you can find the optimum component for your application in just a few clicks – simply, quickly and reliably. Try it out now and configure the right product!",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Through the Welding Process",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "In a laboratory setting, precision, repeatability, and process reliability are crucial. At the same time, there are still numerous steps that must be performed manually—especially when handling a wide variety of sample vessels. The German Reference Office for Proficiency Testing and Reference Materials (DRRR) faced precisely this challenge.",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "The 2-jaw parallel gripper is a versatile gripping solution for automation and handling technology. With its two gripper jaws, it enables precise gripping, holding and positioning of workpieces of different shapes and sizes. Discover our high-quality 2-jaw parallel grippers and find the right solution for your requirements.",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Fast, powerful, versatile – our premium grippers!",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Automated coffee preparation",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Leakproof and corrosion protected – The universal gripper",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Flexible Cable Handling for Mass Production of Electrolyzers",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "The value promise – Consistent and without fine print",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Fully automated production of raw parts",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Approximately the same gripping force as a comparable pneumatic gripper",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Gripper jaws made of ground surfaced and hardened steel ensure precision and a long durability",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Up to 50% cycle time reduction and up to 90% compressed air savings",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Letterpress and binding cell",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Precise Drain Plug Installation",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Processing of fence components",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Reliable handling of sensitive products",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "System for Groove Milling and Profile Handling",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "GPP5000 in use in metal processing",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "Höchste Präzision und Qualitätssicherung durch den GH6000",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Zimmer MedizinSystems als „Medical Device Manufacturer of the Year 2026“ ausgezeichnet",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "- Industrial communication",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "State-of-the-art manufacturing technologies and precise production processes",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical and plant engineering",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Aviation and aerospace",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical and plant engineering",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial communication",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "PowerStop industrial shock absorber",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Raptor robot-based manufacturing cell",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial damping technology",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmer Group US is a privately-held company that operates in the industrial machinery industry. Zimmer Group US was founded in 1980. Zimmer Group US headquarters are located in Hickory, North Carolina.",
+    "url": "https://www.privco.com/company/zimmer-us",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Fortschrittliche Systeme für Body Contouring, Hautstraffung und Regeneration – mit Cryolipolyse™, Stoßwelle, Hyaluronsäure, Laser- und IPL-Technologie.",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Für unsere Produkte suchen wir weltweit nach neuen Partnern. Rufen Sie einfach unsere Exportabteilung an (+49 731 9761-291) oder senden Sie uns eine E-Mail (",
+    "url": "https://www.zimmer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "info@zimmer-group.com",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Efficient automation solutions - Zimmer Group — When Every Micrometer Counts With the GEP2000 electric parallel gripper and the Zimmer Group's FWR tool changer, GEMÜ relies on a flexible, robot-independent automation solution for quality assurance.",
+    "url": "https://www.zimmer-group.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 ｜ 非接触・精密・光学式 測定装置のツィンマｰジャパンZimmer Group - グローバル・パートナー - | NBK【鍋屋バイテック会社...ツィマー・グループ | 日本フィジカルAI新聞Zimmer Group：高效的自动化解决方案 — 会社概要 弊社は1979年、ドイツ｢ZIMMER GmbH｣との合弁会社として設立され、日本及び全アジア地区の総代理店として、同社の光学式変位振動測定器を輸入販売し、その輸入業務・エンジニアリング及びアフタｰサｰビスを主たる業務としております。 Zimmer GroupのオーナーであるGünther ZimmerとMartin Zimmerは、新商品を開発し続けています。 しかし、2人はもう自分たちだけで仕事をしているわけではありません。 世界中の最先端のオフィスや工場にある大規模な開発チームに支えられています。 ホーム › 企業DB ›",
+    "url": "https://www.zimmer-japan.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmer Group - グローバル・パートナー - | NBK【鍋屋バイテック会社... — Zimmer GroupのオーナーであるGünther ZimmerとMartin Zimmerは、新商品を開発し続けています。 しかし、2人はもう自分たちだけで仕事をしているわけではありません。 世界中の最先端のオフィスや工場にある大規模な開発チームに支えられています。",
+    "url": "https://www.nbk1560.com/zimmer-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmer Group：高效的自动化解决方案 — Zimmer Group 是全球领先的自动化、机械和家具阻尼组件及工艺技术制造商，提供多样化产品和解决方案，满足不同行业需求。",
+    "url": "https://www.zimmer-group.com/zh",
+    "pass": 3
+   },
+   {
+    "quote": "2-JAW PARALLEL GRIPPERS - Zimmer Group — The 2-jaw parallel gripper is a versatile gripping solution for automation and handling technology. With its two gripper jaws, it enables precise gripping, holding and positioning of workpieces of different shapes and sizes. Discover our high-quality 2-jaw parallel grippers and find the right solution for your requirements.",
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 ｜ 非接触・精密・光学式 測定装置のツィンマｰジャパンContacts worldwide - Zimmer GroupLocations - Zimmer Groupジンマーバイオメット - Zimmer BiometZIMMER JAPAN LTD. Japan, NAKANO-KU | Info-clipper.com — 弊社は1979年、ドイツ｢ZIMMER GmbH｣との合弁会社として設立され、日本及び全アジア地区の総代理店として、同社の光学式変位振動測定器を輸入販売し、その輸入業務・エンジニアリング及びアフタｰサｰビスを主たる業務としております。 主たる製品は特殊撮像管を用いたカメラと各種交換レンズを組合せ、被測定物の明暗のコントラストを撮える事により、その変位量、振動振幅、速度、加速度、あるいは寸法を高精度で計測できる装置です。 同製品は昭和41年に日本に紹介され",
+    "url": "https://www.zimmer-japan.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Contacts worldwide - Zimmer Group — The Zimmer Group offers the best of both worlds: global presence and regional service. This means you can benefit from short response times, fast product availability, and maximum supply security. This is guaranteed thanks to our networked logistics centers and a flexible supply service.",
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmer Group US Company Profile: Financials, Valuation, and ... — Zimmer Group US is a privately-held company that operates in the industrial machinery industry. Zimmer Group US was founded in 1980. Zimmer Group US headquarters are located in Hickory, North Carolina.",
+    "url": "https://www.privco.com/company/zimmer-us",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmer Group - Overview, News & Similar companies - ZoomInfo — Founded in 1989, Zimmer Development Company has built its reputation as a national developer. Its experience, hands-on management style, and hard work have produced many distinctive real estate projects ranging from single-tenant buildings to mixed-use town centers, as well as multi-family housing, including both on and off-campus stud",
+    "url": "https://www.zoominfo.com/c/zimmer-group/374937952",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Zimmer Law Group (@Zimmer_Law_Grp) / Posts / X - x.com May 1, 2020 · To slow down the spread of COVID Zimmer Law Group will be working virtually for the month of January. This means that the office will be temporarily closed, and we will not be meeting with clients in person until further notice.",
+    "url": "https://x.com/Zimmer_Law_Grp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The Zimmer Group | Fort Thomas KY - FacebookZimmer Group | Rheinau - FacebookThe Zimmer Real Estate Group at Compass | Richmond VAZimmer Real Estate Group | Pepper Pike OH - FacebookZimmer Communications | Columbia MO - FacebookFacebookWilliam Zimmer - Facebook The Zimmer Group, Fort Thomas. 1,648 followers · 11 talking about this · 40 were here. Locally sourced, small batch, gluten free, limited ",
+    "url": "https://www.facebook.com/zimmergroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmer Group | Rheinau - FacebookThe Zimmer Real Estate Group at Compass | Richmond VAZimmer Real Estate Group | Pepper Pike OH - FacebookZimmer Communications | Columbia MO - FacebookFacebookWilliam Zimmer - Facebook Oct 21, 2026 · Auch die zweite Woche unseres Kinderferienprogramms ist geschafft! ☀️ Bei unserer Zimmer-Olympiade konnten sich die Kinder in verschiedenen Disziplinen ausprobieren, i",
+    "url": "https://www.facebook.com/ZimmerGroupRheinau/",
+    "pass": 3
+   },
+   {
+    "quote": "The Zimmer Real Estate Group at Compass | Richmond VA Dec 13, 2023 · The Zimmer Real Estate Group at Compass, Richmond. 55 likes. Patience, perspective, integrity, a sense of humor and the ability to analyze data with...",
+    "url": "https://www.facebook.com/TheZimmerGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Zimmer Real Estate Group | Pepper Pike OH - FacebookZimmer Communications | Columbia MO - FacebookFacebookWilliam Zimmer - Facebook At Zimmer Real Estate Group, we’re committed to helping our clients navigate the real estate process with local knowledge, honest guidance, and personalized service. We couldn’t be prouder of these teams, the work they put in every day and the way they represent Zimme",
+    "url": "https://www.facebook.com/ZimmerRealEstateGroupCLE/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zimmer.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmer.de/unternehmen/ansprechpartner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://zimmer-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmer-group.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmer-japan.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nbk1560.com/zimmer-group/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmer.co.id/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zimmer-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmer-japan.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zimmerbiomet.jp/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tata-consultancy-services-tcs/case-study/zimmer-biomet-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/zimmer-biomet",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.slideshare.net/slideshow/zimmer-case-study-pdf/239766463",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skody.ai/case-studies/zimmer-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/zimmer-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/zimmer-group/374937952",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/zimmer-usa-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/the-zimmer-financial-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Zimmer_Law_Grp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zimmergroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZimmerGroupRheinau/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheZimmerGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZimmerRealEstateGroupCLE/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Zimmer Group 日本 導入",
+   "results": [
+    "https://zimmer-japan.com/",
+    "https://www.zimmer-group.com/en-us/",
+    "https://www.zimmer-japan.co.jp/company/",
+    "https://www.nbk1560.com/zimmer-group/",
+    "https://www.zimmer-group.com/zh",
+    "https://physicalainews.jp/companies/zimmer-group",
+    "https://www.zimmer-japan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zimmer Group 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.zimmer.co.id/",
+    "https://www.toshin-dental.com/",
+    "https://www.zimmer-group.com/en/products/components/handling-technology/2-jaw-parallel-grippers",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.kering.com/jp/group/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zimmer Group Japan",
+   "results": [
+    "https://zimmer-japan.com/",
+    "https://www.zimmer-japan.co.jp/company/",
+    "https://www.zimmer-group.com/en/service-contact/contacts-worldwide",
+    "https://www.zimmerbiomet.jp/ja",
+    "https://www.info-clipper.com/en/company/japan/zimmer-japan-ltd.jpdblavq2.html",
+    "https://www.zimmer-group.com/en-us/company/locations",
+    "https://www.zimmer-japan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zimmer Group manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/tata-consultancy-services-tcs/case-study/zimmer-biomet-customer-case-study",
+    "https://www.casestudies.com/customer/zimmer-biomet",
+    "https://www.slideshare.net/slideshow/zimmer-case-study-pdf/239766463",
+    "https://skody.ai/case-studies/zimmer-manufacturing",
+    "https://resrfid.com/wp-content/uploads/2024/04/KG-Zimmer-Case-Study.pdf",
+    "https://www.zimmer-group.com/en-us/",
+    "https://www.automate.org/robotics/case-studies/long-life-with-the-zimmer-group-mgp800-series-grippers-at-erwin-quarder"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zimmer Group white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://partners.spectrum.com/",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zimmer Group founded funding employees revenue",
+   "results": [
+    "https://www.privco.com/company/zimmer-us",
+    "https://www.zoominfo.com/c/zimmer-group/374937952",
+    "https://prospeo.io/c/zimmer-usa-revenue",
+    "https://prospeo.io/c/the-zimmer-financial-group-revenue",
+    "https://pitchbook.com/profiles/company/491171-68",
+    "https://compworth.com/company/zimmerbiometcom",
+    "https://investor.zimmerbiomet.com/financial-information/annual-reports"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Zimmer Group",
+   "results": [
+    "https://note.com/morityo/n/n20542c2be070",
+    "https://note.com/topic/language_learning",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/seigo77",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/inuro/n/n4c0e865e210f",
+    "https://note.com/mounting_p/n/n729c50630c3b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Zimmer Group",
+   "results": [
+    "https://x.com/zimmer_usa",
+    "https://x.com/Zimmer_Law_Grp",
+    "https://jf.x.com/images/media-preview/2125529941378826666",
+    "https://x.com/zimmerglobal",
+    "https://x.com/zimmerbiomet",
+    "https://x.com/HansZimmer",
+    "https://x.com/AmyZimmerWJCL"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Zimmer Group",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Zimmer Group",
+   "results": [
+    "https://www.facebook.com/zimmergroup/",
+    "https://www.facebook.com/ZimmerGroupRheinau/",
+    "https://www.facebook.com/TheZimmerGroup/",
+    "https://www.facebook.com/ZimmerRealEstateGroupCLE/",
+    "https://www.facebook.com/Zimmercommunications/",
+    "https://www.facebook.com/thezimmerteam/",
+    "https://www.facebook.com/wlzimmer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zimmer Group note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.zimmerbiomet.com/en/about-us/leadership.html",
+    "https://www.zimmer-group.com/en-us/",
+    "https://www.zimmer-group.com/zh",
+    "https://note.com/morityo/n/n20542c2be070",
+    "https://www.automationworld.com/business-intelligence/news/55415469/zimmer-group-appoints-new-ceo-of-us-and-canada",
+    "https://www.cbinsights.com/company/zimmer-group/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zimmer Group X 投稿",
+   "results": [
+    "https://www.zimmer-group.com/en-us/",
+    "https://www.zimmer-group.com/zh",
+    "http://www.zimmer.group/",
+    "https://zimmergroup.partcommunity.com/",
+    "https://www.zimmer-group.cn/zh",
+    "https://x.com/i/status/2126213267114873045",
+    "https://www.nudevista.com/?q=daddy+creampie&s=t"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

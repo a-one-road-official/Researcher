@@ -1,0 +1,1492 @@
+{
+ "name": "三菱重工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T21:55:36.797468+00:00",
+ "official_url": "https://www.jadi.or.jp/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "そして、基幹システムやファイルサーバからデータを抽出・変換し、データレイクへ供給するために「Informatica Data Engineering Integration（DEI）」を、データカタログ機能に「Informatica Enterprise Data Catalog（EDC）」を、ユーザーがBIツールやAIなどを使用するための前処理ツールには「Informatica Enterprise Data Preparation（EDP）」を導入しています",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "Informatica Enterprise Data Catalog",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "Informatica Enterprise Data Preparation",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Primetals Technologies",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "and its automobile division is the predecessor of",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "MHI's products include",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "The \"Mitsubishi Heavy Industries - Shimonoseki Shipyard & Machinery Works\" was established in 1914. It produced industrial machinery and merchant ships.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "in 1934. It became the largest private firm in Japan, active in the manufacture of ships, heavy machinery, airplanes and railway cars. Mitsubishi Heavy Industries merged with the Yokohama Dock Company in 1935.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "and the Yokohama branch became East Japan Heavy-Industries, Ltd. On 28 April 1952 the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "GE's proposal ultimately prevailed.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "rotary printing press",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "production due to declining demand. At the time the company held a 50% share of the Japanese rotary press market.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In the 1950s, the company began to re-enter the aerospace industry in earnest. Along with other major Japanese companies it was involved in design and production of the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": ", the first Japanese airliner to enter production after World War II.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In the defense sector, MHI has produced jet fighters for the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": ", as well as aero-engines, missiles and torpedoes. It produced",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "fighter aircraft from 1981 and produced 200",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "helicopters from 1989, in both cases under license production. The company also plays an important role in the Japanese Ballistic Missile Defense System program.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In the space systems sector, MHI is the producer of the former",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "launch vehicles, Japan's main rockets, and provides launch services for national institutions and companies around the world. The clients include",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "On 1 April 2008, MHI established",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "as a subsidiary to develop and produce the MRJ or",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Pratt & Whitney Power Systems",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "programme, in a deal expected to close in the first half of 2020, subject to regulatory approval.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "programme, and potentially enabling the SpaceJet to be produced in North America.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": ", Canada, and will continue to produce the CRJ on behalf of MHI until the current order backlog is complete.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "that crippled the aviation industry, MHI decided to put a halt to the project.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Power India Private Limited",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "L&T-MHI Power Turbine Generators Private Ltd.",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "L&T-MHI Power Boilers Private Ltd.",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "Wood Group Pratt & Whitney Industrial Turbine Services, LLC",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "三菱重工業、グループ全体のデータを統合する「データ統合マネジメント基盤」の構築においてインフォマティカのソリューション群を導入 | Informatica Japan",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "インフォマティカ･ジャパン株式会社（本社：東京都港区、カントリーマネージャー：小澤 泰斗、以下、インフォマティカ）は本日、三菱重工業株式会社（本社：東京都千代田区、取締役社長 CEO：泉澤 清次、以下、三菱重工業）がグループ全体のデータを統合する「データ統合マネジメント基盤」の構築において、インフォマティカのソリューション群を導入したことを発表しました",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 ICTソリューション本部 BPI部 ソフトウェア4グループ 2チーム 主席技師 野本 剛氏は次のように述べています",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本マイクロソフト株式会社 パートナー事業本部 ISVビジネス統括本部 ISVパートナー本部 本部長 清水 豊氏は次のように述べています",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "「日本マイクロソフト株式会社は、三菱重工業様の『データ統合マネジメント基盤』におけるインフォマティカ社ソリューション群導入、『Azure Synapse Analytics』の採用を心より歓迎致します",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本マイクロソフトは今後もインフォマティカ･ジャパン株式会社と連携し、お客様のデジタルトランスフォーメーションを推進して参ります",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "インフォマティカに関する詳細は、インフォマティカ・ジャパン株式会社（代表：03-6403-7600）までお問い合わせいただくか、Webサイト",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "受注実績 | 三菱重工業株式会社 パワー事業",
+    "url": "https://power.mhi.com/jp/products/gasturbines/global-experience",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 の導入事例 | Google Cloud",
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "三菱グループの重工業メーカーとして、産業機械やエネルギー関連機器、船舶、航空機など幅広い分野で製品とサービスを提供する三菱重工業株式会社（以下、三菱重工）",
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工の民間機セグメント 江波工場は、大型民間機における日本最大のアルミ胴体パネル組立拠点であり、複雑な後部胴体の製造技術を強みとして、ボーイング社のボーイング 777X やボーイング 777、ボーイング 767 などの機体の製造を行っています",
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 民間機セグメント 工作部 工務課 課長",
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 民間機セグメント 工作部 工務課",
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "広島にある民間機セグメント 江波工場は、大型民間航空機における日本最大規模のアルミ胴体パネル組立拠点であり、複雑な後部胴体の製造技術を強みとして、ボーイング社向けの航空機部品の生産を行っている",
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese multinational corporation",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Chiyoda, Tokyo",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": ", Japan. MHI is one of the core companies of the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "measured by 2024 arms revenues and the largest based in Japan.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Government of Meiji Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "from the Japanese government, renamed it the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "in 1934. It became the largest private firm in Japan, active in the manufacture of ships, heavy machinery, airplanes and railway cars. Mitsubishi Heavy Industries merged with the Yokohama Dock Company in 1935.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Imperial Japanese Navy",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "three days earlier, dealt a devastating blow to the Japanese leadership, contributing to the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "after the surrender of Japan at the end of",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "West Japan Heavy Industries, Ltd",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Central Japan Heavy-Industries, Ltd.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "and the Yokohama branch became East Japan Heavy-Industries, Ltd. On 28 April 1952 the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Accordingly, all three companies changed names again on 7 May 1952: West Japan Heavy Industries (the Nagasaki Shipyard) was renamed",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Central Japan Heavy Industries, Ltd. was renamed Shin-Mitsubishi Jukogyo K.K. (also",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "meaning \"New\"), while East Japan Heavy-Industries became Mitsubishi Nippon Heavy Industries.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In 1974, its Tokyo headquarters was targeted in a",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Tokyo Financial Group",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "in August 2011 about a potential merger of the two companies, in what would have been the largest merger between two Japanese companies in history.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Central Japan Railway Company",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "production due to declining demand. At the time the company held a 50% share of the Japanese rotary press market.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In the 1950s, the company began to re-enter the aerospace industry in earnest. Along with other major Japanese companies it was involved in design and production of the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": ", the first Japanese airliner to enter production after World War II.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Air Self-Defense Force",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Maritime Self-Defense Force",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "「夜間PTS」はJ-Marketの夜間取引を指し、東京証券取引所と同様の営業日で、毎営業日17時から翌朝6時まで取引が行われています",
+    "url": "https://finance.yahoo.co.jp/quote/7011.T",
+    "pass": 3
+   },
+   {
+    "quote": "「東証終値比」は、東京証券取引所の終値に対し、夜間PTSの取引値がどれだけ変動したかを指す指標です",
+    "url": "https://finance.yahoo.co.jp/quote/7011.T",
+    "pass": 3
+   },
+   {
+    "quote": "Yahoo! JAPAN IDにログインするとご覧になれます",
+    "url": "https://finance.yahoo.co.jp/quote/7011.T",
+    "pass": 3
+   },
+   {
+    "quote": "閲覧者数が急上昇した、今まさに注目されている日本株をランキング形式でご紹介します",
+    "url": "https://finance.yahoo.co.jp/quote/7011.T",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルネットワーク | 三菱重工業株式会社 パワー事業",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社MHIパワーコントロールシステムズ",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工パワーメンテナンスサービス株式会社",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "ケーススタディ | 三菱重工業株式会社 パワー事業",
+    "url": "https://power.mhi.com/jp/case",
+    "pass": 3
+   },
+   {
+    "quote": "当時の日本では、近代化を進めるために船舶や工業設備が重要になっていました",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "海に囲まれた日本にとって、船舶は人や物資を運ぶ重要な交通手段です",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "その後、造船事業は三菱造船株式会社へと引き継がれ、さらに事業を拡大していきました",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "この年、三菱造船は社名を三菱重工業株式会社に変更しました",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "また、当時の日本では工業化が進み、重機械や航空機などの需要も拡大していました",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "これによって、新しい三菱重工業株式会社が誕生しました",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業の自動車部門が独立し、三菱自動車工業株式会社となりました",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "■ 12．航空・防衛・宇宙事業｜日本の安全保障にも関わる",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "取得方法：東京証券取引所における市場買付け",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業は、日本の産業とともに事業を広げてきた企業です",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "※株価は2026年11月6日の東京証券取引所終値2,912.5円を使用しています",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "は、日本の重工業の「本丸」とも言える総合メーカーで、時価総額は約12.5兆円と重工3社の中で別格の存在です",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "予想PER約32.8倍・PBR3.93倍という評価は、日本の大型製造業としてはかなりの高水準",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "インフォマティカ（NYSE：INFA）は、エンタープライズクラウドデータ管理をリードする企業であり、データが持つ変革力を企業が活用するための支援をしています",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "measured by 2024 arms revenues and the largest based in Japan.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "On 12 December 2012, MHI acquired",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "On 25 June 2019, MHI announced the acquisition of",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "The acquired aviation unit was then renamed MHI RJ Aviation Group.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "in 2014 in order to develop its service network in Southeast Asia. MHI remains interested in acquisitions in the crude oil and gas sectors as of 2015.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": ", MHI announced in 2015 it would make a proposal to take a minority ownership stake in a new entity called inheriting Areva's nuclear reactor business and acquired a 19% stake in the entity in 2017. In 2018, the entity has been named",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In 2020, MHI eventually acquired Hitachi's",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Shipbuilding has been a core and historical founding activity for MHI. It was formally started in 1884 when Mitsubishi leased and then acquired the 'Nagasaki Shipyard & Machinery Works' company (founded in 1857 as 'Nagasaki Yotetsusho Foundry'",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "was successfully carried out by the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "MHI reported on 26 February 2025 that Australian operations will be expanded as part of efforts to secure potential contracts for the Mogami-class ships to enter Australian service.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In 2020, MHI acquired 2.5% of Vestas by transferring its 50% of MHI Vestas to Vestas, and receiving 5 million new Vestas shares.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "-class aircraft carrier",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "\"GE Completes Acquisition of Alstom Power and Grid Businesses | GE News\"",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "\"Mitsubishi Heavy Industries, Ltd. Global Website | Mitsubishi Heavy Industries Ltd. and Bombardier Inc. have agreed on a 1 June 2020 closing date for the transaction pertaining to the acquisition of Canadair Regional Jet Program\"",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "\"Mitsubishi Heavy opening up coffers for regional jet, acquisitions\"",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Carrier Torpedo Bombers",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Companies listed on the Fukuoka Stock Exchange",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Companies listed on the Tokyo Stock Exchange",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Geotérmica para el Desarrollo S.A.P.I. de C.V. (GEODESA)",
+    "url": "https://power.mhi.com/jp/case",
+    "pass": 3
+   },
+   {
+    "quote": "現在、三菱自動車工業（7211）は独立した上場企業です",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "また、三菱商事や三菱UFJフィナンシャル・グループなども、それぞれ独立した上場企業です",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業（証券コード7011・東証プライムほか名古屋・札幌・福岡に上場、伊藤栄作社長）は、2026年4月の組織再編で事業を4つの報告セグメントに整理しました",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "■ 造船子会社・三菱造船に再生基金「最大約400億円」",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "ただし子会社の三菱造船が造船業再生基金（最大約400億円）の認定を受けるなど、造船分野の動きは再び活発になっています",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "A. 東証プライム上場の個別株なので、新NISAの成長投資枠で購入できます（つみたて投資枠は投資信託等が対象のため個別株は不可）",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三菱重工業 - Wikipedia — 三菱重工業株式会社 （みつびしじゅうこうぎょう、 英: Mitsubishi Heavy Industries, Ltd. 、 略称: 三菱重工 、 MHI）は、 東京都 千代田区 丸の内 及び 東京都 港区 芝 に本社を置く、 三菱グループ の 重工業 メーカー。 三菱金曜会 [3] 及び三菱広報委員会 [4] に属する [5][6]。 三菱UFJ銀行 、 三菱商事 と ...",
+    "url": "https://ja.wikipedia.org/wiki/三菱重工業",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業、グループ全体のデータを統合する「データ統合マネジメン... — Jun 23, 2022 · 「日本マイクロソフト株式会社は、三菱重工業様の『データ統合マネジメント基盤』におけるインフォマティカ社ソリューション群導入、『Azure Synapse Analytics』の採用を心より歓迎致します。",
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "pass": 3
+   },
+   {
+    "quote": "受注実績 - 三菱重工業株式会社 パワー事業 — 三菱重工は、世界中のお客様のご要求に応え、幅広い範囲のガスタービンを取りそろえ、また、独自の低NOx化技術により厳しい環境規制にも対応し、これまでに1700台を超えるガスタービン発電設備を受注しました。",
+    "url": "https://power.mhi.com/jp/products/gasturbines/global-experience",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 の導入事例 — 三菱重工の江波工場では、Google Cloud を活用した DX 活動で航空機の製造プロセスの改革を実施。 その一環として、製造に必要なシールの需要予測システムを BigQuery と Vertex AI で構築し、調達量の最適化による廃棄量削減を目指しました。",
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工 - Mitsubishi Heavy Industries, Ltd. — 2026-12-01 三菱重工業株式会社 [ プレスリリース ] [ 産業機械・設備 ] 日本マテリアル・ハンドリング協会から「日本MH大賞」奨励賞を初受賞 自動ピッキングソリューションを導入した持続可能な物流体制の構築が高評価",
+    "url": "https://www.mhi.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Heavy Industries - Wikipedia — Mitsubishi Heavy Industries, Ltd. (Japanese: 三菱重工業株式会社, romanized: Mitsubishi Jūkōgyō Kabushiki-kaisha; MHI) is a Japanese multinational engineering, electrical equipment and electronics corporation headquartered in Tokyo, Japan. MHI is one of the core companies of the Mitsubishi Group and its automobile division is the predecessor of Mitsubishi Motors. MH",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業 - Wikipedia — 三菱重工業株式会社 （みつびしじゅうこうぎょう、 英: Mitsubishi Heavy Industries, Ltd. 、 略称: 三菱重工 、 MHI）は、 東京都 千代田区 丸の内 及び 東京都 港区 芝 に本社を置く、 三菱グループ の 重工業 メーカー。",
+    "url": "https://ja.wikipedia.org/wiki/三菱重工業",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業(株)【7011】：株価・株式情報（夜間PTS含む） - Yahoo!フ... — 三菱重工業 (株)【7011】の株価、チャート、最新の関連ニュース、掲示板、みんなの評価などをご覧いただけます。 前日終値、高値、安値はもちろんのこと年初来高値/安値もご覧いただけます。",
+    "url": "https://finance.yahoo.co.jp/quote/7011.T",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 パワー事業 — 三菱重工のオンラインマガジンSpectra（スペクトラ）は、社会のトレンド、世界を前に進める技術革新、 持続可能な社会を実現するイノベーションに関する物語をお届けします。 さらに詳しく",
+    "url": "https://power.mhi.com/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルネットワーク | 三菱重工業株式会社 パワー事業 — クウェート事務所 台北支店（台湾） グループ会社 日本 ヨーロッパ・中近東・アフリカ アジア・オセアニア 北米・中米・南米 日本 三菱重工パワー精密鋳造株式会社 三菱重工パワー環境ソリューション株式会社 三菱重工パワーインダストリー株式会社",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "ケーススタディ | 三菱重工業株式会社 パワー事業 — 三菱重工業株式会社 パワー事業 2050年には100億人に迫る世界の人口。 これからも子供や孫の世界に緑を残すために、私たちはエネルギーへの向き合い方を大きく転換する必要があります。 エネルギーの脱炭素化と電力の安定供給を同時に実現する方法を模索していかなければなりません。 三菱 ...",
+    "url": "https://power.mhi.com/jp/case",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The \"Mitsubishi Heavy Industries - Shimonoseki Shipyard & Machinery Works\" was established in 1914. It produced industrial machinery and merchant ships.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Minatomirai Industrial Museum",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "over the manufacturing costs of the SCMaglev cars.",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "MHI has aerospace facilities in",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "In the 1950s, the company began to re-enter the aerospace industry in earnest. Along with other major Japanese companies it was involved in design and production of the",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Prefecture. It also operates a nuclear fuel manufacturing plant in",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "As of 2015, MHI was developing a $15.8 billion nuclear power plant in",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "\"Mitsubishi Minatomirai Industrial Museum",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "\"Development of Advanced Materials and Manufacturing Technologies for High-efficiency Gas Turbines\"",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "GTCC (Gas Turbine Combined Cycle power plant) | Mitsubishi Heavy Industries, Ltd",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Technology and Industrial Development in Pre–war Japan: Mitsubishi Nagasaki Shipyard 1884–1934",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Nihon Aircraft Manufacturing Corporation",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace companies of Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Aircraft engine manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Aircraft manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Construction equipment manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Diesel engine manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Electric bus manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Electric vehicle battery manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Electric vehicle manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Engine manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Forklift truck manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Gas turbine manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Helicopter manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies based in Tokyo",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "MHI Power Middle East for Manufacturing Parts and Machinery LLC",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "MHI Power (Philippines) Plant Services Corporation",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "Wood Group Pratt & Whitney Industrial Turbine Services, LLC",
+    "url": "https://power.mhi.com/jp/network.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【会社紹介】三菱重工業（7011）｜造船から防衛・宇宙まで！創業142年... Nov 6, 2026 · 三菱重工業は、エネルギー設備から航空・防衛・宇宙まで、幅広い分野で事業を展開する企業です。 特徴の一つは、大規模な設備や社会インフラを扱っていることです。 発電所や工場、航空機などは、一度導入されると長期間使用されることがあります。",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業（7011）の株価・配当・今後を徹底解説｜2026年9月版 Sep 24, 2026 · ──「陸・海・空・宇宙」の4セグメント 三菱重工業（証券コード7011・東証プライムほか名古屋・札幌・福岡に上場、伊藤栄作社長）は、2026年4月の組織再編で事業を4つの報告セグメントに整理しました。 直近1Q（2026年4〜6月）の成績と合わせてどうぞ。",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "企業紹介！ 三菱重工業編｜GMF plus Apr 30, 2025 · 会社概要 三菱重工業株式会社は、1870年創業の日本を代表する総合重工業メーカーで、航空宇宙、防衛、エネルギー、造船、交通インフラなど多様な分野で事業を展開しています。",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業（7011）の会社概要｜日本を代表する総合重工メーカー Mar 15, 2026 · 日本の製造業を代表する企業の一つが 三菱重工業（7011） です。 航空宇宙、防衛、発電設備など幅広い事業を展開しており、日本の産業やインフラを支える重要企業として知られています。",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "年頭所感 (2026年) 三菱重工業株式会社 取締役社長 CEO 伊藤 栄作 Jan 5, 2026 · 社長就任以来、国内外の多くの拠点・グループ会社を訪問する機会がありました。 皆さんが明るく前向きに業務に取り組んでいる姿を見て、とても嬉しく思います。 そして、私たちは大きく成長できることを改めて確信しています。",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【会社紹介】三菱重工業（7011）｜造船から防衛・宇宙まで！創業142年の歴史、最新決算、3,000億円の自社株買い、株主向けサービスを解説｜うさぎの株日記",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "【会社紹介】三菱重工業（7011）｜造船から防衛・宇宙まで！創業142年の歴史、最新決算、3,000億円の自社株買い、株主向けサービスを解説",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "日本を代表する総合機械メーカーの一つです。",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工と聞くと、どのような製品を思い浮かべるでしょうか。",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "こうした大型の機械や設備をイメージする人も多いのではないでしょうか。",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、三菱重工業が手がけているのは、こうした大型製品だけではありません。",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "エアコンや冷凍機、物流機器、産業用エンジン、データセンター向け設備など、私たちの生活を支える幅広い製品を扱っています。",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "また、会社の歴史は1884年までさかのぼります。",
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業（7011）の株価・配当・今後を徹底解説｜2026年9月版｜ぞうせんおじさん",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業（7011）の株価・配当・今後を徹底解説｜2026年9月版",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "ガスタービン、原子力、戦闘機、ロケット、そして船──。",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "は、日本の重工業の「本丸」とも言える総合メーカーで、時価総額は約12.5兆円と重工3社の中で別格の存在です。防衛費増額とデータセンターの電力需要という2つの追い風を受けて受注残は",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "まで積み上がり、株価は数年で大きく水準を切り上げました。本記事では、",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "決算短信・決算説明資料（PDF原本）を直接確認したうえで",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "、事業の中身・株価指標・配当・注目テーマを、造船・鉄鋼ブログ「ぞうせんブログ」の目線で徹底解説します。",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "数値はすべて一次資料ベース、投資スタンスに関わる部分は「個人的な意見」と明示して書き分けます。",
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "pass": 3
+   },
+   {
+    "quote": "企業紹介！ 三菱重工業編｜GMF plus",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社は、1870年創業の日本を代表する",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "で、航空宇宙、防衛、エネルギー、造船、交通インフラなど多様な分野で事業を展開しています。特に",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "火力発電設備やロケット、航空機、産業機械などの開発・製造において世界トップレベルの技術力",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "を誇ります。BtoB企業であるため一般消費者には馴染みが薄い面もありますが、社会インフラや国防、宇宙開発といった",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "に関われる点が魅力です。理系学生を中心に高い人気を誇り、グローバルに活躍したい人にも適した企業です。",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "重工メーカー業界は、航空機、船舶、発電設備、産業機械など、大型の機械やインフラ設備を製造する業界です。この業界の企業は、",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "が求められます。三菱重工業をはじめとする企業は、国内外での大規模プロジェクトに関わり、",
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業（7011）の会社概要｜日本を代表する総合重工メーカー｜Gさん",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業（7011）の会社概要｜日本を代表する総合重工メーカー",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙、防衛、発電設備など幅広い事業を展開しており、日本の産業やインフラを支える重要企業として知られています。",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "近年は防衛関連銘柄としても注目され、株式市場でも大きな関心を集めています。",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、三菱重工業の会社概要や事業内容について分かりやすく解説します。",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "1884年に三菱の造船事業としてスタートし、現在では",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "世界でもトップクラスの技術力を持つ企業として知られており、日本の製造業の象徴的な企業の一つです。",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業の事業は大きく3つの分野に分かれています。",
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "pass": 3
+   },
+   {
+    "quote": "●年頭所感(2026年) 三菱重工業株式会社 取締役社長 CEO 伊藤 栄作｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   },
+   {
+    "quote": "●年頭所感(2026年) 三菱重工業株式会社 取締役社長 CEO 伊藤 栄作",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   },
+   {
+    "quote": "2025年の業績は順調に推移し、当社グループの受注残高は11.5兆円となりました。",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   },
+   {
+    "quote": "引き続き、市場の大きな期待にしっかりと応える1年にしていきます。",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   },
+   {
+    "quote": "2026年は「Innovative Total Optimization（ITO）」の考え方を実践し、高利益体質と成長投資の好循環を実現する企業体質へと、大きく変革する年にします。",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   },
+   {
+    "quote": "まず、「全体最適」の考え方で、リードタイム半減、業務の生産性向上に取り組みます。これにより、今後、当社グループの売上高の2％に当たる1000億円の増益効果を目指します。",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、「領域拡大」の視点で、各事業の成長戦略を具体化していきます。",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの事業環境は、大変不透明な状況です。",
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "三菱重工業株式会社 (@MHI_GroupJP) / X 三菱重工の調達部門は、世界を舞台に未来を動かすモノを戦略的に選び抜く、“セカカイ（世界×買い物）”のお仕事です。 空調プラント×日本 「工事に関わる仕事がしたい」 そんな想いで入社した社員が、若手の頃から大規模プロジェクトに挑戦。",
+    "url": "https://x.com/MHI_GroupJP",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 on X: \"／ #三菱重工ニュース 三菱重工、山口県下... ／ #三菱重工ニュース 📰 三菱重工、山口県下関市の産業振興用地を取得 三菱造船の建造能力拡大に向けた設備投資を計画 \\ #三菱重工 は山口県下関市と人工島「長州出島」の産業振興用地取得に関する契約を締結しました。",
+    "url": "https://x.com/MHI_GroupJP/status/2105887253331595498",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 on X: \"／ #三菱重工ニュース 防衛省向け3,000ト... ／ #三菱重工ニュース 📰 防衛省向け3,000トン型潜水艦「しょうげい」の命名式・進水式を神戸造船所で実施🚩🎉 \\ 「しょうげい」は、海上自衛隊の主力艦である「そうりゅう」型の後継に当たる「たいげい」型の7番艦です。",
+    "url": "https://x.com/MHI_GroupJP/status/2108120217112973386",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 on X: \"／ #三菱重工ニュース 第48回技能五輪国際... ／ #三菱重工ニュース📰 第48回技能五輪国際大会「溶接」職種で銅メダルを獲得 🎉👏 \\ 9月22日～27日に中国の上海で開催された第48回技能五輪国際大会の「溶接」職種で、三菱重工に入社4年目の福井 旺暉選手（22歳）が銅メダルを獲得 溶接は、火力 ...",
+    "url": "https://x.com/MHI_GroupJP/status/2110279448083996765",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 (@MHI_GroupJP) / X 現在、SNS上において、当社役員・社員を名乗り、偽造された社員証や「退職証明書」等を掲載するアカウント・投稿が確認されています。 これらは第三者が当社役員・社員を装って発信しているものであり、当社とは一切関係ございません。",
+    "url": "https://x.com/MHI_GroupJP",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 on X: \"現在、SNS上において、当社役員・社員を名... 4 days ago · 現在、SNS上において、当社役員・社員を名乗り、偽造された社員証や「退職証明書」等を掲載するアカウント・投稿が確認されています。 これらは第三者が当社役員・社員を装って発信しているものであり、当社とは一切関係ございません。",
+    "url": "https://x.com/MHI_GroupJP/status/2127253914517176526",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "西尾 浩 - 三菱重工業 財務企画総括部長 | LinkedInJun UMEKAWA - Mitsubishi Heavy Industries - 従業員 | LinkedInTsutomu Kokaji - EXEO Global Pte Ltd | LinkedIn巌本哲夫 - Mitsubishi Power - Manager of Sales | 领英中川 浩一 - フェローアドバイザー 三菱重工業 | LinkedIn 三菱重工業 財務企画総括部長 · 職歴: Mitsubishi Heavy Industries · 場所: 東京都 · LinkedInのつながり216人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで西尾 浩さんのプロフィールを閲覧しましょう。 Mitsubishi Heavy Industries - 従業員 · E",
+    "url": "https://jp.linkedin.com/in/hiroshi-nishio-221245225/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Jun UMEKAWA - Mitsubishi Heavy Industries - 従業員 | LinkedInTsutomu Kokaji - EXEO Global Pte Ltd | LinkedIn巌本哲夫 - Mitsubishi Power - Manager of Sales | 领英中川 浩一 - フェローアドバイザー 三菱重工業 | LinkedIn Mitsubishi Heavy Industries - 従業員 · Engaged in the energy business for 12 years. Experienced in business division of large-scale power plant, corporate management of overseas group ... Have been a business develo",
+    "url": "https://www.linkedin.com/in/jun-umekawa-887302222/ja",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "三菱重工労働組合名古屋支部 - Facebook話題の名言&感動ひろば - 三菱重工業危険予知6項目 一、立っている物...元三菱重工業株式会社 元三菱原子力工業株式会社 | Facebook#陸上自衛隊 は、愛知県の三菱重工業大江工場等で、三菱重工業（株）...Kazuhiro Domoto - Facebook三菱重工グループのサステナビリティ - Facebook【企業誘致のチャンスを逃さない下関へ！】 下関の沖合人工島「長州出... Sep 18, 2026 · 三菱重工労組の賃金交渉はこれから終盤に突入します 。 「人への投資」を最後まで粘り強く訴えていきますの で、引き続きの後押しをよろしくお願いいたします！ #三菱重工労働組合 #基幹労連 #連合愛知 #春季生活闘争総決起集会 #賃上げ Sep 11, 2024 · 三菱重工業危険予知6項目 一、立っている物は 倒れる。 二、",
+    "url": "https://www.facebook.com/mhirouso758/",
+    "pass": 3
+   },
+   {
+    "quote": "話題の名言&感動ひろば - 三菱重工業危険予知6項目 一、立っている物... Sep 11, 2024 · 三菱重工業危険予知6項目 一、立っている物は 倒れる。 二、吊っている物は 落下する。 三、高い所にある物は 落ちる。 四、丸い物は 転がる。 五、動いている物には 挟まれる。 六、回転している物には 巻き込まれる。",
+    "url": "https://www.facebook.com/powerpic2/posts/三菱重工業危険予知6項目一立っている物は-倒れる二吊っている物は-落下する三高い所にある物は-落ちる四丸い物は-転がる五動いている物には-挟まれる六回転している/881004517467505/",
+    "pass": 3
+   },
+   {
+    "quote": "元三菱重工業株式会社 元三菱原子力工業株式会社 | Facebook Dec 26, 2025 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/元三菱重工業株式会社　元三菱原子力工業株式会社/910900855439997/",
+    "pass": 3
+   },
+   {
+    "quote": "#陸上自衛隊 は、愛知県の三菱重工業大江工場等で、三菱重工業（株）...Kazuhiro Domoto - Facebook三菱重工グループのサステナビリティ - Facebook【企業誘致のチャンスを逃さない下関へ！】 下関の沖合人工島「長州出... Mar 21, 2025 · 取り分け、三菱重工 は、零戦をはじめとして、幾多の軍用機を 製造していました。 戦後は、GHQの圧力で 一切の航空機研究開発と製造が中止させら れました。 其の為に、世界の流れから相当 に遅れました。 初めての航空機がYSー11で した。 Personal details 三菱重工業株式会社 Apr 1995 - Present · 31 years, 7 months 三菱日立パワーシステムズ 12 years, 8 months Oct 21, 2024 · 【宮崎県日向市の木質バイオマス焚き5万kW級発電",
+    "url": "https://www.facebook.com/jgsdf.fp/videos/陸上自衛隊-は愛知県の三菱重工業大江工場等で三菱重工業株が開発したse-vtolを用いた自動飛行の検証を行いました本機体は比較的小型の機体であり島しょ部内に展開/1703255293874643/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.jadi.or.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E9%87%8D%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://power.mhi.com/jp/products/gasturbines/global-experience",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E9%87%8D%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.co.jp/quote/7011.T",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://power.mhi.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://power.mhi.com/jp/network.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric.com/fa/solutions/digital-manufacturing/en/casestudy/5/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishicomfort.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://power.mhi.com/jp/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabu_usa/n/nd81bafa65016",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/g__san/n/n87e14bd1ac13",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MHI_GroupJP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MHI_GroupJP/status/2105887253331595498",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MHI_GroupJP/status/2108120217112973386",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MHI_GroupJP/status/2110279448083996765",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroshi-nishio-221245225/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jun-umekawa-887302222/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mhirouso758/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/powerpic2/posts/三菱重工業危険予知6項目一立っている物は-倒れる二吊っている物は-落下する三高い所にある物は-落ちる四丸い物は-転がる五動いている物には-挟まれる六回転している/881004517467505/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/元三菱重工業株式会社　元三菱原子力工業株式会社/910900855439997/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/jgsdf.fp/videos/陸上自衛隊-は愛知県の三菱重工業大江工場等で三菱重工業株が開発したse-vtolを用いた自動飛行の検証を行いました本機体は比較的小型の機体であり島しょ部内に展開/1703255293874643/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n330ca0d2f263",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MHI_GroupJP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MHI_GroupJP/status/2127253914517176526",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三菱重工業 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三菱重工業",
+    "https://www.informatica.com/ja/about-us/news/news-releases/2022/06/20220623-mitsubishi-heavy-industries-introduces-informatica-solutions-in-building-a-data-integration-management-platform-that-integrates-data-for-the-entire-group.html",
+    "https://power.mhi.com/jp/products/gasturbines/global-experience",
+    "https://cloud.google.com/customers/intl/ja-jp/mhi?hl=ja",
+    "https://www.mhi.com/jp",
+    "https://www.mhi.com/jp/business",
+    "https://toyokeizai.net/articles/-/879840?display=b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱重工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "https://www.mhi.com/jp/company",
+    "https://www.mmts.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱重工業 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三菱重工業",
+    "https://finance.yahoo.co.jp/quote/7011.T",
+    "https://power.mhi.com/jp/",
+    "https://power.mhi.com/jp/network.html",
+    "https://www.mhi.com/",
+    "https://www.mhi.com/jp",
+    "https://www.mitsubishielectric.co.jp/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱重工業 manufacturing customer case study",
+   "results": [
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.mitsubishielectric.com/fa/solutions/digital-manufacturing/en/casestudy/5/index.html",
+    "https://www.mitsubishicomfort.com/case-studies",
+    "https://power.mhi.com/jp/case",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.mhi.com/jp",
+    "https://www.hipus.com/case_study/case003/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱重工業 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱重工業 founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 三菱重工業",
+   "results": [
+    "https://note.com/kabu_usa/n/nd81bafa65016",
+    "https://note.com/zosen_ojisan/n/na3a73c5b6bd0",
+    "https://note.com/gmf_plus/n/n1911a02fc39d",
+    "https://note.com/g__san/n/n87e14bd1ac13",
+    "https://note.com/umaki11/n/n6b2a2a292753",
+    "https://note.com/shyuukatu_gy/n/nf981b37e1277",
+    "https://note.com/renanna/n/n4bec71b71007"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三菱重工業",
+   "results": [
+    "https://x.com/MHI_GroupJP",
+    "https://x.com/MHI_GroupJP/status/2105887253331595498",
+    "https://x.com/MHI_GroupJP/status/2108120217112973386",
+    "https://x.com/MHI_GroupJP/status/2110279448083996765",
+    "https://x.com/MHI_GroupJP/status/2084112027568546052",
+    "https://x.com/MHI_GroupJP/status/2077966722187796601",
+    "https://x.com/MHI_GroupJP/status/2077589043991441602"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三菱重工業",
+   "results": [
+    "https://www.linkedin.com/company/mitsubishi-heavy-industries",
+    "https://jp.linkedin.com/company/mitsubishi-heavy-industries",
+    "https://jp.linkedin.com/in/hiroshi-nishio-221245225/ja",
+    "https://www.linkedin.com/in/jun-umekawa-887302222/ja",
+    "https://sg.linkedin.com/in/tsutomu-kokaji-2193346",
+    "https://jp.linkedin.com/in/浩一-中川-804829166",
+    "https://cn.linkedin.com/in/哲夫-巌本-58174896"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三菱重工業",
+   "results": [
+    "https://www.facebook.com/mhirouso758/",
+    "https://www.facebook.com/powerpic2/posts/三菱重工業危険予知6項目一立っている物は-倒れる二吊っている物は-落下する三高い所にある物は-落ちる四丸い物は-転がる五動いている物には-挟まれる六回転している/881004517467505/",
+    "https://www.facebook.com/pages/元三菱重工業株式会社　元三菱原子力工業株式会社/910900855439997/",
+    "https://www.facebook.com/jgsdf.fp/videos/陸上自衛隊-は愛知県の三菱重工業大江工場等で三菱重工業株が開発したse-vtolを用いた自動飛行の検証を行いました本機体は比較的小型の機体であり島しょ部内に展開/1703255293874643/",
+    "https://www.facebook.com/kazuhiro.domoto.10/",
+    "https://www.facebook.com/mhi.sustainability/",
+    "https://www.facebook.com/kenjiro.nishimoto/videos/企業誘致のチャンスを逃さない下関へ下関の沖合人工島長州出島の産業振興用地が三菱重工業による取得によって完売しました三菱重工業は約1000億円を投じ下関造船所の生/1469999202011920/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱重工業 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/7011/ceo/",
+    "https://the-shashi.com/tse/7011/executives/",
+    "https://note.com/sankituushin/n/n330ca0d2f263",
+    "https://mhi.ir-port.com/ja/?page=9",
+    "https://www.mhi.com/jp/news/260105.html",
+    "https://www.mhi.com/jp/company/overview/officers",
+    "https://www.mitsubishi.com/ja/profile/csr/mpac/monthly/top_interview/2025/06/1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱重工業 X 投稿",
+   "results": [
+    "https://www.instagram.com/mhi_groupjp/",
+    "https://x.com/MHI_GroupJP",
+    "https://x.com/MHI_GroupJP/status/2127253914517176526",
+    "https://www.mhi.com/jp/news/25022101.html",
+    "https://search.yahoo.co.jp/realtime/search/三菱重工/",
+    "https://www.mhi.com/jp",
+    "https://www.mhi-mth.co.jp/socialmedia/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

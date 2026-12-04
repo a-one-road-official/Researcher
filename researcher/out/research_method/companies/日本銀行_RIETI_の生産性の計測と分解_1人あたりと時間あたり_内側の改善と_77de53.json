@@ -8,8 +8,640 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-12-02T16:12:04.433218+00:00",
+ "researched_at": "2026-12-04T21:43:57.253511+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "しかし、方法は同じです",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これは、研究者の結論そのものというより、公共の議論で繰り返される推論の型です",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "物価指数は、個々の価格を一定の方法で集計した値です",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "集計の方法が変われば、同じ価格の動きから違う数字が出てきます",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "物価の数字は、経済の状態をそのまま写した鏡というより、ある方法で経済を測った結果です",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "年率欄の算出方法が端点からの年率と違う可能性もあるため、誤記と決めつけず、ここでは両方の数字を区別して使います",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ショックの分解もまた、ある方法で経済を測った結果なのです",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ところが、同じ方法で1997〜2007年に区切ると、アメリカが年1.8％、日本が年1.3％となります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その背景として、新卒一括採用の仕組みと雇用の調整方法を論じています",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし、2000年以前と2005年以降では調査の方法が異なります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1930年代型の急激な物価崩壊とは大きく異なります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "こちらは、掲載された年率の算出方法と端点からの年率の照合が必要だという話です",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "現代日本の統計も、基準の改定や調査方法の変更を受けます",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その算出方法を確定できない以上、差を説明したと考えてはいけません",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Nathan S. Balke and Robert J. Gordon, \"The Estimation of Prewar Gross National Product: Methodology and New Evidence,\" Journal of Political Economy, Vol. 97, No. 1, 1989, pp. 38–92.",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "method developed by Foster et al. (2001) to Japanese micro data and have",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "productivity dynamics. Section 3 presents the standard method o f decomposing",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Foster et al. (2001) have developed a standard method (FHK deco mposition) to",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3 As a brief history of the methods for decomposing aggregate productivity, the first method was",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "“cleansing effects” proposed by Foster et al. (2014). Although the method is not",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "apply the method proposed in Foster et al. (2001) to data from Japanese",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This section first presents the standard method in Foster et al . (2001) (FHK) that",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "associated with various dimensions of firm dynamics. Then, we e xplain how to",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the benchmark. As demonstrated above, the FHK method used in th is study",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4 It is still informative to use, for example, the method proposed in Melitz and Polanec (2015) to",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "12 For the calculation of the TFP, we estimate the production fun ction using the method of",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Ackerberg et al. (2016), which is currently considered the stan dard method, and measure it as the",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "14 See Appendix for details on how to estimate the merging effect.",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "we use the IPW method to estimate the ATT for the merger events. Given it might",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "with the bootstrap method.",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "需給ギャップは実際の産出と基準となる産出の差であるが、基準となる潜在産出は直接観測されず、推計の方法に依存する",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "景気の判定方法そのものも、経済構造の変化に合わせて改定の対象になっている",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同研究会は、新CIと新DIに基づく景気基準日付の判定方法を、早ければ次の景気の山を暫定設定する際に、従来の方法と大きな乖離がないことを確認したうえで採用するとした[19]",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "潜在産出は生産要素、生産性、インフレ率の動きなどから推計する持続可能な産出の水準であり、推計方法が複数ある",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そのうえでHamiltonは、四半期データについて2年先の値を現在までの直近4期の値に回帰し、その残差を循環成分とする方法を代替案として提案した[24]",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "複数の系列の突き合わせが個々の推計誤差の影響を小さくするという性質は、推計値を誤差のない観測値として扱わずに景気を判断する方法が存在することを示す",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、ハイエク型の機構で特定の不況を説明するには、その前の拡張期に投資の期間構成と信用条件が実際に変化していたことを示す証拠が必要になる",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "合理的期待と政策の実体的な効果が両立する経済が存在することは、ルーカス批判が対象とするのが政策の有効性ではなく政策評価の方法であることを示す",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、金融循環の長さも、測定に用いる系列、平滑化の方法、各国の金融制度に依存し、固定周期の法則として確立したものではない",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "金融循環の長さが測定方法と制度に依存することは、金融循環も固定周期の規則として予測に用いることができないことを示す",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "石油価格ショックの効果と政策反応の効果の配分が推定方法によって変わることは、供給ショックの影響を金融政策の反応から切り離して測定できないことを示す",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ショックの寄与率が系統的な反応の効果を含まないことは、二つの問いに別の推定方法が必要であることを示す",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "外部操作変数を用いる方法は、関心のある構造ショックとだけ相関する外部の系列を利用して、モデル全体の構造を特定せずに動学的な因果効果を推定する",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "彼らは、名目硬直性に強く依存せずに需要主導の循環を生むモデルが、データに見られる伝播の型と整合しやすいと論じた[87]",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公刊された実証研究が報告する財政乗数は、国、期間、識別の方法、経済の状態によって異なり、一つの普遍的な値に収束していない",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "型コロナウイルス感染症拡大下における労働生産性の動向を 分析し、ウィズコ",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "キーワード：生産性、無形資産、利用効率、再配分、 新型コロナウイルス感染症",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新型コロナウイルス感染症の世界的な感染拡大を受けて、経済成長のさらなる",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "について、いくつかの方法で計測し、 事実確認を行う",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "年 10 月、 「谷」 が2020 年 5 月とされているが、 新型コロナウイルス感染症の拡大による影響が",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "次に、こうした感染症拡大前の議論を前提としたうえで、新型コロナウイルス",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そして、 第4 節では、新型コロナウイルス感染症拡大下に",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "率を確認しても低成長が続いており、2012 年 10-12 月期から新型コロナウイル",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "の成長率は 1％台前半、2012 年 10-12 月期から新型コロナウイルス感染症拡大",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "生産要素として資本と労働を考慮したコブ・ダグラス型の生産関数を想定する",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "次に、企業間の資源再配分について、 Melitz and Polanec (2015) の方法",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "４．新型コロナウイルス感染症拡大下における経済成長・労働生産性",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "わが国の経済成長と労働生産性は、新型コロナウイルス感染症拡大下におい",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "力は、 飲食や宿泊といった対面型サービス業に集中する傾向を強めており、この",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "他方で、 上述の対面型サービス業の落ち",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "い技術の出現に合わせて組織としての仕事の進め方を柔軟に変えていくととも",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "に組み合わせたうえで、仕事の進め方や組織のあり方を 見直す必要がある",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "資源を有効に活用するための組織としての仕事の進め方や仕組み 、労働者の習",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "社会経済環境の変化や技術革新に応じて、仕事の進め方や働き方を抜本的に",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "を導入したとしても、導入前の仕事のやり方をただ踏襲しているだけでは生産",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "つながっていないとすれば、それは仕事の進め方や組織のあり方、労働者の技",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そもそも技術革新が重要であること、また仕事の進め方や組織のあり方、労働",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "11 なお、ここでは生産性概念として特に断りのない限りTFPを用いる（計算方法の詳細は",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "仕事の進め方や組織のあり方を変えていく必要がある",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ど新しい技術の出現や需要構造の変化に合わせて仕事の進め方や組 織のあり方",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Growth in Advanced Economies: Measurement Methods and Comparative",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Expanded Framework,” NBER chapters, in: Measuring Capital in the New",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "26 企業別 TFPの算出方法の詳細は Fukao and Kwon (2006) や Nishimura et al. (2005) を参照",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "計算方法等は、出所参照",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "なお、計算方法の",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In this article, we review some recent developments of decomposition methods of the",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "aggregate productivity growth by using firm/plant level datasets. These methods have been",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We categorize these methods into (i) reduced form decomposition methods (BHC-FHK",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition method that is based on the structural estimation of an endogenous growth",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "cons of existing reduced form decomposition methods, we highlight features of the structural",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition method. As an example of the use of the structural decomposition method, we",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition methods that served as a trigger to recognize the importance of such resource",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "reallocation on the aggregate economy. Below, we categorize these methods into (i) reduced",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "existing reduced form APG decomposition methods to highlight features of the structural",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition method. As far as the author notices, these points are not raised or discussed",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "possibility of using the structural decomposition method to counterfactual policy simulations.1",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "While the reduced form APG decomposition methods have been widely used as ex-post",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "policy evaluation, the most significant advantage of the structural decomposition method is",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "form APG decomposition methods: BHC-FHK decomposition, OP decomposition, and PL",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition methods. In Section IV , we argue the pros and cons of reduced form",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "上記のような潜在成長率の推計方法は、 日本の内閣府や海外の中央銀行 ・政府",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推計の手順が他の多くの機関とは異なっている",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "力を表す需給ギャップをよりタイムリーに推計する手順を踏んでいる6",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5 自然対数を用いない場合、(1)式は 𝑌𝑡 = 𝐴𝑡𝐿𝑡α𝐾𝑡1−α（コブ・ダグラス型生産関数）となる",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "となどにより上昇率の低下幅が過大推計されていた可能性が指摘され、計測方法を巡って",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "プの推計方法として実務上確立されたものではあるが、GDP 統計のほか労働統",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このため、川本ほか [2017]で議論されているように推計方法を不断に見直して",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これらの代替的アプローチによって推計した日本の潜在成長率 （推計方法の",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "生産要素間の代替可能性が低い（代替可能性がゼロのレオンチェフ型に近い）場合などに",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "化と企業間の資源再配分の停滞、 （Ｄ） 労働市場の硬直性 （日本型雇用慣行など） 、",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（注）1. 全産業の時間当たり実質賃金の計算方法・分解方法は以下のとおり （家計最終消費支出デフレ",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "物価にはプラス、後者はコストカット型で物価にはマイナスに影響すると解釈",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "は 2000 年代以降、 需要創出型のプロダクト・イノベーションの比率が低下 （コ",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ストカット型のプロセス・イノベーションの比率が上昇） を続けており、 他の先",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このうち、②は R&D や無形資産投資の結果によってもたらされる需要創出型",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "19世紀の物価下落を「主として良いデフレだった」と結論したBordoらは、物価と産出を動かしたショックを統計的に分解したうえでそう述べています",
@@ -992,638 +1624,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "しかし、方法は同じです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは、研究者の結論そのものというより、公共の議論で繰り返される推論の型です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "物価指数は、個々の価格を一定の方法で集計した値です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "集計の方法が変われば、同じ価格の動きから違う数字が出てきます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "物価の数字は、経済の状態をそのまま写した鏡というより、ある方法で経済を測った結果です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "年率欄の算出方法が端点からの年率と違う可能性もあるため、誤記と決めつけず、ここでは両方の数字を区別して使います",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ショックの分解もまた、ある方法で経済を測った結果なのです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ところが、同じ方法で1997〜2007年に区切ると、アメリカが年1.8％、日本が年1.3％となります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その背景として、新卒一括採用の仕組みと雇用の調整方法を論じています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、2000年以前と2005年以降では調査の方法が異なります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1930年代型の急激な物価崩壊とは大きく異なります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "こちらは、掲載された年率の算出方法と端点からの年率の照合が必要だという話です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "現代日本の統計も、基準の改定や調査方法の変更を受けます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その算出方法を確定できない以上、差を説明したと考えてはいけません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Nathan S. Balke and Robert J. Gordon, \"The Estimation of Prewar Gross National Product: Methodology and New Evidence,\" Journal of Political Economy, Vol. 97, No. 1, 1989, pp. 38–92.",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "method developed by Foster et al. (2001) to Japanese micro data and have",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "productivity dynamics. Section 3 presents the standard method o f decomposing",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Foster et al. (2001) have developed a standard method (FHK deco mposition) to",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3 As a brief history of the methods for decomposing aggregate productivity, the first method was",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "“cleansing effects” proposed by Foster et al. (2014). Although the method is not",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "apply the method proposed in Foster et al. (2001) to data from Japanese",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This section first presents the standard method in Foster et al . (2001) (FHK) that",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "associated with various dimensions of firm dynamics. Then, we e xplain how to",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the benchmark. As demonstrated above, the FHK method used in th is study",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4 It is still informative to use, for example, the method proposed in Melitz and Polanec (2015) to",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "12 For the calculation of the TFP, we estimate the production fun ction using the method of",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Ackerberg et al. (2016), which is currently considered the stan dard method, and measure it as the",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "14 See Appendix for details on how to estimate the merging effect.",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "we use the IPW method to estimate the ATT for the merger events. Given it might",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "with the bootstrap method.",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "需給ギャップは実際の産出と基準となる産出の差であるが、基準となる潜在産出は直接観測されず、推計の方法に依存する",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "景気の判定方法そのものも、経済構造の変化に合わせて改定の対象になっている",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同研究会は、新CIと新DIに基づく景気基準日付の判定方法を、早ければ次の景気の山を暫定設定する際に、従来の方法と大きな乖離がないことを確認したうえで採用するとした[19]",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "潜在産出は生産要素、生産性、インフレ率の動きなどから推計する持続可能な産出の水準であり、推計方法が複数ある",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そのうえでHamiltonは、四半期データについて2年先の値を現在までの直近4期の値に回帰し、その残差を循環成分とする方法を代替案として提案した[24]",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "複数の系列の突き合わせが個々の推計誤差の影響を小さくするという性質は、推計値を誤差のない観測値として扱わずに景気を判断する方法が存在することを示す",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、ハイエク型の機構で特定の不況を説明するには、その前の拡張期に投資の期間構成と信用条件が実際に変化していたことを示す証拠が必要になる",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "合理的期待と政策の実体的な効果が両立する経済が存在することは、ルーカス批判が対象とするのが政策の有効性ではなく政策評価の方法であることを示す",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、金融循環の長さも、測定に用いる系列、平滑化の方法、各国の金融制度に依存し、固定周期の法則として確立したものではない",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "金融循環の長さが測定方法と制度に依存することは、金融循環も固定周期の規則として予測に用いることができないことを示す",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "石油価格ショックの効果と政策反応の効果の配分が推定方法によって変わることは、供給ショックの影響を金融政策の反応から切り離して測定できないことを示す",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ショックの寄与率が系統的な反応の効果を含まないことは、二つの問いに別の推定方法が必要であることを示す",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "外部操作変数を用いる方法は、関心のある構造ショックとだけ相関する外部の系列を利用して、モデル全体の構造を特定せずに動学的な因果効果を推定する",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "彼らは、名目硬直性に強く依存せずに需要主導の循環を生むモデルが、データに見られる伝播の型と整合しやすいと論じた[87]",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公刊された実証研究が報告する財政乗数は、国、期間、識別の方法、経済の状態によって異なり、一つの普遍的な値に収束していない",
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "型コロナウイルス感染症拡大下における労働生産性の動向を 分析し、ウィズコ",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "キーワード：生産性、無形資産、利用効率、再配分、 新型コロナウイルス感染症",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新型コロナウイルス感染症の世界的な感染拡大を受けて、経済成長のさらなる",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "について、いくつかの方法で計測し、 事実確認を行う",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "年 10 月、 「谷」 が2020 年 5 月とされているが、 新型コロナウイルス感染症の拡大による影響が",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "次に、こうした感染症拡大前の議論を前提としたうえで、新型コロナウイルス",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そして、 第4 節では、新型コロナウイルス感染症拡大下に",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "率を確認しても低成長が続いており、2012 年 10-12 月期から新型コロナウイル",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "の成長率は 1％台前半、2012 年 10-12 月期から新型コロナウイルス感染症拡大",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "生産要素として資本と労働を考慮したコブ・ダグラス型の生産関数を想定する",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "次に、企業間の資源再配分について、 Melitz and Polanec (2015) の方法",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "４．新型コロナウイルス感染症拡大下における経済成長・労働生産性",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "わが国の経済成長と労働生産性は、新型コロナウイルス感染症拡大下におい",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "力は、 飲食や宿泊といった対面型サービス業に集中する傾向を強めており、この",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "他方で、 上述の対面型サービス業の落ち",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "い技術の出現に合わせて組織としての仕事の進め方を柔軟に変えていくととも",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "に組み合わせたうえで、仕事の進め方や組織のあり方を 見直す必要がある",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "資源を有効に活用するための組織としての仕事の進め方や仕組み 、労働者の習",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "社会経済環境の変化や技術革新に応じて、仕事の進め方や働き方を抜本的に",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "を導入したとしても、導入前の仕事のやり方をただ踏襲しているだけでは生産",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "つながっていないとすれば、それは仕事の進め方や組織のあり方、労働者の技",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そもそも技術革新が重要であること、また仕事の進め方や組織のあり方、労働",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "11 なお、ここでは生産性概念として特に断りのない限りTFPを用いる（計算方法の詳細は",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "仕事の進め方や組織のあり方を変えていく必要がある",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ど新しい技術の出現や需要構造の変化に合わせて仕事の進め方や組 織のあり方",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Growth in Advanced Economies: Measurement Methods and Comparative",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Expanded Framework,” NBER chapters, in: Measuring Capital in the New",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "26 企業別 TFPの算出方法の詳細は Fukao and Kwon (2006) や Nishimura et al. (2005) を参照",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "計算方法等は、出所参照",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "なお、計算方法の",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In this article, we review some recent developments of decomposition methods of the",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "aggregate productivity growth by using firm/plant level datasets. These methods have been",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "We categorize these methods into (i) reduced form decomposition methods (BHC-FHK",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition method that is based on the structural estimation of an endogenous growth",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "cons of existing reduced form decomposition methods, we highlight features of the structural",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition method. As an example of the use of the structural decomposition method, we",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition methods that served as a trigger to recognize the importance of such resource",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "reallocation on the aggregate economy. Below, we categorize these methods into (i) reduced",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "existing reduced form APG decomposition methods to highlight features of the structural",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition method. As far as the author notices, these points are not raised or discussed",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "possibility of using the structural decomposition method to counterfactual policy simulations.1",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "While the reduced form APG decomposition methods have been widely used as ex-post",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "policy evaluation, the most significant advantage of the structural decomposition method is",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "form APG decomposition methods: BHC-FHK decomposition, OP decomposition, and PL",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition methods. In Section IV , we argue the pros and cons of reduced form",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "上記のような潜在成長率の推計方法は、 日本の内閣府や海外の中央銀行 ・政府",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推計の手順が他の多くの機関とは異なっている",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "力を表す需給ギャップをよりタイムリーに推計する手順を踏んでいる6",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5 自然対数を用いない場合、(1)式は 𝑌𝑡 = 𝐴𝑡𝐿𝑡α𝐾𝑡1−α（コブ・ダグラス型生産関数）となる",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "となどにより上昇率の低下幅が過大推計されていた可能性が指摘され、計測方法を巡って",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "プの推計方法として実務上確立されたものではあるが、GDP 統計のほか労働統",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このため、川本ほか [2017]で議論されているように推計方法を不断に見直して",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これらの代替的アプローチによって推計した日本の潜在成長率 （推計方法の",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "生産要素間の代替可能性が低い（代替可能性がゼロのレオンチェフ型に近い）場合などに",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "化と企業間の資源再配分の停滞、 （Ｄ） 労働市場の硬直性 （日本型雇用慣行など） 、",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（注）1. 全産業の時間当たり実質賃金の計算方法・分解方法は以下のとおり （家計最終消費支出デフレ",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "物価にはプラス、後者はコストカット型で物価にはマイナスに影響すると解釈",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "は 2000 年代以降、 需要創出型のプロダクト・イノベーションの比率が低下 （コ",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ストカット型のプロセス・イノベーションの比率が上昇） を続けており、 他の先",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このうち、②は R&D や無形資産投資の結果によってもたらされる需要創出型",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "本稿では、これらを注意書きとして脇に置くのではなく、確かめるべき項目として扱います",
@@ -2377,72 +2377,37 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "url": "https://note.com/epolicy_actvst/n/nca89858e3caf",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kens_reading1/n/n17626df2cb9d",
+    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kens_reading1/n/n502ebeaf1635",
+    "url": "https://note.com/_takumi_inoue_/n/n8f25c067819f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ogawa_tech/n/nbd9d30687e33",
+    "url": "https://note.com/to_the_future/n/n4b4ad20ccb66",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ogawa_tech/n/n50af1e1e8268",
+    "url": "https://note.com/humble_crane7701/n/n917c11401561",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shidama522/n/n9df1efc5f2fa",
+    "url": "https://note.com/kabu_times/n/ndea27cfd4f61",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.rieti.go.jp/jp/publications/dp/07j048.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/about/Highlight_34/Highlight_34.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/about/fy26_jisseki.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/publications/pdp/08p007.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/publications/pdp/13p010.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/publications/pdp/10p003.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -2452,27 +2417,72 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2019/data/wp19j06.pdf",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/13p010.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.rieti.go.jp/jp/about/Highlight_21/Highlight_21.pdf",
+    "url": "https://www.rieti.go.jp/jp/events/bbl/25112801.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.keidanren.or.jp/pri/theme/data/220602.pdf",
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/08p007.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://manabow.com/sl/result/26/pdf/26_09.pdf",
+    "url": "https://www.rieti.go.jp/jp/publications/dp/23j047.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/publications/dp/25j023.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jeri.or.jp/survey/%E7%94%9F%E7%94%A3%E6%80%A7%E5%88%86%E6%9E%90%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E7%9A%84%E8%A6%96%E7%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/columns/a01_0820.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpc-net.jp/research/rd/report/pdf/sd1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/publications/summary/07050011.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nri.com/jp/knowledge/publication/chitekishisan_201610/files/cs20161002.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/publications/pdp/10p003.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -2482,29 +2492,29 @@
     "method": "http"
    },
    {
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ideas.repec.org/p/nbr/nberwo/18182.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://ideas.repec.org/a/bla/randje/v46y2015i2p362-375.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/dynamic-olley-pakes-productivity-decomposition-entry-and-exit",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.federalreserve.gov/econres/ifdp/files/ifdp1314.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.db-thueringen.de/rep-pow-challenge?redirect_uri=%2fservlets%2fMCRFileNodeServlet%2fdbt_derivate_00060524%2fDiskussionspapier_Nr_180.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -2512,46 +2522,53 @@
   {
    "query": "日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出） site:note.com",
    "results": [
-    "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "https://note.com/kens_reading1/n/n17626df2cb9d",
-    "https://note.com/kens_reading1/n/n502ebeaf1635",
-    "https://note.com/ogawa_tech/n/nbd9d30687e33",
-    "https://note.com/ogawa_tech/n/n50af1e1e8268",
-    "https://note.com/shidama522/n/n9df1efc5f2fa",
-    "https://note.com/ogawa_tech/n/nac3afbb88c71",
-    "https://note.com/serene_chives592/n/n1d7d276f777e"
+    "https://note.com/epolicy_actvst/n/nca89858e3caf",
+    "https://note.com/reading_monkey/n/n6ea2542812c6",
+    "https://note.com/_takumi_inoue_/n/n8f25c067819f",
+    "https://note.com/to_the_future/n/n4b4ad20ccb66",
+    "https://note.com/humble_crane7701/n/n917c11401561",
+    "https://note.com/kabu_times/n/ndea27cfd4f61",
+    "https://note.com/_takumi_inoue_/n/n10f008731cff",
+    "https://note.com/honda_tadatoki/n/n73e9cda6b5c2",
+    "https://note.com/humble_crane7701/n/n0570c7856767",
+    "https://note.com/knowledge_weave/n/n9ba991a7e3f1"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 17
   },
   {
    "query": "日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出） note",
    "results": [
-    "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/07j048.pdf",
-    "https://www.rieti.go.jp/jp/about/Highlight_34/Highlight_34.pdf",
-    "https://www.rieti.go.jp/jp/about/fy26_jisseki.pdf"
+    "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "https://www.rieti.go.jp/jp/publications/pdp/13p010.pdf",
+    "https://www.rieti.go.jp/jp/events/bbl/25112801.html",
+    "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/23j047.pdf",
+    "https://www.jeri.or.jp/survey/%E7%94%9F%E7%94%A3%E6%80%A7%E5%88%86%E6%9E%90%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E7%9A%84%E8%A6%96%E7%82%B9/",
+    "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 4
+   "n_hits": 9
   },
   {
    "query": "日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出） やり方",
    "results": [
     "https://www.rieti.go.jp/jp/publications/pdp/08p007.pdf",
-    "https://www.rieti.go.jp/jp/publications/pdp/13p010.pdf",
-    "http://www.rieti.go.jp/jp/publications/pdp/10p003.pdf",
-    "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
     "https://www.rieti.go.jp/jp/publications/dp/07j048.pdf",
     "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "https://www.boj.or.jp/research/wps_rev/wps_2019/data/wp19j06.pdf",
-    "https://www.sangiin.go.jp/japanese/annai/chousa/keizai_prism/backnumber/h31pdf/201918302.pdf"
+    "https://www.rieti.go.jp/jp/publications/dp/23j047.pdf",
+    "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/25j023.pdf",
+    "https://www.jeri.or.jp/survey/%E7%94%9F%E7%94%A3%E6%80%A7%E5%88%86%E6%9E%90%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E7%9A%84%E8%A6%96%E7%82%B9/",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -2562,35 +2579,36 @@
    "query": "日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出） 事例",
    "results": [
     "https://www.rieti.go.jp/jp/publications/pdp/08p007.pdf",
-    "https://www.rieti.go.jp/jp/publications/pdp/13p010.pdf",
+    "https://www.rieti.go.jp/jp/columns/a01_0820.html",
     "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "https://www.rieti.go.jp/jp/about/Highlight_21/Highlight_21.pdf",
-    "https://www.boj.or.jp/research/wps_rev/wps_2017/data/wp17j07.pdf",
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://www.keidanren.or.jp/pri/theme/data/220602.pdf",
-    "https://manabow.com/sl/result/26/pdf/26_09.pdf"
+    "https://www.rieti.go.jp/jp/publications/pdp/13p010.pdf",
+    "https://www.rieti.go.jp/jp/events/bbl/25112801.html",
+    "https://www.jpc-net.jp/research/rd/report/pdf/sd1.pdf",
+    "https://www.rieti.go.jp/jp/publications/summary/07050011.html",
+    "https://www.nri.com/jp/knowledge/publication/chitekishisan_201610/files/cs20161002.pdf",
+    "https://www.rieti.go.jp/jp/publications/pdp/10p003.pdf"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 9
   },
   {
    "query": "productivity decomposition within between entry exit Melitz Polanec Japan establishment data",
    "results": [
     "https://melitz.scholars.harvard.edu/publications/dynamic-olley-pakes-productivity-decomposition-entry-and-exit",
-    "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "https://ideas.repec.org/p/nbr/nberwo/18182.html",
-    "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
     "https://ideas.repec.org/a/bla/randje/v46y2015i2p362-375.html",
-    "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/dynamic-olley-pakes-productivity-decomposition-entry-and-exit",
-    "https://www.rieti.go.jp/jp/publications/dp/19e069.pdf",
-    "http://efnet.si/en/2015/05/05/dynamic-olley-pakes-decomposition-with-entry-and-exit/",
+    "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
     "https://www.federalreserve.gov/econres/ifdp/files/ifdp1314.pdf",
+    "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00060524/Diskussionspapier_Nr_180.pdf",
+    "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/19e069.pdf",
+    "https://www.econstor.eu/bitstream/10419/273397/1/1852085770.pdf",
     "https://www.jstor.org/stable/43895595"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 14
@@ -2598,24 +2616,40 @@
   {
    "query": "site:note.com 日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出）",
    "results": [
+    "https://note.com/mi6242/n/n175d0397ef5d",
     "https://note.com/kens_reading1/n/n17626df2cb9d",
+    "https://note.com/ogawa_tech/n/nbd9d30687e33",
     "https://note.com/kens_reading1/n/n502ebeaf1635",
     "https://note.com/serene_chives592/n/n1d7d276f777e",
-    "https://note.com/ogawa_tech/n/nbd9d30687e33",
-    "https://note.com/shidama522/n/n9df1efc5f2fa",
     "https://note.com/epolicy_actvst/n/n54e475d7b6c4",
+    "https://note.com/ogawa_tech/n/nac3afbb88c71",
     "https://note.com/ai_funtouki/n/n5fe9657894d3"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:x.com 日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/jpcpr0301",
+    "https://x.com/nikkeicenter",
+    "https://x.com/aiesg_pr",
+    "https://x.com/kawaguchi_daiji",
+    "https://x.com/yoshi_ishii",
+    "https://x.com/naohat23",
+    "https://x.com/500drachmas",
+    "https://x.com/suneko13",
+    "https://x.com/dah8_dah",
+    "https://x.com/l23ir6w6r0Ic7tc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出）",
@@ -2623,26 +2657,10 @@
     "https://jp.linkedin.com/company/metirieti",
     "https://www.linkedin.com/pulse/働き方改革と長時間労働と生産性と-tomohiro-sogawa-vtgac/",
     "https://learning.linkedin.com/ja-jp/fujitsu",
-    "https://jp.linkedin.com/pulse/how-measure-employee-productivity-step-by-step-guide-leaders-brown-bvr8c?tl=ja",
+    "https://au.linkedin.com/in/nicholaschaplin",
+    "https://jp.linkedin.com/pulse/guide-measuring-employee-productivity-how-measure-use-thoughtful-xvjjc?tl=ja",
     "https://www.linkedin.com/posts/jumpei-takahashi-b457b9215_高齢化社会に加えて生産年齢人口の減少にも拍車がかかる中1人あたりの生産性を上げプロダクティブ-activity-6845639908107829248-mzw7",
-    "https://pe.linkedin.com/posts/makoto-hattori_従業員1人あたりarr通称apearr-per-employee-ape-activity-7211192351493373953-zPSW",
-    "https://jp.linkedin.com/pulse/guide-measuring-employee-productivity-how-measure-use-thoughtful-xvjjc?tl=ja"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出）",
-   "results": [
-    "https://www.facebook.com/Japan.RIETI/",
-    "https://www.facebook.com/Japan.RIETI/posts/rieti公開bblウェビナー日本における生産性のダイナミズム企業規模資源再配分および企業の退出がもたらす影響スピーカー金-榮愨-専修大学経済学部-教授の開催案/1226862882806286/",
-    "https://www.facebook.com/Japan.RIETI/posts/rieti公開bblウェビナー経済成長戦略と生産性いくつかの論点スピーカー森川-正之rieti特別上席研究員特任-機械振興協会経済研究所長の開催案内を掲載いたし/1292071616285412/",
-    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリーデジタルトランスフォーメーションが生産性と企業内の資源再配分に与える影響深尾-京司ファカルティフェロー乾-友彦ファカルティフェロー金-榮愨/663009125858334/",
-    "https://ku-tr.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー機械学習手法を用いた不正会計の検知と予測宇宿-哲平-あずさ監査法人近藤-聡-あずさ監査法人白木-研吾-あずさ監査法人菅-美希-kpmg-l/2379183298840181/",
-    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー銀行データを用いた日本のギグ市場の分析フードデリバリーギグワークを中心として黒田-祥子ファカルティフェロー大西-宏一郎氏早稲田大学を掲載い/591121996380381/",
-    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー日本企業のai導入と生産性スピルオーバー効果とイノベーション効果池内-健太-上席研究員政策エコノミスト乾-友彦ファカルティフェロー金-榮愨/691698266322753/"
+    "https://pe.linkedin.com/posts/makoto-hattori_従業員1人あたりarr通称apearr-per-employee-ape-activity-7211192351493373953-zPSW"
    ],
    "engines": [
     "ddgs:google"
@@ -2650,475 +2668,78 @@
    "n_hits": 7
   },
   {
+   "query": "site:facebook.com 日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出）",
+   "results": [
+    "https://www.facebook.com/en.RIETI/posts/please-click-on-the-post-below-to-download-the-full-pdf-of-the-latest-discussion/800279990154718/",
+    "https://www.facebook.com/Japan.RIETI/",
+    "https://www.facebook.com/Japan.RIETI/posts/rieti公開bblウェビナー日本における生産性のダイナミズム企業規模資源再配分および企業の退出がもたらす影響スピーカー金-榮愨-専修大学経済学部-教授の開催案/1226862882806286/",
+    "https://www.facebook.com/Japan.RIETI/posts/rieti公開bblウェビナー経済成長戦略と生産性いくつかの論点スピーカー森川-正之rieti特別上席研究員特任-機械振興協会経済研究所長の開催案内を掲載いたし/1292071616285412/",
+    "https://www.facebook.com/jpc0301/",
+    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリーデジタルトランスフォーメーションが生産性と企業内の資源再配分に与える影響深尾-京司ファカルティフェロー乾-友彦ファカルティフェロー金-榮愨/663009125858334/",
+    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー日本企業のai導入と生産性スピルオーバー効果とイノベーション効果池内-健太-上席研究員政策エコノミスト乾-友彦ファカルティフェロー金-榮愨/691698266322753/",
+    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー銀行データを用いた日本のギグ市場の分析フードデリバリーギグワークを中心として黒田-祥子ファカルティフェロー大西-宏一郎氏早稲田大学を掲載い/591121996380381/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
    "query": "日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出） note 社長",
    "results": [
-    "https://www.rieti.go.jp/jp/about/Highlight_34/Highlight_34.pdf",
-    "https://news.infoseek.co.jp/article/ytv_2026112009175761/?tpgnr=busi-econ",
-    "https://www.nistep.go.jp/wp/wp-content/uploads/b77372624a0b379df933eab42f694249.pdf",
-    "https://global.topstarnews.net/ja/articleView.html?idxno=16277349",
-    "https://aiit.ac.jp/documents/jp/research_collab/research/bulletin/2015_bulletin.pdf",
-    "http://www.yuumediatown.com/diary/mt001/archives/2016_01.html"
+    "https://www.rieti.go.jp/jp/publications/dp/07j048.pdf",
+    "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "https://www.boj.or.jp/research/wps_rev/wps_2024/data/wp24j17.pdf",
+    "https://www.rieti.go.jp/jp/papers/contribution/fukao/05.html",
+    "https://www.boj.or.jp/research/wps_rev/wps_2022/wp22j03.htm",
+    "https://www.rieti.go.jp/jp/publications/nts/11j018.html",
+    "https://hit-u.repo.nii.ac.jp/record/2056369/files/DP20-010.pdf",
+    "https://www.boj.or.jp/research/wps_rev/wps_2016/wp16e03.htm",
+    "https://researchmap.jp/read0087619/misc/39207287"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 6
+   "n_hits": 9
   },
   {
    "query": "日本銀行・RIETI の生産性の計測と分解（1人あたりと時間あたり・内側の改善と構成の変化・参入退出） X 投稿",
    "results": [
-    "https://www.rieti.go.jp/jp/publications/pdp/13p010.pdf",
-    "https://www.meti.go.jp/meti_lib/report/2025FY/report_202608131412_0.pdf"
+    "https://www.rieti.go.jp/jp/events/bbl/25112801.html",
+    "https://www.rieti.go.jp/jp/columns/a01_0820.html",
+    "https://www.youtube.com/watch?v=8cSDLL4jWQw",
+    "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "https://www.rieti.go.jp/jp/publications/nts/25j023.html",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/202212_1.pdf",
+    "https://www.rieti.go.jp/jp/special/special_report/243.html",
+    "https://www.jpc-net.jp/research/assets/pdf/innocon20260930_nenji2026.pdf",
+    "https://x.com/Bank_of_Japan_j/status/2088158873400266759"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 2
+   "n_hits": 9
   },
   {
    "query": "productivity decomposition within between entry exit Melitz Polanec Japan establishment data site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/japans-productivity-paradox-why-more-people-hasnt-meant-hoshino-tlxic",
-    "https://si.linkedin.com/company/engrotu-d.d.",
     "https://si.linkedin.com/in/peter-polanec-445097138",
+    "https://si.linkedin.com/company/engrotu-d.d.",
     "https://de.linkedin.com/in/nikoletta-polanec-8804a9178",
     "https://de.linkedin.com/in/eric-melitz-2857a092",
-    "https://hr.linkedin.com/in/igor-polanec-81395265",
-    "https://www.linkedin.com/posts/stuartbasefsky_the-divergent-dynamics-of-labor-market-power-activity-7008496813355778048-_sy-"
+    "https://www.linkedin.com/posts/stuartbasefsky_the-divergent-dynamics-of-labor-market-power-activity-7008496813355778048-_sy-",
+    "https://www.linkedin.com/posts/tommaso-bighelli-a33390196_excited-to-share-the-working-paper-i-am-working-activity-6793126436984127488-WmMG",
+    "https://pe.linkedin.com/posts/cepii_we-pay-tribute-to-our-colleague-and-friend-activity-7206660012901830656-SFrK"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "19世紀の物価下落を「主として良いデフレだった」と結論したBordoらは、物価と産出を動かしたショックを統計的に分解したうえでそう述べています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "物価の動きが主に貨幣供給ショックで説明されるという前半は、著者たち自身が認めているように、かなりの程度まで統計的な識別の仮定から来ています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これに対してHornbeckとRotembergは、郡・産業別の製造業の統計を用い、鉄道網の拡大による市場アクセスの改善が製造業の生産性を大きく押し上げたと推計しています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "当時のアメリカには全国的な公的失業保険はまだありませんでした",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "『米国歴史統計』によれば、管財人または受託者のもとで運行されていた鉄道は、1894年には約4万800マイルに達していました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "銀行の損失は、公的資金にも及びました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "見るべきなのは、資産、債務、企業、銀行、信用供給、そして公的部門の接続です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "統計の基準が変われば、これらの数字も動きます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ピークの水準も、デフレ率も、回復の時期も、統計の版によって変わります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その背景として、新卒一括採用の仕組みと雇用の調整方法を論じています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "既存の雇用を維持する調整が、採用抑制や不安定な雇用への依存を伴う場合、その費用は、これから入ってくる人と、企業の外側で働く人へ偏りえます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "銀行の資本を公的に補う仕組みの整備が、1990年代末になったことです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "分母は、統計の上の選択であるだけでなく、実質金利の効き方を変える経済の条件でもあったのです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "日本銀行の木村武も1999年の論文で、1997年までのデータでは下方硬直性が確認される一方、1998年のデータを加えると、それが統計的に確認できなくなると報告していました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "企業には、毎月の基本給以外にも、賞与、労働時間、採用、雇用人数、正規・非正規の構成といった複数の調整経路があります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "BrodaとWeinsteinは、日本の公式の輸入物価指数が1992〜2002年にほぼ9％下落した一方、消費者物価指数と同じ純粋なラスパイレス式で計算し直すと、輸入物価指数はほとんど動かなかったと推計しています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "後で見るように、実質GDPを総量で見るか、一人当たりで見るか、働く世代一人当たりで見るか、どの推計系列を使うか、どこで期間を区切るかによって、同じ経済の姿は大きく変わります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "彼らの論文の表に載っている、BalkeとGordonの推計にもとづく物価水準の端点を比べると、1896年の物価は1870年より36％ほど低く、その端点から求める年率は1.7％ほどの下落です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Douglas IrwinがMaddisonの推計を用いて整理した1870〜1913年の数字では、実質GDPは年平均3.94％、人口は2.09％増加し、一人当たり実質GDPも年平均1.81％増加しています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "BordoとRedishは、BalkeとGordonによる戦前GNPの推計を用いて、次のように整理しています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "BordoとRedishの推計では、アメリカの物価の動きは主として貨幣供給側のショックで説明され、そのショックは産出の伸びや変動をほとんど説明していません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この説明は、第18節で扱う「投資機会の厚み」と一見食い違いますが、両者はそこでつながります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "なお、19世紀の実質GNPは、後世の研究者が断片的な資料から再構成した推計であり、推計系列によって数字は変わります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Robert Fogelは、鉄道がなかった場合に運河や水運で代替したときの輸送費の差、いわゆる社会的節約を推計し、鉄道の寄与は一般に考えられていたほど大きくなかったと論じました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これに対してHornbeckとRotembergは、郡・産業別の製造業の統計を用い、鉄道網の拡大による市場アクセスの改善が製造業の生産性を大きく押し上げたと推計しています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "生産要素が効率的に配分されていない経済を前提にすると、鉄道の経済効果は従来の推計よりはるかに大きくなるというのが、彼らの結論です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Bordo、Landon-Lane、Redishは、19世紀後半のアメリカ、イギリス、ドイツを分析し、この時代の物価下落には正の供給ショックだけでなく、負の貨幣供給ショックも関係していたと推計しています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Federal Reserve Historyが紹介するJalilとHoffmanの推計では、工業生産は1892〜1894年に15.3％低下し、失業率は17〜19％に達しました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "第7節で見たように、1893年の恐慌の後、失業率は17〜19％に達したと推計されています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "誰が最終的にどれだけ負担したかは、事例ごとの検証が必要です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "しかし、方法は同じです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは、研究者の結論そのものというより、公共の議論で繰り返される推論の型です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "物価指数は、個々の価格を一定の方法で集計した値です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "集計の方法が変われば、同じ価格の動きから違う数字が出てきます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "物価の数字は、経済の状態をそのまま写した鏡というより、ある方法で経済を測った結果です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "年率欄の算出方法が端点からの年率と違う可能性もあるため、誤記と決めつけず、ここでは両方の数字を区別して使います",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ショックの分解もまた、ある方法で経済を測った結果なのです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ところが、同じ方法で1997〜2007年に区切ると、アメリカが年1.8％、日本が年1.3％となります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その背景として、新卒一括採用の仕組みと雇用の調整方法を論じています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、2000年以前と2005年以降では調査の方法が異なります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1930年代型の急激な物価崩壊とは大きく異なります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "こちらは、掲載された年率の算出方法と端点からの年率の照合が必要だという話です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "現代日本の統計も、基準の改定や調査方法の変更を受けます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その算出方法を確定できない以上、差を説明したと考えてはいけません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Nathan S. Balke and Robert J. Gordon, \"The Estimation of Prewar Gross National Product: Methodology and New Evidence,\" Journal of Political Economy, Vol. 97, No. 1, 1989, pp. 38–92.",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "本稿では、これらを注意書きとして脇に置くのではなく、確かめるべき項目として扱います",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "消費者物価指数には、上昇率が高めに出る傾向、いわゆる上方バイアスがあります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、この結果の読み方には注意が要ります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Krugmanは1998年に、日本が名目金利をそれ以上下げられない「流動性の罠」に陥っていると論じました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その中には、指数の上方バイアスのような測定の癖と、輸入物価の上昇による交易条件の悪化という経済の出来事の両方が含まれています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "倒産件数が増えたという数字だけでは、人と資源が新しい仕事へ移り、失敗した人が再び参加できたかどうかは分かりません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "うまくいかない事業を見直し、新しい企業や地域の試みへ資金と人材が届く道を複数残すほうが、誤りを発見しやすくなります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "経済全体の生産性が上がっても、失職すれば医療や住まいを失い、ひとたび事業に失敗すると借金や保証によって生活を立て直せない人がいるなら、その人にとって経済は自由に選べる場ではありません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "誰の生活が守られたか、誰が離れて次へ進めたか、どの資金や技能が別の用途へ移ったか、政策の誤りを誰が指摘して修正できたか",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "金融危機によって信用が縮小し、その結果として価格が下がることもあります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに、最初は不況の結果として生じた物価下落が、実質的な債務負担や金利、賃金設定、企業の投資判断へ作用し、次の不況を増幅する原因の一部へ変わることもあります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1．デフレ率は診断結果ではなく、一つの観測値である",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "物価の数字は、経済の状態をそのまま写した鏡というより、ある方法で経済を測った結果です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "2．「原因か結果か」という二択でも足りない",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この段階では、低い物価上昇率は主として経済悪化の結果です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "黒田総裁も2014年の講演で、日本のデフレは景気低迷の「結果」であると同時に、低迷を長引かせる「原因」でもあったと述べています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "最初は結果だった物価下落が、人々や企業の行動を変えることによって、次の原因の一部になることがあります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "したがって必要なのは、「原因か結果か」という一度きりの分類をやめて、時間の中で経路を追うことです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、この結果の読み方には注意が要ります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ショックの分解もまた、ある方法で経済を測った結果なのです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "19世紀アメリカの事例には、本稿の命題にとってもう一つ重要な材料があります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その結果、戦前のNBERの山と谷のおよそ4割が変更または削除されました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "誰が最終的にどれだけ負担したかは、事例ごとの検証が必要です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この立場からすれば、デフレが停滞の「結果」であっても構いません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 23,
+ "new_this_run": {},
+ "runs": 24,
  "first_researched_at": "2026-11-05T09:58:13.383139+00:00"
 }

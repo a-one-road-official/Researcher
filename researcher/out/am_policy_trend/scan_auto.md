@@ -2098,11 +2098,11 @@
 - 延べ・二重計上・重複に触れた引用のある品目：1件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
   - 都産技研など公設試の3Dプリンタ・機器利用件数の推移
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：18件／数字のある品目 19件（95%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
-  - www.sangiin.go.jp と www.mof.go.jp：品目の重なり 4/6（67%）
   - www.mod.go.jp と www.sangiin.go.jp：品目の重なり 5/8（62%）
-  - www.meti.go.jp と www.mof.go.jp：品目の重なり 3/6（50%）
+  - www.sangiin.go.jp と www.jstage.jst.go.jp：品目の重なり 3/7（43%）
   - www.sangiin.go.jp と www.meti.go.jp：品目の重なり 3/8（38%）
-  - www.mod.go.jp と www.mof.go.jp：品目の重なり 3/8（38%）
+  - www.mod.go.jp と www.jstage.jst.go.jp：品目の重なり 3/8（38%）
+  - www.mod.go.jp と www.meti.go.jp：品目の重なり 3/9（33%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - JMC・SOLIZEなど国内AM受託大手の受託売上の推移｜金額の推移［単価・料金］

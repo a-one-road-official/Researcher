@@ -8,7 +8,7 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T16:09:07.589452+00:00",
+ "researched_at": "2026-12-04T21:41:17.542341+00:00",
  "evidence": {
   "手順・やり方": [
    {
@@ -120,17 +120,17 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "突き合わせ・推定": [
+  "一次情報の探し方": [
    {
-    "quote": "scenario. The central estimate is the most likely to be accurate.",
+    "quote": "It is therefore good practice to check the numbers with the primary source and",
     "url": "https://downloads.bbc.co.uk/rmhttp/guidelines/editorialguidelines/pdfs/ReportingStatistics.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    }
   ],
-  "一次情報の探し方": [
+  "突き合わせ・推定": [
    {
-    "quote": "It is therefore good practice to check the numbers with the primary source and",
+    "quote": "scenario. The central estimate is the most likely to be accurate.",
     "url": "https://downloads.bbc.co.uk/rmhttp/guidelines/editorialguidelines/pdfs/ReportingStatistics.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
@@ -390,12 +390,17 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/hosoi6311/n/ned85285c8be1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/ichi_twnovel/n/n882ed4255064",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hosoi6311/n/ned85285c8be1",
+    "url": "https://note.com/micchel2020/n/ne7fc091c7212",
     "status": "ok",
     "method": "http"
    },
@@ -410,7 +415,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/micchel2020/n/ne7fc091c7212",
+    "url": "https://exploratory.io/note/exploratory/fXY6MXm8/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
@@ -420,29 +425,24 @@
     "method": "http"
    },
    {
-    "url": "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://www.reddit.com/r/AskStatistics/comments/4fc3zw/should_i_remove_an_outlier_when_making_a/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/outlifest/n/n4c5ed7fb8831",
+    "url": "https://www.business-research-lab.com/250529/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://repun-app.fish.hokudai.ac.jp/pluginfile.php/6536/mod_resource/content/1/%E3%82%BF%E3%82%99%E3%83%A1%E3%81%AA%E7%B5%B1%E8%A8%88%E5%AD%A6.pdf",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.ipa.go.jp/archive/publish/qv6pgp0000000wo6-att/000071982.pdf",
+    "url": "https://bellcurve.jp/statistics/blog/14290.html",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/64-1-all.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://metricgate.com/blogs/ja/how-to-detect-outliers-comprehensive/",
@@ -455,42 +455,32 @@
     "method": "browser"
    },
    {
-    "url": "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/regression/supporting-topics/model-assumptions/ways-to-identify-outliers/",
+    "url": "https://bellcurve.jp/statistics/blog/14771.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.business-research-lab.com/250529/",
+    "url": "https://www.amed.go.jp/content/000034153.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://data-viz-lab.com/outlier",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biostatistics-consult.com/outlier/",
+    "url": "https://smart-analytics.jp/learning/statistics-entry/statistics-entry-003/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://gmo-research.ai/research-column/outlier",
+    "url": "https://www.statweb.jp/method",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.env.go.jp/council/14animal/y140-46a.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://i-datascience.com/2026/10/31/%E3%80%90%E5%8C%BB%E7%99%82%E7%B5%B1%E8%A8%88%E7%89%88%E3%80%91%E5%A4%96%E3%82%8C%E5%80%A4%E3%83%BB%E3%81%A6%E3%81%93%E6%AF%94%E3%83%BB%E5%BD%B1%E9%9F%BF%E7%82%B9%EF%BC%9A1%E4%BE%8B%E3%81%A7%E7%B5%90/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://i-datascience.com/2026/10/30/%E3%80%90%E5%8C%BB%E7%99%82%E7%B5%B1%E8%A8%88%E7%89%88%E3%80%91%E5%A4%96%E3%82%8C%E5%80%A4%EF%BC%9A%E9%99%A4%E5%A4%96%E3%81%99%E3%82%8B%E3%81%8B%E3%81%A9%E3%81%86%E3%81%8B%E3%82%92%E3%81%A9%E3%81%86/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://syuminokobeya.blog/2025/04/26/%E7%B5%B1%E8%A8%88%E8%87%AA%E4%B8%BB%E5%AD%A6%E7%BF%92%E2%91%A2%E5%A4%96%E3%82%8C%E5%80%A4%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F%E5%BE%8C%E3%81%AB%E3%81%A9%E3%81%86%E5%AF%BE%E5%BF%9C%E3%81%99/",
+    "url": "https://bellcurve.jp/statistics/course/12929.html",
     "status": "ok",
     "method": "http"
    },
@@ -500,39 +490,49 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/69/pdf/2-2-692.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
+    "url": "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/regression/supporting-topics/model-assumptions/ways-to-identify-outliers/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://statisticsbyjim.com/basics/regression-to-the-mean/",
+    "url": "https://datascience.co.jp/methods/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sportsci.org/resource/stats/regmean.html",
+    "url": "https://best-biostatistics.com/toukei-er/entry/robust-estimation-in-regression-analysis-building-models-resilient-to-outliers/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://statmodeling.stat.columbia.edu/2018/06/24/regression-mean-continues-confuse-people-lead-errors-published-research/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://medium.com/data-science/regression-to-the-mean-and-its-implications-648660c9bf76",
+    "url": "https://support.jmir.org/hc/en-us/articles/360019690851-Guidelines-for-Reporting-Statistics",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.compasslexecon.com/insights/publications/treatment-of-influential-observations-and-outliers-in-regression-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548942/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://legacyfileshare.elsevier.com/promis_misc/acepjo-statistical-reporting.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://statisticsfundamentals.com/descriptive-statistics/outliers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://freddiedeboer.substack.com/p/reporting-regression-results-responsibly",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://academicweb.nd.edu/~rwilliam/stats2/L24.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -541,18 +541,18 @@
    "query": "統計報道の指針（外れ値・平均への回帰・比較の相手の置き方） site:note.com",
    "results": [
     "https://note.com/reading_monkey/n/n792fbbd3d90b",
-    "https://note.com/ichi_twnovel/n/n882ed4255064",
     "https://note.com/hosoi6311/n/ned85285c8be1",
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/micchel2020/n/ne7fc091c7212",
     "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
     "https://note.com/ichi_twnovel/n/nc7a804e0096d",
-    "https://note.com/micchel2020/n/ne7fc091c7212",
-    "https://note.com/daisukewasa/n/n56ed63c54880",
-    "https://note.com/bearcapital/n/n4f3d135558b3",
     "https://note.com/moppynote/n/nf5ba6d6b0150",
-    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68"
+    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68",
+    "https://note.com/daisukewasa/n/n56ed63c54880",
+    "https://note.com/amane_bombaye/n/n594ad69c8067"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -560,14 +560,14 @@
   {
    "query": "統計報道の指針（外れ値・平均への回帰・比較の相手の置き方） note",
    "results": [
+    "https://exploratory.io/note/exploratory/fXY6MXm8/note_content/note.html",
     "https://note.com/hirofumi_saito/n/n7b4b4571f8fa",
-    "https://note.com/reading_monkey/n/n792fbbd3d90b",
-    "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
+    "https://www.reddit.com/r/AskStatistics/comments/4fc3zw/should_i_remove_an_outlier_when_making_a/?tl=ja",
+    "https://www.business-research-lab.com/250529/",
+    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "https://bellcurve.jp/statistics/blog/14290.html",
     "https://note.com/outlifest/n/n4c5ed7fb8831",
-    "https://repun-app.fish.hokudai.ac.jp/mod/resource/view.php?id=5313",
-    "https://www.ipa.go.jp/archive/publish/qv6pgp0000000wo6-att/000071982.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/64-1-all.pdf",
-    "https://www.mlit.go.jp/pri/houkoku/gaiyou/pdf/kkk150.pdf",
+    "https://qiita.com/ssugasawa/items/d1a015bff9ee2c8552de",
     "https://note.com/york_date/n/n47a8f48f449d",
     "https://note.com/kamokita/n/n1f79a2527f10"
    ],
@@ -581,55 +581,55 @@
    "query": "統計報道の指針（外れ値・平均への回帰・比較の相手の置き方） やり方",
    "results": [
     "https://metricgate.com/blogs/ja/how-to-detect-outliers-comprehensive/",
+    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "https://surveroid.jp/mr-journal/statistics/50Nq8",
+    "https://bellcurve.jp/statistics/blog/14771.html",
+    "https://www.amed.go.jp/content/000034153.pdf",
+    "https://data-viz-lab.com/outlier",
+    "https://smart-analytics.jp/learning/statistics-entry/statistics-entry-003/",
+    "https://www.emuyn.net/stats/manual/outlier_handling",
     "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/regression/supporting-topics/model-assumptions/ways-to-identify-outliers/",
-    "https://www.business-research-lab.com/250529/",
-    "https://biostatistics-consult.com/outlier/",
-    "https://gmo-research.ai/research-column/outlier",
-    "https://saycon.co.jp/archives/neta/%E7%B5%B1%E8%A8%88%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A4%96%E3%82%8C%E5%80%A4%E3%81%AE%E6%89%B1%E3%81%84%E6%96%B9",
-    "https://www.consulnote.com/articles/data-analysis/outlier-detection-guide/",
-    "https://syuminokobeya.blog/2025/04/26/統計自主学習③外れ値を見つけた後にどう対応す/",
-    "https://data-viz-lab.com/outlier"
+    "https://biostatistics-consult.com/outlier/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 15
   },
   {
    "query": "統計報道の指針（外れ値・平均への回帰・比較の相手の置き方） 事例",
    "results": [
-    "https://repun-app.fish.hokudai.ac.jp/mod/resource/view.php?id=5313",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/64-1-all.pdf",
-    "https://www.env.go.jp/council/14animal/y140-46a.html",
-    "https://i-datascience.com/2026/10/31/【医療統計版】外れ値・てこ比・影響点：1例で結/",
-    "https://i-datascience.com/2026/10/30/【医療統計版】外れ値：除外するかどうかをどう/",
-    "https://syuminokobeya.blog/2025/04/26/統計自主学習③外れ値を見つけた後にどう対応す/",
+    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "https://www.statweb.jp/method",
+    "https://bellcurve.jp/statistics/course/12929.html",
     "https://www.emuyn.net/stats/manual/outlier_handling",
-    "https://www.stat.go.jp/training/2kenkyu/ihou/69/pdf/2-2-692.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/72-2-245.pdf",
-    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf"
+    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/regression/supporting-topics/model-assumptions/ways-to-identify-outliers/",
+    "https://datascience.co.jp/methods/",
+    "https://exploratory.io/note/exploratory/fXY6MXm8/note_content/note.html",
+    "https://best-biostatistics.com/toukei-er/entry/robust-estimation-in-regression-analysis-building-models-resilient-to-outliers/",
+    "https://i-datascience.com/2026/10/31/【医療統計版】外れ値・てこ比・影響点：1例で結/",
+    "https://biostatistics-consult.com/outlier/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 14
   },
   {
    "query": "statistics reporting guidelines outliers regression to the mean broadcaster",
    "results": [
-    "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
-    "https://statisticsbyjim.com/basics/regression-to-the-mean/",
-    "https://www.sportsci.org/resource/stats/regmean.html",
-    "https://statmodeling.stat.columbia.edu/2018/06/24/regression-mean-continues-confuse-people-lead-errors-published-research/",
-    "https://medium.com/data-science/regression-to-the-mean-and-its-implications-648660c9bf76",
-    "https://www.compasslexecon.com/insights/publications/treatment-of-influential-observations-and-outliers-in-regression-analysis",
-    "https://pubmed.ncbi.nlm.nih.gov/15333621/",
-    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
-    "https://riskhub.org/blogs/outliers-detection-and-statistical-treatment",
-    "https://www.statology.org/understanding-regression-to-the-mean-and-why-it-matters/"
+    "https://support.jmir.org/hc/en-us/articles/360019690851-Guidelines-for-Reporting-Statistics",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548942/",
+    "https://legacyfileshare.elsevier.com/promis_misc/acepjo-statistical-reporting.pdf",
+    "https://statisticsfundamentals.com/descriptive-statistics/outliers/",
+    "https://freddiedeboer.substack.com/p/reporting-regression-results-responsibly",
+    "https://academicweb.nd.edu/~rwilliam/stats2/L24.pdf",
+    "https://doi.apa.org/doi/10.1037/0033-2909.95.2.334",
+    "https://pressbooks.lib.vt.edu/introstatistics/chapter/outliers/",
+    "https://statisticsbyjim.com/basics/remove-outliers/",
+    "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
    ],
    "engines": [
     "ddgs:google",
@@ -640,19 +640,19 @@
   {
    "query": "site:note.com 統計報道の指針（外れ値・平均への回帰・比較の相手の置き方）",
    "results": [
+    "https://note.com/tnishimaki/n/n5297cc430b34",
+    "https://note.com/rd_analytics_hub/n/n9bb206237814",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
+    "https://note.com/kanawoinvestment/n/n1ba7264cffd5",
     "https://note.com/reading_monkey/n/n792fbbd3d90b",
-    "https://note.com/ichi_twnovel/n/n882ed4255064",
-    "https://note.com/hankshih_/n/ndc4883a42650",
     "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
-    "https://note.com/micchel2020/n/ne7fc091c7212",
-    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
     "https://note.com/assawssin/n/n7f3b37ba5262",
-    "https://note.com/outsidervoice/n/na24d3d2f6169",
-    "https://note.com/loyal_ivy9071/n/n540cd1317236",
-    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68"
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
+    "https://note.com/2020blue/n/n6dd12ba4c5e9"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -661,12 +661,12 @@
    "query": "site:x.com 統計報道の指針（外れ値・平均への回帰・比較の相手の置き方）",
    "results": [
     "https://x.com/j0OmcPKEmMMkNWX/status/2076230084176806085",
-    "https://x.com/AISTATSCH/status/2085508696562659690",
     "https://x.com/BBiostatistics/status/2056517093219242204",
     "https://x.com/kagakutetsugaku/status/2124111989815566595",
     "https://x.com/Gustav_Mononobe/status/2106564471921803482",
     "https://x.com/Gustav_Mononobe/status/2105478087739895958",
-    "https://x.com/genkuroki/status/2117051177292730696"
+    "https://x.com/genkuroki/status/2117051177292730696",
+    "https://x.com/j0OmcPKEmMMkNWX/status/2062806634934776211"
    ],
    "engines": [
     "ddgs:google"
@@ -676,50 +676,45 @@
   {
    "query": "site:linkedin.com 統計報道の指針（外れ値・平均への回帰・比較の相手の置き方）",
    "results": [
+    "https://jp.linkedin.com/pulse/unveiling-power-data-journey-through-statistical-concepts-kharche-c25pf?tl=ja",
     "https://jp.linkedin.com/learning/statistics-foundations-the-basics-15564773/4359438",
-    "https://jp.linkedin.com/pulse/difference-between-outlier-skewness-how-control-them-model-hounmenou-mksre?tl=ja",
+    "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3366115",
     "https://jp.linkedin.com/pulse/how-data-analysts-scientists-approach-outliers-amit-edke-zndhc?tl=ja",
+    "https://jp.linkedin.com/learning/g-certificate-cert-prep-mathematics-and-statistics-for-ai/30081015",
+    "https://jp.linkedin.com/pulse/statistical-life-regression-mean-arun-chinnachamy?tl=ja",
     "https://jp.linkedin.com/pulse/understanding-descriptive-inferential-statistics-concepts-sahoo-es0ic?tl=ja",
     "https://www.linkedin.com/posts/嘉人-西口-8b5a0919b_行動経済学平均への回帰ヒトは最終的には平均に戻っていく話-ニンゲン-activity-7188669952885698560-Qfjr",
-    "https://www.linkedin.com/posts/matsumocchan_デマや偏向報道に騙されない本当に正しい統計データの読み方入門-president-activity-6970899191287988224-_0Aq",
-    "https://cn.linkedin.com/pulse/品質工程統計製程管制statistical-process-control-spc的架構與使用-jeff-lee-asq-cqe"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 統計報道の指針（外れ値・平均への回帰・比較の相手の置き方）",
-   "results": [
-    "https://www.facebook.com/VUC2021/",
-    "https://www.facebook.com/nksoft/posts/平均値中央値外れ値あなたは理解できていますか日経ソフトウエア9月号の特集pythonで統計は統計学を全く知らない人でも安心して読める特集です平均値中央値外れ値と/7818050978236246/",
-    "https://www.facebook.com/JMPjpn/posts/-新着動画外れ値の検出などデータ分析のさまざまな場面で活躍するzスコアについて5分程度の動画で説明しています️-動画はこちらhttpsgojmp4s3lxzhj/1460021479467336/",
-    "https://www.facebook.com/stat.japan/",
-    "https://www.facebook.com/reel/1468577837986766/",
-    "https://www.facebook.com/imakarasuugaku/videos/この動画ではデータの散らばりとは第3回-分布の形を読む統計学をやさしく解説の記事内容を-notebooklm-を使って分かりやすくダイジェストでご紹介します-a/1253590809970893/",
-    "https://www.facebook.com/imakarasuugaku/videos/この動画では代表値②-最頻値と3つの使い分け統計学をやさしく解説の記事内容を-notebooklm-を活用して分かりやすくダイジェストでご紹介します-aiはたま/3470023949814816/",
-    "https://www.facebook.com/HOKUSEILSC/photos/大好評-今年もやります-jamovi対応-統計が分からない困ったどうしようという皆さんを対象とした学習セミナーです初歩的なレベルから詳しく解説します-卒論ゼミ論/1066186445513510/"
+    "https://www.linkedin.com/posts/matsumocchan_デマや偏向報道に騙されない本当に正しい統計データの読み方入門-president-activity-6970899191287988224-_0Aq"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 統計報道の指針（外れ値・平均への回帰・比較の相手の置き方）",
+   "results": [
+    "https://www.facebook.com/VUC2021/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
   },
   {
    "query": "統計報道の指針（外れ値・平均への回帰・比較の相手の置き方） note 社長",
    "results": [
-    "https://note.com/micchel2020/n/ne7fc091c7212",
-    "https://note.mjs.co.jp/magazines",
-    "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Shiryo/2023ron20-hp.pdf/$File/2023ron20-hp.pdf",
-    "https://www.ipa.go.jp/archive/publish/qv6pgp0000000wo6-att/000071982.pdf",
-    "https://www.jabes1993.org/%E7%B5%8C%E5%96%B6%E5%80%AB%E7%90%86%E5%AD%A6%E4%BC%9A%E8%AA%8C_%E7%AC%AC33%E5%8F%B7.pdf",
-    "https://www.nits.go.jp/research/files/list_report003_2018_001.pdf",
-    "https://www.keidanren.or.jp/pri/theme/data/241031_report_eu.pdf",
-    "https://www.mext.go.jp/content/20200325_mxt_kouhou02_mext_00001_07.pdf",
-    "https://www.glocom.ac.jp/wp-content/uploads/2024/04/IN2024_report_fakenews_full.pdf",
-    "https://note.com/kamokita/n/n1f79a2527f10"
+    "https://note.com/tnishimaki/n/n5297cc430b34",
+    "https://surveroid.jp/mr-journal/statistics/50Nq8",
+    "https://note.com/bynano87/n/n0e61b016763d",
+    "https://bellcurve.jp/statistics/blog/14297.html",
+    "https://note.com/tgu_ds_lab/n/n2c546e154cc9",
+    "https://note.com/strategy_shimura/n/n28d2008e3305",
+    "https://www.reddit.com/r/statistics/comments/2hda85/dumb_question_when_is_the_mean_appropriate_in/?tl=ja",
+    "https://blog.masahiko.info/entry/2020/06/22/142410",
+    "https://www.nli-research.co.jp/report/detail/id=42216?site=nli",
+    "https://note.com/kamokita/n/n0d884264afae"
    ],
    "engines": [
     "ddgs:google",
@@ -730,34 +725,36 @@
   {
    "query": "統計報道の指針（外れ値・平均への回帰・比較の相手の置き方） X 投稿",
    "results": [
-    "https://x.com/kagakutetsugaku/status/2124110990849847660",
-    "https://i-datascience.com/2026/10/30/【医療統計版】外れ値：除外するかどうかをどう/",
-    "https://note.com/kamokita/n/nc07ba13a7448",
-    "https://note.com/kamokita/n/n1f79a2527f10",
-    "https://i-datascience.com/2026/10/31/【医療統計版】外れ値・てこ比・影響点：1例で結/",
-    "https://syuminokobeya.blog/2025/04/26/統計自主学習③外れ値を見つけた後にどう対応す/",
-    "https://www.biostat4869.com/平均への回帰とは-―-臨床試験で「効果」を錯覚さ/",
-    "https://x.com/BBiostatistics/status/2056517093219242204"
+    "https://metricgate.com/blogs/ja/mean-vs-median-when-to-use/",
+    "https://yukiyanai.github.io/jp/classes/stat2/contents/slides/stat2_slides_topic03_pub.pdf",
+    "https://bioanalysisforum.jp/common/pdf/event/dg/DG2024-73.pdf",
+    "https://bellcurve.jp/statistics/blog/14771.html",
+    "https://www.amed.go.jp/content/000034153.pdf",
+    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/regression/supporting-topics/model-assumptions/ways-to-identify-outliers/",
+    "https://www.stat.go.jp/dstart/point/seminar/02/3-3-1.html",
+    "https://www.emuyn.net/stats/manual/outlier_handling",
+    "https://www.reddit.com/r/statistics/comments/2hda85/dumb_question_when_is_the_mean_appropriate_in/?tl=ja",
+    "https://note.com/kamokita/n/nc07ba13a7448"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 16
   },
   {
    "query": "statistics reporting guidelines outliers regression to the mean broadcaster site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/top-content/training-development/data-analysis-skills-training/practical-skills-for-statistics-graduates/",
-    "https://www.linkedin.com/posts/sohansethi_here-are-the-7-python-libraries-every-data-activity-7481712305299202048-cGMF",
-    "https://www.linkedin.com/posts/beginners-blog_i-just-turned-logistic-regression-one-of-activity-7389613986402562048-q4Lk",
-    "https://cn.linkedin.com/in/michael-zou-8a8085202",
-    "https://www.linkedin.com/in/farah-a-74131383",
-    "https://www.linkedin.com/top-content/technology/big-data-analytics-tools/python-practice-resources-for-data-analytics/",
-    "https://www.linkedin.com/in/preet-patel-b229aa247",
-    "https://www.linkedin.com/in/sr007",
-    "https://www.linkedin.com/in/cskonopka",
-    "https://www.linkedin.com/in/liz-goss-4b626458"
+    "https://www.linkedin.com/posts/adrianolszewski_statistics-biostatistics-datascience-activity-6782976281106550784-qhcW",
+    "https://www.linkedin.com/posts/adrianolszewski_embrace-outliers-listen-what-they-are-telling-activity-6740498935384727552-k4gc",
+    "https://www.linkedin.com/posts/joachim-schork_visualanalytics-data-statisticians-activity-7473149070929326081-VkNB",
+    "https://www.linkedin.com/pulse/how-handle-outliers-piyush-kumar",
+    "https://www.linkedin.com/pulse/use-regression-lines-paired-data-scatter-plots-quality-paul-fell",
+    "https://www.linkedin.com/posts/mattdancho_day-2-of-24-linear-regression-is-one-of-activity-7148677946474459137-G92L",
+    "https://www.linkedin.com/learning/regression-analysis-fundamentals-28553705/handling-outliers-and-influential-points",
+    "https://www.linkedin.com/pulse/how-deal-outliers-regression-models-part-1-joseph-nunez",
+    "https://www.linkedin.com/pulse/steps-take-when-your-regression-other-statistical-wn7lc",
+    "https://www.linkedin.com/top-content/training-development/data-analysis-skills-training/practical-skills-for-statistics-graduates/"
    ],
    "engines": [
     "ddgs:google",
@@ -768,6 +765,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 13,
+ "runs": 14,
  "first_researched_at": "2026-11-06T20:08:53.091567+00:00"
 }

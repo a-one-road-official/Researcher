@@ -1,0 +1,1192 @@
+{
+ "name": "Voss Automotive",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T22:15:03.580929+00:00",
+ "official_url": "https://www.voss.net/de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "VOSS entwickelt und produziert innovative Leitungs- und Verbindungssysteme für mobile und stationäre Anwendungen.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihre Herausforderung ist unser Projekt! Wir entwickeln individuelle, einbaufertige Systemlösungen genau nach Ihrem Bedarf.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir setzen auf modernste Technologien entlang der gesamten Wertschöpfungskette – von der Fertigung der einzelnen Komponenten bis hin zu deren prozesssicherer Montage. Hierzu haben wir mit ClickID einen smarten Handschuh für Monteur:innen entwickelt, der den Montagevorgang in Echtzeit überwacht. So werden Produktionsfehler sofort erkannt und Optimierungspotenziale im Fertigungsprozess aufgedeckt.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Auch in der Hydraulik berücksichtigen wir den Einsatz von Ressourcen bereits bei der Entwicklung und Herstellung unserer Produktlösungen.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Produkt-Highlights",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "ist das kompakte, batteriebetriebene Vormontagegerät für Schneidringsysteme vor Ort. Mit elektronischer Pressverstellung, ergonomischem Design und einem Gewicht von nur 7 kg ermöglicht es eine schnelle, sichere und präzise Vormontage selbst an schwer zugänglichen Einbauorten.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Printmaterial, das Wissen schafft",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere aktuellsten Kataloge und Broschüren bieten Ihnen praxisnahes Wissen zu unseren Produkten, Systemlösungen und Einsatzmöglichkeiten.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bitte wählen Sie die Sprache des Downloads",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Zusammenspiel aus technischem Know-how und kompromissloser Fertigungsqualität macht uns zum perfekten Systempartner. Unsere Expert:innen begleiten Sie von der ersten Spezifikation über die Konstruktion des Prototyps bis hin zur Serienfertigung nach höchsten Standards.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "In jedem einzelnen Prozessschritt ist unser Handeln geprägt von unseren Unternehmenswerten.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir möchten nicht einfach irgendeine Lösung für Sie finden, sondern immer die beste. Die perfekte Antwort auf alle Ihre Anforderungen, sowohl technisch als auch wirtschaftlich. Das ist unser Anspruch. Das treibt uns an.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Als erfolgreiches Unternehmen übernehmen wir Verantwortung für Umwelt und Gesellschaft. Unsere Eigentümerin, die Hans Hermann Voss-Stiftung, unterstützt zahlreiche gemeinnützige Projekte, die der Region und ihren Bewohnerinnen und Bewohnern zugutekommen.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Engagement unserer Mitarbeitenden ist, was uns als Unternehmen ausmacht. Wir arbeiten nicht für VOSS. Wir sind VOSS. Diese gemeinsame Überzeugung legt den Grundstein für einen Alltag geprägt von gegenseitiger Wertschätzung und Respekt.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "An unseren Standorten optimieren wir kontinuierlich den Energie- und Ressourcenverbrauch und nutzen, abhängig von den jeweiligen Gegebenheiten, auch erneuerbare Energien. Gleichzeitig verfolgen wir das Ziel, unsere betrieblichen CO₂-Emissionen schrittweise zu reduzieren. Über die entsprechenden Aktivitäten und erzielten Fortschritte berichten wir in unserem Consolidated Sustainability Report.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovationsgeist, Mut, Verantwortung: Bei uns finden Berufserfahrene und Einsteiger:innen einen Job mit Sinn und Anspruch – und genießen den starken Rückhalt unserer VOSS Familie.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir sind für Sie da – weltweit! Mit 24 Gesellschaften, verteilt auf 14 Länder und 4 Kontinente, entwickeln wir für Sie kundenspezifische Produkte, bieten technischen Support und kümmern uns um Bemusterung, Produktion und Logistik. Alles streng nach den etablierten VOSS Qualitätsstandards.",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Von den USA über Europa bis nach Indien, Südkorea, Japan und China – unsere Vertriebspartner für hydraulische Verbindungstechnik sind in über 50 Ländern präsent und bilden ein dichtes Netzwerk, das schnelle Lieferzeiten und lokal angepasste, erstklassige Services ermöglicht.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Prof. Henrique de Barros N° 5B",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "2685 - 339 Prior Velho",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "PROflex, Timișoara",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "PROflex, Arad",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "PROFLEX TRANSILVANIA CJ SRL",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "ProTec Industriebedarf GmbH",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Beaumanor fluid power products Ireland",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "PR1 8RT Preston",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "62-081 Przeźmierowo",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "05-802 Pruszków",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive India Private Ltd.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "250107 Shandong Province",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Wenn es um Verbindungslösungen geht, sind wir Profis. Wir beantworten sehr gerne Ihre Fragen zu unseren Produkten und bringen Sie mit der passenden VOSS Niederlassung oder dem richtigen Fachhändler in Ihrer Nähe zusammen.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS setzt auf starke Partnerschaften – deshalb haben wir die VOSS Connection League ins Leben gerufen. Dieses exklusive Partnerprogramm ist darauf ausgerichtet, die Beziehungen zu unseren Vertriebspartnern zu stärken und weiter auszubauen.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Premium Business Partner",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Kundennähe ist uns wichtig. Darum sind wir weltweit für Sie im Einsatz. Mit 23 Gesellschaften, verteilt auf 13 Länder und vier Kontinente, entwickeln wir für Sie kundenspezifische Produkte, bieten technischen Support und kümmern uns um Bemusterung, Produktion und Logistik. Alles streng nach den etablierten VOSS Qualitätsstandards.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Deine Ansprechpartner rund um Karriere",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Du möchtest mit uns über eine Ausbildung sprechen? Du hast allgemeine Fragen zu deinen Karriere-Möglichkeiten oder zur Bewerbung? Dann schreib uns einfach eine E-Mail oder ruf uns an. Wir freuen uns auf dich!",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecke jetzt deine Karriere-Möglichkeiten bei VOSS und profitiere von einem wertschätzenden, zukunftsorientierten Arbeitsumfeld!",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "We're here to provide you with more information, answer your questions and create customized solutions that meet your needs.",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "Merit and performance bonus program",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "100% paid medical premiums",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "Tuition assistance program",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "Free fitness programs with cash rewards",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "Employee appreciation gifts and events",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "Creative planning for the exhibit space included the design and development of overarching backlit false-ceilings. The canopies stretched to the floor and simultaneously created 4 demo stations where the exhibitor could educate visitors and showcase products digitally on wall-mounted screens.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "To assist with budget requirements, the Exponents Project Management team ensured all mandatory service orders were placed on-time with the show contractors. This saved VOSS several hundreds of dollars in electrical and on-site labor costs. High-quality rental furniture was also provided at a low-cost.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "With the help of Exponents, VOSS Automotive showcased a beautiful exhibit and had an overall great trade show experience. In fact, the exhibitor reached their goal of generating nearly 100 leads.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "representatives in more than 50 countries, VOSS needs an ERP system that can keep pace with",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the-art finance capabilities and show proven success in production and logistics to support further",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "disruption and financial impact of such a large and complex migration project, it needed a premium",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "engagement partner to provide active attention for planning, implementation, and deployment.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The premium engagement allowed us to complete a",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "safe, even during the most difficult phases of the project.”",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Products and services",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Complete the entire project without significant disruption or financial impact",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Premium engagement with SAP ActiveAttention services to safeguard the migration to SAP S/4HANA",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Sizing check with baseline assessments and projections for new functionality that included what -if",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Cybersecurity configuration review with targeted analysis and best-practice insights to identify and",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "improvement areas for core business processes, support optimization, and technical performance",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "through a premium engagement with SAP ActiveAttention",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Ihre Karrieremöglichkeiten kennenlernen",
+    "url": "https://www.voss.net/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Prof. Henrique de Barros N° 5B",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Sierra de Guadarrama, 23",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Karriere Kontakt | VOSS",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Du hast Fragen zu deinen Karrieremöglichkeiten bei VOSS? Wir sind für dich da!",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Deine Ansprechpartner rund um Karriere",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Du möchtest mit uns über eine Ausbildung sprechen? Du hast allgemeine Fragen zu deinen Karriere-Möglichkeiten oder zur Bewerbung? Dann schreib uns einfach eine E-Mail oder ruf uns an. Wir freuen uns auf dich!",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Allgemeine Fragen zur Karriere",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Bei allgemeinen Fragen zur Karriere",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecke jetzt deine Karriere-Möglichkeiten bei VOSS und profitiere von einem wertschätzenden, zukunftsorientierten Arbeitsumfeld!",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Deine Karrieremöglichkeiten",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "Erfahre jetzt alles über unser Unternehmen und deine Karrieremöglichkeiten bei VOSS.",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   },
+   {
+    "quote": "At VOSS, we place tremendous value on our employees and believe in a positive work environment. Our culture",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Voss Automotive - IncFact",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "See Exact Annual Revenue",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the company's size? (Annual sales and employees)",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive's annual revenues are $10 - $100 million",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "(see exact revenue data)",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Voss Automotive's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Warren, ME",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Voss Automotive and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Polígono Industrial Calonge - Azogue 10-12",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Polígono Industrial La Cova - Els Ports, 23",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Poligono Industrial El Campillo - Fase II , Parcela 10-6, Nave dcha.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive Türkei Office",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive France",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive Ltda.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Fluid GmbH / VOSS Automotive GmbH",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive GmbH Leiersmühle 2-6",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Unit 24, Farthing Road, Industrial Estate",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive Polska Sp. z o.o.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Tullow Industrial Estade, Bunclody Road",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Blaris Industrial Estate, Unit 1, 14 Altona Road",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS EXOTECH Automotive Pvt. Ltd.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive India Private Ltd.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "RNS 8, Renault Nissan Supplier Park, SIPCOT Industrial Growth Centre – Oragadam Vadakkupattu Village, Sriperumbudur Taluk, Kancheepuram District. Tamilnadu",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "32975, Industrial Road",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive, Inc.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive Mexico, S. de R.L. de C.V.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "Blvd. Campestre 208 Parque Industrial Server",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive Components (Jinan) Co., Ltd.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "VOSS Automotive Korea Office",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "© VOSS Automotive, Inc",
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "pass": 3
+   },
+   {
+    "quote": "Casestudy-Voss Automotive | Exponents",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive – ACT Expo 2019 – Long Beach, CA – Industry: Automotive",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "VOSS Automotive, Inc. is a global leader in developing tube connections for vehicle construction and mechanical engineering. They offer customized line and connection technology for the vehicle systems of tomorrow and supply solutions for the commercial vehicle, construction and agriculture equipment, and passenger car industries.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study for Voss AutomotiveI",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the first events of the year for Voss was the Advanced Clean Transportation (ACT) Expo 2019. The industry-leading event took place in Long Beach, California and welcomed more than 3,900 clean transportation stakeholders and over 950 registered fleet operators.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "And each of the exhibitor’s automotive displays were carefully placed to maximize standing and walking space as well as seating throughout the exhibit.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "The backlit walls and canopies created a bright and open environment where cage-style lamps hung from above, adding a special touch to the industrial theme of the booth. White vinyl flooring finished off the clean look that VOSS was hoping to achieve.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "With the help of Exponents, VOSS Automotive showcased a beautiful exhibit and had an overall great trade show experience. In fact, the exhibitor reached their goal of generating nearly 100 leads.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Innovation Meets Show-Floor Hospitality",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "As the global leader for smart fluid management systems for the automotive and industrial",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing industries, VOSS Automotive GmbH has a passion for innovation. With operations",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Picture Credit | VOSS Automotive GmbH, Wipperfürth, Germany. Used with permission.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Frank Hachenberg, Head IT Business Solutions, VOSS Automotive GmbH",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "industrial manufacturing",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "automotive and mechanical and",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Voss Automotive - IncFact",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile & Annual Report for Voss Automotive",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Fast Facts",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "332216 Saw Blade & Handtool Manufacturing",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "3363 Motor Vehicle Parts Manufacturing",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "811111 General Automotive Repair",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive's Annual Report & Profile shows critical firmographic facts:",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive's annual revenues are $10 - $100 million",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive is classified as operating in the Saw Blade & Handtool Manufacturing industry, NAICS Code 332216.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Voss Automotive's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive's Income Statement (based on Industry Averages)",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Market Share of Voss Automotive's Largest Competitors",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "A competitive analysis shows these companies are in the same general field as Voss Automotive, even though they may not compete head-to-head.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are similar in business line and location to Voss Automotive.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "Future Competition: Voss Automotive's Fastest Growing Competitors",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Voss Automotive and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Von den USA über Europa bis nach Indien, Südkorea, Japan und China – unsere Vertriebspartner für hydraulische Verbindungstechnik sind in über 50 Ländern präsent und bilden ein dichtes Netzwerk, das schnelle Lieferzeiten und lokal angepasste, erstklassige Services ermöglicht.",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "105-0014 Tokyo",
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "pass": 1
+   },
+   {
+    "quote": "The center of attention was the miniature VOSS car display, which was shipped in from Japan just in time for the start of the event. The 24/7 availability from the on-site Exponents Supervision team added to the seamless event experience for the exhibitor.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Du möchtest mit uns über eine Ausbildung sprechen? Du hast allgemeine Fragen zu deinen Karriere-Möglichkeiten oder zur Bewerbung? Dann schreib uns einfach eine E-Mail oder ruf uns an. Wir freuen uns auf dich!",
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | フォスジャパン VOSS Japan Ltd.製品用途 | フォスジャパン VOSS Japan Ltd.VOSS Automotive Image Brochureデカすぎ!? 全長5.9mのアメ車「ラム1500」が日本にやってくるVOSS Japan - LinkedIn 日本VOSSEN 】様のパーツの取扱いを始めました - 【公式】PARADE — VOSS Japan Automotive フォスジャパン オートモーティブ – Effiziente Systemlösungen für die internationale Nutzfahrzeug- und Pkw-Industrie sowie für den Offroad-Fahrzeug- und Motorenbau VOSS Japan Automotive フォスジャパン オートモーティブ – Eff",
+    "url": "https://www.vossjapan.com/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "Locations VOSS | VOSS - VOSS Automotive — VOSS Japan Ltd., with our engineering and logistic hub in Tokyo, is a leading supplier of high-quality line and connection solutions for fluid management systems, with a focus on innovative solutions for the automotive, off-road and energy storage sector.",
+    "url": "https://www.voss.net/en/company/about-us/locations/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: VOSS Automotive achieves smarter manufacturing ... — This enabled VOSS to gain actionable, real-time insights, standardize operations, and establish a scalable data infrastructure. The results included a more efficient and intelligent manufacturing process, with optimized data transfer and a stronger foundation for innovation. View this case study…",
+    "url": "https://www.casestudies.com/company/litmus-io/case-study/voss-automotive-replaces-four-steps-with-one-using-litmus",
+    "pass": 3
+   },
+   {
+    "quote": "Casestudy-Voss Automotive | Exponents — One of the first events of the year for Voss was the Advanced Clean Transportation (ACT) Expo 2019. The industry-leading event took place in Long Beach, California and welcomed more than 3,900 clean transportation stakeholders and over 950 registered fleet operators.",
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "VOSS Automotive – Company Profile & Market Insights – 2026 — Discover VOSS Automotive's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/voss-automotive",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Revenue, Growth & Competitor ProfileVOSS Automotive - Overview, News & Similar companies ...Voss Automotive Information - RocketReachVOSS Automotive: Revenue, Competitors, Alternatives - GrowjoVOSS Automotive Information - RocketReachVOSS Automotive - Overview, News & Similar companies ... — Nov 23, 2026 · A competitive analysis shows these companies are in the same general field a",
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "pass": 3
+   },
+   {
+    "quote": "VOSS Automotive - Overview, News & Similar companies ... — VOSS Automotive, Inc. is a leading tier one global supplier of innovative line and connection technology for vehicle systems. We offer an extensive portfolio of customized solutions for the commercial vehicle, construction, agriculture and passenger car industries.",
+    "url": "https://www.zoominfo.com/c/voss-automotive-inc/1153276671",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive Information - RocketReachVOSS Automotive: Revenue, Competitors, Alternatives - GrowjoVOSS Automotive Information - RocketReachVOSS Automotive - Overview, News & Similar companies ... — Voss Automotive is a Motor Vehicle Manufacturing company located in DE with $2 billion in revenue and 164 employees. Find top employees, contact details and business statistics at RocketReach. VOSS A",
+    "url": "https://rocketreach.co/voss-automotive-profile_b5c7fd94f42e0db3",
+    "pass": 3
+   },
+   {
+    "quote": "VOSS Automotive: Revenue, Competitors, Alternatives - Growjo — VOSS Automotive top competitors are Newmar Corporation, Bradley Chevrolet and Chief Collision Technology and they have annual revenue of $92.6M and 255 employees.",
+    "url": "https://growjo.com/company/VOSS_Automotive",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "VOSS Automotive - LinkedIn VOSS develops and produces innovative tube and connection systems for mobile and stationary applications.",
+    "url": "https://www.linkedin.com/company/voss-automotive-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Automotive - LinkedIn Voss Automotive | 2,596 followers on LinkedIn. VOSS is a reliable partner to vehicle manufacturing and mechanical engineering, providing line and connection technology in fluid systems.",
+    "url": "https://www.linkedin.com/company/voss-automotive",
+    "pass": 3
+   },
+   {
+    "quote": "Voss automotive Ltda | LinkedIn Voss automotive Ltda | 720 seguidores no LinkedIn. Parceira para a indústria automotiva brasileira fornecendo tecnologia em tubulações e conexões de sistemas fluídos. | Parceira para a...",
+    "url": "https://br.linkedin.com/company/voss-automotive-ltda",
+    "pass": 3
+   },
+   {
+    "quote": "VOSS Automotive México | LinkedIn VOSS Automotive México | 9143 seguidores en LinkedIn. En Voss Automotive nos dedicamos a la producción de conectores, válvulas, ensambles para sistemas de emisiones, fluidos, refrigeración,...",
+    "url": "https://mx.linkedin.com/company/voss-automotive-mexicosderl",
+    "pass": 3
+   },
+   {
+    "quote": "渡邉 聡 - VOSS Japan - 代表取締役CEO | LinkedInVOSSUSA.COM | A Global Leader in Custom Line and Connection…代表挨拶 | フォスジャパン VOSS Japan Ltd. | VOSS Japan会社概要 | フォスジャパン VOSS Japan Ltd.代表挨拶 | フォスジャパン VOSS Japan Ltd.Eduardo Vultorius - General Manager & Owner, NOMEN · Former ...Voss Automotive Management Team | Org Chart - RocketReach VOSS Japan - 代表取締役CEO · 職歴: VOSS Japan · 場所: 1086321 · LinkedInのつながり5人。 10億人の",
+    "url": "https://jp.linkedin.com/in/聡-渡邉-138869335",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "VOSS Automotive, Inc. | Fort Wayne IN - FacebookVoss Used Vehicles | Dayton OH - FacebookVOSS Automotive GmbH | Wipperfürth - FacebookThe Dalio Voss Group | Atlanta GA - FacebookThe late Hans Hermann Voss... - VOSS Automotive, Inc. | FacebookVoss Auto - FacebookVOSS Automotive, Inc. on Reels - Facebook At VOSS, our engineered air suspension solutions are designed with formed tubing, secure connect",
+    "url": "https://www.facebook.com/vossautomotiveinc/",
+    "pass": 3
+   },
+   {
+    "quote": "Voss Used Vehicles | Dayton OH - FacebookVOSS Automotive GmbH | Wipperfürth - FacebookThe Dalio Voss Group | Atlanta GA - FacebookThe late Hans Hermann Voss... - VOSS Automotive, Inc. | FacebookVoss Auto - FacebookVOSS Automotive, Inc. on Reels - Facebook Sep 14, 2026 · We’re proud to share that Voss Auto Network has been ranked #1 on the Dayton Business Journal's 2026 list of Dayton’s 55 Largest ",
+    "url": "https://www.facebook.com/vossauto/",
+    "pass": 3
+   },
+   {
+    "quote": "VOSS Automotive GmbH | Wipperfürth - FacebookThe Dalio Voss Group | Atlanta GA - FacebookThe late Hans Hermann Voss... - VOSS Automotive, Inc. | FacebookVoss Auto - FacebookVOSS Automotive, Inc. on Reels - Facebook Jul 1, 2026 · VOSS Automotive GmbH, Wipperfürth. 278 likes · 3 talking about this. International führender Hersteller von Fluidmanagementlösungen im Fahrzeugbau. The Dalio Voss Group, A",
+    "url": "https://www.facebook.com/voss.automotive.gmbh/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.voss.net/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voss.net/de/vertriebspartner-finden/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voss.net/de/karriere/kontakt-und-ansprechpartner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.vossjapan.com/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vossjapan.com/products/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/voss-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vossusa.com/connect/working-at-voss",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vossenwheels.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hoken-vos.socio-diversity.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/litmus-io/case-study/voss-automotive-replaces-four-steps-with-one-using-litmus",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/clevermethod/case-study/voss-manufacturing-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.exponents.com/case-study/voss-automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.verkada.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/voss-automotive",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/voss-automotive-inc/1153276671",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/voss-automotive-profile_b5c7fd94f42e0db3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/voss-automotive-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/voss-automotive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/voss-automotive-ltda",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/voss-automotive-mexicosderl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vossautomotiveinc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vossauto/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/voss.automotive.gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/聡-渡邉-138869335",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Voss Automotive 日本 導入",
+   "results": [
+    "https://www.voss.net/jp/company/about-us/locations/voss-in-japan/",
+    "https://www.vossjapan.com/company/outline.html",
+    "https://www.vossjapan.com/products/index.html",
+    "https://jp.linkedin.com/company/voss-japan",
+    "https://mj-parade.jp/【-vossen-】様のパーツの取扱いを始めました✨/",
+    "https://www.voss.net/media/downloads/unternehmensinformationen/VOSS_Company_Profile_JP.pdf",
+    "https://news.mynavi.jp/article/20261109-ram-1500/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Voss Automotive 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.voss.net/en/downloads/",
+    "https://www.vossusa.com/connect/working-at-voss",
+    "https://vossenwheels.com/",
+    "https://hoken-vos.socio-diversity.co.jp/",
+    "https://automotive.panasonic.com/en/corporate/about/officelist",
+    "https://goss.co.nz/",
+    "https://www.bos.de/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Voss Automotive Japan",
+   "results": [
+    "https://www.voss.net/jp/company/about-us/locations/voss-in-japan/",
+    "https://www.voss.net/en/company/about-us/voss-in-japan/",
+    "https://www.voss.net/en/company/about-us/locations/",
+    "https://www.voss.net/en/industry-solutions/industry/automobile/",
+    "https://www.vossjapan.com/company/outline.html",
+    "https://www.vossjapan.com/",
+    "https://www.vossjapan.com/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Voss Automotive manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/litmus-io/case-study/voss-automotive-replaces-four-steps-with-one-using-litmus",
+    "https://www.casestudies.com/company/clevermethod/case-study/voss-manufacturing-customer-case-study",
+    "https://www.exponents.com/case-study/voss-automotive/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_voss88_952321.pdf",
+    "https://briteomatic.com/wp-content/uploads/2025/09/BriteOMatic-Case-Study_Voss_FINAL.pdf",
+    "https://conceptltd.com/hubfs/Voss+Equipment+Case+Study-1.pdf",
+    "https://litmus.io/customers/voss-empowers-their-manufacturing-process-through-data-innovation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Voss Automotive white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.verkada.com/partners/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Voss Automotive founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/voss-automotive",
+    "https://incfact.com/company/vossautomotive-fortwayne-in/",
+    "https://www.zoominfo.com/c/voss-automotive-inc/1153276671",
+    "https://rocketreach.co/voss-automotive-profile_b5c7fd94f42e0db3",
+    "https://growjo.com/company/VOSS_Automotive",
+    "https://rocketreach.co/voss-automotive-profile_b7f5903dc25d6d63",
+    "https://www.zoominfo.com/c/voss-automotive-gmbh/1257807335"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Voss Automotive",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/urumaicizhi",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/miyu_voss/n/n0d266b635faf?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/deven_/n/n3ce2174c779c",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Voss Automotive",
+   "results": [
+    "https://x.com/Voss_Honda",
+    "https://x.com/vossauto",
+    "https://x.com/manheim_us",
+    "https://x.com/uncvoss/status/2109060407499321580",
+    "https://x.com/uncvoss/status/2097863125899046950",
+    "https://x.com/uncvoss/status/2100243310153453752",
+    "https://x.com/Ruebenhorst"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Voss Automotive",
+   "results": [
+    "https://www.linkedin.com/company/voss-automotive-gmbh",
+    "https://www.linkedin.com/company/voss-automotive",
+    "https://br.linkedin.com/company/voss-automotive-ltda",
+    "https://mx.linkedin.com/company/voss-automotive-mexicosderl",
+    "https://www.linkedin.com/company/voss-automotive-inc-",
+    "https://www.linkedin.com/company/voss-auto-network",
+    "https://www.linkedin.com/company/voss-va"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Voss Automotive",
+   "results": [
+    "https://www.facebook.com/vossautomotiveinc/",
+    "https://www.facebook.com/vossauto/",
+    "https://www.facebook.com/voss.automotive.gmbh/",
+    "https://www.facebook.com/otomos.co/about/",
+    "https://www.facebook.com/vossautomotiveinc/posts/the-late-hans-hermann-voss-believed-experience-plus-ideas-was-the-key-to-the-com/598560596048967/",
+    "https://www.facebook.com/100067323805733/",
+    "https://www.facebook.com/vossautomotiveinc/videos/1067050599047219/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Voss Automotive note 社長",
+   "results": [
+    "https://jp.linkedin.com/in/聡-渡邉-138869335",
+    "https://www.vossusa.com/",
+    "https://www.linkedin.com/posts/voss-japan_代表挨拶-フォスジャパンvoss-japan-ltd-activity-7275002470982983680-1KEs",
+    "https://www.vossjapan.com/company/outline.html",
+    "https://www.vossjapan.com/company/index.html",
+    "https://rocketreach.co/voss-automotive-management_b5c7fd94f42e0db3",
+    "https://www.linkedin.com/in/eduardo-vultorius-7a198a10"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Voss Automotive X 投稿",
+   "results": [
+    "https://www.voss.net/en/industry-solutions/industry/automobile/",
+    "https://www.vossusa.com/",
+    "https://vossauto.info/",
+    "https://www.vossusa.com/company/locations",
+    "https://www.voss.net/en/",
+    "https://www.vossusa.com/company/innovation",
+    "https://x.com/TuneK107/status/2119574826893652310"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

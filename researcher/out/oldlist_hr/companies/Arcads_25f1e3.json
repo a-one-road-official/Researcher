@@ -1,0 +1,1388 @@
+{
+ "name": "Arcads",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-04T21:50:34.626370+00:00",
+ "official_url": "https://www.arcads.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$16M",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "label": "1. Seed Round",
+    "value": "17-Sep-2025 $16.4M   Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/493724-53",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Arcads - Create winning ads with AI",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "talking-actor videos with your yearly plan.",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Arcads 3.0でwinning広告をつくる",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Arcadsには、AIを使った動画広告の作成、改良、公開に必要なものがすべて揃っています",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Stop procrastinating app",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot with AI 😍",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot withGlam AI 😍",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Want a visual like this for your product?Here’s your step-by-step 👇",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Struggling with procrastination and feeling stuck in a loop—especially with ADHD?",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Vaincre la procrastination ne devrait pas être difficile !",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "¡Superar la procrastinación no debería ser difícil!",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "AI Video Ads for Marketing Agencies | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Authentic AI UGC Ads for",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Stop procrastinating app",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot with AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot withGlam AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Want a visual like this for your product?Here’s your step-by-step 👇",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Struggling with procrastination and feeling stuck in a loop—especially with ADHD?",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Vaincre la procrastination ne devrait pas être difficile !",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "¡Superar la procrastinación no debería ser difícil!",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "AI Video Ads for Real Estate Agencies | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing Real Estate Agencies",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Stop procrastinating app",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot with AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot withGlam AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Want a visual like this for your product?Here’s your step-by-step 👇",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Struggling with procrastination and feeling stuck in a loop—especially with ADHD?",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Vaincre la procrastination ne devrait pas être difficile !",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "¡Superar la procrastinación no debería ser difícil!",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "AI Video Ads for E-commerce Brands | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "High-Converting AI UGC Ads for",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "Stop procrastinating app",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot with AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot withGlam AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "Want a visual like this for your product?Here’s your step-by-step 👇",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "Struggling with procrastination and feeling stuck in a loop—especially with ADHD?",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "Vaincre la procrastination ne devrait pas être difficile !",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "¡Superar la procrastinación no debería ser difícil!",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "AI Video Ads for SaaS Companies | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "AI Ads that Actually Convert for",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Stop procrastinating app",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot with AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot withGlam AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Want a visual like this for your product?Here’s your step-by-step 👇",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Struggling with procrastination and feeling stuck in a loop—especially with ADHD?",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Vaincre la procrastination ne devrait pas être difficile !",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "¡Superar la procrastinación no debería ser difícil!",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "AI App Install Video Ads for Mobile Apps | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "High-Converting AI UGC Ads for",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "Stop procrastinating app",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot with AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot withGlam AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "Want a visual like this for your product?Here’s your step-by-step 👇",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "Struggling with procrastination and feeling stuck in a loop—especially with ADHD?",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "Vaincre la procrastination ne devrait pas être difficile !",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "¡Superar la procrastinación no debería ser difícil!",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "AI Ads for Lead Gen and Service Businesses | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/lead-gen",
+    "pass": 1
+   },
+   {
+    "quote": "Engaging AI UGC Ads for",
+    "url": "https://www.arcads.ai/ja/industries/lead-gen",
+    "pass": 1
+   },
+   {
+    "quote": "Stop procrastinating app",
+    "url": "https://www.arcads.ai/ja/industries/lead-gen",
+    "pass": 1
+   },
+   {
+    "quote": "📸 Transform your photo into a professional photoshoot with AI 😍",
+    "url": "https://www.arcads.ai/ja/industries/lead-gen",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "AI Video Ads for Marketing Agencies | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "AI Video Ads for Real Estate Agencies | Arcads",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing Real Estate Agencies",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/lead-gen",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/insurance",
+    "pass": 1
+   },
+   {
+    "quote": "Make your brand pop with #glamai 😍",
+    "url": "https://www.arcads.ai/ja/industries/law-firms",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/lead-gen",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/insurance",
+    "pass": 1
+   },
+   {
+    "quote": "D2Cブランド、アプリスタジオ、リード獲得、グロース代理店",
+    "url": "https://www.arcads.ai/ja/industries/law-firms",
+    "pass": 1
+   },
+   {
+    "quote": "米国のD2Cブランドが、現地の撮影クルーを雇うことなく、フランス語やポルトガル語、日本語のネイティブな広告動画を即日展開します",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "変更後の日本語の読み方と口の動きは、書き出す前に確認できますか",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "Arcadsで日本語のせりふを変更したときに、口の動きや前後の間がどう変わるかは試していません",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Arcads – リアルな俳優とフォーマットを備えたAI動画広告 — Arcadsは、短いブリーフから、リアルなAI俳優、すぐに使えるフォーマット、キャプション、翻訳を備えた洗練された動画広告を作成します。 例をご覧になり、次のArcads広告を始めましょう。",
+    "url": "https://arcads.info/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads - Create winning ads with AI — より優れた動画広告を作成 人工知能を使って 何十ものツールを切り替えたり、複雑なタイムラインを使用したり、制作が遅くなったりすることはもうありません。 Arcadsには、AIを使った動画広告の作成、改良、公開に必要なものがすべて揃っています。",
+    "url": "https://www.arcads.ai/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads – 1,000人以上のアクターが出演するAI UGC動画広告 — Arcadsは短いブリーフから、1,000人以上のリアルなAIアクター、多言語ボイス、パフォーマンスマーケター向けの編集ツールを備えたUGCスタイルの動画広告を生成します。",
+    "url": "https://arcads.online/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads ― AI俳優で作る無料AI広告ジェネレーター — 新登場 ― AI Actors v2画像エンジンが稼働開始 → 無料で成果を出すAI広告を作成 Arcadsは一つのプロンプトから、フォトリアルなAI俳優とAI UGC広告を生み出します。 登録もクレジットも不要で、最初の広告クリエイティブを無料で生成できます。",
+    "url": "https://arcads.pro/ja",
+    "pass": 3
+   },
+   {
+    "quote": "AI広告｜広告コンセプトを丸ごと構築｜Arcads — 装飾されたストック写真ではなく、本物の切り口を持つAI広告を作りましょう。 Arcadsはテキストプロンプトから、AI俳優が登場するフォトリアルな広告クリエイティブを生成します。 無料・登録不要。",
+    "url": "https://arcads.pro/ja/features/ai-ads",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads - Create winning ads with AI — Get every credit for the year on day one, plus free images and talking-actor videos with your yearly plan. Use our library of 1,000+ Captivating AI Actors, or create your own AI Avatar. Forget switching between dozens of tools, complex timelines, and slow production.",
+    "url": "https://www.arcads.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads Revenue 2026: $15M, $16M Raised - getlatka.com — Arcads makes AI video ads: a brand writes a script and Arcads produces user-generated-style videos performed by AI actors, without hiring creators. Romain Torres and Dylan Fournier founded it in Paris in January 2024 and run it as co-CEOs.",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads Funding, Revenue & Investors — $16M Raised (2026 ... — Founded in 2023 and headquartered in Mont Saint Aignan, France, Arcads AI has raised a total of $16M in funding and is currently at the Seed stage. Notable investors include Eurazeo, Alpha Intelligence Capital, Sequoia Scout. The company has an estimated revenue of $5M+ ARR.",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads 2026 Company Profile: Valuation, Funding & Investors ...Arcads Revenue, Funding & Valuation - prospeo.ioArcads - 2026 Company Profile, Team, Funding & Competitors ...Arcads Revenue, Founders & Story — Case Study | IdeaIndexArcads Funding History: $16.0M | Indexed.vc — Information on valuation, funding, cap tables, investors, and executives for Arcads. Use the PitchBook Platform to explore t",
+    "url": "https://pitchbook.com/profiles/company/493724-53",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads Revenue, Funding & Valuation - prospeo.io — What are the revenues of Arcads? Arcads generates an estimated annual revenue of $171,110. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads - 2026 Company Profile, Team, Funding & Competitors ...Arcads Revenue, Founders & Story — Case Study | IdeaIndexArcads Funding History: $16.0M | Indexed.vc — Mar 3, 2026 · Arcads - About the company Arcads is a seed company based in Mont Saint Aignan (France), founded in 2023 by Romain Torres and Dylan Fournier. It operates as an AI-powered platform that enables users to create engaging vid",
+    "url": "https://tracxn.com/d/companies/arcads/__A-gYcQweGc0JYY5mmb8D7vFPvwZaxArR9DOIQgZHDEE",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Arcads Revenue 2026: $15M, $16M Raised",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads' annual revenue was $15M in April 2026. That is up 200% from $5M a year earlier.",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": ", level with 13 others. The list ranks the 1,290 companies Nathan Latka has interviewed by revenue.",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "All 6 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Arcads Reached $10M ARR and 6,000+ Customers in 20 Months (Interview with Co-Founder Romain Torres)",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Arcads Reached $6M ARR and 4,000 Paid Customers with a Team of 5 (Interview with Co-Founder Romain Torres)",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "$6M ARR",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue (2024)",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "$1M ARR",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads CEO, founders & employees",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Romain Torres founded Arcads in 2024 with Dylan Fournier and runs it as CEO. Arcads has 8 employees (November 2025).",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Arcads' revenue?",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads' annual revenue was",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Arcads have?",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of November 2025, as Romain Torres",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads Revenue: Bootstrapped to $10M ARR in 22 Months, Shown Live on a Revenue Dashboard",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "The Latka List ranks the private, operating companies Nathan Latka has interviewed by the latest revenue figure on each profile, reported or estimated; equal figures share a rank.",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads Funding, Revenue & Investors — $16M Raised (2026) | ToolJunction",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "The company has an estimated revenue of $5M+ ARR.",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "$5M+ ARR",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Arcads AI have?",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads AI has approximately 1-10 employees.",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "What is Arcads AI's estimated revenue?",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads AI has an estimated revenue of $5M+ ARR.",
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads has 11 total employees.",
+    "url": "https://pitchbook.com/profiles/company/493724-53",
+    "pass": 3
+   },
+   {
+    "quote": "What is Arcads’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/493724-53",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Arcads is",
+    "url": "https://pitchbook.com/profiles/company/493724-53",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Arcads",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Arcads?",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Arcads have?",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "創業からわずか20ヶ月足らずで、ARR（年間経常収益）$12Mの規模に到達しました",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "プロダクトなしの営業から始まり、社員10人でARR24億円に到達するまで｜ウマたん(上野佑馬) | 海外アプリ成功事例分析",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "プロダクトなしの営業から始まり、社員10人でARR24億円に到達するまで",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "2024年1月のローンチから初週で月$5K(80万円)、5ヶ月でARR $1M(1.6億円)、20ヶ月で$10M(16億円)、そして直近ではARR $15M(24億円)・有料顧客6,000社まで成長",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "フランス若者向けニュース配信「HelloFreshr」(20万ユーザー)、クリエイター向けオンラインコース販売ツール「Class Growth」(プラットフォーム経由で計$4M分のコースを販売し売却)、そして女性向けダイエットアプリ「WeFast」(100万DL超・ARR $1M超で2022年に売却)",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/493724-53",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Arcads: 撮影なしでUGC風動画を作る生成AIプラットフォーム Mar 16, 2026 · サービス詳細 Arcadsは、マーケターが「売れる広告」を量産するために設計されたSaaS（Software as a Service）型の動画生成プラットフォームです。 ユーザーは脚本を入力し、キャストを選ぶだけで、特定のターゲット層に刺さる動画を即座に入手できます。",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "UGC広告をAIで量産する「Arcads AI」。プロダクトなしの営業から始ま... Jul 19, 2026 · 「これだ」と思った彼はWeFastを売却し、UGC生成AIにフルベットする。 こうして生まれたのがArcadsなのだ。 💡プロダクトを作らず、まず「売った」 ただ彼は最初からプロダクトを作ることはしなかった。 ここがArcadsというプロダクトの一番スゴイところだ。",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "出演者に依頼する？ AIで作る？ 動画広告の発注前に見るArcadsの例｜... Arcadsで 同じ商品の説明を複数の台本で作る 場合も、先に決めたいのは「どの一文が変わるか」です。 終了日を読み上げるなら、発注時にたとえばこう聞けます。 「12月10日までです」を「12月15日までです」に変更する場合、どの範囲を生成し直しますか。",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Arcads: 撮影なしでUGC風動画を作る生成AIプラットフォーム｜生成AI事例集",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads: 撮影なしでUGC風動画を作る生成AIプラットフォーム",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads（運営会社は「FRESHR」。以降は、同社が提供するサービス名「Arcads」と表記します）は、テキストを入力するだけでUGC（User Generated Content：ユーザー生成コンテンツ）風の短尺動画広告を生成できる、マーケティング特化型の生成AIスタートアップです。従来、動画広告は「人を手配して撮影し、編集して納品する」工程が前提でしたが、Arcadsはその前提をソフトウェアで置き換え、動画制作を「量産可能な仕組み」へ転換しました。",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "Arcadsが狙うのは、研修動画や社内広報のようなフォーマル動画ではなく、TikTokやInstagramなどで効きやすい「生活感のあるUGC広告」です。広告に見えない自然さを再現しつつ、制作スピードと供給量を上げることで、パフォーマンスマーケティングの現場の制約を解消します。",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.arcads.ai/",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルマーケティング、特にTikTokやInstagram Reelsなどのショート動画領域において、マーケターは深刻なコンテンツ供給不足に直面しています。アルゴリズム型広告で成果を出し続けるには、同じ広告を何度も見せられるユーザーが広告に飽きて反応が落ちる「広告疲れ（アド・ファティーグ）」を避ける必要があります。そのために、トレンドに即応した「ユーザー生成コンテンツ（UGC）」風の動画を継続的に投下します。しかし、従来の人間を介した制作プロセスは、以下の構造的な限界を抱えています。",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "「物流（商品配送）」「キャスティング（出演者選定）」「制作（撮影・編集）」に数日から数週間を要し、高速なPDCAサイクルに対応できません。",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "1本あたり150ドル〜500ドル（約2万〜7万円）の制作費がかかり、複数のパターン（フックや訴求軸）をテストするための予算が肥大化します。",
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "pass": 3
+   },
+   {
+    "quote": "🎬UGC広告をAIで量産する「Arcads AI」。プロダクトなしの営業から始まり、社員10人でARR24億円に到達するまで｜ウマたん(上野佑馬) | 海外アプリ成功事例分析",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "🎬UGC広告をAIで量産する「Arcads AI」。プロダクトなしの営業から始まり、社員10人でARR24億円に到達するまで",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "ウマたん(上野佑馬) | 海外アプリ成功事例分析",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "台本を書いてAIアクターを選ぶだけで、インフルエンサーが撮ったようなUGC風ショート動画広告を量産できるAIツールだ。",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "2024年1月のローンチから初週で月$5K(80万円)、5ヶ月でARR $1M(1.6億円)、20ヶ月で$10M(16億円)、そして直近ではARR $15M(24億円)・有料顧客6,000社まで成長。月間10万本以上の動画が生成され、35言語に対応し、年間$100K(1600万円)以上払う大口顧客まで抱えている。",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "驚くべきはその体制。社員はわずか10人前後だ。1人あたり年商2億円超という、AI時代の「リーンユニコーン」の代表例である。",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "作ったのはフランス人起業家のRomain Torres(ロマン・トレス)氏と、共同創業者のDylan Fournier(ディラン・フルニエ)氏。",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "このプロダクトの最大の学びは、「プロダクトを作る前に売った」こと。そして「自社ツールで自社を宣伝する」自己増殖型のグロースだ。順に深堀っていきたい。",
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "pass": 3
+   },
+   {
+    "quote": "出演者に依頼する？ AIで作る？ 動画広告の発注前に見るArcadsの例｜みお📦フォ｜AIツール実験室",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "出演者に依頼する？ AIで作る？ 動画広告の発注前に見るArcadsの例",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "タンブラーのふたを開けるところを、短い動画で見せたい。ただ、動画の最後に入れるキャンペーンの終了日は、あとから変わるかもしれません。",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "この依頼なら、私ならまず、ふたが外れる瞬間は実物で撮ってもらい、終了日はあとで編集できるテロップにします。最初から最後まで一人の出演者に頼むかどうかは、声に出して伝えたい内容が決まってから考えます。",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "そう考えたきっかけは、同じ5秒の映像から、日付の違う2本を書き出してみたことでした。",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "まず、机の上に置いたタンブラーの画像を使って、WizstarのKling 4.0で5秒の縦型動画を試作しました。カメラは固定し、左手でカップを支え、右手で透明なふたの縁を持ち上げるように指示しました。",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "タンブラーの写真を最初のフレームに指定。最後の1秒は、ふたと飲み口の隙間が見える位置で手を止めるように指示しました。",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   },
+   {
+    "quote": "映像を止めて見ると、1.25秒あたりでは、右手の指がふたの縁にかかったところです。4秒あたりになると、右側だけが持ち上がり、ふたと飲み口の間に細い隙間が見えます。撮影を頼むときに見本として渡したいのは、この4秒目の画です。「ふたを開けてください」よりも、「隙間が見えたところで、手を少し止めてください」と伝えられます。",
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "arcads AI (@arcads_ai) / X Turn 1 ad into 100 variations with GPT 2 images ... using this Arcads workflow: > Takes one image as an input > Generates viral variations with proven templates > Scale your ad account Comment \"Arcads\" and I'll send you the workflow",
+    "url": "https://x.com/arcads_ai",
+    "pass": 3
+   },
+   {
+    "quote": "arcads.fun (@arcadsfun) / X introducing @arcadsfun - a social fantasy game where every X profile becomes a trading card that can participate in fantasy battles for a prize pot if clan tech is friend tech on robinhood chain, we're the fantasy top there we're also introducing $ARCADS, our native token",
+    "url": "https://x.com/arcadsfun",
+    "pass": 3
+   },
+   {
+    "quote": "arcads AI on X: \"introducing AI Short Drama Create cinematic ... introducing AI Short Drama Create cinematic AI Short Drama in one click Available today on arcads.ai 00:00 1:14 PM · Oct 8, 2026 · 131K",
+    "url": "https://x.com/arcads_ai/status/2108184380669673832",
+    "pass": 3
+   },
+   {
+    "quote": "arcads AI on X: \"The world best AI Image model is live on ... GPT Image 2.5 landing on Arcads makes it interesting to see what creators can build with it.",
+    "url": "https://x.com/arcads_ai/status/2098095621403996655",
+    "pass": 3
+   },
+   {
+    "quote": "arcads.fun (@arcadsfun) / X X is packed with user feedback on what everyone hates and wants fixed. that's why I'm taking @arcadsfun new vision and merging it with fantasy mechanics. Imagine social trading with NFTfi. watch me build $ARCADS to 10M",
+    "url": "https://x.com/arcadsfun",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "arcads AI - LinkedIn arcads AI | 9,751 followers on LinkedIn. Create winning ads with AI | Generate 100s of winning videos from text.",
+    "url": "https://www.linkedin.com/company/arcads-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Romain Torres - arcads.ai | LinkedInNilo Pacatang Jr. - arcads AI | LinkedInDylan Fournier - arcads.ai | LinkedInArcades Cinza - Founder | LinkedIn arcads.ai · Building in mobile · Expérience : Arcads AI · Formation : emlyon business school · Lieu : Paris · 500 relations ou plus sur LinkedIn. Consultez le profil de Romain Torres sur... I'm the kind of person who gets bothered when something could ",
+    "url": "https://fr.linkedin.com/in/romain-torres-arcads",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Arcadis North America | Highlands Ranch CO - FacebookArcads AI - FacebookArcads AI - FacebookFlippers Family Arcade Cheyenne | Cheyenne WY - FacebookArcadis | Amsterdam - FacebookArcades R Fun - FacebookArcadis - Facebook Oct 7, 2026 · Arcadis North America, Highlands Ranch. 3,520 followers · 66 were here. Arcadis is the leading global design and consultancy firm for natural and built assets. Arca",
+    "url": "https://www.facebook.com/ArcadisNorthAmerica/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads AI - Facebook Arcads AI. 20,252 followers · 2,637 talking about this. Create Winning Ads with AI Actors",
+    "url": "https://www.facebook.com/61560346726588/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcads AI - Facebook Nov 13, 2025 · Arcads AI. 1,152 likes · 2,453 talking about this. Create Winning Ads with AI Actors",
+    "url": "https://www.facebook.com/p/Arcads-AI-61560346726588/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.arcads.ai/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/marketing-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/real-estate-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/e-commerce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/mobile-apps",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/lead-gen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/insurance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arcads.ai/ja/industries/law-firms",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://arcads.info/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arcads.online/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arcads.pro/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/TOYO%E3%82%A4%E3%83%8E%E3%83%99%E3%83%83%E3%82%AF%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tsunagujapan.com/japanese-arcades/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.travel/en/guide/game-centers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thearcadejapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japaneserituals.com/game-center-culture/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arcadebeauty.com/capabilities/bulk-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/arcade/case-study/how-a-premier-retailer-significantly-increased-sales-using-gamification",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verkada.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/arcads.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tooljunction.io/ai-tools/arcads/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/493724-53",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/arcads-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gen_ai/n/na14dc197fbf9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/indiehacker/n/n90145f8eb06c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mionohako/n/n554bc11560f6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/arcads_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arcadsfun",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arcads_ai/status/2108184380669673832",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arcads_ai/status/2098095621403996655",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/arcads-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/romain-torres-arcads",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArcadisNorthAmerica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61560346726588/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Arcads-AI-61560346726588/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arcadsfun",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arcads_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Arcads 日本 導入",
+   "results": [
+    "https://arcads.info/ja/",
+    "https://www.arcads.ai/ja",
+    "https://arcads.online/ja/",
+    "https://arcads.pro/ja",
+    "https://arcads.pro/ja/features/ai-ads",
+    "https://aitorisetsu.me/arcads-manual/",
+    "https://stripe.com/jp/customers/arcads"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arcads 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/TOYOイノベックス",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.arcadia.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arcads Japan",
+   "results": [
+    "https://www.tsunagujapan.com/japanese-arcades/",
+    "https://www.japan.travel/en/guide/game-centers/",
+    "https://www.thearcadejapan.com/",
+    "https://japaneserituals.com/game-center-culture/",
+    "https://www.ranker.com/list/coolest-japanese-arcades/tamar-altebarmakian",
+    "https://japantravel.navitime.com/en/area/jp/guide/NTJarticle0024-en/",
+    "https://www.tokyotourism.org/tokyo-arcades/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arcads manufacturing customer case study",
+   "results": [
+    "https://arcadebeauty.com/capabilities/bulk-manufacturing/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.arcads.ai/",
+    "https://www.casestudies.com/company/arcade/case-study/how-a-premier-retailer-significantly-increased-sales-using-gamification",
+    "https://www.palantir.com/docs/foundry/use-case-examples/optimizing-production-with-erp-data-across-the-supply-chain",
+    "https://arcadebeauty.com/",
+    "https://www.youtube.com/watch?v=JH_rD5CQkLk",
+    "https://www.arcads.ai/usecases",
+    "https://www.casestudies.com/company/arcade-studios/case-study/rachel-saunders-ceramics-customer-case-study",
+    "https://www.ideaindex.so/case-studies/arcads"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Arcads white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.verkada.com/partners/",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arcads founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/arcads.ai",
+    "https://www.tooljunction.io/ai-tools/arcads/company",
+    "https://pitchbook.com/profiles/company/493724-53",
+    "https://prospeo.io/c/arcads-revenue",
+    "https://tracxn.com/d/companies/arcads/__A-gYcQweGc0JYY5mmb8D7vFPvwZaxArR9DOIQgZHDEE",
+    "https://www.ideaindex.so/case-studies/arcads",
+    "https://indexed.vc/companies/arcads"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Arcads",
+   "results": [
+    "https://note.com/gen_ai/n/na14dc197fbf9",
+    "https://note.com/indiehacker/n/n90145f8eb06c",
+    "https://note.com/mionohako/n/n554bc11560f6",
+    "https://note.com/seigo77",
+    "https://note.com/deepthinker/n/nbbebab695ed5?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Arcads",
+   "results": [
+    "https://x.com/arcads_ai",
+    "https://x.com/arcadsfun",
+    "https://x.com/arcads_ai/status/2108184380669673832",
+    "https://x.com/arcads_ai/status/2098095621403996655",
+    "https://x.com/arcads_ai/status/2088234186477813972",
+    "https://x.com/arcads_ai/status/2103100083566731729",
+    "https://x.com/arcadisglobal"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Arcads",
+   "results": [
+    "https://www.linkedin.com/company/arcads-ai",
+    "https://www.linkedin.com/company/arcadis/",
+    "https://ca.linkedin.com/company/arcadis",
+    "https://fr.linkedin.com/in/romain-torres-arcads",
+    "https://ph.linkedin.com/in/nilo-pacatang-jr",
+    "https://fr.linkedin.com/in/dylan-fournier-732b1972",
+    "https://jm.linkedin.com/in/arcades-cinza",
+    "https://ph.linkedin.com/company/arcadis"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com Arcads",
+   "results": [
+    "https://www.facebook.com/ArcadisNorthAmerica/",
+    "https://www.facebook.com/61560346726588/",
+    "https://www.facebook.com/p/Arcads-AI-61560346726588/",
+    "https://www.facebook.com/flipperscheyenne/directory_contact_info/",
+    "https://www.facebook.com/ArcadisGlobal/",
+    "https://www.facebook.com/ArcadesRFun/",
+    "https://www.facebook.com/p/Arcadis-100068177324890/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arcads note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://www.cbinsights.com/company/arcads/people",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arcads X 投稿",
+   "results": [
+    "https://x.com/arcadsfun",
+    "https://x.com/arcads_ai",
+    "https://www.arcads.ai/",
+    "https://arcads.pro/ja",
+    "https://help.arcads.ai/en/articles/17350051-arcads-faq",
+    "https://help.arcads.ai/en/",
+    "https://aitorisetsu.me/arcads-manual/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部36頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

@@ -8,94 +8,411 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-02T14:59:37.411483+00:00",
+ "researched_at": "2026-12-04T21:37:33.801424+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
-  "pass3": []
+  "pass3": [
+   {
+    "url": "https://note.com/nabana_cs/n/n36496cf88541",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/major_marten5031/n/n2b49490f731c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/versaroc_ebuchi/n/n5c9db279221f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/smallbiz_update/n/nce83cf9b436b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dairynote/n/n6fa6471a01ef",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eager_bonobo1325/n/naf0127a20bc7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.goo-net.com/kaitori/magazine/satei-knowhow/9011/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kei_yoko/n/n5dd1f1ca5fd1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.help-note.com/hc/ja/articles/16143464838681-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/rapidom_official/n/n90b010552932",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nextage.jp/sell_guide/info/184949/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tsukurun_d7/n/ncb9befbb3716",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dx-promotion.aimos.jp/blog/inspection-data-missing-results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dx.nsw.co.jp/column/11918/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dfct.daikinaircon.com/check/help/manual.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://at-pocket.com/plugin/usecases/facility-inspection-completion-signature/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.optim.co.jp/optim-biz-premium/cybersecurity-navi/articles/backup-restore-test.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lefixea.jp/articles/lrtk_all1454",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.optim.co.jp/optim-support-and-growth-portal/blog/inspection-digitalization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gsi.go.jp/common/000260369.pdf",
+    "status": "network_error:ConnectTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://biz.nuro.jp/column/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metal-rfid.vertexgrp.co.jp/jirei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cyber.go.jp/pdf/policy/inquiry/taioujirei_beta.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://lefixea.jp/articles/lrtk-seo2-slope-inspection-0141",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.collibra.com/blog/the-6-dimensions-of-data-quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edm-1.itrcweb.org/analytical-data-quality-review/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10646672/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2444569X24001379",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/think/topics/data-integrity-vs-data-quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hud.gov/sites/documents/33001cioh.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
  },
  "search_log": [
   {
    "query": "受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117） site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/nabana_cs/n/n36496cf88541",
+    "https://note.com/major_marten5031/n/n2b49490f731c",
+    "https://note.com/versaroc_ebuchi/n/n5c9db279221f",
+    "https://note.com/smallbiz_update/n/nce83cf9b436b",
+    "https://note.com/dairynote/n/n6fa6471a01ef",
+    "https://note.com/eager_bonobo1325/n/naf0127a20bc7",
+    "https://note.com/syotyo_builmen/n/nb1de53cf0477",
+    "https://note.com/rapidom_official/n/n90b010552932",
+    "https://note.com/claudegptai/n/n96352d309114",
+    "https://note.com/massets/n/nb23e0b543f5b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/nabana_cs/n/n36496cf88541",
+    "https://note.com/major_marten5031/n/n2b49490f731c",
+    "https://note.com/eager_bonobo1325/n/naf0127a20bc7",
+    "https://www.goo-net.com/kaitori/magazine/satei-knowhow/9011/",
+    "https://note.com/kei_yoko/n/n5dd1f1ca5fd1",
+    "https://www.help-note.com/hc/ja/articles/16143464838681-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9",
+    "https://note.com/rapidom_official/n/n90b010552932",
+    "https://www.nextage.jp/sell_guide/info/184949/",
+    "https://note.com/tsukurun_d7/n/ncb9befbb3716",
+    "https://note.com/bright_bear371/n/n12526b839954"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://dx-promotion.aimos.jp/blog/inspection-data-missing-results/",
+    "https://dx.nsw.co.jp/column/11918/",
+    "https://dfct.daikinaircon.com/check/help/manual.html",
+    "https://at-pocket.com/plugin/usecases/facility-inspection-completion-signature/",
+    "https://www.optim.co.jp/optim-biz-premium/cybersecurity-navi/articles/backup-restore-test.html",
+    "https://lefixea.jp/articles/lrtk_all1454",
+    "https://users.soracom.io/ja-jp/architecture-center/communication-security-access-control/data-sharing-and-retention/",
+    "https://www.ppc.go.jp/personalinfo/legal/leakAction/",
+    "https://it-trend.jp/my-number_security/article/460-15358",
+    "https://www.ripla.co.jp/blog/data/data-analytics-guide-2/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.optim.co.jp/optim-support-and-growth-portal/blog/inspection-digitalization/",
+    "https://dx.nsw.co.jp/column/11918/",
+    "https://dx-promotion.aimos.jp/blog/inspection-data-missing-results/",
+    "https://www.gsi.go.jp/common/000260369.pdf",
+    "https://at-pocket.com/plugin/usecases/facility-inspection-completion-signature/",
+    "https://biz.nuro.jp/column/089/",
+    "https://metal-rfid.vertexgrp.co.jp/jirei/",
+    "https://www.cyber.go.jp/pdf/policy/inquiry/taioujirei_beta.pdf",
+    "https://lefixea.jp/articles/lrtk-seo2-slope-inspection-0141",
+    "https://prtimes.jp/main/html/rd/p/000000131.000185093.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "verification handbook data quality completeness duplicates integrity check investigative",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.collibra.com/blog/the-6-dimensions-of-data-quality",
+    "https://edm-1.itrcweb.org/analytical-data-quality-review/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10646672/",
+    "https://www.sciencedirect.com/science/article/pii/S2444569X24001379",
+    "https://www.ibm.com/think/topics/data-integrity-vs-data-quality",
+    "https://www.hud.gov/sites/documents/33001cioh.pdf",
+    "https://www.6sigma.us/six-sigma-in-focus/dimensions-of-data-quality/",
+    "https://data.org/guides/how-to-improve-data-quality-through-validation-and-quality-checks/",
+    "https://lakefs.io/data-quality/data-integrity-vs-data-quality/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "site:note.com 受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/nabana_cs/n/n36496cf88541",
+    "https://note.com/major_marten5031/n/n2b49490f731c",
+    "https://note.com/versaroc_ebuchi/n/n5c9db279221f",
+    "https://note.com/smallbiz_update/n/nce83cf9b436b",
+    "https://note.com/dairynote/n/n6fa6471a01ef",
+    "https://note.com/eager_bonobo1325/n/naf0127a20bc7",
+    "https://note.com/syotyo_builmen/n/nb1de53cf0477",
+    "https://note.com/claudegptai/n/n96352d309114",
+    "https://note.com/massets/n/nb23e0b543f5b",
+    "https://note.com/veritaschain/n/n3e0e391f5196"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "site:x.com 受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://help.x.com/ja/rules-and-policies/data-processing-legal-bases",
+    "https://help.x.com/ja/managing-your-account/accessing-your-x-data",
+    "https://x.com/shacho_meshi/status/2125478098732765245",
+    "https://x.com/shotatykr/status/2117110577361510434",
+    "https://x.com/moneytreejp",
+    "https://x.com/shacho_meshi/status/2127915106012962865",
+    "https://x.com/shacho_meshi/status/2125382172538191972",
+    "https://x.com/tetumemo/article/2098656305309421766",
+    "https://x.com/KagawaTomo/status/2124410327983132688",
+    "https://x.com/hakky_kazumasa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "site:linkedin.com 受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/learning/learning-data-analytics-1-foundations-21067048/4230511",
+    "https://jp.linkedin.com/learning/boosting-your-productivity-with-chatgpt-work/17640067",
+    "https://jp.linkedin.com/learning/learning-data-analytics-1-foundations-21067048/4228818",
+    "https://jp.linkedin.com/pulse/how-implement-clause-85-iso-9001-production-service-danny-lee-pcqi-skcje?tl=ja",
+    "https://jp.linkedin.com/pulse/new-engineering-risk-agent-written-code-evidence-trail-yadav-dncjf?tl=ja",
+    "https://jp.linkedin.com/directory/posts/j",
+    "https://jp.linkedin.com/in/katsuyuki-toda-b92a2045",
+    "https://www.linkedin.com/in/noboru-gunji-39aa5921/",
+    "https://jp.linkedin.com/in/say24",
+    "https://jp.linkedin.com/in/masuo-shiraiwa-71b0681b2"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/MetaJapan/videos/facebook%E3%82%84instagram%E3%81%8B%E3%82%89%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/324044989983780/",
+    "https://www.facebook.com/PsManagement.co.jp/posts/%E5%AE%89%E5%85%A8%E6%B4%BB%E5%8B%95%E3%82%92%E4%BD%95%E5%9B%9E%E3%82%84%E3%81%A3%E3%81%9F%E3%81%8B%E3%81%A0%E3%81%91%E3%81%A7%E8%A6%8B%E3%81%A6%E3%81%84%E3%82%8B%E3%81%A8%E7%8F%BE%E5%A0%B4%E3%81%A7%E4%BD%95%E3%81%8C%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%8B%E3%81%8C%E8%A6%8B%E3%81%88%E3%81%AB%E3%81%8F%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-11%E6%9C%882%E6%97%A5%E3%81%AB%E5%85%AC%E9%96%8B%E3%81%97%E3%81%9Fforestry-insight%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%A7%E3%81%AF%E5%89%8D%E5%9B%9E%E3%81%AE%E6%9E%97%E6%A5%AD%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%9C/1720308426772328/",
+    "https://www.facebook.com/GiGWorksAddValue/",
+    "https://www.facebook.com/iuhwemccm/posts/%E7%8F%BE%E5%9C%A8%E3%83%8F%E3%83%B3%E3%82%AC%E3%83%AA%E3%83%BC%E3%81%8B%E3%82%89%E6%9D%A5%E3%81%9F%E5%8C%BB%E5%AD%A6%E7%94%9F%E3%81%8C%E5%BD%93%E7%A7%91%E3%81%A7%E7%A0%94%E4%BF%AE%E4%B8%AD%E3%81%A7%E3%81%99%E9%9D%9E%E5%B8%B8%E3%81%AB%E6%84%8F%E6%AC%B2%E7%9A%84%E3%81%A7%E6%AF%8E%E6%97%A5%E7%9C%9F%E5%89%A3%E3%81%AA%E7%9C%BC%E5%B7%AE%E3%81%97%E3%81%A7%E7%8F%BE%E5%A0%B4%E3%81%AE%E8%A8%BA%E7%99%82%E3%82%92%E8%A6%8B%E5%AD%A6%E3%81%97%E7%A9%8D%E6%A5%B5%E7%9A%84%E3%81%AB%E8%B3%AA%E5%95%8F%E3%82%92%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%99%E7%A7%81%E3%81%9F%E3%81%A1%E3%82%82%E8%8B%B1%E8%AA%9E%E3%81%A7%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E9%80%9A%E3%81%98/1666931405220837/",
+    "https://www.facebook.com/photo.php?fbid=1679849803928997&set=a.209899184257407&type=3",
+    "https://www.facebook.com/psc.maxx/posts/%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96gmail%E3%81%8C%E6%BF%80%E5%A4%89%E6%9C%80%E6%96%B0gemini-3ai-inbox%E3%81%A7%E3%83%A1%E3%83%BC%E3%83%AB%E5%87%A6%E7%90%86%E3%81%8C%E5%8A%87%E7%9A%84%E6%99%82%E7%9F%AD%E3%81%AB%E3%81%AA%E3%82%8B%E8%A3%8F%E6%8A%80%EF%B8%8F%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%95%E3%82%93%E3%81%A7%E3%81%99%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E5%A7%AB%E8%B7%AF%E3%81%AE%E6%9D%BE%E6%9C%AC%E3%81%A7%E3%81%99%E5%85%88%E3%81%BB%E3%81%A9%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/1709444157851687/",
+    "https://www.facebook.com/iuhwemccm/",
+    "https://www.facebook.com/pmsc2013/?locale=zh_TW",
+    "https://www.facebook.com/groups/971634646992841/",
+    "https://www.facebook.com/furuyafumitaka/?locale=ja_JP"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/major_marten5031/n/n2b49490f731c",
+    "https://note.com/saborikeiri/n/n9a4d1d426206",
+    "https://note.com/eager_bonobo1325/n/naf0127a20bc7",
+    "https://note.com/rapidom_official/n/n90b010552932",
+    "https://www.goo-net.com/kaitori/magazine/satei-knowhow/9011/",
+    "https://note.com/calm_yak830/n/n4053da0ea9f2",
+    "https://bioanalysisforum.jp/images/2024_15thJBFS/D2-A3-01_JBF15_Tadahiro_Yoshiyama.pdf",
+    "https://note.com/aishigoto_studio/n/n37e58c7f8709",
+    "https://terms.help-note.com/hc/ja/articles/44948981050649-%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
+    "https://kazumarudrive.hatenablog.com/entry/2026/12/02/122923"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://help.x.com/ja/managing-your-account/how-to-download-your-x-archive",
+    "https://cantik.co.jp/syukyaku/a-sns-068.html",
+    "https://note.com/fugusaka/n/n13e9717cd238",
+    "https://cacco.co.jp/frauddetection/media/for-consumers/20134/",
+    "https://programming-zero.net/twitter-image-posts-data-manual/",
+    "https://isecj.jp/blog/x-api-account-posts/",
+    "https://curve.co.jp/column/x-measurement/",
+    "https://lp.yoom.fun/blog-posts/onedrive-to-x-oauth-data-sync-workflow",
+    "https://thunderbit.com/ja/blog/master-twitter-data-collection",
+    "https://note.com/shuntaro_ai/n/n3e7a270f0b68"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "verification handbook data quality completeness duplicates integrity check investigative site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/top-content/technology/iot-security-protocols/data-integrity-verification-methods/",
+    "https://www.linkedin.com/top-content/supply-chain-management/ensuring-data-quality/key-principles-for-high-quality-data/",
+    "https://www.linkedin.com/top-content/technology/best-practices-in-technology/best-practices-for-data-validation-methods/",
+    "https://www.linkedin.com/top-content/technology/database-management-systems/data-integrity-management/",
+    "https://www.linkedin.com/top-content/supply-chain-management/ensuring-data-quality/factors-that-determine-data-trustworthiness/",
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/maintaining-data-integrity-throughout-the-research-process/",
+    "https://www.linkedin.com/top-content/supply-chain-management/ensuring-data-quality/accelerating-data-integrity-verification/",
+    "https://www.linkedin.com/top-content/supply-chain-management/ensuring-data-quality/how-to-ensure-data-accuracy-in-organizations/",
+    "https://www.linkedin.com/advice/0/what-process-establishing-data-quality-rules-validation",
+    "https://www.linkedin.com/pulse/bad-data-big-decisions-how-integrity-breakdowns-lead-andre-bnv7e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ0頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ0頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ0頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ0頁・検索12回）",
-  "実例": "記載なし（読んだ0頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-09T01:57:39.110490+00:00"
 }

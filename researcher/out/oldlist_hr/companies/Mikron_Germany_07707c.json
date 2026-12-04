@@ -1,0 +1,441 @@
+{
+ "name": "Mikron Germany",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T21:45:54.720927+00:00",
+ "official_url": "https://www.mikron.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Creating value with passion for precision",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Mikron is the leading partner for high performance production systems to manufacture complex and precise components in high volumes.",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The Mikron Group develops, produces and markets highly precise, productive and adaptable automation solutions, machining systems and cutting tools. Rooted in the Swiss culture of innovation, Mikron is a global partner to companies in the pharmaceutical, medtech, consumer goods, automotive, and general engineering industries.",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The Mikron Group enables its customers to increase quality and industrial productivity. The Group has over 100 years of experience, state-of-the-art technologies, and a global service.",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Mikron’s global footprint allows for a wide range of career opportunities in a variety of positions. Which one is right for you?",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Mikron Tool is working worldwide with various partner companies. This way, we guarantee a representatives network in the entire world.",
+    "url": "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "pass": 3
+   },
+   {
+    "quote": "All partners are technically trained by us, they know our products in detail - a competent technical support is assured.",
+    "url": "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "pass": 3
+   },
+   {
+    "quote": "Production and International Sales",
+    "url": "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "pass": 3
+   },
+   {
+    "quote": "1090 Pratt Blvd.",
+    "url": "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The Mikron Group develops, produces and markets highly precise, productive and adaptable automation solutions, machining systems and cutting tools. Rooted in the Swiss culture of innovation, Mikron is a global partner to companies in the pharmaceutical, medtech, consumer goods, automotive, and general engineering industries.",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The Mikron Group enables its customers to increase quality and industrial productivity. The Group has over 100 years of experience, state-of-the-art technologies, and a global service.",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for manufacturing excellence",
+    "url": "https://www.mikron.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Mikron Corp. Monroe, Plant Illinois",
+    "url": "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mikron.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.innovationnewsnetwork.com/japan-germany-partnership-to-advance-semiconductor-research/74471/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.micron.com/news/press-release/2023/Micron-to-Bring-EUV-Technology-to-Japan-Advancing-Next-Generation-Memory-Manufacturing-05-17-2023/default.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reuters.com/world/asia-pacific/micron-invest-96-billion-japan-build-ai-memory-chip-plant-nikkei-reports-2025-11-29/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://globaldeal.io/finder/ja/articles/germany-japan-medtech-market-entry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mikron/?trk=organization-update_share-update_actor-text",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.micron.com/sales-support/sales-network/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mikrontool.com/en/News-Events/News/Mikron-Tool-and-NS-TOOL-reinforced-alliance-North-American-precision",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/mikron",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.wherescape.com/case-studies/micron/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.micron.com/about/blog/company/partners/micron-uses-data-and-artificial-intelligence-to-see-hear-feel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.micronsolutions.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.micron.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mikrontool.com/en/Inside-Mikron-tool/Careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/mikron",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.six-group.com/dam/download/the-swiss-stock-exchange/listing/equity/research-reports/september25-mikron-edison-en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/mikron/__uH3Lgma3H-o5tju6zFugq4qC1mN_XOftZtq-Sl6kh8A",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mikron Germany 日本 導入",
+   "results": [
+    "https://www.innovationnewsnetwork.com/japan-germany-partnership-to-advance-semiconductor-research/74471/",
+    "https://investors.micron.com/news/press-release/2023/Micron-to-Bring-EUV-Technology-to-Japan-Advancing-Next-Generation-Memory-Manufacturing-05-17-2023/default.aspx",
+    "https://www.reuters.com/world/asia-pacific/micron-invest-96-billion-japan-build-ai-memory-chip-plant-nikkei-reports-2025-11-29/",
+    "https://globaldeal.io/finder/ja/articles/germany-japan-medtech-market-entry",
+    "https://technology-products.dksh.jp/brand/mikron/",
+    "https://www.investmentmonitor.ai/news/micron-japanese-chip-plant-expansion/",
+    "https://www.rieti.go.jp/users/iwamoto-koichi/serial/171.html",
+    "https://asia.nikkei.com/business/tech/semiconductors/micron-to-invest-9.6bn-in-western-japan-to-make-ai-memory-chips",
+    "https://www.semicone.com/article-295.html",
+    "https://www.mikron.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Mikron Germany 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.mikron.com/en/machining/inside/locations",
+    "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "https://jp.linkedin.com/company/mikron/?trk=organization-update_share-update_actor-text",
+    "https://jp.micron.com/sales-support/sales-network/authorized-distributors",
+    "https://metoree.com/companies/1653/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2188",
+    "https://www.mikron.com/en/machining/inside/locations/germany-rottweil",
+    "https://www.machinetools.com/en/brands/mikron",
+    "https://technology-products.dksh.jp/brand/mikron/",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mikron Germany Japan",
+   "results": [
+    "https://www.mikron.com/en/group",
+    "https://us.mikrontool.com/en/News-Events/News/Mikron-Tool-and-NS-TOOL-reinforced-alliance-North-American-precision",
+    "https://www.linkedin.com/company/mikron",
+    "https://www.mikron.com/en/group/inside/locations",
+    "https://www.youtube.com/Mikrongroup",
+    "https://www.limzmachinery.com/new-machinery/p/mikron",
+    "https://www.edisongroup.com/research/high-precision-manufacturing-solutions-specialist/BM-2134/",
+    "https://www.instagram.com/mikron.machining/",
+    "https://en.wikipedia.org/wiki/Micron_Memory_Japan",
+    "https://www.mikron.com/en/machining/inside/locations"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mikron Germany manufacturing customer case study",
+   "results": [
+    "https://www.wherescape.com/case-studies/micron/",
+    "https://www.micron.com/about/blog/company/partners/micron-uses-data-and-artificial-intelligence-to-see-hear-feel",
+    "https://www.micronsolutions.com/case-studies",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.edisongroup.com/research/high-precision-manufacturing-solutions-specialist/BM-2134/",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://www.mdpi.com/1999-5903/15/9/282",
+    "https://www.mikronmfg.com/projects"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mikron Germany white label OR reseller OR partner program",
+   "results": [
+    "https://www.mikron.com/en/automation",
+    "https://www.micron.com/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.mikrontool.com/en/Inside-Mikron-tool/Careers",
+    "https://www.youtube.com/watch?v=zto6ScgANZY",
+    "https://www.linkedin.com/company/mikron",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://imicron.com/products/reseller-program/",
+    "https://manavmarketing.com/mikron/",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mikron Germany founded funding employees revenue",
+   "results": [
+    "https://www.mikron.com/en/group/media/press/mikron-increases-operating-profit-margin-103-0",
+    "https://www.owler.com/company/mikron",
+    "https://www.six-group.com/dam/download/the-swiss-stock-exchange/listing/equity/research-reports/september25-mikron-edison-en.pdf",
+    "https://tracxn.com/d/companies/mikron/__uH3Lgma3H-o5tju6zFugq4qC1mN_XOftZtq-Sl6kh8A",
+    "https://www.linkedin.com/company/mikron",
+    "https://finance.yahoo.com/quote/MIKN.SW/",
+    "https://www.edisongroup.com/research/high-precision-manufacturing-solutions-specialist/BM-2134/",
+    "https://www.eqs-news.com/company/mikron-holding-ag/info/5bfaf24e-ea7c-11e8-902f-2c44fd856d8c",
+    "https://www.youtube.com/watch?v=zto6ScgANZY",
+    "https://en.wikipedia.org/wiki/Mikron_Holding"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Mikron Germany",
+   "results": [
+    "https://note.com/better_equation/n/n0b894f3de0d5?hl=en",
+    "https://note.com/btobmarketing/n/ne54e1bae96ca",
+    "https://note.com/nn1112/n/n5eecdc39a6a6",
+    "https://note.com/hirokimiyano/n/n5824a749948a",
+    "https://note.com/aratama315/n/nf7e42acfa70e",
+    "https://note.com/astro_dialog/n/n9f79b570118b",
+    "https://note.com/duraron/n/nfdd6af8083e5",
+    "https://note.com/closer_okutec/n/n3d2039071c63",
+    "https://note.com/nn1112/n/n0502dfcb81d5",
+    "https://note.com/aratama315/n/ne5aa225b3b96"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Mikron Germany",
+   "results": [
+    "https://x.com/MikronGroup",
+    "https://x.com/schresources",
+    "https://x.com/ogawa_tter/status/1801979590375887048",
+    "https://x.com/ogawa_tter/status/1633066453669904385",
+    "https://x.com/Jeff21461?lang=de",
+    "https://x.com/ogawa_tter/status/1671413050686197760",
+    "https://x.com/kegasa2007/status/2030253848812835304",
+    "https://x.com/bneeditor/status/2117359566119657641",
+    "https://x.com/hanemach?lang=ar",
+    "https://x.com/polidemitolog/status/2063726984509665670"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Mikron Germany",
+   "results": [
+    "https://www.linkedin.com/company/mikron",
+    "https://tz.linkedin.com/company/mikron",
+    "https://ch.linkedin.com/in/philippe-wirth-7057076",
+    "https://www.linkedin.com/company/mikron-tool",
+    "https://www.linkedin.com/company/elfi-strategic-partners",
+    "https://www.linkedin.com/company/mikron-automation",
+    "https://www.linkedin.com/in/massimiliano-domeniconi-14909720",
+    "https://in.linkedin.com/company/mikron-tools-private-limited",
+    "https://www.linkedin.com/in/flavio-pointet-a7541a38",
+    "https://de.linkedin.com/company/mikron"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Mikron Germany",
+   "results": [
+    "https://www.facebook.com/okmmetaldetectors/videos/-inside-okm-ceo-qa-with-stephan-grundhow-do-you-turn-made-in-germany-into-a-real/1189969093306981/",
+    "https://www.facebook.com/MarcosTrucksPage/posts/man-f2000-mikron-transport-bosnia-062005/2897783146918800/",
+    "https://www.facebook.com/p/Mikron-100054364654163/",
+    "https://www.facebook.com/p/Mikron-Industrial-Supply-61557650549392/",
+    "https://www.facebook.com/promicronGmbH/",
+    "https://www.facebook.com/p/Computer-setworks-Mikron-LT-100027332361561/",
+    "https://www.facebook.com/theoninternational/posts/%CF%84%CE%B7%CE%B5%CE%BF%CE%BD-sensors-and-hensoldt-receive-occar-contract-for-20000-night-vision-goggles/3135485763341014/",
+    "https://www.facebook.com/SpecialisedEquipment/posts/live-from-automechanika-frankfurt-in-germany-at-specialised-equipment-pty-ltd-sp/964730803321358/",
+    "https://www.facebook.com/emmegiglobal/posts/another-satellite-xte-machining-center-installed-on-customers-plant-in-germany-5/1526264591461593/",
+    "https://www.facebook.com/Mikron-Germany-GmbH-103468935885976/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Mikron Germany note 社長",
+   "results": [
+    "https://www.mikron.com/en/mikron-germany-gmbh",
+    "https://www.youtube.com/watch?v=zto6ScgANZY",
+    "https://www.mikrontool.com/en/Inside-Mikron-tool/Global-Presence",
+    "https://www.eqs-news.com/company/mikron-holding-ag/info/5bfaf24e-ea7c-11e8-902f-2c44fd856d8c",
+    "https://www.linkedin.com/company/mikron",
+    "https://www.micron.com/",
+    "https://www.mikron.com/en/machining/inside/locations/germany-rottweil",
+    "https://en.wikipedia.org/wiki/Mikron_Group",
+    "https://www.youtube.com/watch?v=FWl67tn8i1A",
+    "https://www.mikron.com/en/group/inside/organization"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Mikron Germany X 投稿",
+   "results": [
+    "https://www.mikron.com/en/machining/inside/locations/germany-rottweil",
+    "https://www.youtube.com/watch?v=zto6ScgANZY",
+    "https://www.mikrontool.com/en/Inside-Mikron-tool/Contact-Locations",
+    "https://jp.linkedin.com/company/mikron/?trk=organization-update_share-update_actor-text",
+    "https://www.youtube.com/watch?v=gb2x7QRO8XQ",
+    "https://www.youtube.com/Mikrongroup",
+    "https://www.swiss-machining.ch/wp-content/uploads/Mikron-MultiX-English.pdf",
+    "https://x.com/MicronTech",
+    "https://www.mikron.com/en/mikron-germany-gmbh",
+    "https://www.mikron.com/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

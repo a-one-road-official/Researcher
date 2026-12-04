@@ -1,0 +1,533 @@
+{
+ "name": "株式会社パナシアジャパン",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T21:43:45.964498+00:00",
+ "official_url": "https://worldpanasia.com/jpn",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "現在ではヨーロッパ、中国、日本で現地法人を運営しており、",
+    "url": "https://worldpanasia.com/jpn/about/about_panasia.php",
+    "pass": 1
+   },
+   {
+    "quote": "同時に世界各国の代理店との緊密な連携によってグローバル競争力を強化しています",
+    "url": "https://worldpanasia.com/jpn/about/about_panasia.php",
+    "pass": 1
+   },
+   {
+    "quote": "また、海外47社の代理店の共に世界各地のお客様をサポートします",
+    "url": "https://worldpanasia.com/jpn/about/offices.php",
+    "pass": 1
+   },
+   {
+    "quote": "japan@worldpanasia.com",
+    "url": "https://worldpanasia.com/jpn/about/offices.php",
+    "pass": 1
+   },
+   {
+    "quote": "パナシアジャパンは2012年に日本の大阪に設立されました",
+    "url": "https://worldpanasia.com/jpn/about/offices.php",
+    "pass": 1
+   },
+   {
+    "quote": "日本現地の海運会社、造船所、総合商社などを相手に当社の製品プロモーションおよび技術支援を担当しています",
+    "url": "https://worldpanasia.com/jpn/about/offices.php",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社パナシアの従業員（以下「私たち」という",
+    "url": "https://worldpanasia.com/jpn/about/esg_g.php",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "メインビジネスとして展開するパナシアの子会社です",
+    "url": "https://worldpanasia.com/jpn/about/offices.php",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "米国NEW YORK 1ST Project高効率SCR De-NOx SYSTEM 1号機輸出",
+    "url": "https://worldpanasia.com/jpn/about/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "(Wind Assisted Ship Propulsion, WASP)",
+    "url": "https://worldpanasia.com/jpn/solution/ccus.php",
+    "pass": 1
+   },
+   {
+    "quote": "Apr. 2020",
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "pass": 1
+   },
+   {
+    "quote": "DNV ATEX Type Approval",
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "pass": 1
+   },
+   {
+    "quote": "活性物質 Final Approval 取得（MEPC.60）",
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "pass": 1
+   },
+   {
+    "quote": "Max. Operating Pressure : 10 bar",
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "pass": 1
+   },
+   {
+    "quote": "Backflushing control : Differential Pressure-dependent",
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "pass": 1
+   },
+   {
+    "quote": "Explosion Proof Type (option)",
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "pass": 1
+   },
+   {
+    "quote": "marketing@worldpanasia.com",
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "pass": 1
+   },
+   {
+    "quote": "この工程を通過したガスには約20%の二酸化炭素が含まれているため、高純度吸着分離工程（Pressure Swing",
+    "url": "https://worldpanasia.com/jpn/solution/panagen.php",
+    "pass": 1
+   },
+   {
+    "quote": "최근에는 ICT 기술을 기반으로 수주에서 납품까지 모든 Process를 Big-data화하여",
+    "url": "https://worldpanasia.com/about/about_ceo.php",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://worldpanasia.com/jpn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/about_panasia.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/about_ceo.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/about_ci.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/offices.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/esg_result.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/esg_e.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/esg_s.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/esg_g.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/history.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/history_award.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/about/smart_panasia.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/solution/ccus.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/solution/regulation.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/solution/patrol.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/jpn/solution/panagen.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/media/company_news.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/about/about_panasia.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/about/esg/purchase.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldpanasia.com/about/about_ceo.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.panacea-mw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://panacea-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/company_6032625",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://panacea-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.panacea-mw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://panacea.co.jp/recruit/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://panacea-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.panacea-mw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eu-japan.eu/eubusinessinjapan/procedures/import-export/case-studies-and-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japanunix.com/en/casestudy_category/automationcase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.panova.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.na.panasonic.com/s/article/Panasonic-Authorized-Reseller-Program-Guidelines",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.eu.connect.panasonic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://connect.na.panasonic.com/toughbook/featured-reseller-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/en/companies/g107-080",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/en/companies/g130-179",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/e7372/8883",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/e7372/8883/settlements/943a1/459216",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "パナシアジャパン 日本 導入",
+   "results": [
+    "https://worldpanasia.com/jpn/about/offices.php",
+    "https://www.panacea-mw.co.jp/",
+    "https://panacea-japan.co.jp/",
+    "https://www.wantedly.com/companies/company_6032625",
+    "https://www.panacea-system.jp/proflow/flow/",
+    "https://www.openwork.jp/user_answer.php?vid=a0ARC00000l0SSg",
+    "https://www.moasdx.jp/product/panacea.html",
+    "https://www.palantir.com/impact/sompo/japan/",
+    "https://www.kansai-ap.biz/kigyo/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%91%E3%83%8A%E3%82%B7%E3%82%A2",
+    "https://baseconnect.in/companies/19a4c860-6182-44cb-aa1c-b8edd824d573"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "パナシアジャパン 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://worldpanasia.com/jpn/about/offices.php",
+    "https://panacea-japan.co.jp/",
+    "https://www.panacea-mw.co.jp/",
+    "https://panacea.co.jp/recruit/company/",
+    "https://www.panacea-system.jp/",
+    "https://kccj.org/recruit/%E5%96%B6%E6%A5%AD%E7%AE%A1%E7%90%86%E4%BA%8B%E5%8B%99-%E6%AD%A3%E7%A4%BE%E5%93%A1%E5%8B%9F%E9%9B%86/",
+    "https://www.jmd.co.jp/article.php?no=160998",
+    "https://baseconnect.in/companies/19a4c860-6182-44cb-aa1c-b8edd824d573",
+    "http://www.panacea-inc.co.jp/",
+    "https://www.mapion.co.jp/phonebook/M26014/27127/22733015439/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "パナシアジャパン Japan",
+   "results": [
+    "https://worldpanasia.com/jpn/about/offices.php",
+    "https://panacea-japan.co.jp/",
+    "https://worldpanasia.com/jpn/",
+    "https://www.panacea-mw.co.jp/",
+    "https://www.panacea-system.jp/",
+    "https://panacea.co.jp/recruit/company/",
+    "http://www.panacea-inc.co.jp/",
+    "https://www.wantedly.com/companies/company_6032625",
+    "https://www.facebook.com/panasiajapancorp/",
+    "https://www.worldpanasia.com/jpn/about/offices.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "パナシアジャパン manufacturing customer case study",
+   "results": [
+    "https://www.eu-japan.eu/eubusinessinjapan/procedures/import-export/case-studies-and-success-stories",
+    "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "https://www.japanunix.com/en/casestudy_category/automationcase/",
+    "https://www.panova.com/case-studies/",
+    "https://grdspublishing.org/index.php/matter/article/view/1705",
+    "https://www.masdac.co.jp/en/casestudy/",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://nanoprecise.io/resources/casestudies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "パナシアジャパン white label OR reseller OR partner program",
+   "results": [
+    "https://partner.na.panasonic.com/s/article/Panasonic-Authorized-Reseller-Program-Guidelines",
+    "https://partner.eu.connect.panasonic.com/",
+    "https://connect.na.panasonic.com/toughbook/featured-reseller-partners",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://partner.na.panasonic.com/s/application",
+    "https://pdpartners.na.panasonic.com/s/register-a-new-deal",
+    "https://www.nutanix.com/ja/partners/resellers",
+    "https://open.spotify.com/",
+    "https://industrial.panasonic.com/ww/s-search/globalmap"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "パナシアジャパン founded funding employees revenue",
+   "results": [
+    "https://firmnavi.com/en/companies/g107-080",
+    "https://firmnavi.com/en/companies/g130-179",
+    "https://catr.jp/companies/8883",
+    "https://catr.jp/companies/e7372/8883/settlements/943a1/459216",
+    "https://www.panacea-mw.co.jp/",
+    "https://kaijiwire.jp/companies/5010401114509",
+    "https://ryo-nakamura1.hatenablog.jp/entry/2026/07/22/120000"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com パナシアジャパン",
+   "results": [
+    "https://note.com/panaracer_japan",
+    "https://note.com/panacea_phamacy/n/n1f1a627b5901",
+    "https://tales.note.com/top/family",
+    "https://note.com/1news/n/n09eb34cc313b",
+    "https://note.com/hikidashi_/n/n972de921df4a",
+    "https://note.com/panaracer_japan/n/n91ae465a3653",
+    "https://note.com/techbits/n/ncb124ac27444"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com パナシアジャパン",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com パナシアジャパン",
+   "results": [
+    "https://note.com/panaracer_japan",
+    "https://note.com/panacea_phamacy/n/n1f1a627b5901",
+    "https://tales.note.com/top/family",
+    "https://note.com/1news/n/n09eb34cc313b",
+    "https://note.com/hikidashi_/n/n972de921df4a",
+    "https://note.com/panaracer_japan/n/n91ae465a3653",
+    "https://note.com/techbits/n/ncb124ac27444"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com パナシアジャパン",
+   "results": [
+    "https://note.com/panaracer_japan",
+    "https://note.com/panacea_phamacy/n/n1f1a627b5901",
+    "https://tales.note.com/top/family",
+    "https://note.com/1news/n/n09eb34cc313b",
+    "https://note.com/hikidashi_/n/n972de921df4a",
+    "https://note.com/panaracer_japan/n/n91ae465a3653",
+    "https://note.com/techbits/n/ncb124ac27444"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "パナシアジャパン note 社長",
+   "results": [
+    "https://plus-note.jp/message.html",
+    "https://www.worldpanasia.com/jpn/about/about_ceo.php",
+    "https://www.panacea-system.jp/about/greetings/",
+    "https://www.panacea-mw.co.jp/",
+    "https://www.panacea-mw.co.jp/company/about/",
+    "https://www.youtube.com/watch?v=J8iVa5bceRE",
+    "https://www.panasialogi.co.jp/news/news_20250801.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "パナシアジャパン X 投稿",
+   "results": [
+    "https://x.com/panapanaland/status/2126898172220014885",
+    "https://x.com/panapanaland",
+    "https://x.com/panapanaland/status/2126924360019792186",
+    "https://x.com/panapanaland/status/2109464828779876490",
+    "https://x.com/panapanaland/status/2126827925563683057",
+    "https://x.com/panapanaland/status/2126825170749038690",
+    "https://x.com/panapanaland/status/2102047718113996880"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

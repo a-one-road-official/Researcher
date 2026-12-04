@@ -8,8 +8,198 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-12-02T14:54:22.012852+00:00",
+ "researched_at": "2026-12-04T21:32:20.773969+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "03：比率の見方②＜使い⽅と注意点＞",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "データ分析における比率の適切な使い方と注意点",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "しかし、その反面、元の「規模の違い」が見えなくなってしまうことに注意が必要",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "比率を用いた相関分析を行う際は、分母と分子の関係性、特に「合計が一定になるか」に注意が必要",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●比較する際は、データの間隔や期間の区切りに注意が必要",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●大きな変動があった場合、翌年にもその影響が反動として現れる場合があるため、解釈に注意が必要",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "注意点: 構成比ではないデータ（相対比や平均値など）には使わない",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "08：グラフを作る時・読む時の注意点",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "グラフの落とし穴：情報を歪めない・騙されないためのグラフ作成・読解の注意点",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●恣意的なグラフを作成しない、また、それに騙されないための注意点を把握する",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●棒グラフは量の大きさを棒の長さで表現するため、縦軸の開始点に細心の注意を払う",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●折れ線グラフでも同様に、縦軸を途中から始めると傾きが誇張されるため注意が必要である",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●省略波線（にょろっとした線）も、変化を見やすくする一方で、差異を大きく見せるため、グラフの目的を見極め、ミスリードされないよう注意する",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "第2軸（二軸グラフ）に注意",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●錯覚を引き起こしやすいため、データ分析においては推奨されず、使用されている場合は注意が必要である",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "●しかし、比率は元の規模を隠してしまうことや、相関分析においては誤解を招く結果を出す可能性があるため、常に分母の大きさや背景情報、データ間の関係性を意識して慎重に扱う必要がある",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●例えば、人口規模が大きく異なる都市の人口推移を二軸で表示し、軸の桁を意図的にずらすことで、差が縮まっているように見せかけることができる",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●例えば、人口が少なくても面積が広い地域が濃い色で塗られていると、まるでその地域に多くの人がいるかのように見えてしまう",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●「詐欺グラフ」などのキーワードで検索し、多様な事例を学ぶことも、騙されないための有効な手段",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●下部：各ラグにおける自己相関係数（結果）",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "このように、例えば 「2000年1月の販売額 (1,093,343)」 は、",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "●例えば、「Lag 1」の自己相関係数0.37は、上部の表の「Lag 0」の列にあるデータ（現在の販売額）と、「Lag 1」の列にあるデータ（1ヶ月前の販売額）のペア全体を使って計算されます",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、1ヶ月前が高かったら今月も高い、といった関係性",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、1ヶ月前が高かったら今月は低い、といった関係性",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これは、季節性（例えば、年末年始や特定の祝日などのイベントによる売上の周期的な変動）が12ヶ月周期で存在することを示唆しています",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、2000年1月から2021年12月までのスーパーの販売額のデータ",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、2000年1月のデータなら1999年1月、2000年2月のデータなら1999年2月の販売額…というように、元の時系列データを12ヶ月分過去にずらして並べます",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ステップ3：計算結果を解釈する",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この計算の結果、例えば「Lag 12 = 0.82」という数値が導き出されます",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これは、スーパーの売上が季節的な要因（例えば、夏のボーナス商戦、年末年始の需要増など）に強く影響されていることを示唆しています",
+    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "translates findings into charts, maps, tables, or interactive graphics. The Reuters Graphics team and the New York Times's The Upshot are documented examples of in-house units that have published methodologies alongside their data stories, allowing readers to inspect source datasets directly.",
+    "url": "https://journalismauthority.com/data-journalism/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "これは「自炊が少ないのかもしれない」といった仮説の立案につながる",
@@ -164,98 +354,6 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "03：比率の見方②＜使い⽅と注意点＞",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "データ分析における比率の適切な使い方と注意点",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "しかし、その反面、元の「規模の違い」が見えなくなってしまうことに注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "比率を用いた相関分析を行う際は、分母と分子の関係性、特に「合計が一定になるか」に注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●比較する際は、データの間隔や期間の区切りに注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●大きな変動があった場合、翌年にもその影響が反動として現れる場合があるため、解釈に注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "注意点: 構成比ではないデータ（相対比や平均値など）には使わない",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "08：グラフを作る時・読む時の注意点",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "グラフの落とし穴：情報を歪めない・騙されないためのグラフ作成・読解の注意点",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●恣意的なグラフを作成しない、また、それに騙されないための注意点を把握する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●棒グラフは量の大きさを棒の長さで表現するため、縦軸の開始点に細心の注意を払う",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●折れ線グラフでも同様に、縦軸を途中から始めると傾きが誇張されるため注意が必要である",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●省略波線（にょろっとした線）も、変化を見やすくする一方で、差異を大きく見せるため、グラフの目的を見極め、ミスリードされないよう注意する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "第2軸（二軸グラフ）に注意",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●錯覚を引き起こしやすいため、データ分析においては推奨されず、使用されている場合は注意が必要である",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "01：統計表の見方",
@@ -299,136 +397,43 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ],
-  "実例": [
-   {
-    "quote": "●しかし、比率は元の規模を隠してしまうことや、相関分析においては誤解を招く結果を出す可能性があるため、常に分母の大きさや背景情報、データ間の関係性を意識して慎重に扱う必要がある",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●例えば、人口規模が大きく異なる都市の人口推移を二軸で表示し、軸の桁を意図的にずらすことで、差が縮まっているように見せかけることができる",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●例えば、人口が少なくても面積が広い地域が濃い色で塗られていると、まるでその地域に多くの人がいるかのように見えてしまう",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●「詐欺グラフ」などのキーワードで検索し、多様な事例を学ぶことも、騙されないための有効な手段",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●下部：各ラグにおける自己相関係数（結果）",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このように、例えば 「2000年1月の販売額 (1,093,343)」 は、",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●例えば、「Lag 1」の自己相関係数0.37は、上部の表の「Lag 0」の列にあるデータ（現在の販売額）と、「Lag 1」の列にあるデータ（1ヶ月前の販売額）のペア全体を使って計算されます",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、1ヶ月前が高かったら今月も高い、といった関係性",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、1ヶ月前が高かったら今月は低い、といった関係性",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは、季節性（例えば、年末年始や特定の祝日などのイベントによる売上の周期的な変動）が12ヶ月周期で存在することを示唆しています",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、2000年1月から2021年12月までのスーパーの販売額のデータ",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、2000年1月のデータなら1999年1月、2000年2月のデータなら1999年2月の販売額…というように、元の時系列データを12ヶ月分過去にずらして並べます",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ3：計算結果を解釈する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この計算の結果、例えば「Lag 12 = 0.82」という数値が導き出されます",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは、スーパーの売上が季節的な要因（例えば、夏のボーナス商戦、年末年始の需要増など）に強く影響されていることを示唆しています",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "translates findings into charts, maps, tables, or interactive graphics. The Reuters Graphics team and the New York Times's The Upshot are documented examples of in-house units that have published methodologies alongside their data stories, allowing readers to inspect source datasets directly.",
-    "url": "https://journalismauthority.com/data-journalism/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/stats47/n/naf04e81afb7b",
+    "url": "https://note.com/haru2006ppe/n/nd1b96a7c6d8d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kiyo_ai_note/n/n52d38a013520",
+    "url": "https://note.com/solgaleo_11/n/ned88d9c7c171",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/iceman_23/n/n8f38dbe8dc66",
+    "url": "https://note.com/oyakusho/n/n71174cf1b34b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ishizakahiroshi/n/ndebab997f926",
+    "url": "https://note.com/oyakusho/n/n210e6a1b8483",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shirotabistudy/n/n1796502562f2",
+    "url": "https://note.com/qiqumo/n/n286ad1b308c3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/muramune/n/n759f2c02002a",
+    "url": "https://note.com/oyakusho/n/nd65b41974a2d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/masagon73/n/n943e71dd1a81",
     "status": "ok",
     "method": "http"
    },
@@ -438,14 +443,14 @@
     "method": "pdf"
    },
    {
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
+    "url": "https://note.com/excel_dokata/n/ne41f10e3fe83",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups14-d-16.pdf",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://digital-gov.note.jp/n/n99cb228cc81c?gs=eb48761ba2b55ea5cd875ceaeb86afa2",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://note.com/gicloud/n/nb0a9971b5291",
@@ -453,14 +458,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/info/kouhou/pdf/hyouki20201217.pdf",
+    "url": "https://koiyal.com/blog/digital-agency-harunobu-excel-machine-readable",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "url": "https://www.intage.co.jp/service/glossary/2949/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://bellcurve.jp/statistics/blog/12194.html",
@@ -478,11 +483,6 @@
     "method": "http"
    },
    {
-    "url": "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://bijicon.co.jp/bijiplanner/blog/inspection-checklist-excel/",
     "status": "ok",
     "method": "http"
@@ -493,43 +493,38 @@
     "method": "http"
    },
    {
-    "url": "https://bijicon.co.jp/bijiplanner/blog/inspection-checklist-excel/",
+    "url": "https://www.e-stat.go.jp/stat-search/files",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mlit.go.jp/common/001067486.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ikenplus.cfa.go.jp/api/file/4C2189TCO",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://cp.pfa.or.jp/benesse/about/assets/file/1_06_2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://x.com/i/trending/2117125228891451574",
+    "url": "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups14-d-16.pdf",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://note.com/haru2006ppe/n/nd1b96a7c6d8d",
+    "url": "https://www.cals-ed.go.jp/mg/wp-content/uploads/tyosahyo1-6D.xls",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.stat.go.jp/dstart/point/seminar/02/3-exercise.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://gijn.org/resource/guide-basics-google-sheets-journalists/",
+    "url": "https://www.mhlw.go.jp/bunya/iryouhoken/iryouhoken03/02.html",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/releasing-statistics-in-spreadsheets/",
+    "url": "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijn.org/stories/developing-a-data-state-of-mind-key-tips-for-editors/",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -538,9 +533,14 @@
     "method": "http"
    },
    {
-    "url": "https://onlinejournalismblog.com/2011/07/07/the-inverted-pyramid-of-data-journalism/",
+    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://mediamatters.pk/wp-content/uploads/2025/10/From%20Data%20to%20Journalism.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://datajournalism.com/read/longreads/spreadsheets-for-journalism",
@@ -548,9 +548,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -558,110 +558,10 @@
   {
    "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） site:note.com",
    "results": [
-    "https://note.com/stats47/n/naf04e81afb7b",
-    "https://note.com/kiyo_ai_note/n/n52d38a013520",
-    "https://note.com/iceman_23/n/n8f38dbe8dc66",
-    "https://note.com/ishizakahiroshi/n/ndebab997f926",
-    "https://note.com/shirotabistudy/n/n1796502562f2",
-    "https://note.com/muramune/n/n759f2c02002a",
-    "https://note.com/kusobukken/n/nc60c605800f9",
-    "https://note.com/kenji_tocho/n/n1ad607f5d290",
-    "https://note.com/haginota/n/nbf04863132cf",
-    "https://note.com/taituna/n/n037544e76a4e"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） note",
-   "results": [
-    "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "https://note.com/arima_planning/n/n8efc8db1b201",
-    "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups14-d-16.pdf",
-    "https://note.com/gicloud/n/nb0a9971b5291",
-    "https://www.stat.go.jp/info/kouhou/pdf/hyouki20201217.pdf",
-    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
-    "https://bellcurve.jp/statistics/blog/12194.html",
-    "https://www.nstac.go.jp/use/archives/order/faq-a/",
-    "https://x.com/i/trending/2117125228891451574",
-    "https://note.com/haru2006ppe/n/nd1b96a7c6d8d"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） やり方",
-   "results": [
-    "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "https://bellcurve.jp/statistics/blog/12194.html",
-    "https://support.microsoft.com/ja-jp/word/add-format-or-delete-captions-in-word",
-    "https://www.stat.go.jp/naruhodo/12_ppdac/data.html",
-    "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
-    "https://bijicon.co.jp/blog/inspection-checklist-excel/",
-    "https://sites.google.com/site/johosyorikiso1/%E7%9B%B8%E4%BA%92%E5%8F%82%E7%85%A7%E3%81%AE%E6%B4%BB%E7%94%A8",
-    "https://lab.ndl.go.jp/pdf/event/digicafe2021/arimoto_NDLdigicafe2021.pdf",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.soumu.go.jp/main_content/000723626.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） 事例",
-   "results": [
-    "https://bellcurve.jp/statistics/blog/12194.html",
-    "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups14-d-16.pdf",
-    "https://www.stat.go.jp/naruhodo/12_ppdac/data.html",
-    "https://bijicon.co.jp/bijiplanner/blog/inspection-checklist-excel/",
-    "https://www.mlit.go.jp/common/001067486.pdf",
-    "https://note.com/gicloud/n/nb0a9971b5291",
-    "https://ikenplus.cfa.go.jp/api/file/4C2189TCO",
-    "https://cp.pfa.or.jp/benesse/about/assets/file/1_06_2.pdf",
-    "https://x.com/i/trending/2117125228891451574",
-    "https://note.com/haru2006ppe/n/nd1b96a7c6d8d"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "reading government statistical spreadsheets row column headers verification data journalism",
-   "results": [
-    "https://gijn.org/resource/guide-basics-google-sheets-journalists/",
-    "https://analysisfunction.civilservice.gov.uk/policy-store/releasing-statistics-in-spreadsheets/",
-    "https://www.unitedstatespressagency.com/news/data-journalism-telling-stories-with-numbers-and-public-records/",
-    "https://onlinejournalismblog.com/2011/07/07/the-inverted-pyramid-of-data-journalism/",
-    "https://datajournalism.com/read/longreads/spreadsheets-for-journalism",
-    "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
-    "https://journalismauthority.com/data-journalism/",
-    "https://library.oapen.org/bitstream/handle/20.500.12657/47509/9789048542079.pdf",
-    "https://gijn.org/academy/spreadsheets-investigative-journalists/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com 政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合）",
-   "results": [
     "https://note.com/haru2006ppe/n/nd1b96a7c6d8d",
+    "https://note.com/solgaleo_11/n/ned88d9c7c171",
     "https://note.com/oyakusho/n/n71174cf1b34b",
-    "https://note.com/cooldj3110/n/n8af978ca97b2",
-    "https://note.com/oyakusho/n/nb35720645fbb",
+    "https://note.com/oyakusho/n/n210e6a1b8483",
     "https://note.com/qiqumo/n/n286ad1b308c3",
     "https://note.com/oyakusho/n/nd65b41974a2d",
     "https://note.com/qiqumo/n/n574a983b1c95"
@@ -672,69 +572,175 @@
    "n_hits": 7
   },
   {
+   "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） note",
+   "results": [
+    "https://note.com/masagon73/n/n943e71dd1a81",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://note.com/excel_dokata/n/ne41f10e3fe83",
+    "https://digital-gov.note.jp/n/n99cb228cc81c",
+    "https://note.com/gicloud/n/nb0a9971b5291",
+    "https://koiyal.com/blog/digital-agency-harunobu-excel-machine-readable",
+    "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups14-d-16.pdf",
+    "https://lab.ndl.go.jp/pdf/event/digicafe2021/arimoto_NDLdigicafe2021.pdf",
+    "https://www.nstac.go.jp/files/rikatsuyou-excel-2611.pdf",
+    "https://note.com/haru2006ppe/n/nd1b96a7c6d8d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） やり方",
+   "results": [
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://www.intage.co.jp/service/glossary/2949/",
+    "https://bellcurve.jp/statistics/blog/12194.html",
+    "https://support.microsoft.com/ja-jp/word/add-format-or-delete-captions-in-word",
+    "https://www.stat.go.jp/naruhodo/12_ppdac/data.html",
+    "https://bijicon.co.jp/blog/inspection-checklist-excel/",
+    "https://sites.google.com/site/johosyorikiso1/%E7%9B%B8%E4%BA%92%E5%8F%82%E7%85%A7%E3%81%AE%E6%B4%BB%E7%94%A8",
+    "https://www.youtube.com/watch?v=5_T8f9lBFRY",
+    "https://lab.ndl.go.jp/pdf/event/digicafe2021/arimoto_NDLdigicafe2021.pdf",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） 事例",
+   "results": [
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://bellcurve.jp/statistics/blog/12194.html",
+    "https://www.e-stat.go.jp/stat-search/files",
+    "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups14-d-16.pdf",
+    "https://www.cals-ed.go.jp/mg/wp-content/uploads/tyosahyo1-6D.xls",
+    "https://www.stat.go.jp/dstart/point/seminar/02/3-exercise.html",
+    "https://digital-gov.note.jp/n/n99cb228cc81c",
+    "https://www.mhlw.go.jp/bunya/iryouhoken/iryouhoken03/02.html",
+    "https://exceljoshi.cocoo.co.jp/media/excel-date-entry-rule",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "reading government statistical spreadsheets row column headers verification data journalism",
+   "results": [
+    "https://gijn.org/stories/developing-a-data-state-of-mind-key-tips-for-editors/",
+    "https://www.unitedstatespressagency.com/news/data-journalism-telling-stories-with-numbers-and-public-records/",
+    "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "https://mediamatters.pk/wp-content/uploads/2025/10/From%20Data%20to%20Journalism.pdf",
+    "https://datajournalism.com/read/longreads/spreadsheets-for-journalism",
+    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
+    "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/175255503/2021_Data_JournalismHandbook.pdf",
+    "https://bookdown.org/profrobwells/bookdown-demo/data-cleaning.html",
+    "https://gijn.org/academy/spreadsheets-investigative-journalists/",
+    "https://data.journalism.columbia.edu/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合）",
+   "results": [
+    "https://note.com/excel_dokata/n/ne41f10e3fe83",
+    "https://note.com/gicloud/n/nb0a9971b5291",
+    "https://note.com/yyylab/n/naf921292e70a",
+    "https://note.com/haru2006ppe/n/nd1b96a7c6d8d",
+    "https://note.com/viking/n/n57a21b5fb742",
+    "https://note.com/fujisao_i/n/n7f7e452eefc5",
+    "https://note.com/oyakusho/n/na28a496316f9",
+    "https://note.com/yosatonet/n/ne02cbf66600a",
+    "https://note.com/anms/n/n6b8e2631d09a",
+    "https://note.com/nice_dill124/n/nba2b5aaa8e38"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "site:x.com 政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合）",
    "results": [
-    "https://jf.x.com/images/media-preview/2106703085854990369",
-    "https://jf.x.com/images/media-preview/2102072929643114743",
+    "https://x.com/i/trending/2117125228891451574",
+    "https://jf.x.com/images/media-preview/2088113424706527570",
+    "https://jf.x.com/images/media-preview/2110815112441287078",
+    "https://x.com/gita_edioff0014/status/2115801341406945667",
     "https://x.com/trawi_site/status/1816940333831454915",
     "https://x.com/digital_jpn/status/2117081044860154331",
     "https://x.com/IsaoShirakata/status/2090397132163588179",
-    "https://x.com/yoshimitsu_agri/status/2118841320647336389",
-    "https://x.com/yosato_ikeike/status/2121012664268980364"
+    "https://x.com/yoshimitsu_agri/status/2118841320647336389"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:linkedin.com 政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合）",
    "results": [
-    "https://jp.linkedin.com/pulse/from-statistical-analysis-business-problem-solving-rcaic?tl=ja",
-    "https://www.linkedin.com/in/ngorluong",
+    "https://jp.linkedin.com/pulse/iqr-method-outlier-detection-how-spot-fix-data-anomalies-sharma-oec5f?tl=ja",
     "https://jp.linkedin.com/pulse/how-use-descriptive-statistics-excel-data-analysis-chartexpo-me2gf?tl=ja",
+    "https://www.linkedin.com/learning/excel-managing-and-analyzing-data-25384011",
     "https://ch.linkedin.com/in/ralpheldick",
     "https://tw.linkedin.com/pulse/利用excel架構-自動化報表系統-robert-huang-黃星翰-lsxsc",
-    "https://jp.linkedin.com/learning/indesign-2023-essential-training-typography-tables-and-print/2640413",
+    "https://vn.linkedin.com/jobs/view/compliance-legal-admin-fresher-at-tuyển-dụng-247-4424542028",
+    "https://jp.linkedin.com/pulse/from-statistical-analysis-business-problem-solving-rcaic?tl=ja",
     "https://www.linkedin.com/home?originalSubdomain=pe"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com 政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合）",
    "results": [
-    "https://www.facebook.com/acctexcel/photos/正規化意思為什麼excel報表還需要資料正規化一份政府公布的excel統計報表資料完整分類清楚各月份的數字也都整理好了既然如此為什麼還需要資料正規化這次贊贊小屋/1724825329009072/",
+    "https://www.facebook.com/fb-answers/information-technology-report-formatting/",
     "https://www.facebook.com/stat.japan/",
-    "https://www.facebook.com/NTUDAC/posts/-社課精華excel-及統計應用-ntu-dac-本學年-excel-和統計學社課很榮幸再次邀請到郭俊東-tim-講師帶領同學進入資料分析的世界在三堂課程中從實/778667410936644/",
+    "https://www.facebook.com/groups/acctexcel/posts/1670846363788233/",
     "https://www.facebook.com/beginneros/videos/政府工必備excel入門教室/1322760767755084/",
     "https://www.facebook.com/100091514802981/videos/562994969919279/",
-    "https://www.facebook.com/stat.japan/videos/オンライン講座社会人のためのデータサイエンス演習/1029840991860883/",
-    "https://www.facebook.com/stat.japan/posts/キッズすたっと探そう統計データに使い方動画を掲載小中学生向け統計データ検索サイトキッズすたっと探そう統計データに使い方を分かりやすく説明した動画を掲載しました是/2078323622247124/"
+    "https://www.facebook.com/acctexcel/photos/正規化意思為什麼excel報表還需要資料正規化一份政府公布的excel統計報表資料完整分類清楚各月份的數字也都整理好了既然如此為什麼還需要資料正規化這次贊贊小屋/1724825329009072/",
+    "https://www.facebook.com/NTUDAC/posts/-社課精華excel-及統計應用-ntu-dac-本學年-excel-和統計學社課很榮幸再次邀請到郭俊東-tim-講師帶領同學進入資料分析的世界在三堂課程中從實/778667410936644/",
+    "https://www.facebook.com/stat.japan/videos/オンライン講座社会人のためのデータサイエンス演習/1029840991860883/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合） note 社長",
    "results": [
+    "https://note.com/masagon73/n/n943e71dd1a81",
+    "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "https://note.com/sekkeiya_kenichi/n/n91d9f6e62e3d",
+    "https://note.com/cyber_tribe/n/n062537d01dc8",
+    "https://forest.watch.impress.co.jp/docs/serial/exceltips/2139250.html",
     "https://note.com/gicloud/n/nb0a9971b5291",
-    "https://x.com/i/trending/2117125228891451574",
-    "https://www.wis-jma.go.jp/sataid/nw/WV20210628.Z0740",
-    "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://ikenplus.cfa.go.jp/api/file/4C2189TCO",
-    "https://forest.watch.impress.co.jp/docs/serial/yajiuma/1291455.html",
-    "https://note.com/barumskit/n/n1100704d8255",
-    "https://warp.ndl.go.jp/web/20210703201216/www.data.jma.go.jp/suishin/oshirase/pdf/20190107.pdf",
-    "https://www.nishi.or.jp/kosodate/kosodate/shisakujoho/shingikai/kodomo-kaigi/reiwa6_kaisaijouhou.files/49shiryou5.pdf",
+    "https://lab.ndl.go.jp/pdf/event/digicafe2021/arimoto_NDLdigicafe2021.pdf",
+    "https://bellcurve.jp/statistics/glossary/1189.html",
+    "https://note.com/qiqumo/n/n286ad1b308c3",
     "https://note.com/haru2006ppe/n/nd1b96a7c6d8d"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -744,17 +750,17 @@
    "results": [
     "https://www.soumu.go.jp/main_content/000723697.pdf",
     "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups14-d-16.pdf",
-    "https://www.wis-jma.go.jp/sataid/nw/WV20210628.Z0740",
     "https://www.stat.go.jp/info/kouhou/pdf/hyouki20201217.pdf",
     "https://lab.ndl.go.jp/pdf/event/digicafe2021/arimoto_NDLdigicafe2021.pdf",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
-    "https://csajc1.sharepoint.com/:b:/s/CSAJapanMaterial/Eb4vym2MB9tNq8ju_8lOEesBkosBe8a4MnHBc1yqoU7GHg?e=cPi5qb",
     "https://x.com/i/trending/2117125228891451574",
-    "https://www.soumu.go.jp/main_content/000723626.pdf"
+    "https://csajc1.sharepoint.com/:b:/s/CSAJapanMaterial/Eb4vym2MB9tNq8ju_8lOEesBkosBe8a4MnHBc1yqoU7GHg?e=cPi5qb",
+    "https://www.e-stat.go.jp/estat/html/machine-readable-stats-format.pdf",
+    "https://www.e-survey.go.jp/system/files/inline-files/Excel%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%B8%80%E6%8B%AC%E9%80%81%E4%BF%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6_1.pdf",
+    "https://ikenplus.cfa.go.jp/api/file/6170YNKDT",
+    "https://www.soumu.go.jp/menu_news/s-news/01toukatsu01_02000186.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -762,343 +768,26 @@
   {
    "query": "reading government statistical spreadsheets row column headers verification data journalism site:linkedin.com",
    "results": [
-    "https://at.linkedin.com/in/leilagharani",
-    "https://uk.linkedin.com/in/fatima-ghaffar",
-    "https://gh.linkedin.com/in/david-amaah-5a2411a4",
-    "https://www.linkedin.com/pulse/creating-dynamic-ranges-inputs-using-excel-offset-function-clouse",
-    "https://www.linkedin.com/posts/lumina-decision-systems_youve-finished-the-analysis-then-someone-activity-7505253507890069504-xtjj",
-    "https://www.linkedin.com/posts/mikko-r%C3%B6nkk%C3%B6-82154_i-have-been-using-ai-to-replicate-systematic-activity-7501612904144678912-6e0W",
-    "https://www.linkedin.com/top-content/productivity/excel-mastery-techniques/excel-formulas-for-practical-use/",
-    "https://so.linkedin.com/in/muna-abdi-ali-254384326",
-    "https://www.linkedin.com/in/seanmcminn",
-    "https://www.linkedin.com/in/libbybrown21"
+    "https://www.linkedin.com/posts/geocodio_pulitzer-winning-investigative-data-reporter-activity-7316404560707657728-diUa",
+    "https://www.linkedin.com/top-content/communication/data-storytelling-techniques/practical-data-journalism-techniques/",
+    "https://www.linkedin.com/posts/sabina-kolousek_%F0%9D%97%96%F0%9D%97%AE%F0%9D%97%BB-%F0%9D%98%86%F0%9D%97%BC%F0%9D%98%82-%F0%9D%98%80%F0%9D%97%BD%F0%9D%97%BC%F0%9D%98%81-%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%B0%F0%9D%97%B2-activity-7442510619406184448-xsKE",
+    "https://www.linkedin.com/posts/management-concepts_data-storytellingpdf-activity-7516936163845382144-Y6ai",
+    "https://www.linkedin.com/pulse/how-journalists-can-use-data-tell-stories-people-want-ochiel-mprsk-nbrlf",
+    "https://www.linkedin.com/top-content/business-strategy/challenges-in-governance/data-standardization-as-a-political-challenge/",
+    "https://www.linkedin.com/posts/stats-stories_statsandstories-datajournalism-statisticalliteracy-activity-7526673085404598272--Jdw",
+    "https://www.linkedin.com/posts/women-in-data-network_66-of-people-make-up-statistics-on-the-spot-activity-7320370786899275778-pg5u",
+    "https://www.linkedin.com/posts/behnam-ebrahimi-7b417473_the-code-of-practice-for-statistics-office-activity-7519413587795279872-ze4C",
+    "https://at.linkedin.com/in/leilagharani"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {},
- "new_this_run": {
-  "突き合わせ・推定": [
-   {
-    "quote": "これは「自炊が少ないのかもしれない」といった仮説の立案につながる",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "データには、それぞれ異なる特徴があり、分析方法も異なる",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "データ分析における比率の適切な使い方と注意点",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ここでは、特に重要な「構成比」「相対比」「特化係数」の3つの比率について、その違いと使い方を分かりやすく解説",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●「レベルシフト」は、特定の時点で急激に水準が変化する現象（例: 新型コロナによるスーパー売上の急上昇）",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●曜日による変動（例: 新型コロナウイルス陽性者数の日曜日・月曜日の減少傾向、1週間周期）",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●月次データを年次データに集計するなど、周期でデータを合算する方法",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●ある時点からある時点までの数値の平均値をとる方法",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●時系列データの基本的な分析方法として、「自己相関係数」「対前年同月比」「移動平均」がある",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●経済産業省STEAM Libraryの「新型コロナウイルスの感染者数の傾向は？」動画も、時系列データの成分について分かりやすく解説するため、参考に推奨する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "トレンドと季節性を読み解く：時系列データの主要な分析方法",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これらの成分を理解した上で、適切な分析方法を用いることで、データの背後にある意味を深く読み解くことが可能となる",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ここでは、データ分析で頻繁に用いられる主要なグラフと図について、それぞれの特徴と最適な使い方を解説する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●四分位数の計算方法には「包括的な中央値」と「排他的な中央値」があるが、Excelのデフォルトは排他的な方法である",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ1：比較する2つの時系列データを作る",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ2：作成した2つのデータの「相関係数」を計算する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "03：比率の見方②＜使い⽅と注意点＞",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "データ分析における比率の適切な使い方と注意点",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "しかし、その反面、元の「規模の違い」が見えなくなってしまうことに注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "比率を用いた相関分析を行う際は、分母と分子の関係性、特に「合計が一定になるか」に注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●比較する際は、データの間隔や期間の区切りに注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●大きな変動があった場合、翌年にもその影響が反動として現れる場合があるため、解釈に注意が必要",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "注意点: 構成比ではないデータ（相対比や平均値など）には使わない",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "08：グラフを作る時・読む時の注意点",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "グラフの落とし穴：情報を歪めない・騙されないためのグラフ作成・読解の注意点",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●恣意的なグラフを作成しない、また、それに騙されないための注意点を把握する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●棒グラフは量の大きさを棒の長さで表現するため、縦軸の開始点に細心の注意を払う",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●折れ線グラフでも同様に、縦軸を途中から始めると傾きが誇張されるため注意が必要である",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●省略波線（にょろっとした線）も、変化を見やすくする一方で、差異を大きく見せるため、グラフの目的を見極め、ミスリードされないよう注意する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "第2軸（二軸グラフ）に注意",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●錯覚を引き起こしやすいため、データ分析においては推奨されず、使用されている場合は注意が必要である",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "01：統計表の見方",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "：統計表の根拠となった調査名や報告書名など",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "総務省 統計局：https://www.stat.go.jp/naruhodo/12_ppdac/data.html",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●統計表の種類：時系列、クロスセクション、パネル",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "私のような統計学ビギナーの方にとって、「自己相関係数」の表は、とても複雑に見えます",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "●しかし、比率は元の規模を隠してしまうことや、相関分析においては誤解を招く結果を出す可能性があるため、常に分母の大きさや背景情報、データ間の関係性を意識して慎重に扱う必要がある",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●例えば、人口規模が大きく異なる都市の人口推移を二軸で表示し、軸の桁を意図的にずらすことで、差が縮まっているように見せかけることができる",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●例えば、人口が少なくても面積が広い地域が濃い色で塗られていると、まるでその地域に多くの人がいるかのように見えてしまう",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●「詐欺グラフ」などのキーワードで検索し、多様な事例を学ぶことも、騙されないための有効な手段",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●下部：各ラグにおける自己相関係数（結果）",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このように、例えば 「2000年1月の販売額 (1,093,343)」 は、",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "●例えば、「Lag 1」の自己相関係数0.37は、上部の表の「Lag 0」の列にあるデータ（現在の販売額）と、「Lag 1」の列にあるデータ（1ヶ月前の販売額）のペア全体を使って計算されます",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、1ヶ月前が高かったら今月も高い、といった関係性",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、1ヶ月前が高かったら今月は低い、といった関係性",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは、季節性（例えば、年末年始や特定の祝日などのイベントによる売上の周期的な変動）が12ヶ月周期で存在することを示唆しています",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、2000年1月から2021年12月までのスーパーの販売額のデータ",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、2000年1月のデータなら1999年1月、2000年2月のデータなら1999年2月の販売額…というように、元の時系列データを12ヶ月分過去にずらして並べます",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ステップ3：計算結果を解釈する",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この計算の結果、例えば「Lag 12 = 0.82」という数値が導き出されます",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは、スーパーの売上が季節的な要因（例えば、夏のボーナス商戦、年末年始の需要増など）に強く影響されていることを示唆しています",
-    "url": "https://note.com/arima_planning/n/n8efc8db1b201",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 9,
+ "new_this_run": {},
+ "runs": 10,
  "first_researched_at": "2026-11-07T15:55:38.614147+00:00"
 }

@@ -1,0 +1,421 @@
+{
+ "name": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T22:32:44.676685+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ | Machineer — TECUS CNC MAKİNA SANAYİ TİCARET AŞ - Industrial Hardware & Bearings - Yenimahalle, Ankara. A B2B supplier platform for Türkiye's metalworking and supporting...",
+    "url": "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina",
+    "pass": 3
+   },
+   {
+    "quote": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ - Maktek Konya — Tecus was established with the goal of providing cost-effective and rapid solutions using high-efficiency CNC technologies and production techniques, drawing on 20 years of experience in the CNC machine tool industry. The company aims to introduce technologies that can enhance the efficiency of CNC machines used in the market to our industry.",
+    "url": "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "pass": 3
+   },
+   {
+    "quote": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ - Maktek Konya — Tecus was established with the goal of providing cost-effective and rapid solutions using high-efficiency CNC technologies and production techniques, drawing on 20 years of experience in the CNC machine tool industry.",
+    "url": "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "pass": 3
+   },
+   {
+    "quote": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ - maktekfuari.com — As the sole authorized distributor of Haas Automation in Türkiye, TECUS CNC provides nationwide sales, after-sales technical service, spare parts, and application support for Haas CNC machine tools. With its experienced sales and technical service teams, TECUS CNC offers its customers not only machine supply, but also comprehensive solutions c",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.industryarena.com/tecuscnc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://visitors.emo-hannover.de/exhibitor/tecus-cnc-makina/071411",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/tecus-teknoloji",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tecus.com.tr/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/tecuscnc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tecuscnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://tecus.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tecus.com.tr/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/tecuscnc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://reseller.brivo.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社TECUS CNC MAKİNA SANAYİ TİCARET AŞ",
+   "results": [
+    "https://en.industryarena.com/tecuscnc",
+    "https://www.machineer.com.tr/tr/firmalar/tecus-cnc-makina",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.maktekfuari.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://maktekkonya.com/katilimci-listesi/tecus-cnc-makina-sanayi-ticaret-as-163121-3264",
+    "https://tecus.com.tr/en/machine-park/",
+    "https://tecus.com.tr/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ 株式会社",
+   "results": [
+    "https://tecuscnc.com.tr/",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://en.industryarena.com/tecuscnc",
+    "https://www.maktekfuari.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.machineer.com.tr/tr/firmalar/tecus-cnc-makina",
+    "https://tecus.com.tr/",
+    "https://tecus.com.tr/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＴＥＣＵＳ　ＣＮＣ　ＭＡＫİＮＡ　ＳＡＮＡＹİ　ＴİＣＡＲＥＴ　ＡŞ",
+   "results": [
+    "https://tecus.com.tr/",
+    "https://tecus.com.tr/en/about-us/",
+    "https://tecuscnc.com.tr/",
+    "https://en.industryarena.com/tecuscnc",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.linkedin.com/company/tecus-teknoloji",
+    "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUSCNCMAKİNASANAYİTİCARETAŞ",
+   "results": [
+    "https://tecus.com.tr/iletisim/",
+    "https://tekirdag.ticaret.gov.tr/",
+    "https://tekirdagtso.org.tr/",
+    "https://sanayi.gov.tr/&",
+    "https://cnc.com.tr/",
+    "https://test.trade.gov.tr/",
+    "https://egitimbasvuru.ticaret.gov.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ Japan",
+   "results": [
+    "https://tecus.com.tr/en/about-us/",
+    "https://en.industryarena.com/tecuscnc",
+    "https://tecuscnc.com.tr/",
+    "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.maktekfuari.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://tecus.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ 日本",
+   "results": [
+    "https://en.industryarena.com/tecuscnc",
+    "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina",
+    "https://tecuscnc.com.tr/",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.maktekfuari.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://tecus.com.tr/en/about-us/",
+    "https://tecus.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ K.K.",
+   "results": [
+    "https://tecus.com.tr/en/about-us/",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://tecuscnc.com.tr/",
+    "https://www.machineer.com.tr/tr/firmalar/tecus-cnc-makina",
+    "https://en.industryarena.com/tecuscnc",
+    "https://maktekkonya.com/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://tecus.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.industryarena.com/tecuscnc",
+    "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina",
+    "https://visitors.emo-hannover.de/exhibitor/tecus-cnc-makina/071411",
+    "https://tr.linkedin.com/company/tecus-teknoloji",
+    "https://tecus.com.tr/iletisim/",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.maktekfuari.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ Japan",
+   "results": [
+    "https://tecus.com.tr/en/about-us/",
+    "https://en.industryarena.com/tecuscnc",
+    "https://tecuscnc.com.tr/",
+    "https://www.machineer.com.tr/en/firmalar/tecus-cnc-makina",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.maktekfuari.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://tecus.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ manufacturing customer case study",
+   "results": [
+    "https://tecus.com.tr/",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://tecus.com.tr/en/about-us/",
+    "https://en.industryarena.com/tecuscnc",
+    "https://www.maktekfuari.com/en/product-detail/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.linkedin.com/company/tecus-teknoloji",
+    "https://visitors.emo-hannover.de/exhibitor/tecus-cnc-makina/071411"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://reseller.brivo.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.reseller.co.nz/",
+    "https://www.maktekfuari.com/brand/tecus-cnc-makina-sanayi-ticaret-as"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TECUS CNC MAKİNA SANAYİ TİCARET AŞ",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/nyapuca/n/ne35919f9df1c",
+    "https://note.com/nagi_cpa_tax/n/n2da5d7bf2698",
+    "https://note.com/katoras/n/nd910b7492a6d",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TECUS CNC MAKİNA SANAYİ TİCARET AŞ",
+   "results": [
+    "https://x.com/TeknolojiTecus",
+    "https://x.com/mcmcnc",
+    "https://jf.x.com/images/media-preview/2115337589171331101",
+    "https://x.com/miborgtr/status/1182664483187101699",
+    "https://x.com/PiyasaTturkiye/status/2080391603416334445",
+    "https://x.com/duzcecam_",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TECUS CNC MAKİNA SANAYİ TİCARET AŞ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com TECUS CNC MAKİNA SANAYİ TİCARET AŞ",
+   "results": [
+    "https://www.facebook.com/tecus.com.tr/",
+    "https://www.facebook.com/tecus.com.tr/posts/maktek-avrasya-2026-başladıüretimin-geleceğini-şekillendiren-teknolojiler-otomas/1727100206093880/",
+    "https://www.facebook.com/tecus.com.tr/photos/911261349223932/",
+    "https://www.facebook.com/tecus.com.tr/posts/1580159954121240/",
+    "https://www.facebook.com/tecus.com.tr/videos/tecus-nedir-bir-vizyonun-bir-hedefin-ve-bir-sözün-birleşimidirtecus-teknoloji-il/2415962045544693/",
+    "https://www.facebook.com/tecus.com.tr/posts/tecus-cnc-ekibine-katılmak-ister-misinuluslararası-ölçekte-faaliyet-gösteren-cnc/1413739957429908/",
+    "https://www.facebook.com/tecus.com.tr/posts/712738612409541/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ note 社長",
+   "results": [
+    "https://tecus.com.tr/",
+    "https://tecus.com.tr/en/about-us/",
+    "https://tecuscnc.com.tr/",
+    "https://maktekkonya.com/en/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://www.machineer.com.tr/tr/firmalar/tecus-cnc-makina",
+    "https://en.industryarena.com/tecuscnc",
+    "https://maktekkonya.com/katilimci-listesi/tecus-cnc-makina-sanayi-ticaret-as-163121-3264"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TECUS CNC MAKİNA SANAYİ TİCARET AŞ X 投稿",
+   "results": [
+    "https://tecuscnc.com.tr/",
+    "https://www.machineer.com.tr/tr/firmalar/tecus-cnc-makina",
+    "https://en.industryarena.com/tecuscnc",
+    "https://www.facebook.com/tecus.com.tr/",
+    "https://maktekkonya.com/en/press-releases/brand/tecus-cnc-makina-sanayi-ticaret-as",
+    "https://tecus.com.tr/",
+    "https://tecus.com.tr/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

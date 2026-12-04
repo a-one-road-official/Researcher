@@ -1,0 +1,891 @@
+{
+ "name": "栗林商船",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T22:05:58.987719+00:00",
+ "official_url": "https://www.kuribayashishosen.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "東京都千代田区大手町二丁目2番1号\n新大手町ビル3階341区",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "label": "本店所在地",
+    "value": "東京都千代田区",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "東京都千代田区大手町二丁目2番１号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1919年03月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "label": "設立日",
+    "value": "設立日：2025年4月7日",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "株主",
+    "value": "栗林商船株式会社、日鮮海運株式会社、第一中央汽船株式会社、かもめプロペラ株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "連結 1,110人・単体 55人",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "日本発の脱炭素技術を世界へ～栗林商船ら4社、新型舵「ゲートラダー」に関する合弁会社設立 | 栗林商船株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本発の脱炭素技術を世界へ～栗林商船ら4社、新型舵「ゲートラダー」に関する合弁会�社設立",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船株式会社（本社：東京都千代田区、代表取締役社長：栗林宏𠮷",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "以下「当社」）は、日鮮海運株式会社（同：愛媛県今治市、代表取締役社長：阿部克也）、第一中央汽船株式会社（同：東京都港区、代表取締役社長執行役員：黒澤正治）、かもめプロペラ株式会社（同：神奈川県横浜市、代表取締役社長：板澤一樹）を共同出資者とした計4社により、新型舵「ゲートラダー」の基本設計業務をサポートする合弁会社（以下「新会社」）を2025年4月に設立し、このたび国内大手造船会社との間で設計基本契約を締結いたしました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本発の革新的海事技術を世界へ広く届け、グローバルな脱炭素実現への挑戦に応えていくための大きな一歩と位置付けております",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "法人名：ゲートラダーデザインセンター株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "株主：栗林商船株式会社、日鮮海運株式会社、第一中央汽船株式会社、かもめプロペラ株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社所在地：東京都千代田区大手町二丁目2番１号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：栗林商船株式会社は、北海道から東京、名古屋、大阪に至る内航定期船事業を中心に、港湾荷役から内陸輸送までの海陸一貫輸送サービスを提供しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区大手町二丁目2番1号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船、Mシフト導入事例 紹介",
+    "url": "https://www.jmd.co.jp/article.php?no=315854",
+    "pass": 3
+   },
+   {
+    "quote": "「物流30年問題」に対応|日本海事新聞 電子版",
+    "url": "https://www.jmd.co.jp/article.php?no=315854",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船株式会社の内航RORO船の主要航路を",
+    "url": "https://www.kuriun.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区港南5-10-1",
+    "url": "https://www.kuriun.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区海岸3-29-1 芝浦内貿2号上屋内",
+    "url": "https://www.kuriun.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都江東区青海4-4-23",
+    "url": "https://www.kuriun.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Financial data sourced from official Japanese regulatory disclosures",
+    "url": "https://hachiquant.com/companies/9171/financials",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区大手町二丁目２番",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内では内航運送や内航船舶貸渡、一般旅客フェリー事業を手がけ、東南アジア地域では外航の定期航路運送や不定期航路運送、船舶貸渡を展開している",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船（9101）",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "日本航空（9201）",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "新日本海フェリーは、何で稼いでいる？",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "130年の歴史を誇る北の物流王「栗林商船(9171)」を徹底解剖！\"PBR1倍割れの逆襲\"と株主還元強化で新章突入か？｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "今回、私たちが深掘りするのは、東証スタンダード市場に上場する**栗林商船株式会社（証券コード：9171）**です",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、この会社は創業130年以上の歴史を誇り、北海道と本州を結ぶ海上輸送、すなわち日本の経済活動に不可欠な「物流の生命線」を担う、知る人ぞ知る実力派企業です",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "昨今、株式市場では「PBR（株価純資産倍率）1倍割れ」企業に対する東京証券取引所からの是正要請が大きなテーマとなっています",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "それでは、日本の物流を陰で支え続ける「北の物流王」の徹底解剖を始めましょう",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船の歴史は、単なる一企業の沿革に留まらず、近代日本の、特に北海道の発展史そのものと深く結びついています",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "再び独立し、日本の高度経済成長の波に乗り、事業を拡大",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "このように、栗林商船は時代の変化に対応し、常に日本の産業と国民生活を支える物流インフラとしての使命を果たし続けてきたのです",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "北海道（苫小牧・釧路）と本州（仙台・東京・名古屋・大阪）を結ぶ定期航路を運航しています",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "日本と近隣アジア諸国（韓国、中国、ロシアなど）を結ぶ近海航路や、より広域の外航海運サービスも手掛けています",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "北海道と本州を結ぶ航路は、日本の大動脈の一つです",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、日本の海運業界の中でもいち早くRORO船の可能性に着目し、導入を進めてきました",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "トラック・トレーラーがそのままRORO船に乗り込み、本州の各港（東京港など）へ海上輸送されます",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "参考：栗林商船株式会社 IRライブラリ（決算短信等）",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "一般的に、日本では8%程度が一つの目安とされていますが、栗林商船のROEは歴史的にこの水準を下回って推移してきました",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "・1919年、「栗林商船株式会社」設立",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "は栗林商船株式会社に対し、海運業界向け配船計画DXソリューションの提供を開始しました",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "栗林商船 - Wikipedia — 栗林商船 ... 栗林商船株式会社 （くりばやししょうせん）は、 東京都 千代田区 に本社を置く 海運 会社。 創業は 1894年 と日本の海運業界では古参の部類に入る。 戦前は日本の7大船主の1社として、現在は東北・北海道最大の船会社である。",
+    "url": "https://ja.wikipedia.org/wiki/栗林商船",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船｜RORO船を中心に倉庫・国際輸送まで展開する物流ソリューシ... — 2026年04月21日 運航情報 「神明丸」の航路変更のご案内を掲載しました (937KB) 2026年02月12日 会社情報 【栗林商船グループ】海と陸をつなぐオープンカンパニーを開催 [PR TIMES掲載] 2026年11月06日 決算 半期報告書－第154期 (2026/04/01－2027/03/31) (144KB)",
+    "url": "https://www.kuribayashishosen.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本発の脱炭素技術を世界へ～栗林商船ら4社、新型舵「ゲートラダー」... — Dec 2, 2025 · 新会社への出資者として、保有船隻数最大級の船主である日鮮海運、外航オペレーターの第一中央汽船、ゲートラダーの共同特許権者であり国内唯一の同ラダーメーカーであるかもめプロペラの3社と、栗林商船が参画。",
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船、Mシフト導入事例 紹介。「物流30年問題」に対応|日本海事新... — Jun 8, 2026 · 「物流30年問題」に対応 栗林商船は4日、「物流2030年問題」への対応をテーマとしたホワイトペーパー（資料）「海運（内航RORO船）で進める ドライバー不足対策ガイド―モーダルシフト設計と導入企業の成功事例―」を、ホームページで公開した。",
+    "url": "https://www.jmd.co.jp/article.php?no=315854",
+    "pass": 3
+   },
+   {
+    "quote": "外航近海不定期船事業｜事業案内｜グループについて｜栗林商船株式会... — 栗林物流システム株式会社 8,500DWTクラス～13,500DWTクラスの貨物船を運航し、日本・東南アジア水域において、鋼材・バイオマス燃料・米・粗糖などバラ積み貨物輸送の不定期船サービスを展開しています。",
+    "url": "https://www.kuribayashishosen.com/corporate/business/klogistics.html",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船 - Wikipedia — 栗林商船株式会社 （くりばやししょうせん）は、 東京都 千代田区 に本社を置く 海運 会社。創業は 1894年 と日本の海運業界では古参の部類に入る。戦前は日本の7大船主の1社として、現在は東北・北海道最大の船会社である。 ファンネルマーク は「㊆ (〇七)」。",
+    "url": "https://ja.m.wikipedia.org/wiki/栗林商船",
+    "pass": 3
+   },
+   {
+    "quote": "運航スケジュール｜栗林商船株式会社 — Jul 26, 2021 · 栗林商船の企業Webサイト「運航スケジュール」について掲載しています。",
+    "url": "https://www.kuribayashishosen.com/schedule/",
+    "pass": 3
+   },
+   {
+    "quote": "栗林運輸株式会社 — お知らせ NEWS 2026.3.24 お知らせ 標準倉庫寄託約款改正のご案内 2026.2.11 お知らせ 【栗林商船グループ】海と陸をつなぐオープンカンパニーを開催/PR TIMES掲載 2025.11.30 お知らせ 奨学金返還支援制度を導入しました 2025.6.25 IR 株主総会役員選任に関するお知らせ",
+    "url": "https://www.kuriun.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船｜RORO船を中心に倉庫・国際輸送まで展開する物流ソリューシ... — 栗林商船の企業Webサイトです。RORO船を中心に、倉庫・国際輸送まで幅広い物流ソリューションを展開しています。",
+    "url": "https://www.kuribayashishosen.com/",
+    "pass": 3
+   },
+   {
+    "quote": "業績ハイライト｜IR情報｜栗林商船株式会社 — 栗林商船の企業Webサイト「業績ハイライト」について掲載しています。",
+    "url": "https://www.kuribayashishosen.com/ir/highlight.html",
+    "pass": 3
+   },
+   {
+    "quote": "決算短信｜IR資料室｜IR情報｜栗林商船株式会社 — 栗林商船の企業Webサイト「決算短信」について掲載しています。",
+    "url": "https://www.kuribayashishosen.com/ir/library/result.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kuribayashi Steamship (9171) 栗林商船 — Income statement, balance... — Jun 25, 2026 · Kuribayashi Steamship (9171) 栗林商船: FY2025 revenue ¥53.8B (+1.4% YoY), net income to owners ¥3.7B (J-GAAP). From official Japanese filings.",
+    "url": "https://hachiquant.com/companies/9171/financials",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船（9171）はどんな会社？事業内容・業績・年収 | 図解経済 — Jun 25, 2026 · 栗林商船（9171）は海運業の会社。主な事業は海運事業・ホテル事業。2026年3月期は売上538億円・営業利益21億円、平均年収847万円（海運業10社の中で9位）。事業内容と業績を有価証券報告書の数字で図解。",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "9171 栗林商船 | 決算まとめ — 9171 栗林商船 9171 2026/11/13 時価 157億円 PER 予 22.57倍 2010年以降 赤字-93.44倍 （2010-2026年） PBR 0.44倍 2010年以降 0.17-0.76倍 （2010-2026年） 配当 予 2.43% ROE 予 1.97% ROA 予 0.82% 資料 有報 大量 適時 Link IR 決算 業績 四半期 価値 CSV,JSON",
+    "url": "https://irbank.net/E04254/results",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": ": Not meaningful: the base period is a loss or zero, or the figure swung from a profit to a loss.",
+    "url": "https://hachiquant.com/companies/9171/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Other Comprehensive Income",
+    "url": "https://hachiquant.com/companies/9171/financials",
+    "pass": 3
+   },
+   {
+    "quote": "YoY Change compares each period with the same period a year earlier. A full year's change uses the prior year as that year's own report restates it (cells marked R), so it can differ from the change between the two columns as filed.",
+    "url": "https://hachiquant.com/companies/9171/financials",
+    "pass": 3
+   },
+   {
+    "quote": "FY2025 (Mar 2026) runs Apr 1, 2025 – Mar 31, 2026.",
+    "url": "https://hachiquant.com/companies/9171/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "栗林商船と連結子会社、その他の関係会社で企業の集団を作り、海上運送業を主な事業とする内航の船会社だ",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "子会社の登別グランドホテルなどが手がけている",
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "pass": 3
+   },
+   {
+    "quote": "数多ある上場企業の中から、将来の成長が期待できる「お宝銘柄」を発掘する旅へようこそ",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "今回、私たちが深掘りするのは、東証スタンダード市場に上場する**栗林商船株式会社（証券コード：9171）**です",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "130年の歴史を誇る北の物流王「栗林商船 (9171)」を徹底解剖！\"PBR1倍... Oct 2, 2025 · 今回、私たちが深掘りするのは、東証スタンダード市場に上場する**栗林商船株式会社（証券コード：9171）**です。 「栗林商船」と聞いても、ピンとこない方が多いかもしれません。",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船（9171）株価・今後の見通し・予想｜noteマネー 栗林商船（9171）は買い？売り？投資家がnoteで書いた評価、値動きの分析、今後の動向などが集まっています。業績や関連ニュースもあわせて確認できます。",
+    "url": "https://note.com/tag/vm/investment_money/company-9171",
+    "pass": 3
+   },
+   {
+    "quote": "＜9171＞栗林商船 [2025年3月期 本決算]｜じぃじとばぁばと株 Jun 16, 2025 · 新聞紙輸送がメインで青函フェリー・ホテル運営も展開。 沿革 ・1894年、北海道にて「室蘭運輸合名会社」創設。 ・1909年、「栗林合名会社」へ商号変更。 ・1919年、「栗林商船株式会社」設立。",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "海運業界のExcel管理をそのままDX化 ─ 栗林商船が挑む\"スモールスター... Dec 24, 2025 · 「DXは大規模なシステム刷新が必要」──そんな固定観念を覆す取り組みが、海運業界で始まっています。 ALGO ARTIS は栗林商船株式会社に対し、海運業界向け配船計画DXソリューションの提供を開始しました。 2025年12月より実務での運用がスタートしています。",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "130年の歴史を誇る北の物流王「栗林商船(9171)」を徹底解剖！\"PBR1倍割れの逆襲\"と株主還元強化で新章突入か？｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "130年の歴史を誇る北の物流王「栗林商船(9171)」を徹底解剖！\"PBR1倍割れの逆襲\"と株主還元強化で新章突入か？",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに：なぜ今、栗林商船に注目すべきなのか",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "個人投資家の皆様、こんにちは。数多ある上場企業の中から、将来の成長が期待できる「お宝銘柄」を発掘する旅へようこそ。今回、私たちが深掘りするのは、東証スタンダード市場に上場する**栗林商船株式会社（証券コード：9171）**です。",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "「栗林商船」と聞いても、ピンとこない方が多いかもしれません。しかし、この会社は創業130年以上の歴史を誇り、北海道と本州を結ぶ海上輸送、すなわち日本の経済活動に不可欠な「物流の生命線」を担う、知る人ぞ知る実力派企業です。特に、トラックやトレーラーをそのまま船に積んで運ぶ「RORO船」の分野では、国内トップクラスの実績を誇ります。",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "昨今、株式市場では「PBR（株価純資産倍率）1倍割れ」企業に対する東京証券取引所からの是正要請が大きなテーマとなっています。多くの企業が資本効率の改善と株主還元の強化を迫られる中、栗林商船もまた、その変革の波の真っ只中にいます。",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、この歴史ある海運会社が、現代の資本市場の要請とどう向き合い、未来へ向けてどのような舵を切ろうとしているのかを、以下の構成で徹底的に分析・解説していきます。",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "130年を超える歴史の深層と、堅実な経営の礎",
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船（9171）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-9171",
+    "pass": 3
+   },
+   {
+    "quote": "＜9171＞栗林商船[2025年3月期 本決算]｜じぃじとばぁばと株",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "＜9171＞栗林商船[2025年3月期 本決算]",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "グループ会社協力の元、集配・運送・荷揚まで輸送を一貫して行う、内航海運大手。新聞紙輸送がメインで青函フェリー・ホテル運営も展開。",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "・1894年、北海道にて「室蘭運輸合名会社」創設。",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "・1909年、「栗林合名会社」へ商号変更。",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "■ 主なトピック(2025/01/01 - 2025/05/09)",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "・マーキュリア・サプライチェーンファンドへの出資契約締結(02/20)。",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "＝業績予想上方修正(売上：510億円→520億円、",
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "pass": 3
+   },
+   {
+    "quote": "海運業界のExcel管理をそのままDX化 ─ 栗林商船が挑む\"スモールスタート型\"配船計画革新｜ALGO ARTIS（アルゴ・アーティス）",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   },
+   {
+    "quote": "海運業界のExcel管理をそのままDX化 ─ 栗林商船が挑む\"スモールスタート型\"配船計画革新",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   },
+   {
+    "quote": "ALGO ARTIS（アルゴ・アーティス）",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   },
+   {
+    "quote": "「DXは大規模なシステム刷新が必要」──そんな固定観念を覆す取り組みが、海運業界で始まっています。",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   },
+   {
+    "quote": "は栗林商船株式会社に対し、海運業界向け配船計画DXソリューションの提供を開始しました。2025年12月より実務での運用がスタートしています。",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   },
+   {
+    "quote": "今回のプロジェクトの特徴は、長年現場で使われてきた「Excelベースの管理手法」をそのまま活かしながら、配船・営業・採算管理を一元化する点にあります。大規模な投資が必要なシステム刷新ではなく、",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   },
+   {
+    "quote": "\"紙とExcelの延長\"から始められる現場に寄り添ったスモールスタート型のDX。",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   },
+   {
+    "quote": "栗林商船様が営む内航不定期船事業では、お客様のオーダーや同業者との調整により、状況が刻々と変化します。このダイナミックな環境下で、同社は配船管理において3つの悩みに直面していました。",
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kuribayashishosen.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%95%86%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=315854",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%95%86%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%BB%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ckm.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%95%86%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuriun.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/profile/Mark-Von-Rosing/publication/287816444_Maersk_Line_-_The_Innovation_Transformation_of_Maersk_Line_Leading_Practices_from_the_Outperformers_case_study_research_paper/links/5a19b2210f7e9be37f9a5891/Maersk-Line-The-Innovation-Transformation-of-Maersk-Line-Leading-Practices-from-the-Outperformers-case-study-research-paper.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.emergn.com/files/Emergn_Case_Study_Maersk_US.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maersk.com/news/category/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hachiquant.com/companies/9171/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zukaikeizai.com/kaisha/9171/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9171",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9171",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9171",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/algoartis/n/nebf7ba778b8a",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "栗林商船 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/栗林商船",
+    "https://www.kuribayashishosen.com/",
+    "https://prtimes.jp/main/html/rd/p/000000022.000134174.html",
+    "https://www.jmd.co.jp/article.php?no=315854",
+    "https://www.kuribayashishosen.com/corporate/business/klogistics.html",
+    "https://job.career-tasu.jp/corp/00010545/",
+    "https://prtimes.jp/main/html/rd/p/000000044.000134174.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栗林商船 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.m.wikipedia.org/wiki/栗林商船",
+    "https://ja.m.wikipedia.org/wiki/イースタン・カーライナー",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.ckm.co.jp/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.dsv.com/en/countries/japan",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "栗林商船 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/栗林商船",
+    "https://www.kuribayashishosen.com/",
+    "https://www.kuribayashishosen.com/schedule/",
+    "https://www.kuriun.co.jp/",
+    "https://www.culines.com/jp/site/ship_date",
+    "https://www.kurinet.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "栗林商船 manufacturing customer case study",
+   "results": [
+    "https://www.researchgate.net/profile/Mark-Von-Rosing/publication/287816444_Maersk_Line_-_The_Innovation_Transformation_of_Maersk_Line_Leading_Practices_from_the_Outperformers_case_study_research_paper/links/5a19b2210f7e9be37f9a5891/Maersk-Line-The-Innovation-Transformation-of-Maersk-Line-Leading-Practices-from-the-Outperformers-case-study-research-paper.pdf",
+    "https://www.emergn.com/files/Emergn_Case_Study_Maersk_US.pdf",
+    "https://www.maersk.com/news/category/case-studies",
+    "https://www.kuribayashishosen.com/",
+    "https://vgqezpzqhugtcntt.public.blob.vercel-storage.com/resources/avatier-case-study-cabot.pdf",
+    "https://www.thedrum.com/awards-case-study/how-maersk-changed-minds-with-campaign-moved-it-shipping-logistics",
+    "https://prtimes.jp/main/html/rd/p/000000044.000134174.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栗林商船 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栗林商船 founded funding employees revenue",
+   "results": [
+    "https://www.kuribayashishosen.com/ir/highlight.html",
+    "https://www.kuribayashishosen.com/ir/library/result.html",
+    "https://hachiquant.com/companies/9171/financials",
+    "https://zukaikeizai.com/kaisha/9171/",
+    "https://irbank.net/E04254/results",
+    "https://finance.yahoo.co.jp/quote/9171.T/profile",
+    "https://shikiho.toyokeizai.net/stocks/9171",
+    "https://kabutan.jp/stock/finance?code=9171",
+    "https://companydata.tsujigawa.com/financial/9171/",
+    "https://r.nikkei.com/article/DGXZRST0513132W6A800C2000000/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com 栗林商船",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "https://note.com/tag/vm/investment_money/company-9171",
+    "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "https://note.com/algoartis/n/nebf7ba778b8a",
+    "https://note.com/sujitarou/n/n72e4bde36b07",
+    "https://note.com/k_kabu2020/n/n169c6290ca1b",
+    "https://note.com/gentle_ixora67/n/n89c649bfa2a8",
+    "https://note.com/pocoa_420/n/nd36dfb42316a",
+    "https://note.com/tatsuya_sabato/n/n6eabcb913597",
+    "https://note.com/pocoa_420/n/ne801e2c1b970"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 栗林商船",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "https://note.com/tag/vm/investment_money/company-9171",
+    "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "https://note.com/algoartis/n/nebf7ba778b8a",
+    "https://note.com/sujitarou/n/n72e4bde36b07",
+    "https://note.com/k_kabu2020/n/n169c6290ca1b",
+    "https://note.com/gentle_ixora67/n/n89c649bfa2a8",
+    "https://note.com/pocoa_420/n/nd36dfb42316a",
+    "https://note.com/tatsuya_sabato/n/n6eabcb913597",
+    "https://note.com/pocoa_420/n/ne801e2c1b970"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 栗林商船",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/na31f41087580",
+    "https://note.com/tag/vm/investment_money/company-9171",
+    "https://note.com/gentle_ixora67/n/n325aca0717bd",
+    "https://note.com/algoartis/n/nebf7ba778b8a",
+    "https://note.com/sujitarou/n/n72e4bde36b07",
+    "https://note.com/k_kabu2020/n/n169c6290ca1b",
+    "https://note.com/gentle_ixora67/n/n89c649bfa2a8",
+    "https://note.com/pocoa_420/n/nd36dfb42316a",
+    "https://note.com/tatsuya_sabato/n/n6eabcb913597",
+    "https://note.com/pocoa_420/n/ne801e2c1b970"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 栗林商船",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "栗林商船 note 社長",
+   "results": [
+    "https://shachojp.com/p/kuribayashi-steamship",
+    "https://kigyo-scope.jp/company/9171/ceo/",
+    "https://open-keieisha-db.com/executives/kuribayashi-hiroyoshi",
+    "https://www.kuribayashishosen.com/corporate/organization.html",
+    "https://the-shashi.com/tse/9171/ceo/",
+    "https://the-shashi.com/tse/9171/executives/",
+    "https://www.kaijipress.com/person/jinji/2026/07/202771/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "栗林商船 X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/栗林商船/",
+    "https://www.kuribayashishosen.com/",
+    "https://finance.yahoo.co.jp/quote/9171.T/forum",
+    "https://wolf-fun.secret.jp/?cmd=trader_stock&twid=3311769642&code=9171",
+    "https://x.com/yxszvp/status/2108329173676863877",
+    "https://x.com/yxszvp",
+    "https://ske48matomember.blogspot.com/2026/12/ske48x622175.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

@@ -1,0 +1,482 @@
+{
+ "name": "Pilz",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T21:48:46.851752+00:00",
+ "official_url": "https://pilz.io",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "6. 衝突測定セット（PRMS）",
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "pass": 3
+   },
+   {
+    "quote": "PRMS(Pilz Robot Measuring System)は、人とロボットが安全・効率的に協働する環境を実現するための衝突測定システムです",
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "pass": 3
+   },
+   {
+    "quote": "PILZ 協働ロボット衝突測定システム(PRMS)_jp",
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Pilz｜太平貿易株式会社（公式ホームページ）",
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ピルツ – 安全オートメーション、オートメーション技術 - Pilz JP — Nov 23, 2026 · Pilzは、安全なオートメーションの革新的ソリューションを開発・製造・販売しています。 当社の製品ラインナップには、センサ技術、制御技術、およびソフトウェアが含まれています。",
+    "url": "https://www.pilz.com/ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz – Safe automation, automation technology - Pilz INT — Pilz develops, manufactures and markets innovative solutions for safe automation. Our portfolio includes sensor technology, control technology and software. Through comprehensive consultancy, engineering services and training, we share our expertise and support you, our customers, throughout the entire lifecycle of your plant and machinery",
+    "url": "https://www.pilz.com/?language=ja&country=JP",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz｜太平貿易株式会社（公式ホームページ） — 「安全は生産性の基盤である」というコンセプトのもと、ピルツ (Pilz)社は技術革新とグローバルなサポート体制を通じて、持続可能で安心できる産業の未来を支えています。 最適なソリューションと技術支援を提供し、ものづくりを安全面から支えています。",
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "pass": 3
+   },
+   {
+    "quote": "製品と産業 - Pilz JP — 営業業務部 〒222-0033 横浜市港北区新横浜3-17-5 いちご新横浜ビル 4階 電話: 045 471 2281 Eメール: info@pilz.co.jp テクニカルサポート 電話: Eメール: techsupport-jp@pilz.com ピルツ / 製品と産業",
+    "url": "https://www.pilz.com/ja-JP/products",
+    "pass": 3
+   },
+   {
+    "quote": "プレスリリース: すべてのニュースの概要 - Pilz JP — Sep 24, 2026 · Pilzは、安全ライトカーテンの製品ラインナップを拡充し、IO-Link Safety対応モデルを追加しました。 Pilzの安全ライトカーテン「PSENopt II Advanced」を使用することで、ユーザは従来のOSSD動作モードだけでなく、IO-Link Safetyモードも活用できるようになります。",
+    "url": "https://www.pilz.com/ja-JP/company/press/messages",
+    "pass": 3
+   },
+   {
+    "quote": "正規販売代理店 - Pilz JP — ピルツの正規代理店は、ピルツの製品およびシステムの販売をピルツに認められた企業です。お客様もピルツブランドとタッグを組んで世界の市場ポジションを強化できます！ - Pilz - JP",
+    "url": "https://www.pilz.com/ja-JP/company/pilz-partner/distributors",
+    "pass": 3
+   },
+   {
+    "quote": "ピルツ – 安全オートメーション、オートメーション技術 - Pilz JP — Nov 23, 2026 · ピルツは国際的に事業を展開するオートメーションのトータルサプライヤです。当社は安全オートメーションのコンポーネント、システムおよびサービスを提供します。 - Pilz - JP",
+    "url": "https://www.pilz.com/ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz｜太平貿易株式会社（公式ホームページ） — 太平貿易株式会社のPilzです 一般的な安全回路においては、PNOZが最も経済的な選択肢となります。4つ以上の安全機能を、低コストで構築することが可能です。 ソフトウェア作成の専門知識がなくても、非常停止などの安全機能を、使いやすいコンフィグレーターを用いて自由に設定できます ...",
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz – Safe automation, automation technology - Pilz INT — Pilz is a complete automation technology supplier operating internationally. We supply components, systems and services for safe automation. - Pilz - INT.",
+    "url": "https://www.pilz.com/?language=ja&country=JP",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz Japan Co., Ltd. - LinkedIn — Pilz Japan Co., Ltd. | 198 followers on LinkedIn. For establish Sprit of Safety.",
+    "url": "https://www.linkedin.com/company/pilz-japan-co.-ltd.",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz｜太平貿易株式会社（公式ホームページ） — 安全制御機器、安全センサ、プログラマブル安全コントローラ、ドライブ技術、産業用ネットワーク、そして産業用セキュリティなど、Pilz社のソリューションは、現場の安全性と生産性を両立させるために設計されています。",
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Pilz Uses Software & Services — Explore case studies featuring Pilz as the customer — learn how vendors and partners helped Pilz solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/pilz",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Pilz achieves a modern B2B customer portal with ... — The customer, Pilz GmbH & Co. KG, a global supplier of automation technology, faced the challenge of migrating its outdated and unsupported SAP Web Channel online store to a future-proof e-commerce platform.",
+    "url": "https://www.casestudies.com/company/arineo/case-study/the-pilz-b2b-customer-portal-more-than-just-an-online-store",
+    "pass": 3
+   },
+   {
+    "quote": "Automation specialist Pilz keeps the focus on the customer ... — May 20, 2025 · Which products and issues will Pilz be focussing on in the next few months? In the sensor technology product group, Pilz is launching new products in 2025, which will not only make machine processes safe, but also more efficient.",
+    "url": "https://www.pilz.com/en-US/company/press/messages/articles/245693",
+    "pass": 3
+   },
+   {
+    "quote": "PILZ - Case Study (Copy) — CSM Agency — We worked closely with the PILZ Business Unit leadership to understand their product, market potential, and customer base. This allowed us to tailor a strategy that would resonate with their target audience and ensure that every campaign and sales effort was highly focused.",
+    "url": "https://rabbit-heron-jff4.squarespace.com/case-study/pilz",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz - Case Study | CSM — Discover how CSM helped PILZ streamline operations and scale through manufacturing business growth consulting and system-led transformation.",
+    "url": "https://csmagency.ie/casestudies/pilz",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz (company) - Wikipedia — The company was founded as a glass-blowing business by Hermann Pilz in Esslingen in 1948. Initial products included glass apparatus for medical technology and mercury relays for industrial applications.",
+    "url": "https://en.m.wikipedia.org/wiki/Pilz_(company)",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz – Business Snapshot & Rival Analysis – 2026 – Canton — Pilz shows momentum with estimated revenue of $990.9M, team of around 2000+ employees, active in Canton, staying consistent in delivery.",
+    "url": "https://compworth.com/company/pilz",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz - 2026 Company Profile, Team, Funding, Competitors ... — Sep 12, 2026 · Pilz is a funded company based in Ostfildern (Germany), founded in 1948 by Hermann Pilz. It operates as a Manufacturer of components, systems, and services for plant and machinery automation.",
+    "url": "https://tracxn.com/d/companies/pilz/__j2EZqud4YZfHmRcFfYnXKERyV1pyRNZTDOD0U13F5sU",
+    "pass": 3
+   },
+   {
+    "quote": "Press release on the 2024 financial year from Pilz - Pilz INT — May 20, 2025 · In line with market requirements, the number of employees at Pilz increased slightly, particularly in the areas of sales and services: on 31 December 2024, the company employed 2,504 people worldwide (+ 1.1 per cent over 2023).",
+    "url": "https://www.pilz.com/en-INT/company/press/messages/articles/245598",
+    "pass": 3
+   },
+   {
+    "quote": "Pilz Belgium Revenue, Funding & Valuation - prospeo.io — As a pioneer of safe automation, Pilz creates safety for human, machine and environment. Founded in 1948, today the family business with its head office in Ostfildern is represented worldwide with 2500 employees in 42 subsidiaries and branches.",
+    "url": "https://prospeo.io/c/pilz-belgium-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "B.Pilz (ビーピルツ)編集部 on X: \"- - - - - - - - - .｡ 編集部X 新... Oct 14, 2026 · 🆕 .｡- - - - - - - - BLレーベル「B.Pilz」の作品情報や新刊・配信のお知らせ等を発信していきます📚 沢山の方に作品を知っていただけるよう、楽しくお届けしていきますので、是非フォローよろしくお願いいたします！ 💐",
+    "url": "https://x.com/BPilz_x/status/2108391751375536279",
+    "pass": 3
+   },
+   {
+    "quote": "B.Pilz(ビーピルツ)編集部 (@BPilz_x) on X 3 days ago · Conversation B.Pilz (ビーピルツ)編集部 @BPilz_x Show translation BLアワード2027 プレノミネート作品 募集開始 ぜひ評価・レビューのご協力をお願いします🤍 やり方は引用先を𝓬𝓱𝓮𝓬𝓴.ᐟ ⊹B.Pilz対象作品はこちら⊹ ちるちる催事部 @BLaward_chil 7h",
+    "url": "https://x.com/BPilz_x/status/2127617417094525357",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://pilz.io/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.pilz.com/ja-JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pilz.com/?language=ja&country=JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pilz.com/ja-JP/products",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pilz.com/ja-JP/company/pilz-partner/distributors",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pilz.com/ja-JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/3777/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/PLA-japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pilz.com/ja-JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pilz.com/?language=ja&country=JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pilz-japan-co.-ltd.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/customer/pilz",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/arineo/case-study/the-pilz-b2b-customer-portal-more-than-just-an-online-store",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pilz.com/en-US/company/press/messages/articles/245693",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rabbit-heron-jff4.squarespace.com/case-study/pilz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pilz_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/pilz",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/pilz/__j2EZqud4YZfHmRcFfYnXKERyV1pyRNZTDOD0U13F5sU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.pilz.com/en-INT/company/press/messages/articles/245598",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BPilz_x/status/2108391751375536279",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BPilz_x/status/2127617417094525357",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pilz 日本 導入",
+   "results": [
+    "https://www.pilz.com/ja-JP",
+    "https://www.pilz.com/?language=ja&country=JP",
+    "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "https://www.pilz.com/ja-JP/products",
+    "https://www.pilz.com/ja-JP/company/press/messages",
+    "https://www.pilz.com/ja-JP/company",
+    "https://www.pilz.com/ja-JP/company/profile",
+    "https://en.wikipedia.org/wiki/Pilz_(company)",
+    "https://www.pilz.com/en-US",
+    "https://www.pilz.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Pilz 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.pilz.com/ja-JP/company/pilz-partner/distributors",
+    "https://www.pilz.com/ja-JP",
+    "https://metoree.com/companies/3777/distributors/",
+    "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1602",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.netapp.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Pilz Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/PLA-japan",
+    "https://www.pilz.com/ja-JP",
+    "https://www.pilz.com/?language=ja&country=JP",
+    "https://www.linkedin.com/company/pilz-japan-co.-ltd.",
+    "https://www.taiheiboeki.co.jp/safety_control/pilz/",
+    "https://pilz-corp.com/",
+    "https://denzaisearch.com/manufacturers/pilz-japan/",
+    "https://www.bloomberg.com/profile/company/ADBPMZ:JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Pilz manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/pilz",
+    "https://www.casestudies.com/company/arineo/case-study/the-pilz-b2b-customer-portal-more-than-just-an-online-store",
+    "https://www.pilz.com/en-US/company/press/messages/articles/245693",
+    "https://rabbit-heron-jff4.squarespace.com/case-study/pilz",
+    "https://csmagency.ie/casestudies/pilz",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap-commerce-cloud_pilz_855326.pdf",
+    "https://www.pilz.com/produkte/success-stories"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pilz white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Pilz founded funding employees revenue",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Pilz_(company)",
+    "https://compworth.com/company/pilz",
+    "https://tracxn.com/d/companies/pilz/__j2EZqud4YZfHmRcFfYnXKERyV1pyRNZTDOD0U13F5sU",
+    "https://www.pilz.com/en-INT/company/press/messages/articles/245598",
+    "https://prospeo.io/c/pilz-belgium-revenue",
+    "https://www.zoominfo.com/c/pilz-gmbh--co-kg/30491449",
+    "https://rocketreach.co/pilz-profile_b5c66627f42e0c91",
+    "https://prospeo.io/c/pillz-revenue",
+    "https://growjo.com/company/Pilz",
+    "https://www.similarweb.com/company/pilz.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Pilz",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Pilz",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Pilz",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Pilz",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Pilz note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://shachojp.com/p/note/",
+    "https://note.com/____pilz",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://pilz-corp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pilz X 投稿",
+   "results": [
+    "https://x.com/BPilz_x/status/2108391751375536279",
+    "https://x.com/BPilz_x/status/2127617417094525357",
+    "https://www.pilz.com/",
+    "https://pilz-corp.com/",
+    "https://www.pilz.com/en-US/products/relay-modules/safety-relays-protection-relays/pnoz-x-safety-relays",
+    "https://www.instagram.com/p/DcSXHDgEo65/",
+    "https://ura-pilz.com/topics/17704.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

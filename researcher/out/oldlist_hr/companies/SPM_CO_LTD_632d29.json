@@ -1,0 +1,507 @@
+{
+ "name": "SPM CO. LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T21:52:18.791025+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SPM Co., Ltd. - LinkedIn SPM Co., Ltd. is the only company in Korea that specializes in developing and producing wire-cut discharge processing machines required by electric and electronic, mold manufacturing, aerospace ...",
+    "url": "https://www.linkedin.com/company/spmedm",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SPM | Ansan - Facebook SPM Co., Ltd., Korea’s only domestic manufacturer of wire-cut EDM equipment, has been officially selected as a ‘Growth Company’ under the Global Leading Company 1,000+ initiative by the Ministry of SMEs and Startups. 🎉 🎉 #spm #wirecut #edm #cnc #korea #equipment",
+    "url": "https://www.facebook.com/spmedm/",
+    "pass": 3
+   },
+   {
+    "quote": "SPM Co., Ltd. - Facebook Sep 12, 2013 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/SPM-Co-Ltd/526695234068740/",
+    "pass": 3
+   },
+   {
+    "quote": "SPM precision machining Co.,Ltd | Shenzhen - Facebook Aug 17, 2026 · SPM precision machining Co.,Ltd, Shenzhen. 19 followers · 2 talking about this. SPM precision machining Co.,ltd as fast and efficient CNC machining, turning and milling services. Being a reliable,...",
+    "url": "https://www.facebook.com/p/SPM-precision-machining-CoLtd-61568618733882/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.spminstrument.com/contact-us/international-distributors/asia/spm-instrument-japan-kk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://spm-kyoto.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.spmjapan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unisoku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spm.co.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://spmedm.com/default/business/pro_01_eng.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7812817Z:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spminstrument.com/contact-us/international-distributors/asia/spm-instrument-japan-kk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpn.bizdirlib.com/node/375461",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.spmjapan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inovance.eu/india/automation-case-study-spm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spmoilandgas.com/en_US/resources/case-studies.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.paperlessparts.com/case-studies/special-products-mfg-builds-a-data-driven-quoting-engine-supports-long-term-growth-with-paperless-parts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profitand.com/case-studies/automotive-spm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/1388198297/SPM-CO.%2C-LTD.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/spm-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/3872000389/SPM-CO.%2CLTD.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/spmedm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/spmedm/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/SPM-Co-Ltd/526695234068740/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/SPM-precision-machining-CoLtd-61568618733882/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SPM CO. LTD",
+   "results": [
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "http://www.spmpack.co.kr/index_eng.php",
+    "https://www.spm.co.in/",
+    "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "https://www.spm.so/",
+    "https://spmedm.com/default/company/history_eng.php",
+    "http://spmg.co.kr/eng/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SPM CO. LTD",
+   "results": [
+    "https://spm-ltd.co.jp/company/outline/",
+    "https://spm-ltd.co.jp/",
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "https://spm-g.com/about",
+    "https://www.sp-m.co.jp/",
+    "http://www.s-p-m.co.jp/",
+    "https://www.spm-co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD 株式会社",
+   "results": [
+    "https://spm-ltd.co.jp/company/outline/",
+    "https://spm-ltd.co.jp/",
+    "https://www.spm-co.jp/",
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "http://www.s-p-m.co.jp/",
+    "https://spm-g.com/about",
+    "https://www.sp-m.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＰＭ　ＣＯ．　ＬＴＤ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SPMCO.LTD",
+   "results": [
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "https://spmedm.com/default/company/ceo_eng.php",
+    "http://www.spmpack.co.kr/index_eng.php",
+    "http://spmg.co.kr/eng/",
+    "https://spmltd-uk.com/",
+    "https://www.spm.co.in/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/7812817Z:JP",
+    "https://www.spminstrument.com/contact-us/international-distributors/asia/spm-instrument-japan-kk/",
+    "https://jpn.bizdirlib.com/node/375461",
+    "http://www.spmjapan.jp/",
+    "http://www.spmjapan.jp/SPM+JAPAN+Company.html",
+    "https://www.sp-m.co.jp/",
+    "https://www.spm-co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD 日本",
+   "results": [
+    "https://www.spminstrument.com/contact-us/international-distributors/asia/spm-instrument-japan-kk/",
+    "https://spm-ltd.co.jp/company/outline/",
+    "https://spm-kyoto.com/",
+    "https://www.spindle.co.jp/",
+    "http://www.spmjapan.jp/SPM+JAPAN+Company.html",
+    "https://www.spm-co.jp/",
+    "https://www.sp-m.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD K.K.",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HU3261",
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "http://www.spmpack.co.kr/menu_eng/about.php",
+    "https://bizdang.com/en/biz/1338122230",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JD8147",
+    "http://spmg.co.kr/eng/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD 日本 導入",
+   "results": [
+    "https://www.spminstrument.com/contact-us/international-distributors/asia/spm-instrument-japan-kk/",
+    "https://spm-kyoto.com/",
+    "http://www.spmjapan.jp/",
+    "https://www.unisoku.co.jp/",
+    "http://www.spmjapan.jp/SPM+JAPAN+Sitemap.html",
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "https://www.spindle.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "https://www.spm.co.in/",
+    "https://spmedm.com/default/business/pro_01_eng.php",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.dnb.com/business-directory/company-profiles.spm_co_ltd.632162e0c47c9b8906fa9a96dd3868c6.html",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.smj.sc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/7812817Z:JP",
+    "https://www.spminstrument.com/contact-us/international-distributors/asia/spm-instrument-japan-kk/",
+    "https://jpn.bizdirlib.com/node/375461",
+    "http://www.spmjapan.jp/",
+    "http://www.spmjapan.jp/SPM+JAPAN+Company.html",
+    "https://www.sp-m.co.jp/",
+    "https://www.spm-co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD manufacturing customer case study",
+   "results": [
+    "https://www.inovance.eu/india/automation-case-study-spm",
+    "https://www.spmoilandgas.com/en_US/resources/case-studies.html",
+    "https://www.paperlessparts.com/case-studies/special-products-mfg-builds-a-data-driven-quoting-engine-supports-long-term-growth-with-paperless-parts/",
+    "https://www.profitand.com/case-studies/automotive-spm",
+    "https://www.hcltech.com/case-study/ev-maker-speeds-up-transformation-with-spm",
+    "https://www.sp-manufacturing.com/",
+    "https://www.spmnorthamerica.com/resource-type/case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/",
+    "https://www.appspace.com/resellers-alliances/",
+    "https://www.seoreseller.com/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "https://cookiedeal.io/en/company-search/1388198297/SPM-CO.,-LTD.",
+    "https://prospeo.io/c/spm-revenue",
+    "https://cookiedeal.io/en/company-search/3872000389/SPM-CO.,LTD.",
+    "https://www.zoominfo.com/c/spm-co-ltd/425209141",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HU3261",
+    "https://prospeo.io/c/spm-solutions-revenue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SPM CO. LTD",
+   "results": [
+    "https://note.com/juicy_lilac6474/n/n476170ad6850?hl=en",
+    "https://note.com/lucky_phlox356/n/nd7669287bb04",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/eminyurumazu",
+    "https://note.com/keirimanx/n/nb43889bf90da",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SPM CO. LTD",
+   "results": [
+    "https://x.com/spm_Ltd",
+    "https://x.com/spmjkt",
+    "https://x.com/NotSpm/status/2059590712245747897",
+    "https://x.com/SPM_ARTISTS",
+    "https://x.com/SPM_SumoLab",
+    "https://x.com/UNISOKU_PR",
+    "https://x.com/HayatoKina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SPM CO. LTD",
+   "results": [
+    "https://www.linkedin.com/company/spmedm",
+    "https://www.linkedin.com/company/spm-industries",
+    "https://in.linkedin.com/company/spm-india-ltd",
+    "https://in.linkedin.com/company/spm-auto-comp-systems-private-limited",
+    "https://cn.linkedin.com/company/中山市水平面灯饰电器有限公司",
+    "https://mu.linkedin.com/company/spm-human-ai",
+    "https://ng.linkedin.com/company/spm-finance-ltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SPM CO. LTD",
+   "results": [
+    "https://www.facebook.com/spmedm/",
+    "https://www.facebook.com/pages/SPM-Co-Ltd/526695234068740/",
+    "https://www.facebook.com/SPM-Company-Ltd-106958298584405/",
+    "https://www.facebook.com/p/SPM-precision-machining-CoLtd-61568618733882/",
+    "https://www.facebook.com/STORMSPM/",
+    "https://www.facebook.com/61593303777964/videos/935573196047896/",
+    "https://www.facebook.com/61593303777964/videos/1613069840565087/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HU3261",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=HV0809",
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "https://spmedm.com/default/company/ceo_eng.php",
+    "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "http://spmg.co.kr/eng/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SPM CO. LTD X 投稿",
+   "results": [
+    "https://x.com/NotSpm/status/2055957957469512189",
+    "http://spmedm.com/default/index_eng/index_eng.php",
+    "http://www.spmpack.co.kr/index_eng.php",
+    "https://www.emis.com/php/company-profile/KR/Spm_CoLtd_en_13858023.html",
+    "https://x.com/SPM_ARTISTS",
+    "http://www.spm-up.co.kr/",
+    "https://x.com/SPM_ARTISTS/status/2105855355628752907"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

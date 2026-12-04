@@ -8,39 +8,458 @@
  ],
  "context": "探し先",
  "kind": "market",
- "researched_at": "2026-12-02T14:57:21.869097+00:00",
- "evidence": {},
+ "researched_at": "2026-12-04T21:34:58.176196+00:00",
+ "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "rating agencies--hold themselves out as unbiased and accurate",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "long exhibited a clear bias towards rating stocks a ``buy.''",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "accurate and unbiased analyses of Enron and the value of its",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "giving unbiased, expert advice are in fact doing so. There is",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "potentially bias analysts' judgment.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "credit rating reflects the results of a careful, unbiased and",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Case,'' The New York Times, July 22, 2002.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "have been present in some cases as well), but because what",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "corporate wrongdoing--proved terribly wrong in the case of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "for some time. The SEC, for example, had reason for years to",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "\\5\\ In one recent survey, for example, 57 percent of respondents",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "afforded Enron by these determinations in certain cases appears",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Corporate boards of directors, for example, are responsible to",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "players in the case of Enron. It begins with a brief discussion",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "against future cases of financial fraud and thereby help",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "action by Commission staff. A sale of securities, for example,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "example, the Division completed a full or financial statement",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "cases after the initial reply by the company, another round or",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "\\29\\ In the case of a large corporation, even auditors typically do",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Potential financial fraud cases, like other cases brought",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Enforcement Division's cases).\\32\\ Once there is some reason to",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Enforcement staff estimate that these matters consume half of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "trades, for example, alone accounted for an estimated $7-8",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "values. Instead, Enron would use complex models to estimate the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "overestimated and very possibly manipulated the values of the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "could arise when a company was allowed to estimate the present",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "management's best estimate considering various factors",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "``best estimate'' and clarify for investors any of the key",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "estimates for companies, usually in the form of earnings per",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "limited to the recommendation, the earnings per share estimate,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "consistently beat earnings estimates by analysts by at least a",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "`handshake.' '' \\312\\ Indeed, Blodget estimated that his group",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "estimated fair value. In connection with the transactions, the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "which our financial regulatory framework is built. The SEC,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "the oversight of accountants, takes steps to reduce the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Unfortunately, although the Commission has stepped up its",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Essential as it is, the Enforcement Division's method of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As discussed in the earlier section on the SEC's methods of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "valuation methodologies used for merchant activities'' \\135\\--a",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "was signed, in contrast to traditional accounting methods that",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "method to use in these circumstances. Enron also included a",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "accounting method beginning in the first quarter of fiscal year",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "method.\\148\\",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "year. Barbara Shook, ``Enron Missteps Began In 1991; Aggressive",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "At the time EGS changed its accounting methods, the switch",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "market accounting was often a preferable method of accounting,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "cost accounting, a more traditional accounting method in which assets",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "efficiency savings. Joshua Chafin, Stephen Fidler and Andrew Hill,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "2. Review of Public Filings................................ 8",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1. Review of Enron's Public Filings........................ 24",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "filings with the SEC skyrocketed from just 3 in 1981 to 270 in",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "PDF134/50/restatement--study.pdf.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "financial filings even though the company was undergoing",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "increasingly unreliable. Had SEC staff reviewed these filings,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "describing the Commission's review of Enron's public filings",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "filings in recent years. It then examines some of the SEC's",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "through review of companies' public filings; (2) the Division",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "requirements by reviewing the public filings companies submit.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "implemented electronic filing and on-line availability of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "company filings through its EDGAR (Electronic Data Gathering",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "2. Review of Public Filings",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "reviewing the public filings of more than 17,000 public",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "reviewing the filings of a different industry category.\\16\\",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/eytn_1a5zb7x/n/n39d452828ac0",
+    "url": "https://note.com/yukafujimura/n/nebb69858a059",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/clean_duck544/n/n5b0d73f0048e",
+    "url": "https://note.com/good_gnu448/n/n3c2503c74516",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ppcinc/n/nc85dfb72893e",
+    "url": "https://note.com/yukafujimura/n/n707f48ad1883",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/pinpinkiri/n/n23e6ef2cb473",
+    "url": "https://note.com/zenkigen/n/n58c0bcc8fb33",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/glad_crab7608/n/ne88a1d982ca6",
+    "url": "https://note.com/nhk_pr/n/nab821feff921",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/newshack_yjnews/n/n2a6a1f61e682",
+    "url": "https://note.com/fair_hyssop961/n/nf7a14b4890a6",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/slownewsjp/n/nf26a0f091758",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/n2fccd4795353",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/okuyama-t/teaching_experience/36659644",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.jp/n/n7917dc1cdfe9?cdr=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.note.com/n/n1f1e24306244",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.help-note.com/hc/ja/articles/4402387600409-note%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%8C%E7%AC%AC%E4%B8%89%E8%80%85%E3%81%8B%E3%82%89%E3%81%AE%E4%BE%9D%E9%A0%BC%E3%81%A7%E8%A8%98%E4%BA%8B%E3%82%92%E6%9B%B8%E3%81%8F%E3%81%A8%E3%81%8D%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -49,94 +468,89 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/prime_donkey3295/n/ndaf8e7296e38",
+    "url": "https://www.asahi.com/tips/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jstage.jst.go.jp/article/bunken/68/12/68_70/_pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://jasr.or.jp/wp/asr/asrpdf/asr21/asr21_050.pdf",
-    "status": "network_error:ConnectTimeout",
-    "method": "pdf"
-   },
-   {
-    "url": "https://agora-web.jp/archives/2055831.html",
+    "url": "https://d-jedi.jp/n/n8a690074e895?gs=fffa60240ccb9275a67581e5ae6d098f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.tokucho.co.jp/kigyo-chosa-method/",
+    "url": "https://schoo.jp/course/2195",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ags.co.jp/nw/column/column05.html",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/article/bunken/68/12/68_70/_pdf/-char/ja",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://gvalaw.jp/blog/j20260605/",
+    "url": "https://www.chosakai.gr.jp/project/mediapage/other_year/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kaz-ogiwara.github.io/digital-journalism-showcase/",
+    "url": "https://www.stat.go.jp/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jstage.jst.go.jp/article/jkg/74/7/74_271/_pdf/-char/en",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.asahishimbun-saiyou.com/company/datajournalism",
+    "url": "https://inquire.jp/2021/06/17/lighthouse_reports/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Investigative_Reporters_and_Editors",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/International_Consortium_of_Investigative_Journalists",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://blog.opencorporates.com/2026/02/13/open-data-in-investigative-journalism/",
+    "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K01848",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://leadiq.com/c/investigative-reporters-and-editors/5a1d846424000024005ecf29",
+    "url": "https://slownews.com/n/nb220101e9d4c?gs=1c55e657778f8fc9ea826740188e90c3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tomdahne.com/articles/link-analysis-investigation-case-management.html",
+    "url": "https://www.nichibenren.or.jp/document/civil_liberties/year/1999/1999_3.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://firmadapt.com/blog/company-analysis-for-journalists-and-investigative-reporters",
+    "url": "https://globe.asahi.com/article/14757756",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/nec2648f9888c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deepquarry.substack.com/p/when-auditors-walk-red-flags-and",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/when-independent-director-resigns-does-auditor-have-red-yogesh-kumar-zdk1c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cajournal.icai.org/article-details/exposing-financial-statement-fraud-and-identifying-red-flags",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/145489915/AccountingRedFlags-Leder",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2579150",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -144,204 +558,635 @@
   {
    "query": "会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110） site:note.com",
    "results": [
-    "https://note.com/eytn_1a5zb7x/n/n39d452828ac0",
-    "https://note.com/clean_duck544/n/n5b0d73f0048e",
-    "https://note.com/ppcinc/n/nc85dfb72893e",
-    "https://note.com/pinpinkiri/n/n23e6ef2cb473",
-    "https://note.com/glad_crab7608/n/ne88a1d982ca6",
-    "https://note.com/newshack_yjnews/n/n2a6a1f61e682",
-    "https://note.com/ourai/n/nda2ed2cfbde1"
+    "https://note.com/yukafujimura/n/nebb69858a059",
+    "https://note.com/good_gnu448/n/n3c2503c74516",
+    "https://note.com/yukafujimura/n/n707f48ad1883",
+    "https://note.com/zenkigen/n/n58c0bcc8fb33",
+    "https://note.com/nhk_pr/n/nab821feff921",
+    "https://note.com/fair_hyssop961/n/nf7a14b4890a6",
+    "https://note.com/pesu1759/n/n6159593da045",
+    "https://note.com/hirokimiyano/n/n58137fa92cf7",
+    "https://note.com/bax36410/n/n20af0a5cc031",
+    "https://note.com/ichiiida/n/n8b4e3d42bd86"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110） note",
    "results": [
-    "https://note.com/clean_duck544/n/n5b0d73f0048e",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf",
-    "https://note.com/prime_donkey3295/n/ndaf8e7296e38",
-    "https://www.jstage.jst.go.jp/article/bunken/68/12/68_70/_pdf",
-    "https://jasr.or.jp/wp/asr/asrpdf/asr21/asr21_050.pdf",
-    "https://agora-web.jp/archives/2055831.html"
+    "https://note.com/slownewsjp/n/nf26a0f091758",
+    "https://note.com/kazukio/n/n2fccd4795353",
+    "https://researchmap.jp/okuyama-t/teaching_experience/36659644",
+    "https://note.jp/n/n7917dc1cdfe9",
+    "https://biz.note.com/n/n1f1e24306244",
+    "https://www.help-note.com/hc/ja/articles/4402387600409-note%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%8C%E7%AC%AC%E4%B8%89%E8%80%85%E3%81%8B%E3%82%89%E3%81%AE%E4%BE%9D%E9%A0%BC%E3%81%A7%E8%A8%98%E4%BA%8B%E3%82%92%E6%9B%B8%E3%81%8F%E3%81%A8%E3%81%8D%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "https://webtan.impress.co.jp/e/2020/06/05/36169",
+    "https://note.smd-am.co.jp/n/n894d0ad614a1",
+    "https://www.nhk.or.jp/info-blog/670357.html",
+    "https://www.comnico.jp/we-love-social/note_matome"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110） やり方",
    "results": [
-    "https://jasr.or.jp/wp/asr/asrpdf/asr21/asr21_050.pdf",
-    "https://www.tokucho.co.jp/kigyo-chosa-method/",
-    "https://www.ags.co.jp/nw/column/column05.html",
     "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf",
-    "https://www.jstage.jst.go.jp/article/bunken/68/12/68_70/_pdf/-char/ja",
-    "https://gvalaw.jp/blog/j20260605/"
+    "https://www.youtube.com/watch?v=urR_GZ4keN0",
+    "https://researchmap.jp/okuyama-t/teaching_experience/36659644",
+    "https://www.asahi.com/tips/",
+    "https://d-jedi.jp/n/n8a690074e895",
+    "https://schoo.jp/course/2195",
+    "https://www.chosakai.gr.jp/project/mediapage/other_year/",
+    "https://www.stat.go.jp/",
+    "https://ja.wikipedia.org/wiki/%E8%AA%BF%E6%9F%BB%E5%A0%B1%E9%81%93",
+    "https://www.tokucho.co.jp/kigyo-chosa-method/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110） 事例",
    "results": [
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf",
-    "https://note.com/clean_duck544/n/n5b0d73f0048e",
-    "https://www.jstage.jst.go.jp/article/bunken/68/12/68_70/_pdf/-char/ja",
     "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://kaz-ogiwara.github.io/digital-journalism-showcase/",
-    "https://www.jstage.jst.go.jp/article/jkg/74/7/74_271/_pdf/-char/en",
-    "https://www.asahishimbun-saiyou.com/company/datajournalism"
+    "https://inquire.jp/2021/06/17/lighthouse_reports/",
+    "https://www.youtube.com/watch?v=urR_GZ4keN0",
+    "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K01848",
+    "https://d-jedi.jp/n/n8a690074e895",
+    "https://slownews.com/n/nb220101e9d4c",
+    "https://www.nichibenren.or.jp/document/civil_liberties/year/1999/1999_3.html",
+    "https://globe.asahi.com/article/14757756",
+    "https://note.com/kazukio/n/nec2648f9888c",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "investigative journalism company network analysis shared addresses directors red flags auditor resignation",
    "results": [
-    "https://en.wikipedia.org/wiki/Investigative_Reporters_and_Editors",
-    "https://en.wikipedia.org/wiki/International_Consortium_of_Investigative_Journalists",
-    "https://blog.opencorporates.com/2026/02/13/open-data-in-investigative-journalism/",
-    "https://leadiq.com/c/investigative-reporters-and-editors/5a1d846424000024005ecf29",
-    "https://tomdahne.com/articles/link-analysis-investigation-case-management.html",
-    "https://firmadapt.com/blog/company-analysis-for-journalists-and-investigative-reporters",
-    "https://www.ukjournohub.com/investigative/companies-house-forensics"
+    "https://deepquarry.substack.com/p/when-auditors-walk-red-flags-and",
+    "https://www.linkedin.com/pulse/when-independent-director-resigns-does-auditor-have-red-yogesh-kumar-zdk1c",
+    "https://cajournal.icai.org/article-details/exposing-financial-statement-fraud-and-identifying-red-flags",
+    "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "https://www.scribd.com/document/145489915/AccountingRedFlags-Leder",
+    "https://www.youtube.com/watch?v=cRdpKW6dfWs",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2579150",
+    "https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm",
+    "https://wirescreen.ai/insights/investigative-playbook",
+    "https://tomdahne.com/articles/link-analysis-investigation-case-management.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110）",
    "results": [
-    "https://note.com/eytn_1a5zb7x/n/n39d452828ac0",
-    "https://note.com/clean_duck544/n/n5b0d73f0048e",
-    "https://note.com/ppcinc/n/nc85dfb72893e",
-    "https://note.com/glad_crab7608/n/ne88a1d982ca6",
-    "https://note.com/pinpinkiri/n/n23e6ef2cb473",
-    "https://note.com/natty_mint2394/n/n234749695fbf",
-    "https://note.com/newshack_yjnews/n/n2a6a1f61e682"
+    "https://note.com/kazukio/n/n2fccd4795353",
+    "https://note.com/diisuket/n/n694838626b89",
+    "https://note.com/smdam/n/n894d0ad614a1",
+    "https://note.com/darkside_of_nhk/n/n7de95943c828",
+    "https://note.com/fair_hyssop961/n/nf7a14b4890a6",
+    "https://note.com/nhk_pr/n/nab821feff921",
+    "https://note.com/hasshinkaigi/n/n4cbcf959707e",
+    "https://note.com/mkcareer/n/ne8f6ac0f1e9e",
+    "https://note.com/shinta_rosso/n/n464ef4a2a9c7",
+    "https://note.com/hirokimiyano/n/n58137fa92cf7"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110）",
    "results": [
-    "https://x.com/ShunNiekawa/status/2060975597275468204",
-    "https://x.com/takesiyama/status/2110258581400674427",
-    "https://x.com/shueisha_imidas/status/2052586582667051245",
-    "https://x.com/nkinvestigation",
-    "https://x.com/masayukitakada",
-    "https://x.com/ACFE_JAPAN/status/2053758633918468532",
-    "https://x.com/kojiendo1982/status/2125008157495943343"
+    "https://x.com/PressSec_JP/media",
+    "https://x.com/nikkeivdata",
+    "https://x.com/tbs_houtoku",
+    "https://x.com/shinoken9",
+    "https://x.com/ReutersJapan/status/1657134846303404032",
+    "https://x.com/Kaiji_Press",
+    "https://x.com/news_postseven",
+    "https://x.com/nikkei",
+    "https://x.com/fujikawa/status/2122817005321617795",
+    "https://x.com/XcorpJP/status/1224802584650584064"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110）",
    "results": [
-    "https://jp.linkedin.com/pulse/different-types-market-research-methods-when-?tl=ja",
-    "https://jp.linkedin.com/in/naoki-asanuma-a2ba82264",
-    "https://jp.linkedin.com/pulse/what-business-research-methods-comprehensive-guide-primary-gxeqf?tl=ja",
-    "https://jp.linkedin.com/pulse/how-ai-changing-investigative-reporting-why-ethics-matters-tewari-7k1xc?tl=ja",
-    "https://www.linkedin.com/posts/kenjiasada_17日土曜日日本記者クラブ土曜記者ゼミ調査報道でジャーナリスト記者向けに-activity-7012433755495694336-Pzqj",
-    "https://www.linkedin.com/pulse/調査結果snsで見る専が9割超企業の情報発信が届かない理由-daisuke-yamashita-l8gdc",
-    "https://jp.linkedin.com/pulse/osint-tools-investigative-journalists-vijay-gupta--jbhvc?tl=ja"
+    "https://www.linkedin.com/help/linkedin/answer/a547077?lang=ja",
+    "https://www.linkedin.com/help/lms/answer/a570455?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a567091?lang=ja",
+    "https://jp.linkedin.com/learning/linkedin-create-and-utilize-a-company-page-2023/4481399",
+    "https://jp.linkedin.com/learning/linkedin-create-and-utilize-a-company-page-2023/4481401",
+    "https://business.linkedin.com/content/dam/me/business/en-us/marketing-solutions/resources/images/apac/pdfs/the-japanese-marketers-guide-to-linkedin.pdf",
+    "https://jp.linkedin.com/pulse/50%E5%A4%A7%E4%BA%88%E6%B8%AClinkedin%E7%B7%A8%E9%9B%86%E9%83%A8%E3%81%8C%E8%AD%98%E8%80%85%E3%81%AB%E8%81%9E%E3%81%84%E3%81%9F2019%E5%B9%B4%E3%81%AF%E3%81%93%E3%81%86%E3%81%AA%E3%82%8B-satoshi-ebitani",
+    "https://www.linkedin.com/pulse/how-linkedin-can-help-journalists-find-sources-break-stories-a-ali",
+    "https://jp.linkedin.com/pulse/how-get-noticed-recruiters-linkedin-james-hudson-llthc?tl=ja",
+    "https://www.linkedin.com/posts/kaorushiraki_here-is-how-to-better-leverage-linkedin-for-activity-7253951693774573568-TF-A"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110）",
    "results": [
-    "https://www.facebook.com/hunterinvestigate/",
-    "https://www.facebook.com/nikkeiinvestigation/",
-    "https://www.facebook.com/SlowNewsJP/photos/中国漁船が海上に万里の長城日経のビジュアル調査報道が浮かび上がらせた異様な光景とは記事を読む-httpsslownewscomnnee2bd5d1e854東シナ/914513194666001/",
-    "https://www.facebook.com/JmeTV.official/posts/nhkスペシャル-調査報道新世紀-file-３デジタル時代に向け調査報道の手法をアップデート強化現代社会の様々な闇謎に迫る大型シリーズ調査報道新世紀今回はｓｎｓ/122145641918054205/",
-    "https://www.facebook.com/100002627702917/posts/報道実務家フォーラムの調査報道大賞スペシャル2025に来ています今年の調査報道の優れた8つに作品について取材を担当した記者から話を聞きました-オールドメディアが/24968825409455038/",
-    "https://www.facebook.com/skybirdinacage/posts/aiをフル活用し1日で調査報道のnote記事を12個書いて分かったこと今日だけでnote記事を12本公開した昨日書いた大崎日本語学校の記事を入れると24時間で1/3885558391598063/",
-    "https://www.facebook.com/NipponZaidan/posts/914月開催第4回社会課題解決のための報道手法研究会のご案内長期連載8がけ社会がめざす課題解決型報道をテーマに第4回社会課題解決のための報道手法研究会を開催いた/1531898622296995/"
+    "https://www.facebook.com/groups/1783180415267083/posts/4691085141143248/",
+    "https://www.facebook.com/100091745327496/posts/want-to-hear-different-perspectives-on-current-events-instead-of-relying-on-only/1095953276806173/",
+    "https://www.facebook.com/groups/748172138616682/posts/2644363605664183/",
+    "https://www.facebook.com/zscalerjp/posts/%E6%9C%80%E6%96%B0%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E8%84%85%E5%A8%81%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E5%85%AC%E9%96%8B%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%84%85%E5%A8%81%E3%81%AF%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E6%9A%97%E5%8F%B7%E5%8C%96%E3%81%8B%E3%82%89%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%AB%E3%81%8F%E3%81%84%E3%83%87%E3%83%BC%E3%82%BF%E7%AA%83%E5%8F%96%E3%81%B8%E8%BB%B8%E8%B6%B3%E3%82%92%E7%A7%BB%E3%81%97%E3%81%A4%E3%81%A4%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E6%9C%80%E6%96%B0%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E4%B8%BB%E8%A6%81%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87/1761040089360318/",
+    "https://www.facebook.com/cybereasonjapan/",
+    "https://www.facebook.com/cybereasonjapan/posts/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%B3%E8%AA%BF%E6%9F%BB%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88-clickfix%E3%81%AB%E3%82%88%E3%82%8Bnetsupport-rat%E3%81%AE%E9%85%8D%E5%B8%83%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3-%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E3%81%A7%E3%81%AFblacksuit%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%A0/1337435721720283/",
+    "https://www.facebook.com/p/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E3%81%AE%E5%AD%A6%E6%A0%A1%E7%B5%A6%E9%A3%9F%E3%82%92%E6%9C%89%E6%A9%9F%E7%84%A1%E8%BE%B2%E8%96%AC%E9%A3%9F%E6%9D%90%E3%81%AB%E3%81%99%E3%82%8B%E4%BC%9A-100057237708245/",
+    "https://www.facebook.com/kidera.yoshi/posts/jbpress%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E6%9B%B8%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F/10164639625844194/",
+    "https://www.facebook.com/taro.bossanova223/",
+    "https://www.facebook.com/groups/1848794089020669/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110） note 社長",
    "results": [
-    "https://diamond.jp/articles/-/388572",
-    "https://note.com/saiyou_dekirukun/all",
-    "https://biz.note.com/n/n96bd2a2931c2",
-    "https://note.com/clean_duck544/n/n5b0d73f0048e",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf",
-    "https://diamond.jp/articles/-/321731",
-    "https://r.nikkei.com/sections/markets_DF_SEC8_C2_____DF_SEC8_C2_030"
+    "https://note.com/slownewsjp/n/nf26a0f091758",
+    "https://note.com/tag/%E5%8F%96%E6%9D%90%E6%89%8B%E6%B3%95",
+    "https://slownews.com/n/n405793fde8e8",
+    "https://www.nhk.or.jp/bunken/d/research/oversea/BUNA0000010650030002/",
+    "https://www.youtube.com/watch?v=6cz4NR5yvwU",
+    "https://www.leanwisdom.com/howto/furiikisha-97356/",
+    "https://biz.note.com/n/n38368fe3ef38",
+    "https://online.nikkei-cnbc.co.jp/vod/58940",
+    "https://business.nikkei.com/atcl/seminar/21nv/00065/092800002/",
+    "https://note.com/saiyou_dekirukun/all"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110） X 投稿",
    "results": [
-    "https://tatap.jp/knowledge/x-twitter-corporate-operation-guide/",
-    "https://www.comnico.jp/we-love-social/best-x-posted-case-2024",
-    "https://x.com/NTV_shakaibu",
-    "https://x.com/takesiyama/status/2110258581400674427",
-    "https://www.asahi.com/articles/ASV4R1Q0BV4RUTIL01KM.html",
-    "https://www.asahi.com/articles/ASV763TG9V76UTIL02PM.html",
-    "https://www.yomiuri.co.jp/national/20240511-OYT1T50118/"
+    "https://note.com/taiyotakahashi/n/nc47cd0585a30",
+    "https://www.youtube.com/watch?v=aK1qEMh1AXg",
+    "https://www.factcheckcenter.jp/jfc-factcheck-course-practice8/",
+    "https://researchmap.jp/okuyama-t/teaching_experience/36659644",
+    "https://sns.userlocal.jp/column/how-to-twitter-analytics/",
+    "https://prx.dentsuprc.co.jp/blog/c111",
+    "https://www.jil.go.jp/about/sns/index.html",
+    "https://help.x.com/ja/resources/addressing-misleading-info",
+    "https://impact-h.co.jp/news/press250722",
+    "https://tatap.jp/knowledge/x-twitter-corporate-operation-guide/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "investigative journalism company network analysis shared addresses directors red flags auditor resignation site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/company/investigative-reporters-and-editors",
-    "https://www.linkedin.com/company/global-investigative-journalism-network",
-    "https://ng.linkedin.com/company/center-for-collaborative-investigative-journalism",
-    "https://rs.linkedin.com/company/balkan-investigative-reporting-network-birn",
-    "https://ca.linkedin.com/company/investigative-journalism-bureau",
-    "https://in.linkedin.com/company/the-bureau-of-investigative-journalism",
-    "https://uk.linkedin.com/company/centre-for-investigative-journalism"
+    "https://www.linkedin.com/pulse/auditors-got-red-flags-95-million-missing-funds-signed-blake-oliver-sn8dc",
+    "https://www.linkedin.com/posts/partha-sarathy-v-7309391ab_indusindbank-sfio-auditprobe-activity-7452268910671724544-n8aY",
+    "https://www.linkedin.com/in/jon-elvin-professional",
+    "https://uk.linkedin.com/in/tom-roberts-2939b0163",
+    "https://uk.linkedin.com/in/stephen-west-a6662a43",
+    "https://www.linkedin.com/in/ahmed-alex-fayed-5a5b48a",
+    "https://www.linkedin.com/in/shawnpickens",
+    "https://www.linkedin.com/in/lindafilardi",
+    "https://au.linkedin.com/in/alireza-aminkazemi",
+    "https://ca.linkedin.com/in/amir-nouman-cpa-cfe-cams-acib-aibp-25b34633"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
- "missing": {
-  "手順・やり方": "記載なし（読んだ25頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ25頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ25頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ25頁・検索12回）",
-  "実例": "記載なし（読んだ25頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "rating agencies--hold themselves out as unbiased and accurate",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "long exhibited a clear bias towards rating stocks a ``buy.''",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "accurate and unbiased analyses of Enron and the value of its",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "giving unbiased, expert advice are in fact doing so. There is",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "potentially bias analysts' judgment.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "credit rating reflects the results of a careful, unbiased and",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Case,'' The New York Times, July 22, 2002.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "have been present in some cases as well), but because what",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "corporate wrongdoing--proved terribly wrong in the case of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "for some time. The SEC, for example, had reason for years to",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "\\5\\ In one recent survey, for example, 57 percent of respondents",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "afforded Enron by these determinations in certain cases appears",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Corporate boards of directors, for example, are responsible to",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "players in the case of Enron. It begins with a brief discussion",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "against future cases of financial fraud and thereby help",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "action by Commission staff. A sale of securities, for example,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "example, the Division completed a full or financial statement",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "cases after the initial reply by the company, another round or",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "\\29\\ In the case of a large corporation, even auditors typically do",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Potential financial fraud cases, like other cases brought",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Enforcement Division's cases).\\32\\ Once there is some reason to",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Enforcement staff estimate that these matters consume half of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "trades, for example, alone accounted for an estimated $7-8",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "values. Instead, Enron would use complex models to estimate the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "overestimated and very possibly manipulated the values of the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "could arise when a company was allowed to estimate the present",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "management's best estimate considering various factors",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "``best estimate'' and clarify for investors any of the key",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "estimates for companies, usually in the form of earnings per",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "limited to the recommendation, the earnings per share estimate,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "consistently beat earnings estimates by analysts by at least a",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "`handshake.' '' \\312\\ Indeed, Blodget estimated that his group",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "estimated fair value. In connection with the transactions, the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "which our financial regulatory framework is built. The SEC,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "the oversight of accountants, takes steps to reduce the",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Unfortunately, although the Commission has stepped up its",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Essential as it is, the Enforcement Division's method of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As discussed in the earlier section on the SEC's methods of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "valuation methodologies used for merchant activities'' \\135\\--a",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "was signed, in contrast to traditional accounting methods that",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "method to use in these circumstances. Enron also included a",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "accounting method beginning in the first quarter of fiscal year",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "method.\\148\\",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "year. Barbara Shook, ``Enron Missteps Began In 1991; Aggressive",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "At the time EGS changed its accounting methods, the switch",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "market accounting was often a preferable method of accounting,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "cost accounting, a more traditional accounting method in which assets",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "efficiency savings. Joshua Chafin, Stephen Fidler and Andrew Hill,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "2. Review of Public Filings................................ 8",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1. Review of Enron's Public Filings........................ 24",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "filings with the SEC skyrocketed from just 3 in 1981 to 270 in",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "PDF134/50/restatement--study.pdf.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "financial filings even though the company was undergoing",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "increasingly unreliable. Had SEC staff reviewed these filings,",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "describing the Commission's review of Enron's public filings",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "filings in recent years. It then examines some of the SEC's",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "through review of companies' public filings; (2) the Division",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "requirements by reviewing the public filings companies submit.",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "implemented electronic filing and on-line availability of",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "company filings through its EDGAR (Electronic Data Gathering",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "2. Review of Public Filings",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "reviewing the public filings of more than 17,000 public",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "reviewing the filings of a different industry category.\\16\\",
+    "url": "https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T18:53:09.906604+00:00"
 }

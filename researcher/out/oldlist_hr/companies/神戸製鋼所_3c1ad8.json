@@ -1,0 +1,1589 @@
+{
+ "name": "神戸製鋼所",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T22:14:47.452689+00:00",
+ "official_url": "https://www.kobelco.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1905年9月1日",
+    "url": "https://www.kobelco.co.jp/about-kobelco/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1911年6月28日",
+    "url": "https://www.kobelco.co.jp/about-kobelco/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：1942年7月",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：1993年2月",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：2011年1月",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：2010年4月",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：1993年3月",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：1963年5月",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "label": "設立年月",
+    "value": "設立年月：1984年4月",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1911年6月28日",
+    "url": "https://kobemag.kobelco.co.jp/",
+    "pass": 3
+   },
+   {
+    "label": "創業",
+    "value": "創業：1905年9月1日",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：1911年6月28日",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "pass": 3
+   },
+   {
+    "label": "創業",
+    "value": "創業：1905年9月1日",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：1911年6月28日",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "連結　38,614人（2026年3月31日現在） 単体　12,253人（2026年3月31日現在、出向者を除く）",
+    "url": "https://www.kobelco.co.jp/about-kobelco/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "連結　39,294人 （2025年3月31日現在） 単体　11,895人 （2025年3月31日現在、出向者を除く）",
+    "url": "https://kobemag.kobelco.co.jp/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "連結 39,294名／単体 11,895名（2025年3月31日現在）",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "連結 39,294名／単体 11,895名（2025年3月31日現在）",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "兵庫県神戸市中央区脇浜海岸通2-2-4",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "兵庫県神戸市中央区脇浜海岸通2-2-4",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上",
+    "value": "2兆5,500億円（連結：2024年度）",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "pass": 3
+   },
+   {
+    "label": "売上",
+    "value": "2兆5,500億円（連結：2024年度）",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "「CNH Industrialの建設機械事業取得及び戦略的パートナーシップについて 質疑要旨」を掲載しました",
+    "url": "https://www.kobelco.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Kobe Wire Rod & Bar Plant",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-location.html",
+    "pass": 1
+   },
+   {
+    "quote": "Kobelco E&M Co., Ltd.(Plant Division)",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "タイヤ・ゴム混練機の新型接線ロータが「Tire Manufacturing Innovation of the Year」を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "タイヤ・ゴム混練機の新型接線ロータが「Tire Manufacturing Innovation of the Year」を受賞｜KOBELCO 神戸製鋼",
+    "url": "https://www.kobelco.co.jp/releases/1194461_15541.html",
+    "pass": 1
+   },
+   {
+    "quote": "タイヤ・ゴム混練機の新型接線ロータが「Tire Manufacturing Innovation of the Year」を受賞",
+    "url": "https://www.kobelco.co.jp/releases/1194461_15541.html",
+    "pass": 1
+   },
+   {
+    "quote": "「5THR」が、「Tire Technology International Awards for Innovation and Excellence 2016」において、タイヤ製造に関する優秀な技術に贈られる「Tire Manufacturing Innovation of the Year」を受賞致しました",
+    "url": "https://www.kobelco.co.jp/releases/1194461_15541.html",
+    "pass": 1
+   },
+   {
+    "quote": "Kobelco Aluminum Automotive Products, LLC",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "Kobelco Industrial Machinery India Pvt. Ltd.",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 適時開示 当社子会社によるCNH Industrial N.V.の建設機械事業の譲受けに伴う株式取得（子会社化）に関するお知らせ（2026年11月9日）【本件取引の目的】",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所・コベルコ建機 説明資料「CNH Industrialの建設機械事業取得及び戦略的パートナーシップについて」（2026年11月9日）P2",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "〒108-8688 東京都港区高輪2丁目22-1 THE LINKPILLAR 2",
+    "url": "https://www.kobelco.co.jp/about-kobelco/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本電信電話（株）（現 NTT（株））入社",
+    "url": "https://www.kobelco.co.jp/about-kobelco/organization.html",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロソフト（株）（現 日本マイクロソフト（株））MSN事業部長",
+    "url": "https://www.kobelco.co.jp/about-kobelco/organization.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区高輪2丁目22-1 THE LINKPILLAR 2",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-location.html",
+    "pass": 1
+   },
+   {
+    "quote": "北海道札幌市中央区北四条西5-1-3 日本生命北門館ビル4階",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-location.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都千代田区外神田4-14-1 秋葉原UDX13階",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "海上輸送業、港湾荷役業、陸上輸送業、船舶代理店業、倉庫業、通関業、工場構内請負作業",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Aeroforge, Ltd.",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区高輪2丁目22-1 THE LINKPILLAR 2",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "東日本サービスセンター、中部サービスセンター、西日本サービスセンター、中国サービスセンター、九州サービスセンター",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都台東区蔵前2-17-4 JFE蔵前ビル3階",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "コベルコプロフェッショナルサービス株式会社",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区新橋1-18-16 日本生命新橋ビル",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "Kobelco Construction Machinery Japan Co., Ltd.",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都江東区青海1-1-20 ダイバーシティ東京オフィスタワー14階",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒108-8688 東京都港区高輪2丁目22-1 THE LINKPILLAR 2",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後、1911年に鈴木商店から分離し、神戸市脇浜町に「株式会社神戸製鋼所」として設立しました",
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本の産業自立へ向け、グループの創設と事業基盤の整備・構築",
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "重工業分野における「日本の産業自立」に貢献するという使命のもと、鉄鋼分野だけでなく、アルミ、銅、機械、エンジニアリング、建設機械事業など事業領域を広げるとともに、多くの国産第一号を世に送り出してきました",
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本の復興のため、終戦の3ヵ月後には線材の生産を再開しました",
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、1949年に日本で初めてチタンの研究開発に着手し、1955年には工業生産を開始しました",
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本最大（当時）のプラント輸出（東パキスタン）",
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "世界各地に現地法人・代理店網を構築し、地域や用途により異なるニーズに対応できるグローバルな体制としています",
+    "url": "https://www.kobelco.co.jp/about-kobelco/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "「ALB Japan Law Awards 2026」を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "（一社）日本鉄鋼協会主催 2025年度 名誉会員推挙および一般表彰の受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "大阪・関西万博におけるKOBELCOプレイス（展示ブース）が「日本空間デザイン賞2025」及び「第44回ディスプレイ産業賞2025」に入選",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "「コベルコ・オリジナル・ピクトグラム」が第59回日本サインデザイン賞の銀賞・招待審査員賞を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本塑性加工学会より「技術開発賞」を受賞しました",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "（一社）日本鉄鋼協会主催の2024年度一般表彰における受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "（一社）日本鉄鋼協会主催の2023年度一般表彰における受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "（一社）日本鉄鋼協会主催の2021年度一般表彰における受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "（一社）日本鉄鋼協会主催の2020年一般表彰における受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "「全蒸気回収ガスエンジンコージェネレーションシステム」が一般社団法人日本ガス協会主催「技術賞」を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本産業衛生学会主催「第10回ベストGP賞」を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本鉄鋼協会より生産技術賞と技術貢献賞を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社が経済産業省・東京証券取引所による「健康経営銘柄」に選定",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "神鋼物流（株）が日本鉄鋼協会より技術貢献賞を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社と神鋼建材工業（株）が共同開発した「アルミ箔エコキューオン」が「日本産業機械工業会会長賞」を受賞",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年度地球温暖化防止活動環境大臣表彰受賞について～高効率二段燃焼炉～（株式会社神鋼環境ソリューション）",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "「ALB Japan Law Awards 2026」を受賞 | KOBELCO 神戸製鋼",
+    "url": "https://www.kobelco.co.jp/releases/2026/1219006_18738.html",
+    "pass": 1
+   },
+   {
+    "quote": "「ALB Japan Law Awards 2026」を受賞",
+    "url": "https://www.kobelco.co.jp/releases/2026/1219006_18738.html",
+    "pass": 1
+   },
+   {
+    "quote": "この度、当社はトムソン・ロイターグループの国際的法律専門誌である「Asian Legal Business」（ALB）が主催する「ALB Japan Law Awards 2026」において、「Energy and Resources In-House Team of the Year」を受賞しました",
+    "url": "https://www.kobelco.co.jp/releases/2026/1219006_18738.html",
+    "pass": 1
+   },
+   {
+    "quote": "「ALB Japan Law Awards」は、日本国内の弁護士、法律事務所、及び企業の法務部門の優れた業績を表彰することを目的に、毎年開催されています",
+    "url": "https://www.kobelco.co.jp/releases/2026/1219006_18738.html",
+    "pass": 1
+   },
+   {
+    "quote": "「ALB Japan Law Awards 2026」ページ",
+    "url": "https://www.kobelco.co.jp/releases/2026/1219006_18738.html",
+    "pass": 1
+   },
+   {
+    "quote": "は1905年創業の日本の総合メーカーで、鉄鋼・アルミニウムなどの素材事業、機械・エンジニアリング・建設機械などの機械事業、および電力事業の3本柱を有しています",
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco-sap",
+    "pass": 3
+   },
+   {
+    "quote": "お客様導入事例 株式会社神戸製鋼所 | AI/ナビ搭載 業務自動化RPA RKシリーズ導入事例 | キーエンス",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所では、現場の職員による「市民開発」を目的として、キーエンスのRPA（業務自動化）ツール・RKを導入",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所は、グループ統一ブランド「KOBELCO」の名称でも知られる鉄鋼メーカーです",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "メニュー名がすべて日本語ということもあって、「この命令・機能を使えば自動化できそうだ」というアイデアが思い浮かびやかったですし、操作が直感的なので、そうしたアイデアを実現させるにあたっても非常にスムーズでした",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Customer’s Voice -導入事例集-",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "命令文が日本語で分かりやすくそのまま手順書としても使えるため引継ぎがラクになる点も魅力です",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "プレビュー機能や徹底した日本語表記など「使い勝手の良さ」からRKの採用を決定",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "日本の鉄鋼業をけん引してきた神戸製鋼所が、生産性や従業員のやりがい向上を目指し、働き方改革に取り組み始めたのは2016年度のことでした",
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "pass": 3
+   },
+   {
+    "quote": "The DX Leaders（日本語ニュースレター）を購読",
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "pass": 3
+   },
+   {
+    "quote": "日本の大手鉄鋼メーカーである株式会社神戸製鋼所において、独自の社内システムを展開している溶接事業部門",
+    "url": "https://kintone-sol.cybozu.co.jp/cases/kobeseiko.html",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼アルミや素形材、溶接、機械、エンジニアリング、建設機械、電力など幅広い事業を展開している株式会社神戸製鋼所",
+    "url": "https://kintone-sol.cybozu.co.jp/cases/kobeseiko.html",
+    "pass": 3
+   },
+   {
+    "quote": "そんな同社が手掛ける事業の1つに、材料や電源、装置を組み合わせた独自システムなど、溶接に関連したさまざまな製品、サービスを提供している溶接事業があり、この部門の中核的な拠点となっているのが、日本最大級の溶接材料生産工場と位置付けられている茨木工場だ",
+    "url": "https://kintone-sol.cybozu.co.jp/cases/kobeseiko.html",
+    "pass": 3
+   },
+   {
+    "quote": "本動画に関する著作権をはじめとする一切の知的財産権は、サイボウズ株式会社に帰属します",
+    "url": "https://kintone-sol.cybozu.co.jp/cases/kobeseiko.html",
+    "pass": 3
+   },
+   {
+    "quote": "1分半でわかる KOBEMAG®の導入事例動画",
+    "url": "https://kobemag.kobelco.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "｜ 導入事例 ｜ コベルコシステム株式会社",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "（株）ACCESS Vice President",
+    "url": "https://www.kobelco.co.jp/about-kobelco/organization.html",
+    "pass": 1
+   },
+   {
+    "quote": "Nippon Steel Kobelco Metal Products Co., Ltd.",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "Kobelco Compressors Corporation",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "Kobelco Professional Service Co.,Ltd.",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "Kobelco Training Services Co., Ltd.",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "シェアードサービス事業（オフィス、PR、給与計算）",
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "pass": 1
+   },
+   {
+    "quote": "「PRIDE指標2026」における6年連続ゴールド、及び「レインボー認定」3年連続受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "「PRIDE指標2025」における5年連続ゴールド、及び「レインボー認定」2年連続受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "「PRIDE指標」における4年連続ゴールド受賞、および「レインボー認定」の取得について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "「PRIDE指標2023」における3年連続ゴールド受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRIDE指標2022における2年連続ゴールド、および「ベストプラクティス」受賞について",
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内の高砂製作所をはじめ、米国（KOBELCO STEWART BOLLING, INC.）、インド（L&amp;T KOBELCO MACHINERY PRIVATE LIMITED）、中国（益陽益神機械有限公司）の四極体制でタイヤ・ゴム機械の製造・販売を行っております",
+    "url": "https://www.kobelco.co.jp/releases/1194461_15541.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRO-TEC Coating Company, LLC",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "Kobelco Aluminum Automotive Products, LLC",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "Kobelco Aluminum Products & Extrusions Inc.",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "Kobelco Compressors America, Inc.",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "Kobelco Precision Technology Sdn. Bhd.",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "KOBELCO CONSTRUCTION EQUIPMENT INDIA PRIVATE LIMITED",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "Free プランは 100 req/日（¥0）、Pro は 1,000 req/日（¥4,980/月）、Developer は 10,000 req/日（¥29,800/月）",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.kobelco.co.jp/products/electric-power/",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.kobelco.co.jp/products/engineering/ironunit/dri.html",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "https://kobesekitan.jimdoweb.com/press-release2024-5-8/",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "（株）神鋼環境ソリューションを完全子会社化",
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "今回の受賞は、「稼ぐ力の強化と成長追求」「カーボンニュートラル（CN）への挑戦」といった当社の経営戦略の実現に向けて、上場子会社の非公開化を含むM&Aや鉄鋼・電力事業のCN化等、多様な事業領域における取組みに法務部が横断的に貢献した点が評価されたものと受け止めています",
+    "url": "https://www.kobelco.co.jp/releases/2026/1219006_18738.html",
+    "pass": 1
+   },
+   {
+    "quote": "1911年に設立され、1945年には東証プライムおよび名証プレミアに上場",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "FY2026の上場銘柄別政策保有Row: 26件",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "（Cabocia株式会社運営）が政府公開データを統合・上場企業マッピング",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "この欄には主要な会社だけを載せる会社が多く、連結子会社の全数とは限りません",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "議決権「直接 (間接)」: 「100.0 (10.0)」= 直接100%所有、うち10%は子会社等を経由した間接所有(原報告の慣習表記)",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "海外子会社には Google 検索のリンクを置いています",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "GLEIF Level 2 連結子会社",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "1社が直接連結と究極連結の両方に当たることがあるため、内訳の和は子会社の数と一致しません",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "EDINET 有報の「関係会社の状況」とは別のデータで、両者を比べると海外子会社の正規 LEI が分かります",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "同じ子会社が両方に当たる場合は1行にまとめ、両方の印を付けています",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "子会社・関連会社／大量保有(5%+)の出資先・大株主を1社中心に表示",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 適時開示 当社子会社によるCNH Industrial N.V.の建設機械事業の譲受けに伴う株式取得（子会社化）に関するお知らせ（2026年11月9日）【本件取引の目的】",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 臨時報告書（2026年11月9日提出）【取得対象子会社に関する子会社取得の対価の額】",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴う子会社持分の取得による支出",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴う子会社株式の取得による収入",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴う子会社株式の取得による支出",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴う子会社株式の売却による収入",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴う子会社株式の売却による支出",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴わない子会社株式の取得による支出",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴わない子会社株式の売却による収入",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "連結の範囲の変更を伴わない子会社持分の取得による支出",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "非連結子会社との合併に伴う現金及び現金同等物の増加額",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所プライム市場と名古屋証券取引所に上場しており、証券コードは5406です",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "上場子会社だった日本高周波鋼業は、特殊鋼事業をよりふさわしい担い手に委ねるとして大同特殊鋼へ譲渡し、2025年度に連結から外れました",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "一方、同じく上場子会社だった神鋼鋼線工業は、株式交換によって2026年9月1日付で完全子会社となっています",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "同社は説明会で、親子上場は基本的に解消に向けて検討していく考えを示しています",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "販売数量は30万7,000トンから26万3,000トンへ減っていますが、これは中国の神鋼汽車鋁材（天津）有限公司を子会社から関連会社に変更した影響が大きく、数量の減少がそのまま需要の減少を意味するわけではありません",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "エンジニアリングセグメントの中核の1つが、米国子会社Midrex Technologiesが持つ直接還元製鉄プロセス「MIDREX」です",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "建設機械セグメントは、子会社のコベルコ建機が担う油圧ショベルとクローラクレーンの事業です",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "純利益は、建設機械の中国子会社の清算益や土地・株式の売却などで100億円の特別利益を見込み、増益となっています",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "先に触れたとおり、同社は上場子会社の整理を進めています",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "日本高周波鋼業は大同特殊鋼へ譲渡し、神鋼鋼線工業は完全子会社化しました",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "持分法適用の上場会社である神鋼商事については、現時点で具体的な検討や行動の予定はないとしています",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "日本M&Aセンター「神戸製鋼所が神鋼鋼線工業を完全子会社化へ」2026年5月11日",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "神戸製鋼所 | IBM — このプロジェクトは、神戸製鋼所にとって最初の部門横断的なERP標準化プロジェクトであり、KOBELCO-SAPを使用した新システムの本番運用はスムーズに進み、神戸製鋼所が直面していた主な構造的ビジネス課題を解決することに成功しました。",
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco-sap",
+    "pass": 3
+   },
+   {
+    "quote": "お客様導入事例 株式会社神戸製鋼所 | AI/ナビ搭載 業務自動化RPA RK... — 株式会社神戸製鋼所では、現場の職員による「市民開発」を目的として、キーエンスのRPA（業務自動化）ツール・RKを導入。 導入1年足らずで、30本以上のシナリオ（自動化プログラム）を作り上げ、年間400時間の業務削減に繋げました。",
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所 事例紹介 | IBM — さらにはその先の目的である、付加価値の高い仕事に従事しやすい環境の実現も大きな課題としてありました。 そのため、さらなる変革を進めるためにまず仕事量の削減が不可欠と判断し、本社スタッフ部門へのRPAの導入を開始しました。",
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 | 事例 | kintone（キントーン） — 「実は溶接事業の部門内で行われていた、経理や海外拠点とのやり取りにおいて、導入実績があったのが幸いしました。 ユーザライセンスを追加するだけで製造部門でも使えるなど、導入しやすい環境がすでに整っていたのです。",
+    "url": "https://kintone-sol.cybozu.co.jp/cases/kobeseiko.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所 - 全社横断の顧客データベースが「お客様対応DX」... — 昨今の中期経営計画では、さまざまな経営課題解決のためにDXの推進が重要であると位置付け、取り組みの一環としてSansanを導入。 活用方法や効果などについて話を聞きました。",
+    "url": "https://jp.sansan.com/case/kobelco/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 - Wikipedia — 株式会社神戸製鋼所 （こうべせいこうしょ、 英: Kobe Steel, Ltd.）は、 東京都 港区 および 兵庫県 神戸市 中央区 に本社（登記上の本店は神戸市中央区）を置く、 日本 の大手 鉄鋼メーカー （高炉メーカー）。 統一商標・国際ブランド名は「KOBELCO」。",
+    "url": "https://ja.wikipedia.org/wiki/神戸製鋼所",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 高機能商品部|PVDコーティング・イオンプレーティング装置 — 装置について 神戸製鋼所「高機能商品部」が開発・販売を手がける成膜装置をご紹介します。 R&D向けの小型装置から大量生産用の大型装置まで、幅広い装置ラインアップと各モデルの特徴をご確認ください。",
+    "url": "https://kobelco-coating.com/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KOBEMAG® | 高耐食めっき鋼板 KOBEMAG® [コーベマグ] | 神戸製鋼所 — 会社概要 会社名 株式会社 神戸製鋼所 英文社名 グループブランド KOBELCO 創立 1905年9月1日 設立 1911年6月28日 資本金 代表取締役社長 勝川 四志彦 従業員数 子会社 196社（2025年3月31日現在） 関連会社 47社（2025年3月31日現在）",
+    "url": "https://kobemag.kobelco.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所 事例紹介 | IBM — 日本の鉄鋼業をけん引してきた神戸製鋼所が、生産性や従業員のやりがい向上を目指し、働き方改革に取り組み始めたのは2016年度のことでした。当時、残業時間の抑制や年次有給休暇取得日数の改善などは実現したものの、従業員の総労働時間の短縮という抜本的な変革の必要性は残っている ...",
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 | IBM — 神戸製鋼所は、鉄鋼、アルミニウム、鍛造、溶接、機械、エンジニアリング、建設機械、電力など、多様なビジネス・オペレーションの中で、各部門ごとに個別に最適化された業務プロセスと基幹システムを運用してきました。 SAP ERPは本社会計部門に導入されましたが、本社の会計分野だけで ...",
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco-sap",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所様（生成AI PoC支援サービス）│導入事例｜ITソリュ... — Apr 1, 2026 · 株式会社神戸製鋼所は、2023年より生成AIの活用に着手し、2025年には全社横断の「生成AI CoE（Center of Excellence）」体制を構築。その基盤をもとに、2026年からは「AIを活用した圧倒的な生産性向上」を全社方針として掲げ、取り組みをさらに加速させています。",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所様（データ統合基盤構築・利活用支援サービス）│導... — Mar 1, 2026 · KOBELCOグループの中核企業として、素材系事業、機械系事業、電力事業などを展開する株式会社神戸製鋼所。中期経営計画における重要課題にDXを掲げる同社では、2019年に全社データ分析基盤「DataLab」を構築。材料開発や設備診断などの分野で活用をスタートさせました。そして2023年にはコベル ...",
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所 様の事例 | CTC - 伊藤忠テクノソリューションズ — May 29, 2012 · 『株式会社神戸製鋼所 様』は、工場や事務所の業務効率化とセキュリティ向上のために大規模無線LANシステムを構築",
+    "url": "https://www.ctc-g.co.jp/report/case-study/kobelco/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Profile | KOBE STEEL, LTD.株式会社 神戸製鋼所（54060）の財務分析 | EDINET DB神戸製鋼所の業績推移（10期） - the-shashi.com株式会社 神戸製鋼所 (5406)の財務分析・業績推移 | 全国企業データベ...神戸製鋼所の売上高2兆4,366億円・10年の業績推移Kobe Steel - Wikipedia — Mar 31, 2026 · \"Corporate Profile\" - KOBELCO, the Kobe Steel Group contributes to society by supporting people's lives through products and technologies centered on the three core business areas of materia",
+    "url": "https://www.kobelco.co.jp/english/about-kobelco/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 神戸製鋼所（54060）の財務分析 | EDINET DB — 株式会社 神戸製鋼所の売上高2兆4,365億円、ROE7.7%。財務健全性スコア83。直近15年の財務推移をEDINETデータに基づき掲載。",
+    "url": "https://edinetdb.jp/company/E01231",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所の業績推移（10期） - the-shashi.com — 神戸製鋼所の業績推移。損益・貸借・キャッシュ・フロー・セグメントまで10期を1枚の表に並べたもの。",
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 神戸製鋼所 (5406)の財務分析・業績推移 | 全国企業データベ... — 株式会社 神戸製鋼所 は、2026年3月期 に 売上高2.44兆円、ROE7.7%、自己資本比率44.0% を計上しました。 売上高・利益・ROE・自己資本比率の推移と業界内ポジションを掲載。",
+    "url": "https://companydata.tsujigawa.com/financial/5406/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【徹底企業分析㉖神戸製鋼所】“鉄鋼メーカー”だけじゃない。神戸製鋼... Jun 8, 2026 · 就活生向けに一言でいうなら、神戸製鋼所はこういう会社だ。 鉄鋼・アルミ・銅などの素材に加え、機械・エンジニアリング・電力まで持ち、社会インフラと産業の課題を幅広く支える複合技術メーカー。 この理解があると、志望理由はかなり差別化できる。",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "【神戸製鋼所】 「鉄鋼」が苦戦する一方で好調な事業も… 今後の成長力... Sep 9, 2026 · 株式会社神戸製鋼所は、1905年創業の長い歴史を持つ大手総合素材・機械メーカーです。 「神戸製鋼所」と聞くと、鉄を作る会社というイメージを持つ方も多いと思いますが、現在の神戸製鋼所は、鉄鋼だけに依存する企業ではありません。",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "企業探訪｜神戸製鋼所 鉄鋼は稼がず、機械と電力が支える複合経営 経... Sep 11, 2026 · 本稿は公開情報に基づき、神戸製鋼所の事業構造、収益性、成長ドライバー、リスク要因を整理し、読者の皆様がご自身で同社を理解する際の材料を提供することを目的としています。",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所（5406） : 素材×機械×プロセスで挑む“技術の複合体” Nov 15, 2025 · 神戸製鋼所（KOBELCO）は、鉄鋼だけの会社ではありません。 鉄やアルミ、銅といった素材事業に加え、圧縮機や溶接機器、さらには発電や直還元鉄（MIDREX®）などを手がける「総合ものづくり企業」です。",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【徹底企業分析㉖神戸製鋼所】“鉄鋼メーカー”だけじゃない。神戸製鋼所は、素材・機械・エンジニアリング・電力を持つ、かなり異色の複合メーカー｜企業分析note📒｜28卒支援",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "【徹底企業分析㉖神戸製鋼所】“鉄鋼メーカー”だけじゃない。神戸製鋼所は、素材・機械・エンジニアリング・電力を持つ、かなり異色の複合メーカー",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所を「鉄を作る会社」とだけ見ているなら、かなり浅い。",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、神戸製鋼所は鉄鋼メーカーである。",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、日本製鉄やJFEスチールと同じように「高炉メーカー」としてだけ見ると、神戸製鋼所らしさをかなり取りこぼす。",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所、つまりKOBELCOの面白さは、",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "鉄だけではなく、素材・機械・エンジニアリング・電力を横断していること",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄やJFEスチールが「鉄鋼の総合力」で勝負する企業だとすれば、神戸製鋼所は、",
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "pass": 3
+   },
+   {
+    "quote": "【神戸製鋼所】 「鉄鋼」が苦戦する一方で好調な事業も… 今後の成長力を徹底分析｜シュウ",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "【神戸製鋼所】 「鉄鋼」が苦戦する一方で好調な事業も… 今後の成長力を徹底分析",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所は、1905年創業の長い歴史を持つ大手総合素材・機械メーカーです。",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "「神戸製鋼所」と聞くと、鉄を作る会社というイメージを持つ方も多いと思いますが、現在の神戸製鋼所は、鉄鋼だけに依存する企業ではありません。",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "「素材系事業」「機械系事業」「電力事業」という3つの大きな領域を柱として、幅広い産業を支えています。",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "素材系事業では、主力の「鉄鋼アルミ」に加えて、「素形材」「溶接」を展開しています。",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "鉄鋼では自動車や建築、造船などに使われる鋼材を手掛け、アルミでは自動車用部材や飲料缶、半導体製造装置などに使われる製品を提供しています。",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "また、素形材では自動車、航空機、鉄道、造船などに使われる鋳鍛造品やアルミ・チタン製品などを扱っています。",
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "pass": 3
+   },
+   {
+    "quote": "企業探訪｜神戸製鋼所 鉄鋼は稼がず、機械と電力が支える複合経営 経常利益1,213億円の内訳を徹底解剖｜宮野宏樹",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "企業探訪｜神戸製鋼所 鉄鋼は稼がず、機械と電力が支える複合経営 経常利益1,213億円の内訳を徹底解剖",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は、公開情報に基づき執筆された情報提供・教養目的のコンテンツです。特定の有価証券の売買を推奨・勧誘するものではなく、投資助言・代理業（金融商品取引法第28条第3項）に該当する行為を行うものではありません。",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "記載された企業分析・数値・見通しは、執筆時点の公開情報に基づく筆者の見解であり、将来の業績・株価を予想・保証するものではありません。投資に関する最終判断は、ご自身の責任と判断において行ってください。",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期、株式会社神戸製鋼所の連結経常利益は1,213億3,600万円となりました。前期比22.8%の減益です。売上高は2兆4,365億8,100万円、営業利益は1,298億8,300万円、親会社株主に帰属する当期純利益は937億1,700万円。過去最高益だった前期から、各段階の利益がそろって2割前後減った決算でした。",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "ところが、この1,213億円の内訳を見ると、社名から想像される姿とはずいぶん違う会社が現れます。鉄鋼事業の売上高は8,222億円で、グループ内の事業のなかで最大です。しかし、その経常利益は38億円でした。売上高に対する利益率は0.5%にも届きません。アルミ板を合わせた鉄鋼アルミセグメント全体では、売上高9,969億円に対して経常利益は28億円です。",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、圧縮機や等方圧加圧装置などを手がける機械セグメントは、売上高2,827億円で経常利益467億円と過去最高益を記録しました。神戸と栃木県真岡市に発電所を持つ電力セグメントは、売上高2,032億円で経常利益347億円です。この2つを足すと814億円となり、連結経常利益のおよそ67%にあたります。製鉄所を持つ会社の利益の3分の2を、機械と電力が稼いでいるということです。",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "そして最新の数字は、この構図をさらに鮮明にしています。2026年8月5日に発表された2027年3月期第1四半期決算では、鉄鋼事業の経常損益が77億円の赤字に転落しました。中東情勢の悪化に伴う原料・エネルギーコストの上昇と、鉄鋼の販売価格と原料価格の差、いわゆるメタルスプレッドの悪化が重なった結果です。",
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所（5406） : 素材×機械×プロセスで挑む“技術の複合体”｜会社員@3分株トレ",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所（5406） : 素材×機械×プロセスで挑む“技術の複合体”",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所（KOBELCO）は、鉄鋼だけの会社ではありません。鉄やアルミ、銅といった素材事業に加え、圧縮機や溶接機器、さらには発電や直還元鉄（MIDREX®）などを手がける「総合ものづくり企業」です。素材を作る力、機械を動かす力、そしてプロセスを設計する力をすべて自社で持ち、顧客の設計段階から深く関わるB2Bモデルが特徴。なかでも世界的な技術ブランド「MIDREX」と、産業機械・溶接分野での長期的な信頼関係が、神戸製鋼ならではの強みです。",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   },
+   {
+    "quote": "投資仲間バーの課長なら、企業分析シリーズが読み放題📚になります。株式投資している方や資産運用に詳しい方との交流もできます。 ぜひ、ご興味ありましたら💁‍♀️",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   },
+   {
+    "quote": "ようこそ、『会社員限定の投資仲間バー』へ。",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   },
+   {
+    "quote": "投資仲間の交流の場が欲しいという会社員の方の声から設立。…",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   },
+   {
+    "quote": "投資中級者（株価変動を超えて企業そのものの価値を見極めたい）方に向けて、企業のビジネスモデル解説、業界分析と競合比較、持続的競争優位性（経済的な堀）の考え方、注目企業の事例研究などについて週1回以上お届けします。過去分のコンテンツもご覧いただけます。",
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "神戸新聞 on X: \"神戸製鋼所（5月1日） https://t.co/th8ywWe5cW 神戸... 神戸製鋼所（5月1日） https://t.co/th8ywWe5cW 神戸製鋼所（5月1日）大阪支社長 総務・CSR部担当部長関清重 人事労政部付（高砂製作所長）橋本康宏 高砂製作所長（大阪支社長）大溝貴史",
+    "url": "https://x.com/kobeshinbun/status/1916795824216179038",
+    "pass": 3
+   },
+   {
+    "quote": "神戸新聞 on X: \"神戸製鋼所、東京本社移転は6月末 JR山手線高輪ゲー... 「本社が東京に移転」勘違いしている人がいるけど、神戸製鋼所は会社の所在地である「本店」が置かれている「神戸本社」と営業拠点の「東京本社」の2つの本社制を敷いており、その「東京本社」が他のビルに移転すると言う記事だよ。",
+    "url": "https://x.com/kobeshinbun/status/2039260825584881727",
+    "pass": 3
+   },
+   {
+    "quote": "神戸新聞 on X: \"神戸製鋼所、欧州大手の建設機械事業を買収 総額1145... 神戸製鋼所、欧州大手の建設機械事業を買収 総額1145億円、過去最高の案件 国際競争力向上へ https://t.co/lkZGWkVtki 神戸製鋼所（神戸市中央区）は9日、完全子会社のコベルコ建機（東京）が、農業機械大手CNHインダストリアル（英国）の建設機械事業を買収 ...",
+    "url": "https://x.com/kobeshinbun/status/2119785505403678940",
+    "pass": 3
+   },
+   {
+    "quote": "神戸新聞 on X: \"神鋼、電炉転換は35年ごろ判断 高炉2基のうち1基「段... 神戸製鋼所（神戸市中央区）は19日、二酸化炭素（CO2）排出量削減に向け、加古川製鉄所（加古川市）の高炉の電炉転換を含めた生産体制の方向性の判断を、2035年ごろに行うと明らかにした。",
+    "url": "https://x.com/kobeshinbun/status/2056680030735106500",
+    "pass": 3
+   },
+   {
+    "quote": "和晃 on X: \"第32回神鋼かこがわフェスティバル KOBELCO GIRLS 小湊美... 5 days ago · 第32回神鋼かこがわフェスティバル KOBELCO GIRLS 小湊美月さん 2026年10月25日 神戸製鋼所加古川製鉄所 1投稿につき画像添付が、上限緩和されたため、フェスティバル終了時のお見送りまで掲載しておきます。 フェスティバル行ってきて良かったです。",
+    "url": "https://x.com/iwaBsG3121/status/2127022103383978094",
+    "pass": 3
+   },
+   {
+    "quote": "Kobe Calling on X: \"〜知る、体感する： KOBELCOのものづくりとコア... 〜知る、体感する： KOBELCOのものづくりとコア技術〜 株式会社神戸製鋼所 エキシビションZone Aの注目ブース。 素材から機械、エンジニアリング、電力まで幅広い事業を展開するKOBELCO。",
+    "url": "https://x.com/KobeCalling/status/2116064294194569357",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）神戸製鋼所 | LinkedIn （株）神戸製鋼所 Mining 神戸市中央区, 兵庫県 408 followers About us Website http://www.kobelco.co.jp External link for （株）神戸製鋼所",
+    "url": "https://www.linkedin.com/company/（株）神戸製鋼所",
+    "pass": 3
+   },
+   {
+    "quote": "Akio KOGA - KOBELCO / Machinery Business / Management Div ...康甫 草井 - （株）神戸製鋼所 - 機械エンジニア | LinkedIn岩間 征人 - （株）神戸製鋼所 - 担当部長 | LinkedIn大北 竜司 - 神戸製鋼所 - 営業部長 | LinkedIn原田 孝夫 - 株式会社 神戸製鋼所 - 新規ビジネス開発 | LinkedIn多田 良幸 - -- | LinkedIn KOBELCO / Machinery Business / Management Div. / Technology Management Dept. · 職歴: （株）神戸製鋼所 · 学歴: 同志社大学 · 場所: 高砂市 · LinkedInのつながり59人。 · 職歴: 株式会社神戸製鋼所 · 学歴: 岡山大学 · 場所: 兵庫県 · Li",
+    "url": "https://jp.linkedin.com/in/akio-koga-517225226",
+    "pass": 3
+   },
+   {
+    "quote": "康甫 草井 - （株）神戸製鋼所 - 機械エンジニア | LinkedIn岩間 征人 - （株）神戸製鋼所 - 担当部長 | LinkedIn大北 竜司 - 神戸製鋼所 - 営業部長 | LinkedIn原田 孝夫 - 株式会社 神戸製鋼所 - 新規ビジネス開発 | LinkedIn多田 良幸 - -- | LinkedIn · 職歴: 株式会社神戸製鋼所 · 学歴: 岡山大学 · 場所: 兵庫県 · LinkedInのつながり19人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで康甫 草井さんのプロフィールを閲覧しましょう。 （株）神戸製鋼所 - 担当部長 · 職歴: （株）神戸製鋼所 · 場所: 横浜。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで岩間 征人さんのプロフィールを閲覧しましょう。 神戸製鋼所 - 営業",
+    "url": "https://jp.linkedin.com/in/草井-康甫-247955202",
+    "pass": 3
+   },
+   {
+    "quote": "岩間 征人 - （株）神戸製鋼所 - 担当部長 | LinkedIn大北 竜司 - 神戸製鋼所 - 営業部長 | LinkedIn原田 孝夫 - 株式会社 神戸製鋼所 - 新規ビジネス開発 | LinkedIn多田 良幸 - -- | LinkedIn （株）神戸製鋼所 - 担当部長 · 職歴: （株）神戸製鋼所 · 場所: 横浜。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで岩間 征人さんのプロフィールを閲覧しましょう。 神戸製鋼所 - 営業部長 · 職歴: 神戸製鋼所 · 場所: 市川市 · LinkedInのつながり2人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで大北 竜司さんのプロフィールを閲覧しましょう。 株式会社 神戸製鋼所 - 新規ビジネス開発 · 職歴: 株式会社 神戸製鋼所 · 場所: 65111",
+    "url": "https://jp.linkedin.com/in/征人-岩間-595726b7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社神戸製鋼所 - Facebook 株式会社神戸製鋼所",
+    "url": "https://www.facebook.com/pages/株式会社神戸製鋼所/624948380889752/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 高砂製作所 - Facebook Jan 23, 2012 · Kazuhiro Ohnishi is at 神戸製鋼所 高砂製作所. June 2, 2025 · Takasago, Hyogo, Japan · 【覇道を一歩ずつ、確実に進める】",
+    "url": "https://www.facebook.com/pages/神戸製鋼所-高砂製作所/256787501059392/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸製鋼所 茨木工場 - Facebook 神戸製鋼所 茨木工場",
+    "url": "https://www.facebook.com/pages/神戸製鋼所-茨木工場/216712711828552/",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroaki Matsumoto (@hiroaki.matsumoto.3158) - Facebook Lives in Akashi, Hyogo Works at 神戸製鋼所 Worked at 神鋼スラグ製品 Studied at 北海道大学 Went to 埼玉県立松山高校",
+    "url": "https://www.facebook.com/hiroaki.matsumoto.3158/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kobelco.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/organization.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-location.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/domestic-group.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/next100.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/quality.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/email-subscription.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/brand/branding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/awards.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/about-kobelco/movie.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/releases/2026/1219006_18738.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/releases/1194461_15541.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco-sap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kintone-sol.cybozu.co.jp/cases/kobeseiko.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E8%A3%BD%E9%8B%BC%E6%89%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kobe_Steel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://kobelco-coating.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kobemag.kobelco.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/jp-ja/case-studies/kobelco-sap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kobe_Steel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://edinetdb.jp/company/E01231",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://the-shashi.com/tse/5406/financials/summary/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bigturnip/n/nfe17d786159a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kobeshinbun/status/1916795824216179038",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kobeshinbun/status/2039260825584881727",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kobeshinbun/status/2119785505403678940",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kobeshinbun/status/2056680030735106500",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/（株）神戸製鋼所",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/akio-koga-517225226",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/草井-康甫-247955202",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/征人-岩間-595726b7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/株式会社神戸製鋼所/624948380889752/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/神戸製鋼所-高砂製作所/256787501059392/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/神戸製鋼所-茨木工場/216712711828552/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hiroaki.matsumoto.3158/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwaBsG3121/status/2127022103383978094",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KobeCalling/status/2116064294194569357",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "神戸製鋼所 日本 導入",
+   "results": [
+    "https://www.ibm.com/jp-ja/case-studies/kobelco-sap",
+    "https://www.keyence.co.jp/ss/products/software/rk-customers-voice/kobelco.jsp",
+    "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "https://kintone-sol.cybozu.co.jp/cases/kobeseiko.html",
+    "https://jp.sansan.com/case/kobelco/",
+    "https://www.kobelco.co.jp/releases/2026/1218906_18738.html",
+    "https://www.kobelco.co.jp/sustainability/dx.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "神戸製鋼所 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "神戸製鋼所 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/神戸製鋼所",
+    "https://en.wikipedia.org/wiki/Kobe_Steel",
+    "https://kobelco-coating.com/jp/",
+    "https://kobemag.kobelco.co.jp/",
+    "https://www.kobelco.co.jp/",
+    "https://www.kobelco.co.jp/english/",
+    "https://www.jsw.co.jp/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "神戸製鋼所 manufacturing customer case study",
+   "results": [
+    "https://www.ibm.com/jp-ja/case-studies/kobelco",
+    "https://www.ibm.com/jp-ja/case-studies/kobelco-sap",
+    "https://www.kobelcosys.co.jp/casestudies/detail/20260401/",
+    "https://www.kobelcosys.co.jp/casestudies/detail/20260301/",
+    "https://www.ctc-g.co.jp/report/case-study/kobelco/index.html",
+    "https://vgqezpzqhugtcntt.public.blob.vercel-storage.com/resources/avatier-case-study-cabot.pdf",
+    "https://www.kobelco.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "神戸製鋼所 white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "神戸製鋼所 founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Kobe_Steel",
+    "https://www.kobelco.co.jp/english/about-kobelco/profile.html",
+    "https://edinetdb.jp/company/E01231",
+    "https://the-shashi.com/tse/5406/financials/summary/",
+    "https://companydata.tsujigawa.com/financial/5406/",
+    "https://the-shashi.com/tse/5406/financials/",
+    "https://www.kobelco.co.jp/english/ir/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 神戸製鋼所",
+   "results": [
+    "https://note.com/shyuukatu_gy/n/n72358f9dea43",
+    "https://note.com/apt_hebe8902/n/nf22a4cd4d3b4",
+    "https://note.com/hirokimiyano/n/nd082d20162a9",
+    "https://note.com/bigturnip/n/nfe17d786159a",
+    "https://note.com/cute_plover378/n/nb51bb5f54f31",
+    "https://note.com/investment_tips/n/n313708f0b582",
+    "https://note.com/hirokimiyano/n/n573ec9d2c8c9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 神戸製鋼所",
+   "results": [
+    "https://x.com/kobeshinbun/status/1916795824216179038",
+    "https://x.com/kobeshinbun/status/2039260825584881727",
+    "https://x.com/kobeshinbun/status/2119785505403678940",
+    "https://x.com/kobeshinbun/status/2056680030735106500",
+    "https://x.com/kobeshinbun/status/2071167988506718340",
+    "https://x.com/KobelcoPr",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 神戸製鋼所",
+   "results": [
+    "https://www.linkedin.com/company/（株）神戸製鋼所",
+    "https://jp.linkedin.com/in/akio-koga-517225226",
+    "https://jp.linkedin.com/in/草井-康甫-247955202",
+    "https://jp.linkedin.com/in/征人-岩間-595726b7",
+    "https://jp.linkedin.com/in/竜司-大北-233008228",
+    "https://jp.linkedin.com/in/孝夫-原田-092b1036b",
+    "https://jp.linkedin.com/in/良幸-多田-904b20316"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 神戸製鋼所",
+   "results": [
+    "https://www.facebook.com/pages/株式会社神戸製鋼所/624948380889752/",
+    "https://www.facebook.com/pages/神戸製鋼所-高砂製作所/256787501059392/",
+    "https://www.facebook.com/pages/神戸製鋼所-茨木工場/216712711828552/",
+    "https://www.facebook.com/hiroaki.matsumoto.3158/",
+    "https://www.facebook.com/p/増田和朗-100028260877331/",
+    "https://www.facebook.com/nagaba.keiko/posts/神戸製鋼所の技術開発総括の坂本さんへのインタビューです脱炭素に向けた還元鉄事業を先導されました研究開発は課題設定が重要だと痛感したそうです/24075984288747211/",
+    "https://www.facebook.com/bgolay/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "神戸製鋼所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/勝川四志彦",
+    "https://shachojp.com/p/kobe-steel",
+    "https://the-shashi.com/tse/5406/executives/ceo/katsukawa-yoshihiko/",
+    "https://kigyo-scope.jp/company/5406/ceo/",
+    "https://the-shashi.com/tse/5406/ceo/",
+    "https://www.kobe-np.co.jp/data/katsukawa_yoshihiko/",
+    "https://www.kobelco.co.jp/about-kobelco/organization.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "神戸製鋼所 X 投稿",
+   "results": [
+    "https://finance.yahoo.co.jp/quote/5406.T/forum",
+    "https://x.com/iwaBsG3121/status/2127022103383978094",
+    "https://x.com/KobeCalling/status/2116064294194569357",
+    "https://search.yahoo.co.jp/realtime/search/神戸製鋼/",
+    "https://www.businesslawyers.jp/articles/269",
+    "https://www.kobelco.co.jp/",
+    "https://www.kobelco.co.jp/sustainability/dx.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部33頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

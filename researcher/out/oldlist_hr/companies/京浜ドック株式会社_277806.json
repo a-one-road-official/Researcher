@@ -1,0 +1,1256 @@
+{
+ "name": "京浜ドック株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T21:48:04.017000+00:00",
+ "official_url": "https://keihindock.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・子安工場 〒221-0022横浜市神奈川区守屋町1-2-2 電話：045-461-6834(船舶営業関係)　045-461-6836(総務関係) FAX：045-453-3383 追浜工場 〒237-0062横須賀市浦郷町1-65 電話：046-865-3141 FAX：046-865-6022",
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "神奈川県鎌倉市御成町8番28号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "神奈川県 横浜市 神奈川区 守屋町 1-2-2 カナガワケン ヨコハマシ カナガワク  モリヤチヨウ 1-2-2",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "株主",
+    "value": "日本郵船株式会社 100％",
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "本社･両工場 82名(2026年4月1日現在)",
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2023年11月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "129億8500万円 前年比 +4.43%",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "496億4600万円",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "1579億7800万円 前年比 ▲12.21%",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "297億8900万円 前年比 ▲1.98%",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "135億5100万円 前年比 +3.07%",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "66億2100万円 前年比 +0.38%",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "当社は小型船舶の修繕事業を行う会社として、1968年日本郵船株式会社の出資により設立されました",
+    "url": "https://www.keihindock.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船株式会社 100％",
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同実証契約を締結 | 株式会社Oceanic Constellationsのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同実証契約�を締結",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Oceanic Constellations",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は京浜ドック株式会社（以下「京浜ドック」）と、デジタルエンジニアリング導入を見据えた小型水上ドローン船（Unmanned Surface Vehicle : USV）量産体制構築を目的として、2025年10月17日に共同実証契約を締結いたしました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は株式会社Oceanic Constellations社の、日本国の海洋環境に関する様々な社会課題の解決を目指す使命感に深く共鳴しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "今年６月５日に発表させていただいた日本郵船様との「洋上回収型再使用ロケットの実現に向けた協業覚書締結」をきっかけにご縁をいただき、また、当社が掲げる「本邦海洋環境に関する命題解決」に共感いただいたことで、今回の提携が実現したことを大変うれしく思います",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック様が長年培われてきた造船技術と、当社の無人機統合開発技術を掛け合わせ、USVコンステレーションという日本初の新たな産業創出の実現にむけ、挑戦していきます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "1968年創業の日本郵船グループ唯一の造船所です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京湾内に位置し、横浜市子安と横須賀市追浜に工場を持っています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの次世代燃料船等の研究開発機能も担っています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在は日本初の国内メーカー製モータードライブシステムを搭載した電気推進タグボートを建造しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Oceanic Constellationsについて",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループの京浜ドックがOceanic Constellationsと共同実証契約を締結 | 日本郵船株式会社",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "海洋課題の解決に向け日本初の小型水上ドローン船（USV）量産体制を目指す",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループ会社の京浜ドック株式会社（以下「京浜ドック」）は10月17日、株式会社Oceanic Constellations（オーシャニック・コンステレーションズ、本社：神奈川県鎌倉市、以下「OC（オーシー）社」）と、小型水上ドローン船（Unmanned Surface Vehicle：USV）の量産体制構築を目的とした共同実証契約を締結しました",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドックの造船・修繕技術力とOC社のデジタルエンジニアリング技術力を相互補完することで日本初となるUSV量産体制構築と社会実装を目指します",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "建造されたUSVは日本の海洋環境などの課題解決に向けての活用に加え、当社が推進する再使用型ロケットの洋上回収システムへの貢献が期待されています",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Oceanic Constellationsについて",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "1968年創業、日本郵船グループ唯一の造船所",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京湾内に位置し、横浜市子安と横須賀市追浜に工場を持つ",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの次世代燃料船等の研究開発機能も担う",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在は日本初の国内メーカー製モータードライブシステムを搭載した電気推進タグボートを建造中",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka/／Shipbuilding and heavy machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo/／Shipbuilding and heavy machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "※「マリン・エンジニアリング・オブ・ザ・イヤー2013」受賞（公益社団法人日本マリンエンジニアリング学会）",
+    "url": "https://www.keihindock.co.jp/business/shipbuilding/",
+    "pass": 3
+   },
+   {
+    "quote": "㈱新日本海洋社殿（平成25年3月竣工）",
+    "url": "https://www.keihindock.co.jp/business/shipbuilding/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船㈱殿（平成27年8月竣工）",
+    "url": "https://www.keihindock.co.jp/business/shipbuilding/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船㈱殿（2024年8月改造）",
+    "url": "https://www.keihindock.co.jp/business/shipbuilding/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社様との意見交換・工場見学会｜ニュースリリース｜向島ドック株式会社",
+    "url": "https://www.dock.co.jp/info/4922-2-2-5-4-4/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社様との意見交換・工場見学会",
+    "url": "https://www.dock.co.jp/info/4922-2-2-5-4-4/",
+    "pass": 3
+   },
+   {
+    "quote": "日（木）京浜ドック株式会社の谷川副社長をはじめとする皆さまが当社工場を見学されました",
+    "url": "https://www.dock.co.jp/info/4922-2-2-5-4-4/",
+    "pass": 3
+   },
+   {
+    "quote": "向島ドック株式会社の事業内容・お問い合わせはこちらから",
+    "url": "https://www.dock.co.jp/info/4922-2-2-5-4-4/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループで新造・修繕事業を営む京浜ドックの中村利新社長（4月1日付就任）は本紙インタビューで、「タグボートの新造・修繕事業を基盤としつつ、新規の取り組みも進め、当社版の両利きの経営を進める」との方針を語った",
+    "url": "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "pass": 3
+   },
+   {
+    "quote": "新たな電気推進タグボートの建造に取り組むなど、日本郵船グループの新たな...",
+    "url": "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "pass": 3
+   },
+   {
+    "quote": "マーシャル船籍、パナマ抜き世界第2位に浮上、日本関係船も4年で67%増",
+    "url": "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船、CDP7年連続最高評価",
+    "url": "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "pass": 3
+   },
+   {
+    "quote": "新造船商況この1年/成約一覧＜上＞、バルカーはケープ発注が急拡大、中国の受注相次ぐ、日本も一定数確保",
+    "url": "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "pass": 3
+   },
+   {
+    "quote": "© 2019 京浜ドック株式会社 Keihin Dock Co.,Ltd",
+    "url": "https://www.keihindock.co.jp/2025/08/05/1821/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社の会社情報・決算公告・子会社・関連会社 | 官報決算データベース",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社の会社情報・決算公告・子会社・関連会社",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船株式会社(126)",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区丸の内二丁目3番1号",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区丸の内二丁目3番2号",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区新川一丁目28番24号",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区丸の内三丁目4番1号",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "エム・ワイ・ターミナルズ・ホールディングス株式会社",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区芝大門1丁目9番9号",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区三田1-4-28",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区神田神保町2－2",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社の商号または名称変更履歴",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社の本店又は主たる事務所の所在地の変更情報",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "令和７年１０月１日横浜市神奈川区守屋町一丁目２番２株式会社横浜マシナリー（",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック（横浜市神奈川区、中村利社長）が建造した、世界でも類を見ない商用アンモニア燃料タグボート「魁（さきがけ）」が、「シップ・オブ・ザ・イヤー２０２４」で技術特別賞を受賞した",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "プロジェクトは、ＨＡＺＩＤ（リスク評価）を繰り返し、日本海事協会や政府と協議を重ねながら、手探りで安全性を担保していく連続であった",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "同社や親会社である日本郵船をはじめ、日本海事協会、ＩＨＩ原動機、新日本海洋社、エア・ウォーター産業・医療ガス、レゾナック、ボルカノ、ＪＥＲＡなどが参画している",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同実証契約を締結｜海のイドバタ会議 ｜ 海の守り人 守 雅彦",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同実証契約を締結",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "―――東京都三鷹市のご出身とのことでしたが、現在はどちらにお住まいですか？？",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "京浜ドック株式会社 — 小型船舶（タグボート）の修繕事業と建造事業を主軸とする京浜ドックのウェブサイトです。 業界初のハイブリッドエンジン搭載型タグボートやLNG燃料型タグボートの建造を手がけています。",
+    "url": "https://www.keihindock.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同... — Oct 23, 2025 · 京浜ドック様が長年培われてきた造船技術と、当社の無人機統合開発技術を掛け合わせ、USVコンステレーションという日本初の新たな産業創出の ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループの京浜ドックがOceanic Constellationsと共同実証契約を... — Oct 23, 2025 · 当社グループの京浜ドックがOceanic Constellationsと共同実証契約を締結のページです。 日本郵船グループは、総合物流企業の枠を超え、中核事業の深化と新規事業の成長で、未来に必要な価値を共創します。",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 京浜ドック株式会社 — 京浜ドック株式会社の会社概要。所在地、創立、資本金、株主、役員、従業員数、事業内容、沿革、組織図などの基本情報 ...",
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社と USV 量産体制構築に向けた共... — 2025 年 10 月 23 日 当社は京浜ドック株式会社(以下「京浜ドック」) と、デジタルエンジニアリング導入を見据えた小型水上ドローン船(Unmanned Surface Vehicle : USV) 量産体制構築を目的として、2025 年 10 月 17 日に共同実証契約を締結いたしました。",
+    "url": "https://www.oceanic-constellations.com/files/news/20251023/20251023_press.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック | Company information | IPROS — Jan 15, 2020 · 京浜ドック Company Profile We are engaged in the construction of many new ships. Keihin Dock Co., Ltd. has been engaged in the repair and construction of various small steel ships since its establishment, continuously striving for technical refinement and agility in its operations.",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック | Company information | IPROS GMS — 京浜ドック Company Overview We are involved in the construction of many new ships. Keihin Dock Co., Ltd. has been engaged in the repair and construction of various small steel ships since its establishment, continuously striving for technical refinement and agility in its operations.",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループの京浜ドックがOceanic Constellationsと共同実証契約を... — Oct 23, 2025 · 京浜ドック株式会社について 1968年創業、日本郵船グループ唯一の造船所。 東京湾内に位置し、横浜市子安と横須賀市追浜に工場を持つ。 主な事業は中小型船舶建造及び修繕業、環境事業。 日本郵船グループの次世代燃料船等の研究開発機能も担う。",
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "新造船部門 – 京浜ドック株式会社 — 京浜ドックの新造船部門では、タグボートを中心に設計から建造、進水、試運転まで一貫して対応。 ハイブリッド、LNG、アンモニアなど次世代船の建造にも挑戦しています。",
+    "url": "https://www.keihindock.co.jp/business/shipbuilding/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社様との意見交換・工場見学会｜ニュースリリース｜... — Oct 24, 2025 · 京浜ドック株式会社様との意見交換・工場見学会のページです。 2025年10月23日（木）京浜ドック株式会社の谷川副社長をはじめとする皆さまが当社工場を見学されました。 各工場をまわりながら弊社の取り組みや...",
+    "url": "https://www.dock.co.jp/info/4922-2-2-5-4-4/",
+    "pass": 3
+   },
+   {
+    "quote": "コトづくりの実験場、本業基盤に京浜ドック・中村利新社長に聞く | 造... — Apr 21, 2025 · 日本郵船グループで新造・修繕事業を営む京浜ドックの中村利新社長（4月1日付就任）は本紙インタビューで、「タグボートの新造・修繕事業を基盤としつつ、新規の取り組みも進め、当社版の両利きの経営を進める」との方針を語った。",
+    "url": "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドックと横浜マシナリーを事業統合 | 日本郵船株式会社 — Sep 25, 2025 · 当社はこのたび、当社グループの技術系会社である京浜ドック株式会社（以下「京浜ドック」）と株式会社横浜マシナリー（以下「横浜マシナリー」）について、事業統合を目的に合併することを決定しました。",
+    "url": "https://www.nyk.com/news/2025/20250925_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "決算公告 – 京浜ドック株式会社 — Aug 5, 2025 · お問い合わせ お知らせ プライバシーポリシー 〒 221-0022 横浜市神奈川区守屋町1-2-2 アクセス © 2019 京浜ドック株式会社 Keihin Dock Co.,Ltd All rights reserved.",
+    "url": "https://www.keihindock.co.jp/2025/08/05/1821/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社の会社情報・決算公告・子会社・関連会社 | 官報決... — Jul 6, 2026 · 京浜ドック株式会社の会社情報を掲載しています。 最新の2022年3月期決算は純利益 2080万1000円、利益剰余金3億5136万1000円、総資産11億7030万9000円です。 社会保険被保険者数は73人です。 京浜ドック株式会社の子会社・関連会社1社の情報も掲載しています。",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社の決算公告・財務情報 | 開示ワイヤー — 京浜ドック株式会社の官報公告・決算公告・財務データ。 京浜ドック株式会社は、1968年に日本郵船株式会社の出資により設立された会社である。 神奈川県・設立1968年・被保険者72人。 新拠点設立の覚書締結と「清見丸」の進水式。",
+    "url": "https://kaijiwire.jp/companies/3020001030545",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック (株)【日本郵船グループ】の2027年度会社概要 | マイナビ2... — Oct 19, 2026 · 京浜ドック (株)【日本郵船グループ】の前年度会社概要ページです。 マイナビ2028は、インターンシップ＆キャリア、前年の採用データ、エントリー情報を公開しており、自己分析や企業研究、皆さんの就職活動をサポートします。",
+    "url": "https://job.mynavi.jp/28/pc/search/corp296313/outline.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "京浜ドック | Company information | IPROS",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services(4)",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック Company Profile",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "■ Manufacturing and sales of pollution prevention devices, environmental sanitation devices, and related equipment",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services (4)",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to product/service list",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS | Search site for the B2B industry",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS AI | B2B Exhibition",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック | Company information | IPROS GMS",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and production support",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass and clay products",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Petroleum and coal products",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services(4)",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "■ Manufacturing and sales of pollution prevention devices, environmental sanitation devices, and related equipment",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services (4)",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to product/service list",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS | Search site for the B2B industry",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS AI | B2B Exhibition",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.nyk.com/profile/group/",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "2025年10月23日 PRTIMES",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Building materials, supplies and fixtures manufacturers",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Housing manufacturers and construction companies",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "■ Manufacturing, sales, and repair of marine equipment parts",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "■ Manufacturing and sales of pollution prevention devices, environmental sanitation devices, and related equipment",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "■ Manufacturing, sales, and repair of marine equipment parts",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "■ Manufacturing and sales of pollution prevention devices, environmental sanitation devices, and related equipment",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "京浜ドック株式会社の会社情報・決算公告・子会社・関連会社 | 官報決算データベース",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック株式会社の会社情報・決算公告・子会社・関連会社",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   },
+   {
+    "quote": "子会社・関連会社一覧を見る(全126社)",
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "京浜ドック（株） 「溶接／絆／想い」で造る、世界初の商用アンモニア... Dec 2, 2025 · 史上初、同じ船が二度の栄冠 京浜ドックは小型のタグボートなどを中心に建造・修繕を手掛けており、溶接工程の多くは溶接士の手によるものが中心だ。 アンモニア燃料タグボートである「魁」の建造でも、同社の熟練溶接士の「人の技」が活躍した。",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同... Oct 24, 2025 · 2025年10月23日 PRTIMES Oceanic Constellationsは、2025年10月17日、京浜ドックとデジタルエンジニアリング導入を見据えた小型水上ドローン船（通称、Unmanned Surface Vehicle : USV）量産体制構築に向けた共同実証契約を締結した。",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙戦艦ヤマトに憧れた青春がここに。「夢と情熱が広がる造船所」目... Jun 25, 2023 · 今回は、タグボートの建造造船所としてトップランナーである京浜ドック㈱に入社2年目の子安工場 修繕部 機関電気課 竹田 博文さんの生の声をお届けします。 東京都三鷹市出身の竹田さん。 誰にも負けないくらい船が好き。",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "【世界初】アンモニア燃料タグボート「魁」竣工！日本郵船が示す“脱炭... Mar 31, 2025 · 改造工事は京浜ドック、運航は新日本海洋社 実証運航は東京湾で2024年11月まで実施 ポイントは、 燃焼時にCO₂を排出しないアンモニア燃料 を使用していること。 「魁」は既存タグボートを改造して誕生した、いわば“未来型タグボート”です。",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "京浜ドック（株） 「溶接／絆／想い」で造る、世界初の商用アンモニア燃料船「魁」を建造｜ARC MASTERS（アークマスターズ）",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック（株） 「溶接／絆／想い」で造る、世界初の商用アンモニア燃料船「魁」を建造",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "ARC MASTERS（アークマスターズ）",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック（横浜市神奈川区、中村利社長）が建造した、世界でも類を見ない商用アンモニア燃料タグボート「魁（さきがけ）」が、「シップ・オブ・ザ・イヤー２０２４」で技術特別賞を受賞した。同船は１５年にもＬＮＧ燃料船として同賞を受賞しており、改造船として、そして同一船として二度の栄冠に輝くのは史上初の快挙だ。",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "前例のないプロジェクト成功の核にあったのは、現場に宿る「人の溶接技能」、社内外の仲間との「絆」、そして世界初の船を造り上げたいというものづくりに懸ける「人の想い」であったという。",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドックは小型のタグボートなどを中心に建造・修繕を手掛けており、溶接工程の多くは溶接士の手によるものが中心だ。",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "アンモニア燃料タグボートである「魁」の建造でも、同社の熟練溶接士の「人の技」が活躍した。アンモニアは燃料としてもＣＯ２排出がゼロのクリーンエネルギーであると同時に水素のキャリアとしても利用できる点が注目を集めており、「魁」は世界初のアンモニア燃料船としてエコシップとしての先進性が高く評価されている。",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "「魁」の最大の特徴は、新造船ではなく、８年間運航されてきたＬＮＧ燃料船を母体とする「改造船」である点だ。",
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同実証契約を締結｜海のイドバタ会議 ｜ 海の守り人 守 雅彦",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船グループの京浜ドック株式会社とUSV量産体制構築に向けた共同実証契約を締結",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "海のイドバタ会議 ｜ 海の守り人 守 雅彦",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "Oceanic Constellationsは、2025年10月17日、京浜ドックとデジタルエンジニアリング導入を見据えた小型水上ドローン船（通称、Unmanned Surface Vehicle : USV）量産体制構築に向けた共同実証契約を締結した。",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "多数のUSVを海洋上に展開しセンサー・通信ネットワークを構築し、24時間365日の常時海洋モニタリングを可能とするUSVコンステレーションプログラム「海の衛星群」を開発している。",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "OceanicConstellations",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "海のDX(デジタルトランフォーメーション）",
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙戦艦ヤマトに憧れた青春がここに。「夢と情熱が広がる造船所」目指せ！ 造船のエキスパート！｜汽笛-Kiteki-CAJS",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙戦艦ヤマトに憧れた青春がここに。「夢と情熱が広がる造船所」目指せ！ 造船のエキスパート！",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "京浜ドック㈱子安工場 修繕部 機関電気課入社２年目の竹田 博文さんにWEBインタビュー！",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "造船所で働く職員に密着！ 中小造工会員造船所社員インタビュー企画第３弾！ 今回は、タグボートの建造造船所としてトップランナーである京浜ドック㈱に入社２年目の子安工場 修繕部 機関電気課 竹田 博文さんの生の声をお届けします。",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "東京都三鷹市出身の竹田さん。誰にも負けないくらい船が好き。船への熱い情熱と積極的な行動力、真面目な人柄から造船所への就職という夢を実現！",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "今では京浜ドック㈱でタグボートの救世主となった竹田さんのお仕事とプライベートに迫ります！",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "―――こんにちは！本日はインタビューにご協力頂きありがとうございます。どうぞよろしくお願いします！",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "はい！こちらこそ、よろしくお願いいたします。",
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "pass": 3
+   },
+   {
+    "quote": "🚢【世界初】アンモニア燃料タグボート「魁」竣工！日本郵船が示す“脱炭素の道しるべ”とは？｜エナガっぴゅ",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   },
+   {
+    "quote": "🚢【世界初】アンモニア燃料タグボート「魁」竣工！日本郵船が示す“脱炭素の道しるべ”とは？",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   },
+   {
+    "quote": "アンモニア燃料タグボート「魁（さきがけ）」の竣工記念式典",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   },
+   {
+    "quote": "商用利用を前提とした世界初のアンモニア燃料船",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   },
+   {
+    "quote": "式典には、日本郵船の長澤会長・曽我社長に加え、菅義偉前首相、経産省・国交省の政務官、横浜市長なども出席し、脱炭素への期待感がにじみ出るイベントとなりました。",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   },
+   {
+    "quote": "アンモニア燃料2元主機を搭載（IHI原動機製）",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   },
+   {
+    "quote": "実証運航は東京湾で2024年11月まで実施",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   },
+   {
+    "quote": "「魁」は既存タグボートを改造して誕生した、いわば“未来型タグボート”です。",
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "panamaru2 on X: \"2026/11/16 ㊗️京浜ドック追浜工場!!! 本日 No.2船... Nov 16, 2026 · 2026/11/16 ㊗️京浜ドック追浜工場!!! 本日 No.2船台 #第359番船 の進水式が9:30より挙行されました. 船名を #春雷 と命名後 支綱切断/薬玉開披を経て深浦湾へ着水しました. 船体に #日本郵船 の環境配慮型船を示すグリーンラインが描かれた #電気推進タグボート ...",
+    "url": "https://x.com/panamaru2/status/2122215662814896167",
+    "pass": 3
+   },
+   {
+    "quote": "\"#京浜ドック追浜工場\" - Results on X | Live Posts & Updates Results for \"#京浜ドック追浜工場\" on X (Twitter). Find the latest posts, discussions, and updates about #京浜ドック追浜工場. 20 results found.",
+    "url": "https://x.com/hashtag/京浜ドック追浜工場",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.keihindock.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.keihindock.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/news/2025/20251023_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/en/company/detail/2060977/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2060977/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/business/shipbuilding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dock.co.jp/info/4922-2-2-5-4-4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/2025/08/05/1821/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keihindock.co.jp/corporate/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/cc5eb/22403",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaijiwire.jp/companies/3020001030545",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cajs_official/n/nd908329c36a7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arcmasters/n/n854eab286f07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/panamaru2/status/2122215662814896167",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/京浜ドック追浜工場",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "京浜ドック 日本 導入",
+   "results": [
+    "https://www.keihindock.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000009.000165174.html",
+    "https://www.nyk.com/news/2025/20251023_01.html",
+    "https://www.keihindock.co.jp/corporate/company/",
+    "https://www.oceanic-constellations.com/files/news/20251023/20251023_press.pdf",
+    "https://www.nyk.com/stories/03/02/20260617_1.html",
+    "https://newspicks.com/news/17721936/body/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京浜ドック 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "京浜ドック Japan",
+   "results": [
+    "https://www.keihindock.co.jp/",
+    "https://www.keihindock.co.jp/corporate/company/",
+    "https://www.ipros.com/en/company/detail/2060977/",
+    "https://mono.ipros.com/en/company/detail/2060977/",
+    "https://www.nyk.com/news/2025/20251023_01.html",
+    "https://mono.ipros.com/company/detail/2060977/category/",
+    "https://www.nyk.com/stories/04/01/20250514.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京浜ドック manufacturing customer case study",
+   "results": [
+    "https://www.keihindock.co.jp/",
+    "https://www.keihindock.co.jp/business/shipbuilding/",
+    "https://www.dock.co.jp/info/4922-2-2-5-4-4/",
+    "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "https://www.nyk.com/news/2025/20250925_01.html",
+    "https://www.mlit.go.jp/maritime/content/001976081.pdf",
+    "https://newspicks.com/news/17721936/body/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京浜ドック white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "京浜ドック founded funding employees revenue",
+   "results": [
+    "https://www.keihindock.co.jp/2025/08/05/1821/",
+    "https://www.keihindock.co.jp/corporate/company/",
+    "https://catr.jp/companies/cc5eb/22403",
+    "https://kaijiwire.jp/companies/3020001030545",
+    "https://job.mynavi.jp/28/pc/search/corp296313/outline.html",
+    "https://alarmbox.jp/companyinfo/entities/3020001030545",
+    "https://catr.jp/companies/cc5eb/22403/settlements/20621/274866"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 京浜ドック",
+   "results": [
+    "https://note.com/arcmasters/n/n854eab286f07",
+    "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "https://note.com/cajs_official/n/nd908329c36a7",
+    "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "https://note.com/theruleofoceans/n/n776acfb3b770",
+    "https://note.com/appleyaya/n/nb7254695d101",
+    "https://note.com/jazzy_llama5993/n/n1bc618bb8450"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 京浜ドック",
+   "results": [
+    "https://note.com/arcmasters/n/n854eab286f07",
+    "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "https://note.com/cajs_official/n/nd908329c36a7",
+    "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "https://note.com/theruleofoceans/n/n776acfb3b770",
+    "https://note.com/appleyaya/n/nb7254695d101",
+    "https://note.com/jazzy_llama5993/n/n1bc618bb8450"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 京浜ドック",
+   "results": [
+    "https://note.com/arcmasters/n/n854eab286f07",
+    "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "https://note.com/cajs_official/n/nd908329c36a7",
+    "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "https://note.com/theruleofoceans/n/n776acfb3b770",
+    "https://note.com/appleyaya/n/nb7254695d101",
+    "https://note.com/jazzy_llama5993/n/n1bc618bb8450"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 京浜ドック",
+   "results": [
+    "https://note.com/arcmasters/n/n854eab286f07",
+    "https://note.com/theruleofoceans/n/n80ed38b7ef87",
+    "https://note.com/cajs_official/n/nd908329c36a7",
+    "https://note.com/appleyaya/n/n8e7af8301dfc",
+    "https://note.com/theruleofoceans/n/n776acfb3b770",
+    "https://note.com/appleyaya/n/nb7254695d101",
+    "https://note.com/jazzy_llama5993/n/n1bc618bb8450"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京浜ドック note 社長",
+   "results": [
+    "https://www.keihindock.co.jp/corporate/",
+    "https://note.com/arcmasters/n/n854eab286f07",
+    "https://www.jmd.co.jp/article.php?no=268990",
+    "https://www.kaijipress.com/news/shipbuilding/2025/04/192276/",
+    "https://www.keihindock.co.jp/corporate/philosophy/",
+    "https://www.kaijipress.com/person/jinji/2019/07/129051/",
+    "https://note.com/appleyaya/n/n8e7af8301dfc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京浜ドック X 投稿",
+   "results": [
+    "https://x.com/panamaru2/status/2122215662814896167",
+    "https://x.com/hashtag/京浜ドック追浜工場",
+    "https://www.keihindock.co.jp/",
+    "https://www.nyk.com/stories/03/02/20260617_1.html",
+    "https://www.instagram.com/p/C93d8EXoSuZ/",
+    "https://newspicks.com/news/17721936/body/",
+    "https://www.keihindock.co.jp/2026/11/26/2361/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部35頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

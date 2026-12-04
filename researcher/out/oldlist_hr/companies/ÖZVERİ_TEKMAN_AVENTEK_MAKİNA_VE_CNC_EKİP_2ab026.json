@@ -1,0 +1,548 @@
+{
+ "name": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T21:38:05.265983+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "This product is provided by the company ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+    "url": "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "pass": 3
+   },
+   {
+    "quote": "Other Products of the Company",
+    "url": "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "pass": 3
+   },
+   {
+    "quote": "Junzhuo Threading Tools Series – Precision Thread Cutting Solutions for Every Application",
+    "url": "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "pass": 3
+   },
+   {
+    "quote": "TOOL HOLDER AND DIGITAL FINE BORING HEADS",
+    "url": "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ozveri-tekman-email_123676784",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aventekmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aventekmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aventekmakina.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aventekmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aventekmakina.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://thed2mco.com/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indx.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motoman.com/en-us/about/media-center/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aventekmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tezmaksanrobotics.com/group-companies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ozveri-tekman-email_123676784",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fdiconsultancy.com/news/two-startups-capture-81-of-turkiyes-third-quarter-venture-funding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aventekmakina.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+   "results": [
+    "https://aventekmakina.com/",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://rocketreach.co/ozveri-tekman-email_123676784",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://www.canlitakimlar.com/",
+    "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "https://aven-tek.com/",
+    "https://www.aventek.com.tr/dokumanlar",
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a",
+    "https://www.endustri.io/firma/ozveri-tekman-aventek-makina-ve-cnc-ekipmanla/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+   "results": [
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.instagram.com/ozgencmachinery/",
+    "https://atabeta.com/?lang=en",
+    "https://www.ozcomakina.com/en-US/hakkimizda",
+    "https://www.ozcanmakine.com/en",
+    "https://ozgencmachine.com/",
+    "http://ozmakcnc.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI 株式会社",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://aventekmakina.com/",
+    "https://www.canlitakimlar.com/",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "https://www.facebook.com/61559873229738/posts/aventek-cnc-kayar-otomat-canl%C4%B1-tak%C4%B1mlar%C4%B1n%C4%B1-y%C3%BCksek-kalitesi-ve-y%C3%BCksek-hassasiyeti/122250082442329107/",
+    "https://ozmakcnc.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖＺＶＥＲİ　ＴＥＫＭＡＮ　ＡＶＥＮＴＥＫ　ＭＡＫİＮＡ　ＶＥ　ＣＮＣ　ＥＫİＰＭＡＮＬＡＲＩ",
+   "results": [
+    "https://aventekmakina.com/",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://clarifiedby.diligenciagroup.com/company/summary/13797450-ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari/",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.linkedin.com/company/aventek-makina-ve-cnc-ekipmanlar%C4%B1",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://www.facebook.com/groups/140407293311903/posts/2039753253377288/",
+    "https://www.instagram.com/aventekmakina/",
+    "https://www.canlitakimlar.com/",
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ÖZVERİTEKMANAVENTEKMAKİNAVECNCEKİPMANLARI",
+   "results": [
+    "https://www.ozcelik.com/",
+    "http://ozmakina.com/",
+    "https://www.ozpenupvc.com/",
+    "https://www.guvencmakina.com.tr/k-v-k-k-policy/",
+    "https://m.yelp.com/biz/%C3%B6z-%C3%BC%C3%A7ler-makina-izmir",
+    "https://ozver.com.tr/wp-content/uploads/2024/06/catalog.pdf",
+    "https://www.obo.com.tr/en-tr/company/directions",
+    "https://www.ozturkismakinalari.com/en/",
+    "https://ozteknikoto.com/en/",
+    "https://www.sohu.com/a/1108251780_115479"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI Japan",
+   "results": [
+    "https://aventekmakina.com/",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.canlitakimlar.com/",
+    "https://www.facebook.com/61559873229738/posts/aventek-cnc-kayar-otomat-canl%C4%B1-tak%C4%B1mlar%C4%B1n%C4%B1-y%C3%BCksek-kalitesi-ve-y%C3%BCksek-hassasiyeti/122250082442329107/",
+    "https://www.aventek.com.tr/dokumanlar",
+    "https://www.canlitakimlar.com/iletisim",
+    "https://www.instagram.com/aventekk/",
+    "https://www.ozcomakina.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI 日本",
+   "results": [
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/",
+    "https://www.canlitakimlar.com/",
+    "https://www.facebook.com/61559873229738/posts/aventek-cnc-kayar-otomat-canl%C4%B1-tak%C4%B1mlar%C4%B1n%C4%B1-y%C3%BCksek-kalitesi-ve-y%C3%BCksek-hassasiyeti/122250082442329107/",
+    "https://www.youtube.com/watch?v=K0pIIn6jHws",
+    "https://aventekmakina.com/iletisim/",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "https://ozmakcnc.com/",
+    "https://www.aventek.com.tr/dokumanlar"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI K.K.",
+   "results": [
+    "https://aventekmakina.com/",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://www.canlitakimlar.com/",
+    "https://www.facebook.com/61559873229738/posts/aventek-cnc-kayar-otomat-canl%C4%B1-tak%C4%B1mlar%C4%B1n%C4%B1-y%C3%BCksek-kalitesi-ve-y%C3%BCksek-hassasiyeti/122250082442329107/",
+    "https://www.aventek.com.tr/dokumanlar",
+    "https://www.canlitakimlar.com/iletisim",
+    "https://enghavacilik.com/production/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "https://rocketreach.co/ozveri-tekman-email_123676784",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/",
+    "https://discreteautomation.emerson.com/ja/product/aventics-sku-0822406020",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://www.youtube.com/watch?v=K0pIIn6jHws",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.canlitakimlar.com/iletisim"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://aventekmakina.com/",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://ati.novanta.com/ja/partners/",
+    "https://icenter.co.jp/contact?product=10",
+    "https://www.aventek.com.tr/dokumanlar",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=381",
+    "https://ja.aliexpress.com/item/4001090258715.html",
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI Japan",
+   "results": [
+    "https://aventekmakina.com/",
+    "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.canlitakimlar.com/",
+    "https://www.facebook.com/61559873229738/posts/aventek-cnc-kayar-otomat-canl%C4%B1-tak%C4%B1mlar%C4%B1n%C4%B1-y%C3%BCksek-kalitesi-ve-y%C3%BCksek-hassasiyeti/122250082442329107/",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://www.aventek.com.tr/dokumanlar",
+    "https://www.canlitakimlar.com/iletisim"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI manufacturing customer case study",
+   "results": [
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://thed2mco.com/case-study",
+    "https://indx.com/case-studies",
+    "https://www.motoman.com/en-us/about/media-center/case-studies",
+    "https://vericut.com/case-studies",
+    "https://caddi.com/en-us/case-studies/",
+    "https://www.emecmt.com/case-study/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E960fKs-l-GHDyNwR_K0ZNW1NcBfACOC9pu876O6X8knbbnId7YIw",
+    "https://www.anylogic.com/resources/case-studies/?industry=manufacturing"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI white label OR reseller OR partner program",
+   "results": [
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://tezmaksanrobotics.com/group-companies",
+    "https://app.partstech.com/suppliers/all",
+    "https://product.costar.com/suiteapps/professionals/companies/detail/zcr50tz/summary",
+    "https://supplier.ionwave.net/Vendor/BuyerList.aspx",
+    "https://turkiye.raben-group.com/headless/",
+    "https://yagmaksan.com/company/partners/",
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/ozveri-tekman-email_123676784",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://www.fdiconsultancy.com/news/two-startups-capture-81-of-turkiyes-third-quarter-venture-funding",
+    "https://aventekmakina.com/",
+    "https://akyavuzendustri.com/en/",
+    "https://www.ozcomakina.com/en-US/hakkimizda",
+    "https://www.openvc.app/fund/DOMiNO%20Ventures",
+    "https://www.owler.com/company/aventics",
+    "https://www.oerlikon.com/ecoma/files/GB_17_Full_EN_online.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+   "results": [
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a",
+    "https://www.endustri.io/firma/ozveri-tekman-aventek-makina-ve-cnc-ekipmanla/",
+    "https://www.maktekfuari.com/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://clarifiedby.diligenciagroup.com/company/summary/13797450-ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari/",
+    "https://kimuretir.com/de/company/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://aventekmakina.com/",
+    "https://www.maktekfuari.com/en/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+   "results": [
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a",
+    "https://www.endustri.io/firma/ozveri-tekman-aventek-makina-ve-cnc-ekipmanla/",
+    "https://www.maktekfuari.com/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://clarifiedby.diligenciagroup.com/company/summary/13797450-ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari/",
+    "https://kimuretir.com/de/company/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://aventekmakina.com/",
+    "https://www.maktekfuari.com/en/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+   "results": [
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "https://www.linkedin.com/posts/aventek-makina-ve-cnc-ekipmanlar%C4%B1_activity-7205861451075399680-EZHd",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_aventek-makina-olarak-%C3%A7e%C5%9Fitli-marka-ve-model-activity-7212019990005256192-_cjh",
+    "https://www.linkedin.com/pub/dir/+/Tekman",
+    "https://tr.linkedin.com/posts/berkan-r%C4%B1za-y%C4%B1lmaz-05ab8030b_i%CC%87zmir-bornovada-%C3%BCretim-yapan-m%C3%BC%C5%9Fterimize-activity-7297270143536029708-SoVl",
+    "https://tr.linkedin.com/pub/dir/+/Tekman/tr-0-T%C3%BCrkiye",
+    "https://tr.linkedin.com/posts/m-serkan-ekinci-62085166_integral-hwacheon-bui%C5%9Fiseviyorum-activity-7088672445225668609-H2tk",
+    "https://tr.linkedin.com/company/ustekmakina",
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI",
+   "results": [
+    "https://www.facebook.com/p/Aventek-Makina-Ve-Cnc-Ekipmanlar%C4%B1-61559873229738/",
+    "https://www.facebook.com/61559873229738/posts/aventek-makina-olarak-cnc-kayar-otomat-tezgahlar%C4%B1n%C4%B1n-bir%C3%A7ok-marka-ve-modeli-i%C3%A7in/122166982106329107/",
+    "https://www.facebook.com/61559873229738/posts/122254616102329107/",
+    "https://www.facebook.com/61559873229738/posts/122254131638329107/",
+    "https://www.facebook.com/61559873229738/posts/122254229606329107/",
+    "https://www.facebook.com/groups/kalip/posts/7223345567709906/",
+    "https://www.facebook.com/groups/kalip/posts/3326996484011520/",
+    "https://tr.linkedin.com/in/özveri-tekman-1641058a",
+    "https://www.endustri.io/firma/ozveri-tekman-aventek-makina-ve-cnc-ekipmanla/",
+    "https://www.maktekfuari.com/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI note 社長",
+   "results": [
+    "https://rocketreach.co/ozveri-tekman-email_123676784",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://www.instagram.com/ozgencmachinery/",
+    "https://www.ozcomakina.com/en-US/hakkimizda",
+    "https://tezmaksan.com/en/institutional/about-us",
+    "https://www.facebook.com/ozgencmachine/posts/as-the-%C3%B6zgen%C3%A7-makina-family-we-came-together-for-our-traditional-eid-celebration/1657642893032789/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ÖZVERİ TEKMAN AVENTEK MAKİNA VE CNC EKİPMANLARI X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/tahrikli-ve-statik-takimlar",
+    "https://tr.linkedin.com/in/%C3%B6zveri-tekman-1641058a",
+    "https://aventekmakina.com/iletisim/",
+    "https://www.youtube.com/watch?v=LZrGnDb9dV0",
+    "https://www.maktekfuari.com/product-detail/brand/ozveri-tekman-aventek-makina-ve-cnc-ekipmanlari",
+    "https://www.canlitakimlar.com/",
+    "https://www.facebook.com/61559873229738/posts/aventek-cnc-kayar-otomat-canl%C4%B1-tak%C4%B1mlar%C4%B1n%C4%B1-y%C3%BCksek-kalitesi-ve-y%C3%BCksek-hassasiyeti/122250082442329107/",
+    "https://tr.linkedin.com/posts/%C3%B6zveri-tekman-1641058a_de%C4%9Ferli-m%C3%BC%C5%9Fterilerimize-ve-dostlar%C4%B1m%C4%B1za-sonsuz-activity-7411330169535197186-4wz4",
+    "https://aventekmakina.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}
