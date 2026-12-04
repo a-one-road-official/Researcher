@@ -1,0 +1,765 @@
+{
+ "name": "ELASO AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T02:01:20.710924+00:00",
+ "official_url": "https://www.elaso.ch/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Contact",
+    "value": "Elaso AG",
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Präzision,",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Elaso AG - The Mechatronics. Ihr Schweizer Experte für hochpräzise Messsysteme, dynamische Auswuchttechnik, reaktionsschnelle GAP-Sensorik und zuverlässige Schleifmitnehmer. Wir optimieren Ihre Fertigungsprozesse seit über 40 Jahren.",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Produkte entdecken",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bieten innovative Lösungen für die höchsten Ansprüche der Industrie.",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Hochpräzise Messsysteme mit einer Auflösung von 0.1 µm. Robust und zuverlässig für die Fertigungsumgebung.",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzise GAP-Sensorik für die prozesssichere Überwachung und Steuerung komplexer Schleifprozesse in Echtzeit.",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative Schleifmitnehmer-Systeme für höchste Spannpräzision und eine fehlerfreie Kraftübertragung bei der Bearbeitung.",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Benutzerfreundliche Human-Machine-Interfaces. Intuitive Steuerung und Visualisierung für Ihre Produktionsanlagen.",
+    "url": "https://www.elaso.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner - Elaso AG",
+    "url": "https://www.elaso.ch/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Versteht die Sprache der Elektronen und baut Hardware, die einfach funktioniert.",
+    "url": "https://www.elaso.ch/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Projektleitung & Verkauf",
+    "url": "https://www.elaso.ch/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Verbindet Bauteile mit chirurgischer Präzision.",
+    "url": "https://www.elaso.ch/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Zwingt auch den wildesten Stromkreis zur absoluten Präzision.",
+    "url": "https://www.elaso.ch/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Partners & Representatives - Elaso AG",
+    "url": "https://elaso.ch/en/partner.html",
+    "pass": 3
+   },
+   {
+    "quote": "Representatives and friends of Elaso AG worldwide.",
+    "url": "https://elaso.ch/en/partner.html",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 1 categories",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG is an UpToDate company expanding its success through a visionary leadership style. Through a consistent pursuit of strategy, with the production of challenging small-lot series, we build quality and performance-enhancing devices for companies not wanting to leave their product manufacturing to chance.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG präsentiert den Wuchtrechner ebm100",
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG is an international company with many years of experience in the development, design and manufacture of modular control systems and thus ensures the system optimisation of production grinding machines. Contact us; we offer hand.",
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "pass": 3
+   },
+   {
+    "quote": "For more than four decades, Elaso AG has stood for highest precision and reliability. Founded as a pioneer in balancing technology, we have continuously developed into a leading provider of complex mechatronic systems for the manufacturing industry.",
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our products are developed and manufactured in Switzerland. This enables us to guarantee the highest quality standards and respond flexibly to customer-specific requirements.",
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "pass": 3
+   },
+   {
+    "quote": "Precision and durability are our top priorities. 100% developed in Switzerland.",
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our products are designed for durability and can often be repaired after many years.",
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "pass": 3
+   },
+   {
+    "quote": "A comprehensive stock ensures fast delivery times for standard components.",
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "pass": 3
+   },
+   {
+    "quote": "Activité principale déclarée",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   },
+   {
+    "quote": "Dirigeants et représentants",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   },
+   {
+    "quote": "Président du conseil d'administration",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   },
+   {
+    "quote": "Mutation des organes et représentants",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   },
+   {
+    "quote": "La version avancée de Pappers Entreprises, pensée pour les usages professionnels.",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   },
+   {
+    "quote": "Connectez vos outils et intégrez vos données avec notre API entreprise.",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   },
+   {
+    "quote": "Solution personnalisable de surveillance des entreprises et dirigeants.",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Chiyoda-ku, Tokyo 101-0032",
+    "url": "https://www.elaso.ch/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Chiyoda-ku, Tokyo 101-0032",
+    "url": "https://elaso.ch/en/partner.html",
+    "pass": 3
+   },
+   {
+    "quote": "【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！",
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "✉️ info@nk-works.co.jp",
+    "url": "https://www.elaso.ch/partner",
+    "pass": 1
+   },
+   {
+    "quote": "✉️ info@grindtec.com.tr",
+    "url": "https://www.elaso.ch/partner",
+    "pass": 1
+   },
+   {
+    "quote": "✉️ info@nk-works.co.jp",
+    "url": "https://elaso.ch/en/partner.html",
+    "pass": 3
+   },
+   {
+    "quote": "✉️ info@grindtec.com.tr",
+    "url": "https://elaso.ch/en/partner.html",
+    "pass": 3
+   },
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG is an international company with many years of experience in the development, design and manufacture of modular control systems and thus ensures the system optimisation of production grinding machines. Contact us; we offer hand.",
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "pass": 3
+   },
+   {
+    "quote": "E-Mail: contact@elaso.ch",
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Elaso AG - The Mechatronics — Elaso AG - The Mechatronics. Your Swiss expert for high-precision measuring systems, dynamic balancing technology, responsive GAP sensors, and reliable grinding drivers.",
+    "url": "https://www.elaso.ch/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG - The Mechatronics — Präzision, die den Standard setzt. Elaso AG - The Mechatronics. Ihr Schweizer Experte für hochpräzise Messsysteme, dynamische Auswuchttechnik, reaktionsschnelle GAP-Sensorik und zuverlässige Schleifmitnehmer. Wir optimieren Ihre Fertigungsprozesse seit über 40 Jahren.",
+    "url": "https://www.elaso.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Partners & Representatives - Elaso AG — The worldwide partner network of Elaso AG. Find your local representative for mechatronic systems in Europe, Asia, and the USA.",
+    "url": "https://elaso.ch/en/partner.html",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG - The Mechatronics — Elaso AG - The Mechatronics. Over 40 years of Swiss quality in mechatronic systems, balancing technology, and custom services.",
+    "url": "https://www.elaso.ch/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Elaso AG — Globalization and economic growth are looking for new resource-saving devices. Elaso AG builds them. Elaso AG is an UpToDate company expanding its success through a visionary leadership style.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso CNC Toolholders & Precision Parts | Sole North American ...Elcyo - 株式会社エルシオElaso AG, Zuchwil, Switzerland - companexia.comELASO AG — Elaso is renowned for its cutting-edge technology in the production of industrial parts, offering unparalleled precision and durability. Specializing in advanced machine tools, Elaso provides components that support efficient and reliable machine operation in v",
+    "url": "https://mathewsmachinerysolutions.com/products-for-your-machines/elaso/",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG, Zuchwil, Switzerland - companexia.com — Comprehensive profile for Elaso AG. Switzerland. Directors, who's behind the company, ownership, financials, filings – all free on Companexia.",
+    "url": "https://companexia.com/en/companies/elaso-ag.31U09T30WuS1mUlgJFDqAw.html",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG - The Mechatronics — Precision that sets the standard. Elaso AG - The Mechatronics. Your Swiss expert for high-precision measuring systems, dynamic balancing technology, responsive GAP sensors, and reliable grinding drivers. Optimizing your manufacturing processes for over 40 years.",
+    "url": "https://www.elaso.ch/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG introduces itself - YouTube — Jul 16, 2019 · Elaso AG is an international company with many years of experience in the development, design and manufacture of modular control systems and thus ensures the system optimisation of production...",
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG - The Mechatronics Erfahrungen & Bewertungen — Die Elaso AG ist ein Anbieter von Mechatroniklösungen, spezialisiert auf die Entwicklung und Produktion von hochwertigen Apparaten für die Industrie. Das Unternehmen fokussiert sich auf die Herstellung von anspruchsvollen Kleinserien, die die...",
+    "url": "https://www.provenexpert.com/de-de/elaso-ag-the-mechatronics/",
+    "pass": 3
+   },
+   {
+    "quote": "About us - Elaso AG — For more than four decades, Elaso AG has stood for highest precision and reliability. Founded as a pioneer in balancing technology, we have continuously developed into a leading provider of complex mechatronic systems for the manufacturing industry.",
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG (CHE-107.975.860) : Chiffre d'affaires & dirigeants — 5 days ago · Description : Elaso AG, in Zuchwil, CHE-107.975.860, Aktiengesellschaft (SHAB Nr. 121 vom 26.06.2018, Publ. 4314639).",
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG - The Mechatronics — Elaso AG - The Mechatronics. Your Swiss expert for high-precision measuring systems, dynamic balancing technology, responsive GAP sensors, and reliable grinding drivers. Optimizing your manufacturing processes for over 40 years.",
+    "url": "https://www.elaso.ch/en/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG is an UpToDate company expanding its success through a visionary leadership style. Through a consistent pursuit of strategy, with the production of challenging small-lot series, we build quality and performance-enhancing devices for companies not wanting to leave their product manufacturing to chance.",
+    "url": "https://en.industryarena.com/elaso",
+    "pass": 3
+   },
+   {
+    "quote": "For more than four decades, Elaso AG has stood for highest precision and reliability. Founded as a pioneer in balancing technology, we have continuously developed into a leading provider of complex mechatronic systems for the manufacturing industry.",
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "0 Elaso Ag Lawsuit Investigation jobs in United States - LinkedIn Today's top 0 Elaso Ag Lawsuit Investigation jobs in United States. Leverage your professional network, and get hired. New Elaso Ag Lawsuit Investigation jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/elaso-ag-lawsuit-investigation-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Deborah Jeker – Assistant Managing Owner bei Elaso AG | LinkedIn Assistant Managing Owner bei Elaso AG · Berufserfahrung: Elaso AG · Ausbildung: Fachhochschule Nordwestschweiz FHNW · Standort: Solothurn · 6 Kontakte auf LinkedIn. Sehen Sie sich das...",
+    "url": "https://ch.linkedin.com/in/deborah-jeker-290a26373",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "elaso ag - Facebook elaso ag - Facebook ... elaso ag",
+    "url": "https://www.facebook.com/elaso-ag-105592989476841/",
+    "pass": 3
+   },
+   {
+    "quote": "Elaso AG - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Elaso-AG-111988691805269/",
+    "pass": 3
+   },
+   {
+    "quote": "Saioa Elaso Delgado - Facebook 4 days ago · Saioa Elaso Delgado. 1,182 followers · 51 talking about this. Digital creator",
+    "url": "https://www.facebook.com/elasaio/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elaso.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elaso.ch/ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elaso.ch/partner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mathewsmachinerysolutions.com/products-for-your-machines/elaso/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000185371.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://elaso.ch/en/partner.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/elaso",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mathewsmachinerysolutions.com/products-for-your-machines/elaso/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/elaso-ag/430968241",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://elaso.ch/en/ueber-uns.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/elaso-ag-lawsuit-investigation-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/deborah-jeker-290a26373",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elaso-ag-105592989476841/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Elaso-AG-111988691805269/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elasaio/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ELASO AG 日本 導入",
+   "results": [
+    "https://www.elaso.ch/en/",
+    "https://www.elaso.ch/",
+    "https://mathewsmachinerysolutions.com/products-for-your-machines/elaso/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000185371.html",
+    "https://elcyo.com/",
+    "https://www.hokkaido-airports.com/ja/corporate/pressrelease/assets/docs/260630_Release_HAP.pdf",
+    "https://www.lmo.go.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELASO AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://elaso.ch/en/partner.html",
+    "https://www.elaso.ch/en/",
+    "https://www.dnb.com/business-directory/company-profiles.elaso_ag.e24362558f7c98465c53fdf31dbb22ac.html",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.elesa-ganter.com/en/www"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELASO AG Japan",
+   "results": [
+    "https://www.elaso.ch/en/",
+    "https://www.elaso.ch/",
+    "https://en.industryarena.com/elaso",
+    "https://mathewsmachinerysolutions.com/products-for-your-machines/elaso/",
+    "https://companexia.com/en/companies/elaso-ag.31U09T30WuS1mUlgJFDqAw.html",
+    "https://www.maktekfuari.com/en/brand/elaso-ag",
+    "https://elcyo.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELASO AG manufacturing customer case study",
+   "results": [
+    "https://www.elaso.ch/en/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.youtube.com/watch?v=sH0rbYrtH1U",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.provenexpert.com/de-de/elaso-ag-the-mechatronics/",
+    "https://mathewsmachinerysolutions.com/products-for-your-machines/elaso/",
+    "https://www.elaso.ch/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELASO AG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELASO AG founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/elaso-ag/430968241",
+    "https://elaso.ch/en/ueber-uns.html",
+    "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "https://www.elaso.ch/en/",
+    "https://companexia.com/en/companies/elaso-ag.31U09T30WuS1mUlgJFDqAw.html",
+    "https://www.zoominfo.com/c/elaso/431259551",
+    "https://www.pappers.ch/de/company/elaso-ag-CHE107975860"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ELASO AG",
+   "results": [
+    "https://note.com/keigosakatsume",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/ipusiro/n/nc92ad555b463",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ELASO AG",
+   "results": [
+    "https://x.com/elasomd",
+    "https://x.com/_Elaso_",
+    "https://x.com/Elaso147765",
+    "https://x.com/Elaso89",
+    "https://x.com/Elaso89/with_replies",
+    "https://x.com/lopezthiagx/status/2128547518237843676",
+    "https://x.com/hashtag/PleaseJASPER"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ELASO AG",
+   "results": [
+    "https://www.linkedin.com/company/gelso-ag",
+    "https://www.linkedin.com/jobs/elaso-ag-lawsuit-investigation-jobs",
+    "https://au.linkedin.com/company/leaso-com",
+    "https://ch.linkedin.com/in/deborah-jeker-290a26373",
+    "https://de.linkedin.com/company/elastogmbh",
+    "https://ch.linkedin.com/in/dominik-hostettler-a98856213",
+    "https://es.linkedin.com/in/saioa-elaso-delgado-133a8662"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ELASO AG",
+   "results": [
+    "https://www.facebook.com/elaso-ag-105592989476841/",
+    "https://www.facebook.com/Elaso-AG-111988691805269/",
+    "https://www.facebook.com/elaso.ug/",
+    "https://www.facebook.com/elasaio/",
+    "https://www.facebook.com/elaso.elasofank/",
+    "https://www.facebook.com/elaso.debela/",
+    "https://www.facebook.com/p/Elaso-Laso-61578560191811/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELASO AG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://elaso.ch/en/ansprechpartner.html",
+    "https://elaso.ch/en/ueber-uns.html",
+    "https://www.pappers.ch/fr/company/elaso-ag-CHE107975860",
+    "https://www.pappers.ch/de/company/elaso-ag-CHE107975860",
+    "https://companexia.com/en/companies/elaso-ag.31U09T30WuS1mUlgJFDqAw.html",
+    "https://www.note.ag/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELASO AG X 投稿",
+   "results": [
+    "https://www.elaso.ch/en/",
+    "https://www.elaso.ch/",
+    "https://elaso.ch/en/produkt-auswuchten.html",
+    "https://elaso.ch/en/ueber-uns.html",
+    "https://elaso.ch/en/produkte.html",
+    "https://x.com/yuba_1325/status/2127011488573673893",
+    "https://x.com/yuuchan_4805/status/2097162711717318925"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

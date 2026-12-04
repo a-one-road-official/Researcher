@@ -1,0 +1,433 @@
+{
+ "name": "住友重機械造船協同組合",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T02:25:54.609221+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "住友重機械造船協同組合 is a cooperative with its head office in Yokosuka, Kanagawa Prefecture, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/2021005007737",
+    "pass": 3
+   },
+   {
+    "quote": "can be verified through the Online Registry Information Provision Service",
+    "url": "https://data-link-plus.com/jp/corporation/2021005007737",
+    "pass": 3
+   },
+   {
+    "quote": "We are not responsible for the availability of third-party websites or their contents.",
+    "url": "https://data-link-plus.com/jp/corporation/2021005007737",
+    "pass": 3
+   },
+   {
+    "quote": "企業のPRにも、気軽な応援にも",
+    "url": "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "求職活動を公的にサポートしてくれる窓口として、正社員、アルバイト、契約社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます",
+    "url": "https://data-link-plus.com/jp/corporation/2021005007737",
+    "pass": 3
+   },
+   {
+    "quote": "住友重機械造船協同組合 is a cooperative with its head office in Yokosuka, Kanagawa Prefecture, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/2021005007737",
+    "pass": 3
+   },
+   {
+    "quote": "※本ページの施設情報は、株式会社ナビットから提供を受けています",
+    "url": "https://www.mapion.co.jp/phonebook/M16006/14201/21431303344/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ONE COMPATH（ワン・コンパス）はこの情報に基づいて生じた損害についての責任を負いません",
+    "url": "https://www.mapion.co.jp/phonebook/M16006/14201/21431303344/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "住友重機械造船協同組合の決算情報を調べたい（上場企業・一部の大企業のみ対応）",
+    "url": "https://kaisharesearch.com/company/detail/2021005007737/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "住友重機械造船協同組合（神奈川県横須賀市） 概要 - 法人情報 — 概要 住友重機械造船協同組合 （スミトモジュウキカイゾウセン）は神奈川県横須賀市にある法人です。 法人番号は2021005007737、住所は神奈川県横須賀市夏島町19番地です。 業種（大分類）は「複合サービス事業」に分類されます。",
+    "url": "https://data-link-plus.com/jp/corporation/2021005007737",
+    "pass": 3
+   },
+   {
+    "quote": "住友重機械造船協同組合の会社概要とプレスリリース — 住友重機械造船協同組合（スミトモジュウキカイゾウセン）は、2015年設立の神奈川県横須賀市夏島町19番地に所在する法人です（法人番号: 2021005007737）。 最終登記更新は2019/07/02で、新規を実施しました。 掲載中の法令違反/処分/ブラック情報はありません。",
+    "url": "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "pass": 3
+   },
+   {
+    "quote": "住友重機械造船協同組合 (神奈川県横須賀市)の企業情報|カイシャリサ... — 法人概要 住友重機械造船協同組合の本店所在地、業種、社員数、連絡先などに関する情報です。 登記上の本店住所 〒237-0061 神奈川県横須賀市夏島町19番地 本店所在地の地図 企業名フリガナ スミトモジュウキカイゾウセン 上場区分 非上場 法人区分 その他 ...",
+    "url": "https://kaisharesearch.com/company/detail/2021005007737/",
+    "pass": 3
+   },
+   {
+    "quote": "住友重機械造船協同組合（横須賀市/その他施設・団体）の電話番号・住... — 住友重機械造船協同組合（その他施設・団体）の電話番号は046-866-2117、住所は神奈川県横須賀市夏島町19、最寄り駅は野島公園駅です。 わかりやすい地図、アクセス情報、最寄り駅や現在地からのルート案内、周辺のその他施設・団体情報も掲載。",
+    "url": "https://www.mapion.co.jp/phonebook/M16006/14201/21431303344/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://research.nicoxz.com/articles/sumitomo-shipbuilding-imabari-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkan.co.jp/articles/view/00761575",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.shi.co.jp/me/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trafficnews.jp/post/590578",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/2021005007737",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaisharesearch.com/company/detail/2021005007737/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mapion.co.jp/phonebook/M16006/14201/21431303344/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://blogs.sw.siemens.com/teamcenter/category/customer-success-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://references.siemens.com/en/result",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/software-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/2356868454775088/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.techtarget.com/news/What-is-a-reseller/846751/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "住友重機械造船協同組合",
+   "results": [
+    "https://www.mapion.co.jp/phonebook/M16006/14201/21431303344/",
+    "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "https://www.houjin.info/detail/2021005007737/",
+    "https://data-link-plus.com/jp/corporation/2021005007737",
+    "https://houjin.goo.to/corporations/2021005007737",
+    "https://kaisharesearch.com/company/detail/2021005007737/",
+    "https://sumiju-roren.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社住友重機械造船協同組合",
+   "results": [
+    "https://houjin.goo.to/corporations/2021005007737",
+    "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "https://data-link-plus.com/jp/corporation/2021005007737",
+    "https://kaisharesearch.com/company/detail/2021005007737/",
+    "https://www.houjin.info/detail/2021005007737/",
+    "https://baseconnect.in/companies/528e1fe7-0ae0-41c3-9524-b81418faa52f",
+    "https://houjin.jp/c/2021005007737"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 株式会社",
+   "results": [
+    "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "https://houjin.goo.to/corporations/2021005007737",
+    "https://kaisharesearch.com/company/detail/2021005007737/",
+    "https://data-link-plus.com/jp/corporation/2021005007737",
+    "https://baseconnect.in/companies/528e1fe7-0ae0-41c3-9524-b81418faa52f",
+    "https://alarmbox.jp/companyinfo/entities/2021005007737",
+    "https://www.shi.co.jp/me/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 日本 導入",
+   "results": [
+    "https://research.nicoxz.com/articles/sumitomo-shipbuilding-imabari-partnership",
+    "https://www.nikkan.co.jp/articles/view/00761575",
+    "https://www.shi.co.jp/me/",
+    "https://trafficnews.jp/post/590578",
+    "https://www.nikkei.com/article/DGXZQOUC25C690V20C25A9000000/",
+    "https://www.shi.co.jp/me/business_history.html",
+    "https://trafficnews.jp/post/628834"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.weblio.jp/content/総代理店",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.shi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 Japan",
+   "results": [
+    "https://data-link-plus.com/jp/corporation/2021005007737",
+    "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "https://kaisharesearch.com/company/detail/2021005007737/",
+    "https://www.mapion.co.jp/phonebook/M16006/14201/21431303344/",
+    "https://www.shi.co.jp/me/",
+    "https://sumiju-roren.jp/",
+    "https://www.shi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 manufacturing customer case study",
+   "results": [
+    "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "https://blogs.sw.siemens.com/teamcenter/category/customer-success-story/",
+    "https://references.siemens.com/en/result",
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://www.microsoft.com/en/customers/story/25108-rheem-manufacturing-dynamics-365-customer-service",
+    "https://special.nikkeibp.co.jp/atclh/ONB/26/dentsu1204/",
+    "https://www.kaijipress.com/news/shipbuilding/2026/11/205402/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.facebook.com/groups/2356868454775088/",
+    "https://www.techtarget.com/it-strategy/definition/What-is-a-reseller",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 住友重機械造船協同組合",
+   "results": [
+    "https://note.com/toushi_gyousei/n/nb3a41a71ddc9",
+    "https://note.com/news1/n/n9d6065a9541b",
+    "https://note.com/gifted_mango8323/n/nf0d56da411a4",
+    "https://note.com/theruleofoceans/n/nb504a4d8b5b5",
+    "https://note.com/kiyotani/n/nd4592bb04141",
+    "https://note.com/okane_mayakashi/n/nb63692520d1d",
+    "https://note.com/kippei_invest/n/n46ed3589dad3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 住友重機械造船協同組合",
+   "results": [
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/Kaiji_Press/status/2084780870473519201",
+    "https://x.com/Kaiji_Press/status/2093272644275855710",
+    "https://x.com/motor_ryo/status/2093280177195524142",
+    "https://x.com/Kaiji_Press/status/1757759396439110093",
+    "https://x.com/juukiken/status/2119357349790142937",
+    "https://x.com/Kaiji_Press/status/2072826923206791292"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 住友重機械造船協同組合",
+   "results": [
+    "https://in.linkedin.com/company/linkedin",
+    "https://in.linkedin.com/company/mu-sigma",
+    "https://pk.linkedin.com/company/walee",
+    "https://jp.linkedin.com/company/住友重機械マリンエンジニアリング（株）",
+    "https://www.linkedin.com/company/sumitomoheavyindustries/",
+    "https://jp.linkedin.com/posts/sumitomoheavyindustries_sumitomo-住友重機械-sumitomoheavyindustries-activity-7340233066348482560-jSDp",
+    "https://www.linkedin.com/posts/jun-saeki-0b5979a6_幕末から続く横須賀の大型船建造に幕住友重機械工業が造船から撤退-activity-7172528215020822528-XvKN"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 住友重機械造船協同組合",
+   "results": [
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/public/住友造船/",
+    "https://www.facebook.com/p/住友重機械マリンエンジニアリング株式会社Sumitomo-Heavy-Industries-MarineEngineering-Co-Ltd-100071534060238/",
+    "https://www.facebook.com/100071534060238/posts/2025年1月15日第1417番船southern-respectの引渡しを行いました冬晴れの空の下大勢の社員が集まり出航を見送りました本船の安全な航海と今後の/628393972888399/",
+    "https://www.facebook.com/100071534060238/posts/造船所では毎日たくさんの鉄板を切断しています専用の機械を駆使して鉄板を設計図通りに美しくカットしますat-the-shipyard-we-cut-many-st/663670352694094/",
+    "https://www.facebook.com/story.php/?story_fbid=647375897656873&id=100071534060238",
+    "https://www.facebook.com/100071534060238/posts/私たちの生活や産業を支える大型船舶はどうやって造られる-普段見ることのない造船所の製造現場の秘密を近日公開しますdo-you-know-how-the-gian/657292093331920/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 note 社長",
+   "results": [
+    "https://www.shi.co.jp/me/company_message.html",
+    "https://www.shi.co.jp/csr/message/index.html",
+    "https://the-shashi.com/tse/6302/executives/ceo/watanabe-toshiro/",
+    "https://the-shashi.com/tse/6302/ceo/",
+    "https://diamond.jp/articles/-/380508",
+    "https://www.kaijipress.com/news/shipbuilding/2025/11/197561/",
+    "https://kikai-news.net/2026/11/30/住友重機械工業、住友建機の社長に宇野貴夫氏が/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "住友重機械造船協同組合 X 投稿",
+   "results": [
+    "https://companydata.tsujigawa.com/company2/2021005007737/",
+    "https://x.com/kotoheihei_room/status/2057701695480803562",
+    "https://x.com/gainer_kokusai/status/2124706017976176796",
+    "https://www.shi.co.jp/info/index.html",
+    "https://www.shi.co.jp/me/",
+    "http://sumiju-roren.jp/",
+    "https://www.nikkan.co.jp/articles/view/00761575"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）"
+ }
+}

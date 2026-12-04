@@ -1,0 +1,393 @@
+{
+ "name": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T02:41:22.874633+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ — İletişim +905360337333 Aksaray Çevre Yolu Caddesi Fevzi Çakmak Mah. Akasya Sanayi Sitesi A Blok No: 18T http://en.jsjiuxun.com/lists?id=3",
+    "url": "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ — Contact +905360309088 Fevzi Çakmak Mah. Akasya Sanayi Sitesi A Blok No: 18T Karatay https://www.jiuxun.com.tr/ Return to Participant List",
+    "url": "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ — Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı.",
+    "url": "https://www.maktekfuari.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jiuxun.com.tr/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hassasmakine.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi_limited_sirketi/29189100448/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiuxun.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiuxun.com.tr/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hassasmakine.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiuxun.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiuxun.com.tr/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiuxun.com.tr/public/jiuxun.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.jiuxun.com.tr/",
+    "https://www.jiuxun.com.tr/hakkimizda",
+    "https://smtech-eurasia.com/en/brand/smtech-eurasia.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://hassasmakine.com.tr/",
+    "https://www.maktekfuari.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi_limited_sirketi/29189100448/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.jiuxun.com.tr/",
+    "https://hassasmakine.com.tr/",
+    "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi/107281775518/",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://firmarehberim.com/jiuxun-hassas-makine-sanayi-limited-sirketi-karatay",
+    "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi_limited_sirketi/29189100448/",
+    "https://www.jiuxun.com.tr/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＪＩＵＸＵＮ　ＨＡＳＳＡＳ　ＭＡＫİＮＥ　ＳＡＮＡＹİ　ＬİＭİＴＥＤ　ŞİＲＫＥＴİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JIUXUNHASSASMAKİNESANAYİLİMİTEDŞİRKETİ",
+   "results": [
+    "https://www.hasmakina.com.tr/",
+    "https://www.haksanmakina.com.tr/",
+    "https://hasmakems.com/",
+    "https://www.mascus.com.tr/",
+    "https://www.jikiu.com/catalogue",
+    "https://www.makinamax.com/",
+    "https://www.maxus-turkiye.com/tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ 日本",
+   "results": [
+    "https://www.jiuxun.com.tr/",
+    "https://www.jiuxun.com.tr/hakkimizda",
+    "https://hassasmakine.com.tr/",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://www.maktekfuari.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi_limited_sirketi/29189100448/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ K.K.",
+   "results": [
+    "https://www.jiuxun.com.tr/",
+    "https://www.jiuxun.com.tr/hakkimizda",
+    "https://hassasmakine.com.tr/",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://www.maktekfuari.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi_limited_sirketi/29189100448/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jiuxun.com.tr/hakkimizda",
+    "https://hassasmakine.com.tr/",
+    "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi_limited_sirketi/29189100448/",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.jiuxun.com.tr/",
+    "https://www.jiuxun.com.tr/hakkimizda",
+    "https://hassasmakine.com.tr/",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://www.maktekfuari.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://yandex.com.tr/maps/org/jiuxun_hassas_makine_sanayi_limited_sirketi/29189100448/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.jiuxun.com.tr/",
+    "https://www.jiuxun.com.tr/hakkimizda",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://www.jiuxun.com.tr/public/jiuxun.pdf",
+    "https://www.maktekfuari.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/jiuxun-hassas-makine-sanayi-limited-sirketi",
+    "https://smtech-eurasia.com/en/product-detail/smtech-eurasia.com/en/product-detail/cnc-makineleri-4",
+    "https://www.maktekfuari.com/en/product-detail/brand/jiuxun-hassas-makine-sanayi-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.maktekfuari.com/en/brand/jiuxun-hassas-makine-sanayi-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/asakoi_558",
+    "https://note.com/login",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ",
+   "results": [
+    "https://x.com/savunmasanayix/status/2108972657559343108",
+    "https://x.com/SavunmaSanayiST",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://jf.x.com/images/media-preview/2106005528241422751",
+    "https://x.com/ilhamikeles/status/1176945861160525825",
+    "https://x.com/UniversiteEge/status/2127367179037253901",
+    "https://x.com/SavunmaSanayiST/status/2062447612704272514"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.linkedin.com/company/hasweld-maki̇ne-ti̇caret-ve-sanayi̇-li̇mi̇ted-şi̇rketi̇",
+    "https://www.linkedin.com/company/metronmaki̇ne",
+    "https://tr.linkedin.com/company/havsan-hassas-i̇şleme-merkezi̇",
+    "https://tr.linkedin.com/company/etalonplus-hassas-ölçüm-si̇stemleri̇-ti̇c-aş",
+    "https://de.linkedin.com/company/hitsav-teknoloji-sanayi-ve-ticaret-limited-şirketi",
+    "https://uk.linkedin.com/in/charis-hickey-23808818",
+    "https://it.linkedin.com/in/giampaolo-crenca-24619b392"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "JIUXUN HASSAS MAKİNE SANAYİ LİMİTED ŞİRKETİ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

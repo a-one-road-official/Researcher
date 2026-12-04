@@ -1,0 +1,447 @@
+{
+ "name": "ESCO S.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T02:19:20.530025+00:00",
+ "official_url": "https://escomatic.ch/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precision turning from",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "En plus du tournage comme processus principal, les décolleteuses",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "offrent plusieurs autres positions d’usinages pour la production en moyennes et grandes séries de pièces nécessitant haute précision et qualité irréprochable. Des pièces les plus simples aux pièces les plus complexes, les machines",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "vous garantissent une solution pour une productivité maximale dans un espace compact.",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "s’appuient sur un principe unique. La matière, alimentée sous forme de couronne ou de barre, n’a pas de mouvement de rotation. Ce sont les outils, supportés par une tête de travail rotative, qui tournent à une distance minimale autour de la matière, générant ainsi le mouvement d’enlèvement des copeaux.",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "haute performance permet une productivité inégalée à faibles coûts.",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Une productivité inégalée pour des pièces de petits diamètres",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Production 24h sur 24h avec un minimum de personnel",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Rue des Prélets 30",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Politique de confidentialité et de protection des données",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "s’appuient sur un principe unique. La matière, alimentée sous forme de couronne ou de barre, n’a pas de mouvement de rotation. Ce sont les outils, supportés par une tête de travail rotative, qui tournent à une distance minimale autour de la matière, générant ainsi le mouvement d’enlèvement des copeaux.",
+    "url": "https://escomatic.ch/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ESCO Argentina S.A. - LinkedIn ESCO Argentina S.A. Automación industrial Vicente López, Buenos Aires 7697 seguidores Desde 1992 brindamos soluciones integrales en Automatización & Control. Sobre nosotros",
+    "url": "https://ar.linkedin.com/company/esco-argentina",
+    "pass": 3
+   },
+   {
+    "quote": "ESCO S.A. de Cap. y Ahorro - LinkedIn ESCO S.A. de Cap. y Ahorro | 302 followers on LinkedIn. Es querer tener | ESCO S.A. de Capitalización y Ahorro",
+    "url": "https://www.linkedin.com/company/esco-sa",
+    "pass": 3
+   },
+   {
+    "quote": "ESCO Sudamérica S.A. | LinkedIn ESCO Sudamérica S.A. Measuring and Control Instrument Manufacturing Tecnología en Automatización y Control de Procesos About us",
+    "url": "https://www.linkedin.com/company/esco-sudamerica",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ESCO S.A. Oficial | Paraná - FacebookEsco S.A.Posadas | Posadas - FacebookESCO SA Concepción del Uruguay - FacebookESCO SA Concordia | Concordia - FacebookESCO Agencia Of. Salta - FacebookEsco S.A | Medellín - FacebookESCO Agencia Of. Gran Buenos Aires | Moreno - Facebook Nov 20, 2026 · Poné tu dinero en marcha 💵 ESCO no es solo un plan de ahorro: es la oportunidad de transformar cada cuota en el ",
+    "url": "https://www.facebook.com/ESCOSAoficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Esco S.A.Posadas | Posadas - Facebook Oct 21, 2026 · Hoy es un buen día para empezar a planear tu 0km 🚗💨 Elegí entre los modelos de Plan 330 de ESCO y dale el primer paso a eso que venís pensando hace rato 👉 📩 Escribinos por privado y te acompañamos.",
+    "url": "https://www.facebook.com/EscoSAPosadas/",
+    "pass": 3
+   },
+   {
+    "quote": "ESCO SA Concordia | Concordia - FacebookESCO Agencia Of. Salta - FacebookEsco S.A | Medellín - FacebookESCO Agencia Of. Gran Buenos Aires | Moreno - Facebook Jun 29, 2026 · ESCO SA Concordia, Concordia. 9,305 likes · 78 talking about this. Empresa dedicada al asesoramiento de planes de capitalizacion y ahorro Con el Plan 330 de ESCO, no solo estás ahorrando; estás construyendo tu próximo Renault A",
+    "url": "https://www.facebook.com/ConcordiaESCOsa/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://escomatic.ch/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://escomatic.ch/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.esco-co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.univajapan.com/service/energy/esco-one/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.univajapan.com/news/2026年3月　【esco-one導入事例】/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jaesco.or.jp/legacy/2019/case/?sbp_redirect=ok",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esco-co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esco-net.com/en/company/company01.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://esco-ltd.co.jp/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/cmsminds/case-study/esco-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/jibe-consulting/case-study/esco-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.escopro.com/blog/category/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esco.co.uk/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/esco-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/esco",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/esco-technologies/__v5tRVOFQLzAo5XYrdVdTO70D3aa6vyT6mzTKJ9AxXg0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/esco-enterprises-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ar.linkedin.com/company/esco-argentina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/esco-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/esco-sudamerica",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ESCOSAoficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EscoSAPosadas/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ConcordiaESCOsa/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ESCO S.A. 日本 導入",
+   "results": [
+    "https://www.esco-co.jp/",
+    "https://www.univajapan.com/service/energy/esco-one/",
+    "https://www.univajapan.com/news/2026年3月　【esco-one導入事例】/",
+    "https://www.jaesco.or.jp/case/",
+    "https://www.esco-co.jp/case/",
+    "https://www.escco.co.jp/",
+    "https://www.escco.co.jp/case_study"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESCO S.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ESCO S.A. Japan",
+   "results": [
+    "https://www.esco-co.jp/",
+    "https://www.esco-net.com/en/company/company01.html",
+    "https://escomatic.ch/en/contact/asia/",
+    "http://esco-ltd.co.jp/eng/",
+    "https://j-esco.biz/",
+    "https://escos-japan.net/",
+    "https://www.esco-net.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESCO S.A. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/cmsminds/case-study/esco-customer-case-study",
+    "https://www.casestudies.com/company/jibe-consulting/case-study/esco-customer-case-study",
+    "https://www.escopro.com/blog/category/case-studies.html",
+    "https://www.esco.co.uk/category/case-studies/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/ancile-solutions-inc_esco_59117.pdf",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/dploy-solutions_esco-corporation25_778862.pdf",
+    "https://site.esko.com/en/company/testimonials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESCO S.A. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.mycompanyworks.com/reseller",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.loopexdigital.com/blog/best-seo-reseller-companies",
+    "https://www.cloudways.com/blog/seo-reseller/",
+    "https://www.eminentseo.com/resellers/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ESCO S.A. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/esco-revenue",
+    "https://compworth.com/company/esco",
+    "https://tracxn.com/d/companies/esco-technologies/__v5tRVOFQLzAo5XYrdVdTO70D3aa6vyT6mzTKJ9AxXg0",
+    "https://prospeo.io/c/esco-enterprises-revenue",
+    "https://incfact.com/company/escogroup-irving-tx/",
+    "https://compworth.com/company/esco-group",
+    "https://www.zippia.com/esco-group-careers-22750/revenue/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ESCO S.A.",
+   "results": [
+    "https://note.com/3benefits/n/n1cb8929883f8?hl=en",
+    "https://note.com/",
+    "https://note.com/3benefits/n/n1cb8929883f8",
+    "https://note.com/winracingclub",
+    "https://note.com/okayama_denki/n/n8d1dfbd9abd1?hl=en",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/caffelover/n/n0e6fee367342"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ESCO S.A.",
+   "results": [
+    "https://x.com/ESCO_SA",
+    "https://x.com/Escomedellin",
+    "https://x.com/EscoYendrix",
+    "https://x.com/escodotfun",
+    "https://x.com/EscoPlanes",
+    "https://x.com/AgenciaEsco",
+    "https://x.com/planesESCO"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ESCO S.A.",
+   "results": [
+    "https://ar.linkedin.com/company/esco-argentina",
+    "https://www.linkedin.com/company/esco-sa",
+    "https://www.linkedin.com/company/esco-sudamerica",
+    "https://pa.linkedin.com/company/esco-panama",
+    "https://sa.linkedin.com/company/escoglobal",
+    "https://es.linkedin.com/company/alisea-esco-s-a-",
+    "https://ph.linkedin.com/company/escophilippines"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ESCO S.A.",
+   "results": [
+    "https://www.facebook.com/ESCOSAoficial/",
+    "https://www.facebook.com/EscoSAPosadas/",
+    "https://www.facebook.com/people/ESCO-SA-Concepción-del-Uruguay/61587498943603/",
+    "https://www.facebook.com/ConcordiaESCOsa/",
+    "https://www.facebook.com/escosaltaoficial/",
+    "https://www.facebook.com/Esco-SA-280114245367594/",
+    "https://www.facebook.com/escomerlo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESCO S.A. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.bloomberg.com/profile/company/7328706Z:SW",
+    "https://escomatic.ch/en/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.esco-co.jp/company/profile/",
+    "https://www.esco-net.com/company/profile.html",
+    "https://note.com/esco_recruit/n/n12b82dbefdb9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESCO S.A. X 投稿",
+   "results": [
+    "https://www.instagram.com/esco.x/",
+    "https://www.esco.com.ar/",
+    "https://www.instagram.com/escosaoficial/",
+    "https://x.com/xEsconomy",
+    "https://x.com/esco_japan",
+    "https://www.esco-co.jp/company/profile/",
+    "https://www.youtube.com/@ESCOSAOficial"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

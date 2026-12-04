@@ -1,0 +1,396 @@
+{
+ "name": "ENCY YAZILIM LTD. ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T02:05:26.204259+00:00",
+ "official_url": "https://encycamturkiye.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Eksiksiz bir çevrimdışı robot programlama çözümü",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "ENCY projeleri ve dijital ikizlerle doğrudan uyumluluk",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM programcıları ve makine operatörleri için bulut tabanlı dijital çalışma alanı",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM mühendisleri ve makine operatörleri arasında ultra hızlı proje paylaşımı",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Gerçek zamanlı proje erişimi ve uzaktan yardım ile anında uzman desteği",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "ENCY yazılım paketine entegre edilmiş endüstri lideri bir destek yapay zekası. Diğer sistemlerin aksine, ENCY AI metin istemlerine veya sorgulara ihtiyaç duymaz – 3D modeli analiz eder ve işleme projesinin ilerleme ve sonuçlarına ilişkin tahminlerle birlikte uygun iş akışı önerileri sunar",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "ENCY World 2025’in resmi video kayıtlarını yayınlamaya başlamaktan heyecan duyuyoruz. Bu yıl iki sunum, ENCY [...]",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Ekipmanınızın özel kısıtlamaları için otomatik olarak optimize edilen makineye duyarlı takım yolları ile zamandan tasarruf edin",
+    "url": "https://encycamturkiye.com.tr/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@mustafaceylan.com",
+    "url": "https://encycamturkiye.com.tr/partnerlerimiz/",
+    "pass": 1
+   },
+   {
+    "quote": "info@makersmak.com.tr",
+    "url": "https://encycamturkiye.com.tr/partnerlerimiz/",
+    "pass": 1
+   },
+   {
+    "quote": "info@plcmerkezi.com.tr",
+    "url": "https://encycamturkiye.com.tr/partnerlerimiz/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ENCY YAZILIM LTD. ŞTİ - Maktek Konya — Yüksek düzeyde bütünleşik ve modern bir üretim çözümü sunmanın yanısıra ENCY X platformu üzerine kurulan yazılımlarımız, CAD/CAM, robot programlama, simülasyon ve bulut tabanlı işbirliğini tek bir ekosistemde sunar.",
+    "url": "https://maktekkonya.com/katilimci-listesi/ency-yazilim-ltd-sti-164778-3264",
+    "pass": 3
+   },
+   {
+    "quote": "ENCY YAZILIM LTD. ŞTİ - Maktek Konya — In addition to offering a highly integrated and modern manufacturing solution, our software built on the ENCY X platform combines CAD/CAM, robot programming, simulation, and cloud-based collaboration into a single ecosystem.",
+    "url": "https://maktekkonya.com/en/product-detail/brand/ency-yazilim-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://encycamturkiye.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://encycamturkiye.com.tr/partnerlerimiz/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://encycam.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/product-detail/brand/ency-yazilim-ltd-sti",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://encycam.com/local-support/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://encycam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ency_inc.4828bf28f9af046c2d96bebb4a28b372.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ency.me/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=RwGr_cH8PBM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://encycam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/product-detail/brand/ency-yazilim-ltd-sti",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accio.com/business/xyz-manufacturing-company-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.salesforce.com/s/education/general/Partner_Program?language=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ency-yazilim-li-mi-ted-%C5%9Fi-rketi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ency/__EZS2-KBjMKEb4Iumx5V5woRoY3Jbgk7cOfXm9xnTbY4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/04791621",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/590027-41",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://encycam.com/about/",
+    "https://maktekkonya.com/en/product-detail/brand/ency-yazilim-ltd-sti",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/ency-yazilim-ltd-sti",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ Japan",
+   "results": [
+    "https://encycam.com/local-support/japan/",
+    "https://encycam.com/",
+    "https://www.dnb.com/business-directory/company-profiles.ency_inc.4828bf28f9af046c2d96bebb4a28b372.html",
+    "https://ency.me/",
+    "https://maktekkonya.com/katilimci-listesi/ency-yazilim-ltd-sti-164778-3264",
+    "https://www.maktekfuari.com/en/brand/ency-yazilim-ltd-sti",
+    "https://encycamturkiye.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.youtube.com/watch?v=RwGr_cH8PBM",
+    "https://encycam.com/",
+    "https://maktekkonya.com/en/product-detail/brand/ency-yazilim-ltd-sti",
+    "https://www.accio.com/business/xyz-manufacturing-company-case-study",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://maktekkonya.com/katilimci-listesi/ency-yazilim-ltd-sti-164778-3264",
+    "https://encycamturkiye.com.tr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partners.salesforce.com/s/education/general/Partner_Program?language=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/ency-yazilim-li-mi-ted-şi-rketi",
+    "https://tracxn.com/d/companies/ency/__EZS2-KBjMKEb4Iumx5V5woRoY3Jbgk7cOfXm9xnTbY4",
+    "https://find-and-update.company-information.service.gov.uk/company/04791621",
+    "https://pitchbook.com/profiles/company/590027-41",
+    "https://rocketreach.co/elit-yazilim-ltdsti-profile_b40a04beffad5121",
+    "https://www.crunchbase.com/organization/ency-software",
+    "https://www.emis.com/php/company-profile/TR/Intelizign_Yazilim_Ltd_Sti_en_16406784.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ENCY YAZILIM LTD. ŞTİ",
+   "results": [
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/seigo77",
+    "https://note.com/topic/language_learning",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ENCY YAZILIM LTD. ŞTİ",
+   "results": [
+    "https://x.com/PSP_YAZILIM",
+    "https://x.com/emsyazilim",
+    "https://x.com/yildizcosoft",
+    "https://x.com/h1_yazilim",
+    "https://x.com/emsyazilim/with_replies",
+    "https://x.com/encyonX",
+    "https://x.com/sbc_showa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ENCY YAZILIM LTD. ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/company/encycam-turkiye",
+    "https://tr.linkedin.com/company/yazilim-teknoloji̇-ltd-şti̇",
+    "https://www.linkedin.com/company/ayyazilim",
+    "https://www.linkedin.com/in/mlyazılım",
+    "https://az.linkedin.com/company/cef-medya?trk=ppro_cprof",
+    "https://in.linkedin.com/company/encyconsulting",
+    "https://uk.linkedin.com/company/ency-line-limited"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ENCY YAZILIM LTD. ŞTİ",
+   "results": [
+    "https://www.facebook.com/oycyazilim/",
+    "https://www.facebook.com/EVREN-YAZILIM-LTD-ŞTİ-183833904964054/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/softwaremka/",
+    "https://www.facebook.com/encycam/",
+    "https://www.facebook.com/epromyazilim/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.emis.com/php/company-profile/TR/Z_Yazilim_Ltd_Sti_en_9451390.html",
+    "https://maktekkonya.com/katilimci-listesi/ency-yazilim-ltd-sti-164778-3264",
+    "https://dailycadcam.com/exclusive-interview-mr-andrey-kharatsidi-ceo-of-ency-software-on-the-future-of-cnc-and-robotic-programming/",
+    "https://encycam.com/tr/local-support/turkiye/",
+    "https://maktekkonya.com/en/product-detail/brand/ency-yazilim-ltd-sti",
+    "https://www.dnb.com/business-directory/company-profiles.keynet_yazilim_limited_sirketi.b524ed2fa074afe1d80ca27c8e1fa28a.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENCY YAZILIM LTD. ŞTİ X 投稿",
+   "results": [
+    "https://x.com/PSP_YAZILIM",
+    "https://encycam.com/ency-x/",
+    "https://encycamturkiye.com.tr/ency-x/",
+    "https://maktekkonya.com/katilimci-listesi/ency-yazilim-ltd-sti-164778-3264",
+    "https://encycamturkiye.com.tr/",
+    "https://maktekkonya.com/en/product-detail/brand/ency-yazilim-ltd-sti",
+    "https://x.com/encyonX"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

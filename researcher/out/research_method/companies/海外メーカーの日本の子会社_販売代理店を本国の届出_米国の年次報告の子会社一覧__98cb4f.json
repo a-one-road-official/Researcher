@@ -8,7 +8,7 @@
  ],
  "context": "会社・一次",
  "kind": "market",
- "researched_at": "2026-12-02T04:09:10.109952+00:00",
+ "researched_at": "2026-12-04T01:40:42.047079+00:00",
  "evidence": {
   "検索結果の抜粋": [
    {
@@ -23,37 +23,72 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://en.wikipedia.org/wiki/Test",
+    "url": "https://note.com/nk_advisory/n/n4af854770603",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://fast.com/ja/",
+    "url": "https://note.com/8click/n/n2830b16a8056",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.att.com/support/speedtest/",
+    "url": "https://note.com/global_schema/n/na62ef7a9f623",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.speedtest.net/",
+    "url": "https://note.com/pure_accountant/n/ncde3291b9610",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.speedtest.net/run",
+    "url": "https://note.com/hiroaki_kumamoto/n/n3117a89773a6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://speed.cloudflare.com/",
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.univis-america.com/establishment/expansion-into-us/",
+    "url": "https://wipopearl.wipo.int/ja/_/fullrecord/21",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hokuto-lawfirm.com/1716/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kokusaibiz.org/column/fda-registration-procedure-japanese-companies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wis-jma.go.jp/sataid/fd/WV20211020.Z1040",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://yoshikawa-sogo.com/distributor-trademark-registration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ginza-plus.net/workingvisa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/n_america/us/invest_09.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ndlsearch.ndl.go.jp/rnavi/business/post_102126",
     "status": "ok",
     "method": "http"
    },
@@ -63,7 +98,12 @@
     "method": "http"
    },
    {
-    "url": "https://ndlsearch.ndl.go.jp/rnavi/business/post_102126",
+    "url": "https://gf-instruction.biz/instruction/application/files/7416/3599/0948/E211104.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.markresearch.com/learning/japan_branch/",
     "status": "ok",
     "method": "http"
    },
@@ -73,72 +113,32 @@
     "method": "http"
    },
    {
-    "url": "https://www.jetro.go.jp/world/europe/uk/invest_09.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nexi.go.jp/topics/mt_file/ts_100330_47.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jetro.go.jp/world/n_america/us/invest_09.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.univis-america.com/establishment/how-to-found-company-in-usa/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://base-one.jp/%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E6%97%A5%E6%9C%AC%E9%80%B2%E5%87%BA-%E6%8B%A0%E7%82%B9%E8%A8%AD%E7%AB%8B%E3%81%8B%E3%82%89%E4%BA%8B%E6%A5%AD%E9%96%8B%E5%A7%8B%E3%81%BE%E3%81%A7/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.markresearch.com/learning/japan_branch/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://hgo.jp/global/establish/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.moj.go.jp/MINJI/minji06_00104.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jetro.go.jp/ext_images/_Reports/01/64970b3e482da9b7/20160159.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fill-easy.com/guides/japan-company-search-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.wipo.int/ja/web/office-japan/w/news/2021/news_0040",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kslaw.jp/case/detail/5153/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jcsc.or.jp/membership/up_file/press_release_file/",
+    "url": "https://wipopearl.wipo.int/ja/fullrecord/26266",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.jpx.co.jp/english/listing/co-search/",
+    "url": "https://www.wis-jma.go.jp/sataid/ec/GS260712.Z00",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E6%B5%B7%E5%A4%96%E9%80%B2%E5%87%BA%E7%8F%BE%E5%9C%B0%E6%B3%95%E4%BA%BA%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%9C%E3%83%BC%E3%83%80%E3%83%BC/%E6%B5%B7%E5%A4%96%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishimura.com/en/knowledge/newsletters/europe_corporate_250919",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ip-register.aseanip.org/wopublish-search/public/trademarks?4&lang=jp&query=*:*",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://base-one.jp/%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E6%97%A5%E6%9C%AC%E9%80%B2%E5%87%BA-%E6%8B%A0%E7%82%B9%E8%A8%AD%E7%AB%8B%E3%81%8B%E3%82%89%E4%BA%8B%E6%A5%AD%E9%96%8B%E5%A7%8B%E3%81%BE%E3%81%A7/",
     "status": "ok",
     "method": "http"
    },
@@ -148,14 +148,9 @@
     "method": "http"
    },
    {
-    "url": "https://find-and-update.company-information.service.gov.uk/",
+    "url": "https://assets.publishing.service.gov.uk/media/68b183a1b0a373a01819fc58/guidance-for-the-registration-of-overseas-entities-on-the-uk-register-of-overseas-entities.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sec.gov/edgar/search/",
-    "status": "http_403",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.emergobyul.com/services/foreign-manufacturing-establishment-registration-japan-medical-device-companies",
@@ -168,9 +163,14 @@
     "method": "http"
    },
    {
-    "url": "https://asiaactual.com/japan/independent-license-holding/",
+    "url": "https://www.mofo.com/resources/insights/220504-summary-update-enforcement",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.fda.gov/apology_objects/abuse-detection-apology.html",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -178,183 +178,156 @@
   {
    "query": "海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務 site:note.com",
    "results": [
-    "https://en.wikipedia.org/wiki/Test",
-    "https://fast.com/",
-    "https://www.att.com/support/speedtest/",
-    "https://www.speedtest.net/",
-    "https://www.speedtest.net/run",
-    "https://speed.cloudflare.com/",
-    "https://www.t-mobile.com/home-internet/the-signal/speed/how-to-test-internet-speed",
-    "https://www.highspeedinternet.com/tools/speed-test",
-    "https://www.merriam-webster.com/dictionary/test",
-    "https://testmy.net/"
+    "https://note.com/nk_advisory/n/n4af854770603",
+    "https://note.com/8click/n/n2830b16a8056",
+    "https://note.com/global_schema/n/na62ef7a9f623",
+    "https://note.com/pure_accountant/n/ncde3291b9610",
+    "https://note.com/hiroaki_kumamoto/n/n3117a89773a6",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/tradetax/n/n49c60d78c8a6"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務 note",
    "results": [
-    "https://www.univis-america.com/establishment/expansion-into-us/",
-    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
-    "https://ndlsearch.ndl.go.jp/rnavi/business/post_102126",
-    "https://www.md-cpaoffice.jp/news/5366/",
-    "https://www.jetro.go.jp/world/europe/uk/invest_09.html",
-    "https://www.nexi.go.jp/topics/mt_file/ts_100330_47.pdf",
-    "https://www.markresearch.com/learning/japan_branch/",
-    "https://www.sec.gov/Archives/edgar/data/1620737/000110465926132122/tm2630572d1_ex99-2.htm",
-    "https://www.fill-easy.com/guides/japan-company-search-guide",
-    "https://my.jh.edu/"
+    "https://wipopearl.wipo.int/ja/_/fullrecord/21",
+    "https://hokuto-lawfirm.com/1716/",
+    "https://kokusaibiz.org/column/fda-registration-procedure-japanese-companies/",
+    "https://www.wis-jma.go.jp/sataid/fd/WV20211020.Z1040",
+    "https://yoshikawa-sogo.com/distributor-trademark-registration/",
+    "https://www.ginza-plus.net/workingvisa/",
+    "https://www.jba.org/view/post/0/2084192",
+    "https://base-one.jp/%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E6%97%A5%E6%9C%AC%E9%80%B2%E5%87%BA-%E6%8B%A0%E7%82%B9%E8%A8%AD%E7%AB%8B%E3%81%8B%E3%82%89%E4%BA%8B%E6%A5%AD%E9%96%8B%E5%A7%8B%E3%81%BE%E3%81%A7/",
+    "https://www.lexology.com/library/detail.aspx?g=47087de6-bcd4-4d1d-8085-caade12c5aa7"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 29
+   "n_hits": 9
   },
   {
    "query": "海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務 やり方",
    "results": [
     "https://www.jetro.go.jp/world/n_america/us/invest_09.html",
-    "https://www.univis-america.com/establishment/how-to-found-company-in-usa/",
     "https://ndlsearch.ndl.go.jp/rnavi/business/post_102126",
     "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
-    "https://base-one.jp/%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E6%97%A5%E6%9C%AC%E9%80%B2%E5%87%BA-%E6%8B%A0%E7%82%B9%E8%A8%AD%E7%AB%8B%E3%81%8B%E3%82%89%E4%BA%8B%E6%A5%AD%E9%96%8B%E5%A7%8B%E3%81%BE%E3%81%A7/",
+    "https://gf-instruction.biz/instruction/download_file/503/0",
     "https://www.markresearch.com/learning/japan_branch/",
-    "https://hgo.jp/global/establish/",
     "https://www.md-cpaoffice.jp/news/5366/",
+    "https://hgo.jp/global/establish/",
     "https://www.moj.go.jp/MINJI/minji06_00104.html",
-    "https://ibomas.com/"
+    "https://help.info.gbiz.go.jp/hc/ja/articles/5255161447582"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 36
+   "n_hits": 9
   },
   {
    "query": "海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務 事例",
    "results": [
-    "https://www.univis-america.com/establishment/expansion-into-us/",
-    "https://ndlsearch.ndl.go.jp/rnavi/business/post_102126",
-    "https://www.jetro.go.jp/ext_images/_Reports/01/64970b3e482da9b7/20160159.pdf",
-    "https://www.md-cpaoffice.jp/news/5366/",
-    "https://www.fill-easy.com/guides/japan-company-search-guide",
-    "https://www.wipo.int/ja/web/office-japan/w/news/2021/news_0040",
-    "https://kslaw.jp/case/detail/5153/",
-    "https://www.jcsc.or.jp/membership/up_file/press_release_file/",
-    "https://www.jpx.co.jp/english/listing/co-search/",
-    "https://www.vrbo.com/"
+    "https://wipopearl.wipo.int/ja/fullrecord/26266",
+    "https://kokusaibiz.org/column/fda-registration-procedure-japanese-companies/",
+    "https://www.wis-jma.go.jp/sataid/ec/GS260712.Z00",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E6%B5%B7%E5%A4%96%E9%80%B2%E5%87%BA%E7%8F%BE%E5%9C%B0%E6%B3%95%E4%BA%BA%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%9C%E3%83%BC%E3%83%80%E3%83%BC/%E6%B5%B7%E5%A4%96%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://www.nishimura.com/en/knowledge/newsletters/europe_corporate_250919",
+    "https://ip-register.aseanip.org/wopublish-search/public/trademarks?4&lang=jp&query=*:*",
+    "https://base-one.jp/%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E6%97%A5%E6%9C%AC%E9%80%B2%E5%87%BA-%E6%8B%A0%E7%82%B9%E8%A8%AD%E7%AB%8B%E3%81%8B%E3%82%89%E4%BA%8B%E6%A5%AD%E9%96%8B%E5%A7%8B%E3%81%BE%E3%81%A7/",
+    "https://yoshikawa-sogo.com/distributor-trademark-registration/",
+    "https://kslaw.jp/column/detail/4459/"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 9
   },
   {
    "query": "verify foreign manufacturer Japan subsidiary distributor exhibit 21 companies house",
    "results": [
     "https://www.gov.uk/government/publications/overseas-companies-in-the-uk-registration-filing-and-disclosure-obligations/overseas-companies-registered-in-the-uk",
-    "https://find-and-update.company-information.service.gov.uk/",
-    "https://www.sec.gov/edgar/search/",
-    "https://www.jpx.co.jp/english/listing/co-search/",
+    "https://assets.publishing.service.gov.uk/media/68b183a1b0a373a01819fc58/guidance-for-the-registration-of-overseas-entities-on-the-uk-register-of-overseas-entities.pdf",
     "https://www.emergobyul.com/services/foreign-manufacturing-establishment-registration-japan-medical-device-companies",
     "https://www.pmda.go.jp/english/review-services/reviews/foreign-mfr/0001.html",
+    "https://www.mofo.com/resources/insights/220504-summary-update-enforcement",
+    "https://www.fda.gov/medical-devices/device-registration-and-listing/medical-device-establishment-registration-who-must-register-list-and-pay-fee",
     "https://asiaactual.com/japan/independent-license-holding/",
-    "https://www.pacificbridgemedical.com/publication/foreign-manufacturer-accreditation-fma-in-japan-a-step-by-step-overview-for-drug-companies/",
-    "https://regbase.jp/en/guides/how-to-verify-a-japanese-company",
-    "https://www.e-verify.gov/"
+    "https://www.jpx.co.jp/english/listing/co-search/",
+    "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-807",
+    "https://www.gov.uk/government/organisations/companies-house"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "site:note.com 海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務",
    "results": [
-    "https://en.m.wikipedia.org/wiki/Sandra_Boynton",
-    "https://www.sandraboynton.com/sboynton/index.html",
-    "https://www.amazon.com/stores/author/B000AP9SWQ",
-    "https://www.amazon.com/sandra-boynton-books/s?k=sandra+boynton+books",
-    "https://www.sandraboynton.com/sboynton/boyntonography.html",
-    "https://www.youtube.com/sandraboynton",
-    "https://www.facebook.com/sandraboynton/",
-    "https://boyntonbookworks.com/",
-    "https://www.barnesandnoble.com/authors/sandra-boynton",
-    "https://x.com/SandyBoynton"
+    "https://note.com/nk_advisory/n/n4af854770603",
+    "https://note.com/global_schema/n/na62ef7a9f623",
+    "https://note.com/global_bizz/n/nb49212399d96",
+    "https://note.com/tradetax/n/n49c60d78c8a6",
+    "https://note.com/pure_accountant/n/ncde3291b9610",
+    "https://note.com/famous_hosta4417/n/n293ac17d6f57",
+    "https://note.com/iksus25/n/ndc20e9ffb76d"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務",
    "results": [
-    "https://zoom.us/signin",
-    "https://zoom.us/join",
-    "https://www.zoom.com/",
-    "https://home.zoom.us/",
-    "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060928",
-    "https://www.zoom.com/en/products/collaboration-tools/",
-    "https://zoomgov.com/join",
-    "https://live.zoom.us/",
-    "https://events.zoom.us/",
-    "https://support.zoom.com/hc/en/contact?id=contact_us"
+    "https://x.com/hiro_panketing/status/2024680203327332625",
+    "https://x.com/trokuma/status/1242328988619395072",
+    "https://x.com/moridaira_mi/status/2039191020399976777",
+    "https://x.com/narita_ko_/status/2093112070199812144",
+    "https://x.com/i/status/1892848876299964644",
+    "https://x.com/narita_ko_/status/2126647302328578098",
+    "https://x.com/koshudanji/status/2041688588887454136"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務",
    "results": [
-    "https://www.amazon.com/Dell-OptiPlex-7050-Micro-Bit-Multi-Language/dp/B08GCX4JKJ",
-    "https://www.amazon.com/Dell-OptiPlex-7010-Desktop-Computer/dp/B0C781XBZR",
-    "https://discountelectronics.com/refurbished-dell-optiplex-desktop-computers/",
-    "https://www.amazon.com/Dell-OptiPlex-7010-Compact-Desktop/dp/B0GN9G86QZ",
-    "https://www.amazon.com/Dell-7020-MFF-i3-14100T-DisplayPorts/dp/B07J59TY2R",
-    "https://www.amazon.com/Dell-Optiplex-3060-Computer-Professional/dp/B0CKTMP7GX",
-    "https://www.amazon.com/Dell-Business-Computer-i5-12500-i7-11700/dp/B0B9XD5NQG",
-    "https://www.newegg.com/p/pl?d=optiplex",
-    "https://www.amazon.com/dell-optiplex-micro/s?k=dell+optiplex+micro",
-    "https://www.amazon.com/Dell-Optiplex-7050-Excellent-Condition/dp/B0F854GHFB"
+    "https://jp.linkedin.com/in/aya-mihara-a02ab6267",
+    "https://jp.linkedin.com/in/takashi-komatsu-044470a0",
+    "https://jp.linkedin.com/company/hearst-fujingaho",
+    "https://jp.linkedin.com/company/waygate-technologies",
+    "https://jp.linkedin.com/pulse/海外代理店は見つけるより見極める方が難しい-susumu-shimoda-6cbdc",
+    "https://jp.linkedin.com/pulse/海外で売れる会社と売れない会社の違いとは日本企業が見落としやすい海外市場適応のポイント-susumu-shimoda-jlckf",
+    "https://jp.linkedin.com/posts/takamasa-adachi-a7415297_中国自動車メーカーの海外動向bydgeely-自動車産業ポータル-マークラインズ-activity-7240160004819816449-m4C8"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務",
    "results": [
-    "https://www.sports-reference.com/cfb/players/harvey-dyson-iii-1.html",
-    "https://texastech.com/sports/football/roster/harvey-dyson-iii/13002",
-    "https://www.espn.com/college-football/player/_/id/4901373/harvey-dyson-iii",
-    "https://gopack.com/sports/football/roster/harvey-dyson-iii/16503",
-    "https://247sports.com/player/harvey-dyson-46084951/",
-    "https://www.profootballnetwork.com/players/harvey-dyson-iii",
-    "https://accfootball.co/player/harvey-dyson-iii",
-    "https://dailyverses.net/overcoming",
-    "https://dailyverses.net/search/Present",
-    "https://dailyverses.net/2026/10"
+    "https://www.facebook.com/sekidorc/photos/cp2026特設ページ公開httpssekidocorpcomcp2026セキドが正規販売代理店をつとめるdji日本総代理店をつとめるhasselblad-と-/1312176990940561/",
+    "https://www.facebook.com/BizHack1/posts/届書作成プログラム-はよく使う届出書を作成電子申請できるので使うやすさは別としても便利ですが-se99001-が返ってきた時対処ができず困った事はありませんかそ/1002721575221411/",
+    "https://www.facebook.com/sekidorc/posts/cp2026特設ページ公開httpssekidocorpcomcp2026セキドが正規販売代理店をつとめるdji日本総代理店をつとめるhasselblad-と-/1312181717606755/",
+    "https://www.facebook.com/docusignjpn/posts/ドキュサインの販売代理店およびディストリビューターの一覧日本を公開しました-弊社ではお客様により付加価値の高いソリューションの提供を可能にするパートナーエコシス/1471448659880102/",
+    "https://www.facebook.com/ojikaindustry/posts/株式会社ojika-industryは販売代理店を募集しています還元くんⅡやメビウスウォーターに関心のある方販売をしてみたい方はご連絡ください/1014840125289503/",
+    "https://www.facebook.com/ImmigrationServicesAgency.MOJ/posts/学校や会社を変更した場合の届出留学生の方や就労の在留資格を持っている方は所属する学校や会社を変更した場合辞めた場合に入管への届出が必要です届出はインターネットで/1623540653106819/",
+    "https://www.facebook.com/nihon.horei/posts/特定技能オンラインで定期届出に関する説明動画オンラインで定期届出を行う方法を解説した動画を公開しました-出入国在留管理庁-出入国在留管理庁は特定技能所属機関向け/1535513261911856/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 27
+   "n_hits": 7
   },
   {
    "query": "海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務 note 社長",
@@ -362,12 +335,12 @@
     "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
     "https://ndlsearch.ndl.go.jp/rnavi/business/post_102126",
     "https://www.md-cpaoffice.jp/news/5366/",
-    "https://www.univis-america.com/establishment/expansion-into-us/",
-    "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=trade-representative-office-of-united-states",
     "https://www.nexi.go.jp/topics/mt_file/ts_100330_47.pdf",
     "https://www.markresearch.com/learning/japan_branch/",
-    "https://www.sec.gov/Archives/edgar/data/1620737/000110465926132122/tm2630572d1_ex99-2.htm",
-    "https://www.fill-easy.com/guides/japan-company-search-guide"
+    "https://www.fill-easy.com/guides/japan-company-search-guide",
+    "https://www.jaici.or.jp/download_file/view/40ab1fef-5015-4fee-9bd4-51861c7926b4/",
+    "https://www.moj.go.jp/isa/content/001472150.pdf",
+    "https://www.iiajapan.com/pdf/kenkyu/024k1603.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -377,44 +350,40 @@
   {
    "query": "海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務 X 投稿",
    "results": [
-    "https://www.jetro.go.jp/world/n_america/us/invest_09.html",
-    "https://ndlsearch.ndl.go.jp/rnavi/business/post_102126",
-    "https://www.nexi.go.jp/procedure/consult/document_list.html",
-    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
-    "https://www.markresearch.com/learning/japan_branch/",
-    "https://www.sec.gov/Archives/edgar/data/1807389/000121390025086824/ea025698101ex3-1_popculture.htm",
-    "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=trade-representative-office-of-united-states",
-    "https://recruit-holdings.com/ja/ir/library/upload/Recruit_202703Q2_securities-report_jp.html",
-    "https://www.jpx.co.jp/english/listing/co-search/",
-    "https://www.bealls.com/"
+    "https://wipopearl.wipo.int/ja/_/fullrecord/21",
+    "https://www.nanairolaw.com/translate/blog/us-l1-visa-document-translation",
+    "https://kokusaibiz.org/column/fda-registration-procedure-japanese-companies/",
+    "https://www.wis-jma.go.jp/gisccache/urn:x-wmo:md:int.wmo.wis::IUKL10RJTD",
+    "https://www.nishimura.com/en/knowledge/newsletters/europe_corporate_250919",
+    "https://www.alston.com/ja/services/global-regions/asia/japan/trade",
+    "https://www.jba.org/view/post/0/2084192",
+    "https://base-one.jp/%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E6%97%A5%E6%9C%AC%E9%80%B2%E5%87%BA-%E6%8B%A0%E7%82%B9%E8%A8%AD%E7%AB%8B%E3%81%8B%E3%82%89%E4%BA%8B%E6%A5%AD%E9%96%8B%E5%A7%8B%E3%81%BE%E3%81%A7/",
+    "https://hokuto-lawfirm.com/service/immigration/japan-entity-setup/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 39
+   "n_hits": 9
   },
   {
    "query": "verify foreign manufacturer Japan subsidiary distributor exhibit 21 companies house site:linkedin.com",
    "results": [
-    "https://my.linkedin.com/in/shihao",
     "https://md.linkedin.com/in/nicolae-buldumac-43a8a910a",
-    "https://www.linkedin.com/in/anthonyfadel",
-    "https://www.linkedin.com/in/max-strang-cams-aa87a938",
-    "https://sg.linkedin.com/directory/companies/m",
-    "https://hk.linkedin.com/in/renaudanjoran",
-    "https://uk.linkedin.com/in/laura-mermet-01088a76",
-    "https://uk.linkedin.com/in/yaoge",
-    "https://uk.linkedin.com/in/jacques-halbert",
-    "https://uk.linkedin.com/in/jim-jordan1"
+    "https://www.linkedin.com/in/andrewyng",
+    "https://www.linkedin.com/company/unisys",
+    "https://uk.linkedin.com/company/astrazeneca",
+    "https://www.linkedin.com/company/procter-and-gamble",
+    "https://www.linkedin.com/company/microsoft",
+    "https://www.linkedin.com/company/kornferry",
+    "https://www.linkedin.com/company/brown-brown",
+    "https://www.linkedin.com/company/baxter-healthcare",
+    "https://www.linkedin.com/company/the-coca-cola-company"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 17
   }
  ],
  "missing": {
@@ -425,6 +394,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T19:49:24.493545+00:00"
 }

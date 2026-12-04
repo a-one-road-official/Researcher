@@ -1,0 +1,453 @@
+{
+ "name": "PROART MÜHENDİSLİK A.Ş",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T01:40:18.908614+00:00",
+ "official_url": "https://www.proarttech.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ProArt Mühendislik, endüstriyel kesici takımların satışı ve teknik destek hizmetlerinde uzmanlaşmış bir firmadır. 30 yıllık bilgi ve tecrübemizle, müşterilerimize en kaliteli ürünleri ve en üst düzeyde teknik destek sağlamaktan gurur duyuyoruz.",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "proart@proarttech.com",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Firmamız, talaşlı üretim yöntemi ile parça işleme endüstrisinde kesici takımların komple takımlandırma projeleri sunarak müşterilerine ...",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Firmamız, mevcut proseslerin ve talaşlı üretim süreçlerinin detaylı bir şekilde incelenmesi ve değerlendirilmesiyle başlayarak, yalın ...",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ProArt Mühendislik olarak müşterilerimizin ihtiyaçlarına yönelik çözümler üretmekteyiz.",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ProArt Mühendislik, müşterilerinin iş verimliliğini artırmak ve sürdürülebilirliğin devamlılığını sağlamak amacı ile talep edilen ...",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Neher Group Türkiye Distribütörü Proart Mühendislik",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Almanya merkezli NEHER GROUP, yılların deneyimini yenilikçi çözümlerle birleştirerek, PCD ve Karbür takım üretimi alanında dünya çapında bir öncü olarak tanınmaktadır. Şimdi bu üstün kalite, Proart Mühendislik’in güvencesiyle Türkiye pazarına taşınıyor.",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PROART MÜHENDİSLİK A.Ş",
+    "url": "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "pass": 3
+   },
+   {
+    "quote": "ProArt Mühendislik, endüstriyel kesici takımların satışı ve teknik destek hizmetlerinde uzmanlaşmış bir firmadır. 30 yıllık bilgi ve tecrübemizle, müşterilerimize en kaliteli ürünleri ve en üst düzeyde teknik destek sağlamaktan gurur duyuyoruz.",
+    "url": "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "pass": 3
+   },
+   {
+    "quote": "ProArt Mühendislik olarak, müşterilerimizin işlerini daha verimli hale getirmelerine yardımcı olmak için sürekli olarak yeniliklere ve gelişmelere odaklanıyoruz. Ürün yelpazemizdeki çeşitlilik sayesinde, her türlü endüstriyel ihtiyaca uygun çözümler sunabiliyoruz.",
+    "url": "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "pass": 3
+   },
+   {
+    "quote": "Tecrübeli ve uzman kadromuz, müşterilerimize her adımda profesyonel bir destek sunmaktadır. Müşterilerimizin ihtiyaçlarına en uygun ürünleri seçmelerine ve doğru kullanımları konusunda rehberlik etmek için buradayız.",
+    "url": "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Tungaloy Türkiye Bayileri 2025 Değerlendirme ve Strateji Toplantısı Antalya’da Gerçekleşti",
+    "url": "https://www.proarttech.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.proarttech.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://proarttech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asus.com/jp/news/rtx-spark-proart-p16-p14-pre-order-start/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/proarttechcom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partech.tokyo/about-us",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://proart-d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://procan.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pro-e-jp.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.asus.com/proart/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proarttech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/proart/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://protechdesign.com/customercasestudy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E9632k9nOyoTYkyOLN8jjCtx5nNmDGHuxsvPQ96ztx9Fkvb3czVdy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airstride.ai/platform/whitelabelling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makeitapp.com/en/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proarttech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proart.net/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=E2_3TzmHmi8&vl=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/proarttechcom",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş 日本 導入",
+   "results": [
+    "https://proarttech.com/",
+    "https://www.asus.com/jp/news/rtx-spark-proart-p16-p14-pre-order-start/",
+    "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "https://tr.linkedin.com/company/proarttechcom",
+    "https://prtimes.jp/topics/keywords/ProArt",
+    "https://www.youtube.com/watch?v=6KiIK2KnEkw",
+    "https://ascii.jp/elem/000/004/440/4440935/",
+    "https://asus.blog.jp/archives/1084551245.html",
+    "https://www.moomoo.com/ja/news/post/75683411/asus-showcases-proart-pcs-powered-by-nvidia-rtx-spark-at"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://partech.tokyo/about-us",
+    "http://proart-d.com/",
+    "https://procan.jp/",
+    "https://pro-e-jp.com/en/",
+    "https://proproinfo.com/contact/",
+    "https://miyatake-law.com/companies-detail-07.html",
+    "https://and-pro.jp/company-info-8833/",
+    "http://www.pro-act.co.jp/en/",
+    "https://www.prodapt.com/japan/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş Japan",
+   "results": [
+    "https://www.asus.com/proart/",
+    "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "https://proarttech.com/",
+    "https://www.instagram.com/proart/",
+    "https://www.youtube.com/watch?v=IUOaVe2wTJQ",
+    "https://tr.linkedin.com/company/proarttechcom",
+    "https://proart.net/about/",
+    "https://en.wikipedia.org/wiki/ASUS_ProArt",
+    "https://prtimes.jp/topics/keywords/ProArt",
+    "https://www.maktekfuari.com/en/brand/proart-muhendislik-as"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş manufacturing customer case study",
+   "results": [
+    "https://protechdesign.com/customercasestudy/",
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E9632k9nOyoTYkyOLN8jjCtx5nNmDGHuxsvPQ96ztx9Fkvb3czVdy",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E962wvCjYCeZ2hRXq3UFUYm-3L20Efh_IGX8jVPNlf-USfz92XcjH",
+    "https://www.epectec.com/case-studies/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.hubs.com/case-studies/",
+    "https://digitalcommons.mtu.edu/michigantech-p/11910/",
+    "https://proart.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş white label OR reseller OR partner program",
+   "results": [
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://wayfront.com/features/resellers",
+    "https://www.makeitapp.com/en/reseller",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.digicert.com/partners/reseller-program",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş founded funding employees revenue",
+   "results": [
+    "https://proarttech.com/",
+    "https://proart.net/en/",
+    "https://www.youtube.com/watch?v=E2_3TzmHmi8&vl=ja",
+    "https://tr.linkedin.com/company/proarttechcom",
+    "https://www.tryspecter.com/companies",
+    "https://www.youtube.com/watch?v=_OTSFVWcVVg",
+    "https://www.asus.com/proart/",
+    "https://www.facebook.com/AsusIndia/videos/proart-masters-talks-is-back-we-invited-accomplished-virtual-production-professi/1258530508269132/",
+    "https://www.owler.com/company/protoolreviews",
+    "https://revenuebase.ai/companies/profiles/proarttech"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com PROART MÜHENDİSLİK A.Ş",
+   "results": [
+    "https://note.com/juku_support/n/nb7dbdfae0ce7",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PROART MÜHENDİSLİK A.Ş",
+   "results": [
+    "https://x.com/qurtubacomtr",
+    "https://x.com/2acomtr",
+    "https://x.com/stgmuhendislik",
+    "https://x.com/indesinc",
+    "https://x.com/Kayra_Teknoloji",
+    "https://x.com/",
+    "https://x.com/prosistemblgs"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PROART MÜHENDİSLİK A.Ş",
+   "results": [
+    "https://tr.linkedin.com/company/proarttechcom",
+    "https://tr.linkedin.com/in/izel-%C3%A7%C4%B1nar-254341217",
+    "https://tr.linkedin.com/in/serkan-gungor-45186a67",
+    "https://tr.linkedin.com/posts/proarttechcom_24kas%C4%B1m-%C3%B6%C4%9Fretmenlerg%C3%BCn%C3%BC-proart-activity-7530884268022206465-on5w",
+    "https://bn.linkedin.com/company/asus?trk=products_seo_search",
+    "https://tr.linkedin.com/in/nedim-vardar-5ab368b5",
+    "https://www.linkedin.com/pub/dir/I%CC%87zel/%C3%87%C4%B1nar",
+    "https://www.linkedin.com/company/insty-bit-llc",
+    "https://cz.linkedin.com/company/png-m%C3%BChendislik",
+    "https://tr.linkedin.com/in/izel-çınar-254341217"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com PROART MÜHENDİSLİK A.Ş",
+   "results": [
+    "https://www.facebook.com/asustr/posts/proart-pa602-kasas%C4%B1ndaki-ah%C5%9Fap-vurgulara-g%C3%B6z-at%C4%B1n-%C5%9F%C4%B1k-ve-y%C3%BCksek-performansl%C4%B1-pc/839308481569630/",
+    "https://www.facebook.com/pchocasicomtr/videos/nvidian%C4%B1n-yeni-i%C5%9Flemcisini-buldum-rtx-sparkcomputex-2026-fuar%C4%B1nda-asus-proart-p1/3648090355332325/",
+    "https://www.facebook.com/gokkusagibilgi/",
+    "https://www.facebook.com/sepetistcom/",
+    "https://www.facebook.com/Technopat/videos/asus-computex-2026da-neler-tan%C4%B1tt%C4%B1-rog-20-y%C4%B1l%C4%B1na-%C3%B6zel-%C3%BCr%C3%BCnler-geldi-computex-202/2003030110341660/",
+    "https://www.facebook.com/asustr/videos/-%C3%A7ift-ekran-tek-cihaz-maksimum-verimasus-zenbook-duo-ux840714-3k-oled-%C3%A7ift-dokun/1977101026535622/",
+    "https://www.facebook.com/nejdatdelioglu/videos/anakart%C4%B1m%C4%B1z%C4%B1n-pinleri/2000210557505817/",
+    "https://www.facebook.com/mendeburlemur/videos/tan%C4%B1t%C4%B1m-asus-rog-20-y%C4%B1l-%C3%B6zel-rtx-5090-kutu-a%C3%A7%C4%B1l%C4%B1%C5%9F%C4%B1-yapt%C4%B1m-rog-tu%CC%88rkiye/1775266656856861/",
+    "https://www.facebook.com/mendeburlemur/videos/ger%C3%A7ek-alt%C4%B1n-kullan%C4%B1lan-fare-ve-klavye-i%C5%9Fbirli%C4%9Fi-asusun-20-y%C4%B1l%C4%B1na-%C3%B6zel-olarak-s%C4%B1/3161414940735415/",
+    "https://www.facebook.com/metalmakinacom/posts/1163823169081051/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş note 社長",
+   "results": [
+    "https://proarttech.com/",
+    "https://tr.linkedin.com/company/proarttechcom",
+    "https://prtimes.jp/main/html/rd/p/000001800.000017808.html",
+    "https://note.com/mocchan/n/ncaef4720e270",
+    "https://en.wikipedia.org/wiki/ASUS_ProArt",
+    "https://baike.baidu.com/ja/item/ASUS%20ProArt%20P16/2382798",
+    "https://www.youtube.com/shorts/rQhEIlWC2OQ",
+    "https://www.neher-group.com/en/company/locations/",
+    "https://www.instagram.com/proarttechcom/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "PROART MÜHENDİSLİK A.Ş X 投稿",
+   "results": [
+    "https://www.asus.com/proart/",
+    "https://www.youtube.com/watch?v=hCvtww_3YbE",
+    "https://www.instagram.com/proart/",
+    "https://x.com/ASUS/status/2120523022016843859",
+    "https://www.youtube.com/watch?v=l8-61KoZ2ds",
+    "https://proarttech.com/",
+    "https://www.youtube.com/watch?v=uyNA0x0wTJ4",
+    "https://www.reddit.com/r/stylus/comments/1elkqcr/asus_proart_px13_review_with_the_amd_ryzen_ai_9/?tl=ja",
+    "https://www.maktekfuari.com/brand/proart-muhendislik-as",
+    "https://www.instagram.com/proarttechcom/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

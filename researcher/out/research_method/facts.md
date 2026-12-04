@@ -4072,6 +4072,12 @@
 ## IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例）（IFCN fact-checking steps rating definitions numbers claims methodology）
 - 文脈：
 - 手順・やり方：
+  - 「AIファクトチェックのやり方｜原稿の主張を一次資料で確かめる手順 | AI活用ブログ」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「AIファクトチェックのやり方｜原稿の主張を一次資料で確かめる手順」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「同じ原稿の中で、根拠がある箇所と未確認の箇所に別の使い方をしても構いません」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「AIチェッカーとは？仕組みと精度、無料で使えるツールと業務での使い方」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「AIで文書校正を行う方法｜精度を上げる5ステップとプロンプト例」（https://ai.giftx.co.jp/blog/ai-fact-check/）
   - 「ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法 | クラウドサイン」（https://www.cloudsign.jp/journal/fact-check/）
   - 「ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法」（https://www.cloudsign.jp/journal/fact-check/）
   - 「この記事では、ファクトチェックの基本的な考え方や具体的な手順を解説したうえで、AIをファクトチェックに活用する方法と注意点を紹介」（https://www.cloudsign.jp/journal/fact-check/）
@@ -4081,29 +4087,30 @@
   - 「固有名詞については、企業名の正式表記（株式会社の位置など）、人名の漢字や肩書き、法律の正式名称などが典型的なチェック項目です」（https://www.cloudsign.jp/journal/fact-check/）
   - 「校閲や事実確認を支援する専用ツールを活用する方法」（https://www.cloudsign.jp/journal/fact-check/）
   - 「ファクトチェックや校閲を専門とする外部サービスに依頼する方法」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「AIを活用したファクトチェックの3つの方法」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「AIにファクトチェックすべき箇所を洗い出してもらう使い方は、工程の大幅な効率化に寄与」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「そこでおすすめなのが、最新の法改正にも対応した法務特化型のAIツールを活用することです」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「この記事では、ファクトチェックの基本的な考え方から具体的な手順、そしてAIを活用した効率的なチェック方法までを解説しました」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「【2026年最新】生成AIのリアルな活用実態調査：業務別事例19選から学ぶ「成果が出る」導入手順」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「AI導入の進め方完全ガイド｜5ステップで導入手順を整理」（https://www.cloudsign.jp/journal/fact-check/）
 - 突き合わせ・推定：
-  - 「筆者もデータ分析の業務でAIの出力を検証する機会がありますが、もっともらしい数値であっても出典をたどると原典が見つからないケースは少なくありません」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「以下の表のように、事実は客観的に検証できる事柄、意見は主観的な解釈や予測を指します」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「複数のソースを参照して事実を確認するクロスチェックは、ファクトチェックの基本」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「同じ事象について複数の報道機関の伝え方を比較したり、民間の調査データと公的統計を突き合わせたりすることで、情報の信頼性を多角的に評価できます」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「あらゆる情報を網羅的に検証するのは現実的ではありません」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「上場企業であればIR資料で業績を照合できますが、非上場企業の場合は公式サイトやプレスリリースが主な情報源となります」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「文章をAIに読み込ませ、「事実確認が必要な箇所をリストアップしてください」と指示すれば、数値データや固有名詞、法令名など検証すべきポイントを効率よく抽出できます」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「AIの出力はあくまで下書きやたたき台として扱い、最終的には人間の目で必ず検証する姿勢が不可欠」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「ファクトチェックは特別な作業ではなく、事実と意見を区別し、一次情報を確認し、複数のソースで裏取りをするという基本の積み重ねが大切」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「公開された言説のうち、客観的に検証可能な事実について言及した事項に限定して真実性・正確性を検証し、その結果を発表する営みを指す」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「複数の信頼できる情報源から内容をクロスチェックすることで、情報の真偽を確認しましょう」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「Fact Check ExplorerはGoogleが提供する、世界中のファクトチェック機関による検証記事を検索できるツールです」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「言語を選んで検索できることから、国内はもちろん国際的な情報を検証する際も便利です」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「記事の中では、取り上げられているトピックの正誤判定や検証結果を確認できます」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「基本的なルール(2) 証拠に基づく検証」（https://fij.info/introduction/basic）
+  - 「GiftXのAI編集部で原稿を検証する流れ」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「AIファクトチェックでは、原稿を検証できる主張に分け、一次資料に書かれた数字や条件と照らし合わせます」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「AIファクトチェックとは、文章中の事実に関する主張を、AIを使って根拠資料と照合する作業です」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「検証するのは日付、数値、固有名詞、製品の対応条件、誰が何を発表したかといった、資料を読めば一致や不一致を判定できる記述です」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「文章の書き手を推定するなら判定ツール、表記を直すなら用字用語のルール、主張を確かめるなら統計の原表や製品の公式文書を開きます」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「公開前の原稿は、主張を抜き出す、一次資料を探す、適用条件を照合する、公開用の文章に直す、という順で確認します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「たとえば「新機能は先月公開され、すべての利用者が使えます」という架空の文なら、公開日と利用対象を別々に検証します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「一次資料は、統計を作成した機関の公表資料、サービス提供元の仕様書、調査を実施した組織の報告書など、検証したい内容を直接記録した資料です」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「各主張を添付資料または指定したURLと照合してください」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「AIから返った表は、照合の下書きとして使います」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「元の文が日本人人口について説明しているなら、修正文は「総務省統計局の人口推計では、2024年10月1日現在の日本人人口は1億2029万6千人です」となります」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「照合結果は、確認可能、確認できない、矛盾ありの判定に分けて返します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「出典が取得できず矛盾の根拠を確かめられない場合も、必要に応じて人が見直せるよう指摘を残します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「この照合は、原稿のどこを確認すべきかを示す工程です」（https://ai.giftx.co.jp/blog/ai-fact-check/）
 - 一次情報の探し方：
+  - 「本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「文章の書き手を推定するなら判定ツール、表記を直すなら用字用語のルール、主張を確かめるなら統計の原表や製品の公式文書を開きます」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「一次資料は、統計を作成した機関の公表資料、サービス提供元の仕様書、調査を実施した組織の報告書など、検証したい内容を直接記録した資料です」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「統計なら調査名に「対象年」「集計対象」「結果の概要」を足します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「日付と数字を検索すると、その数字を含む統計局のページが見つかります」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「元の文が日本人人口について説明しているなら、修正文は「総務省統計局の人口推計では、2024年10月1日現在の日本人人口は1億2029万6千人です」となります」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「手元の仕様書、統計、公表資料と原稿を照合する」（https://ai.giftx.co.jp/blog/ai-fact-check/）
   - 「たとえば、実在しない統計データの引用や、架空の法律名の提示が報告されています」（https://www.cloudsign.jp/journal/fact-check/）
   - 「ファクトチェックでもっとも大切なのは一次情報の確認」（https://www.cloudsign.jp/journal/fact-check/）
   - 「一次情報とは、公的機関の公式発表、法令の原文、学術論文の原典、企業のIR資料など、「最初に」発表された情報（データや文書）を指します」（https://www.cloudsign.jp/journal/fact-check/）
@@ -4112,14 +4119,9 @@
   - 「統計データであれば、数字そのものだけでなく調査年度や母数も確認しましょう」（https://www.cloudsign.jp/journal/fact-check/）
   - 「同じ事象について複数の報道機関の伝え方を比較したり、民間の調査データと公的統計を突き合わせたりすることで、情報の信頼性を多角的に評価できます」（https://www.cloudsign.jp/journal/fact-check/）
   - 「情報源によって数値が異なる場合は、どれが一次情報に基づいているかを見極めましょう」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「AIに対して「この主張の根拠となるデータや情報源を提示してください」と指示すれば、関連する統計データや公的機関の発表などの候補を提示してもらえます」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「出典付きで回答するツールを使えば、一次情報へたどり着きやすくなります」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「直近の法改正やニュース、最新の統計データには対応できていない場合」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「比較的新しい法令や、法改正が行われた情報を扱う際は、必ず一次情報にあたる必要があります」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「ファクトチェックは特別な作業ではなく、事実と意見を区別し、一次情報を確認し、複数のソースで裏取りをするという基本の積み重ねが大切」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「公的機関や報道機関が発信している情報と照らし合わせてみましょう」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「政府や官公庁、地方自治体、国内外の研究機関、学術論文データベース、公的な国際機関など」（https://fungry.co.jp/cnaps/blog/fact-check/）
 - 失敗・落とし穴：
+  - 「公式ページ同士で記述が異なる場合は、一方を誤りと決める前に、更新日、地域、対象プラン、製品の版がそろっているか確認します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「原稿のすべてを一度に確認する前に、誤りがあると読者の判断が変わる箇所を選ぶと、AIでできる照合と担当者が見る箇所を決めやすくなります」（https://ai.giftx.co.jp/blog/ai-fact-check/）
   - 「ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法 | クラウドサイン」（https://www.cloudsign.jp/journal/fact-check/）
   - 「ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法」（https://www.cloudsign.jp/journal/fact-check/）
   - 「この記事では、ファクトチェックの基本的な考え方や具体的な手順を解説したうえで、AIをファクトチェックに活用する方法と注意点を紹介」（https://www.cloudsign.jp/journal/fact-check/）
@@ -4133,9 +4135,12 @@
   - 「古いプレスリリースの内容がそのまま使われていることもあるため、発表時期にも注意が必要です」（https://www.cloudsign.jp/journal/fact-check/）
   - 「これは確証バイアスへの対策としても有効です」（https://www.cloudsign.jp/journal/fact-check/）
   - 「AIをファクトチェックに活用する際に押さえておきたい注意点を解説します」（https://www.cloudsign.jp/journal/fact-check/）
-  - 「不確かな情報を発信しないように注意し、常に正しい情報を発信する」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「注意すべきは、」（https://fungry.co.jp/cnaps/blog/fact-check/）
 - 実例：
+  - 「原稿と出典を一緒に渡せる場合に使える指示文と、確認結果を残す表も紹介します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「統計なら調査名に「対象年」「集計対象」「結果の概要」を足します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「確認結果を確定稿に結び付けておくと、原稿が差し替わった際にも再確認すべき箇所を追えます」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「照合結果は、確認可能、確認できない、矛盾ありの判定に分けて返します」（https://ai.giftx.co.jp/blog/ai-fact-check/）
+  - 「照合結果を共有された人が、同じ版の資料を開いて判定を再確認できるようにするためです」（https://ai.giftx.co.jp/blog/ai-fact-check/）
   - 「筆者もデータ分析の業務でAIの出力を検証する機会がありますが、もっともらしい数値であっても出典をたどると原典が見つからないケースは少なくありません」（https://www.cloudsign.jp/journal/fact-check/）
   - 「「最新情報」と書かれていても、数年前のデータが使われているケースも珍しくありません」（https://www.cloudsign.jp/journal/fact-check/）
   - 「生成AIが古い法令情報をもとに回答するケースも多く見受けられるため、官公庁の公式サイトやe-Govなどの法令データベースで原文をよく確認してください」（https://www.cloudsign.jp/journal/fact-check/）
@@ -4146,11 +4151,6 @@
   - 「近年、インターネットの発展により多様な情報にアクセスしやすくなった一方、中には誤った情報が紛れているケースも少なくありません」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「公開された言説のうち、客観的に検証可能な事実について言及した事項に限定して真実性・正確性を検証し、その結果を発表する営みを指す」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「実際、悪意のある偽情報や、差別を助長しかねないプロパガンダ（政治的宣伝）は急増しており、一般ユーザーが知らないうちに情報操作されているケースも見られます」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「著名人や政治家の画像を使って、あたかも本人が話しているような映像が配信された事例もありました」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「新聞や雑誌、テレビなどのマスコミでは、制作側があらかじめファクトチェックを施すケースがほとんどです」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「一方で、個人が発信するSNSやブログ、クチコミサイトなどではそのようなチェック体制が整っていないケースも少なくありません」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「一次情報が組み込まれていても、作為的な「切り取り」がされていたり、ないはずの情報が加えられたりといったケースも少なくありません」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「ファクトチェックのためのリソースがない、情報の真意を確かめるスキルがない、というケースもあるでしょう」（https://fungry.co.jp/cnaps/blog/fact-check/）
 
 ## 政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計）（Japanese government statistics notes on use series break retroactive revision symbols）
 - 文脈：
@@ -5935,22 +5935,23 @@
 ## 官報の決算公告の探し方と会社の取り違えの防ぎ方（検索の鍵・期間・費用・同名の会社）（how to search official gazette financial statement notices Japan）
 - 文脈：同一性
 - 手順・やり方：
-  - 「官報はどこで見れる？無料閲覧・購入・過去検索の方法を解説 | RoboRoboコラム」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「ただ2025年4月の電子化で閲覧・入手の方法が変わり、「どこで見れる・買えるのか」が分かりにくくなりました」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「読後には、自社に合った入手方法が一目で分かるはずです」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報破産者情報で名前検索ができない？基本情報や代替の閲覧方法」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報を無料で検索する方法は？過去分の閲覧や情報検索サービス料金」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報で自己破産を検索する方法とは？掲載内容・期間・調べ方」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「入手方法を調べる前に、まず中身を押さえておきましょう」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報はどこで見れる？入手方法6つを一覧比較」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報を見る・買う方法は、大きく6つに整理できます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「ここでは、閲覧・ダウンロードの手順と、遡れる範囲を具体的に見ていきましょう」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報を無料で検索する方法は？過去分の閲覧や情報検索サービスの料金も解説」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「実際の閲覧は、大きく3ステップで終わります」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報は直近90日しか見られないわけではなく、少し前のものから昭和・明治の古い官報まで、過去分をたどる方法がちゃんと用意されています」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報破産者情報で名前検索ができない？基本情報や代替の閲覧方法を解説」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「なお、デジタルコレクションでは資料ごとに閲覧方法が3種類に分かれています」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「決算公告はどこで見れる？無料・有料の閲覧方法6選を徹底解説【2026年版】 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「決算公告はどこで見れる？無料・有料の閲覧方法6選を徹底解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「「取引先の財務状況を確認したいが、決算公告はどこで見れるのだろう」「非上場企業の決算情報にアクセスする方法がわからない」――」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「この記事では、決算公告を閲覧できる6つの方法を無料・有料に分けて整理し、それぞれのメリットや使い分けを比較表付きで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「決算公告はどこで見れる？6つの閲覧方法を一覧で比較」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「無料・低コストで決算公告を閲覧できる5つの方法」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法1: インターネット版官報（直近30日分）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法2: 官報情報検索サービス（過去分も検索可能・有料）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法3: EDINET（上場企業の有価証券報告書）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法4: 企業の公式サイト（電子公告）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法5: 官報決算データベース（catr.jp）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「有料データベースで効率的に決算公告を検索する方法」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「目的別に最適な閲覧方法を選ぶフローチャート」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「Q2: 非上場企業の決算公告を見る方法はありますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「まとめ：決算公告の閲覧は目的に合った方法を選ぼう」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
 - 突き合わせ・推定：
+  - 「2025年時点の推計では、決算公告を履行している中小企業は全体の数パーセント程度とされています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
   - 「大切なのは、「いつの・どの情報を・何のために」から手段を逆算する視点です」（https://blog.roborobo.co.jp/compliance/kanpo-where）
   - 「地域総合経済、国勢調査５歳刻み、国勢調査その他、人口推計、商業統計、工業統計、地方財政、建設統計」（https://waseda-jp.libguides.com/research-navi/find_kigyo/en）
   - 「Corporate Financial Statements, Financial Data on Shinkin Banks, Segment Data, Earnings Estimates, Earnings Estimates by Company and Financial Results , Corporate Attribute Data, Corporate Action Data, Corporate Borrowing and Loan Data, Major Shareholders Information, Shareholding Data」（https://waseda-jp.libguides.com/research-navi/find_kigyo/en）
@@ -5965,40 +5966,43 @@
   - 「ニュース疲れを減らす「正しい見方」チェックリスト｜不安を煽る情報に振り回されない検証手順」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「ニュース疲れ・不安を煽る見出しに振り回されないための「検証フロー」と「危険サイン7つ」を解説」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「13桁の法人番号で企業を一意に特定し、登記状態と官報掲載記録を突き合わせる流れを紹介します」（https://kanpou.ai/guide）
-  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
 - 一次情報の探し方：
-  - 「官報情報検索サービスは無料で使える？料金と無料でできる範囲」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「官報はどこで見れる？無料閲覧・購入・過去検索の方法を解説 | RoboRoboコラム」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「国が行政機関の休日を除き毎日発行する公的な機関紙」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「法令の制定や会社の決算・破産などの公告が掲載されます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「本記事では、官報を見れる/買える全手段を内閣府・国立印刷局などの一次情報をもとに整理します」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「【担当者必見】官報について知るためのコラム」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報破産者情報で名前検索ができない？基本情報や代替の閲覧方法」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報を無料で検索する方法は？過去分の閲覧や情報検索サービス料金」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報で自己破産を検索する方法とは？掲載内容・期間・調べ方」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報とは、国が発行する公式の機関紙です」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報を構成する記事と5つの種別」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「官報は、大きく5つの種別に分かれます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「会社の決算や合併・解散、個人の破産や相続まで、ここに集まります」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「企業が官報を開く場面は、主に3つです」（https://blog.roborobo.co.jp/compliance/kanpo-where）
-  - 「会社法は株式会社に決算の公告を義務付けており、官報を選んだ会社は毎年ここに載せます」（https://blog.roborobo.co.jp/compliance/kanpo-where）
+  - 「決算公告はどこで見れる？無料・有料の閲覧方法6選を徹底解説【2026年版】 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「決算公告はどこで見れる？無料・有料の閲覧方法6選を徹底解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「「取引先の財務状況を確認したいが、決算公告はどこで見れるのだろう」「非上場企業の決算情報にアクセスする方法がわからない」――」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「日本には約286万社の株式会社が存在しますが（国税庁統計、2024年時点）、決算公告を適切に行っている企業は一部にとどまるのが実情です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「この記事では、決算公告を閲覧できる6つの方法を無料・有料に分けて整理し、それぞれのメリットや使い分けを比較表付きで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「まず決算公告の閲覧先を全体像として把握し、次に無料で使える手段と有料データベースの特徴、最後に目的別の最適な調べ方をお伝えします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「決算公告はどこで見れる？6つの閲覧方法を一覧で比較」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「無料・低コストで決算公告を閲覧できる5つの方法」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法1: インターネット版官報（直近30日分）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法2: 官報情報検索サービス（過去分も検索可能・有料）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法3: EDINET（上場企業の有価証券報告書）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「方法5: 官報決算データベース（catr.jp）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「有料データベースで効率的に決算公告を検索する方法」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「上場企業と非上場企業で決算公告の調べ方が異なる理由」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「目的3: 自社が決算公告を出す先を検討したい」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
 - 失敗・落とし穴：
+  - 「合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
+  - 「決算公告を閲覧する際の3つの注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「注意点1: 掲載されている数値は「要旨」の場合がある」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「注意点2: 決算公告を行っていない企業も多い」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「注意点3: データの時点と正確性を確認する」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「ここで注意すべき点は、」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「ただし、電子公告には注意点があります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「決算公告を閲覧する際に、知っておくべき注意点を3つ紹介します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「合併公告や資本金の額の減少公告など、法定公告を電子公告で行う場合に登録が必要なシステムですが、決算公告（貸借対照表の公告）は調査義務の対象外であるため、全ての電子公告が網羅されているわけではない点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
   - 「初月無料という条件はあるものの、申込月中に解約しても当月分の料金は請求されるため、実質的な無料体験とは言えない点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
   - 「ここでは決算公告や電子公告との違い、非公式サイトを使うときの落とし穴、そして本紙と号外の違いという3つの実務ポイントを整理します」（https://blog.roborobo.co.jp/compliance/kanpo-where）
   - 「このうち電子公告には見落としやすい落とし穴があります」（https://blog.roborobo.co.jp/compliance/kanpo-where）
   - 「API連携が優秀な反社チェックツール5選！サービスの選び方や運用の注意点も解説」（https://blog.roborobo.co.jp/compliance/kanpo-where）
   - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「注意したいのは、」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「「官報で見つからない＝決算を隠している」という判断は誤りです」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「では、個人情報の不当な利用や、サイトに負荷をかける自動収集への注意が示されています」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「厚生年金の仕組みを国民年金との違い、給与からいくら引かれるか、将来の受給額、パート・扶養の注意点までわかりやすく解説」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「政治・経済・社会ニュースの読み方、コメント欄のバイアス、10分ニュース術まで網羅」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「官報で破産・再生公告を確認する方法、無料で見られる範囲、個人情報を扱うときの注意点を整理します」（https://kanpou.ai/guide）
-  - 「料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
 - 実例：
+  - 「しかし実際には、掲載期間が終了した後にページが削除されるケースもあるため、過去の決算公告を遡って確認できない場合があります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「つまり、非上場の中小企業の決算公告を探しても、そもそも公告自体が存在しないケースが多いということです」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「決算公告を行っていない中小企業も多いため、情報が見つからないケースもある」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
+  - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-where-to-view/）
   - 「2026年3月のADS上場後も国内の株式は非上場のままという会社法440条4項の実例を整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
   - 「さらに図書館によっては、館内の端末から本来は有料の官報情報検索サービスを無料で使えるケースも」（https://blog.roborobo.co.jp/compliance/kanpo-where）
   - 「目視だけの時代は、大量の検索結果を上から順に潰していくしかありませんでした」（https://blog.roborobo.co.jp/compliance/kanpo-where）
@@ -6010,10 +6014,6 @@
   - 「例えば「5月20日に開始決定」と分かっていても、5月20日分だけを見て終わりにせず、その後の発行日も確認する必要があります」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「例えば合併公告には、合併する会社や効力発生日、債権者が異議を述べるための期間などが示されることがあります」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「分割公告と決算公告の同時掲載が必要なケース、費用・スケジュール・電子公告への切替まで」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「決算公告から売上高を確認したいが見当たらない…その理由と、売上高が掲載される例外的なケース、確認できる代替の情報源までを会社法の条文に基づいて具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「決算公告ニュース:9/28〜10/4は法務専門誌「会社法務A2Z」10月号の会社法改正議論特集と、非上場の鹿島アントラーズ・エフ・シーが官報に決算公告を掲載した事例を取り上げます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
 
 ## 分析の作法（analytic tradecraft）とアナリストの数字の突き合わせ（2つの評価方法・前提の点検・失敗例）（analytic tradecraft structured analytic techniques equity research cross check valuation methods）
 - 文脈：突き合わせ
@@ -6789,22 +6789,25 @@
 ## 官報の決算公告を探す5つの手段と、見つからないことを『公告していない』と決めない手順（官報電子化法後のウェブ版の正本扱い・民間の検索の網羅性）（how to search kanpo financial statement notice Japan coverage）
 - 文脈：一次情報
 - 手順・やり方：
+  - 「官報決算データベースとは？決算公告を無料で調べる方法7選【2026年版】 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「官報決算データベースとは？決算公告を無料で調べる方法7選【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「この記事では、決算公告を検索できるデータベースを7つ厳選し、無料・有料それぞれの特徴と使い方を徹底解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「まず決算公告データベースの全体像を整理したうえで、無料サービス4つと有料サービス3つを比較し、最後に目的別の選び方と自社の決算公告を掲載する方法をお伝えします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「自社の決算公告をデータベースに掲載する方法」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「決算公告はどこで見れる？無料・有料の閲覧方法6選を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「決算公告の義務そのものについては「[決算公告とは？義務・罰則・3つの公告方法を基礎から解説](https://media.denshi-kessan-koukoku.com/columns/what-is-kessan-koukoku/)」で詳しく解説しています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「まずは無料のデータベースから試してみて、必要に応じて有料サービスを活用するのが合理的な進め方です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「第5期・第6期は新規上場申請用の有価証券報告書で、2023年の上場後は決算短信で確認する方法を整理します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「吸収分割の公告と決算公告の同時掲載とは？費用・手順・スケジュールを解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「一般社団法人が電子公告で決算公告を行う方法｜手順・費用・株式会社との違いを解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「一般社団法人の決算公告を電子公告で行う方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「一般法人法128条の義務、定款変更・URL登記の手順、電磁的開示との違い、株式会社との違いまで実務担当者向けに網羅します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「電子公告とは、決算公告などの法定公告をインターネット上で公開する方法です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
   - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「本記事では「官報 決算公告 非上場」というニーズに応えるため、電子官報・有料データベース・民間サービスを使い分けて非上場会社の決算公告を調べる方法を、実務担当者向けに体系的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「定款に公告方法の定めがない場合は官報が自動適用」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で非上場会社の決算公告を調べる3つの方法」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法1：電子官報（kanpou.go.jp）— 最もシンプルな無料検索」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法2：官報情報検索サービス（国立印刷局）— 過去の官報を調べたい場合」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法3：民間データベース・官報AIサービス」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「会社法939条4項は「公告方法についての定款の定めがないときは、公告方法は官報に掲載する方法とする」と定めています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「つまり、定款に電子公告や日刊新聞公告の方法を定めていない会社は、自動的に「官報」が公告方法になります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「設立時に定款をひな形通り作った中小企業の多くは公告方法を「官報」と定めているか、もしくは定めていない状態で放置していることが多く、その結果、決算公告は官報に掲載することになります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「非上場会社の決算公告を官報で調べるには、主に以下の3つの方法があります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「ここまで「他社の決算公告を調べる」視点で解説してきましたが、ここでは逆に「自社の決算公告を官報に掲載する側」の手順を整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「自社の決算公告をどの方法で行うかを検討している方のために、官報と電子公告の主な違いを整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で決算公告を探す方法｜無料サービスから有料データベースまで徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
 - 突き合わせ・推定：
+  - 「決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
+  - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
+  - 「重要な意思決定に用いる場合は、複数のデータベースで照合することをおすすめします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
   - 「退職代行業者の行政データ検証やゲーム企業決算シーズン入りも」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「一方で、民間の信用調査会社である東京商工リサーチは、2022年に官報で決算公告をした株式会社が、官報を公告の方法とすると推計した会社の1.8%にとどまったと報じている」（https://kigyo-research-compass.com/financial-statement-public-notice-check/）
   - 「この数字は官報以外での公告を含まない推計だが、決算公告が見つからない会社は珍しくないと考えておく必要がある」（https://kigyo-research-compass.com/financial-statement-public-notice-check/）
@@ -6817,26 +6820,30 @@
   - 「公告が見つかったら、対象事業年度と財務数値、会社の同一性を照合する」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「合併の通知を受けたら、商号・日付・期限を照合しましょう」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「ただし、現在の経営状態は、最新の開示資料とも照合しましょう」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「ニュース疲れを減らす「正しい見方」チェックリスト｜不安を煽る情報に振り回されない検証手順」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「ニュース疲れ・不安を煽る見出しに振り回されないための「検証フロー」と「危険サイン7つ」を解説」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「人は一生で映画・本・漫画・ゲームをどれくらい体験できるのか？人生の可処分時間と世界のコンテンツ総量を統計データから計算し、現実的にどれだけ消費できるのかを数字で検証します」（https://daily-drops.com/articles/kanpo-search-guide）
 - 一次情報の探し方：
-  - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「取引先の財務状況を調べたい、競合他社の規模感を把握したい——そう思ったとき、上場会社であれば有価証券報告書や決算短信をIR情報サイトですぐに確認できます」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「しかし非上場会社の場合、開示情報は限られており、公式に入手できる財務データとして頼りになるのが「官報に掲載された決算公告」です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「非上場の株式会社であっても、会社法440条に基づく決算公告の義務は上場・非上場を問わず課せられています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「その結果、多くの非上場会社が官報（国が発行する公文書）に貸借対照表またはその要旨を掲載しています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「ただし、官報は検索に慣れていないと目的の決算公告にたどり着くのが難しいのも事実です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「本記事では「官報 決算公告 非上場」というニーズに応えるため、電子官報・有料データベース・民間サービスを使い分けて非上場会社の決算公告を調べる方法を、実務担当者向けに体系的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「非上場会社にも決算公告義務がある——会社法440条の基本」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「定款に公告方法の定めがない場合は官報が自動適用」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で非上場会社の決算公告を調べる3つの方法」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法1：電子官報（kanpou.go.jp）— 最もシンプルな無料検索」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法2：官報情報検索サービス（国立印刷局）— 過去の官報を調べたい場合」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法3：民間データベース・官報AIサービス」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報の決算公告に何が書いてあるのか——記載内容と「見方」」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
+  - 「官報情報検索サービスは無料で使える？料金と無料でできる範囲」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
+  - 「官報決算データベースとは？決算公告を無料で調べる方法7選【2026年版】 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「官報決算データベースとは？決算公告を無料で調べる方法7選【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「「取引先の財務状況を確認したいけれど、決算公告はどこで調べればいいのだろう」と悩んでいる方は少なくありません」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「株式会社には会社法第440条で決算公告が義務づけられていますが、いざ他社の決算公告を探そうとすると、情報が分散していて見つけにくいのが実情です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「この記事では、決算公告を検索できるデータベースを7つ厳選し、無料・有料それぞれの特徴と使い方を徹底解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「まず決算公告データベースの全体像を整理したうえで、無料サービス4つと有料サービス3つを比較し、最後に目的別の選び方と自社の決算公告を掲載する方法をお伝えします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「決算公告データベースとは？仕組みと種類を整理」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「無料で使える決算公告データベース4選」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「2. インターネット版官報（国立印刷局）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「3. 官報決算データベース（catr.jp）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「4. 官報検索!（kanpoo.jp）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「有料で使える決算公告データベース3選」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「決算公告データベース7選の比較一覧」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「自社の決算公告をデータベースに掲載する方法」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
 - 失敗・落とし穴：
+  - 「決算公告を電子公告で行う方法｜費用・手順・注意点を徹底解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
+  - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
+  - 「官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
+  - 「Q5: 決算公告データベースを無料で使う際の注意点はありますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「注意点として、インターネット版官報は発行日から90日間のみ無料で閲覧可能です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「無料サービスを利用する際は、以下の3点に注意してください」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
+  - 「合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
   - 「合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「注意点として、電子官報は無料ですが、2004年7月1日より前に掲載されたものは閲覧できません」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「決算公告を電子公告で行う方法｜費用・手順・注意点を徹底解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
@@ -6845,14 +6852,8 @@
   - 「「官報で見つからない＝決算を隠している」という判断は誤りです」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「では、個人情報の不当な利用や、サイトに負荷をかける自動収集への注意が示されています」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「厚生年金の仕組みを国民年金との違い、給与からいくら引かれるか、将来の受給額、パート・扶養の注意点までわかりやすく解説」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「政治・経済・社会ニュースの読み方、コメント欄のバイアス、10分ニュース術まで網羅」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
-  - 「合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-sagashikata/）
-  - 「官報で破産などの与信情報を自社で得るには、紙面や電子版を目視する必要があり、過去の破産などは官報情報検索サービスでは検索できなくなる点は注意が必要だ」（https://www.tsr-net.co.jp/data/detail/1201168_1527.html）
 - 実例：
+  - 「必要になるケースの判定基準、会社法789条・799条の根拠、官報費用の目安から申込期限までを一括で確認できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
   - 「その結果、多くの非上場会社が官報（国が発行する公文書）に貸借対照表またはその要旨を掲載しています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「設立時に定款をひな形通り作った中小企業の多くは公告方法を「官報」と定めているか、もしくは定めていない状態で放置していることが多く、その結果、決算公告は官報に掲載することになります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「4. 検索結果から対象の掲載号を選択し、PDF形式で本文を確認」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
@@ -6867,7 +6868,6 @@
   - 「例えば「2026年6月にA社の合併公告が出た」と分かっていれば、その月の各発行日から号外の目次を順に確認します」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「例えば「5月20日に開始決定」と分かっていても、5月20日分だけを見て終わりにせず、その後の発行日も確認する必要があります」（https://daily-drops.com/articles/kanpo-search-guide）
   - 「例えば合併公告には、合併する会社や効力発生日、債権者が異議を述べるための期間などが示されることがあります」（https://daily-drops.com/articles/kanpo-search-guide）
-  - 「提出を依頼しても、「そんなこと言うのはおたくだけだよ」、「出すほどのものじゃないよ」、「お恥ずかしい内容なので勘弁してください」……等と言って煙に巻かれてしまうケースが多いのではないでしょうか」（https://note.com/s_o_0517/n/n51e06bbe1aed）
 - 検索結果の抜粋：
   - 「決算公告の官報閲覧ガイド｜無料で他社の公告を調べる5つの方法【2026... — Jun 25, 2026 · 決算公告の官報閲覧とは？基本を押さえよう 官報に決算公告が掲載される仕組み なぜ官報の閲覧が難しいのか 官報に掲載された決算公告を閲覧する5つの方法 方法1：インターネット版官報（kanpo.go.jp）で直接閲覧する 方法2：官報検索サービス（kanpoo.jp）を使う 方法3：官報決算データベース ...」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
   - 「決算公告の官報閲覧ガイド｜無料で他社の公告を調べる5つの方法【2026... — Jun 25, 2026 · 最終更新: 2026-06-25 取引先や競合企業の財務状況を確認したいとき、「官報に載っている決算公告はどうやって見ればいいのか」と困った経験はないでしょうか。株式会社は会社法440条により決算公告が義務付けられており、多くの企業が官報を公告媒体として選択しています。しかし、いざ ...」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-kanpou-etsuran/）
@@ -10106,85 +10106,85 @@
 ## フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）（Fermi estimation sanity check against known statistics revise assumptions market research firm）
 - 文脈：推定
 - 手順・やり方：
-  - 「フェルミ推定のやり方｜例題で学ぶ要素分解・計算・推定値の確かめ方 – 塾講師K5の学習準備室」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「フェルミ推定は、求めたい数量をいくつかの要素に分け、分かっている情報と明示した仮定から概算する方法です」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「この記事では、フェルミ推定の基本手順を、架空の店舗の例題で解説します」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「１．フェルミ推定とは？分からない数量を、考えられる要素に分ける方法」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「２．フェルミ推定を進める５つの手順」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「上限や別の計算方法と比べ、前提を見直す」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「ここでは、計算方法を学ぶために、架空のカフェを考えます」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「説明するときは、「この前提なら、一日およそ110人」と伝え、計算過程には108人を残す方法があります」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「開発スケジュールの立て方｜工数見積もり・バッファ・AI活用の実践手順」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「例えば、一定範囲の読書や問題演習に必要な時間を概算し、実際に取り組んで差を確認する方法があります」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「得られる情報と対象に合う方法から始め、別の視点が点検に役立つ場合に追加します」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「【種類別一覧】グループディスカッションのテーマ70選！コツも伝授」（https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/）
-  - 「フェルミ推定のやり方完全ガイド｜MPCフレームワークと5つの思考モデル｜ k_bird｜Branding Strategist｜ASAKO」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「フェルミ推定のやり方完全ガイド｜MPCフレームワークと5つの思考モデル」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「正しい手順とフレームワークさえ踏めば、誰にでも習得可能な「論理的思考の技術」であり、再現性のある「方法論」だ」（https://note.com/missiondrivencom/n/n9201e39a1296）
+  - 「【実務で使える】フェルミ推定をビジネスに活かす方法と具体例｜グロービス経営大学院 ナノ単科」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「基本の考え方から実務での使い方、注意点、練習方法まで順を追って解説します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定とは、正確なデータが手元にない数量について、既知の情報と合理的な仮定を組み合わせて概算する方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「見込みが限定的なら、対象顧客を絞った場合や提供方法を変えた場合を試算し、条件が変われば成立するかを調べます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「市場規模は、顧客側から積み上げるほか、供給側から見る方法もあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「まず認知、検討、購入、継続といった段階に分け、それぞれの割合を置く方法があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「不確実性が大きい要素については、複数のシナリオを作る方法が役立ちます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「感度分析とは、ある前提を変えたときに結果がどれほど動くかを確かめる方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「数値の差だけを見て失敗と判断するのではなく、定義の違い、季節性、対象の偏り、販売方法の影響を切り分けます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定は、手元の情報と仮定から短時間で概算を作り、問いの規模や重要な不明点を把握する方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定の前提確認と同じく、データの対象、期間、集計方法を確認しましょう」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「注意したいのは、フレームワークや式を当てはめること自体が目的になることです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「職場で複数人が取り組む場合は、最初に各自で式と仮定を作り、その後に違いを比べる方法があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「会話型AI演習では、「何を、何のために学びたいのか」という目的をしっかりと整理できた点が良かったです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「データを分析するために必要なフレームワークや考え方を理解するとともに、データに基づく意思決定の基礎を身につけることができます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
 - 突き合わせ・推定：
-  - 「フェルミ推定のやり方｜例題で学ぶ要素分解・計算・推定値の確かめ方 – 塾講師K5の学習準備室」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「フェルミ推定は、求めたい数量をいくつかの要素に分け、分かっている情報と明示した仮定から概算する方法です」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「この記事では、フェルミ推定の基本手順を、架空の店舗の例題で解説します」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「１．フェルミ推定とは？分からない数量を、考えられる要素に分ける方法」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「計算が正しいことと、推定値が妥当であることは別です」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「２．フェルミ推定を進める５つの手順」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「３．例題：架空のカフェの一日の来店人数を推定する」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「一つの推定値だけでは、前提がずれたときの影響が分かりません」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「５．推定値は、上限・別の視点・実測データで点検する」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「ただし、この上限を下回ったことだけで、110人という推定が正しいと確認できたわけではありません」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「別の見方で、食い違いを探す」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「推定に使った座席稼働率とは別の情報で比べると、見落としていた条件を探せます」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「推定は、一度の答えを守るためではなく、情報が増えたときに見通しを改善するために行います」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「６．フェルミ推定で起こりやすい計算と説明の誤り」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
+  - 「【実務で使える】フェルミ推定をビジネスに活かす方法と具体例｜グロービス経営大学院 ナノ単科」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定をビジネスで使う場面は、市場調査の資料がそろう前や、新しい施策の規模感を短時間でつかみたいときです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定なら、既知の情報や現場の知見を出発点に、おおよその大きさをつかめます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定をビジネスに取り入れるには、答えを出すだけでなく、その数字を何に使うのかまで決めておくことが大切です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定とは何か、ビジネスで何ができるのか」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定とは、正確なデータが手元にない数量について、既知の情報と合理的な仮定を組み合わせて概算する方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「ビジネスでフェルミ推定が役立つのは、意思決定の初期段階で、規模の目安が必要になるからです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定の成果は、単独の数字だけではありません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「一方で、フェルミ推定は調査や会計上の実績値の代わりにはなりません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「ビジネスでフェルミ推定を使うメリットと限界」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定で仮の規模を置けば、見込みが小さそうな案を早めに整理したり、追加調査の価値が高い案に人員を割いたりできます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定で扱える部分と、定性的な検討が必要な部分を分けてください」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「実務では、計算を始める前に「この推定で何を決めるのか」を確かめます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「次に、推定結果の用途を確認します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「また、既存顧客の継続購入と新規顧客の初回購入を別々に推定する場合、同じ売上を重ねて計上していないか確認します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
 - 一次情報の探し方：
-  - 「例: AI / 情報Ⅰ / Python / 統計 / 資格 / 学習法」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「2026年12月10日(木) ソング本部 デザインチーム 採用セミナー」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「2つ目は「最新の統計数字を知らないから計算できない」と諦めてしまうことだ」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「しかし、一流のコンサルタントもすべての統計を暗記しているわけではない」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「最も手軽で強力な手法が、自分自身の行動や周辺の事象を統計の最小単位として扱う「サンプル・オブ・ワン」だ」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「：誰もが知っている巨大市場や国家統計と比べる」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「以下はストラテジストが「世界のスケール感」を測るために頭に入れている必須の統計定数だ」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「コンサルや外資系企業の採用でよく用いられるフェルミ推定について解説」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
-  - 「この手法は、コンサルティングファームや投資銀行など、高度な問題解決能力を必要とする業界の採用試験でも頻繁に用いられています」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
-  - 「文化庁の調査結果や映画業界の統計データをもとに評価します」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
-  - 「その後は新卒人材紹介・保育士転職支援の営業として企業の採用支援」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
-  - 「その後採用人事としての経験を経て、現在はWebマーケティングを担当しています」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
-  - 「元採用人事・元キャリアアドバイザーの視点から就活・キャリアについて専門的に発信していきます」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
-  - 「秋採用とは？企業の探し方と今すぐやるべきことをスケジュール別に解説！」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
-  - 「だからこそ、コンサル面接や総合商社の採用試験で重視され、就活生にとって避けて通れないテーマになっているのです」（https://nengoro.com/column/marketing/fermi/）
+  - 「社内の実績、公開されている統計、現場への聞き取り、類似する商品や業務の経験などが候補です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「各シナリオの条件を明記し、なぜその幅を採用したかを説明します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「フェルミ推定で得た数字をそのまま予算や採用計画に使うと、仮定の不確かさが意思決定に持ち込まれます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「「戦略×AI」で成長産業を育成するファームが積極採用[026266]」（https://www.concord-career.com/dictionary/fermi/）
+  - 「2-1 採用面接でのフェルミ推定の活用例」（https://mcstudy.mynavi.jp/conts/career-tips/fermi-estimate.html）
+  - 「採用面接においてフェルミ推定は、学生の思考の柔軟性や論理的思考力を試すために用いられます」（https://mcstudy.mynavi.jp/conts/career-tips/fermi-estimate.html）
+  - 「「統計学の基礎と応用：どのような仕事に活かせるのかについて解説」講座はこちら」（https://mcstudy.mynavi.jp/conts/career-tips/fermi-estimate.html）
+  - 「単に知識があるだけでなく、「考える力」をアピールすることで、採用担当者に強い印象を残すことができるでしょう」（https://mcstudy.mynavi.jp/conts/career-tips/fermi-estimate.html）
+  - 「統計学の基礎と応用：どのような仕事に活かせるのかについて解説」（https://mcstudy.mynavi.jp/conts/career-tips/fermi-estimate.html）
+  - 「正確なデータがない状況でも規模感を掴めるため、採用面接でも頻繁に用いられます」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
+  - 「採用面接で頻繁に出題され、論理的思考力や仮説構築力といったいわゆる「地頭の良さ」を短時間で評価するために用いられます」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
+  - 「そのため、採用面接では、思考の体力や課題解決の型を測るためにフェルミ推定が頻繁に用いられます」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
+  - 「これらの数値は、人口や世帯数といった一般的な統計データ、あるいは自身の経験則や常識に基づいて設定します」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
+  - 「「〇〇の統計を参考に」「業界平均では」といった出典や理由を添えることで、推定の説得力が格段に高まります」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
+  - 「合理的な仮定を置くためには、日頃から基本的な統計データや社会常識を押さえておくことが大切です」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
 - 失敗・落とし穴：
-  - 「計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「６．フェルミ推定で起こりやすい計算と説明の誤り」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「最終的に求めたい単位になるかを見ると、式の誤りに気づきやすくなります」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「実際の数値と違っていたら、推定は失敗ですか？」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「その中で多くのビジネスパーソンが、KPIや既存データといった「目に見える指標」に過度に依存する「可視化依存社会」の罠に嵌まっている」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「脳が「未知のもの」に対して拒絶反応を起こす際、特定の「心理的な罠」に嵌まっているからだ」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「罠-1：正解主義の呪縛」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「一つ目の罠は、日本の教育で植え付けられた「テストには必ず1つの絶対的な正解がある」という思い込みだ」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「罠-2：知識依存の罠」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「罠-3：計算衝動の罠」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「思考の停止を防ぐ「7つの認知バイアス」――論理の罠を回避せよ」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「以下の「心理の罠」に陥っていないか、常に客観的なメタ認知を働かせる必要がある」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「KPIや数値データなどの「目に見える」情報に注意が奪われ「目に見えない」質的な側面や、背景にあるストーリーは軽視されていく」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「使って、失敗して、組み合わせて、初めてあなたの血肉となる」（https://note.com/missiondrivencom/n/n9201e39a1296）
-  - 「コンサルティングファームの面接では、ほぼ間違いなくフェルミ推定の問題が出題されるため、事前の対策は必須です」（https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi）
+  - 「基本の考え方から実務での使い方、注意点、練習方法まで順を追って解説します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「分解の際は、要素の重複や抜けに注意します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「月間の購入頻度を年間売上の式にそのまま入れるなど、期間がそろわない計算は誤りにつながります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「数値の差だけを見て失敗と判断するのではなく、定義の違い、季節性、対象の偏り、販売方法の影響を切り分けます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「仮定と結果を記録しておけば、次の推定で同じ誤りを繰り返しにくくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「ありがちな失敗と、精度を高める対策」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「よくある失敗は、細かな計算に入る前に問いの範囲を決めないことです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「次に、仮定を増やしすぎる失敗があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「数字の根拠を説明せず、経験則を事実のように語ることも避けたい失敗です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「検証により値が変わることは、推定の失敗ではありません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「注意したいのは、フレームワークや式を当てはめること自体が目的になることです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「仮定の偏り、対象範囲のずれ、単位や期間の誤りがあれば結果は変わります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「本記事では、フェルミ推定の基本的な解法から、実践的なテクニック、よくある罠や注意点、トレーニング方法までを体系的に解説します」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
+  - 「もし推定値が常識から大きく外れている場合は、それは分解の方法や仮定値に何らかの誤りがあったサインです」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
+  - 「単純な計算ミスで答えが大きくずれることもあるため、注意が必要です」（https://note.com/careeradvisor/n/n6c0c93dc5b87）
 - 実例：
-  - 「数字を出して終わりにせず、どの前提が結果を左右するか、何を調べれば見積もりを改善できるかまで考えます」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「例えば、一日の来店人数を直接知らなくても、営業時間や時間帯別の来店人数を仮定すれば、概算できます」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「ただし、計算式が整っていても、仮定が適切でなければ結果は現実から離れます」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「同じ人が二回来店したときに、二人分として数えるかどうかで結果が変わります」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「まずは、結果に関係する主要な要素で式を作り、違いが大きそうな部分だけを分けましょう」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「例えば、飲食店なら昼と夕方で利用状況が違うかもしれません」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「この設定では、計算結果は108人です」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「４．仮定を変えて、結果がどれくらい動くかを見る」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「例えば、午後から夕方の稼働率が不確かなら、その数値だけを変えて計算し直します」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「これは、選んだ仮定を変えた場合の計算結果です」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「滞在時間など、ほかの前提も変われば、結果はこの範囲の外になる可能性があります」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「一つずつ変える比較は、どの前提が結果に影響するかを整理するためのものです」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「この条件での計算結果が260人を超えていたら、式や単位を見直す必要があります」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
-  - 「実際の結果と違っていたら、数値を合わせるためだけに仮定を変更しないようにします」（https://info-study.com/fermi-estimate-calculation-model-consulting/）
+  - 「こうした問いに、いつも精密な調査結果が用意されているとは限りません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「式に分解することで、結果を左右する要素が見えるようになります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「仮定が複数重なるため、個々の値に誤差があれば最終結果も変わります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「さらに、計算式が整っていても、要素の定義が曖昧なら結果は誤解を招きます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「最後に結果を点検し、次の判断や調査につなげます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「次に、推定結果の用途を確認します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「計算結果を検証し、次の行動を決める」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「結果が一致すること自体を正しさの証明とは考えず、異なる計算経路でも大きな矛盾がないかを調べるための点検として使います」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「ここでNやPに確認済みの情報があっても、AとBが仮定なら、結果全体は概算です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「たとえば利用率を低め・標準・高めの三つに置けば、結果がどの範囲に動くかを比較できます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「感度分析とは、ある前提を変えたときに結果がどれほど動くかを確かめる方法です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「たとえば売上の計算で、顧客数、購入頻度、単価のうち、どの値を変えると結果が大きく変化するかを比較します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「仮定と結果を記録しておけば、次の推定で同じ誤りを繰り返しにくくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「さらに、利用者を登録者で数えるのか、実際に使う人で数えるのかでも結果が変わります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
+  - 「説明に必要な最小限の要素から始め、結果が不自然なときにだけ分解を追加すると、計算を追いやすく保てます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/312）
 - 検索結果の抜粋：
   - 「フェルミ推定 の解き方やメリットを解説！活用の注意点は？ — フェルミ推定 の解き方やメリットを解説！活用の注意点は？ クロス・マーケティング https://www.cross-m.co.jp > marketing > mkc20260925」（https://www.cross-m.co.jp/column/marketing/mkc20260925）
 
@@ -13151,9 +13151,9 @@
   - 「Since then, various intelligence grading systems have been developed and used by different organisations. For example:」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
 - 検索結果の抜粋：
   - 「Embracing Grading, Handling, and Dissemination Practices in OSINTPresentation - Local Government AssociationCompleting an intelligence report | College of PolicingIntelligence Management and Gradings - BVI FSCCompleting an intelligence report — Learning | BlueLineHubOSINT Handbook 2026 | The OSINT VaultOSINT Methodology Framework | Intelligence Analysis — To enhance their methods, OSINT investigat」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
 
 ## データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）（data journalism editors checklist verify surprising results data diary backstop）
 - 文脈：突き合わせ
@@ -14848,21 +14848,21 @@
   - 「ment, prices, costs, profits, money, and credit. The estimates are conservative」（https://www.nber.org/system/files/chapters/c10382/c10382.pdf）
   - 「13. These are rough estimates, based on simple methods applicable to large volumes of data at」（https://www.nber.org/system/files/chapters/c10382/c10382.pdf）
 - 一次情報の探し方：
+  - 「秋田県企画振興部 調査統計課 調整・解析チーム」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「新規求人数 -0.47 ２か月連続」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「有効求人倍率 1.55 ３か月連続 百貨店・スーパー販売額 -0.29 ２か月ぶり」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「(２) 先行指数採用系列の寄与度」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「１ 新規求人数 前月差 20.60 -7.20 -16.90 25.10 -12.40 -4.70」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「(２) 一致指数採用系列の寄与度」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「１ 有効求人倍率 前月差 0.01 -0.02 -0.06 0.00 0.00 0.03」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「(２) 遅行指数採用系列の寄与度」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「1 新規求人数 (％) -5.2 -11.3 -15.5 -6.7 -5.3 -15.4 5.2 -2.0 -18.9 6.2 -6.2 -10.9」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
+  - 「1 有効求人倍率 (倍) 1.32 1.29 1.28 1.28 1.27 1.31 1.32 1.30 1.24 1.24 1.24 1.27」（https://www.pref.akita.lg.jp/uploads/public/archive_0000000159_00/keikidokoR0609.pdf）
   - 「1．統計の目的」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
   - 「CIとDIは共通の指標を採用しており、採用系列数は、先行指数11、一致指数10、遅行指数9の30系列である」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
   - 「（2017年1月分以降、「規模別製造工業生産指数」（中小企業庁）公表休止のため、一致指数において「中小企業出荷指数（製造業）」を採用系列から除外）」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
   - 「採用系列は概ねひとつの山もしくは谷が経過するごとに見直しを行っており、現行系列は、第16循環の景気の山の暫定設定時（2020年7月）に選定され、2021年１月分から採用された」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
   - 「毎月の統計表には、足下の基調の変化をつかみやすい3か月後方移動平均と、足下の基調の変化が定着しつつあることを確認する7か月後方移動平均をあわせて掲載している」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「DIは採用系列のうち改善している指標の割合のことで、景気の各経済部門への波及の度合いを表す」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「DIは景気の各経済部門への波及の度合いを表す指標であり、各採用系列が大幅に拡張しようと、小幅に拡張しようと、拡張系列数の割合が同じならば同じDIが計測される」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「CIは景気の強弱を定量的に計測する指標であり、DIが同じ数値で計測されたとしても、各採用系列が大幅に拡張していればCIも大幅に上昇し、各採用系列が小幅に拡張しているならばCIも小幅に上昇する」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「このように、CIの変化幅そのものからは各経済部門への波及度合いの相違を把握することが難しいため、CIの変化幅に対する各採用系列の寄与度やDIをあわせて利用するのが望ましい」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「3．統計の作成方法」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「1.採用系列を選択する」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「(2)統計の継続性・信頼性」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「(6)統計の速報性」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「2.各採用系列の前月と比べた変量を算出する」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
-  - 「各採用系列について、対称変化率（注1）を求める」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）
 - 失敗・落とし穴：
   - 「Fixed basket may not reflect actual consumer spending patterns; substitution bias」（https://www.varsitytutors.com/learner/subjects/securities-industry-essentials-sie/lessons/interpret-economic-indicators）
   - 「DIは、景気の拡張が経済活動のより多くの分野に浸透していったことを示す指標であり、景気拡張が加速していることを示すものではないことに注意が必要である」（https://www.esri.cao.go.jp/jp/stat/di/di3.html）

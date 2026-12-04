@@ -1,0 +1,494 @@
+{
+ "name": "IHI原動機",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T02:07:44.921223+00:00",
+ "official_url": "https://www.ihi.co.jp/ips/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "chat-suppressed-until",
+    "url": "https://www.ihi.co.jp/ips/",
+    "pass": 1
+   },
+   {
+    "quote": "chat-suppressed-until_03584de2_1",
+    "url": "https://www.ihi.co.jp/ips/",
+    "pass": 1
+   },
+   {
+    "quote": "_bownow_prod3_session",
+    "url": "https://www.ihi.co.jp/ips/",
+    "pass": 1
+   },
+   {
+    "quote": "この情報は、Rubicon Projectのサービスを利用するウェブサイト上の広告を最適化するために使用されます",
+    "url": "https://www.ihi.co.jp/ips/",
+    "pass": 1
+   },
+   {
+    "quote": "[#IABV2_BODY_PREFERENCE_INTRO#]",
+    "url": "https://www.ihi.co.jp/ips/",
+    "pass": 1
+   },
+   {
+    "quote": "Environment Protection Committee)は、2023",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（https://www.toukansoku.co.jp/products/shuuki6.html），",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本石油株式会社 新潟鐵工所創設 1895年",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社新潟鐵工所設立（日本石油株式会社より分離独立） 1910年",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本初の舶用ディーゼルエンジンを開発 1919年",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "新潟原動機株式会社設立，新潟鐵工所の原動機事業を承継 2003年",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ＩＨＩ原動機発足 2019年",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本初の舶用ディーゼルエンジン M4Z型機関(100PS)",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本は、2020年10月に2050年カーボンニュートラルを目指すことを宣言し、これを踏まえ経済産",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出典：（株）東京環境測定センターホームページ",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出典：日本海事協会様 Class NKインサイト",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "おける日本海事クラスターの競争力維持・向上を目的とし",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジャパンエンジンコーポレーション様",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "プロジェクト管理、造船設計、法令遵守日本郵船様",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "課題となる中で，IHI原動機では常に日本の舶用業界の環境対策をリードしてきた",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "写真提供：日本郵船様 写真提供：日本郵船様",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本海事協会様の承認試験、NOx承認試験、お",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社IHI原動機 — 産業用、船舶用、陸用とさまざまなエンジンの開発。船舶用エンジン・プロペラの開発・製造において強みを発揮。IHI原動機の製品や会社情報をお伝えします。",
+    "url": "https://www.ihi.co.jp/ips/indexj.html",
+    "pass": 3
+   },
+   {
+    "quote": "納入事例 | 株式会社IHI原動機 — IHI原動機の納入事例のページです。産業用、船舶用、陸用とさまざまなエンジンの開発。船舶用エンジン・プロペラの開発・製造において強みを発揮。",
+    "url": "https://www.ihi.co.jp/ips/case/land.html",
+    "pass": 3
+   },
+   {
+    "quote": "6000kW級…IHI原動機が陸用アンモニア発電実証、来年度商用販売へ（ニ... — IHI原動機は6000キロワット級アンモニア燃料レシプロエンジンを中心とした陸用発電実証試験プラント（写真）の稼働を開始した。群馬県太田市に ...",
+    "url": "https://news.yahoo.co.jp/articles/d912fb8cc1b2ffca9a038fba5e60369495ef6ec4",
+    "pass": 3
+   },
+   {
+    "quote": "4 【株式会社IHI原動機】 舶用アンモニア燃料機関 — IHI原動機の沿革 1895年 日本石油株式会社 新潟鐵工所創設 1910年 株式会社新潟鐵工所設立(日本石油株式会社より分離独立) 1919年 日本初の舶用ディーゼルエンジンを開発 2003年 新潟原動機株式会社設立, 新潟鐵工所の原動機事業を承継 2019年 株式会社 I H I 原動 ...",
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "IHI原動機、アンモニア燃料レシプロエンジンの陸用発電実証を開始、20... — Jul 15, 2026 · IHI は7月15日、グループの IHI原動機 （東京都千代田区）が、群馬県太田市の太田工場に6,000kW級アンモニア燃料レシプロエンジンを中核とする陸用発電実証試験プラントを設置し、稼働を開始したと発表した。舶用アンモニア燃料機関で培った技術を展開し、アンモニア燃料比率および温室効果 ...",
+    "url": "https://kikai-news.net/2026/07/15/ihi原動機、アンモニア燃料レシプロエンジンの陸/",
+    "pass": 3
+   },
+   {
+    "quote": "IHI原動機 - Wikiwand — IHI原動機 （アイ・エイチ・アイげんどうき、 IHI Power Systems Co., Ltd.）は、 東京都 千代田区 外神田 にある舶用・陸用・車両用の ディーゼルエンジン ・ ガスタービン ・ Z型推進装置 などの製造・販売を行う IHI グループの企業である。",
+    "url": "https://www.wikiwand.com/ja/IHI原動機",
+    "pass": 3
+   },
+   {
+    "quote": "IHI Corporation Revenue, Funding & Valuation株式会社IHI原動機 | 決算公告（2026年6月26日掲載） | 開示ワイヤーIHI Revenue, Funding & ValuationIHI – Valuation, Revenue & Market Scope – 2026 – EnterpriseIHI原動機: Financials, Revenue & Company Profile | Firmnavi — IHI Corporation has revenue of $10,856,800,000, estimated valuation of $34,741,700,000. Find contacts and company information on Prospeo. Jun 26, 2026 · 株式会社IHI原動機 決算",
+    "url": "https://prospeo.io/c/ihi-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHI原動機 | 決算公告（2026年6月26日掲載） | 開示ワイヤー — Jun 26, 2026 · 株式会社IHI原動機 決算公告 第24期 企業ページを見る → 決算末日 2026年3月31日 代表者（公告記載） 代表取締役社長 保坂 知洋 製造業 ・ 東京都 売上高 894.7億円 +14.9% 営業損益 66.7億円 +68.6%",
+    "url": "https://kaijiwire.jp/kokoku/01a077f0-cc93-7a4f-a3d9-d339723f6713",
+    "pass": 3
+   },
+   {
+    "quote": "IHI Revenue, Funding & ValuationIHI – Valuation, Revenue & Market Scope – 2026 – EnterpriseIHI原動機: Financials, Revenue & Company Profile | Firmnavi — IHI has revenue of $85,800,000, estimated valuation of $274,500,000. Find contacts and company information on Prospeo. IHI stands out with estimated revenue of $468.7M, team of around 1200+ employees while headquartered in Boston, staying ahead throu",
+    "url": "https://prospeo.io/c/ihi-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "IHI原動機: Financials, Revenue & Company Profile | Firmnavi — 株式会社IHI原動機 financials: FY2026 net assets ¥30.4 billion, capital ¥3 billion, total assets ¥83.25 billion. Transportation Equipment company in Tokyo, Japan.",
+    "url": "https://firmnavi.com/en/companies/g144-787",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社IHI on X: \"こんにちは。IHI原動機です。 これまで9回に渡り... こんにちは。 IHI原動機です。 これまで9回に渡り、#もっとIHI原動機 キャンペーンと題し、IHI原動機のことをご紹介してきました。 最終回となる第10回では、IHI原動機で取り組んでいるゼロエミッション化推進のアンモニア事業についてご紹介します。",
+    "url": "https://x.com/IHI_ad/status/2038863353721110849",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHI on X: \"\\ #もっとIHI原動機 キャンペーン／ 第9回目は、... \\📢#もっとIHI原動機 キャンペーン／ 第9回目は、非常用ガスタービンをご紹介します。 ガスタービンはコンパクトなエンジンから大きな出力を出せる原動機で、排気ガスが比較的クリーンであること、騒音や振動が少ないことが大きな特長です。",
+    "url": "https://x.com/IHI_ad/status/2031675802086187166",
+    "pass": 3
+   },
+   {
+    "quote": "穂積昌信 ｜群馬県太田市長 on X: \"株式会社IHI原動機太田工場を視察... 株式会社IHI原動機太田工場を視察。 船舶用エンジン、発電用エンジンの開発現場を見ましたが、多くの社員の熱意と工夫に刺激を受けました。アンモニアを燃料とする国産エンジン等の開発にも取り組んでいます。 「ものづくりのまち」として、このような挑戦を後押しし、魅力的な ...",
+    "url": "https://x.com/hozumi_masanobu/status/2046760249097646117",
+    "pass": 3
+   },
+   {
+    "quote": "これまでの全10回の投稿で、IHI原動機の仕事について少しでも興味を持... これまでの全10回の投稿で、IHI原動機の仕事について少しでも興味を持って頂いた方に朗報です！ IHI原動機の採用ホームページが生まれ変わりました！🙌 株式会社IHI@IHI_ad",
+    "url": "https://x.com/IHI_ad/status/2038863356111831216",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHI on X: \"こんにちは。IHI原動機です。 これまで9回に渡り... Mar 31, 2026 · これまでの全10回の投稿で、IHI原動機の仕事について少しでも興味を持って頂いた方に朗報です！ IHI原動機の採用ホームページが生まれ変わりました！🙌 Show more",
+    "url": "https://x.com/IHI_ad/status/2038863353721110849",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hiroki Okaguchi - Facebook About Work Works at 株式会社ihi原動機 July 1, 2019 - Present Works at 新潟原動機 February 2005 - Present Former エンジン整備 at ニイガタ原動機サービス April 1, 1993 - February 14, 2005 College No schools to show High school Went to 長崎県立壱岐商業高等学校 Class of 1993",
+    "url": "https://www.facebook.com/hiroki.okaguchi/videos/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ihi.co.jp/ips/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://news.yahoo.co.jp/articles/d912fb8cc1b2ffca9a038fba5e60369495ef6ec4",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh-tw/IHI",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/IHI",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/environmental-resources-management-erm/case-study/ihi-corporation-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/ihi-corporation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/white-label-reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ihi-corporation-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaijiwire.jp/kokoku/01a077f0-cc93-7a4f-a3d9-d339723f6713",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ihi-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ihi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/IHI_ad/status/2038863353721110849",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IHI_ad/status/2031675802086187166",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hozumi_masanobu/status/2046760249097646117",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hiroki.okaguchi/videos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IHI_ad/status/2038863356111831216",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IHI_ad/status/2038863353721110849",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IHI原動機 日本 導入",
+   "results": [
+    "https://www.ihi.co.jp/ips/indexj.html",
+    "https://www.ihi.co.jp/ips/case/land.html",
+    "https://news.yahoo.co.jp/articles/d912fb8cc1b2ffca9a038fba5e60369495ef6ec4",
+    "https://www.pa.thr.mlit.go.jp/sendaigicho/140/202504-202603/2025101001/R7_PAT_program_04.pdf",
+    "https://kikai-news.net/2026/07/15/ihi原動機、アンモニア燃料レシプロエンジンの陸/",
+    "https://www.lnews.jp/2026/11/s1118104.html",
+    "https://www.nyk.com/stories/04/01/20250514.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IHI原動機 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "IHI原動機 Japan",
+   "results": [
+    "https://zh.wikipedia.org/zh-tw/IHI",
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://ja.wikipedia.org/wiki/IHI",
+    "https://www.ihi.co.jp/ips/indexj.html",
+    "https://www.wikiwand.com/ja/IHI原動機",
+    "https://ja.wikid.org/IHI原動機",
+    "https://www.ihi.co.jp/ips/english/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IHI原動機 manufacturing customer case study",
+   "results": [
+    "https://www.ihi.co.jp/ips/case/land.html",
+    "https://www.ihi.co.jp/ips/indexj.html",
+    "https://www.casestudies.com/company/environmental-resources-management-erm/case-study/ihi-corporation-customer-case-study",
+    "https://www.casestudies.com/customer/ihi-corporation",
+    "https://www.ifm.eng.cam.ac.uk/uploads/Roadmapping/IHI_Case_Study_-_final.pdf",
+    "https://ansys.synopsys.com/resource-center/case-study/ihi",
+    "https://www.science.co.jp/en/case/ihi/manual/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IHI原動機 white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://botpenguin.com/blogs/white-label-reseller-program",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://suitedash.com/reseller-program/",
+    "https://www.aitheon.com/reseller",
+    "https://airesellerprogram.com/",
+    "https://reply.io/blog/best-saas-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IHI原動機 founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/ihi-corporation-revenue",
+    "https://kaijiwire.jp/kokoku/01a077f0-cc93-7a4f-a3d9-d339723f6713",
+    "https://prospeo.io/c/ihi-revenue",
+    "https://compworth.com/company/ihi",
+    "https://firmnavi.com/en/companies/g144-787",
+    "https://www.ihi.co.jp/en/ir/financial_performance/",
+    "https://www.ihi.co.jp/en/ir/library/statements/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com IHI原動機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com IHI原動機",
+   "results": [
+    "https://x.com/IHI_ad/status/2038863353721110849",
+    "https://x.com/IHI_ad/status/2031675802086187166",
+    "https://x.com/hozumi_masanobu/status/2046760249097646117",
+    "https://x.com/IHI_ad/status/2027174339213242429",
+    "https://x.com/IHI_ad",
+    "https://x.com/hopperengine/status/2084118173759263080",
+    "https://x.com/hopperengine/status/1267997660172017665"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com IHI原動機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com IHI原動機",
+   "results": [
+    "https://www.facebook.com/hiroki.okaguchi/videos/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/ihibkk/",
+    "https://www.facebook.com/tetsushi.yamada.39/",
+    "https://www.facebook.com/ihiturboph/",
+    "https://www.facebook.com/nedo.fb/posts/nedoニュースリリース-ihi-原動機がnedo-事業で開発したアンモニア燃料で駆動する船舶用エンジンで第60-回機械振興賞経済産業大臣賞を受賞しました海運業/921637843567136/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IHI原動機 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "IHI原動機 X 投稿",
+   "results": [
+    "https://x.com/IHI_ad/status/2038863356111831216",
+    "https://x.com/IHI_ad/status/2038863353721110849",
+    "https://www.ihi.co.jp/ips/indexj.html",
+    "https://www.ihi.co.jp/ips/press.html",
+    "https://companydata.tsujigawa.com/company2/9010001081674/",
+    "https://toyokeizai.net/articles/-/750778?display=b",
+    "https://www.mlit.go.jp/maritime/content/001897926.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

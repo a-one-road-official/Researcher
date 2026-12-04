@@ -1,0 +1,1756 @@
+{
+ "name": "CGTECH",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite manufacturing equipment｜未接触",
+ "researched_at": "2026-12-04T02:31:34.163825+00:00",
+ "official_url": "https://vericut.com/",
+ "identified_by": "search:ddgs:google:CGTECH",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Show submenu for Products",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Machine Probing",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Composite Programming",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing™",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Post Processor",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Post-Processor",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A cleaner interface, a new Optimization Control Bar, and AI guidance at the press of F2. Just optimize, then show exactly how much you saved.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Idle machines, damaged tools, costly collisions, scrapped parts, lengthy prove-outs, wasted material. All these and more cost manufacturers like you valuable time and money.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut’s renowned CNC simulation software relieves your production efforts from frustration. How? By simulating your entire CNC production process to ensure every cut you make is the right one.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut software helps the globe’s leading manufacturers unleash efficiencies across their entire manufacturing process.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The tool design, fixture design, and CAM programming were completely checked and optimized in Vericut.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a result, time wasn’t wasted on manual prove-outs, and the very first part met the desired requirements in terms of surface and geometric quality.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“MAN Energy Solutions: Using Vericut, we immediately reduced our prove-out times from 8 hours to 2 hours, which has increased the shop floor’s capacity.”",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "So, we need to know precisely what is happening in the machine.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut machine simulation gives us the certainty that our programs are right the first time.”",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“At RO-RA, we simulate every NC program with Vericut before it runs on the real machine – and now crashes are a thing of the past.”",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We have been a customer to Vericut for almost 10 years and the reason for that is we are really keen on getting stable processes.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance your process today.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our CNC simulation software works alongside your existing CAD/CAM system, NC program, and manufacturing process - making machining easier than ever before.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Existing Vericut users can take advantage of our software support shop. It’s loaded with great training resources and Tech Tips to help take your CNC machining efforts to the next level.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut prides itself on delivering service that’s as superior as our software. That’s why our expert team of Technical Support Engineers is always on hand to answer your questions - no matter how big or small.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Products",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Machine Probing",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Composite Programming",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing™",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Post Processor",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Post-Processor",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Partnerships for every machine tool builder and CAD/CAM provider",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut CNC simulation software is tightly integrated with all CAM and tooling systems, and all leading machine tool manufacturers, to help you create the most efficient NC programs for your operation.",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Technology Partner Program",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut’s wide range of pre-existing CAD/CAM software interfaces makes it easier for you to verify a single operation, several operations, or an entire set of complete NC programs.",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "For a seamless simulation, all your stock, fixture, and design geometries will be automatically transferred to Vericut in the correct orientation, along with your NC program, tooling, machine & control data and other simulation parameters.",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Plus, with our long list of fully integrated CNC machine tooling partners, CGTech is able to provide VMCs for many of the leading Machine Tool Builders.",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut prides itself on delivering service that’s as superior as our software.",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Products",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Machine Probing",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Composite Programming",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing™",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Post Processor",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Post-Processor",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Our people are creators, problem-solvers, and above all else, changemakers.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Best team in the world with world-class products, that really bring a huge value to our customers. I love my job and my co-workers. Fact!",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Brilliant place to work, great product and great people!",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Marketing - Vericut",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "CGTech, headquartered in the USA, provides global support to Vericut users through our worldwide team.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "No. 9/36, Vaishnavi Sapphire Centre",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of live demonstrations and discussions, and meet like-minded Vericut users who are striving to get the most from their CNC production efforts.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Access the latest news, press releases, and Vericut software innovations right here.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Optimizer 3.0 makes NC program optimization easier to use and prove.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut to Showcase Composite Programming and Simulation at CAMX 2026.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut prides itself on delivering service that’s as superior as our software.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Products",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Machine Probing",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Composite Programming",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing™",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Post Processor",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Post-Processing",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Vericut’s powerful CNC verification, simulation and analysis software creates an identical digital twin of your machine, allowing you to take your manufacturing efforts to the next level.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Simulation Software",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For over 35 years, CNC manufacturers have chosen Vericut software to make their lives easier.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Idle machines, damaged tools, costly collisions, scrapped parts, lengthy prove-outs, wasted material. All these and more cost manufacturers like you valuable time and money.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut software helps the globe’s leading manufacturers unleash efficiencies across their entire manufacturing process.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“MAN Energy Solutions: Using Vericut, we immediately reduced our prove-out times from 8 hours to 2 hours, which has increased the shop floor’s capacity.”",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our CNC simulation software works alongside your existing CAD/CAM system, NC program, and manufacturing process - making machining easier than ever before.",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut’s powerful CNC verification, simulation and analysis software creates an identical digital twin of your machine, allowing you to take your manufacturing efforts to the next level.",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Simulation Software",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut CNC simulation software is tightly integrated with all CAM and tooling systems, and all leading machine tool manufacturers, to help you create the most efficient NC programs for your operation.",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovations",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut’s powerful CNC verification, simulation and analysis software creates an identical digital twin of your machine, allowing you to take your manufacturing efforts to the next level.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Simulation Software",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Polo Industrial, lote 3, Quadra A",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut’s powerful CNC verification, simulation and analysis software creates an identical digital twin of your machine, allowing you to take your manufacturing efforts to the next level.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Simulation Software",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "It’s home to a collaborative team of engineering experts who innovate and create to shape the future of manufacturing once and for all. And we think you should be among them.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting our customers' processes and bottom lines is our No.1 priority. We work tirelessly to protect shop floors and give employees the confidence to make the right cut every time—even when parts are being run for the first time.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "7+ years of progressive B2B technical sales experience, ideally within manufacturing, industrial software, or engineering solutions.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Proven B2B technical sales experience, ideally in manufacturing or industrial software",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Identify and evaluate strategic partnerships with cutting-tool manufacturers, material suppliers, machine-tool builders, and CAM vendors to expand product capabilities and market reach.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Bachelor's degree in Engineering, Computer Science, Manufacturing Technology, or a related field preferred.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Minimum of 4 years of experience in CNC programming, machining, or closely related manufacturing applications.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Familiarity with physics-based cutting-force modeling, machining optimization, or advanced manufacturing technologies.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Experience with UX research, user-centered design, or workflow evaluation for technical and industrial applications.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Experience working directly with industrial customers, field engineering teams, or technical sales organizations.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "is a leading software development company at the forefront of simulation technology for manufacturing. Established in 1988, we have continuously evolved our core product, Vericut, to remain an industry leader. We serve customers worldwide across a wide range of industries, with a strong presence in aerospace, automotive, and medical manufacturing.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Sandvik, Intelligent Manufacturing",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing touches nearly every aspect of our daily lives. At Vericut, we bring cutting-edge technology into real-world production environments, helping organizations optimize processes, improve accuracy, increase efficiency, and drive sustainability.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Joining Vericut means becoming part of a collaborative, innovative team that is shaping the future of manufacturing. We are problem-solvers, critical thinkers, and creators who take pride in making an impact. With offices around the globe, we continue to grow and are always looking for talented individuals to join our dynamic team.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "This position leads the U.S. Composites Applications Engineering team, ensuring high-quality technical delivery across customer engagements. The role combines people leadership with expertise in VCP/VCS, AFP, post-processing, complex machine configurations, and related manufacturing technologies.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Represent Vericut Composites capabilities credibly with engineering, manufacturing, and customer decision-makers, adapting technical depth to the audience.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Bachelor’s degree in Mechanical Engineering, Manufacturing Engineering, Industrial Engineering, Computer Science, or a related technical field; or equivalent practical experience such as machining, CNC operation, technical vocational training, or relevant manufacturing experience.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "5+ years of experience in manufacturing, engineering software, Applications Engineering, or a related technical environment.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Strong knowledge of Vericut Composites Programming (VCP) and Vericut Composites Simulation (VCS), or demonstrated experience with comparable composites manufacturing programming and simulation technologies.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Strong understanding of Automated Fiber Placement (AFP) processes and associated CNC or robotic manufacturing workflows.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Proficiency in Python, with experience developing or supporting post-processors, automation, or other manufacturing software applications.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Working knowledge of CAD/CAM technologies and their integration with programming, simulation, and manufacturing workflows.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Strong customer-facing communication skills with the ability to translate complex technical concepts for engineering, manufacturing, commercial, and leadership audiences.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "CNC Simulation for Defense Manufacturing: Vericut USA",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut’s powerful CNC verification, simulation and analysis software creates an identical digital twin of your machine, allowing you to take your manufacturing efforts to the next level.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Simulation Software",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Defense manufacturing",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "CNC Simulation Software for Defense Manufacturing.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "That’s where Vericut CNC simulation software comes in. By eliminating risk before it can reach the shop floor, Vericut ensures every field-ready part you manufacture performs as intended.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What challenges do defense manufacturers face?",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Titanium, Inconel, hardened steels and exotic alloys are common in defense manufacturing, but are exhausting on tools, and challenging to cut efficiently.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "CNC simulation software like Vericut tackles the high stakes of defense manufacturing by uniting true G-code verification with advanced optimization and digital twin accuracy. It reads",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "and runs your real post-processed code—not an approximation—so what you verify virtually behaves exactly as it will on the shop floor.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Benefits for defense manufacturing.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Every verified NC program in Vericut translates directly into measurable value for defense manufacturers.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "All simulation runs produce a verification record, supporting the stringent compliance associated with defense manufacturing challenges.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With reduced cycle times, extended tool life, and fewer scrapped parts, defense manufacturers can achieve significant savings.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Defense manufacturing spans an extraordinary range of components—from aircraft frames and ship systems to advanced weapons platforms and hybrid assemblies.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "For both aerospace and defense manufacturing",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Even advanced composite manufacturing",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Defense Manufacturing FAQs.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Defense manufacturing demands absolute precision, safety, and repeatability. Vericut verifies real G-code against an exact digital twin of your CNC machine, ensuring every program runs correctly before metal is cut—reducing risk, cost, and downtime.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What types of defense manufacturing applications can Vericut support?",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "From aerospace and defense manufacturing to naval systems, land vehicles, and advanced weapon assemblies, Vericut simulates and verifies machining for every component—no matter how complex or critical.",
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "(Machining Centers) Starrag Group",
+    "url": "https://vericut.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of something more.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re ready to be part of something more, we’re ready for your application.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of live demonstrations and discussions, and meet like-minded Vericut users who are striving to get the most from their CNC production efforts.",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting our customers' processes and bottom lines is our No.1 priority. We work tirelessly to protect shop floors and give employees the confidence to make the right cut every time—even when parts are being run for the first time.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Medical, Dental, and Vision insurance for employees",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Evaluate market potential, commercial viability, and business cases for new product capabilities, services, and revenue opportunities, including OaaS and optimization data services.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Recommend pricing, packaging, licensing, and subscription models to strengthen competitive positioning, drive revenue growth, and accelerate customer adoption.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Joining Vericut means becoming part of a collaborative, innovative team that is shaping the future of manufacturing. We are problem-solvers, critical thinkers, and creators who take pride in making an impact. With offices around the globe, we continue to grow and are always looking for talented individuals to join our dynamic team.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Acquisition & Recruitment Support",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Demonstrated experience leading technical projects, mentoring technical employees, or managing technical teams.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Starrag cuts stator segment machining time by 20% in a demonstration",
+    "url": "https://vericut.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Very little. Most Vericut installations and training sessions can be carried out alongside normal machining operations.",
+    "url": "https://vericut.com/solutions/roi-timeline",
+    "pass": 1
+   },
+   {
+    "quote": "Now part of the Vericut CNC software suite, Icam Post bridges the gap between CAM programming and CNC execution.",
+    "url": "https://vericut.com/solutions/icam",
+    "pass": 1
+   },
+   {
+    "quote": "A CNC post-processor converts CAM output into machine-readable NC code. But for modern manufacturers, generating code is only one part of the challenge.",
+    "url": "https://vericut.com/solutions/icam",
+    "pass": 1
+   },
+   {
+    "quote": "Icam Post and Vericut now work as part of a connected CNC manufacturing software ecosystem. Together, they help manufacturers improve processes from post-processing through to simulation, verification, optimization, and production.",
+    "url": "https://vericut.com/solutions/icam",
+    "pass": 1
+   },
+   {
+    "quote": "Is Icam part of Vericut?",
+    "url": "https://vericut.com/solutions/icam",
+    "pass": 1
+   },
+   {
+    "quote": "It certainly is. Icam technology is now proudly part of the Vericut product ecosystem. This brings Icam’s post-processing and optimization capabilities closer to Vericut’s CNC simulation, verification, and optimization technologies.",
+    "url": "https://vericut.com/solutions/icam",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, Icam optimization tools such as SmartPATH™ and SmartCUT™ are designed to reduce inefficient motion, eliminate air cuts, and improve feed-rate behaviour. When used as part of a connected workflow, Icam and Vericut can help improve machining efficiency and reduce cycle time.",
+    "url": "https://vericut.com/solutions/icam",
+    "pass": 1
+   },
+   {
+    "quote": "Before CNC simulation, prove-outs carried real risk.",
+    "url": "https://vericut.com/company/vericut-history",
+    "pass": 1
+   },
+   {
+    "quote": "Because modern manufacturing demands greater speed, autonomy, precision, and confidence. That means simulation and verification are no longer optional steps - they are an essential part of how leading manufacturers reduce risk and improve throughput.",
+    "url": "https://vericut.com/company/vericut-history",
+    "pass": 1
+   },
+   {
+    "quote": "model with 15 pallets was the first to arrive, followed by two five-axis vertical models,",
+    "url": "https://vericut.com/hubfs/Wes%20Engineering%20Solutions.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "\"When a new job arrives, we decide on the",
+    "url": "https://vericut.com/hubfs/Wes%20Engineering%20Solutions.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "WES Engineering Solutions carries accreditations for ISO 9001 and the AS9100 quality",
+    "url": "https://vericut.com/hubfs/Wes%20Engineering%20Solutions.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "that manufacturers increasingly consider as part of",
+    "url": "https://vericut.com/hubfs/Virtual%20Manufacturing%20UK.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "CGTech: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Technology Partner Program",
+    "url": "https://vericut.com/solutions/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Internal Reseller & Channel Collaboration",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Serve as the regional lead for managing internal resellers authorized to sell Vericut products within a shared commercial framework.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Guide internal resellers through onboarding, training, sales enablement, and compliance with Vericut’s product and licensing standards.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Oversee reseller levels and performance expectations (e.g., sales facilitation, technical training readiness, first-level support responsibilities).",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Set growth targets for internal resellers and monitor their progress through formal KPIs and periodic performance evaluations.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Partner & OEM Relationship Development",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "3–5 years of experience engaging or managing channel partners, resellers, or OEM relationships strongly preferred.",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Experience with channel or reseller management and partner enablement",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "Background working with OEMs or industry ecosystem partners",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   },
+   {
+    "quote": "3-5 years of experience engaging or managing channel partners, resellers, or OEM relationships strongly preferred",
+    "url": "https://vericut.com/company/career-opportunities",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Tokyo, Japan 171-0021",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "info.japan@cgtech.com",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "support.japan@cgtech.com",
+    "url": "https://vericut.com/company/about-vericut",
+    "pass": 1
+   },
+   {
+    "quote": "Vericut Japan Celebrates 20 Years of Supporting Precision Manufacturing Excellence.",
+    "url": "https://vericut.com/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "〒171-0021 東京都豊島区西池袋1-5-3 エルグビル3F",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Printed in the Japan.",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "常に高 く 、 代理店も継続し て扱 っ ており ま す",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "川崎重工業株式会社 ..................... 4",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タ ンガロイ ...................... 6",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社牧野フ ラ イ ス製作所 ............... 7",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社神戸製鋼所 ..................... 8",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "HILLTOP株式会社 ...................... 9",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社信和 ......................... 10",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 .................... 11",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "川崎重工業株式会社 .................... 12",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "リ ョ ービ株式会社 ....................... 13",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "山形カシオ株式会社 ..................... 14",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社信和 ......................... 16",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 .................... 17",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "安田工業株式会社 ...................... 18",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "竹田サン テ ッ ク株式会社 .................. 19",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "三菱マテ リ アル株式会社 .................. 20",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イ マオ コーポ レーシ ョ ン ............ 21",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "美濃工業株式会社 ...................... 22",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 .................... 23",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "画像提供 : 川崎重工業株式会社同部署の VERICUT オペレーター",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本における鉄道車両製造のトップメーカーとして、",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "画像提供 : 株式会社タンガロイ画像提供 : 株式会社タンガロイ",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "画像提供 : 株式会社牧野フライス製作所画像提供 : 株式会社牧野フライス製作所",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例集】ユーザーが語る、Vericutの魅力 | CGTech - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/vericut/product/detail/2000613125/",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例集】ユーザーが語る、Vericutの魅力",
+    "url": "https://pr.mono.ipros.com/vericut/product/detail/2000613125/",
+    "pass": 3
+   },
+   {
+    "quote": "ベリカット｜マシンシミュレーション -- CGTech JAPAN",
+    "url": "https://main.vericut.jp/vericut/vericut_machinesimu.html",
+    "pass": 3
+   },
+   {
+    "quote": "【 東京 】 東京都豊島区西池袋1-5-3 エルグビル3F",
+    "url": "https://main.vericut.jp/vericut/vericut_machinesimu.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Looking to secure a Vericut maintenance package? Contact us today.",
+    "url": "https://vericut.com/solutions/roi-timeline",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to implement Vericut CNC simulation software in your business? Contact us to get started.",
+    "url": "https://vericut.com/solutions/roi-timeline",
+    "pass": 1
+   },
+   {
+    "quote": "We highly recommend maintaining a steady internet connection to ensure you always receive emails and notifications about installations, system updates, and support.",
+    "url": "https://vericut.com/company/support/software-update",
+    "pass": 1
+   },
+   {
+    "quote": "info@cgtech.co.jp https://vericut.jp",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*For more details, please refer to the PDF document or feel free to contact us.",
+    "url": "https://pr.mono.ipros.com/en/vericut/product/detail/2000613125/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://pr.mono.ipros.com/en/vericut/product/detail/2000613125/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please refer to the PDF document or feel free to contact us.",
+    "url": "https://pr.mono.ipros.com/en/vericut/product/detail/2000613125/",
+    "pass": 3
+   },
+   {
+    "quote": "*For more details, please refer to the PDF document or feel free to contact us.",
+    "url": "https://mono.ipros.com/en/product/detail/2000614876/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please refer to the PDF document or feel free to contact us.",
+    "url": "https://mono.ipros.com/en/product/detail/2000614876/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://mono.ipros.com/en/product/detail/2000614876/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "資料集 | Vericut | 株式会社CGTech — 資料： 最新の資料をご覧ください。 CGTechの資料集には、製品カタログ、Vericutエキスパートによるブログ、実践的なガイドが豊富に揃っており、ソフトウェアを最大限に活用し、モノづくり業界で常に一歩先を行くための情報をご提供しています。",
+    "url": "https://vericut.com/ja-jp/resources",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Japan on X: \"加工品質向上や時間短縮は？ VUE 2026では、世界... — Aug 31, 2026 · カリフォルニア州、ロサンゼルスの南に位置するアーバインに本社を置くCGTechは、製造業向けのNCシミュレーション・検証・最適化ソフトウェアの専門企業であり、同分野の世界的なリーディング・カンパニーです。 1988年の創業以来、当社の製品Vericutは、あらゆる産業分野で業界標準となって ...",
+    "url": "https://x.com/CGTechJapan/status/2094568614301249739",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech - ai-sols.co.jp — CGTechのVERICUTを導入することで 作業効率を改善させた事例を紹介します。 VERICUT (ベリカット) の “仮想機械” によるシミュレーションで、実機の事故を防止!",
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例集】ユーザーが語る、Vericutの魅力 | CGTech - Powered by... — CGTech の【導入事例集】ユーザーが語る、Vericutの魅力 の技術や価格情報などをご紹介。Vericutの“仮想機械”によるシミュレーションで、実機の事故を防止！多数の事例を掲載！ 応相談 応相談。",
+    "url": "https://pr.mono.ipros.com/vericut/product/detail/2000613125/",
+    "pass": 3
+   },
+   {
+    "quote": "ホーム | Vericut | 株式会社CGTech — 高精度なCNCシミュレーションと信頼のサービスで、製造業の効率向上を実現するVericutの最新バージョンを体験してください。",
+    "url": "https://vericut.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ベリカット｜マシンシミュレーション -- CGTech JAPAN — マシンシミュレーション (オプション機能）の詳細。大企業、中小企業を問わず、また教育、政府機関など世界中のあらゆる分野でCGTechのソフトウェアは使用されています。",
+    "url": "https://main.vericut.jp/vericut/vericut_machinesimu.html",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Japan (@CGTechJapan) / Posts / X — Jan 31, 2018 · CGTech Japan (@CGTechJapan) - Posts - カリフォルニア州、ロサンゼルスの南に位置するアーバインに本社を置くCGTechは、製造業向けのNCシミュレーション・検証・最適化ソフトウェアの専門企業であり、同分野の世界的なリーディング・カンパニーで... | X (formerly Twitter)",
+    "url": "https://x.com/CGTechJapan",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CGTech - Facebook — Apr 21, 2026 · 株式会社CGTech. 27 likes. 株式会社CGTechは、CNCマシンシミュレーションソフトウェア Vericutの販売および技術サポートを行うCGTechの日本法人です。",
+    "url": "https://www.facebook.com/CGTechJapan/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CGTech | LinkedIn — 株式会社CGTech | LinkedInのフォロワー数11人。カリフォルニア州、ロサンゼルスの南に位置するアーバインに本社を置くCGTechは、製造業向けのNCシミュレーション・最適化・解析ソフトウェアの専門企業であり、同分野の世界的なリーディング・カンパニーです。 1988年の創業以来、当社の製品VERICUT ...",
+    "url": "https://jp.linkedin.com/company/cgtechjapan",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Okuma America achieves 40% cycle time reduction ... — Okuma America (Machinery Manufacturing) partnered with Vericut (Software Development) to solve key challenges. \"Industry leaders CGTech, Okuma, and Sandvik Coromant collaborate on feedrate optimization technology\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/vericut/case-study/industry-leaders-cgtech-okuma-and-sandvik-coromant-collaborate-on-feedrate-optimization-technology",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Vericut (formerly CGTech) Uses Software ... — B2B Case Studies Featuring Vericut (formerly CGTech) as the Customer Explore case studies featuring Vericut (formerly CGTech) as the customer — learn how vendors and partners helped Vericut (formerly CGTech) solve real business challenges. A company that develops CNC simulation software for simulating CNC machines and helping user",
+    "url": "https://www.casestudies.com/customer/vericut-formerly-cgtech",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study Collection] Users Speak About the Appeal of ... — Introducing CGTech's [Case Study Collection] Users Speak About the Appeal of Vericut technology and price information.Prevent accidents with actual machines through simulation using Vericut's \"virtual machine\"! Numerous case studies included! OTHER OTHER.",
+    "url": "https://pr.mono.ipros.com/en/vericut/product/detail/2000613125/",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Prototype Processing: HILLTOP Corporation CGTech ... — CGTech of [Case Study] Prototype Processing: HILLTOP Corporation Introducing technology and price information.the manufacturing industrysimulator of the manufacturing industry Contains a lot of technical information OTHEROTHER",
+    "url": "https://mono.ipros.com/en/product/detail/2000614876/",
+    "pass": 3
+   },
+   {
+    "quote": "CG Tech Case Study | Plinkfizz — CGTech is an international brand specialising in numerical control (NC/CNC) simulation, verification, optimisation and analysis software for manufacturing. CGTech’s main software product VERICUT®, has become the global industry standard and is used by companies of all sizes, universities/trade schools and government agencies.",
+    "url": "https://www.plinkfizz.com/projects/cg-tech/",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech – Valuation, Revenue & Market Scope – 2026 – Irvine — CGTech thrives with estimated revenue of $33M, team of around 200+ employees from Irvine, playing a strong role in its market space.",
+    "url": "https://compworth.com/company/cgtech",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech - Overview, News & Similar companies | ZoomInfo.com — View CGTech (www.cgtech.com) location in California, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/cgtech-ltd/7553050",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech: Revenue, Competitors, Alternatives - Growjo — CGTech top competitors are SolidCAM, CNC Software and SprutCAM and they have annual revenue of $33M and 207 employees.",
+    "url": "https://growjo.com/company/CGTech",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech’s Competitors, Revenue, Number of Employees, Funding ... — CGTech’s Profile, Revenue and Employees. CGTech is a SaaS-based firm that develops off-line programming and simulation software for automated fiber-placement CNC machines. CGTech’s primary competitors include Hypertherm, CAMplete, Bantam Tools and 10 more.",
+    "url": "https://www.owler.com/company/cgtech",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Information - RocketReachCGTech - Crunchbase Company Profile & FundingCGTech - Crunchbase Company Profile & Funding — CGTech is a Software Development, Custom Software & Technical Consulting, and Software company located in Irvine, California with $14.5 million in revenue and 279 employees. Find top employees, contact details and business statistics at RocketReach. CGTech is a software deve",
+    "url": "https://rocketreach.co/cgtech-profile_b5c4028ef42e0d92",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Cgtech Live (@CgtechLive) / X 35 followers · 96 following. Joined Jul 2022. See the latest conversations with @CgtechLive",
+    "url": "https://x.com/CgtechLive",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Marketing (@vericut) / Posts / X Jul 27, 2011 · CGTech Marketing (@vericut) - Posts - | X (formerly Twitter)",
+    "url": "https://x.com/vericut",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Japan (@CGTechJapan) / Posts / X Jan 31, 2018 · CGTech Japan (@CGTechJapan) - Posts - カリフォルニア州、ロサンゼルスの南に位置するアーバインに本社を置くCGTechは、製造業向けのNCシミュレーション・検証・最適化ソフトウェアの専門企業であり、同分野の世界的なリーディング・カンパニーで... | X (formerly Twitter)",
+    "url": "https://x.com/CGTechJapan",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Japan on X: \"加工品質向上や時間短縮は？ VUE 2026では、世界... Aug 31, 2026 · カリフォルニア州、ロサンゼルスの南に位置するアーバインに本社を置くCGTechは、製造業向けのNCシミュレーション・検証・最適化ソフトウェアの専門企業であり、同分野の世界的なリーディング・カンパニーです。 1988年の創業以来、当社の製品Vericutは、あらゆる産業分野で業界標準となって ...",
+    "url": "https://x.com/CGTechJapan/status/2094568614301249739",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Japan on X: \" Vericut Webサイトに業種別ページを追加！ 各業... Sep 4, 2026 · 高精度なCNCシミュレーションと信頼のサービスで、製造業の効率向上を実現するVericutの最新バージョンを体験してください。",
+    "url": "https://x.com/CGTechJapan/status/2095701559929893286",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech Japan on X: \" Vericut メールニュース Vol.211 を配信しまし... Aug 4, 2026 · Vericutの最新アップデート情報やトレーニング、税制優遇措置などの重要なお知らせをお届けします。詳細は公式サイトやFAQをご確認ください。",
+    "url": "https://x.com/CGTechJapan/status/2084492566544969774",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CG Tech Group | LinkedIn CG Tech is an investment holding company focused on industrial and event-related services. Its operating companies provide structural, mechanical and electrical engineering, construction ...",
+    "url": "https://www.linkedin.com/company/cgtech-holdings",
+    "pass": 3
+   },
+   {
+    "quote": "Grupo CGTECH Security | LinkedIn Grupo CGTECH Security Atividades de monitoramento de sistemas de segurança São José dos Campos, São Paulo 1.167 seguidores Segurança para o patrimônio, tranquilidade para você!",
+    "url": "https://br.linkedin.com/company/grupo-cgtech-security",
+    "pass": 3
+   },
+   {
+    "quote": "CG TECH - LinkedIn CG TECH | 1,028 followers on LinkedIn. Your Partner in Digital Transformation, Automation and AI. | CG TECH is a Queensland-headquartered digital transformation consultancy helping organisations turn complex business challenges into simple, intuitive, technology-led solutions. We work with organisations across industries including Insurance, Finance, Not-for-Profit, Education, G",
+    "url": "https://au.linkedin.com/company/cgtechau",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CG Tech Services, Inc. | Seattle WA - FacebookCG Tech | London - FacebookVERICUT USER | FacebookCGTech | Kotugoda - FacebookVERICUT Software by CGTech - FacebookCGTech Rendering | Dickinson TX - FacebookCG TECH Solutions Ph - Facebook Sep 27, 2024 · CG Tech Services, Inc., Seattle. 106 likes · 3 were here. Get in touch with us and discover how great local business IT services and computer support ",
+    "url": "https://www.facebook.com/CGTechServicesInc/",
+    "pass": 3
+   },
+   {
+    "quote": "CG Tech | London - FacebookVERICUT USER | FacebookCGTech | Kotugoda - FacebookVERICUT Software by CGTech - FacebookCGTech Rendering | Dickinson TX - FacebookCG TECH Solutions Ph - Facebook Jun 5, 2024 · CG Tech, London. 4,686 followers · 41 talking about this. An investment company that brings together numerous successful companies under one structure to prov A equipe Mercedes-AMG PETRONAS de Fórm",
+    "url": "https://www.facebook.com/cgtechholdings/",
+    "pass": 3
+   },
+   {
+    "quote": "VERICUT USER | Facebook A equipe Mercedes-AMG PETRONAS de Fórmula 1, que utiliza o software de verificação, simulação e otimização VERICUT da CGTech há mais de duas décadas, recentemente concluiu testes do VERICUT Force™ com resultados impressionantes. O VERICUT Force é um software baseado em física que analisa e otimiza as condições de corte, proporcionando economia de tempo significativa e melho",
+    "url": "https://business.facebook.com/groups/764722367033919/",
+    "pass": 3
+   },
+   {
+    "quote": "CGTech | Kotugoda - Facebook CGTech, Kotugoda. 2,625 followers · 41 talking about this. Welcome to CGTech, your one-stop destination for all things computers and technology!",
+    "url": "https://www.facebook.com/CGTechSL/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://vericut.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/solutions/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/company/about-vericut",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/company/career-opportunities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/industries/defense-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/products/additive-manufacturing-simulation-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/solutions/sustainability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/solutions/roi-timeline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/solutions/icam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/company/support/software-update",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/company/vericut-history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/company/vue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/company/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/hubfs/careers-gallery1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vericut.com/hubfs/careers-gallery2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vericut.com/hubfs/careers-gallery3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://vericut.com/hubfs/Wes%20Engineering%20Solutions.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://vericut.com/hubfs/Virtual%20Manufacturing%20UK.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://vericut.com/hs-fs/hubfs/gibbscam-logoSMALL.jpg?width=175&height=44&name=gibbscam-logoSMALL.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vericut.com/hs-fs/hubfs/COSCOM-ProfiCAM-LogoSMALL-2.jpg?width=111&height=75&name=COSCOM-ProfiCAM-LogoSMALL-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vericut.com/hs-fs/hubfs/COSCOM-DIRECTOR-LogoSMALL.jpg?width=111&height=75&name=COSCOM-DIRECTOR-LogoSMALL.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vericut.com/hs-fs/hubfs/cb0013231f9f4a0a9ad84cd4223fc8135906765f.jpg?width=1920&height=1079&name=cb0013231f9f4a0a9ad84cd4223fc8135906765f.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://x.com/CGTechJapan/status/2094568614301249739",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/vericut/product/detail/2000613125/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF_(%E9%9B%BB%E8%A8%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://main.vericut.jp/vericut/vericut_machinesimu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CGTechJapan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CGTechJapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/cgtechjapan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/vericut/case-study/industry-leaders-cgtech-okuma-and-sandvik-coromant-collaborate-on-feedrate-optimization-technology",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/vericut-formerly-cgtech",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/en/vericut/product/detail/2000613125/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2000614876/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/cgtech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/cgtech-ltd/7553050",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/CGTech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/cgtech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CgtechLive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/vericut",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CGTechJapan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CGTechJapan/status/2094568614301249739",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cgtech-holdings",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/grupo-cgtech-security",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/cgtechau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CGTechServicesInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cgtechholdings/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/764722367033919/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CGTechSL/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CGTechJapan/status/2095701559929893286",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CGTechJapan/status/2084492566544969774",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CGTECH",
+   "results": [
+    "https://vericut.com/",
+    "https://vericut.com/en-in/",
+    "https://cgtech.lk/",
+    "https://cg-tech.co/",
+    "https://cgtech.com.au/",
+    "http://cgtech.in/",
+    "https://www.cgtech.co.za/",
+    "https://ja.wikipedia.org/wiki/Czecho_No_Republic"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CGTECH 日本 導入",
+   "results": [
+    "https://vericut.com/ja-jp/resources",
+    "https://x.com/CGTechJapan/status/2094568614301249739",
+    "https://www.ai-sols.co.jp/wp/wp-content/uploads/2023/12/Vericut_Interview.pdf",
+    "https://pr.mono.ipros.com/vericut/product/detail/2000613125/",
+    "https://vericut.com/ja-jp/",
+    "https://main.vericut.jp/vericut/productline.html",
+    "https://x.com/CGTechJapan/status/2095701559929893286"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CGTECH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーテック_(電設)",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.indexpro.co.jp/distributor/search-distributor"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CGTECH Japan",
+   "results": [
+    "https://main.vericut.jp/vericut/vericut_machinesimu.html",
+    "https://x.com/CGTechJapan",
+    "https://www.facebook.com/CGTechJapan/",
+    "https://jp.linkedin.com/company/cgtechjapan",
+    "https://vericut.com/ja-jp/",
+    "https://vericut.com/ja-jp/company/about-vericut",
+    "https://main.vericut.jp/vericut/productline.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CGTECH manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/vericut/case-study/industry-leaders-cgtech-okuma-and-sandvik-coromant-collaborate-on-feedrate-optimization-technology",
+    "https://www.casestudies.com/customer/vericut-formerly-cgtech",
+    "https://pr.mono.ipros.com/en/vericut/product/detail/2000613125/",
+    "https://mono.ipros.com/en/product/detail/2000614876/",
+    "https://www.plinkfizz.com/projects/cg-tech/",
+    "https://mono.ipros.com/en/product/detail/2000613125/",
+    "https://cg-tech.co/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CGTECH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.cohesity.com/partners/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CGTECH founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/cgtech",
+    "https://www.zoominfo.com/c/cgtech-ltd/7553050",
+    "https://growjo.com/company/CGTech",
+    "https://www.owler.com/company/cgtech",
+    "https://rocketreach.co/cgtech-profile_b5c4028ef42e0d92",
+    "https://www.crunchbase.com/organization/cgtech-be41",
+    "https://www.crunchbase.com/organization/cgtech-9186"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CGTECH",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CGTECH",
+   "results": [
+    "https://x.com/CgtechLive",
+    "https://x.com/vericut",
+    "https://x.com/CGTechJapan",
+    "https://x.com/CGTechJapan/status/2094568614301249739",
+    "https://x.com/CGTechJapan/status/2084492566544969774",
+    "https://x.com/CGTechJapan/status/2095701559929893286",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CGTECH",
+   "results": [
+    "https://www.linkedin.com/company/cgtech",
+    "https://www.linkedin.com/company/cgtech-holdings",
+    "https://br.linkedin.com/company/grupo-cgtech-security",
+    "https://au.linkedin.com/company/cgtechau",
+    "https://in.linkedin.com/company/cgtech",
+    "https://jp.linkedin.com/company/cgtechjapan",
+    "https://cn.linkedin.com/company/cgtech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CGTECH",
+   "results": [
+    "https://www.facebook.com/CGTechServicesInc/",
+    "https://www.facebook.com/cgtechholdings/",
+    "https://business.facebook.com/groups/764722367033919/",
+    "https://www.facebook.com/CGTechSL/",
+    "https://www.facebook.com/vericut/",
+    "https://www.facebook.com/CGTechRendering/",
+    "https://www.facebook.com/CGtech.ph/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CGTECH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://compalyze.co.jp/company/1013301022025",
+    "https://shachojp.com/p/note/",
+    "https://jp.linkedin.com/in/kota-inoue-942799277",
+    "https://vericut.com/ja-jp/company/about-vericut"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CGTECH X 投稿",
+   "results": [
+    "https://x.com/CGTechJapan/status/2095701559929893286",
+    "https://x.com/CGTechJapan/status/2084492566544969774",
+    "https://support.cgtech.com/upload/",
+    "https://vericut.com/",
+    "https://vericut.com/ja-jp/",
+    "https://cg-tech.co/",
+    "https://www.instagram.com/p/DgeNZdRE9x6/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部36頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部36頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部36頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部36頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部36頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式19頁／PDF・画像6件／外部36頁・検索13回）"
+ }
+}

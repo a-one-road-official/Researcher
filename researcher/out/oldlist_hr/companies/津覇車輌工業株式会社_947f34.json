@@ -1,0 +1,690 @@
+{
+ "name": "津覇車輌工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T01:56:51.112352+00:00",
+ "official_url": "http://www.tsuha.co.jp/",
+ "identified_by": "search:yahoo_jp:津覇車輌工業",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "津覇車輌工業株式会社 会社案内～コンテスト情報",
+    "url": "http://www.tsuha.co.jp/company/contest.html",
+    "pass": 1
+   },
+   {
+    "quote": "左折後、すぐに右車線に入り、次の交差点を右折せずに手前のＵターン路からＵターンし東京方面へ",
+    "url": "http://www.tsuha.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "二俣交差点を過ぎたら右車線に入り、次の交差点を右折せずに手前のＵターン路からＵターンし東京方面へ",
+    "url": "http://www.tsuha.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "湾岸道路（国道357号線）を東京方面へ",
+    "url": "http://www.tsuha.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "津覇車輌工業株式会社 専務取締役 津覇 良夫",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "津覇車輌工業株式会社 執行役員船橋工場長 津覇 誉",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "本日はお忙しいところ，第1回桜門工業クラブ卓話会にご参集を頂きましてありがとうございました．物事にはすべて動機がありして，この会を開催する経過を説明させていただきます．本年8月に津覇車輌工業株式会社の船橋工場に，島さんと大久保（司会者）が訪問させて頂いたことが起点でした．そして津覇良夫様から，生産工学部（工業経営学科）の同門であることをお聞きし驚きました．話が盛り上がり島さんから，さらに深堀のお話を拝聴したいとの提案がありました．一方，津覇誉様から100年企業というキーワードを頂き，今日の桜門工業クラブ主催の卓話会の開催に至りました．最初に大内理事長からご挨拶をお願いします．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "桜門工業クラブ理事長の大内です．本日は，ご出席を頂きましてありがとうございました．私はこれまで，全国組織である，一般社団法人日本建築士事務所協会連合会会長を始めとして会社経営や校友会等を通じて日本大学のために貢献してまいりました．桜門工業クラブは昭和48年2月に，藤田一暁会長のもとに創設されました．そして，吉田喜市会長，清野茂次会長へと連綿として引き継がれ今日に至っております．私の代になりまして，理工系4学部の卒業生を主体とする組織から，日本大学の全ての卒業生を対象として，広い分野の皆様の参画を図ってまいりました．そして，若手の会員も増強しております．私は，建築の分野ですが狭い領域だけでは時代に対応することが困難であると考えております．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在，桜門工業クラブではフォーラムを開催して広い視野を醸成しております．本年12月10日には，向かいの席におられます平さんより，「芸能マネージャから転身したシロアリ博士が語る戸建住宅の落とし穴」と題してフォーラムが予定されています．本日ご参集頂きました新企画の卓話会は，参加の皆様が双方向で自由に意見を述べ合うことが出来るものと考えます．そして，異分野の交流という役割を果たしてくれるものと期待しております．現在，それぞれの会員は個々の分野で卓越された力量をお持ちですが，桜門工業クラブとして共通認識を高めた総合力を発信することにより日本大学に貢献できるものと考えております．本日はなごやかな卓話会となるようにお願いいたします．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "桜門工業クラブは，46年の歴史を重ねております．桜門工業クラブの共通認識は，「日本大学で学んだ」が起点となっております．大学では体験や経験から学び，挫折や失敗を糧として社会に役立つ能力を涵養することが必要であると考えます．卓話会は，事前に桜門工業クラブより，津覇様ご両人に話題提供の希望をお伝えしてあります．本日はこの話題を卓話形式で拝聴してゼミを意識した座談会を進めて参りたいと考えております．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の創業者である父：津覇 実良は，1900年に沖縄に生まれました．中学卒業後，当時，溶接の最先端だった長崎の三菱造船所に入社し，電気溶接から始め，１級の技能資格も取り，優秀な溶接工として活躍しました．また，数々の実績を残された 佐々木新太郎先生とは入社した年も同じこともあり，特にご指導を受けていました．東京へ上京する際は，佐々木先生より溶接学会初代会長の孕石元照先生を紹介され，独立するまでお世話になりました．1932年，津覇製作所を設立し，工事の請負と溶接棒の製作に着手し，特に早大の鶴田明先生（溶接学会26期会長）にご指導を受けていました．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "私は，5人兄弟の次男として東京の小岩に生まれました．小学校時代から悪餓鬼でしたが，中学に入ってからはスポーツに興味を持ち卓球に専念し，高校2年（日大一高）の時，キャプテンとしてインターハイ（青森開催）に出場し，良く面倒を見た一つ後輩の中西義治は全日本ジュニア選手権で優勝するまでに至りました．その後，講道館で柔道をするようになり，また，高校生より日大空手部（水道橋）にも入部し，何れも初段・2段を取得するまでになりました．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "昭和38年には，世界の建設機械メーカーであるキャタピラ社と，当時の発注元であった三菱重工が合弁会社でキャタピラ三菱となり，その後，当社の継続受注の70％を占める得意先になり，以来，50年以上も継続したが，5年前に主力だったブルドーザの生産拠点が日本から海外に移管されました．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "創業者の父（津覇 実良）がどういう切っ掛けで，当時の水田三喜男大蔵大臣のご支援を受ける様になったかは分かりませんが，当時，1ドル360円の固定相場制が変動相場制に変わるときの特使として渡米する直前に来社し，色々とお話をして下さった事が記憶に残っています．数ヶ月に1回は父が食事の接待をしていた時，私もカバン持ちで同席したことが懐かしく思います．大臣は，ウィスキーのオールドパーがお好きな様でした，そう云えば，あの田中角栄総理も，現在，私が最も親しくして頂いている元大臣で現在も東京都の最高顧問の深谷隆司先生も，オールドパーとワインがお好きな様です．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "本日は，ご出席者の皆様より貴重なご議論を頂きましてありがとうございました．日本大学には特別な絆があるように感じられ，実際にお会いしてお話のキャッチボールをさせて頂いたことが有り難いことと感じました．さらに日本大学卒業生のご縁に感謝いたします．この卓話から頂いた「道しるべ」は，私どもだけが共有するだけでは，もったいないと考えておりまして，ホームページで公開させていただきます．昨日は，天皇陛下が即位を国内外に宣明された「即位礼正殿の儀」が厳かに執り行われました．日本大学も創立から130年を重ね，「自主創造」の教育理念が進化することが期待されていると考えます．さて，お時間になりましたので，閉会の挨拶を西倉副理事長よりお願いします．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Steel-Frame Association",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区日本橋蛎殻町1-2-10（東京支社）",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都日野市栄町2-30-8",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都杉並区和泉4-42-2",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都福生市大字熊川152",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区八丁堀3-11-8 ニチト八丁堀ビル4階",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都青梅市今井3-6-17",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都三鷹市井口1-10-29",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都墨田区立花5-5-10",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都江戸川区東松本2-1-15",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都世田谷区玉川台2-3-12",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区東新橋1-5-2 汐留シティセンター18階",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都大田区東糀谷1-1-16",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区東新橋1-2-13",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都足立区六木3-34-14",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都羽村市神明台2-10-10",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都八王子市美山町2161-23",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都国分寺市北町1-1-8",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都八王子市弐分方町279",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都台東区今戸1-3-13桜ｺｰﾎﾟ402",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都大田区矢口2-11-8",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都福生市熊川177-21",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都江戸川区本一色3-21-18",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都立川市曙町2-20-5",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区八丁堀4-11-5",
+    "url": "https://tsfa.jp/?page_id=4664",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "特別の経営方針指示はなかったが，ちょっとした日常会話で，私が，先々2部上場をめざし頑張っていた時，『会社が大きくなったら，自分の会社でなくなるよ．』と度々言われていた記憶があります．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "＊津覇様の創業者からの伝承の卓話において，ちょっとした日常会話で，私が，先々2部上場をめざし頑張っていた時，『会社が大きくなったら，自分の会社でなくなるよ．』とのお話は，含蓄のある内容でとても肝に響きました．さらに会社経営と営業について，バランスのとれた考え方を学びました．",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "津覇車輌工業 - Wikipedia — 津覇車輌工業 - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > 津覇車輌工業",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "津覇車輌工業 株式会社 — 津覇車輌工業 株式会社 津覇車輌工業株式会社 http://www.tsuha.co.jp",
+    "url": "http://www.tsuha.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "津覇車輌工業 の「企業分析［強み・弱み・展望］」 OpenWork — 津覇車輌工業 の「企業分析［強み・弱み・展望］」 OpenWork OpenWork https://www.openwork.jp > ... > 津覇車輌工業",
+    "url": "https://www.openwork.jp/company_answer.php?m_id=a0C1000001Nl9js&q_no=9",
+    "pass": 3
+   },
+   {
+    "quote": "第1回 桜門卓話会「 津覇車輌工業 100年企業への歩み」 — 第1回 桜門卓話会「 津覇車輌工業 100年企業への歩み」 大久保通則研究室 http://welding.tk > sakuramon_1",
+    "url": "http://welding.tk/sakuramon_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー - 津覇車輌工業株式会社 — プライバシーポリシー - 津覇車輌工業株式会社 津覇車輌工業株式会社 http://www.tsuha.co.jp > privacy",
+    "url": "http://www.tsuha.co.jp/privacy.html",
+    "pass": 3
+   },
+   {
+    "quote": "津覇車輌工業 「企業分析」 OpenWork — 津覇車輌工業 「企業分析」 OpenWork OpenWork https://www.openwork.jp > ... > 津覇車輌工業",
+    "url": "https://www.openwork.jp/a0C1000001Nl9js/analysis/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "7月 南栗橋&津覇車輌工業 入出場一覧｜The スジ販売 Jul 10, 2024 · 南栗橋7月 臨時列車の運行予測を販売しています。 メンバーシップでは定額で全ての記事が閲覧できます。たまに無料記事も公開します。 ご意見・ご質問は質問箱またはメッセージにお願いします。記事の無断転載や公開は禁止です。",
+    "url": "https://note.com/the3347/n/naf9105928a5c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "7月 南栗橋&津覇車輌工業 入出場一覧｜The スジ販売",
+    "url": "https://note.com/the3347/n/naf9105928a5c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "えぬ on X : \" 津覇車輌工業 にて5両化・80000系への編入改造で ... えぬ on X : \" 津覇車輌工業 にて5両化・80000系への編入改造で ... X https://x.com > @Cocoa_189_510",
+    "url": "https://x.com/Cocoa_189_510/status/1946546530275709250",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tsuha.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsuha.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsuha.co.jp/company/contest.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsuha.co.jp/company/access.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.openwork.jp/company_answer.php?m_id=a0C1000001Nl9js&q_no=9",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://welding.tk/sakuramon_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/8010601004804",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tetsushako.or.jp/pdf/kaiinshoukai/seihinbetu-ichiran.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tsfa.jp/?page_id=4664",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.openwork.jp/a0C1000001Nl9js/analysis/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://welding.tk/sakuramon_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/case-studies--44560?srsltid=AY6E961tYpMu_mqacXK5CglXFouF1jyxTxUYgDHXF70YD5JCcfJr8-dW",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawasakirobotics.com/emea/case-studies/case_kawajufacilitech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daifuku.com/solution/casestudy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.misumi-ec.com/maker/misumi/mech/tech/casestudy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jacokinauto.com/partners/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui.com/jp/en/ir/library/shareholder/__icsFiles/afieldfile/2015/07/16/en_kabu11sp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-founder-led-stocks-211239926.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ir.garage.co.jp/en/investors/ceo/20220512/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.com/news/aaadd31d-3f7b-4f2b-93de-2b3f2136db75",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/the3347/n/naf9105928a5c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Cocoa_189_510/status/1946546530275709250",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "津覇車輌工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "http://www.tsuha.co.jp/",
+    "https://www.openwork.jp/a0C1000001Nl9js/analysis/",
+    "http://welding.tk/sakuramon_1.html",
+    "https://2nd-train.net/topics/article/75372/",
+    "https://www.buffett-code.com/company/9nd34v4kvj/",
+    "https://works.aqsh.co.jp/jobs/midcareer/10060-03047561",
+    "https://ameblo.jp/303-101/entry-12825326072.html",
+    "https://www.instagram.com/p/DQiVmGkEkfE/",
+    "https://ja.wikipedia.org/wiki/津覇車輌工業"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "津覇車輌工業 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "http://www.tsuha.co.jp/",
+    "https://www.openwork.jp/company_answer.php?m_id=a0C1000001Nl9js&q_no=9",
+    "http://welding.tk/sakuramon_1.html",
+    "https://compalyze.co.jp/company/8010601004804",
+    "https://4gousya.net/forums/post/110863",
+    "http://www.tsuha.co.jp/rail/",
+    "https://2nd-train.net/topics/article/75372/",
+    "https://www.youtube.com/watch?v=pDoLRdKMv2k",
+    "https://ja.wikipedia.org/wiki/津覇車輌工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "津覇車輌工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://compalyze.co.jp/company/8010601004804",
+    "http://www.tsuha.co.jp/privacy.html",
+    "https://www.tetsushako.or.jp/pdf/kaiinshoukai/seihinbetu-ichiran.pdf",
+    "https://tsfa.jp/?page_id=4664",
+    "https://www.mhlw.go.jp/file/06-Seisakujouhou-11200000-Roudoukijunkyoku/0000122050.pdf",
+    "https://baseconnect.in/companies/keyword/bb19f529-de7a-4128-960f-89bfbdec956e",
+    "https://houjin.j-bdb.com/tag/3450",
+    "https://www.pref.chiba.lg.jp/seisaku/documents/sdgsitirann0215.pdf",
+    "https://www.fkbm.jp/result.php",
+    "https://ja.wikipedia.org/wiki/津覇車輌工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "津覇車輌工業 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "http://www.tsuha.co.jp/",
+    "https://www.openwork.jp/a0C1000001Nl9js/analysis/",
+    "http://welding.tk/sakuramon_1.html",
+    "https://compalyze.co.jp/company/8010601004804",
+    "https://www.buffett-code.com/company/9nd34v4kvj/",
+    "http://www.tsuha.co.jp/rail/",
+    "https://www.weblio.jp/content/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "https://2nd-train.net/topics/article/75372/",
+    "https://ja.wikipedia.org/wiki/津覇車輌工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "津覇車輌工業 manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/case-studies--44560?srsltid=AY6E961tYpMu_mqacXK5CglXFouF1jyxTxUYgDHXF70YD5JCcfJr8-dW",
+    "https://kawasakirobotics.com/emea/case-studies/case_kawajufacilitech/",
+    "https://www.daifuku.com/solution/casestudy/",
+    "https://us.misumi-ec.com/maker/misumi/mech/tech/casestudy/",
+    "https://www.nextrobotics.io/case-studies",
+    "https://www.daifukuia.com/case-studies",
+    "https://www.japanunix.com/en/casestudy_category/automationcase/",
+    "https://controlsystemsdesign.com/case-studies/",
+    "https://www.lattice3d.com/knowledge-center/customer-case-studies",
+    "https://www.researchgate.net/publication/378291359_Case_Study_Analysis_of_Toyota_Company_and_make_time_to_market"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "津覇車輌工業 white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://www.jacokinauto.com/partners/white-label",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://www.trumpia.com/partner-programs/reseller-resources",
+    "https://sii-thermalprinters.com/partners/premier-reseller-partner-program/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://dspcrm.com/features/white-label/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "津覇車輌工業 founded funding employees revenue",
+   "results": [
+    "https://www.mitsui.com/jp/en/ir/library/shareholder/__icsFiles/afieldfile/2015/07/16/en_kabu11sp.pdf",
+    "https://finance.yahoo.com/markets/stocks/articles/3-japanese-founder-led-stocks-211239926.html",
+    "https://ir.garage.co.jp/en/investors/ceo/20220512/",
+    "https://finance.biggo.com/news/aaadd31d-3f7b-4f2b-93de-2b3f2136db75",
+    "https://www.sacbee.com/news/nation-world/world/article318225813.html",
+    "https://tsubakimoto.com/fileadmin/en/ir/pdf/tsubaki-fy2024-4q-script-en.pdf",
+    "https://note.com/lithe_poppy8924/n/n93d66e590239?hl=en",
+    "https://www.nissan-global.com/EN/IR/FINANCIAL_RESULTS/ASSETS/DATA/2020/2020results_annoumcement_analyst_session_QA_e.pdf",
+    "https://www.reuters.com/business/autos-transportation/yen-tumbles-japans-automakers-take-cost-burden-off-their-suppliers-2022-06-15/",
+    "https://ja.wikipedia.org/wiki/津覇車輌工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 津覇車輌工業",
+   "results": [
+    "https://note.com/6110192_revaty/n/nac238fb6b0ef",
+    "https://note.com/dockingbay94/n/n8a258f0f7b3e",
+    "https://note.com/the3347/n/naf9105928a5c",
+    "https://note.com/sujihanbai/n/n5f1f1039b77b",
+    "https://note.com/long_stilt9548/n/n147ac321fb2f",
+    "https://note.com/the3347/n/n40210ceb2a05",
+    "https://note.com/the3347/n/n6e06620ea935",
+    "https://note.com/the3347/n/n3431983560e5",
+    "https://note.com/the3347/n/n6f65cb55291b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 津覇車輌工業",
+   "results": [
+    "https://x.com/4gousya_update/status/2128318720153952336",
+    "https://x.com/4gousya_update/status/2070054889632182413",
+    "https://x.com/4gousya_update/status/2016808893272203590",
+    "https://x.com/4gousya_update/status/2077232074319122472",
+    "https://x.com/Cocoa_189_510/status/1946546530275709250",
+    "https://x.com/4gousya_update/status/2122624906604994713",
+    "https://x.com/tutujitatepon/status/1705123763183038669",
+    "https://x.com/Tobu_Kitakanto/status/1361873006595690496",
+    "https://x.com/4gousya_update/status/2011365448642593200",
+    "https://x.com/4gousya_update/status/2030960934005469653"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com 津覇車輌工業",
+   "results": [
+    "https://jp.linkedin.com/in/光江-津覇-71392911b",
+    "https://www.linkedin.com/pub/dir/実輝アレン/津覇",
+    "https://ca.linkedin.com/in/comfortafriyieregisteredpracticalnurse",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://www.linkedin.com/in/toyokazu-yamaguchi-mba-emp-84a4522b1",
+    "https://jp.linkedin.com/in/実輝アレン-津覇-b161323b0",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 津覇車輌工業",
+   "results": [
+    "https://www.facebook.com/4gousya/posts/%E6%9D%B1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E6%9D%B1%E6%AD%A681558f%E3%81%8C%E6%B4%A5%E8%A6%87%E5%85%A5%E5%A0%B4-1113%E3%81%AB4%E4%B8%A1%E3%81%A7%E5%8D%97%E6%A0%97%E6%A9%8B%E8%BB%8A%E4%B8%A1%E7%AE%A1%E5%8C%BA%E3%81%AB%E5%88%B0%E7%9D%80%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E6%9D%B1%E6%AD%A681558f%E3%81%A7%E3%81%99%E3%81%8C%E6%9C%AC%E6%97%A5%E5%90%8C%E6%89%80%E3%82%92%E5%87%BA%E5%A0%B4%E3%81%97%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD%E3%81%B8%E8%87%A8%E6%99%82%E5%9B%9E%E9%80%81%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E5%85%88%E4%BE%8B/1779274417533646/",
+    "https://www.facebook.com/4gousya/posts/%E6%9D%B1%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E6%9D%B1%E6%AD%A681556f%E3%81%8C5%E9%80%A3%E5%8C%96%E6%B4%A5%E8%A6%87%E5%87%BA%E5%A0%B4-%E6%96%B0%E8%A3%BD%E8%BB%8A4%E4%B8%A1%E3%81%A7%E6%B4%A5%E8%A6%87%E8%BB%8A%E4%B8%A1%E5%B7%A5%E6%A5%AD%E9%A4%A8%E6%9E%97%E5%B7%A5%E5%A0%B4%E3%81%AB%E5%85%A5%E5%A0%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E6%9D%B1%E6%AD%A680000%E7%B3%BB80050%E5%9E%8B81556f%E3%81%A7%E3%81%99%E3%81%8C%E5%85%8360000%E7%B3%BB1%E4%B8%A1%E3%82%92%E7%B5%84/1760006616127093/",
+    "https://www.facebook.com/KasukabeRailPhoto/photos/%E6%9D%B1%E6%AD%A6%E9%89%84%E9%81%9320000%E7%B3%BB20050%E5%9E%8B21853%E7%B7%A8%E6%88%90%E3%81%AE%E3%81%86%E3%81%A16%E4%B8%A1%E3%81%8C%E9%A4%A8%E6%9E%97%E3%81%B82020%E5%B9%B42%E6%9C%8828%E6%97%A5%E3%81%9D%E3%81%AE2%E6%9D%B1%E6%AD%A6%E9%89%84%E9%81%93%E3%81%A7%E3%81%AF2020%E5%B9%B42%E6%9C%8825%E6%97%A5%E7%81%AB%E6%9B%9C%E6%97%A5%E3%81%AB%E4%BD%90%E9%87%8E%E7%B7%9A%E6%B8%A1%E7%80%AC%E9%A7%85%E8%B3%87%E6%9D%90%E7%AE%A1%E7%90%86%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%8C%97/1227707054087096/",
+    "https://www.facebook.com/4gousya/posts/%E8%A5%BF%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E7%94%98%E6%9C%A8%E9%89%84%E9%81%93ar300%E5%BD%A2ar302%E5%8F%B7%E8%BB%8A%E3%81%8C%E6%90%AC%E5%87%BA%E8%A7%A3%E4%BD%93%E7%9D%80%E6%89%8B-2%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AB%E7%94%98%E6%9C%A8%E9%89%84%E9%81%93ar300%E5%BD%A2ar302%E5%8F%B7%E8%BB%8A%E3%81%8C%E7%94%98%E6%9C%A8%E9%A7%85%E4%BB%98%E8%BF%91%E3%81%8B%E3%82%89%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%81%A7%E6%90%AC%E5%87%BA%E3%81%95%E3%82%8C%E3%81%9D%E3%81%AE%E5%BE%8C%E8%A7%A3%E4%BD%93%E4%BD%9C%E6%A5%AD%E3%81%AB%E5%85%A5%E3%81%A3/1779291420865279/",
+    "https://www.facebook.com/4gousya/posts/%E8%A5%BF%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E8%BF%91%E9%89%84ve62%E7%B7%A8%E6%88%90%E3%81%8Ca%E6%9B%B4%E6%96%B0%E3%83%AF%E3%83%B3%E3%83%9E%E3%83%B3%E5%8C%96-%E8%BF%91%E9%89%841252%E7%B3%BBve62%E7%B7%A8%E6%88%90%E3%81%8Ca%E6%9B%B4%E6%96%B0%E6%96%B0%E5%A1%97%E8%A3%85%E5%8C%96%E9%83%BD%E5%B8%82%E5%9E%8B%E3%83%AF%E3%83%B3%E3%83%9E%E3%83%B3%E5%8C%96%E3%82%92%E7%B5%82%E3%81%88%E3%81%A611%E6%9C%8830%E6%97%A5%E3%81%AB%E9%AB%98%E5%AE%89%E6%A4%9C%E4%BF%AE%E5%A0%B4%E3%82%92%E5%87%BA%E5%A0%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%98%A8%E6%97%A51/1778563494271405/",
+    "https://www.facebook.com/4gousya/posts/%E8%A5%BF%E7%B7%A8%E6%88%90%E8%A1%A8%E6%9B%B4%E6%96%B0%E6%83%85%E5%A0%B1%E6%96%B0%E5%B9%B9%E7%B7%9A%E8%BB%8A%E4%B8%A1n700s%E3%83%88%E3%82%A6j41%E7%B7%A8%E6%88%90supreme-class%E8%A8%AD%E7%BD%AE%E6%94%B9%E9%80%A0-4%E5%8F%B7%E8%BB%8A%E3%81%AE%E6%9B%B4%E6%96%B0%E6%83%85%E5%A0%B1-%E8%BB%8A%E4%B8%A1%E5%8B%95%E5%90%91-%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%82%A8%E3%83%AA%E3%82%A2/1747278010733287/",
+    "https://www.facebook.com/4gousya/posts/%E8%A5%BF%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E5%90%8D%E9%89%846511f%E3%81%8C%E5%90%8D%E9%9B%BB%E7%AF%89%E6%B8%AF%E3%81%B8-122%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%89%84%E9%81%936500%E7%B3%BB6511f%E3%81%8C%E5%A4%A7%E6%B1%9F%E3%81%8B%E3%82%89%E5%90%8D%E9%9B%BB%E7%AF%89%E6%B8%AF%E3%81%B8%E5%9B%9E%E9%80%81%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E5%85%88%E4%BE%8B%E3%81%8B%E3%82%89%E5%BB%83%E8%BB%8A%E3%81%95%E3%82%8C%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A8%E3%81%BF%E3%82%89%E3%82%8C%E4%BB%8A%E5%B9%B4%E5%BA%A610%E7%B7%A8%E6%88%90%E7%9B%AE%E3%81%AB/1778050280989393/",
+    "https://www.facebook.com/4gousya/posts/%E6%9D%B1%E7%B7%A8%E6%88%90%E8%A1%A8%E6%9B%B4%E6%96%B0%E6%83%85%E5%A0%B1%E8%A5%BF%E6%AD%A64000%E7%B3%BB4011f%E6%A8%AA%E7%80%AC%E3%81%B8-4%E5%8F%B7%E8%BB%8A%E3%81%AE%E6%9B%B4%E6%96%B0%E6%83%85%E5%A0%B1-%E8%BB%8A%E4%B8%A1%E5%8B%95%E5%90%91-%E6%9D%B1%E6%97%A5%E6%9C%AC%E3%82%A8%E3%83%AA%E3%82%A2/1747063140754774/",
+    "https://www.facebook.com/4gousya/posts/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0-%E5%B0%8F%E7%94%B0%E6%80%A5%E5%B0%8F%E7%94%B0%E5%8E%9F%E7%B7%9A%E3%83%AF%E3%83%B3%E3%83%9E%E3%83%B3%E5%8C%BA%E9%96%93%E3%82%92%E7%9B%B8%E6%A8%A1%E5%A4%A7%E9%87%8E%E3%81%BE%E3%81%A7%E6%8B%A1%E5%A4%A7-2030%E5%B9%B4%E9%A0%83-%E5%B0%8F%E7%94%B0%E6%80%A5%E9%9B%BB%E9%89%84%E3%81%AF5%E6%9C%8813%E6%97%A5%E4%B8%AD%E6%9C%9F%E7%B5%8C%E5%96%B6%E8%A8%88%E7%94%BB%E3%82%92%E4%BF%AE%E6%AD%A3%E3%81%99%E3%82%8B%E3%81%A8%E7%99%BA%E8%A1%A8%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%9D%E3%82%8C%E3%81%AB%E3%82%88%E3%82%8B%E3%81%A8%E3%83%AF%E3%83%B3%E3%83%9E%E3%83%B3%E9%81%8B%E8%BB%A2%E3%81%AE%E5%B0%8E%E5%85%A5/1570612978399792/",
+    "https://www.facebook.com/津覇車輌工業-103216633097889/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "津覇車輌工業 note 社長",
+   "results": [
+    "https://note.com/sanyo_industry",
+    "https://4gousya.net/forums/post/124555",
+    "https://compalyze.co.jp/company/8010601004804",
+    "https://note.com/takumigiken/n/n6e5050022e07",
+    "https://toyokeizai.net/articles/-/448440?page=2",
+    "https://kanto-meti-gov.note.jp/n/nbb1d15126206",
+    "https://note.com/takumigiken/n/n13ef654f4d9c",
+    "https://plus-note.jp/blog-vol-0/",
+    "https://shachomeikan.jp/industry_article/5902",
+    "https://ja.wikipedia.org/wiki/津覇車輌工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "津覇車輌工業 X 投稿",
+   "results": [
+    "https://x.com/Cocoa_189_510/status/1946546530275709250",
+    "http://www.tsuha.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD",
+    "https://www.openwork.jp/company_answer.php?m_id=a0C1000001Nl9js",
+    "https://2nd-train.net/topics/article/72226/",
+    "https://4gousya.net/forums/post/124555",
+    "http://welding.tk/sakuramon_1.html",
+    "https://train-directory.net/photos/photopoints/%E6%B4%A5%E8%A6%87%E8%BB%8A%E8%BC%8C%E5%B7%A5%E6%A5%AD/",
+    "https://ja.wikipedia.org/wiki/津覇車輌工業",
+    "https://x.com/4gousya_update/status/2030960934005469653"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）"
+ }
+}

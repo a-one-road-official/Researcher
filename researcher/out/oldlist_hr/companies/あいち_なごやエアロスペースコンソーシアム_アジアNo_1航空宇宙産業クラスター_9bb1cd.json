@@ -1,0 +1,861 @@
+{
+ "name": "あいち・なごやエアロスペースコンソーシアム／アジアNo.1航空宇宙産業クラスター形成特区",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T01:59:34.171220+00:00",
+ "official_url": "https://aichipfsci.jp/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "愛知県を中心とする中部地域は、日本の航空機部品生産額等の約5割を占める航空宇宙産業の一大拠点であり、ボーイング機の機体構造、航空機エンジン、H3ロケットなどの開発・生産が盛んに行われている日本の航空宇宙産業の中心地です",
+    "url": "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県の航空宇宙産業関連事業所一覧（日本語） [PDFファイル／8.26MB]",
+    "url": "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県（事務局）、名古屋市、一般社団法人中部航空宇宙産業センター、公益財団法人あいち産業振興機構、公益財団法人名古屋産業振興公社、中部経済産業局、小牧市、名古屋商工会議所、独立行政法人日本貿易振興機構（ジェトロ）名古屋貿易情報センター、グレーター・ナゴヤ・イニシアティブ協議会、名古屋大学、中部大学、愛知県立大学",
+    "url": "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "pass": 3
+   },
+   {
+    "quote": "この「愛知県飛行研究センター」には、日本の飛行実験研究の中核を担う研究開発拠点として、JAXA((国研)宇宙航空研究開発機構)の、",
+    "url": "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県は、ボーイング機の機体構造や航空機エンジン、H３ロケットなどの開発・生産が盛んに行われている日本の航空宇宙産業の中心地です",
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "・「第11回 Japan Drone 2026」（千葉：6月）への出展支援",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "★「SPACETIDE2026」（東京：7月）への出展支援",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "★「2027 国際宇宙産業展ISIEX」（東京：3月）への出展支援",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "・岐阜県、岐阜県産業経済振興センターと連携した出展支援 機械要素技術展（東京：7月）エンジンフォーラム神戸（神戸：11月）",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "・海外スタートアップと日本企業のオープンイノベーション支援プラットフォーム",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県（事務局）、名古屋市、一般社団法人中部航空宇宙産業センター、公益財団法人あいち産業振興機構、公益財団法人名古屋産業振興公社、中部経済産業局、小牧市、名古屋商工会議所、独立行政法人日本貿易振興機構（ジェトロ）名古屋貿易情報センター、グレーター・ナゴヤ・イニシアティブ協議会、名古屋大学、中部大学、愛知県立大学",
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "pass": 3
+   },
+   {
+    "quote": "高度な技術力を誇る日本だからこそ活躍できる産業です!!",
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の航空機・部品の約３割、航空機体部品では約６割を生産する中部地域は、我が国随一の航空宇宙産業の拠点です",
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "大手機体メーカー（三菱重工業株式会社、川崎重工業株式会社、株式会社SUBARU）のほか、機体の軽量化や燃費の向上を図るうえで利用が拡大している炭素繊維複合材料の製造・研究開発を行う企業（東レ株式会社等）や、部品や工作機械を供給する企業などが多数集積しています",
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "【28卒】日本の航空機・部品の約半分は中部でつくられている ── 東海の航空宇宙業界で働くということ｜とり＠27卒",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "【28卒】日本の航空機・部品の約半分は中部でつくられている ── 東海の航空宇宙業界で働くということ",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "結論：飛行機づくりに関わりたいなら、東海は日本で一番の場所",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "東海が日本の航空宇宙産業の中心と言われる理由",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "東海の航空宇宙産業を支えているのは、東京や関西に本社を置く大手重工メーカーの工場と、その仕事を受ける中堅・中小の部品メーカーです",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "中部は日本の航空機・部品生産の約半分、機体部品では約7割を担う",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙飛行士の毛利衛さんが日本人として初めてアメリカのスペースシャトル「エンデバー」で宇宙に飛び立った日が9月12日だったため、",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "第3回講座では衛星データの活用等に取り組まれている株式会社Synspectiveの方の講演もございます",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "講師：将来宇宙輸送システム株式会社 代表取締役 畑田 康二郎 氏",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 民間機セグメント 事業開拓室 マネージメントエクスパート 川口 泰彦 氏",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "○会場：CIC Tokyo（東京都港区虎ノ門 1-17-1 虎ノ門ヒルズビジネスタワー15階）及びオンライン",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "○主催：航空自衛隊 宇宙協力オフィス at CIC Tokyo",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "井筒 俊司 氏/ 株式会社アストロスケール 副社長",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "北原 明子 氏 / 株式会社ワープスペース 取締役副社長 CFO",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "太田 祥宏 氏/ 株式会社アクセルスペースホールディングス 執行役員 CSO",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ワーキンググループ「AICHI AEROSPACE COMMUNITY」の会員を募集します",
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙産業に関する最新動向や販路開拓に関する成功事例の情報共有、会員同士の連携促進を図る事を目的としたワーキンググループ「AICHI AEROSPACE COMMUNITY（AAC）」の会員を募集します",
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "メール：bzl-chb-aerospace■meti.go.jp",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "http://www.pref.aichi.jp/kikaku/sogotokku/",
+    "url": "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "pass": 3
+   },
+   {
+    "quote": "・Space Approach Expo2026への共催",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "・SpaceApproachExpoの開催",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "・「SpaceApproachForum/名古屋宇宙会」の開催",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "TEL:052-954-6091（ダイヤルイン） Mail:kikaku@pref.aichi.lg.jp",
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/",
+    "pass": 3
+   },
+   {
+    "quote": "TEL:052-954-6091（ダイヤルイン） Mail:kikaku@pref.aichi.lg.jp",
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、来年度から新たに、新卒者や転職者向けに県内で開催される就職フェアに、コンソーシアムがブースを設置し、この地域の航空宇宙産業の魅力をPRするとともに、自社の強みや取り組みを紹介する企業の出展経費の一部を支援することにより、中小・中堅サプライヤー企業の人材確保を支援していきます",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.pref.gifu.lg.jp/uploaded/attachment/383426.pdf",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.pref.aichi.jp/press-release/anac-forum20240305.html",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "あいち ・ なごや エアロスペースコンソーシアム — あいち ・ なごや エアロスペースコンソーシアム AICHI-NAGOYA AEROSPACE CONSORTIUM https://aichi-nagoya-aerospace.jp > ...",
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アジアNo . 1航空宇宙産業クラスター形成特区 - 地方創生 — アジアNo . 1航空宇宙産業クラスター形成特区 - 地方創生 chisou.go.jp https://www.chisou.go.jp > toc_page > k5_koukuuutyuu",
+    "url": "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "pass": 3
+   },
+   {
+    "quote": "あいち ・ なごやエアロスペースコンソーシアム - 名古屋市 — あいち ・ なごやエアロスペースコンソーシアム - 名古屋市 名古屋市公式ウェブサイト https://www.city.nagoya.jp > ... > 航空宇宙",
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "pass": 3
+   },
+   {
+    "quote": "アジアNo.1航空宇宙産業クラスター形成特区 — 中部地域が、世界の空を、そして、航空宇宙産業の未来を切り拓いていく。”アジアNo.1航空宇宙産業クラスター形成特区推進協議会”のもと、地域の産・学・行政が一体となって、取り組みを進めています。",
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/",
+    "pass": 3
+   },
+   {
+    "quote": "伸びしろある航空宇宙産業 | アジアNo.1航空宇宙産業クラスター形成特... — 中部地域が、世界の空を、そして、航空宇宙産業の未来を切り拓いていく。”アジアNo.1航空宇宙産業クラスター形成特区推進協議会”のもと、地域の産・学・行政が一体となって、取り組みを進めています。",
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "あいち・なごや エアロスペースコンソーシアム — 『あいち・なごやエアロスペースコンソーシアム』（ANAC）は、 愛知県、名古屋市を始め地域の行政、支援機関、業界団体 及び大学で構成され、地域一体となって 愛知県の航空宇宙産業の振興・継続的な発展に努めています。",
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "あいち・なごやエアロスペースコンソーシアム｜名古屋市公式ウェブサ... — Mar 31, 2026 · 愛知県、名古屋市を始めとする地域の行政、支援機関、業界団体及び大学で構成する「あいち・なごやエアロスペースコンソーシアム」（ANAC）において、販路拡大、各階層における人材育成、新規参入等の支援を、地域が一体となって実施しています。 「あいち・なごやエアロスペース ...",
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "pass": 3
+   },
+   {
+    "quote": "アジアNo.1航空宇宙産業クラスター形成特区 - 地方創生推進事務局 — アジア最大・最強の航空宇宙産業クラスターを形成する セントレアで訓練飛行するボーイング787 愛知県飛行研究センター・JAXA名古屋空港飛行研究拠点 アジアNo.1 航空宇宙産業クラスター形成特区の区域 拡大画像",
+    "url": "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【28卒】日本の航空機・部品の約半分は中部でつくられている ── 東海... Oct 13, 2026 · 愛知・岐阜・三重・長野・静岡の5県は、国の「アジアNo.1航空宇宙産業クラスター形成特区」にも指定されています。 地域ぐるみで航空宇宙産業を育てようとしているのが東海の特徴です。 自動車業界との違い",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業の支援・航空宇宙産業の振興 2026年2月定例愛知県議会 議案質... Mar 27, 2026 · 「あいち・なごやエアロスペースコンソーシアム」における人材育成の取り組みについて 質問の背景 航空宇宙産業は、高度な材料工学、精密加工、電子制御、ソフトウェア技術など、幅広い分野を横断する総合技術産業であり、製造業全体の技術水準を牽引する存在でもあります。その未来は ...",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙関連ビジネスネットワークメールマガジン2024年9月4日号アー... (1) あいち・なごやエアロスペースコンソーシアムでは「航空宇宙設計演習講座」及び「航空宇宙産業製造人材育成講座」の受講者を募集します！ (2) SSILとNTT Com、ビジネスアイデアコンテスト「衛星データ活用アワード2024」を開催中",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙関連ビジネスネットワークメールマガジン 2024年2月16日号ア... ====今回のお知らせはこちら↓===== (1)「ぎふ宇宙プロジェクト研究会」第3回セミナー・商談会 (2)あいち・なごやエアロスペースコンソーシアム定例講演会 (3) 宇宙安保とビジネス～国際連携と民間協力が牽引する宇宙安全保障とビジネス展望～ (4) 令和6年度 ...",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【28卒】日本の航空機・部品の約半分は中部でつくられている ── 東海の航空宇宙業界で働くということ｜とり＠27卒",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "【28卒】日本の航空機・部品の約半分は中部でつくられている ── 東海の航空宇宙業界で働くということ",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "結論：飛行機づくりに関わりたいなら、東海は日本で一番の場所",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "中部地域の航空機産業の生産額は2021年で4,151億円で、全国の約5割を占めています。飛行機の胴体や主翼などの「機体部品」に限れば、約7割が中部で生産されています。",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "意外と知られていませんが、海外の大型旅客機の主翼や胴体の一部は、東海の工場でつくられています。",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "東海が日本の航空宇宙産業の中心と言われる理由",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋は戦前から航空機づくりの拠点でした。その技術と工場が受け継がれ、今でも名古屋港の周辺や岐阜県に、大手の重工業メーカーの航空機工場と、それを支える部品加工の会社が集まっています。",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "愛知・岐阜・三重・長野・静岡の5県は、国の「アジアNo.1航空宇宙産業クラスター形成特区」にも指定されています。地域ぐるみで航空宇宙産業を育てようとしているのが東海の特徴です。",
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業の支援・航空宇宙産業の振興 2026年2月定例愛知県議会 議案質疑｜島たかのり｜愛知県議会議員",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業の支援・航空宇宙産業の振興 2026年2月定例愛知県議会 議案質疑",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度予算のうち、「あいち中小企業応援ファンド新事業展開応援助成金」「航空宇宙産業振興事業費」について質しました。",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "内容に入る前に、「議案質疑」について少しお話しさせてください。",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "議案質疑とは、その名の通り「提出された議案（主には県側から提出される）に対する質疑」のことです。議案に対して賛成か反対かを決めるために、質疑を行うイメージです。",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "混同しそうなものとして「一般質問」があります。",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "一般質問はその議会に提出された議案に関係なく、広く県政において質問したい内容を問うことが可能です。",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "■あいち中小企業応援ファンド 新事業展開応援助成金について",
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙関連ビジネスネットワークメールマガジン2024年9月4日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙関連ビジネスネットワークメールマガジン2024年9月4日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙関連ビジネスネットワーク」事務局、中部経済産業局 航空宇宙・次世代産業課 宇宙担当です。",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "9月12日は宇宙の日ということはご存じでしょうか。",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙飛行士の毛利衛さんが日本人として初めてアメリカのスペースシャトル「エンデバー」で宇宙に飛び立った日が9月12日だったため、",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "本メールマガジンはお申し込みいただいた皆様と、弊局主催のイベント等にご参加いただいた皆様に対し、宇宙関連ビジネスに関係する国・県・支援機関等の施策を横断的にお知らせしております。",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓===================================================",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "(1) あいち・なごやエアロスペースコンソーシアムでは「航空宇宙設計演習講座」及び「航空宇宙産業製造人材育成講座」の受講者を募集します！",
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙関連ビジネスネットワークメールマガジン 2024年2月16日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙関連ビジネスネットワークメールマガジン 2024年2月16日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙関連ビジネスネットワーク」事務局、中部経済産業局 航空宇宙・次世代産業課 宇宙担当です。",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "本メールマガジンはお申し込みいただいた皆様と、弊局主催のイベント等にご参加いただいた皆様に対し、宇宙関連ビジネスに関連する国・県・支援機関等の施策を横断的にお知らせしております。",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓=====",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "(1)「ぎふ宇宙プロジェクト研究会」第３回セミナー・商談会",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "(2)あいち・なごやエアロスペースコンソーシアム定例講演会",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   },
+   {
+    "quote": "(3) 宇宙安保とビジネス～国際連携と民間協力が牽引する宇宙安全保障とビジネス展望～",
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#あいち・なごやエアロスペースコンソーシアム - Search / X 昨日は #あいち・なごやエアロスペースコンソーシアム 様主催の『#航空宇宙産業 #就職フェア #業界研究イベント』に参加してきました。 御着席いただき、お話を聞いてくださった皆様、ありがとうございます。 来月11月20日（月）も参加いたします。",
+    "url": "https://x.com/hashtag/あいち・なごやエアロスペースコンソーシアム",
+    "pass": 3
+   },
+   {
+    "quote": "「アジアNo.1航空宇宙産業クラスター形成特区」を思い出した。 Jun 15, 2026 · きりくずどう：略称クズさん (@kirikuzudo). 8 likes 435 views. 「アジアNo.1航空宇宙産業クラスター形成特区」を思い出した。",
+    "url": "https://x.com/kirikuzudo/status/2066524246545957208",
+    "pass": 3
+   },
+   {
+    "quote": "弁護士法人スピカ on X: \"愛知県はこの分野が良いと思います。 愛知県... Oct 4, 2026 · 愛知県はこの分野が良いと思います。 愛知県など5県が、9月24日、「アジアNo.1航空宇宙産業クラスター形成特区」の区域追加を検討するため、企業意向調査を開始しました。",
+    "url": "https://x.com/SpicaLaw/status/2106779794415505653",
+    "pass": 3
+   },
+   {
+    "quote": "北海道スペースポート｜Hokkaido Spaceport on X: \"#SPACE COTAN は、... Jun 28, 2026 · #SPACE COTAN は、あいち・なごやエアロスペースコンソーシアムが主催する、「航空宇宙分野の出前講座」に協力機関として参画することをお知らせいたします。 当社は愛知県立時習館高等学校附属中学校にて講師を務めます。",
+    "url": "https://x.com/hospojapan/status/2071068821121630515",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "LinkedInのAICHI-NAGOYA AEROSPACE CONSORTIUM: #航空宇宙 #研究開発 2024年3月5日に「あいち・なごやエアロスペースコンソーシアム定例講演会」を開催します！ 航空宇宙分野の研究開発にご関心のある方はぜひご ...",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7158649849142231040/",
+    "pass": 3
+   },
+   {
+    "quote": "LinkedInのAICHI-NAGOYA AEROSPACE CONSORTIUM: #あいちなごやエアロ... 新年あけましておめでとうございます！ あいち・なごやエアロスペースコンソーシアムでは、2022年も愛知県の航空宇宙産業を御支援してまいります。 今後とも私どもの航空宇宙振興施策を御活用ください。また、御相談や御質問などはお気軽に事務局（愛知県次世代産業室）までお問い合わせ ...",
+    "url": "https://jp.linkedin.com/posts/aichi-nagoya-aerospace-consortium_あいちなごやエアロスペースコンソーシアム-anac-航空宇宙-activity-6884134986459549696-D2P6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "【あいちのものづくり】2011年に「アジアNo.1航空宇宙産業ク... - Aic... Mar 14, 2019 · 【あいちのものづくり】2011年に「アジアNo.1航空宇宙産業クラスター形成特区」に指定されて以来、愛知県の航空宇宙産業は急速に発展しており、現在、中部地域で日本の約5割の航空機部品、約8割の航空機体部品を生産しています。",
+    "url": "https://www.facebook.com/Aichi.Sky.Expo/posts/あいちのものづくり2011年にアジアno1航空宇宙産業クラスター形成特区に指定されて以来愛知県の航空宇宙産業は急速に発展しており現在中部地域で日本の約5割の航空/1077229909331397/",
+    "pass": 3
+   },
+   {
+    "quote": "G1 Summit - 愛知県を中心に中部5県が「アジアNo.1航空宇宙産業クラス... 愛知県を中心に中部5県が「アジアNo.1航空宇宙産業クラスター形成特区」に指定されたのは2012年1月、野田内閣の時でした。…平成23年～27年の4年間で、23年は中部地区・・・8～9割が愛知県ですが、航空宇宙産業の製造額は4000億円ちょっとくらいでしたが、今は8500億円です。全国の6割近い ...",
+    "url": "https://www.facebook.com/G1Summit/posts/愛知県を中心に中部5県がアジアno1航空宇宙産業クラスター形成特区に指定されたのは2012年1月野田内閣の時でした平成23年27年の4年間で23年は中部地区89/593920764126131/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県立大学 ICTテクノポリス研究所があいち・なごやエアロスペース... Jul 2, 2021 · 愛知県立大学 ICTテクノポリス研究所があいち・なごやエアロスペースコンソーシアムとともに主催，愛知県と共催させていただく講演会が開催されます。 今後は宇宙産業がターゲットです。 「あいち・なごや宇宙産業セミナー ～宇宙開拓時代のはじまり～」 7/16（金）14:00～ ...",
+    "url": "https://www.facebook.com/100063628688196/posts/愛知県立大学-ictテクノポリス研究所があいちなごやエアロスペースコンソーシアムとともに主催愛知県と共催させていただく講演会が開催されます今後は宇宙産業がターゲ/850871535514761/",
+    "pass": 3
+   },
+   {
+    "quote": "アジアNo.1航空宇宙産業クラスター形成特区に関する... - AMIC - 高度... Dec 9, 2013 · 1航空宇宙産業クラスター形成特区」の指定を受け、 研究開発から設計、製造、保守管理までの一貫体制を 持つアジア最大・最強の航空宇宙産業クラスターの形 成を目指しています。 この特区では、大手機体メーカーや中堅・中小サプ ライヤーなど、3県の47地区が特区区域に指定され てい ...",
+    "url": "https://www.facebook.com/AMICpage/posts/-アジアno1航空宇宙産業クラスター形成特区に関する調査協力のお願い-愛知岐阜三重地域では国際戦略総合特区アジアno1航空宇宙産業クラスター形成特区の指定を受け/693591390659708/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aichipfsci.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichi-nagoya-aerospace.jp/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n74eceae55e4e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n90859dd62fdf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/あいち・なごやエアロスペースコンソーシアム",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kirikuzudo/status/2066524246545957208",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SpicaLaw/status/2106779794415505653",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hospojapan/status/2071068821121630515",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7158649849142231040/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/aichi-nagoya-aerospace-consortium_あいちなごやエアロスペースコンソーシアム-anac-航空宇宙-activity-6884134986459549696-D2P6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Aichi.Sky.Expo/posts/あいちのものづくり2011年にアジアno1航空宇宙産業クラスター形成特区に指定されて以来愛知県の航空宇宙産業は急速に発展しており現在中部地域で日本の約5割の航空/1077229909331397/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/G1Summit/posts/愛知県を中心に中部5県がアジアno1航空宇宙産業クラスター形成特区に指定されたのは2012年1月野田内閣の時でした平成23年27年の4年間で23年は中部地区89/593920764126131/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100063628688196/posts/愛知県立大学-ictテクノポリス研究所があいちなごやエアロスペースコンソーシアムとともに主催愛知県と共催させていただく講演会が開催されます今後は宇宙産業がターゲ/850871535514761/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AMICpage/posts/-アジアno1航空宇宙産業クラスター形成特区に関する調査協力のお願い-愛知岐阜三重地域では国際戦略総合特区アジアno1航空宇宙産業クラスター形成特区の指定を受け/693591390659708/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 日本 導入",
+   "results": [
+    "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "https://aichi-nagoya-aerospace.jp/jp/",
+    "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "https://www.city.komaki.aichi.jp/admin/soshiki/chiikikassei/kigyouricchi/1/nextgeneration/35349.html",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B8%E3%82%A2No.1%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99%E7%94%A3%E6%A5%AD%E3%82%AF%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC%E5%BD%A2%E6%88%90%E7%89%B9%E5%8C%BA",
+    "https://www.pref.mie.lg.jp/MONOZU/HP/m0142100356.htm",
+    "https://x.com/AICHI_NAGOYA_AC",
+    "https://namac.jp/cluster/4117"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://aichi-nagoya-aerospace.jp/jp/",
+    "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "https://www.aibsc.jp/support/47347/",
+    "https://x.com/AICHI_NAGOYA_AC",
+    "https://namac.jp/cluster/4117",
+    "https://www.japanaerospace.jp/jp/exhibitor/127",
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 Japan",
+   "results": [
+    "https://www.pref.aichi.jp/soshiki/jisedai/aerospaceindustry.html",
+    "https://aichi-nagoya-aerospace.jp/jp/",
+    "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "https://www.chubu.meti.go.jp/b22aerospace/support_action/index.html",
+    "https://www.city.komaki.aichi.jp/admin/soshiki/chiikikassei/kigyouricchi/1/nextgeneration/35349.html",
+    "https://x.com/AICHI_NAGOYA_AC",
+    "https://namac.jp/cluster/4117",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B8%E3%82%A2No.1%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99%E7%94%A3%E6%A5%AD%E3%82%AF%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC%E5%BD%A2%E6%88%90%E7%89%B9%E5%8C%BA",
+    "https://www.aibsc.jp/support/47347/",
+    "https://ja.wikipedia.org/wiki/アジアNo.1航空宇宙産業クラスター形成特区"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 manufacturing customer case study",
+   "results": [
+    "https://www.pref.aichi.jp/kikaku/sogotokku/",
+    "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "https://aichi-nagoya-aerospace.jp/jp/",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "https://www.yomiuri.co.jp/local/chubu/news/20261105-GYTNT00008/",
+    "https://aichi-nagoya-aerospace.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区",
+   "results": [
+    "https://note.com/syuukatu_support/n/n21e57d2ff710",
+    "https://note.com/shima3note/n/nf0ae387a4ffc",
+    "https://note.com/sorasupport/n/n74eceae55e4e",
+    "https://note.com/sorasupport/n/n90859dd62fdf",
+    "https://note.com/sorasupport/n/n70d1d43b3dd3",
+    "https://note.com/sorasupport/n/nda85c3e71dd6",
+    "https://note.com/sorasupport/n/na0488882a358"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区",
+   "results": [
+    "https://x.com/hashtag/あいち・なごやエアロスペースコンソーシアム",
+    "https://x.com/kirikuzudo/status/2066524246545957208",
+    "https://x.com/SpicaLaw/status/2106779794415505653",
+    "https://x.com/hospojapan/status/2071068821121630515",
+    "https://x.com/AICHI_NAGOYA_AC/status/2052580273901236284",
+    "https://x.com/satsukikatayama/status/1154634403525488640",
+    "https://x.com/ohmura_jimusho_/status/2120468830124478533"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区",
+   "results": [
+    "https://www.linkedin.com/feed/update/urn:li:activity:7158649849142231040/",
+    "https://jp.linkedin.com/posts/aichi-nagoya-aerospace-consortium_あいちなごやエアロスペースコンソーシアム-anac-航空宇宙-activity-6884134986459549696-D2P6",
+    "https://jp.linkedin.com/company/aichi-nagoya-aerospace-consortium",
+    "https://jp.linkedin.com/posts/aichi-nagoya-aerospace-consortium_航空宇宙産業専門家派遣事業の支援企業を募集します-募集情報-あいちなごや-activity-7453361958281596928-ProD",
+    "https://www.linkedin.com/posts/activity-7500480754573930496--5XV",
+    "https://jp.linkedin.com/posts/aichi-nagoya-aerospace-consortium_航空宇宙産業次世代人材育成事業-ボーイング787シミュレーター操縦体験及び航空教室-activity-7520746731488083969--myr",
+    "https://jp.linkedin.com/posts/aichi-nagoya-aerospace-consortium_航空宇宙産業製造人材育成講座の受講者を募集します-募集情報-あいちなごや-activity-7520744189727514624-0jmN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区",
+   "results": [
+    "https://www.facebook.com/Aichi.Sky.Expo/posts/あいちのものづくり2011年にアジアno1航空宇宙産業クラスター形成特区に指定されて以来愛知県の航空宇宙産業は急速に発展しており現在中部地域で日本の約5割の航空/1077229909331397/",
+    "https://www.facebook.com/G1Summit/posts/愛知県を中心に中部5県がアジアno1航空宇宙産業クラスター形成特区に指定されたのは2012年1月野田内閣の時でした平成23年27年の4年間で23年は中部地区89/593920764126131/",
+    "https://www.facebook.com/100063628688196/posts/愛知県立大学-ictテクノポリス研究所があいちなごやエアロスペースコンソーシアムとともに主催愛知県と共催させていただく講演会が開催されます今後は宇宙産業がターゲ/850871535514761/",
+    "https://www.facebook.com/AMICpage/posts/-アジアno1航空宇宙産業クラスター形成特区に関する調査協力のお願い-愛知岐阜三重地域では国際戦略総合特区アジアno1航空宇宙産業クラスター形成特区の指定を受け/693591390659708/",
+    "https://www.facebook.com/aerospacenameplatemitaka/posts/122187932630008500/",
+    "https://www.facebook.com/Aichi.Sky.Expo/photos/本日エアロマート名古屋2021最終日でした昨日に引き続き展示会商談会が行われ大盛況のうちに幕を閉じました-愛知県を含む中部地域は2011年にアジアno1航空宇宙/1863836704004043/",
+    "https://www.facebook.com/PDAeroSpace/posts/商談展示会初出展セントレアのaichi-sky-expoで開催されているエアロマート名古屋2021に出展中当社にとっては初のエアロマートへの出展です私キャプテン/4382725511844473/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アジアNo.1航空宇宙産業クラスター形成特区",
+    "https://www.pref.aichi.jp/kikaku/sogotokku/",
+    "https://aichi-nagoya-aerospace.jp/jp/",
+    "https://www.pref.aichi.jp/kikaku/sogotokku/about/",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "https://namac.jp/cluster/4117"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "あいち・なごやエアロスペースコンソーシアム/アジアNo.1航空宇宙産業クラスター形成特区 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アジアNo.1航空宇宙産業クラスター形成特区",
+    "https://www.pref.aichi.jp/kikaku/sogotokku/",
+    "https://aichi-nagoya-aerospace.jp/jp/",
+    "https://www.pref.aichi.jp/kikaku/sogotokku/extend/",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026703.html",
+    "https://www.chisou.go.jp/tiiki/sogotoc/toc_ichiran/toc_page/k5_koukuuutyuu.html",
+    "https://aichi-nagoya-aerospace.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

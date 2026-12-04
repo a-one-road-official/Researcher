@@ -8,197 +8,59 @@
  ],
  "context": "手順",
  "kind": "market",
- "researched_at": "2026-12-02T04:17:32.744299+00:00",
+ "researched_at": "2026-12-04T01:43:52.608122+00:00",
  "evidence": {
-  "突き合わせ・推定": [
+  "一次情報の探し方": [
    {
-    "quote": "特に、セミエキスパートインタビューとは特定企業の部門や役職を条件として対象をリクルーティングするのではなく、業界全体・職種全体を検索対象とすることでよりクイックに対象者を確保し仮説検証を行うことが可能です",
-    "url": "https://quest-research.co.jp/research/semi-expert-interview",
+    "quote": "Public data tells you what already happened. Expert interviews tell you why, what is changing, and what the numbers miss. In a deal or a strategy sprint, you reach for them when the decision is expensive, the timeline is short, and the answer lives inside someone’s operating experience rather than a filing.",
+    "url": "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-11-11"
    },
    {
-    "quote": "ある業界や職種のエキスパートに対して、クイックに仮説検証ができる",
-    "url": "https://quest-research.co.jp/research/semi-expert-interview",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一方で、実務では「相手の話を聞いて終わり」「断片情報の集積になってしまう」「仮説検証にならない」という課題が頻発します",
+    "quote": "業界レポート、有価証券報告書、IR資料、業界紙の記事、書籍、論文などを30〜50点単位で読み込み、業界の構造・主要プレイヤー・直近のトピックを把握します",
     "url": "https://constep.jp/column/2835",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "本記事では、エキスパートインタビューを「単なる情報収集」から「仮説検証の精密手段」に引き上げるための設計・実施・示唆抽出の方法論を、現役コンサルタント監修の視点で体系的に整理します",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "エキスパートインタビューは「情報収集」ではなく「仮説検証」の手段として位置づける",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "質問設計は仮説提示型が基本で、オープン質問の連発は避ける",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "エキスパートインタビューの位置づけ──情報収集ではなく仮説検証",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "エキスパートインタビューの本質は、情報収集ではなく仮説検証です",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "引き出すためには、こちらが仮説を持って臨み、「私たちはAという仮説を立てているが、これは妥当か」と問いかける必要があります",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "仮説を提示すると、相手は「同意する／部分的に異なる／そもそも論点設定が違う」のいずれかの反応を返します",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "同意なら仮説が補強され、異なるなら理由が引き出せ、論点違いならインタビュー全体の方向が修正できます",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "どの反応であっても、仮説提示型のほうがオープン質問より圧倒的に有益な情報が得られます",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "完全に未知の領域では、仮説を持ち得ない場合もあります",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "その場合は、まず公開情報を徹底的に読み込んで粗い仮説を作り、それから初回インタビューに臨むのが正攻法です",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "公開情報の読み込みから、現時点での仮説を言語化します",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「この業界では、Aという構造変化が起きているのではないか」「この戦略はBという理由で苦戦しているのではないか」といった、検証可能な命題の形に落とし込みます",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "仮説は3〜5本程度に絞り、インタビュー内で全て検証できる量に調整します",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "業界構造の理解、市場動向の予測、技術評価、ビジネスモデルの検証など、",
+    "quote": "エキスパートインタビューとは、特定の業界や分野において豊富な知見を持つ専門家（エキスパート）から、直接ヒアリングを行うことで、質の高い一次情報を収集するリサーチ手法です",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "チーム内でどれだけ議論を重ね、市場調査を入念に行ったとしても、それはあくまで「仮説」の域を出ません",
+    "quote": "専門家から質の高い一次情報を得るための手法",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "その仮説が本当に市場に受け入れられるのか、ビジネスとして成立するのかを確かめることなく開発を進めるのは、暗闇の中を手探りで進むようなものであり、大きなリスクを伴います",
+    "quote": "その最大の目的は、公開情報や一般的な市場調査レポートからは得られない、質の高い「一次情報」を収集することにあります",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "この「仮説」の精度を、市場にリリースする前に格段に高めるための強力な検証ツール",
+    "quote": "ここで言う一次情報とは、専門家自身の経験、見解、分析、予測といった、独自の視点が含まれた情報のことを指します",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "彼らのチームは以下のような仮説を立てました",
+    "quote": "「そのスタートアップが持つ特許技術は、今後5年、10年というスパンで業界の主流になりうるか？代替技術が登場するリスクはどの程度か？」",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "これらの仮説を検証するために、建設業界で10年以上の経験を持つ現場監督や、建設会社を経営する専門家にインタビューを実施します",
+    "quote": "どのような経験年数や専門スキルを持っているか？（例：「〇〇業界で10年以上のプロダクト開発経験を持つ」「〇〇という特定技術に関する特許を取得している」「海外市場の立ち上げを経験したことがある」）",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "インサイト1（仮説1の検証）:",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "インサイト2（仮説2の検証）:",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "インサイト3（仮説3の検証）:",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "机上の空論だった仮説が、市場のリアルな文脈の中で検証され、より解像度の高いものへと進化",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "時には、当初の仮説が完全に覆されることもあるでしょう",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "整理された情報の中から、当初の仮説を裏付ける/覆す発見、新たな気づき、課題解決のヒントとなるような「インサイト（洞察）」を抽出します",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "特に、〇〇様がご経験された（具体的な経験やプロジェクト名）についてのお話は、我々の事業仮説を検証する上で非常に貴重なものになると考えております",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「自分たちはこう考えているが、本当にそうだろうか？」という明確な仮説",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "仮説とは、現時点で持っている情報から導き出される「仮の答え」のことです",
+    "quote": "専門家の経験に裏打ちされた一次情報に触れることで、事業の仮説を検証し、意思決定の精度を高め、組織に新たな視点をもたらすことができます",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -351,172 +213,6 @@
    },
    {
     "quote": "リサーチの結果を、単なる社内資料としてだけでなく、コンテンツマーケティングなど外部への情報発信にも活用したい企業",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Public data tells you what already happened. Expert interviews tell you why, what is changing, and what the numbers miss. In a deal or a strategy sprint, you reach for them when the decision is expensive, the timeline is short, and the answer lives inside someone’s operating experience rather than a filing.",
-    "url": "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "業界レポート、有価証券報告書、IR資料、業界紙の記事、書籍、論文などを30〜50点単位で読み込み、業界の構造・主要プレイヤー・直近のトピックを把握します",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "エキスパートインタビューとは、特定の業界や分野において豊富な知見を持つ専門家（エキスパート）から、直接ヒアリングを行うことで、質の高い一次情報を収集するリサーチ手法です",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "専門家から質の高い一次情報を得るための手法",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "その最大の目的は、公開情報や一般的な市場調査レポートからは得られない、質の高い「一次情報」を収集することにあります",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ここで言う一次情報とは、専門家自身の経験、見解、分析、予測といった、独自の視点が含まれた情報のことを指します",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「そのスタートアップが持つ特許技術は、今後5年、10年というスパンで業界の主流になりうるか？代替技術が登場するリスクはどの程度か？」",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "どのような経験年数や専門スキルを持っているか？（例：「〇〇業界で10年以上のプロダクト開発経験を持つ」「〇〇という特定技術に関する特許を取得している」「海外市場の立ち上げを経験したことがある」）",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "専門家の経験に裏打ちされた一次情報に触れることで、事業の仮説を検証し、意思決定の精度を高め、組織に新たな視点をもたらすことができます",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "common interview mistakes",
-    "url": "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "that bias answers matters even more when a deal rides on the findings.",
-    "url": "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "書籍を1冊書いただけの著者は、書籍に書いていない情報を持っているとは限らないため、選定時には注意が必要です",
-    "url": "https://constep.jp/column/2835",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この記事では、エキスパートインタビューの基本的な知識から、具体的な実施ステップ、成功に導くための依頼や質問設計のコツ、さらには実践で役立つ質問例集や注意点まで、網羅的に解説します",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "エキスパートインタビューでよくある失敗と注意点",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "業界の課題と将来性、競合の動向、技術の進化、成功/失敗の要因、ビジネス上の意思決定プロセスなど",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "しかし、それは失敗ではなく、むしろ開発に着手する前に致命的な過ちを回避できた「成功」と捉えるべきです",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、社内の人間は、良くも悪くも自社のバイアス（思い込みや固定観念）から逃れることは困難です",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "組織の思い込み（アンコンシャス・バイアス）を打ち破り、新たな発想を生むきっかけ",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし、面識のない相手に突然連絡を取ることになるため、依頼の文面には細心の注意を払い、丁寧なコミュニケーションを心がける必要があります",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "まずは相手の経歴や、その業界に関わるようになったきっかけ、過去の成功体験や失敗談などを聞きます",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし、詰問調にならないよう、口調や表情には注意が必要です",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "成功体験だけでなく、失敗体験を聞くことで、業界特有の落とし穴やリスクに関するリアルな情報を得られます",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "エキスパートインタビューは非常に強力な手法ですが、いくつかの落とし穴も存在します",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "事前に典型的な失敗例とその対策を理解しておくことで、貴重な機会を無駄にすることを防げます",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ここでは、よくある失敗とその注意点を4つ紹介します",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "最も多く、そして最も致命的な失敗が、",
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この失敗を防ぐためには、",
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -805,38 +501,327 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "common interview mistakes",
+    "url": "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "that bias answers matters even more when a deal rides on the findings.",
+    "url": "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "書籍を1冊書いただけの著者は、書籍に書いていない情報を持っているとは限らないため、選定時には注意が必要です",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この記事では、エキスパートインタビューの基本的な知識から、具体的な実施ステップ、成功に導くための依頼や質問設計のコツ、さらには実践で役立つ質問例集や注意点まで、網羅的に解説します",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "エキスパートインタビューでよくある失敗と注意点",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "業界の課題と将来性、競合の動向、技術の進化、成功/失敗の要因、ビジネス上の意思決定プロセスなど",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "しかし、それは失敗ではなく、むしろ開発に着手する前に致命的な過ちを回避できた「成功」と捉えるべきです",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "また、社内の人間は、良くも悪くも自社のバイアス（思い込みや固定観念）から逃れることは困難です",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "組織の思い込み（アンコンシャス・バイアス）を打ち破り、新たな発想を生むきっかけ",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし、面識のない相手に突然連絡を取ることになるため、依頼の文面には細心の注意を払い、丁寧なコミュニケーションを心がける必要があります",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "まずは相手の経歴や、その業界に関わるようになったきっかけ、過去の成功体験や失敗談などを聞きます",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし、詰問調にならないよう、口調や表情には注意が必要です",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "成功体験だけでなく、失敗体験を聞くことで、業界特有の落とし穴やリスクに関するリアルな情報を得られます",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "エキスパートインタビューは非常に強力な手法ですが、いくつかの落とし穴も存在します",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "事前に典型的な失敗例とその対策を理解しておくことで、貴重な機会を無駄にすることを防げます",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ここでは、よくある失敗とその注意点を4つ紹介します",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "最も多く、そして最も致命的な失敗が、",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この失敗を防ぐためには、",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "特に、セミエキスパートインタビューとは特定企業の部門や役職を条件として対象をリクルーティングするのではなく、業界全体・職種全体を検索対象とすることでよりクイックに対象者を確保し仮説検証を行うことが可能です",
+    "url": "https://quest-research.co.jp/research/semi-expert-interview",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ある業界や職種のエキスパートに対して、クイックに仮説検証ができる",
+    "url": "https://quest-research.co.jp/research/semi-expert-interview",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "一方で、実務では「相手の話を聞いて終わり」「断片情報の集積になってしまう」「仮説検証にならない」という課題が頻発します",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本記事では、エキスパートインタビューを「単なる情報収集」から「仮説検証の精密手段」に引き上げるための設計・実施・示唆抽出の方法論を、現役コンサルタント監修の視点で体系的に整理します",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "エキスパートインタビューは「情報収集」ではなく「仮説検証」の手段として位置づける",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "質問設計は仮説提示型が基本で、オープン質問の連発は避ける",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "エキスパートインタビューの位置づけ──情報収集ではなく仮説検証",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "エキスパートインタビューの本質は、情報収集ではなく仮説検証です",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "引き出すためには、こちらが仮説を持って臨み、「私たちはAという仮説を立てているが、これは妥当か」と問いかける必要があります",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "仮説を提示すると、相手は「同意する／部分的に異なる／そもそも論点設定が違う」のいずれかの反応を返します",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "同意なら仮説が補強され、異なるなら理由が引き出せ、論点違いならインタビュー全体の方向が修正できます",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "どの反応であっても、仮説提示型のほうがオープン質問より圧倒的に有益な情報が得られます",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "完全に未知の領域では、仮説を持ち得ない場合もあります",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "その場合は、まず公開情報を徹底的に読み込んで粗い仮説を作り、それから初回インタビューに臨むのが正攻法です",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "公開情報の読み込みから、現時点での仮説を言語化します",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「この業界では、Aという構造変化が起きているのではないか」「この戦略はBという理由で苦戦しているのではないか」といった、検証可能な命題の形に落とし込みます",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "仮説は3〜5本程度に絞り、インタビュー内で全て検証できる量に調整します",
+    "url": "https://constep.jp/column/2835",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "業界構造の理解、市場動向の予測、技術評価、ビジネスモデルの検証など、",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "チーム内でどれだけ議論を重ね、市場調査を入念に行ったとしても、それはあくまで「仮説」の域を出ません",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "その仮説が本当に市場に受け入れられるのか、ビジネスとして成立するのかを確かめることなく開発を進めるのは、暗闇の中を手探りで進むようなものであり、大きなリスクを伴います",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この「仮説」の精度を、市場にリリースする前に格段に高めるための強力な検証ツール",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "彼らのチームは以下のような仮説を立てました",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "これらの仮説を検証するために、建設業界で10年以上の経験を持つ現場監督や、建設会社を経営する専門家にインタビューを実施します",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "インサイト1（仮説1の検証）:",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "インサイト2（仮説2の検証）:",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "インサイト3（仮説3の検証）:",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "机上の空論だった仮説が、市場のリアルな文脈の中で検証され、より解像度の高いものへと進化",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "時には、当初の仮説が完全に覆されることもあるでしょう",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "整理された情報の中から、当初の仮説を裏付ける/覆す発見、新たな気づき、課題解決のヒントとなるような「インサイト（洞察）」を抽出します",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "特に、〇〇様がご経験された（具体的な経験やプロジェクト名）についてのお話は、我々の事業仮説を検証する上で非常に貴重なものになると考えております",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「自分たちはこう考えているが、本当にそうだろうか？」という明確な仮説",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "仮説とは、現時点で持っている情報から導き出される「仮の答え」のことです",
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/mizuoishii/n/n55f9982a47ae",
+    "url": "https://biz.note.com/n/n0fb1cf0727d0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E7%8F%BE%E5%A0%B4",
+    "url": "https://note.com/brimmingwithx/n/n87c1e61795ab",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://investment-note.janpia.or.jp/n/ne4f9cebc21a3?gs=473c33eb617c222119c130930731c49b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shownet/n/n9dc4e4f63000",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/chugai_ccrc/n/nb6bb1e182aad",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/moonx/n/na308b12b7b67",
+    "url": "https://note.com/squidmania/n/n23a05b612f22",
     "status": "ok",
     "method": "http"
    },
@@ -846,17 +831,22 @@
     "method": "http"
    },
    {
-    "url": "https://gaishishukatsu.com/archives/37587",
+    "url": "https://note.com/mkt_insight_lab/n/n0d2ea05b59f4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/__endoo__/n/n3f451897f726",
+    "url": "https://note.com/depthinterview/n/n1636d7f15435",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/konoato_note/n/n26b4e061c3a5",
+    "url": "https://constep.jp/column/2835",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
     "status": "ok",
     "method": "http"
    },
@@ -866,98 +856,38 @@
     "method": "http"
    },
    {
-    "url": "https://resory.jp/column/expert-interview-question-design",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.klang.ai/use-cases/expert-interview/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.arts-crafts.co.jp/post-8050/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://simplique.jp/how-to-interview/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://quest-research.co.jp/research/semi-expert-interview",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://support.direct.visasq.com/hc/ja/articles/63655572224025-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E5%AE%9F%E8%B7%B5%E3%82%AC%E3%82%A4%E3%83%89-Vol-1-%E6%88%90%E6%9E%9C%E3%82%92%E5%87%BA%E3%81%99%E3%81%9F%E3%82%81%E3%81%AE%E7%9B%AE%E7%9A%84%E8%A8%AD%E5%AE%9A%E3%81%A8%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%91%E3%83%BC%E3%83%88%E9%81%B8%E5%AE%9A%E6%96%B9%E6%B3%95",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
     "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-how-to/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://corp.neo-m.jp/service/research/qualitative/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.layerx.co.jp/magazines?gs=8be63531dcf534b0fbc8c0ddf679fdde",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2019/jp-kpi36.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://gakububbs.hosei.ac.jp/wp-content/uploads/250304_cd_seikahoukokusyo_intern.pdf",
-    "status": "http_404",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.ipa.go.jp/archive/files/000024479.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.tokium.jp/magazines?gs=747c8c9b2484cd573d55498c721e18dd",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://glg.com/articles/how-to-effectively-interview-a-subject-matter-expert",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.guidepoint.com/resources/blog/five-best-practices-for-conducting-expert-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://expertnetworkcalls.com/blog/76/how-to-conduct-an-expert-interview-complete-guide-for-insight-driven-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.wallstreetoasis.com/forum/hedge-fund/strategies-to-ask-good-questions-during-expert-network-calls",
+    "url": "https://glginsights.com/ja/expert-calls/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://sociology.fas.harvard.edu/resource/interviewstrategiespdf",
-    "status": "http_403",
+    "url": "https://www.thirdbridge.com/ja-jp/services/expert-calls",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/635b621dda088a5a63179035/6602a2195bab24ec96d99e8d_visasq_consultant_interview.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://resory.jp/column/expert-interview-question-design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://globalexpert.reinforz.co.jp/insights/what-is-expert-interview/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide-tips/",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -966,173 +896,13 @@
   {
    "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） site:note.com",
    "results": [
-    "https://note.com/mizuoishii/n/n55f9982a47ae",
-    "https://note.com/hashtag/%E7%8F%BE%E5%A0%B4",
-    "https://note.com/janpia_invest/n/ne4f9cebc21a3",
-    "https://note.com/shownet/n/n9dc4e4f63000",
-    "https://note.com/chugai_ccrc/n/nb6bb1e182aad",
-    "https://note.com/moonx/n/na308b12b7b67",
-    "https://note.com/hope_onion/n/n8021d9634b58",
-    "https://note.com/shotar/n/n8a3e72033f95",
-    "https://note.com/naomin_0506/n/ncdbd01e04cd6?hl=en",
-    "https://note.com/facilo/n/n891d9cfdb32e"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） note",
-   "results": [
-    "https://note.com/tom_mba/n/n29c8b15788b1",
-    "https://gaishishukatsu.com/archives/37587",
-    "https://note.com/__endoo__/n/n3f451897f726",
-    "https://note.com/konoato_note/n/n26b4e061c3a5",
-    "https://glginsights.com/ja/articles/how-to-effectively-interview-a-subject-matter-expert/",
-    "https://resory.jp/column/expert-interview-question-design",
+    "https://biz.note.com/n/n0fb1cf0727d0",
     "https://note.com/brimmingwithx/n/n87c1e61795ab",
-    "https://book.st-hakky.com/purpose/user-interview-design-method",
-    "https://quest-research.co.jp/research/semi-expert-interview",
-    "https://constep.jp/column/2835"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） やり方",
-   "results": [
-    "https://resory.jp/column/expert-interview-question-design",
-    "https://glginsights.com/ja/articles/how-to-effectively-interview-a-subject-matter-expert/",
-    "https://jp.klang.ai/use-cases/expert-interview/",
-    "https://gaishishukatsu.com/archives/37587",
-    "https://www.arts-crafts.co.jp/post-8050/",
-    "https://simplique.jp/how-to-interview/",
-    "https://quest-research.co.jp/research/semi-expert-interview",
-    "https://support.direct.visasq.com/hc/ja/articles/63655572224025-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E5%AE%9F%E8%B7%B5%E3%82%AC%E3%82%A4%E3%83%89-Vol-1-%E6%88%90%E6%9E%9C%E3%82%92%E5%87%BA%E3%81%99%E3%81%9F%E3%82%81%E3%81%AE%E7%9B%AE%E7%9A%84%E8%A8%AD%E5%AE%9A%E3%81%A8%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%91%E3%83%BC%E3%83%88%E9%81%B8%E5%AE%9A%E6%96%B9%E6%B3%95",
-    "https://note.com/__endoo__/n/n3f451897f726",
-    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-how-to/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） 事例",
-   "results": [
-    "https://gaishishukatsu.com/archives/37587",
-    "https://www.arts-crafts.co.jp/post-8050/",
-    "https://corp.neo-m.jp/service/research/qualitative/",
-    "https://note.layerx.co.jp/magazines",
-    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2019/jp-kpi36.pdf",
-    "https://gakububbs.hosei.ac.jp/wp-content/uploads/250304_cd_seikahoukokusyo_intern.pdf",
-    "https://www.ipa.go.jp/archive/files/000024479.pdf",
-    "https://note.tokium.jp/magazines",
-    "https://mhlw-grants.niph.go.jp/system/files/report_pdf/202222044B-sonota.pdf",
-    "https://constep.jp/column/2835"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "expert call interview guide design triangulation investment research",
-   "results": [
-    "https://cleverx.com/blog/expert-interviews-for-investment-and-consulting-research/",
-    "https://glg.com/articles/how-to-effectively-interview-a-subject-matter-expert",
-    "https://www.guidepoint.com/resources/blog/five-best-practices-for-conducting-expert-research/",
-    "https://expertnetworkcalls.com/blog/76/how-to-conduct-an-expert-interview-complete-guide-for-insight-driven-research",
-    "https://www.wallstreetoasis.com/forum/hedge-fund/strategies-to-ask-good-questions-during-expert-network-calls",
-    "https://sociology.fas.harvard.edu/resource/interviewstrategiespdf",
-    "https://www.thirdbridge.com/en-us/about-us/media/perspectives/expert-network-calls-private-equity",
-    "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "https://www.silverlightresearch.com/what-is-expert-call.html",
-    "https://www.thirdbridge.com/en-us/about-us/media/perspectives/validate-and-deepen-your-desk-research-third-bridge-expert-calls"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "site:note.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
-   "results": [
-    "https://note.com/mizuoishii/n/n55f9982a47ae",
-    "https://note.com/janpia_invest/n/ne4f9cebc21a3",
-    "https://note.com/hashtag/%E7%8F%BE%E5%A0%B4",
-    "https://note.com/shownet/n/n9dc4e4f63000",
-    "https://note.com/moonx/n/na308b12b7b67",
-    "https://note.com/zaitakuhaken/n/n1cb0621889dd",
-    "https://note.com/shotar/n/n8a3e72033f95",
-    "https://note.com/konkon4192/n/nc04b0ed3a10f",
-    "https://note.com/facilo/n/n891d9cfdb32e",
-    "https://note.com/higuchidesign/n/n82ef175ce4c6"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
-   "results": [
-    "https://x.com/ayaka_enmt",
-    "https://x.com/masurakusuo",
-    "https://x.com/SHUN_macher",
-    "https://x.com/HFmiyanaga",
-    "https://x.com/ryota_m4",
-    "https://x.com/chadsjapan4",
-    "https://x.com/oshukatsu_eiga",
-    "https://x.com/bunkiten88",
-    "https://x.com/shoyaatg11",
-    "https://x.com/official_KOTORA/status/2127592909444907510"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:linkedin.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
-   "results": [
-    "https://jp.linkedin.com/in/yutarowatanabe0309",
-    "https://jp.linkedin.com/in/rumiodo/ja",
-    "https://jp.linkedin.com/in/hiroyuki-uchida",
-    "https://jp.linkedin.com/in/naotakehibiya",
-    "https://jp.linkedin.com/in/masanori-kimoto-44600b18b",
-    "https://jp.linkedin.com/in/junji-ueno-0b9b0847",
-    "https://jp.linkedin.com/in/kazuki-kobayashi0217",
-    "https://jp.linkedin.com/in/kaoru-ogawa-870b1735",
-    "https://jp.linkedin.com/in/%E9%A6%99%E7%B9%94-%E7%99%BD%E7%9F%B3-1ab70091",
-    "https://jp.linkedin.com/in/yoshihiro-kozaki"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:facebook.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
-   "results": [
-    "https://www.facebook.com/100069342184247/posts/チャレンジ外国語-外務省の外国語専門家インタビューインドネシア語の専門家-内藤さん-海外経験無しゼロからの外交官人生-内藤さんは外務専門職試験を受けるまで海外に/1037798688541528/",
-    "https://www.facebook.com/reel/2110171856056863/",
-    "https://www.facebook.com/mimir.inc/posts/3849704675072605/",
-    "https://eu-es.facebook.com/majorcraft.japan/videos/-開発者インタビュー-キレ切れダートのベイトフェザー音波について開発者の餌木博士薗田氏解説餌木蔵インスタキャンペーン開催中エギング-餌木蔵-餌木-エギベイトフェ/861683698550041/",
-    "https://www.facebook.com/Relic.Inc/videos/社内の納得を顧客の検証へrelicと/2046433573411501/",
-    "https://www.facebook.com/61558945901690/videos/1109125318355156/",
-    "https://www.facebook.com/HCDprofessional/"
+    "https://note.com/squidmania/n/n23a05b612f22",
+    "https://note.com/tom_mba/n/n29c8b15788b1",
+    "https://note.com/mkt_insight_lab/n/n0d2ea05b59f4",
+    "https://note.com/depthinterview/n/n1636d7f15435",
+    "https://note.com/seeder/n/n7c81d3908f35"
    ],
    "engines": [
     "ddgs:google"
@@ -1140,68 +910,134 @@
    "n_hits": 7
   },
   {
-   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） note 社長",
+   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） note",
    "results": [
-    "https://note.com/newh_inc/n/ne8ee72774c21",
-    "https://note.com/froggy_smbcnikko/n/n5890a312bedd",
-    "https://note.com/tag/CEO%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC",
-    "https://diamond.jp/articles/-/388572",
-    "https://note.com/aoyama_art/n/nfd5c251e0ea7",
-    "https://note.com/naoko_minori/n/n404e78f2abf5",
-    "https://note.theguild.jp/n/nb601b538c1b2",
-    "https://note.com/infobahn/n/n63ee75462cb6",
-    "https://www.hakuhodo.co.jp/magazine/92587/",
+    "https://constep.jp/column/2835",
+    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "https://glginsights.com/ja/articles/how-to-effectively-interview-a-subject-matter-expert/",
+    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-how-to/",
+    "https://glginsights.com/ja/expert-calls/",
+    "https://www.thirdbridge.com/ja-jp/services/expert-calls",
     "https://note.com/brimmingwithx/n/n87c1e61795ab"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
+  },
+  {
+   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） やり方",
+   "results": [
+    "https://glginsights.com/ja/articles/how-to-effectively-interview-a-subject-matter-expert/",
+    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-how-to/",
+    "https://constep.jp/column/2835",
+    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "https://cdn.prod.website-files.com/635b621dda088a5a63179035/6602a2195bab24ec96d99e8d_visasq_consultant_interview.pdf",
+    "https://resory.jp/column/expert-interview-question-design",
+    "https://note.com/brimmingwithx/n/n87c1e61795ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） 事例",
+   "results": [
+    "https://constep.jp/column/2835",
+    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide/",
+    "https://glginsights.com/ja/articles/how-to-effectively-interview-a-subject-matter-expert/",
+    "https://glginsights.com/ja/expert-calls/",
+    "https://globalexpert.reinforz.co.jp/insights/what-is-expert-interview/",
+    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-guide-tips/",
+    "https://resory.jp/column/expert-interview-question-design"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "expert call interview guide design triangulation investment research",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127）",
+   "results": [
+    "https://www.facebook.com/HCDprofessional/",
+    "https://www.facebook.com/100069342184247/posts/チャレンジ外国語-外務省の外国語専門家インタビューインドネシア語の専門家-内藤さん-海外経験無しゼロからの外交官人生-内藤さんは外務専門職試験を受けるまで海外に/1037798688541528/",
+    "https://www.facebook.com/reel/2110171856056863/",
+    "https://www.facebook.com/Relic.Inc/videos/社内の納得を顧客の検証へrelicと/2046433573411501/",
+    "https://eu-es.facebook.com/majorcraft.japan/videos/-開発者インタビュー-キレ切れダートのベイトフェザー音波について開発者の餌木博士薗田氏解説餌木蔵インスタキャンペーン開催中エギング-餌木蔵-餌木-エギベイトフェ/861683698550041/",
+    "https://www.facebook.com/Mofa.student/posts/チャレンジ外国語-外務省の外国語専門家インタビュー韓国語茂木さん-外務省hpに掲載されているチャレンジ外国語のコーナーではそれぞれの言語を研修言語とする外務省職/2768838690028022/",
+    "https://www.facebook.com/mimir.inc/posts/3849704675072605/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） note 社長",
+   "results": [
+    "https://note.com/brimmingwithx/n/n87c1e61795ab",
+    "https://note.com/tom_mba/n/n29c8b15788b1",
+    "https://cdn.prod.website-files.com/635b621dda088a5a63179035/6602a2195bab24ec96d99e8d_visasq_consultant_interview.pdf",
+    "https://constep.jp/column/2835",
+    "https://glginsights.com/wp-content/uploads/2025/05/Mastering-the-Expert-Interview-Japan-July-2023.pdf",
+    "https://glginsights.com/ja/expert-calls/",
+    "https://resory.jp/column/expert-interview-question-design"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "専門家インタビュー（エキスパートコール）の設計と裏取り（問いの型の固定・崩す側の問い・複数人で比べる・記録の原文で確かめる・未公開情報の扱い・4-106・4-127） X 投稿",
-   "results": [
-    "https://www.cf.ocha.ac.jp/icd/news/d018059_d/fil/report_R7.pdf",
-    "https://www.mofa.go.jp/mofaj/files/100717770.pdf",
-    "https://note.com/moonx/n/na308b12b7b67",
-    "https://x.com/ayaka_enmt",
-    "https://www.reddit.com/r/smallbusiness/comments/1li5g1g/promote_your_business_week_of_june_23_2025/?tl=ja",
-    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/mukei_bunka_isan/pdf/94383201_11.pdf",
-    "https://note.mjs.co.jp/magazines",
-    "https://www.ipa.go.jp/archive/files/000024479.pdf",
-    "https://www.unrealengine.com/vpfieldguide?lang=ja",
-    "https://constep.jp/column/2835"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "expert call interview guide design triangulation investment research site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/advice/1/how-can-you-design-interview-guide-primary-research-both-amjze",
     "https://www.linkedin.com/top-content/science/research-methods/triangulation-methods-in-research/",
-    "https://www.linkedin.com/posts/dr-blessing-osaro-martins-251663285_research-methodology-qualitative-activity-7388537138440470528-KUVk",
-    "https://in.linkedin.com/in/aniket-roy-10101996",
-    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A4%F0%9D%98%82%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%98%83%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%96%F0%9D%97%B5%F0%9D%97%B2%F0%9D%97%B0%F0%9D%97%B8%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%81-activity-7381285607140114432-rzrb",
-    "https://www.linkedin.com/pulse/how-develop-case-study-research-design-four-phases-guide-aleem-7qeef",
-    "https://www.linkedin.com/pulse/research-instruments-made-simple-short-overview-scholars-aleem-ufhkf",
-    "https://www.linkedin.com/top-content/marketing/marketing-campaign-tactics/how-to-apply-triangulation-in-marketing/",
-    "https://www.linkedin.com/top-content/organizational-culture/creating-a-feedback-culture/best-practices-for-gathering-customer-insights/",
-    "https://www.linkedin.com/pulse/ux-research-participants-journey-marc-busch-suskf",
-    "https://ke.linkedin.com/jobs/view/national-qualitative-research-consultant-florence-italy-10-3-months-remotely-with-travel-open-for-nationals-of-kenya-only-req%23596419-at-unicef-4481562472"
+    "https://es.linkedin.com/advice/3/how-do-you-interview-experts-research-skills-networking?lang=es",
+    "https://business.linkedin.com/sell/resources/sales-terms/discovery-call",
+    "https://fr.linkedin.com/advice/0/how-do-you-use-triangulation-enhance?lang=fr",
+    "https://pe.linkedin.com/posts/shyam23111989_how-to-conduct-expert-call-interviews-learning-activity-7256208502145118208-48NZ",
+    "https://business.linkedin.com/hire/resources/interviewing-talent/star-method"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T10:55:16.859864+00:00"
 }

@@ -1,0 +1,452 @@
+{
+ "name": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T02:25:17.766963+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Istanbul Makina was established in November 1992 in Istanbul. Setup purpose is conduct the sales and after sales service of CNC machine tools in Turkey. Today, with its experienced staff of more than 100 people, it provides sales and after-sales services in CNC machine tools in Istanbul, Bursa, Izmir, Ankara, Konya, Adana and Eskişehir.",
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "PROTH Industrial Co., Ltd.",
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "PROTH Industrial Co., Ltd.",
+    "url": "https://www.maktekfuari.com/katilimci-listesi/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "PROTH Industrial Co., Ltd.",
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "PROTH Industrial Co., Ltd.",
+    "url": "https://www.maktekfuari.com/katilimci-listesi/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. — Today, with its experienced staff of more than 100 people, it provides sales and after-sales services in CNC machine tools in Istanbul, Bursa, Izmir, Ankara, Konya, Adana and Eskişehir.",
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. — Kurulum amacı Türkiye’de CNC Takım tezgahlarının Satış ve Satış sonrası hizmetlerini yürütmektir. Bugün 100 kişiyi aşan deneyimli kadrosu ile CNC Takım tezgahları konusunda İstanbul , Bursa , İzmir , Ankara , Konya, Adana ve Eskişehir’de satış ve satış sonrası hizmetler gerçekleştirmektedir.",
+    "url": "https://www.maktekfuari.com/katilimci-listesi/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "pass": 3
+   },
+   {
+    "quote": "İstanbul Makina İstanbul - makinaturkiye.comİSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. — İstanbul Makina Ve Otomasyon Sistemleri San. Ve Tic.A.Ş. Today, with its experienced staff of more than 100 people, it provides sales and after-sales services in CNC machine tools in Istanbul, Bursa, Izmir, Ankara, Konya, Adana and Eskişehir. İstanbul M",
+    "url": "https://www.makinaturkiye.com/istanbulmakina",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.istanbulmakina.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/katilimci-listesi/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tendata.com/en/buyer/istanbul-makina-ve-otomasyon-sistemleri-sanayi-ve-ticaret-anonim-sirketi-TURI74e14903f8e3bde51df93f3732c9a959.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.istanbulmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.istanbulmakina.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waspbarcode.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://images.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://about.kaiserpermanente.org/expertise-and-impact/public-policy/our-impact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/istanbul-makina-ve-otomasyon-sistemleri-san-tic-as-profile_b402e7cdfc090b14",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.istanbulmakina.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.istanbulmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.makinaturkiye.com/istanbulmakina",
+    "https://www.makinaturkiye.com/en/istanbulmakina/iletisim",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://kimuretir.com/en/company/istanbul-makina-ve-otom-sistemleri-san-tic-a-s",
+    "https://www.istanbulmakina.net/",
+    "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://kimuretir.com/en/company/istanbul-makina-ve-otom-sistemleri-san-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "https://www.makinaturkiye.com/istanbulmakina",
+    "https://www.istanbulmakina.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. 株式会社",
+   "results": [
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "https://kimuretir.com/en/company/istanbul-makina-ve-otom-sistemleri-san-tic-a-s",
+    "https://www.makinaturkiye.com/en/istanbulmakina/iletisim",
+    "https://www.istanbulmakina.net/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İＳＴＡＮＢＵＬ　ＭＡＫİＮＡ　ＶＥ　ＯＴＯＭ．　ＳİＳＴＥＭＬＥＲİ　ＳＡＮ．　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.net/",
+    "https://www.maktekfuari.com/en/exhibitor-list/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "https://kimuretir.com/en/company/istanbul-makina-ve-otom-sistemleri-san-tic-a-s",
+    "https://www.makinaturkiye.com/istanbulmakina",
+    "https://www.maktekfuari.com/katilimci-listesi/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBULMAKİNAVEOTOM.SİSTEMLERİSAN.TİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. Japan",
+   "results": [
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://kimuretir.com/en/company/istanbul-makina-ve-otom-sistemleri-san-tic-a-s",
+    "https://www.makinaturkiye.com/istanbulmakina",
+    "https://www.istanbulmakina.net/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. 日本",
+   "results": [
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://kimuretir.com/en/company/istanbul-makina-ve-otom-sistemleri-san-tic-a-s",
+    "https://www.maktekfuari.com/katilimci-listesi/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. K.K.",
+   "results": [
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://www.makinaturkiye.com/istanbulmakina",
+    "https://www.makinaturkiye.com/en/istanbulmakina/iletisim",
+    "https://kimuretir.com/en/company/istanbul-makina-ve-otom-sistemleri-san-tic-a-s",
+    "https://www.istanbulmakina.net/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "https://www.maktekfuari.com/katilimci-listesi/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "https://www.tendata.com/en/buyer/istanbul-makina-ve-otomasyon-sistemleri-sanayi-ve-ticaret-anonim-sirketi-TURI74e14903f8e3bde51df93f3732c9a959.html",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.net/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.maktekfuari.com/en/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://rocketreach.co/istanbul-makina-ve-otomasyon-sistemleri-san-tic-as-profile_b402e7cdfc090b14",
+    "https://www.linkedin.com/company/istanbulmakinaofficial",
+    "https://www.istanbulmakina.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.waspbarcode.com/partners",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://images.google.com/",
+    "https://about.kaiserpermanente.org/expertise-and-impact/public-policy/our-impact/news-perspectives-on-public-policy-georgia",
+    "https://translate.google.com/",
+    "https://maps.google.com/",
+    "https://wa.me/",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/istanbul-makina-ve-otomasyon-sistemleri-san-tic-as-profile_b402e7cdfc090b14",
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://www.istanbulmakina.com.tr/",
+    "https://www.makinaturkiye.com/istanbulmakina",
+    "https://www.maktekfuari.com/en/exhibitor-list/istanbul-makina-ve-otom-sistemleri-san-tic-as-145375-3162",
+    "https://www.maktekfuari.com/brand/istanbul-makina-ve-otom-sistemleri-san-tic-as",
+    "https://www.zoominfo.com/c/istanbul-makina/368277319",
+    "https://www.apollo.io/companies/-stanbul-Makina-Ve-Otomasyon-Sistemleri-San--Tic--A---/556d4d5273696411b685d600",
+    "https://www.datanyze.com/companies/istanbul-makina/368277319"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:note.com İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://note.com/ai__worker/n/n60ed5d14b10d",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/twinturbo/n/n43320c6d3276",
+    "https://note.com/papamaruyama/n/n07876629e7dc",
+    "https://note.com/hippo1/n/n7efeb77c4fc7",
+    "https://note.com/hoshina_ekyc/n/n25d452c6d5e3",
+    "https://note.com/ryu5638_/n/n9bd25cf95e1f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://x.com/opasotomotiv",
+    "https://x.com/ozka_makina",
+    "https://x.com/ulasimistanbul",
+    "https://x.com/SbcOtomasyon",
+    "https://x.com/KonakogluN",
+    "https://x.com/istanbulspor",
+    "https://x.com/isbakas"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/dayelmakine/",
+    "https://www.facebook.com/istanbulmakinacnc/",
+    "https://www.facebook.com/betapaktr/mentions/",
+    "https://www.facebook.com/metsanmakinacom/",
+    "https://www.facebook.com/gulmakotomasyon/",
+    "https://www.facebook.com/100059899795164/",
+    "https://www.facebook.com/Istanbul-Makina-ve-Otomasyon-Sistemleri-1625981674367980/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. note 社長",
+   "results": [
+    "https://www.istanbulmakina.com.tr/en/",
+    "https://tr.linkedin.com/in/çağlar-ölek-186b3917a",
+    "https://rocketreach.co/istanbul-makina-ve-otomasyon-sistemleri-san-tic-as-profile_b402e7cdfc090b14",
+    "https://contactout.com/company/Istanbul-Makina-Ve-Otomasyon-Sistemleri-San-Tic-AS-70632",
+    "https://www.emis.com/php/company-profile/TR/Istanbul_Makina_Ve_Otomasyon_Sistemleri_AS_en_3335333.html",
+    "https://tr.linkedin.com/in/mustafa-kürşat-koçmar-9535591a9/en",
+    "https://www.istanbulmakina.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İSTANBUL MAKİNA VE OTOM. SİSTEMLERİ SAN. TİC. A.Ş. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

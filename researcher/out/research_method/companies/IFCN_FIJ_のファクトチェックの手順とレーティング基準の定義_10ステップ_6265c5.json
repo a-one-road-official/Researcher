@@ -8,9 +8,401 @@
  ],
  "context": "",
  "kind": "market",
- "researched_at": "2026-12-02T02:34:23.914078+00:00",
+ "researched_at": "2026-12-04T01:55:39.793778+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "AIファクトチェックのやり方｜原稿の主張を一次資料で確かめる手順 | AI活用ブログ",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIファクトチェックのやり方｜原稿の主張を一次資料で確かめる手順",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "同じ原稿の中で、根拠がある箇所と未確認の箇所に別の使い方をしても構いません",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIチェッカーとは？仕組みと精度、無料で使えるツールと業務での使い方",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIで文書校正を行う方法｜精度を上げる5ステップとプロンプト例",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法 | クラウドサイン",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この記事では、ファクトチェックの基本的な考え方や具体的な手順を解説したうえで、AIをファクトチェックに活用する方法と注意点を紹介",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "無理なくはじめる“ちょうどいい” バックオフィス業務改善のコツ",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ここからは、特別なツールを使わなくても実践できるファクトチェックの基本手順を解説します",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "調査データであればサンプルサイズや調査方法も確認すべきポイントです",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "固有名詞については、企業名の正式表記（株式会社の位置など）、人名の漢字や肩書き、法律の正式名称などが典型的なチェック項目です",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "校閲や事実確認を支援する専用ツールを活用する方法",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ファクトチェックや校閲を専門とする外部サービスに依頼する方法",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "AIを活用したファクトチェックの3つの方法",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "AIにファクトチェックすべき箇所を洗い出してもらう使い方は、工程の大幅な効率化に寄与",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "そこでおすすめなのが、最新の法改正にも対応した法務特化型のAIツールを活用することです",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この記事では、ファクトチェックの基本的な考え方から具体的な手順、そしてAIを活用した効率的なチェック方法までを解説しました",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "【2026年最新】生成AIのリアルな活用実態調査：業務別事例19選から学ぶ「成果が出る」導入手順",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "AI導入の進め方完全ガイド｜5ステップで導入手順を整理",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ファクトチェックとは？意味や方法、役立つツールを簡単にわかりやすく解説 | C-NAPS（シナプス）｜LLMO時代のコンテンツマーケティングの課題解決に役立つ情報メディア",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "／ファクトチェックとは？意味や方法、役立つツールを簡単にわかりやすく解説",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ファクトチェックとは？意味や方法、役立つツールを簡単にわかりやすく解説",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本記事では、コンテンツ制作に役立つファクトチェックのやり方、便利なサポートツールなどを紹介します",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ファクトチェックには、さまざまなステップや方法があります",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ここでは、具体的な方法を見ていきましょう",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "LLMOモニタリングの手順と計測設計とは？【AI引用率を月次で追う実践ガイド】",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AISoVスコアとは？AI検索での自社シェアを数値化する計測方法",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "SEOに強いタイトルの付け方！文字数の目安やクリック率を高める手順をわかりやすく解説",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "コンテンツSEOとは？コンテンツマーケティングとの違いや効果・やり方を事例で解説",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Copilot（コパイロット）の使い方を分かりやすく解説！無料版の始め方からMicrosoft 365での活用事例まで",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Grok（グロック）の使い方を徹底解説！ChatGPTとの違いや料金プラン、活用事例まで網羅",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Advanced Custom Fields Pro（ACF Pro）とは？使い方・料金・基本機能を徹底解説",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "をいい、過去に起こった出来事が典型例です",
+    "url": "https://fij.info/introduction/basic",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「偉大さ」を客観的に測る指標はなく、人によって「偉大」と評価する基準は異なるので、このような言説は典型的な",
+    "url": "https://fij.info/introduction/basic",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ほかにも、組織運営や方法論の透明性など、５つの原則が示されています",
+    "url": "https://fij.info/introduction/basic",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（Standards and Transparency of Methodology）",
+    "url": "https://fij.info/introduction/basic",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本ガイドラインは、より良質で信頼されるファクトチェックを普及するために、国際ファクトチェックネットワーク（International Fact-Checking Network、以下「ＩＦＣＮ」）の綱領の趣旨（①非党派性・公正性、②情報源の透明性、③財源と組織の透明性、④方法論の透明性、⑤訂正の公開性）を踏まえて、ファクトチェック記事の作成・発表に関する事項を定めるものとします",
+    "url": "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to check facts - House of Commons Library",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The process of fact-checking a statement involves working out whether pieces of information (or facts) in a statement are verifiable and then examining whether other sources confirm or contradict them. The following steps are sourced from several fact-checking organisations, including:",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The next step involves evaluating a claim and what parts of it are verifiable ‘facts’. Statistics, definitions, quotations and dates can often be verified, whereas conjecture and opinion cannot.",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to spot spin and inappropriate of statistics",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Different sources with different but equally valid methods of measuring something come to opposite conclusions; for example, there are",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "It focuses on the methodology of verifying individual reports and images, rather than entire narratives of conflicts or questions.",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Methods to assess text, video and image sources",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Journalists use a range of methods to assess the authenticity of reports in conflict. The information here is summarised from several sources:",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to debunk misinformation coming out of war in Ukraine",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Ukraine and beyond: How to fact check misleading videos",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Text-based stories may combine several elements of new and old reporting. Several methods can be applied to deconstruct an article:",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "GiftXのAI編集部で原稿を検証する流れ",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIファクトチェックでは、原稿を検証できる主張に分け、一次資料に書かれた数字や条件と照らし合わせます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIファクトチェックとは、文章中の事実に関する主張を、AIを使って根拠資料と照合する作業です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "検証するのは日付、数値、固有名詞、製品の対応条件、誰が何を発表したかといった、資料を読めば一致や不一致を判定できる記述です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "文章の書き手を推定するなら判定ツール、表記を直すなら用字用語のルール、主張を確かめるなら統計の原表や製品の公式文書を開きます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "公開前の原稿は、主張を抜き出す、一次資料を探す、適用条件を照合する、公開用の文章に直す、という順で確認します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "たとえば「新機能は先月公開され、すべての利用者が使えます」という架空の文なら、公開日と利用対象を別々に検証します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一次資料は、統計を作成した機関の公表資料、サービス提供元の仕様書、調査を実施した組織の報告書など、検証したい内容を直接記録した資料です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "各主張を添付資料または指定したURLと照合してください",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIから返った表は、照合の下書きとして使います",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "元の文が日本人人口について説明しているなら、修正文は「総務省統計局の人口推計では、2024年10月1日現在の日本人人口は1億2029万6千人です」となります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "照合結果は、確認可能、確認できない、矛盾ありの判定に分けて返します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "出典が取得できず矛盾の根拠を確かめられない場合も、必要に応じて人が見直せるよう指摘を残します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "この照合は、原稿のどこを確認すべきかを示す工程です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "筆者もデータ分析の業務でAIの出力を検証する機会がありますが、もっともらしい数値であっても出典をたどると原典が見つからないケースは少なくありません",
     "url": "https://www.cloudsign.jp/journal/fact-check/",
@@ -294,273 +686,37 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法 | クラウドサイン",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この記事では、ファクトチェックの基本的な考え方や具体的な手順を解説したうえで、AIをファクトチェックに活用する方法と注意点を紹介",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "無理なくはじめる“ちょうどいい” バックオフィス業務改善のコツ",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ここからは、特別なツールを使わなくても実践できるファクトチェックの基本手順を解説します",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "調査データであればサンプルサイズや調査方法も確認すべきポイントです",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "固有名詞については、企業名の正式表記（株式会社の位置など）、人名の漢字や肩書き、法律の正式名称などが典型的なチェック項目です",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "校閲や事実確認を支援する専用ツールを活用する方法",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ファクトチェックや校閲を専門とする外部サービスに依頼する方法",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "AIを活用したファクトチェックの3つの方法",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "AIにファクトチェックすべき箇所を洗い出してもらう使い方は、工程の大幅な効率化に寄与",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "そこでおすすめなのが、最新の法改正にも対応した法務特化型のAIツールを活用することです",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この記事では、ファクトチェックの基本的な考え方から具体的な手順、そしてAIを活用した効率的なチェック方法までを解説しました",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "【2026年最新】生成AIのリアルな活用実態調査：業務別事例19選から学ぶ「成果が出る」導入手順",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "AI導入の進め方完全ガイド｜5ステップで導入手順を整理",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ファクトチェックとは？意味や方法、役立つツールを簡単にわかりやすく解説 | C-NAPS（シナプス）｜LLMO時代のコンテンツマーケティングの課題解決に役立つ情報メディア",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "／ファクトチェックとは？意味や方法、役立つツールを簡単にわかりやすく解説",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ファクトチェックとは？意味や方法、役立つツールを簡単にわかりやすく解説",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本記事では、コンテンツ制作に役立つファクトチェックのやり方、便利なサポートツールなどを紹介します",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ファクトチェックには、さまざまなステップや方法があります",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ここでは、具体的な方法を見ていきましょう",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "LLMOモニタリングの手順と計測設計とは？【AI引用率を月次で追う実践ガイド】",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AISoVスコアとは？AI検索での自社シェアを数値化する計測方法",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SEOに強いタイトルの付け方！文字数の目安やクリック率を高める手順をわかりやすく解説",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "コンテンツSEOとは？コンテンツマーケティングとの違いや効果・やり方を事例で解説",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Copilot（コパイロット）の使い方を分かりやすく解説！無料版の始め方からMicrosoft 365での活用事例まで",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Grok（グロック）の使い方を徹底解説！ChatGPTとの違いや料金プラン、活用事例まで網羅",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Advanced Custom Fields Pro（ACF Pro）とは？使い方・料金・基本機能を徹底解説",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "をいい、過去に起こった出来事が典型例です",
-    "url": "https://fij.info/introduction/basic",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「偉大さ」を客観的に測る指標はなく、人によって「偉大」と評価する基準は異なるので、このような言説は典型的な",
-    "url": "https://fij.info/introduction/basic",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ほかにも、組織運営や方法論の透明性など、５つの原則が示されています",
-    "url": "https://fij.info/introduction/basic",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（Standards and Transparency of Methodology）",
-    "url": "https://fij.info/introduction/basic",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本ガイドラインは、より良質で信頼されるファクトチェックを普及するために、国際ファクトチェックネットワーク（International Fact-Checking Network、以下「ＩＦＣＮ」）の綱領の趣旨（①非党派性・公正性、②情報源の透明性、③財源と組織の透明性、④方法論の透明性、⑤訂正の公開性）を踏まえて、ファクトチェック記事の作成・発表に関する事項を定めるものとします",
-    "url": "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to check facts - House of Commons Library",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The process of fact-checking a statement involves working out whether pieces of information (or facts) in a statement are verifiable and then examining whether other sources confirm or contradict them. The following steps are sourced from several fact-checking organisations, including:",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The next step involves evaluating a claim and what parts of it are verifiable ‘facts’. Statistics, definitions, quotations and dates can often be verified, whereas conjecture and opinion cannot.",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to spot spin and inappropriate of statistics",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Different sources with different but equally valid methods of measuring something come to opposite conclusions; for example, there are",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "It focuses on the methodology of verifying individual reports and images, rather than entire narratives of conflicts or questions.",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Methods to assess text, video and image sources",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Journalists use a range of methods to assess the authenticity of reports in conflict. The information here is summarised from several sources:",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to debunk misinformation coming out of war in Ukraine",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Ukraine and beyond: How to fact check misleading videos",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Text-based stories may combine several elements of new and old reporting. Several methods can be applied to deconstruct an article:",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
+   {
+    "quote": "原稿と出典を一緒に渡せる場合に使える指示文と、確認結果を残す表も紹介します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計なら調査名に「対象年」「集計対象」「結果の概要」を足します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "確認結果を確定稿に結び付けておくと、原稿が差し替わった際にも再確認すべき箇所を追えます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "照合結果は、確認可能、確認できない、矛盾ありの判定に分けて返します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "照合結果を共有された人が、同じ版の資料を開いて判定を再確認できるようにするためです",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "筆者もデータ分析の業務でAIの出力を検証する機会がありますが、もっともらしい数値であっても出典をたどると原典が見つからないケースは少なくありません",
     "url": "https://www.cloudsign.jp/journal/fact-check/",
@@ -802,171 +958,19 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "たとえば、実在しない統計データの引用や、架空の法律名の提示が報告されています",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ファクトチェックでもっとも大切なのは一次情報の確認",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "一次情報とは、公的機関の公式発表、法令の原文、学術論文の原典、企業のIR資料など、「最初に」発表された情報（データや文書）を指します",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ニュース記事やブログ記事などは、一次情報を加工・要約した二次情報であり、その過程で数値が簡略化される、文脈が省略される",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "こうした一次情報への到達を習慣化するだけでも、チェックの精度は大きく向上します",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "統計データであれば、数字そのものだけでなく調査年度や母数も確認しましょう",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "同じ事象について複数の報道機関の伝え方を比較したり、民間の調査データと公的統計を突き合わせたりすることで、情報の信頼性を多角的に評価できます",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "情報源によって数値が異なる場合は、どれが一次情報に基づいているかを見極めましょう",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "AIに対して「この主張の根拠となるデータや情報源を提示してください」と指示すれば、関連する統計データや公的機関の発表などの候補を提示してもらえます",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "出典付きで回答するツールを使えば、一次情報へたどり着きやすくなります",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "直近の法改正やニュース、最新の統計データには対応できていない場合",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "比較的新しい法令や、法改正が行われた情報を扱う際は、必ず一次情報にあたる必要があります",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ファクトチェックは特別な作業ではなく、事実と意見を区別し、一次情報を確認し、複数のソースで裏取りをするという基本の積み重ねが大切",
-    "url": "https://www.cloudsign.jp/journal/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "公的機関や報道機関が発信している情報と照らし合わせてみましょう",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "政府や官公庁、地方自治体、国内外の研究機関、学術論文データベース、公的な国際機関など",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ファクトチェックをする上で欠かせないのが、「一次情報」の存在です",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一次情報とは、自分が直接したり、調査したりした情報を指します",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "具体的には、以下のようなものが一次情報に分類されます",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ファクトチェックをする際は、可能な限り一次情報を参考にしましょう",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「一次情報を元にしているコンテンツ＝正しい情報」とは限らない",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一次情報が組み込まれていても、作為的な「切り取り」がされていたり、ないはずの情報が加えられたりといったケースも少なくありません",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "そのため、一次情報そのものとしっかり見比べて真意を確認するようにしましょう",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "統計データや事件・事故の続報、進行中の出来事など状況が変化しやすい事象は、調査を繰り返す過程で記録が変わっている可能性もあります",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ほかにも、「統計データやグラフが、特定の結論に誘導するように加工されている」「皮肉や冗談が事実として受け取られる」といったケースなどにも注意が必要です",
-    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（2019年4月2日公開）を採用します",
-    "url": "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "＜2019/08/11＞Waseggにおけるファクトチェック・ガイドラインとして、FIJが策定したガイドラインを採用",
-    "url": "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "We provide links to primary sources for all factual assertions wherever possible and aim to provide at least two sources to verify the central claim of a check unless there is only one relevant source. We prefer to link to data tables, legal documents, or other primary sources rather than press releases or executive summaries of statistical releases.",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "失敗・落とし穴": [
+   {
+    "quote": "公式ページ同士で記述が異なる場合は、一方を誤りと決める前に、更新日、地域、対象プラン、製品の版がそろっているか確認します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "原稿のすべてを一度に確認する前に、誤りがあると読者の判断が変わる箇所を選ぶと、AIでできる照合と担当者が見る箇所を決めやすくなります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "ファクトチェックの基本的なやり方とAI活用 ビジネスで失敗しない方法 | クラウドサイン",
     "url": "https://www.cloudsign.jp/journal/fact-check/",
@@ -1159,88 +1163,782 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "文章の書き手を推定するなら判定ツール、表記を直すなら用字用語のルール、主張を確かめるなら統計の原表や製品の公式文書を開きます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一次資料は、統計を作成した機関の公表資料、サービス提供元の仕様書、調査を実施した組織の報告書など、検証したい内容を直接記録した資料です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計なら調査名に「対象年」「集計対象」「結果の概要」を足します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "日付と数字を検索すると、その数字を含む統計局のページが見つかります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "元の文が日本人人口について説明しているなら、修正文は「総務省統計局の人口推計では、2024年10月1日現在の日本人人口は1億2029万6千人です」となります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "手元の仕様書、統計、公表資料と原稿を照合する",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "たとえば、実在しない統計データの引用や、架空の法律名の提示が報告されています",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ファクトチェックでもっとも大切なのは一次情報の確認",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "一次情報とは、公的機関の公式発表、法令の原文、学術論文の原典、企業のIR資料など、「最初に」発表された情報（データや文書）を指します",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ニュース記事やブログ記事などは、一次情報を加工・要約した二次情報であり、その過程で数値が簡略化される、文脈が省略される",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "こうした一次情報への到達を習慣化するだけでも、チェックの精度は大きく向上します",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "統計データであれば、数字そのものだけでなく調査年度や母数も確認しましょう",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "同じ事象について複数の報道機関の伝え方を比較したり、民間の調査データと公的統計を突き合わせたりすることで、情報の信頼性を多角的に評価できます",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "情報源によって数値が異なる場合は、どれが一次情報に基づいているかを見極めましょう",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "AIに対して「この主張の根拠となるデータや情報源を提示してください」と指示すれば、関連する統計データや公的機関の発表などの候補を提示してもらえます",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "出典付きで回答するツールを使えば、一次情報へたどり着きやすくなります",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "直近の法改正やニュース、最新の統計データには対応できていない場合",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "比較的新しい法令や、法改正が行われた情報を扱う際は、必ず一次情報にあたる必要があります",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ファクトチェックは特別な作業ではなく、事実と意見を区別し、一次情報を確認し、複数のソースで裏取りをするという基本の積み重ねが大切",
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "公的機関や報道機関が発信している情報と照らし合わせてみましょう",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "政府や官公庁、地方自治体、国内外の研究機関、学術論文データベース、公的な国際機関など",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ファクトチェックをする上で欠かせないのが、「一次情報」の存在です",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一次情報とは、自分が直接したり、調査したりした情報を指します",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "具体的には、以下のようなものが一次情報に分類されます",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ファクトチェックをする際は、可能な限り一次情報を参考にしましょう",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「一次情報を元にしているコンテンツ＝正しい情報」とは限らない",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一次情報が組み込まれていても、作為的な「切り取り」がされていたり、ないはずの情報が加えられたりといったケースも少なくありません",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "そのため、一次情報そのものとしっかり見比べて真意を確認するようにしましょう",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "統計データや事件・事故の続報、進行中の出来事など状況が変化しやすい事象は、調査を繰り返す過程で記録が変わっている可能性もあります",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ほかにも、「統計データやグラフが、特定の結論に誘導するように加工されている」「皮肉や冗談が事実として受け取られる」といったケースなどにも注意が必要です",
+    "url": "https://fungry.co.jp/cnaps/blog/fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "（2019年4月2日公開）を採用します",
+    "url": "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "＜2019/08/11＞Waseggにおけるファクトチェック・ガイドラインとして、FIJが策定したガイドラインを採用",
+    "url": "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We provide links to primary sources for all factual assertions wherever possible and aim to provide at least two sources to verify the central claim of a check unless there is only one relevant source. We prefer to link to data tables, legal documents, or other primary sources rather than press releases or executive summaries of statistical releases.",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
-  "pass3": []
+  "pass3": [
+   {
+    "url": "https://note.com/jfactcheckcenter/n/n2cee9bbf1311?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jfactcheckcenter/n/ne2c802afa5e0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jfactcheckcenter/n/n2cee9bbf1311",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ruka1107/n/n31f3daf2ae89",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomo_saka/n/n7883462e62d6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pinpinkiri/n/n4586d17d66c8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fij.info/introduction/basic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://litmus-factcheck.jp/policy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000749420.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/stoyofuku/n/n1f0dadc33d63",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi.com/articles/AST6C1BRLT6CULZU002M.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nposfss.com/cat7/kikan45_p01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hfnet.nibn.go.jp/column/%E3%80%90%E7%AC%AC15%E5%9B%9E%E3%80%91-%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%AE%E5%8F%96%E7%B5%84%E3%81%BF%E3%81%A8%E6%83%85%E5%A0%B1%E5%88%A9%E6%B4%BB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudsign.jp/journal/fact-check/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factcheckcenter.jp/explainer/fact-check/jfc-fact-checking-101/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/jissen/training/h25/pdf/10/media-youkou.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://storage.ghost.io/c/93/3f/933fd1fd-ac61-4d64-bfe3-29efbe11e914/content/files/2025/03/-----------.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-ai-factcheck/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ifcncodeofprinciples.poynter.org/the-commitments",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://static.ie.edu/IE-School-Global-Public-Affairs/The%20Best%20Practices%20Handbook%20IE.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://factcheckni.org/about/code-of-principles/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/factcheck/2020/02/12/fact-check-guidelines-usa-today/4735217002/",
+    "status": "http_402",
+    "method": "http"
+   },
+   {
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lwvmqt.org/wp-content/uploads/2024/09/Misinfomration-FactChecking-Handout.2.2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
  },
  "search_log": [
   {
    "query": "IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例） site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/jfactcheckcenter/n/n2cee9bbf1311?hl=en",
+    "https://note.com/jfactcheckcenter/n/ne2c802afa5e0",
+    "https://note.com/jfactcheckcenter/n/n2cee9bbf1311",
+    "https://note.com/ruka1107/n/n31f3daf2ae89",
+    "https://note.com/tomo_saka/n/n7883462e62d6",
+    "https://note.com/pinpinkiri/n/n4586d17d66c8",
+    "https://note.com/100years_hiker/n/ne8ba942c9378"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://fij.info/introduction/basic",
+    "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "https://litmus-factcheck.jp/policy/",
+    "https://www.soumu.go.jp/main_content/000749420.pdf",
+    "https://note.com/stoyofuku/n/n1f0dadc33d63",
+    "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "https://www.asahi.com/articles/DA3S15054928.html",
+    "https://www.factcheckcenter.jp/explainer/fact-check/jfc-fact-checking-101/",
+    "https://www.cloudsign.jp/journal/fact-check/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://fij.info/introduction/basic",
+    "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "https://litmus-factcheck.jp/policy/",
+    "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "https://www.soumu.go.jp/main_content/000749420.pdf",
+    "https://www.asahi.com/articles/AST6C1BRLT6CULZU002M.html",
+    "https://www.nposfss.com/cat7/kikan45_p01.html",
+    "https://hfnet.nibn.go.jp/column/%E3%80%90%E7%AC%AC15%E5%9B%9E%E3%80%91-%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%AE%E5%8F%96%E7%B5%84%E3%81%BF%E3%81%A8%E6%83%85%E5%A0%B1%E5%88%A9%E6%B4%BB/",
+    "https://www.cloudsign.jp/journal/fact-check/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://fij.info/introduction/basic",
+    "https://www.soumu.go.jp/main_content/000749420.pdf",
+    "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "https://www.factcheckcenter.jp/explainer/fact-check/jfc-fact-checking-101/",
+    "https://www.cloudsign.jp/journal/fact-check/",
+    "https://www.nier.go.jp/jissen/training/h25/pdf/10/media-youkou.pdf",
+    "https://storage.ghost.io/c/93/3f/933fd1fd-ac61-4d64-bfe3-29efbe11e914/content/files/2025/03/-----------.pdf",
+    "https://genai-ai.co.jp/ai-kanri/blog/cc-ai-factcheck/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "IFCN fact-checking steps rating definitions numbers claims methodology",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://ifcncodeofprinciples.poynter.org/the-commitments",
+    "https://static.ie.edu/IE-School-Global-Public-Affairs/The%20Best%20Practices%20Handbook%20IE.pdf",
+    "https://factcheckni.org/about/code-of-principles/",
+    "https://www.usatoday.com/story/news/factcheck/2020/02/12/fact-check-guidelines-usa-today/4735217002/",
+    "https://commonslibrary.parliament.uk/research-briefings/cbp-10820/",
+    "https://lwvmqt.org/wp-content/uploads/2024/09/Misinfomration-FactChecking-Handout.2.2024.pdf",
+    "https://accountablejournalism.org/ethics-codes/international-fact-checking-network-fact-checkers-code-of-principles",
+    "https://stratcomcoe.org/cuploads/pfiles/nato_stratcom_coe_fact-checking_and_debunking_02-02-2021-1.pdf",
+    "https://demagog.org.pl/en/methodology/",
+    "https://en.wikipedia.org/wiki/Wikipedia:Reliable_sources/Perennial_sources/all/International_Fact-Checking_Network"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "site:note.com IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/jfactcheckcenter/n/n2cee9bbf1311?hl=en",
+    "https://note.com/jfactcheckcenter/n/ne2c802afa5e0",
+    "https://note.com/jfactcheckcenter/n/n2cee9bbf1311",
+    "https://note.com/ruka1107/n/n31f3daf2ae89",
+    "https://note.com/tomo_saka/n/n7883462e62d6",
+    "https://note.com/100years_hiker/n/ne8ba942c9378",
+    "https://note.com/lyco_pene/n/n8df9ee7a82c4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:x.com IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/FIJ_factcheck",
+    "https://x.com/fact_check_jp",
+    "https://x.com/fact_check_jp/status/2046130553871540336",
+    "https://x.com/jinkenkenkyu13/status/2124740284147974256",
+    "https://x.com/MyFalsetto/status/2097176901161001083",
+    "https://x.com/YoiTateiwa/status/2096432091353534486",
+    "https://x.com/reijikan/status/2126099613614801364"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/company/factchecknet",
+    "https://in.linkedin.com/company/fact-checker",
+    "https://sg.linkedin.com/company/ifcn",
+    "https://ng.linkedin.com/company/fij-nigeria",
+    "https://jp.linkedin.com/company/factcheckinitiativejapan",
+    "https://www.linkedin.com/pulse/learn-fact-check-like-pros-ifcn-poynter-vasze",
+    "https://jp.linkedin.com/posts/asahi-shimbun_ファクトチェック朝日新聞-activity-7340532385001705472-cKV-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/FactCheckInitiativeJapan/posts/お知らせｆｉｊはファクトチェックに携わる団体メディアが共通して使用できるようレーティング基準を策定し発表しました-メディア関係者と協議を重ね不正確ミスリード誤り/586248918543493/",
+    "https://www.facebook.com/FactCheckInitiativeJapan/",
+    "https://www.facebook.com/japanfactcheckcenter/posts/国際ファクトチェックネットワークifcnが業界の現状をまとめたファクトチェッカー実態レポート2025年版を公開しましたifcnの加盟団体を対象に2026年2月に/924969703713564/",
+    "https://www.facebook.com/japanfactcheckcenter/",
+    "https://www.facebook.com/groups/factcheck.community/",
+    "https://www.facebook.com/FactCheckInitiativeJapan/posts/fijではファクトチェックとは具体的にどのような活動なのかを解説した入門動画シリーズを配信しています興味をもたれた方はぜひご覧ください動画でもっと知るファクトチ/1594790881022620/",
+    "https://www.facebook.com/FactCheckInitiativeJapan/posts/ファクトチェック記事にはチェック対象の言説に対して誤りミスリードなどといったレーティングが添えられているのが一般的ですｆｉｊ独自の９段階のレーティングについてマ/952044195297295/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://fij.info/introduction/basic",
+    "https://www.soumu.go.jp/main_content/000749420.pdf",
+    "https://litmus-factcheck.jp/policy/",
+    "https://www.asahi.com/articles/AST6C1BRLT6CULZU002M.html",
+    "https://www.factcheckcenter.jp/explainer/fact-check/jfc-fact-checking-101/",
+    "https://www.nposfss.com/cat7/kikan45_p01.html",
+    "https://storage.ghost.io/c/93/3f/933fd1fd-ac61-4d64-bfe3-29efbe11e914/content/files/2025/03/-----------.pdf",
+    "https://slownews.com/n/n18dd57a3b545"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
   },
   {
    "query": "IFCN・FIJ のファクトチェックの手順とレーティング基準の定義（10ステップ全文・判定区分・数字の主張の検証例） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://fij.info/introduction/basic",
+    "https://litmus-factcheck.jp/policy/",
+    "https://wasegg.com/%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF/%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+    "https://www.soumu.go.jp/main_content/000749420.pdf",
+    "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "https://hfnet.nibn.go.jp/column/%E3%80%90%E7%AC%AC15%E5%9B%9E%E3%80%91-%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%AE%E5%8F%96%E7%B5%84%E3%81%BF%E3%81%A8%E6%83%85%E5%A0%B1%E5%88%A9%E6%B4%BB/",
+    "https://www.factcheckcenter.jp/explainer/fact-check/jfc-fact-checking-101/",
+    "https://transparency.meta.com/ja-jp/features/how-fact-checking-works/",
+    "https://www.asahi.com/articles/AST6C1BRLT6CULZU002M.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "IFCN fact-checking steps rating definitions numbers claims methodology site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/in/jesse-stiller-60291b140",
+    "https://www.linkedin.com/in/jelizabeth",
+    "https://in.linkedin.com/in/devikachhibbermehta",
+    "https://www.linkedin.com/posts/georgi-nikolov-a9b8101a5_edgecomputing-computervision-edgeai-activity-7510284449578663936-3D30",
+    "https://www.linkedin.com/in/thatdeanmiller",
+    "https://uk.linkedin.com/in/ornayoung",
+    "https://gr.linkedin.com/in/elena-vatala-09931869",
+    "https://in.linkedin.com/in/priya-kapoor-73b726101",
+    "https://www.linkedin.com/in/jeton-mehmeti-4ab17810b",
+    "https://in.linkedin.com/in/pratyush-ranjan-digital-media-ai-fact-check-expert-trainer"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 21,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "AIファクトチェックのやり方｜原稿の主張を一次資料で確かめる手順 | AI活用ブログ",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIファクトチェックのやり方｜原稿の主張を一次資料で確かめる手順",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "同じ原稿の中で、根拠がある箇所と未確認の箇所に別の使い方をしても構いません",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIチェッカーとは？仕組みと精度、無料で使えるツールと業務での使い方",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIで文書校正を行う方法｜精度を上げる5ステップとプロンプト例",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "GiftXのAI編集部で原稿を検証する流れ",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIファクトチェックでは、原稿を検証できる主張に分け、一次資料に書かれた数字や条件と照らし合わせます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIファクトチェックとは、文章中の事実に関する主張を、AIを使って根拠資料と照合する作業です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "検証するのは日付、数値、固有名詞、製品の対応条件、誰が何を発表したかといった、資料を読めば一致や不一致を判定できる記述です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "文章の書き手を推定するなら判定ツール、表記を直すなら用字用語のルール、主張を確かめるなら統計の原表や製品の公式文書を開きます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "公開前の原稿は、主張を抜き出す、一次資料を探す、適用条件を照合する、公開用の文章に直す、という順で確認します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "たとえば「新機能は先月公開され、すべての利用者が使えます」という架空の文なら、公開日と利用対象を別々に検証します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一次資料は、統計を作成した機関の公表資料、サービス提供元の仕様書、調査を実施した組織の報告書など、検証したい内容を直接記録した資料です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "各主張を添付資料または指定したURLと照合してください",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "AIから返った表は、照合の下書きとして使います",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "元の文が日本人人口について説明しているなら、修正文は「総務省統計局の人口推計では、2024年10月1日現在の日本人人口は1億2029万6千人です」となります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "照合結果は、確認可能、確認できない、矛盾ありの判定に分けて返します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "出典が取得できず矛盾の根拠を確かめられない場合も、必要に応じて人が見直せるよう指摘を残します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "この照合は、原稿のどこを確認すべきかを示す工程です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "原稿と出典を一緒に渡せる場合に使える指示文と、確認結果を残す表も紹介します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計なら調査名に「対象年」「集計対象」「結果の概要」を足します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "確認結果を確定稿に結び付けておくと、原稿が差し替わった際にも再確認すべき箇所を追えます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "照合結果は、確認可能、確認できない、矛盾ありの判定に分けて返します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "照合結果を共有された人が、同じ版の資料を開いて判定を再確認できるようにするためです",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "公式ページ同士で記述が異なる場合は、一方を誤りと決める前に、更新日、地域、対象プラン、製品の版がそろっているか確認します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "原稿のすべてを一度に確認する前に、誤りがあると読者の判断が変わる箇所を選ぶと、AIでできる照合と担当者が見る箇所を決めやすくなります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "本記事では、記事や業務資料を確認するための手順、総務省統計局の人口推計を使った照合例、GiftXのAI編集部で行う原稿チェックを解説します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "文章の書き手を推定するなら判定ツール、表記を直すなら用字用語のルール、主張を確かめるなら統計の原表や製品の公式文書を開きます",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一次資料は、統計を作成した機関の公表資料、サービス提供元の仕様書、調査を実施した組織の報告書など、検証したい内容を直接記録した資料です",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計なら調査名に「対象年」「集計対象」「結果の概要」を足します",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "日付と数字を検索すると、その数字を含む統計局のページが見つかります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "元の文が日本人人口について説明しているなら、修正文は「総務省統計局の人口推計では、2024年10月1日現在の日本人人口は1億2029万6千人です」となります",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "手元の仕様書、統計、公表資料と原稿を照合する",
+    "url": "https://ai.giftx.co.jp/blog/ai-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
+ },
+ "runs": 22,
  "first_researched_at": "2026-11-05T13:09:59.509835+00:00"
 }

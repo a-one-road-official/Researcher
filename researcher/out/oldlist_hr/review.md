@@ -3251,6 +3251,10 @@
 - 「From Burgundy to the 24 Hours of Le Mans: Enzo Peugeot, the 20-Year-Old European Champion with a Japanese Mother」（https://note.com/winenokaori/n/n801632351055?hl=en）
 - 「. Born to a French father and a Japanese mother, he is a 20-year-old who grew up in Burgundy.」（https://note.com/winenokaori/n/n801632351055?hl=en）
 
+## ELIGIO RE FRASCHINI（https://www.refraschini.it/）
+- 「Japan's Perovskite Solar Trial: A New Frontier for ASEAN Factories」（https://www.aseanmachine.com/en/news/caracol-and-eligio-re-fraschini-revolutionize-aerospace-tooling-with-waam-n9xe）
+- 「Japan's innovative perovskite solar project could unlock new energy solutions for ASEAN factories.」（https://www.aseanmachine.com/en/news/caracol-and-eligio-re-fraschini-revolutionize-aerospace-tooling-with-waam-n9xe）
+
 ## EMIL FREI（https://www.emilfrei.com/）
 - 「Japan New Energy and Industrial Technology Development Organizat ion」（https://windenergy.co.jp/ieawindseminar/12th_slide/Task46_%E7%94%B0%E4%B8%AD%E6%A7%98.pdf）
 
@@ -3853,8 +3857,16 @@
 - 「From port: All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
 - 「All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
 
+## JIANGXI KANGQI INDUSTRIAL CO.,LTD.（https://www.kmlbelt.com/）
+- 「We have our famous brand SABLES, KML which is well-known by customers all over the world. And we are also the agency of Japan Bando Belts.」（https://www.kmlbelt.com/）
+- 「We have our famous brand SABLES, KML which is well-known by customers all over the world. And we are also the agency of Japan Bando Belts.」（https://www.kmlbelt.com/about/）
+- 「Our company can produce the Japan Bando light conveyor belts in our factory since we are the machining center of Bando in Shanghai with spot goods and coil material.」（https://www.kmlbelt.com/about/）
+
 ## JIANGSU SHAOFENG TOOLS CO.,LTD（）
 - 「We specialize in thread cutting tools, end mills, and non-standard cutters, manufactured to ISO, JIS, UN, DIN, and BS standards. Our products are exported to Germany, Japan, the U.S., Russia, and the Middle East.」（https://www.maktekfuari.com/en/brand/jiangsu-shaofeng-tools-coltd）
+
+## JYOTI CNC AUTOMATION LTD（https://jyoticnc.in/）
+- 「Global CNC players (Japanese/European) and domestic peers compete on technology, reliability and lifecycle cost. Jyoti must sustain R&D and service quality to maintain its positioning. (」（https://cniinfoxchange.com/answer/732/jyoti-cnc-automation-ltd-case-study-research-report-pdf）
 
 ## KIRA（https://www.kira-learning.com/）
 - 「長島・大野・常松法律事務所（「NO&T」）は、本年1月より、Kira Systemsが提供するAI文書解析プラットフォームであるKiraを日本の大手法律事務所として初めて導入し、英文関連業務における利用を開始しましたので、以下のとおりお知らせいたします」（https://www.nagashima.com/topics/topic21760/）
@@ -3915,6 +3927,12 @@
 
 ## QUASER MACHINE TOOLS（https://www.quaser.com/）
 - 「QUASER MACHINE TOOLS, INC.ON BEHALF(日本) 海关进出口数据 - 贸找找」（https://www.mzhaozhao.com/a/company/58fe19b03d8a5efc6a10f5eae5a838f2）
+
+## SAMAG（https://www.italianforklifttrucks.com/）
+- 「Toujiki Building 7F, Iwamotocho 3-10-7, Chiyoda, Tokyo, Japan 101-0032.」（https://carfromjapan.com/cheap-used-samag-for-sale）
+- 「Japanese Government License No. Tokyo 305561505308」（https://carfromjapan.com/cheap-used-samag-for-sale）
+- 「Japanese Corporate No.」（https://carfromjapan.com/cheap-used-samag-for-sale）
+- 「しかしながら、ここにあげた商標はあくまで例示列挙したものであって、イグス、およびドイツ、ヨーロッパ連合、アメリカ合衆国、その他の国で事業を展開するイグスの子会社が有する商標を包括的に列挙したものではありません（例えば、出願中の商標や登録商標など）」（https://www.igus.co.jp/industry/machine-tools/applications/energy-chain-system-for-long-bed-machine-tools）
 
 ## SAMYOUNG FITTING CO., LTD.（https://syf30.gobizkorea.com/）
 - 「Registered by IHI Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）

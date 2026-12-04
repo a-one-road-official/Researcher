@@ -1,0 +1,1052 @@
+{
+ "name": "株式会社ファインシンター",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T01:54:28.710270+00:00",
+ "official_url": "https://www.fine-sinter.com/",
+ "identified_by": "search:yahoo_jp:ファインシンター",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員数（連結）",
+    "value": "1,958名 ※2026年3月31日現在",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "株主構成（上位6名）",
+    "value": "トヨタ自動車株式会社（21.4％） ファインシンター従業員持株会（8.6％） カヤバ株式会社（5.1％） 千住金属工業株式会社（4.7％） 松井証券株式会社（3.3％） 池口史子（1.8％）",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "配当⾦⽀払い株主確定⽇",
+    "value": "3⽉31⽇ ※なお、中間配当を実施するときの中間配当⾦⽀払い株主確定⽇は、9⽉30⽇になります。",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "個人株主",
+    "value": "1.83",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "label": "個人株主",
+    "value": "1.43",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "粉末冶金製品、油圧機器製品のことなら株式会社ファインシンター",
+    "url": "https://www.fine-sinter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「オートモーティブワールド 2026 東京展」出展のお知らせ",
+    "url": "https://www.fine-sinter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "トップメッセージ | 企業情報 | 株式会社ファインシンター",
+    "url": "https://www.fine-sinter.com/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "企業理念 | 企業情報 | 株式会社ファインシンター",
+    "url": "https://www.fine-sinter.com/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 企業情報 | 株式会社ファインシンター",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車株式会社（21.4％）",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "カヤバ株式会社（5.1％）",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "千住金属工業株式会社（4.7％）",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "松井証券株式会社（3.3％）",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "カヤバモーターサイクルサスペンション株式会社",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "Joyson Safety Systems Japan 合同会社",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 | 企業情報 | 株式会社ファインシンター",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東北焼結金属株式会社（現 ファインシンター東北）を設立",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車、東京焼結金属、日本粉末合金3社で技術開発センターを創設",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社三信（現 ファインシンター三信株式会社）を子会社化",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本粉末冶金工業の「工業会大賞」受賞（ABS用モーターコア）",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "第43回東京モーターショーに出展",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "第44回東京モーターショーに出展",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "第45回東京モーターショーに出展",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本粉末冶金工業の「工業会大賞」受賞（ディスコネクト部品）",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "第46回東京モーターショーに出展",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "拠点紹介 | 企業情報 | 株式会社ファインシンター",
+    "url": "https://www.fine-sinter.com/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "関連会社 | 企業情報 | 株式会社ファインシンター",
+    "url": "https://www.fine-sinter.com/company/affiliated/",
+    "pass": 1
+   },
+   {
+    "quote": "カヤバモーターサイクルサスペンション株式会社",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "Joyson Safety Systems Japan 合同会社",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京焼結金属株式会社が東京証券取引所第二部に上場",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京焼結金属株式会社と日本粉末合金株式会社が合併し、ファインシンター発足",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内子会社ファインシンター三信株式会社をグループ会社化",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター三信株式会社を完全子会社化",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "愛知工業大学、秋田大学、岩手大学、大阪産業大学、岡山理科大学、関西大学、岐阜大学、甲南大学、滋賀県立大学、富山大学、豊田工業大学、名古屋工業大学、日本大学、兵庫県立大学、広島大学、福岡工業大学、名城大学、山口大学、龍谷大学、早稲田大学、大同大学、中部大学",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "愛知大学、愛知学院大学、愛知工科大学、愛知工業大学、愛知産業大学、愛知淑徳大学、秋田大学、岩手大学、大阪大学、大阪産業大学、大阪市立大学、大阪府立大学、岡山理科大学、神奈川工科大学、関西大学、関西学院大学、九州大学、九州共立大学、近畿大学、岐阜大学、甲南大学、滋賀大学、滋賀県立大学、芝浦工業大学、成蹊大学、専修大学、大同大学、千葉工業大学、中央大学、中京大学、中部大学、帝京大学、東海大学、富山大学、豊田工業大学、同志社大学、長崎総合科学大学、名古屋学院大学、名古屋経済大学、名古屋工業大学、南山大学、日本大学、日本福祉大学、兵庫県立大学、福岡工業大学、法政大学、三重大学、明治大学、名城大学、横浜国立大学、立命館大学、龍谷大学、早稲田大学、九州工業大学",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "-2002年10月、東京焼結金属と日本粉末合金が合併し発足",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "-東京証券取引所スタンダード市場、名古屋証券取引所メイン市場に上場",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "東京都板橋区前野町に当社設立、粉末冶金製品製造開始",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "東京都板橋区小豆沢町に工場を新設、操業開始",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所市場第2部に上場",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "東北焼結金属株式会社 (現・ファインシンター東北 (株)) を設立",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "タイ合弁会社、タイファインシンター株式会社設立",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "日本粉末合金株式会社と合併、新社名は (株) ファインシンター",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "東京営業所を統合、東京都千代田区に移転",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所スタンダード市場、名古屋証券取引所メイン市場へ区分変更（移行）",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "2019年 東京モーターショー",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "〒106-0032 東京都港区六本木7-15-9",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "「ファインシンター」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "pass": 3
+   },
+   {
+    "quote": "代理店・取扱店の登録、",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "pass": 3
+   },
+   {
+    "quote": "「ファインシンター」の代理店・取扱店：8件",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "pass": 3
+   },
+   {
+    "quote": "〒105-0004 東京都港区新橋5-7-12 ひのき屋ビル 8F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター(5994)高騰から紐解く！次世代自動車社会の核心を担う隠れた実力派銘柄20選｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "2025年の東京株式市場において、ひときわ強い輝きを放っている銘柄があります",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "これは、日本のものづくり技術の底力と、現在進行形で進む自動車業界の大変革、すなわち「CASE（Connected, Autonomous, Shared & Services, Electric）」、特に**電動化（Electric）**という巨大な潮流が、いよいよ本格的に企業の収益へと結びつき始めたことを示す、重要なシグナルと言えるでしょう",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、その一社一社が、日本のものづくりを支え、世界の自動車産業の未来を動かす可能性を秘めた「ダイヤの原石」です",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "【タングステン・モリブデンのスペシャリスト】日本タングステン株式会社 (6998)",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "【精密ばねからモーターコアへ華麗なる転身】サンコール株式会社 (5985)",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "株式会社三信（現 ファインシンター三信株式会社）を子会社化",
+    "url": "https://www.fine-sinter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "”省資源化” ”軽量化” ”省エネルギー”を可能とする粉末冶金技術で自動車、鉄道を軸に、食品や医療製品にも展開している愛知県春日井市の上場企業",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京焼結金属株式会社が東京証券取引所第二部に上場",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "岩手県奥州市に国内子会社ファインシンター東北を設立",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "タイに海外子会社Thai Fine Sinter Co.,Ltd.を設立",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカに海外子会社American Fine Sinter Co.,Ltd.を設立",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内子会社ファインシンター三信株式会社をグループ会社化",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中国に海外子会社精密焼結合金（無錫）有限公司を設立",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター三信株式会社を完全子会社化",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "インドネシアに海外子会社PT.Fine Sinter Indonesiaを設立",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)メタルアート【東証スタンダード上場/ダイハツ工業グループ】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ダイジェット工業(株) 【東証スタンダード市場上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "トリニティ工業(株)【東証スタンダード上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "-東京証券取引所スタンダード市場、名古屋証券取引所メイン市場に上場",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所市場第2部に上場",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 三信 (現・ファインシンター三信 (株)) を株式取得により子会社化",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンターエンジニアリング (株) (非連結子会社) を清算",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター三信 (株) を株式取得により完全子会社化",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "PT. Fine Sinter Indonesia (現・連結子会社) を設立",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "精密焼結合金 (無錫) 有限公司を持分の追加取得により完全子会社化",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "大同メタル工業(株)【東証プライム上場/名証プレミア上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンターが2026年4月28日に発表した「連結子会社の事業停止」と「定款の一部変更」は、まさに経営陣が「膿を出し切り、戦える体制へ作り変える」という強い意志の表れにょろ",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "まず、米国子会社であるAmerican Fine Sinter（AFS）の事業停止についてにょろ",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "東証スタンダード市場に上場する**ファインシンター（5994）**です",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Eastern Seaboard Industrial Estate(Rayong)32 Moo",
+    "url": "https://www.fine-sinter.com/company/affiliated/",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "精密焼結合金 (無錫) 有限公司 [Precision Sintered Products (Wuxi) Co., Ltd] を設立",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "「ファインシンター」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ファインシンター — ファインシンター fine-sinter.com https://www.fine-sinter.com",
+    "url": "https://www.fine-sinter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | 株式会社 ファインシンター — 会社概要 | 企業情報 | 株式会社 ファインシンター fine-sinter.com https://www.fine-sinter.com > company > profile",
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) ファインシンター の会社概要 | マイナビ2028 — (株) ファインシンター の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp100259 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "[生成AI分析] (株) ファインシンター - MarkLines — [生成AI分析] (株) ファインシンター - MarkLines Automotive Industry Portal MarkLines https://www.marklines.com > top500 > fine-sinter",
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "pass": 3
+   },
+   {
+    "quote": "拠点紹介 | 企業情報 | 株式会社 ファインシンター — 拠点紹介 | 企業情報 | 株式会社 ファインシンター fine-sinter.com https://www.fine-sinter.com > company > network",
+    "url": "https://www.fine-sinter.com/company/network/",
+    "pass": 3
+   },
+   {
+    "quote": "「 ファインシンター 」の 代理店 ・取扱店 - indexPro — 「 ファインシンター 」の 代理店 ・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "pass": 3
+   },
+   {
+    "quote": "関連会社 | 企業情報 | 株式会社 ファインシンター — 関連会社 | 企業情報 | 株式会社 ファインシンター fine-sinter.com https://www.fine-sinter.com > company > affiliated",
+    "url": "https://www.fine-sinter.com/company/affiliated/",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター - Wikipedia — ファインシンター - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > ファインシンター",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【 ファインシンター 】米国事業撤退の「痛み」はV字回復への ... 【 ファインシンター 】米国事業撤退の「痛み」はV字回復への ... note https://note.com > 政治・経済 > ビジネス・経済",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター (5994)高騰から紐解く！次世代自動車社会の ... ファインシンター (5994)高騰から紐解く！次世代自動車社会の ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター （5994）株価・今後の見通し・予想 - note ファインシンター （5994）株価・今後の見通し・予想 - note note https://note.com > noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-5994",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【ファインシンター】米国事業撤退の「痛み」はV字回復への狼煙か？財務基盤の激変と投資家が注視すべき真のリスク｜決算ちゃん",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "【ファインシンター】米国事業撤退の「痛み」はV字回復への狼煙か？財務基盤の激変と投資家が注視すべき真のリスク",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "2026年4月28日のIＲ開示情報を基にNotebookＬＭで情報を解析、解説しています",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "本動画で解説している内容は、決算書に基づいた一般的な情報提供および解説を目的としており、特定の銘柄の購入や売却を推奨するものではありません。",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "投資判断は、必ずご自身の判断と責任において行ってください。本動画の情報に基づいて被ったいかなる損害についても、当チャンネルおよび動画制作者は一切の責任を負いません。",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "決算書の情報は、発表時点のものであり、将来の業績を保証するものではありません。また、その正確性や完全性について保証するものではありません。",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "投資にはリスクが伴い、元本割れとなる可能性があります。",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "気になる銘柄がＮＯＴＥにないと思った人はスポティファイも確認してほしいにょろ。それではいくにょろ。",
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター(5994)高騰から紐解く！次世代自動車社会の核心を担う隠れた実力派銘柄20選｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター(5994)高騰から紐解く！次世代自動車社会の核心を担う隠れた実力派銘柄20選",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "2025年の東京株式市場において、ひときわ強い輝きを放っている銘柄があります。東証スタンダード市場に上場する**ファインシンター（5994）**です。同社は、金属粉末を焼き固めて精密な部品を製造する「粉末冶金（ふんまつやきん）」技術を核とする自動車部品メーカー。特にハイブリッド車（HEV）向け部品の需要が好調で、業績期待を背景に株価は急騰し、市場の注目を一身に集めています。",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "このファインシンターの株価高騰は、単なる一企業の好調さを示す事象にとどまりません。これは、日本のものづくり技術の底力と、現在進行形で進む自動車業界の大変革、すなわち「CASE（Connected, Autonomous, Shared & Services, Electric）」、特に**電動化（Electric）**という巨大な潮流が、いよいよ本格的に企業の収益へと結びつき始めたことを示す、重要なシグナルと言えるでしょう。",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "多くの投資家がトヨタ自動車やデンソーといった巨大企業の動向に目を奪われがちですが、真の投資妙味は、その裾野に広がる、特定の技術や部材で圧倒的な競争力を誇る中堅・中小企業にこそ眠っているのかもしれません。ファインシンターが脚光を浴びたことで、これまで市場の評価が必ずしも十分ではなかった「粉末冶金」や、その進化形である「MIM（金属粉末射出成形法）」、さらにはEV（電気自動車）・HEVの性能を左右するモーター、センサー、軽量化素材といった分野で、世界トップクラスの技術力を持ちながらも、まだ割安に放置されている銘柄群に光が当たり始めています。",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、ファインシンターの高騰という現象を深掘りし、そこから連想される**「次世代自動車社会の核心を担う、隠れた実力派銘柄」**を20社、厳選してご紹介します。単なる同業他社の紹介ではなく、「粉末冶金・MIM技術」「EV/HEV向けコア部品」「先進的マテリアル」といった、未来の自動車産業の根幹を支えるテーマごとに銘柄を分類し、それぞれの企業が持つ独自の強みや将来性、そして潜在的なリスクまで、徹底的にリサーチしました。",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "ここで紹介する銘柄の中には、あなたがまだ名前も知らなかった企業が含まれているかもしれません。しかし、その一社一社が、日本のものづくりを支え、世界の自動車産業の未来を動かす可能性を秘めた「ダイヤの原石」です。このレポートが、あなたの投資ポートフォリオに新たな輝きをもたらし、未来を先取りするための羅針盤となることを確信しています。さあ、ファインシンターの熱狂の先に広がる、宝の地図を一緒に紐解いていきましょう。",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は、投資に関する情報提供を目的としており、特定の銘柄の売買を推奨するものではありません。株式投資は、株価の変動により元本を割り込むおそれのあるリスクの高い金融商品です。本記事に掲載された情報に基づいて被ったいかなる損害についても、当方では一切の責任を負いかねます。投資に関する最終的な決定は、ご自身の判断と責任において行われますよう、お願い申し上げます。また、本記事に記載されている情報は、作成日時点のものであり、将来の市場動向や企業業績を保証するものではありません。",
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "pass": 3
+   },
+   {
+    "quote": "ファインシンター（5994）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-5994",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "官報決算データベース on X: \"株式会社 ファインシンター 2027 ... 官報決算データベース on X: \"株式会社 ファインシンター 2027 ... X https://x.com > @kessan_db",
+    "url": "https://x.com/kessan_db/status/2082808532601291216",
+    "pass": 3
+   },
+   {
+    "quote": "官報決算データベース on X: \" ファインシンター 東北株式会社 ... 官報決算データベース on X: \" ファインシンター 東北株式会社 ... X https://x.com > @kessan_db",
+    "url": "https://x.com/kessan_db/status/2068345312427868568",
+    "pass": 3
+   },
+   {
+    "quote": "たかぴー on X: \" ファインシンター きっつ\" / X - @stock_unknown たかぴー on X: \" ファインシンター きっつ\" / X - @stock_unknown X https://x.com > @stock_unknown",
+    "url": "https://x.com/stock_unknown/status/2115337869208555787",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ファインシンター - Home | Facebook ファインシンター - Home | Facebook Facebook https://www.facebook.com > pages > ファインシンター",
+    "url": "https://www.facebook.com/pages/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC/114848035197637",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fine-sinter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fine-sinter.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fine-sinter.com/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fine-sinter.com/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fine-sinter.com/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fine-sinter.com/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fine-sinter.com/company/network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fine-sinter.com/company/affiliated/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marklines.com/ja/top500/fine-sinter",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961_mvYXe7-5F8rWi8e_pVAfk9UL_4fNGfdL8t3BqYn3rNIkkGp0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carta.com/learn/startups/fundraising/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Founders_Fund",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexventures.com/rewarding-talent/founders-investors-and-employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/funding-circle/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-5994",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2082808532601291216",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2068345312427868568",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/stock_unknown/status/2115337869208555787",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC/114848035197637",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/good_abelia4787/n/n937f6265d427",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ファインシンター",
+   "results": [
+    "https://www.fine-sinter.com/",
+    "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC",
+    "https://job.mynavi.jp/27/pc/search/corp100259/outline.html",
+    "https://www.youtube.com/@fine-sinter2459",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=5994",
+    "https://ja.wikipedia.org/wiki/ファインシンター",
+    "https://www.fine-sinter.com/company/",
+    "https://finance.yahoo.co.jp/quote/5994.T",
+    "https://www.nikkei.com/nkd/company/ednr/?scode=5994",
+    "https://finesinter-sanshin.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ファインシンター 日本 導入",
+   "results": [
+    "https://www.fine-sinter.com/",
+    "https://www.fine-sinter.com/company/profile/",
+    "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "https://www.marklines.com/ja/top500/fine-sinter",
+    "https://www.fine-sinter.com/company/network/",
+    "https://www.nikkan.co.jp/articles/view/431196",
+    "https://kotobank.jp/word/%E3%81%B5%E3%81%82%E3%81%84%E3%82%93%E3%81%97%E3%82%93%E3%81%9F%E3%83%BC-1451748",
+    "https://www.nepconjapan.jp/tokyo/ja-jp/search/2026/directory/directory-details.org-7f8d343e-a337-4b7b-b23c-14b7dc91d78a.html",
+    "https://www.fine-sinter.com/contact/",
+    "https://ja.wikipedia.org/wiki/ファインシンター"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "ファインシンター 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8354",
+    "https://www.fine-sinter.com/company/affiliated/",
+    "https://www.fine-sinter.com/company/profile/",
+    "https://www.fine-sinter.com/",
+    "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "https://www.fine-sinter.com/news/",
+    "https://mirakin.jp/seizou/kinzokuseihin/fine-sinter/",
+    "https://www.fine-sinter.com/company/network/",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://b-seeds.com/column/sole-agency-agreement"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ファインシンター Japan",
+   "results": [
+    "https://www.fine-sinter.com/",
+    "https://www.fine-sinter.com/company/profile/",
+    "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "https://www.fine-sinter.com/company/network/",
+    "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC",
+    "https://www.fine-sinter.com/en/company/profile/",
+    "https://www.openwork.jp/a0910000000FrHE/ranking/",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=5994",
+    "https://www.fine-sinter.com/company/affiliated/",
+    "https://ja.wikipedia.org/wiki/ファインシンター"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ファインシンター manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961_mvYXe7-5F8rWi8e_pVAfk9UL_4fNGfdL8t3BqYn3rNIkkGp0",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.fine-sinter.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインシンター white label OR reseller OR partner program",
+   "results": [
+    "https://www.fine-sinter.com/en/",
+    "https://www.fine-sinter.com/en/company/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://www.fine-sinter.com/",
+    "https://www.eldmandate.biz/partner-programs",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインシンター founded funding employees revenue",
+   "results": [
+    "https://carta.com/learn/startups/fundraising/",
+    "https://en.wikipedia.org/wiki/Founders_Fund",
+    "https://www.indexventures.com/rewarding-talent/founders-investors-and-employees",
+    "https://www.reveliolabs.com/companies/funding-circle/employees",
+    "https://www.antler.co/blog/startup-funding-stages/",
+    "https://fi.co/benchmarks",
+    "https://www.linkedin.com/posts/henrythe9th_theres-a-founder-who-generates-1b-in-arr-activity-7301243523054329857-WCj9",
+    "https://seedlegals.com/resources/startup-funding-guide/",
+    "https://ca.finance.yahoo.com/news/ai-native-firms-lead-revenue-123243205.html",
+    "https://hachiquant.com/companies/5994"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ファインシンター",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/n77e1704dc3fe",
+    "https://note.com/good_abelia4787/n/n937f6265d427",
+    "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "https://note.com/tag/vm/investment_money/company-5994",
+    "https://note.com/tousi525/n/n79505b12833b",
+    "https://note.com/ohba_artlife/n/n4b00e506f1bd",
+    "https://note.com/hikinojinji/n/neba8900914d9?hl=en",
+    "https://note.com/ohba_artlife/n/n4aeee89e2b8d",
+    "https://note.com/keizaikaikei/n/neccb6d42921b",
+    "https://note.com/pocoa_420/n/nf3de50bbcb84"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com ファインシンター",
+   "results": [
+    "https://x.com/kessan_db/status/2115735383661297688",
+    "https://x.com/kessan_db/status/2082808532601291216",
+    "https://x.com/kessan_db/status/2068345312427868568",
+    "https://x.com/stock_unknown/status/2115337869208555787",
+    "https://x.com/lraz1582/status/2016846709394198974",
+    "https://x.com/masashi_i/status/2115652188836188464",
+    "https://x.com/kgbukabu/status/1985965865607840040?ref_src=twsrc%5Etfw",
+    "https://x.com/livedoornews/status/1791100036299776318",
+    "https://x.com/IGoldeneggs/status/2115393010900873505",
+    "https://x.com/hashtag/ファインシンター"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com ファインシンター",
+   "results": [
+    "https://bg.linkedin.com/jobs/view/2026%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8%E3%81%AE%E5%8B%9F%E9%9B%86%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-at-%EF%BC%88%E6%A0%AA%EF%BC%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC-4439092602",
+    "https://mz.linkedin.com/jobs/view/%E4%B8%AD%E9%80%94%E6%8E%A1%E7%94%A8%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%82%92%E6%8E%B2%E8%BC%89%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%88%E7%B5%8C%E7%90%86%E8%81%B7%EF%BC%89-at-%EF%BC%88%E6%A0%AA%EF%BC%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC-4439096163",
+    "https://www.linkedin.com/pub/dir/Mark/Everard",
+    "https://www.linkedin.com/pub/dir/Toshiyuki/Sasaki",
+    "https://www.linkedin.com/pub/dir/Motoki/Sasaki",
+    "https://jp.linkedin.com/pub/dir/+/%E6%98%A5%E7%94%B0",
+    "https://www.linkedin.com/pub/dir/%E5%9F%BA%E6%A8%B9/+",
+    "https://jp.linkedin.com/pub/dir/+/Haruta/jp-7687-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2",
+    "https://jp.linkedin.com/pub/dir/Motoki/Sasaki/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/company/（株）ファインシンター"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ファインシンター",
+   "results": [
+    "https://www.facebook.com/pages/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%BF%E3%83%BC/114848035197637",
+    "https://www.facebook.com/mamiko.koizumi.3/",
+    "https://www.facebook.com/public/%E8%97%A4%E4%BA%95%E5%8B%87%E6%B0%97/",
+    "https://www.facebook.com/DENSOCorporation/posts/%E6%96%B0%E3%81%9F%E3%81%AA%E6%99%82%E4%BB%A3%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E5%8F%96%E5%BC%95%E5%85%88%E6%A7%98%E3%81%A8%E6%80%9D%E3%81%84%E3%82%92%E5%85%B1%E6%9C%89-english-below-%E5%85%88%E6%9C%8825-%E5%B9%B4%E5%BA%A6%E3%83%87%E3%83%B3%E3%82%BD%E3%83%BC%E5%8F%96%E5%BC%95%E5%85%88%E6%A7%98%E6%84%9F%E8%AC%9D%E3%81%AE%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97421%E7%A4%BE%E3%81%AE%E5%8F%96%E5%BC%95%E5%85%88%E6%A7%98%E3%82%92%E3%81%8A%E6%8B%9B%E3%81%8D%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%BC/1219605729958764/",
+    "https://www.facebook.com/p/%E6%9C%AA%E6%9D%A5%E9%87%91%E8%9E%8D%E7%A0%94%E7%A9%B6%E9%83%A8%E6%A0%AA%E3%81%AE%E3%83%88%E3%83%A9%E7%B5%84%E7%B9%94%E5%A7%94%E5%93%A1%E4%BC%9A%E5%BA%83%E5%A0%B1%E9%83%A8-61568875966378/",
+    "https://www.facebook.com/100011707606557/?locale=ja_JP",
+    "https://www.facebook.com/100004823671812/posts/%E4%B8%AD%E9%83%A8%E5%A4%A7%E5%AD%A6%E3%81%AE%E6%9C%80%E6%96%B0%E3%81%AE%E5%B0%B1%E8%81%B7%E5%AE%9F%E7%B8%BE2025%E5%B9%B44%E6%9C%88%E9%9B%86%E8%A8%88%E3%81%AB%E3%82%88%E3%82%8B%E3%81%A8%E5%AD%A6%E9%83%A8%E5%88%A5%E5%AD%A6%E7%A7%91%E5%88%A5%E3%81%A7%E5%B0%B1%E8%81%B7%E7%8E%87100%E3%82%92%E9%81%94%E6%88%90%E3%81%97%E3%81%9F%E5%AD%A6%E7%A7%91%E3%81%8C%E8%A4%87%E6%95%B0%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8C%E5%B0%B1%E8%81%B7%E8%80%85%E6%95%B0%E3%81%A7%E6%9C%80%E5%A4%9A%E3%81%AE%E3%82%82%E3%81%AE%E3%81%AF%E5%B7%A5%E5%AD%A6%E9%83%A8-%E6%A9%9F%E6%A2%B0%E5%B7%A5%E5%AD%A6%E7%A7%91%E3%81%A7%E3%81%99%E8%A9%B3%E7%B4%B0%E5%B0%B1%E8%81%B7%E7%8E%87/3314129065424517/",
+    "https://www.facebook.com/61568875966378/posts/%E6%A3%AE%E4%B8%8B%E4%BB%81%E4%B8%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%984524%E6%A3%AE%E4%B8%8B%E7%A4%BE%E9%95%B7%E3%81%B8%E5%8F%96%E6%9D%90%E3%81%AB%E4%BC%BA%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89-%E6%A3%AE%E4%B8%8B%E4%BB%81%E4%B8%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%A3%AE%E4%B8%8B%E4%BB%81%E4%B8%B9-%E4%BB%81%E4%B8%B9-%E5%8C%97%E7%94%B0%E5%A4%A7%E5%A4%A2%E7%94%B2%E5%8D%97%E5%A4%A7%E5%AD%A6-4%E5%B9%B4-%E5%B9%B3%E5%B7%9D%E6%B9%A7%E6%96%97%E7%94%B2%E5%8D%97%E5%A4%A7%E5%AD%A6-4%E5%B9%B4-%E4%B8%AD%E6%9D%91%E9%87%8C%E8%8F%9C/122157578072629198/",
+    "https://www.facebook.com/fb-answers/cnc-grinding-wheel-dresser-reviews/?locale=ja_JP",
+    "https://www.facebook.com/ファインシンター-713030195373965/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファインシンター note 社長",
+   "results": [
+    "https://note.com/good_abelia4787/n/n937f6265d427",
+    "https://www.fine-sinter.com/company/profile/",
+    "https://note.com/tatsuya_sabato/n/n77e1704dc3fe",
+    "https://www.fine-sinter.com/company/message/",
+    "https://mirakin.jp/seizou/kinzokuseihin/fine-sinter/",
+    "https://www.nikkei.com/article/DGXZQOFD244KL0U3A220C2000000/",
+    "https://note.com/tatsuya_sabato/n/n1974095df4b4",
+    "https://job.mynavi.jp/28/pc/search/corp100259/outline.html",
+    "https://kigyo-scope.jp/company/5994/ceo/",
+    "https://the-shashi.com/tse/5994/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ファインシンター X 投稿",
+   "results": [
+    "https://www.fine-sinter.com/",
+    "https://www.fine-sinter.com/ir/policy/",
+    "https://www.fine-sinter.com/find/",
+    "https://www.youtube.com/@fine-sinter2459",
+    "https://s.kabutan.jp/stocks/5994/news/",
+    "https://www.fine-sinter.com/company/philosophy/",
+    "https://syukatsu-kaigi.jp/companies/51850/word_mouths",
+    "https://www.fine-sinter.com/ir/news/",
+    "https://www.kyohokai.gr.jp/news/foreign/2402fainsinter_foreign.html",
+    "https://x.com/hashtag/ファインシンター"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）"
+ }
+}

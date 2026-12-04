@@ -8,16 +8,8 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-02T04:13:57.264190+00:00",
+ "researched_at": "2026-12-04T01:48:00.173093+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "alternative hypotheses, explanations or estimates need to be weighed. Essentially, it helps users",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments",
@@ -123,6 +115,228 @@
    },
    {
     "quote": "ACAPS. (2016). Cognitive Biases. Assessment Capacities Project.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "alternative hypotheses, explanations or estimates need to be weighed. Essentially, it helps users",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the case is \"solved\" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Builds the best case against the prevailing view",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In this illustrative example H2 has no inconsistent evidence, so it leads, but it rests heavily on the \"no extortion contact\" item: if a demand arrives later, the assessment must be revisited. The commodity tool row does not discriminate and could be dropped. That is the kind of reasoning a reader can audit and challenge.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "many teams grade source reliability and information credibility separately, for example with the Admiralty (NATO) system of letters A to F for reliability and numbers 1 to 6 for credibility. A single vendor blog repeating an unverified claim should not be graded like a direct observation in your own logs.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for every attribution, scoping or \"are we affected?\" judgement, recorded in the case notes.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Pilot ACH on two cases:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "effective than an individual’s thinking.19 Intelligence analysis, for example, has improved when",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Small groups of eight or fewer individuals, as is typically the case for JSAT sessions, are",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Other considerations include the relationships between techniques. In many cases, techniques",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "questions to begin the process. Examples include:",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "manner, in this case to develop and track the definition process with a sharable modality such as",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "or timeline. For example: “Look for relationships and patterns in the data connecting persons,",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "groups them together into at least four plausible scenarios – best case, worst case, baseline and an",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "CDR Gay, T. N., LCDR Ripley, D. B., & 1/C Fecskovics, A. K. (2012). Use of Case Studies",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and Structured Analytic Techniques in Intel Studies: USCGA Example [PowerPoint slides].",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Miller Beebe, S. (2020). Teaching Structured Analytic Techniques with Cases. Ascendant",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF for newsletter subscribers · free to read online",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Every section, table and checklist in one PDF, with links to the sources and related guides. Subscribe to our weekly NHI & AI Identity Journal and we’ll email you a download link.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PDF Downloads for Newsletter Subscribers",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "support to field partners, namely on profiling, and strategic advice on data; consolidates its",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In the analysis phase of a collaborative data process, such as profiling or joint needs assessments,",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "analysed and related to the joint analysis steps in the profiling process.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "coordinating and facilitating collaborative data processes, notably profiling coordinators,",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "be structured and planned as part of a displacement profiling process. The utility of certain",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "techniques, however, may extend beyond joint analysis to other aspects of profiling, joint needs",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "a profiling exercise or a joint needs assessment.31",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "analysis processes in profiling or joint needs assessments. A description of each technique is",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for contextualising and operationalising JSATs in the joint analysis phase of the profiling process.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "cognitive_biases_march_2016.pdf",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "acaps.org/sites/acaps/files/resources/files/acaps_analysis_spectrum_poster.pdf",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "apr09.pdf",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "cb27cc09c84d056b66616b4da5c02a4d/OSS2000-01-23.pdf",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "3rd%20Edition.pdf",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Academy. http://www.fao.org/elearning/Course/IPC2/en/pdf/1254_textonly1254.pdf",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -255,344 +469,40 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "PDF for newsletter subscribers · free to read online",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Every section, table and checklist in one PDF, with links to the sources and related guides. Subscribe to our weekly NHI & AI Identity Journal and we’ll email you a download link.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "PDF Downloads for Newsletter Subscribers",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "support to field partners, namely on profiling, and strategic advice on data; consolidates its",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In the analysis phase of a collaborative data process, such as profiling or joint needs assessments,",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "analysed and related to the joint analysis steps in the profiling process.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "coordinating and facilitating collaborative data processes, notably profiling coordinators,",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "be structured and planned as part of a displacement profiling process. The utility of certain",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "techniques, however, may extend beyond joint analysis to other aspects of profiling, joint needs",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "a profiling exercise or a joint needs assessment.31",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "analysis processes in profiling or joint needs assessments. A description of each technique is",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for contextualising and operationalising JSATs in the joint analysis phase of the profiling process.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "cognitive_biases_march_2016.pdf",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "acaps.org/sites/acaps/files/resources/files/acaps_analysis_spectrum_poster.pdf",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "apr09.pdf",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "cb27cc09c84d056b66616b4da5c02a4d/OSS2000-01-23.pdf",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3rd%20Edition.pdf",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Academy. http://www.fao.org/elearning/Course/IPC2/en/pdf/1254_textonly1254.pdf",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the case is \"solved\" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Builds the best case against the prevailing view",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In this illustrative example H2 has no inconsistent evidence, so it leads, but it rests heavily on the \"no extortion contact\" item: if a demand arrives later, the assessment must be revisited. The commodity tool row does not discriminate and could be dropped. That is the kind of reasoning a reader can audit and challenge.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "many teams grade source reliability and information credibility separately, for example with the Admiralty (NATO) system of letters A to F for reliability and numbers 1 to 6 for credibility. A single vendor blog repeating an unverified claim should not be graded like a direct observation in your own logs.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for every attribution, scoping or \"are we affected?\" judgement, recorded in the case notes.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Pilot ACH on two cases:",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "effective than an individual’s thinking.19 Intelligence analysis, for example, has improved when",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Small groups of eight or fewer individuals, as is typically the case for JSAT sessions, are",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Other considerations include the relationships between techniques. In many cases, techniques",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "questions to begin the process. Examples include:",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "manner, in this case to develop and track the definition process with a sharable modality such as",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "or timeline. For example: “Look for relationships and patterns in the data connecting persons,",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "groups them together into at least four plausible scenarios – best case, worst case, baseline and an",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "CDR Gay, T. N., LCDR Ripley, D. B., & 1/C Fecskovics, A. K. (2012). Use of Case Studies",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and Structured Analytic Techniques in Intel Studies: USCGA Example [PowerPoint slides].",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Miller Beebe, S. (2020). Teaching Structured Analytic Techniques with Cases. Ascendant",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://proxia-hd.com/dictionary/structured-analysis/",
+    "url": "https://note.com/everprogress/n/n28fc53b2c5cc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
+    "url": "https://note.com/recsup/n/ncac452672b5a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
+    "url": "https://note.com/tktr_rr/n/n3f389c555a34",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
+    "url": "https://note.com/primalcolors/n/n539d69463238",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://trexlabel.com/ja/glossary/516/",
+    "url": "https://note.com/kiharanoriaki/n/ncf655d2c6ace",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
+    "url": "https://note.com/miraikyoso/n/n71ef349a6d1c",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.microsoft.com/en-us/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.microsoft.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://account.microsoft.com/account",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-34&version=NIV",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-34&version=NLT",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://classic.biblegateway.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-44,Matthew+22:34-23:39,Luke+20:41-21:4&version=NIV",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.biblegateway.com/passage/?search=mark+12:28-31&version=ESV",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.biblegateway.com/passage/?search=Mark+12:28-34,Luke+10:25-28&version=ESV",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.indo18.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://dicrotin.com/",
-    "status": "network_error:ConnectionError",
-    "method": "http"
-   },
-   {
-    "url": "https://id.xhamster.com/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.tiava.com/blocked-us-virginia/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://edd.ca.gov/en/Disability/integration-coordination",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
@@ -600,29 +510,29 @@
     "method": "pdf"
    },
    {
-    "url": "https://quizlet.com/study-guides/structured-analytic-techniques-in-intelligence-analysis-meth-2aa71e5d-3003-46b5-90b6-b69be2b50de7",
-    "status": "http_403",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "status": "ok",
     "method": "http"
    },
    {
     "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "url": "https://www.scribd.com/document/51294996/CIA-Tradecraft-Primer-Structured-Analytic-Techniques",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://cmn-cdn-001.sagepub.com/books/titles/242321/att_sb1_123769.pdf",
+    "url": "https://www.scribd.com/document/353890523/CIA-structured-analytic-techniques-pdf",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://www.analysistoolbox.com/tutorials/key-assumptions-check",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -630,254 +540,148 @@
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） site:note.com",
    "results": [
-    "https://proxia-hd.com/dictionary/structured-analysis/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
-    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
-    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
-    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
-    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
-    "https://247sports.com/college/oklahoma/"
+    "https://note.com/everprogress/n/n28fc53b2c5cc",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/primalcolors/n/n539d69463238",
+    "https://note.com/kiharanoriaki/n/ncf655d2c6ace",
+    "https://note.com/miraikyoso/n/n71ef349a6d1c",
+    "https://note.com/tomo_job_change/n/n400804952227"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 25
+   "n_hits": 7
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） note",
-   "results": [
-    "https://proxia-hd.com/dictionary/structured-analysis/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
-    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
-    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
-    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
-    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
-    "https://www.microsoft.com/en-us/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） やり方",
-   "results": [
-    "https://proxia-hd.com/dictionary/structured-analysis/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
-    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
-    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
-    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
-    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
-    "https://www.biblegateway.com/passage/?search=Mark+12:28-34&version=NIV"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 28
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） 事例",
-   "results": [
-    "https://proxia-hd.com/dictionary/structured-analysis/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
-    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
-    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
-    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
-    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
-    "https://www.indo18.com/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 23
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "structured analytic techniques business research key assumptions check quality of information check devil's advocacy practitioner",
    "results": [
     "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "https://quizlet.com/study-guides/structured-analytic-techniques-in-intelligence-analysis-meth-2aa71e5d-3003-46b5-90b6-b69be2b50de7",
+    "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
     "https://themindcollection.com/structured-analytic-techniques/",
-    "https://nhimg.org/structured-analytic-techniques-guide",
-    "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
-    "https://cmn-cdn-001.sagepub.com/books/titles/242321/att_sb1_123769.pdf",
-    "https://warnerchad.medium.com/structured-analytic-techniques-in-cti-e66f9b8dddb4",
-    "https://www.studocu.com/en-us/document/university-at-albany/technical-foundations-of-cyber/tradecraft-primer-structured-analytic-techniques-for-intelligence-analysis/152917642",
-    "https://osintverse.com/resources/ebooks/tradecraft-primer",
-    "https://structured.app/"
+    "https://www.scribd.com/document/51294996/CIA-Tradecraft-Primer-Structured-Analytic-Techniques",
+    "https://www.scribd.com/document/353890523/CIA-structured-analytic-techniques-pdf",
+    "https://www.analysistoolbox.com/tutorials/key-assumptions-check",
+    "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "site:note.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
    "results": [
-    "https://note.com/zum_ism/n/n7f78eeb21871",
-    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
-    "https://note.com/loyal_ivy9071/n/n3318a2c62e33",
-    "https://note.com/352_shokando/n/n6e6b30daa953",
-    "https://note.com/loyal_ivy9071/n/ndc1fe571ae59",
-    "https://note.com/loyal_ivy9071/n/n0b50824d612c",
-    "https://note.com/tatsuya_sabato/n/ne6231483ebc7",
-    "https://note.com/small_innovation/n/nb80757a0a75b",
-    "https://note.com/platypus2000jp/n/ne3a95ffaa0a2",
-    "https://note.com/loyal_ivy9071/n/nf5227f7a4b5c"
+    "https://note.com/everprogress/n/n28fc53b2c5cc",
+    "https://note.com/recsup/n/ncac452672b5a",
+    "https://note.com/tktr_rr/n/n3f389c555a34",
+    "https://note.com/primalcolors/n/n539d69463238",
+    "https://note.com/sghr_tkn/n/n17c4fedb8313",
+    "https://note.com/kiharanoriaki/n/ncf655d2c6ace",
+    "https://note.com/tomo_job_change/n/n400804952227"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 33
+   "n_hits": 7
   },
   {
    "query": "site:x.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
    "results": [
-    "https://x.com/KagawaTomo/status/2127337291266060705",
-    "https://x.com/1747PPP",
-    "https://x.com/KJYEr8bhimDcUGu",
-    "https://x.com/TOW_group_union",
-    "https://x.com/37quaidorsay",
-    "https://x.com/fx_de_entaro",
-    "https://images.google.com/",
-    "https://images.google.com/preferences?hl=en",
-    "https://images.google.com/advanced_image_search",
-    "https://images.google.com/m"
+    "https://jf.x.com/images/media-preview/2110030252194046203",
+    "https://x.com/MacopeninSUTABA/status/2123975437374074903",
+    "https://x.com/shin_AI_shigoto/status/2113574364482596993",
+    "https://x.com/shin_AI_shigoto/status/2113574714287534578",
+    "https://x.com/kawai_design/status/2117753692384276826",
+    "https://x.com/HinjakuGunsou/status/2062342207865229632",
+    "https://x.com/MakeAI_CEO/status/2058325034729636040"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 26
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
    "results": [
-    "https://help.barnesandnoble.com/hc/en-us/articles/5353676928795-Sell-DVDs-on-bn-com",
-    "https://help.barnesandnoble.com/hc/en-us/articles/5472790283675-Find-Local-Barnes-Noble-Events-and-Readings",
-    "https://help.barnesandnoble.com/hc/en-us",
-    "https://help.barnesandnoble.com/hc/en-us/articles/12159656576539-About-Rewards-Membership",
-    "https://help.barnesandnoble.com/hc/en-us/articles/5354016607515-About-Author-Events",
-    "https://help.barnesandnoble.com/hc/en-us/categories/4520846706075-Store-Pickup",
-    "https://help.barnesandnoble.com/hc/en-us/sections/5350407620507-Publisher-Author",
-    "https://help.barnesandnoble.com/hc/en-us/articles/5327261059099-Accepted-Payment-Methods",
-    "https://help.barnesandnoble.com/hc/en-us/articles/5380208360987-Trouble-Accessing-eBooks-Refresh-Your-Library",
-    "https://help.barnesandnoble.com/hc/en-us/articles/5324799233819-Listening-to-B-N-Audiobooks"
+    "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
+    "https://jp.linkedin.com/pulse/lesson-3-market-research-techniques-kalbhor-mba-csm-cspo-pmp-9u0ef?tl=ja",
+    "https://jp.linkedin.com/pulse/applying-structured-analysis-drive-enterprise-korede-oluwamola?tl=ja",
+    "https://www.linkedin.com/pulse/book-review-ビジネスフレームワークの教科書-アイデア創出市場分析企画提案改善の手法-55-mari-ono-mba-3zbac",
+    "https://jp.linkedin.com/pulse/overview-need-convergence-unstructured-structured-data-trevor-horwitz?tl=ja",
+    "https://jp.linkedin.com/pulse/what-business-research-methods-comprehensive-guide-primary-gxeqf?tl=ja",
+    "https://jp.linkedin.com/pulse/types-research-methodologies-market-insights-2026-veridata-insights-jw6ge?tl=ja"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説）",
    "results": [
-    "https://en.wikipedia.org/wiki/Soundtrap",
-    "https://support.soundtrap.com/hc/en-us",
-    "https://www.soundtrap.com/login",
-    "https://www.soundtrap.com/musicmakers",
-    "https://schools.soundtrap.com/edu/",
-    "https://blog.soundtrap.com/create-a-song-with-soundtrap/",
-    "https://blog.soundtrap.com/new-soundtrap/",
-    "https://support.soundtrap.com/hc/en-us/articles/36832868861714-How-to-Download-and-Use-the-Soundtrap-Desktop-App-for-Windows",
-    "https://edu.soundtrap.com/",
-    "https://edu.soundtrap.com/teacher-resources/"
+    "https://www.facebook.com/kasumi26/",
+    "https://www.facebook.com/Compasskokura/posts/fecc無料セミナー採用の攻めと守り-変化する採用市場への対応と企業を守る採用実務の基本セミナー概要採用市場の変化aiの進展候補者の情報収集行動の変化いま採用活/1071644632174036/",
+    "https://www.facebook.com/digital.transformation.channel/posts/市場調査のやり方とはその種類や手法から手順や注意点まで参考情報を解説/769683944437727/",
+    "https://www.facebook.com/INTAGE.official/posts/市場調査の代表的な手法と進め方を解説したレポートをインテージ知るギャラリーで公開しています-目的の明確化から手法の選定データ収集分析まで調査を成功させるためのポ/1423422776638218/",
+    "https://www.facebook.com/okinawashindan/photos/フレームワーク研究会の記事が公開されました会員の新里さんの記事が公開されましたaiは情報量じゃなく文脈の構造で答えが変わる3c分析をプロンプトの型として使う発想/1470702101526903/",
+    "https://www.facebook.com/pages/株式会社kodomo構造化分析　代表取締役社長/126265130559443/",
+    "https://www.facebook.com/tokyo.smeca.johtoh/posts/2023430城東地区5区の産業構造等の概要について更新城東地区5区の産業構造等の概要についての第5版を作成しました今回第5版を作成するにあたるメンバー間で議論/704157815048103/"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） note 社長",
-   "results": [
-    "https://proxia-hd.com/dictionary/structured-analysis/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
-    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
-    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
-    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
-    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
-    "https://en.wikipedia.org/wiki/Maryland_Terrapins"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 26
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "構造化分析の手法を企業・市場の調べ物に使う実務（前提の点検・情報の質の点検・反対の点検の3つの結論・兆しの一覧・CIA Tradecraft Primer の解説） X 投稿",
-   "results": [
-    "https://proxia-hd.com/dictionary/structured-analysis/",
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://rs.usaco.co.jp/column/qualitative-research/structured-vs-unstructured-qualitative-data-understanding-the-differences.html",
-    "https://ximix.niandc.co.jp/column/structured-and-unstructured-data-analysis",
-    "https://www.missiondrivenbrand.jp/entry/thinking__Structured",
-    "https://synq-ps.co.jp/useful/blog-offer-structured-markup/",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://biz.kddi.com/content/column/smartwork/what-is-data-analysis/",
-    "https://www.g-f-consulting.com/problem-structuring-genba-kaizen/",
-    "https://www.zhihu.com/question/21919264/answers/updated"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 29
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "structured analytic techniques business research key assumptions check quality of information check devil's advocacy practitioner site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/simin-li-63847553",
-    "https://www.linkedin.com/in/sarah-wozniak",
-    "https://ca.linkedin.com/in/louis-t-6233501b8",
-    "https://in.linkedin.com/in/bismaatrunkwala-4-risk-intelligence",
-    "https://www.linkedin.com/in/carriepitzulo",
-    "https://www.linkedin.com/in/korede-oluwamola",
-    "https://cn.linkedin.com/in/shuo-xu-osu",
-    "https://www.linkedin.com/in/angel-tsai-hsuan-chung-b78246111",
-    "https://www.linkedin.com/in/simryn-chiniwalla",
-    "https://www.linkedin.com/in/hilary-jewhurst"
+    "https://www.linkedin.com/posts/institute-for-competitive-intelligence_structured-analysis-techniques-activity-7505175864658128896-OYY2",
+    "https://www.linkedin.com/learning/advanced-strategic-threat-intelligence-research-and-reporting/structured-analytic-techniques-sats",
+    "https://www.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec",
+    "https://www.linkedin.com/posts/intel-tradecraft_when-your-key-stakeholder-asks-for-a-threat-activity-7478372105181638657-S5k8",
+    "https://www.linkedin.com/posts/maltego_what-is-a-key-assumptions-check-it-is-a-activity-7083067157399384064-vQse",
+    "https://www.linkedin.com/posts/victoria-intelligence_strategic-analytical-techniquekey-assumptions-activity-7295406110746824705-Kza6/",
+    "https://www.linkedin.com/pulse/assumption-challenge-dr-dan-epstein--uungc"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T16:00:50.707508+00:00"
 }

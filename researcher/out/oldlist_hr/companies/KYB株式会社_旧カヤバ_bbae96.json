@@ -1,0 +1,1262 @@
+{
+ "name": "KYB株式会社（旧カヤバ）",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T02:03:55.813589+00:00",
+ "official_url": "https://kyb.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒105-6111　東京都港区浜松町2-4-1",
+    "url": "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "World Trade Center Bldg., 4-1, Hamamatsu-cho 2-chome, Minato-ku, Tokyo 105-6111, JP",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1935年（創業1919年）",
+    "url": "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1919",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "KYB（カヤバ）は、世界トップクラスのシェアを誇る日本の油圧機器メーカー",
+    "url": "https://rise-factory.com/column/4335/",
+    "pass": 3
+   },
+   {
+    "quote": "スポーツ走行を重視する海外ブランドが「硬めの味付け」になりがちなのに対し、KYBは「日本の道路事情に最適化された乗り心地」を提供します",
+    "url": "https://rise-factory.com/column/4335/",
+    "pass": 3
+   },
+   {
+    "quote": "KYBは、日本の高い技術力が詰まった世界に誇るブランドです",
+    "url": "https://rise-factory.com/column/4335/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の旧車文化を愉しむ秘訣｜失敗しない維持とレストアの選び方",
+    "url": "https://rise-factory.com/column/4335/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年JAF全日本ラリー選手権第9戦「加勢裕二杯 MONTRE 2026」参戦レポート",
+    "url": "https://www.kyb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon Web Servicesを採用したKYB株式会社 様の事例 | CTC - 伊藤忠テクノソリューションズ",
+    "url": "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "pass": 3
+   },
+   {
+    "quote": "〒105-6111 東京都港区浜松町2-4-1",
+    "url": "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Verify a Company in Japan? An Ultimate Guide",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Minato-Ku, Tokyo, Japan",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "World Trade Center Bldg., 4-1, Hamamatsu-cho 2-chome, Minato-ku, Tokyo 105-6111, JP",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "For almost a century KYB has specialised in hydraulics, with technology widely used in the aeronautical, rail and maritime industries. KYB is Japan`s leading hydraulics company.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "From its 15 factories in Asia, Europe and the United States, KYB has an annual production capacity of more than 75 million shock absorbers. KYB has the largest shock absorber factory in the world (in Gifu, Japan), with a capacity of over 50 million pieces. It is highly automated and can change from producing one strut to another in 15 seconds.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation is listed on the Tokyo stock exchange and exports its products to more than 100 countries across the world.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation is located in Minato-Ku, Tokyo, JP.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "今回の製品はKYBグループでも岐阜県可児市にある【カヤバモーターサイクルサスペンション株式会社（KMS（株）】が設計・開発し、販売は愛知県瀬戸市のダートフリークが行っている",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "設計・開発はカヤバモーターサイクルサスペンション株式会社（KMS(株)）",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "それは日本国内における「E-MTB」の普及拡大です",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "今までは、法律や価格の問題で海外がメインの販売であった電動モーターユニットを搭載した電動アシストマウンテンバイク（E-MTB）が、日本の販売市場でも普及し、価格が安定して販売市場でのE-MTBに対する考え方やユーザーの捉え方も変わり、遊びに敏感なユーザーは、この段階でどんどんE-MTBを購入し新しい遊びを開拓し始めたのです",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "日本製の「オイルシール」「ブッシュ」「ピストン」を採用",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "【フォレンジック・エクイティ・リサーチ】カヤバ株式会社（旧KYB／7242.T）｜イージーパス（EASY PASS）",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "【フォレンジック・エクイティ・リサーチ】カヤバ株式会社（旧KYB／7242.T）",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "※ 本レポートは、カヤバ株式会社（旧KYB）および外部調査委員会、国土交通省、各種報道機関等が公開した情報に基づくフォレンジック分析である",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ株式会社（旧KYB株式会社、製品ブランドは「KYB」）は、油圧緩衝器を中核とする独立系油圧機器の国内最大手である",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "対象には共同住宅、事務所、病院、庁舎、空港等が含まれ、東京都が最多だった",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "カヤバ - Wikipedia — KYB製の コンクリート ミキサー車 製品名 : カヤバロケット 車種： 日産ディーゼル・ビッグサム カヤバ株式会社 （英: KYB Corporation）は、 自動車 部品 ・ 鉄道 車両 部品・ 航空機 部品・ 特装車 ・ 建設機械 ・ 産業機械 ・免震装置・試験装置及び各種 油圧 システム 製品を製造する 日本 の ...",
+    "url": "https://ja.wikipedia.org/wiki/カヤバ",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバシステムマシナリー - Wikipedia — カヤバシステムマシナリー株式会社 (英文社名 : KAYABA SYSTEM MACHINERY Co.,Ltd.)は、 土木 建設機械 、 産業機械 、免震装置及び舞台装置などを製造していた 日本 の 株式会社。2021年7月1日付で KYB へ吸収合併された [1]。",
+    "url": "https://ja.wikipedia.org/wiki/カヤバシステムマシナリー",
+    "pass": 3
+   },
+   {
+    "quote": "KYBとは？純正採用NO.1の秘密と失敗しない交換手順を解説 — Apr 13, 2026 · 注意点：スプリングとの相性 まとめ：KYBで愛車の走りをリフレッシュしましょう KYBとは？ 世界中の車を支える信頼のサスペンションブランド 結論から申し上げますと、 KYB（カヤバ）は、世界トップクラスのシェアを誇る日本の油圧機器メーカー です。",
+    "url": "https://rise-factory.com/column/4335/",
+    "pass": 3
+   },
+   {
+    "quote": "KYB - カヤバ株式会社 公式ホームページ — カヤバ株式会社は油圧技術を核に、振動・パワー制御技術、システム化技術を駆使した製品を提供する総合油圧機器メーカーです。主要製品にはショックアブソーバ、建機・産機用油圧機器、鉄道用ダンパ、コンクリートミキサ車などがあります。公式ホームページでは会社情報、製品情報、IR ...",
+    "url": "https://www.kyb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ90年史 - kyb.co.jp — カヤバ 90年史刊行に当たり 2025年3月、当社は創立90周年を迎えました。",
+    "url": "https://www.kyb.co.jp/company/files/company-history_data_history90.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation - Wikipedia — KYB Corporation (KYB株式会社, KYB kabushiki gaisha; formerly Kayaba Kogyo kabushiki gaisha (カヤバ工業株式会社) until 1 October 2015) is a Japanese, Tokyo -based automotive company. [3] Among KYB's main products company are shock absorbers, air suspensions, power steering systems, hydraulic pumps, motors, cylinders, and valves. [4] It is one of the world's largest shock absorber .",
+    "url": "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation — This is the official website of KYB Corporation. KYB Corporation is a comprehensive manufacturer of hydraulic equipment, providing products based on hydraulic technology along with vibration and power control technologies and system integration technologies. Its main products include shock absorbers, hydraulic equipment for construction and industrial machinery, dampers for railw",
+    "url": "https://www.kyb.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ | 金山カヤバ株式会社 | 公式ホームページ — 金山カヤバ株式会社 (KYB金山株式会社)は、自動車のパワーステアリング用ベーンポンプ、CVT用ベーンポンプ、油圧・電動パワーステアリング等の車載用機器を製造している岐阜県下呂市金山町に密着したカヤバグループ企業です。",
+    "url": "https://kanayama.kyb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation - Wikipedia — KYB Corporation (KYB株式会社, KYB kabushiki gaisha; formerly Kayaba Kogyo kabushiki gaisha (カヤバ工業株式会社) until 1 October 2015) is a Japanese, Tokyo -based automotive company.",
+    "url": "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon Web Servicesを採用したKYB株式会社 様の事例 | CTC - 伊藤忠... — Oct 1, 2020 · プラットフォームの稼働基盤には、Amazon Web Services（AWS）を採用。 KYB DX推進部が主導するプロジェクトを伊藤忠テクノソリューションズ（CTC）が支援する形で構築を進め、わずか半年という短い開発期間でプラットフォームの初期バージョンを稼働させた。",
+    "url": "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "pass": 3
+   },
+   {
+    "quote": "Quality Case Study - KYB - firstcallinc.com — A global supplier in automotive safety products, known for its innovative safety systems, faced a temporary but critical challenge: nonconforming products were being shipped to a key automotive OEM customer, resulting in a supplier’s “red status” designation for quality performance.",
+    "url": "https://firstcallinc.com/wp-content/uploads/2024/12/Quality-Case-Study-KYB.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Casestudies | Business Verification to Meet Compliance - Thekyb — Case Studies Are you grappling with onboarding challenges or struggling to meet regulatory compliance Discover how The KYB’s business verification solutions can revolutionize your operations, streamline company onboarding, and ensure unparalleled efficiency.",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "AWS 導入事例：KYB 株式会社 — 四輪車や二輪車のショックアブソーバー、建設機械用油圧シリンダー、コンクリートミキサー車などの技術や製品を提供する KYB 株式会社。同社は 2017 年頃から、IoT や機械学習を活用した設備の予知保全の実証実験を開始し、翌年にはクラウドネイティブの予知保全システムが稼動。アマゾン ...",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/kyb-ctc/",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Information | Investor Relations | KYB Corporation — This page introduces KYB Corporation's Financial Information. Ratio of equity attributable to owners of the parent to total assets",
+    "url": "https://www.kyb.co.jp/en/ir/financial/",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation Revenue, Funding & ValuationKYB Corporation (TYO:7242) Revenue - Stock AnalysisKYB Corporation: Financials, Revenue & Company Profile | FirmnaviCorporate Information | About KYB | KYB CorporationKYB Revenue: Annual, Quarterly, and Historic - Zippia — KYB Corporation has revenue of $51,700,000, estimated valuation of $165,400,000. Find contacts and company information on Prospeo. 3 ",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation (TYO:7242) Revenue - Stock Analysis — 3 days ago · Current and historical revenue information for KYB Corporation (TYO:7242) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation: Financials, Revenue & Company Profile | Firmnavi — KYB Corporation KYB Corporation カヤバ株式会社 Quick check No warning signs in the data shown here Automated check based on public data from the Official Gazette and the National Tax Agency. Verify primary sources before making credit or business decisions. KYB Corporation is a transportation equipment listed company headquartered in ...",
+    "url": "https://firmnavi.com/en/companies/jp-7242",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The Kayaba Group will achieve sustainable growth by not only pursuing short-term profits,",
+    "url": "https://www.kyb.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The KYB serves as the primary data source for verifying businesses and conducting corporate due diligence in over",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A Comprehensive Guide to Business Verification in the Crypto Industry",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Why must Banks Implement Know Your Business (KYB) in Business Onboarding?",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Mitigate the risk of onboarding a shell company.",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "OFAC 50 Percent Rule: A Practical Guide to Screening Business Ownership",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "How to Vet a Company: A Practical Guide to Business Verification",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Cyprus Beneficial Ownership Confirmation Deadline 2026",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Business Risk Assessment: 7 Steps to Set Onboarding Rules",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Ecommerce Fraud Prevention: Strategies, Systems and Best Practices",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Fraud As A Service – How Industrialised Fraud Is Targeting Business Onboarding",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "PEP Risk Assessment: 8 Factors Businesses Should Evaluate Before Approval",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "7 Supplier Onboarding Challenges Businesses Face in 2026",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Business Fraud Protection Beyond Basic Verification",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Sole Proprietorships in KYB: Why Small Businesses Create Big Verification Challenges",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Business Partner Verification: Protecting Organizations from Potential Risks",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Due Diligence (FDD) Process and its Impact on Business",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Reimagining KYB: Speeding Up Business Onboarding with AI",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "How Corporate Registry Data Helps Businesses with Risk-Based Onboarding Decisions",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "An Expert Guide to Vendor Audit Process for Compliance",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Best Practices for Remote KYB Onboarding",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "How Ongoing Due Diligence Protects Businesses Beyond Onboarding",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The End-to-End KYB Process: What It Is and Why It Matters for Modern Business",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Why Preventing Partnerships with High-Stakes Prohibited Businesses Matters?",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Due Diligence in State Owned Enterprise | Detect the Risk in Public Ownership",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond The Facade | How Business Document Verification Protects Your Company",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Profit (loss) attributable to owners of the parent",
+    "url": "https://www.kyb.co.jp/en/ir/financial/",
+    "pass": 3
+   },
+   {
+    "quote": "Depreciation and amortization",
+    "url": "https://www.kyb.co.jp/en/ir/financial/",
+    "pass": 3
+   },
+   {
+    "quote": "Ratio of profit attributable to owners of the parent",
+    "url": "https://www.kyb.co.jp/en/ir/financial/",
+    "pass": 3
+   },
+   {
+    "quote": "From its 15 factories in Asia, Europe and the United States, KYB has an annual production capacity of more than 75 million shock absorbers. KYB has the largest shock absorber factory in the world (in Gifu, Japan), with a capacity of over 50 million pieces. It is highly automated and can change from producing one strut to another in 15 seconds.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation is listed on the Tokyo stock exchange and exports its products to more than 100 countries across the world.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Among KYB management principles are:",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "3.Always seek creative ideas and contribute to the progress of customers, shareholders, suppliers and society",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation has approximately",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is JPY",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Hydraulic Components (Incl. System Products)",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "（KYB）は4月28日、インド市場での事業拡大を目的に現地法人「KYBインディア（KYB India Private Limited）」を設立し、マハラシュトラ州プネに拠点を開設していることを明らかにした",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "会社名：KYBインディア（KYB India Private Limited）",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "KYBは国内の5工場をはじめ、世界中に生産拠点、生産子会社を展開している",
+    "url": "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "pass": 3
+   },
+   {
+    "quote": "UK Commits to Public Beneficial Ownership Registers By Overcoming Territorial Barriers",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation Revenue",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At KYB Corporation",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The KYB group, which has 8,200 employees worldwide, turns over $2.6 billion, of which 60% is from sales of automotive shock absorbers.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation is listed on the Tokyo stock exchange and exports its products to more than 100 countries across the world.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of KYB Corporation?",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does KYB Corporation have?",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation (TYO:7242) Revenue",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Corporation Revenue",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "特別注意銘柄や上場廃止リスクを抱える会計不正4社、再発常習リスクのIHIと異なり、カヤバは\"最重症の品質不正からの回復\"を実際に示した",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "2018年10月、同社と子会社カヤバシステムマシナリー（KSM）が、建築物用の免震・制振オイルダンパーの性能検査記録データを書き換え、国土交通大臣認定の基準または顧客との合意基準に適合しない製品を建築物に設置していた事実が発覚した",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Fraud As A Service – How Industrialised Fraud Is Targeting Business Onboarding",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "payments. Learn more about the PSP and revolutionising industry in our recent case study.",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "In a supply chain-driven world, one international manufacturing corporation has mastered",
+    "url": "https://thekyb.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Motor Vehicle Manufacturing",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The KYB group, which has 8,200 employees worldwide, turns over $2.6 billion, of which 60% is from sales of automotive shock absorbers.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "From its 15 factories in Asia, Europe and the United States, KYB has an annual production capacity of more than 75 million shock absorbers. KYB has the largest shock absorber factory in the world (in Gifu, Japan), with a capacity of over 50 million pieces. It is highly automated and can change from producing one strut to another in 15 seconds.",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Components",
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「KYB」倒立サスペンションフォークを徹底インプレッション！なぜ「倒... Feb 25, 2026 · そしてKYBサスペンションの担当者に製品に関する詳しい話を聞いた内容を交えながら試乗インプレッションをお届けする。 「KYB（カヤバ）」とは？ （創業者は萱場資郎） KYB株式会社は、日本の油圧機器・サスペンションメーカー。",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "【フォレンジック・エクイティ・リサーチ】カヤバ株式会社（旧KYB／72... Jun 23, 2026 · ※ 本レポートは、カヤバ株式会社（旧KYB）および外部調査委員会、国土交通省、各種報道機関等が公開した情報に基づくフォレンジック分析である。不正に関する事実認定はすべて同社の調査報告書および同社・国交省の ...",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ、インド現地法人「KYBインディア」を設立、開発・生産・販売体... Apr 30, 2026 · カヤバ（KYB）は4月28日、インド市場での事業拡大を目的に現地法人「KYBインディア（KYB India Private Limited）」を設立し、マハラシュトラ州プネに拠点を開設していることを明らかにした。設立は2025年8月3日付で、すでに現地での事業基盤強化に向けた取り組みを進めている。 同社は自動車用 ...",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ（KYB ）、EVトラック対応の電動駆動式ミキサ車コンセプトを開... Mar 30, 2026 · ・CO2排出ゼロと低騒音を実現 カヤバ（KYB ）は3月30日、三菱ふそうトラック・バスの電気小型トラック「eCanter（2020年販売モデル）」に、開発中の電動化ミキサシステムを搭載した電動駆動式コンクリートミキサ車のコンセプトモデルを完成させたと発表した。",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "モータースポーツおよびOEM供給の実績を持つメーカーである",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "加えて、ブランド認知の向上と主要OEMとの関係強化を通じて、中長期的なパートナーシップの構築を目指す",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「KYB」倒立サスペンションフォークを徹底インプレッション！なぜ「倒立」なのか？その隠された性能とは？｜EVOLVE",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "「KYB」倒立サスペンションフォークを徹底インプレッション！なぜ「倒立」なのか？その隠された性能とは？",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "2月22日、愛知県新城市にある「アテラMTBパーク」にてスペシャライズド岡崎店様がライド&試乗イベントを開催した。",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "その会場に「KYB（KMS）」様が出荷直前の話題の新製品「マウンテンバイク用倒立式サスペンションフォーク（KYBサスペンション）」の体験試乗会を実施しており、試乗車をお借りして試乗させていただいた。",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "そしてKYBサスペンションの担当者に製品に関する詳しい話を聞いた内容を交えながら試乗インプレッションをお届けする。",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用ショックアブソーバーで世界的に高いシェアを持ち、二輪車用サスペンションも手掛ける。",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "モータースポーツおよびOEM供給の実績を持つメーカーである。",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "特にモトクロスバイクレースでの知名度は高く「",
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "pass": 3
+   },
+   {
+    "quote": "【フォレンジック・エクイティ・リサーチ】カヤバ株式会社（旧KYB／7242.T）｜イージーパス（EASY PASS）",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "【フォレンジック・エクイティ・リサーチ】カヤバ株式会社（旧KYB／7242.T）",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "════════════════════════════════════════",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "▼ 「安全を偽った」品質不正の極北 ― 免震ダンパー991棟、そして\"回復\"が証明したこと",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "レーティング：中立（やや強気バイアス）／不正類型：安全・法規制直撃型（最重症）／現況：是正ほぼ完了・中核無傷でリカバリー実証",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "※ 本レポートは、カヤバ株式会社（旧KYB）および外部調査委員会、国土交通省、各種報道機関等が公開した情報に基づくフォレンジック分析である。不正に関する事実認定はすべて同社の調査報告書および同社・国交省の開示に依拠する。投資勧誘・投資助言を目的とするものではなく、最終的な投資判断は読者自身の責任で行われたい。",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "■ なぜいま、2018年の事案か ― 「製品の嘘」の両極を測るために",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "────────────────────────────────────────",
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ、インド現地法人「KYBインディア」を設立、開発・生産・販売体制を強化し市場攻略を加速｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ、インド現地法人「KYBインディア」を設立、開発・生産・販売体制を強化し市場攻略を加速",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "（KYB）は4月28日、インド市場での事業拡大を目的に現地法人「KYBインディア（KYB India Private Limited）」を設立し、マハラシュトラ州プネに拠点を開設していることを明らかにした。設立は2025年8月3日付で、すでに現地での事業基盤強化に向けた取り組みを進めている。",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "同社は自動車用ショックアブソーバーや建設機械向け油圧機器などでグローバルに事業を展開しており、成長著しいインド市場を重要戦略地域の一つに位置付けている。今回の現地法人設立により、開発・生産・販売の各機能を現地に集約し、需要の取り込みを加速する構え。",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、市場ニーズへの迅速な対応力の強化をはじめ、製品ラインアップの拡充や開発スピードの向上を図る。また、既存の海外拠点との連携を通じてグローバルな調達・供給体制を強化し、効率的なサプライチェーン構築を進める。加えて、ブランド認知の向上と主要OEMとの関係強化を通じて、中長期的なパートナーシップの構築を目指す。",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "インドでは自動車市場の拡大に加え、建設機械や農業機械分野でも需要の伸長が見込まれており、同社にとっては油圧機器や関連部品の成長機会が大きい。現地法人の設立により、地域密着型の事業運営へとシフトし、グローバル市場でのシェア拡大とプレゼンス向上を狙う。",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "会社名：KYBインディア（KYB India Private Limited）",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "代表者：大久保淳（Managing Director）",
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ（KYB ）、EVトラック対応の電動駆動式ミキサ車コンセプトを開発｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ（KYB ）、EVトラック対応の電動駆動式ミキサ車コンセプトを開発",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   },
+   {
+    "quote": "（KYB ）は3月30日、三菱ふそうトラック・バスの電気小型トラック「eCanter（2020年販売モデル）」に、開発中の電動化ミキサシステムを搭載した電動駆動式コンクリートミキサ車のコンセプトモデルを完成させたと発表した。EVトラックに対応したミキサ車としては国内初の取り組みとなる。",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   },
+   {
+    "quote": "同コンセプトモデルは、従来のディーゼルミキサ車で必要とされていた動力取り出し装置（PTO）を廃し、EVトラックの高電圧バッテリーから直接電力供給を受けてドラムを駆動する構成を採用。これにより、車両の軽量化とともに、騒音の大幅低減を実現した。",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   },
+   {
+    "quote": "電動化ミキサシステムは、電動モータ、インバータ、専用ECUによってドラムの回転を制御する仕組みで、走行から生コンクリートの投入、撹拌、排出までをフル電動で行う。これによりCO2排出ゼロを達成するほか、作業時の静粛性向上にも寄与する。",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   },
+   {
+    "quote": "また、ドラム駆動部の電動化により油圧機器の使用量を削減し、従来機と比較して油量を約87％削減。メンテナンス負荷の低減や環境負荷の軽減にもつながる。",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   },
+   {
+    "quote": "商用車の電動化が加速し、カーボンニュートラルへの対応が求められる中、同社はミキサ車のトップメーカーとして、今後も市場ニーズや社会課題に対応した製品開発を継続する方針を示している。",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   },
+   {
+    "quote": "なお、同コンセプトモデルは5月14日から16日までパシフィコ横浜で開催される「ジャパントラックショー2026」に出展予定（ブース番号：F-03）。",
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "カヤバ株式会社 (@KAYABA_KYB) / X Jan 27, 2023 · カヤバ株式会社(KYB)公式アカウントです。カヤバに関する様々なニュースや最新情報をお届けします。尚、企業活動や弊社製品に関するご質問・お問合せは弊社公式HPからお願いいたします。Instagram@kybcorporation",
+    "url": "https://x.com/KAYABA_KYB",
+    "pass": 3
+   },
+   {
+    "quote": "Kyb (@KYB) / X The hadest part about leaving OW for me was the people and friendships i made over the years leaving the people in the scene is so sad since i know so many amazing peeople in it but no point staying around if i dont like it anymore im gonna miss them all : (",
+    "url": "https://x.com/KYB",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ株式会社 (@kayabakoho) / X カヤバ株式会社 (KYB)公式広報アカウントです！ カヤバに関する様々なニュースや最新情報をお届けします 製品に関するご質問・お問い合わせはこちら💁 kyb.co.jp",
+    "url": "https://x.com/kayabakoho",
+    "pass": 3
+   },
+   {
+    "quote": "カヤバ株式会社 on X: \"/ 北米で鍛えられたハイパフォーマンスショッ... Jul 10, 2026 · / 北米で鍛えられたハイパフォーマンスショックアブソーバ 『KYB 2000 Series』が、日本上陸🗾 \\ 2025年10月より北米市場向けに販売している ハイパフォーマンスショックアブソーバ 「KYB 2000シリーズ」 を国内市場向けに正式発売いたしました 詳しくはこちら💁♀️ news-products_20260710.pdf 市販 ...",
+    "url": "https://x.com/kayabakoho/status/2075505322056376424",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KYB Corporation | LinkedIn KYB has the largest shock absorber factory in the world (in Gifu, Japan), with a capacity of over 50 million pieces. It is highly automated and can change from producing one strut to another in 15 seconds. KYB Corporation is listed on the Tokyo stock exchange and exports its products to more than 100 countries across the world.",
+    "url": "https://jp.linkedin.com/company/kyb-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Yosuke Nakanishi - KYB株式会社 - 主担当 | LinkedInKYB Americas Corporation - LinkedInKYB Advanced Manufacturing Spain - LinkedInKYB MOTORCYCLE SUSPENSION INDIA PRIVATE LIMITEDPT KAYABA INDONESIA | LinkedInKYB Middle East & Africa | LinkedIn 2011年4月 KYB株式会社 (旧カヤバ工業)入社。 固定費削減と品質向上および生産性向上を目的とし、外観検査システムの構築に ... KYB Americas Corporation produces a variety of ride control, hydraulic, and electronic products f",
+    "url": "https://jp.linkedin.com/in/yosuke-nakanishi-310893155",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Americas Corporation - LinkedIn KYB Americas Corporation produces a variety of ride control, hydraulic, and electronic products for use as original equipment and replacement parts in automobiles, motorcycles, trucks, specialty ...",
+    "url": "https://www.linkedin.com/company/kyb-manufacturing-na-inc./",
+    "pass": 3
+   },
+   {
+    "quote": "KYB Advanced Manufacturing Spain - LinkedIn KYB Advanced Manufacturing Spain Motor Vehicle Manufacturing Los Arcos, Navarra 397 followers About us KYB Corporation is a global company with its head office based in Tokyo, Japan.",
+    "url": "https://www.linkedin.com/company/kyb-advanced-manufacturing-spain",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "カヤバ Kayaba corporation | Minato-ku Tokyo - FacebookHideo Sugimoto - あのサスペンションのKYB（旧社名 萱場工業株式会社...Facebook - log in or sign upLog Into FacebookKYB - Facebookマウンテンバイク大好き | KYB倒立。 | Facebook府金商店 株式会社 - KYB カヤバ ショックアブソーバー（ソフト ガス... Sep 4, 2026 · カヤバ Kayaba corporation, Minato. 742 followers · 4 talking about this. 油圧機器メーカー 自動車用ショックアブソーバーは世界3位 建設機械用シリンダーやミキサー車では国内トップシェア Nov 11, 2026 · あのサスペンションのKYB（旧社名",
+    "url": "https://www.facebook.com/KYBcorporation/",
+    "pass": 3
+   },
+   {
+    "quote": "Hideo Sugimoto - あのサスペンションのKYB（旧社名 萱場工業株式会社... Nov 11, 2026 · あのサスペンションのKYB（旧社名 萱場工業株式会社）の 大東亜戦争中の作品… 零式艦上戦闘機の脚も萱場工業製だったはず… 自分は“テレスコピックオレオ”って名前は小学生の頃飛行機の本で知った…バイクのフロントフォークも同じ呼び方をすると知ったのはバイクに乗り始めた頃だっ ...",
+    "url": "https://www.facebook.com/hideo.sugimoto.165/posts/あのサスペンションのkyb旧社名-萱場工業株式会社の大東亜戦争中の作品零式艦上戦闘機の脚も萱場工業製だったはず自分はテレスコピックオレオって名前は小学生の頃飛行/4348579911943747/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kyb.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A4%E3%83%90",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A4%E3%83%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%8A%E3%83%AA%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rise-factory.com/column/4335/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyb.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A4%E3%83%90",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyb.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyb.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firstcallinc.com/wp-content/uploads/2024/12/Quality-Case-Study-KYB.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://thekyb.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyb.co.jp/en/ir/financial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/kyb-corporation-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n0e422a0617a9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/KAYABA_KYB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KYB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kayabakoho",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kayabakoho/status/2075505322056376424",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/kyb-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yosuke-nakanishi-310893155",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kyb-manufacturing-na-inc./",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kyb-advanced-manufacturing-spain",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KYBcorporation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hideo.sugimoto.165/posts/あのサスペンションのkyb旧社名-萱場工業株式会社の大東亜戦争中の作品零式艦上戦闘機の脚も萱場工業製だったはず自分はテレスコピックオレオって名前は小学生の頃飛行/4348579911943747/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KAYABA_KYB",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KYB (旧カヤバ) 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カヤバ",
+    "https://ja.wikipedia.org/wiki/カヤバシステムマシナリー",
+    "https://rise-factory.com/column/4335/",
+    "https://www.kyb.co.jp/",
+    "https://www.kyb.co.jp/company/files/company-history_data_history90.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000078.000078183.html",
+    "https://kanayama.kyb.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYB (旧カヤバ) 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KYB (旧カヤバ) Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カヤバ",
+    "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "https://www.kyb.co.jp/en/",
+    "https://www.kyb.co.jp/",
+    "https://kanayama.kyb.co.jp/",
+    "https://www.kybweb.com/",
+    "https://kms.kyb.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYB (旧カヤバ) manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "https://www.ctc-g.co.jp/report/case-study/kyb/",
+    "https://firstcallinc.com/wp-content/uploads/2024/12/Quality-Case-Study-KYB.pdf",
+    "https://thekyb.com/case-studies/",
+    "https://aws.amazon.com/jp/solutions/case-studies/kyb-ctc/",
+    "https://www.kyb.co.jp/",
+    "https://www.kyb.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYB (旧カヤバ) white label OR reseller OR partner program",
+   "results": [
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://whop.com/blog/reseller-programs/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.jabra.com/partners",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://toslawyer.com/saas-white-label-reseller-agreement/",
+    "https://www.godaddy.com/become-a-partner"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYB (旧カヤバ) founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/KYB_Corporation",
+    "https://www.kyb.co.jp/en/ir/financial/",
+    "https://prospeo.io/c/kyb-corporation-revenue",
+    "https://stockanalysis.com/quote/tyo/7242/revenue/",
+    "https://firmnavi.com/en/companies/jp-7242",
+    "https://www.kyb.co.jp/en/company/information.html",
+    "https://www.zippia.com/kyb-careers-655308/revenue/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KYB (旧カヤバ)",
+   "results": [
+    "https://note.com/yuichirou_maki/n/n1303a984c152",
+    "https://note.com/easypass_exam/n/n931c708e1cf6",
+    "https://note.com/sankituushin/n/n0e422a0617a9",
+    "https://note.com/sankituushin/n/n4e078f6ff4df",
+    "https://note.com/sankituushin/n/n46b3a517bc5c",
+    "https://note.com/ran_ju/n/n19a31c9dc7d1",
+    "https://note.com/sankituushin/n/n54407b51b6e9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KYB (旧カヤバ)",
+   "results": [
+    "https://x.com/KAYABA_KYB",
+    "https://x.com/KYB",
+    "https://x.com/kayabakoho",
+    "https://x.com/kayabakoho/status/2075505322056376424",
+    "https://x.com/KAYABA_KYB/status/2040624961015124405",
+    "https://x.com/kayabakoho/status/2043921333453767152",
+    "https://x.com/kayabakoho/status/2056590693074968914"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KYB (旧カヤバ)",
+   "results": [
+    "https://jp.linkedin.com/company/kyb-corporation",
+    "https://jp.linkedin.com/in/yosuke-nakanishi-310893155",
+    "https://www.linkedin.com/company/kyb-manufacturing-na-inc./",
+    "https://www.linkedin.com/company/kyb-advanced-manufacturing-spain",
+    "https://in.linkedin.com/company/kyb-motorcycle-suspension-india-private-limited",
+    "https://id.linkedin.com/company/ptkybi-kayaba-indonesia",
+    "https://ae.linkedin.com/company/kybme"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KYB (旧カヤバ)",
+   "results": [
+    "https://www.facebook.com/KYBcorporation/",
+    "https://www.facebook.com/hideo.sugimoto.165/posts/あのサスペンションのkyb旧社名-萱場工業株式会社の大東亜戦争中の作品零式艦上戦闘機の脚も萱場工業製だったはず自分はテレスコピックオレオって名前は小学生の頃飛行/4348579911943747/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/KYBSuspension/",
+    "https://www.facebook.com/groups/544111486993061/posts/1528407828563417/",
+    "https://www.facebook.com/fugane1935/posts/kyb-カヤバ-ショックアブソーバーソフト-ガス１９７９年４月-日産セドリック４６年前の旧車用旧車愛好者には喜ばれる品と思います/1169130584904152/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYB (旧カヤバ) note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/小澤忠彦",
+    "https://www.kyb.co.jp/company/information.html",
+    "https://keibatsugaku.com/kyb/",
+    "https://www.kyb.co.jp/company/president.html",
+    "https://the-shashi.com/tse/7242/executives/ceo/kawase-masahiro/",
+    "https://kms.kyb.co.jp/company/message.html",
+    "https://www.netdenjd.com/archives/518376",
+    "https://the-shashi.com/tse/7242/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "KYB (旧カヤバ) X 投稿",
+   "results": [
+    "https://x.com/KAYABA_KYB",
+    "https://search.yahoo.co.jp/realtime/search/KYB/",
+    "https://www.instagram.com/kybcorporation/",
+    "https://www.instagram.com/p/DA2iYupiY8b/",
+    "https://minkara.carview.co.jp/partsreview/parts.aspx?pt=2789647",
+    "https://www.kyb.co.jp/",
+    "https://x.com/kayabakoho"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

@@ -219,10 +219,10 @@
 - 延べ・二重計上・重複に触れた引用のある品目：0件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：8件／数字のある品目 17件（47%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - www.voxelmatters.com と www.3dnatives.com：品目の重なり 2/4（50%）
-  - www.voxelmatters.com と filamentcheatsheet.com：品目の重なり 0/5（0%）
   - www.voxelmatters.com と additiveplus.com：品目の重なり 0/6（0%）
+  - www.voxelmatters.com と 3dput.com：品目の重なり 0/5（0%）
   - www.voxelmatters.com と 3dprintingindustry.com：品目の重なり 0/8（0%）
-  - www.3dnatives.com と filamentcheatsheet.com：品目の重なり 0/3（0%）
+  - www.3dnatives.com と additiveplus.com：品目の重なり 0/4（0%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - WAAM・DED用ワイヤのメーカー｜技術支援［不明］

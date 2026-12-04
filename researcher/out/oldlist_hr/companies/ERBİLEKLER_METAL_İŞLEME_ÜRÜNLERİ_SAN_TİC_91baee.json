@@ -1,0 +1,272 @@
+{
+ "name": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-04T02:11:02.253337+00:00",
+ "official_url": "https://erbilekler.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our comprehensive portfolio provides high-quality, efficient solutions for turning, milling, drilling, threading, and grinding applications, helping manufacturers improve productivity and performance.",
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "We focus on building long-term, sustainable partnerships by understanding customer needs, recommending the most suitable tooling solutions, and providing comprehensive technical support. Through our experienced sales team and regional partners, we deliver professional pre-sales and after-sales assistance as a reliable solution partner.",
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Established on December 15, 2003, ERBİLEKLER Metal İşleme Ürünleri San. ve Tic. A.Ş. supplies cutting tools, grinding solutions, and industrial tooling to the metalworking industry. Headquartered in the IMES Industrial Zone, with a sales showroom and an extensive network of authorized distributors across Türkiye, the company serves customers nationwide.",
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Our comprehensive portfolio provides high-quality, efficient solutions for turning, milling, drilling, threading, and grinding applications, helping manufacturers improve productivity and performance.",
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. — Established on December 15, 2003, ERBİLEKLER Metal İşleme Ürünleri San. ve Tic. A.Ş. supplies cutting tools, grinding solutions, and industrial tooling to the metalworking industry.",
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. — ERBİLEKLER Metal İşleme Ürünleri San. ve Tic. A.Ş., 15 Aralık 2003 tarihinde kurulmuştur. İMES Sanayi Sitesi’ndeki merkez ofisi, satış mağazası ve Türkiye genelindeki yetkili satış ağıyla metal işleme sektörüne kesici takımlar, taşlama çözümleri ve yardımcı ekipmanlar sunmaktadır.",
+    "url": "https://www.maktekfuari.com/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. — ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/erbilekler-metal-isleme-urunleri-san-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. — We focus on building long-term, sustainable partnerships by understanding customer needs, recommending the most suitable tooling solutions, and providing comprehensive technical support.",
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://erbilekler.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/erbilekler-metal-isleme-urunleri-san-ve-tic-ltd-sti-145361-3162",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.vertiv.com/English/directory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/us/en/work/support/locator/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.transunion.com/data-reporting/credit-data-resellers",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. Japan",
+   "results": [
+    "https://erbilekler.com/",
+    "https://erbilekler.com/urunlerimiz/",
+    "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "https://www.maktekfuari.com/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "https://kimuretir.com/en/company/erbilekler-metal-isleme-urunleri-san-tic-a-s",
+    "https://kimuretir.com/tr/company/erbilekler-metal-isleme-urunleri-san-tic-a-s",
+    "https://www.karburkesici.com/iletisim.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://erbilekler.com/",
+    "https://erbilekler.com/urunlerimiz/",
+    "https://www.maktekfuari.com/en/katilimci-listesi/erbilekler-metal-isleme-urunleri-san-ve-tic-ltd-sti-145361-3162",
+    "https://www.maktekfuari.com/en/brand/erbilekler-metal-isleme-urunleri-san-tic-as",
+    "https://kimuretir.com/en/company/erbilekler-metal-isleme-urunleri-san-tic-a-s",
+    "https://www.kariyer.net/firma-profil/erbilekler-metal-isleme-urunleri-santic-ltd-sti-296952-341618",
+    "https://tr.linkedin.com/in/defne-erbilek-8734a21b0",
+    "https://www.scholar.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://partners.vertiv.com/English/directory",
+    "https://www.se.com/us/en/work/support/locator/",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.transunion.com/data-reporting/credit-data-resellers",
+    "https://retailers.bossrevolution.com/",
+    "https://www.startpage.com/",
+    "https://radiant.cc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://note.com/tag/ゴジラ‑0.0",
+    "https://note.com/brave_raven4464",
+    "https://note.com/mio_adviser_8888/n/nb972565e9e9a",
+    "https://note.com/yosuke_ishizuka/n/n620405ae96f4",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/swash_1217/n/n43a95e97ecbc",
+    "https://note.com/bold_python7608/n/na72dfe2e1491"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://x.com/motan_as",
+    "https://x.com/pelsan_tekstil",
+    "https://jf.x.com/images/media-preview/2099726411414262087",
+    "https://about.x.com/en",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/TeknikCizgi",
+    "https://x.com/eskametal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/in/defne-erbilek-8734a21b0",
+    "https://www.linkedin.com/company/kortek-endüstriyel-ürünler-dış-tic-aş",
+    "https://tr.linkedin.com/in/berna-erbilek-65729a66",
+    "https://www.linkedin.com/company/orjinalmetal",
+    "https://ye.linkedin.com/company/ersan-et-ve-et-urunleri-san-tic-a-s",
+    "https://tr.linkedin.com/in/rüştü-erbilek-75793539",
+    "https://tr.linkedin.com/posts/kortek-endüstriyel-ürünler-dış-tic-aş_kortek-maktek-machining-activity-6972208983197519872-xgT2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/erlermetalas42/",
+    "https://www.facebook.com/erbasticaret/posts/2004-yılında-metal-işleme-ürünleri-temsilciliği-amacı-ile-kurulmuş-olan-erbaş-ti/357447601266577/",
+    "https://de-de.facebook.com/Erbilekler-Metal-Işleme-Santicltdşti-192570534104773/about/",
+    "https://www.facebook.com/ormetsanmetal/",
+    "https://www.facebook.com/p/Nurçelik-Metal-San-Tic-AŞ-100066430782794/",
+    "https://www.facebook.com/erbasticaret/",
+    "https://www.facebook.com/koselermetal/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERBİLEKLER METAL İŞLEME ÜRÜNLERİ SAN. TİC. A.Ş. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）"
+ }
+}

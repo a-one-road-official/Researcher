@@ -1,0 +1,390 @@
+{
+ "name": "大島造船所協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T02:36:22.968464+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "大島造船所協力会 - Hotfrog JP ビジネスディレクトリ — 大島造船所協力会 +81959343200 大島町馬込東1605-1, 857-2401 西海市, 長崎県 地図を表示地図を隠す 輸送機械器具",
+    "url": "https://www.hotfrog.jp/company/ACDSmfyAeXOXm4C-i-LpiA",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E9%80%A0%E8%88%B9%E6%89%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.osy.co.jp/topics/10280/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.osy.co.jp/shipbuilding/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000170225.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%80%A0%E8%88%B9%E4%BC%9A%E7%A4%BE%E3%81%A8%E9%80%A0%E8%88%B9%E6%89%80%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sendaikyo.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weblio.jp/content/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E9%80%A0%E8%88%B9%E6%89%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%80%A0%E8%88%B9%E4%BC%9A%E7%A4%BE%E3%81%A8%E9%80%A0%E8%88%B9%E6%89%80%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hotfrog.jp/company/ACDSmfyAeXOXm4C-i-LpiA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.osy.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nisso.co.jp/en/service/case/?service=contract",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techtarget.com/news/What-is-a-reseller/846751/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/10201-06",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/合名会社地引造船所-founded-funding-employees-revenue-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://catr.jp/companies/da6e5/29366",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gurafu.net/jpn/oshima-shipbuilding",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大島造船所協力会",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大島造船所",
+    "https://www.hotfrog.jp/company/ACDSmfyAeXOXm4C-i-LpiA",
+    "https://jp.osy.co.jp/",
+    "https://jp.osy.co.jp/topics/10280/",
+    "https://sajn.or.jp/membership/",
+    "https://www.jpmac.or.jp/file/1763430876807.pdf",
+    "https://en.osy.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社大島造船所協力会",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大島造船所",
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧",
+    "https://jp.osy.co.jp/",
+    "https://www.hotfrog.jp/company/ACDSmfyAeXOXm4C-i-LpiA",
+    "https://jp.osy.co.jp/company-information/corporate-profile/",
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12817.html",
+    "https://sajn.or.jp/membership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大島造船所",
+    "https://www.hotfrog.jp/company/ACDSmfyAeXOXm4C-i-LpiA",
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12817.html",
+    "https://jp.osy.co.jp/",
+    "https://jp.osy.co.jp/company-information/corporate-profile/",
+    "https://en.osy.co.jp/",
+    "https://www.jpmac.or.jp/file/1763430876807.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大島造船所",
+    "https://jp.osy.co.jp/topics/10280/",
+    "https://jp.osy.co.jp/shipbuilding/technology/",
+    "https://prtimes.jp/main/html/rd/p/000000009.000170225.html",
+    "https://news.yahoo.co.jp/articles/c7c1e6eebac6950fe66d7de52061fdbbf5549094",
+    "https://newspremier.com/news/20261104-0793b7439fb2/",
+    "https://www.nikkei.com/article/DGXZQOJC057M20V01C26A0000000/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.sendaikyo.org/",
+    "https://www.weblio.jp/content/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.indexpro.co.jp/distributor/search-distributor"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大島造船所",
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧",
+    "https://www.hotfrog.jp/company/ACDSmfyAeXOXm4C-i-LpiA",
+    "https://en.osy.co.jp/",
+    "https://jp.osy.co.jp/",
+    "https://jp.osy.co.jp/company-information/corporate-profile/",
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12817.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 manufacturing customer case study",
+   "results": [
+    "https://www.nisso.co.jp/en/service/case/?service=contract",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.onshape.com/en/resource-center/case-studies/",
+    "https://www.3ds.com/insights/customer-stories/",
+    "https://en.osy.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.techtarget.com/it-strategy/definition/What-is-a-reseller",
+    "https://partner.vw.com/",
+    "https://www.computerhope.com/jargon/r/reseller.htm",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://www.t-mobile.com/business/partner-recruitment"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/10201-06",
+    "https://www.linkedin.com/jobs/合名会社地引造船所-founded-funding-employees-revenue-jobs",
+    "https://catr.jp/companies/da6e5/29366",
+    "https://gurafu.net/jpn/oshima-shipbuilding",
+    "https://www.kaijipress.com/news/shipbuilding/2026/10/204742/",
+    "https://prtimes.com/finance/9310001006519/settlement",
+    "https://zosenblog.com/ooshimazousen/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大島造船所協力会",
+   "results": [
+    "https://note.com/theruleofoceans/n/n8950db787491",
+    "https://note.com/tanaka_58/n/n8f5e44c59a87",
+    "https://note.com/theruleofoceans/n/na120a7263af2",
+    "https://note.com/theruleofoceans/n/ndefb16255127",
+    "https://note.com/cajs_official/n/n274d4e8e280c",
+    "https://note.com/nattu02/n/n8c5ec2fefede",
+    "https://note.com/toushi_gyousei/n/n077da8c4db5e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大島造船所協力会",
+   "results": [
+    "https://x.com/v_varenstaff/status/2072991240929382518",
+    "https://x.com/ngsk_now/status/2079764116407832745",
+    "https://x.com/ahoralevanto",
+    "https://x.com/abe_ism/status/2107640478820941825",
+    "https://x.com/hashtag/大島造船所",
+    "https://x.com/kaijipr/status/2128311340167221310",
+    "https://x.com/kishida230/status/2065993253422579828"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大島造船所協力会",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大島造船所協力会",
+   "results": [
+    "https://www.facebook.com/pages/大島造船所/106568428098954/",
+    "https://www.facebook.com/profile.php/?id=61560804403687",
+    "https://www.facebook.com/61560804403687/posts/8月1日大島造船所から重大発表/122175440312360146/",
+    "https://www.facebook.com/groups/1744457542953746/",
+    "https://www.facebook.com/61560804403687/posts/大島造船所は7月16日造船関連産業の振興などで長崎市と連携協力するために協定を締結しました当社は２０２２年１２月に長崎市の香焼工場を取得してから本格的に長崎市の/122173870256360146/",
+    "https://www.facebook.com/hashikenkyo/posts/現場見学会-大島造船所身近な工事現場において公共工事への理解を深めて貰い作業を体験することで橋づくりについて知ると共に協力することの大切さを知って貰う施工者によ/944997304328922/",
+    "https://www.facebook.com/sumitomocorporation/posts/当社船舶事業の進化と大島造船所とのさらなる連携当社グループは大島造船所を含めたグループの総合力を生かし船舶事業のさらなる強化を通じて海事産業の脱炭素化に貢献すべ/6166134203426363/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大島造船所",
+    "https://jp.osy.co.jp/company-information/messages/",
+    "https://jp.osy.co.jp/company-information/corporate-profile/",
+    "https://www.kaijipress.com/news/shipbuilding/2024/06/184582/",
+    "https://www.jmd.co.jp/article.php?no=296388",
+    "https://www.kaijipress.com/person/logbook/2026/10/204866/",
+    "https://www.jmd.co.jp/article.php?no=298951"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大島造船所協力会 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大島造船所",
+    "https://x.com/hashtag/大島造船所",
+    "https://x.com/OANDAjp/status/2107434540415467757",
+    "https://search.yahoo.co.jp/realtime/search/＃大島造船所/",
+    "https://jp.osy.co.jp/",
+    "https://jp.osy.co.jp/blog/",
+    "https://bakusai.com/sch_all/acode=10/word=大島造船/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

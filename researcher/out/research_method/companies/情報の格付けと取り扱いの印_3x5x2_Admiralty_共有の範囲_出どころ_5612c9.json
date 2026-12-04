@@ -8,7 +8,7 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-02T04:11:35.856741+00:00",
+ "researched_at": "2026-12-04T01:43:38.980026+00:00",
  "evidence": {
   "検索結果の抜粋": [
    {
@@ -16,6 +16,122 @@
     "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
     "pass": 3,
     "first_seen": "2026-11-08"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "The E grade carries no negative connotation. A police officer receiving a call from a member of the public who has never provided information before assigns an E. A corporate compliance team receiving a whistleblower tip through an anonymous hotline assigns the same grade. In both cases, the grade signals “we don’t yet know how reliable this source is” rather than “this source is unreliable.”",
+    "url": "https://pangearesearch.substack.com/p/the-5x5x5-system",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "\" case management, these practices are vital for success and help avoid \"",
+    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Since then, various intelligence grading systems have been developed and used by different organisations. For example:",
+    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The source has consistently provided accurate information in the past. Examples include official government databases or trusted institutional data.",
+    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "These codes simplify communication and ensure consistency across different organisations or agencies. For example:",
+    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ". For example, sanitisation is a critical practice, where identifiable details about sources are removed from shared intelligence. This process ensures operational security while maintaining the reliability of the intelligence. However, sanitisation introduces a challenge: once a source’s identity is removed, the reader must rely on the intelligence grade to assess its",
+    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Grading between private and public sector investigators is also valuable. It standardises methods and builds confidence. It enhances the audibility of intelligence, a critical element of compliance and operational oversight. For example, assigning confidence levels and grades can further refine assessments, helping investigators prioritise and corroborate their intelligence more effectively.",
+    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Examples – Technical products e.g. DNA, fingerprints, CCTV",
+    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "determined, for example, members of the public, Crimestoppers.",
+    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples – members of the public with a potentially malicious",
+    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "If this is the case, the rationale for why it is believed to be false",
+    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples – malicious/non-malicious callers, CHIS engaging in",
+    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Code P intelligence. For example:",
+    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "\" case management, these practices are vital for success and help avoid \"",
+    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Since then, various intelligence grading systems have been developed and used by different organisations. For example:",
+    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1 (Reliable): The source has consistently provided accurate information in the past. Examples include official government databases or trusted institutional data.",
+    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "These codes simplify communication and ensure consistency across different organisations or agencies. For example:",
+    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". For example, sanitisation is a critical practice, where identifiable details about sources are removed from shared intelligence. This process ensures operational security while maintaining the reliability of the intelligence. However, sanitisation introduces a challenge: once a source’s identity is removed, the reader must rely on the intelligence grade to assess its",
+    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Grading between private and public sector investigators is also valuable. It standardises methods and builds confidence. It enhances the audibility of intelligence, a critical element of compliance and operational oversight. For example, assigning confidence levels and grades can further refine assessments, helping investigators prioritise and corroborate their intelligence more effectively.",
+    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
+    "pass": 3,
+    "first_seen": "2026-11-07"
    }
   ],
   "手順・やり方": [
@@ -169,166 +285,50 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ],
-  "実例": [
-   {
-    "quote": "The E grade carries no negative connotation. A police officer receiving a call from a member of the public who has never provided information before assigns an E. A corporate compliance team receiving a whistleblower tip through an anonymous hotline assigns the same grade. In both cases, the grade signals “we don’t yet know how reliable this source is” rather than “this source is unreliable.”",
-    "url": "https://pangearesearch.substack.com/p/the-5x5x5-system",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "\" case management, these practices are vital for success and help avoid \"",
-    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Since then, various intelligence grading systems have been developed and used by different organisations. For example:",
-    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The source has consistently provided accurate information in the past. Examples include official government databases or trusted institutional data.",
-    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "These codes simplify communication and ensure consistency across different organisations or agencies. For example:",
-    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ". For example, sanitisation is a critical practice, where identifiable details about sources are removed from shared intelligence. This process ensures operational security while maintaining the reliability of the intelligence. However, sanitisation introduces a challenge: once a source’s identity is removed, the reader must rely on the intelligence grade to assess its",
-    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Grading between private and public sector investigators is also valuable. It standardises methods and builds confidence. It enhances the audibility of intelligence, a critical element of compliance and operational oversight. For example, assigning confidence levels and grades can further refine assessments, helping investigators prioritise and corroborate their intelligence more effectively.",
-    "url": "https://coalitioncyber.com/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Examples – Technical products e.g. DNA, fingerprints, CCTV",
-    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "determined, for example, members of the public, Crimestoppers.",
-    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples – members of the public with a potentially malicious",
-    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "If this is the case, the rationale for why it is believed to be false",
-    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples – malicious/non-malicious callers, CHIS engaging in",
-    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Code P intelligence. For example:",
-    "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "\" case management, these practices are vital for success and help avoid \"",
-    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Since then, various intelligence grading systems have been developed and used by different organisations. For example:",
-    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "1 (Reliable): The source has consistently provided accurate information in the past. Examples include official government databases or trusted institutional data.",
-    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "These codes simplify communication and ensure consistency across different organisations or agencies. For example:",
-    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". For example, sanitisation is a critical practice, where identifiable details about sources are removed from shared intelligence. This process ensures operational security while maintaining the reliability of the intelligence. However, sanitisation introduces a challenge: once a source’s identity is removed, the reader must rely on the intelligence grade to assess its",
-    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Grading between private and public sector investigators is also valuable. It standardises methods and builds confidence. It enhances the audibility of intelligence, a critical element of compliance and operational oversight. For example, assigning confidence levels and grades can further refine assessments, helping investigators prioritise and corroborate their intelligence more effectively.",
-    "url": "https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.nba.com/games?nav=scoreboardhome",
+    "url": "https://note.com/tetsu777/n/n0ab1dcaa0192",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nba.com/en",
+    "url": "https://note.com/pn3/n/nd5ce5222f709",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sports.yahoo.com/nba/?fr=sycsrp_catchall",
+    "url": "https://note.com/3aconsulting/n/n7a47030dc182",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.espn.com/nba/scoreboard",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.cbssports.com/nba/scoreboard/",
+    "url": "https://note.com/cbrdfsmktr/n/n5913ea9ace79",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sports.yahoo.com/nba/scoreboard/?fr=sycsrp_catchall",
+    "url": "https://note.com/infosys_rescue/n/n81ced98dd1f9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
+    "url": "https://note.com/ityougonet/n/nae94913434e8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sailpoint.com/ja/identity-library/cia-triad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.pdf",
     "status": "http_404",
     "method": "pdf"
-   },
-   {
-    "url": "https://note.com/tetsato/n/n82d0c23e0857",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://thrive.trellix.com/s/article/KB90825?language=ja",
@@ -336,79 +336,49 @@
     "method": "browser"
    },
    {
-    "url": "https://note.com/kenji_tocho/n/n2c60480396d6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://digital-gov.note.jp/n/na8a658bf5ff8/comments?gs=afaa944ada10c128e2fce8a7ef475413",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.lrm.jp/security_magazine/scs-evaluation-system-checklist/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.na4.teamsupport.com/knowledgeBase/19944130",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://support.alphatheta.com/ja/articles/16240718993305",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://netanswer.t-card.co.jp/PC-TA/USC0102UIP01SCR.do",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
     "url": "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://codebook.machinarecord.com/threatreport/silobreaker-cyber-alert/33690/",
+    "url": "https://www.se.com/jp/ja/faqs/FA281813?r=48&other.LCC_KnowledgeEditAsDraft.knowledgeEditAsDraft=1/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.na4.teamsupport.com/knowledgeBase/22939243",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.j-cic.com/column/US-CISA.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nri-secure.co.jp/blog/security-rating",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.linkedin.com/pulse/information-security-third-party-evaluation-checklist-singh-i8syc?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "http://israting.com/rating/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary179.pdf",
+    "url": "https://www.cyber.go.jp/pdf/policy/kihon-2/guidance(draft)_honbun.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://ofac.treasury.gov/media/44691/download?inline",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://unit42.paloaltonetworks.com/ja/unit-42-attribution-framework/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jnsa.org/result/2005/20060803_pol01/2005incidentsurvey_060731.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yglpc.com/column/202003_2227/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.local.gov.uk/sites/default/files/documents/Intelligence%20Management%20Training.pdf",
@@ -427,7 +397,7 @@
    },
    {
     "url": "https://pangearesearch.substack.com/p/the-5x5x5-system",
-    "status": "ok",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -446,86 +416,60 @@
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） site:note.com",
    "results": [
-    "https://www.nba.com/games?nav=scoreboardhome",
-    "https://www.nba.com/en",
-    "https://sports.yahoo.com/nba/?fr=sycsrp_catchall",
-    "https://www.espn.com/nba/scoreboard",
-    "https://www.cbssports.com/nba/scoreboard/",
-    "https://sports.yahoo.com/nba/scoreboard/?fr=sycsrp_catchall",
-    "https://www.espn.com.sg/nba/scoreboard",
-    "https://www.cbssports.com/nba/",
-    "https://www.covers.com/sports/nba/matchups",
-    "https://www.sofascore.com/basketball/tournament/usa/nba/132"
+    "https://note.com/tetsu777/n/n0ab1dcaa0192",
+    "https://note.com/pn3/n/nd5ce5222f709",
+    "https://note.com/3aconsulting/n/n7a47030dc182",
+    "https://note.com/cbrdfsmktr/n/n5913ea9ace79",
+    "https://note.com/infosys_rescue/n/n81ced98dd1f9",
+    "https://note.com/ityougonet/n/nae94913434e8",
+    "https://note.com/shikakumoshinavi/n/ne47981859f53"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
-   "n_hits": 30
+   "n_hits": 7
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） note",
-   "results": [
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
-    "https://note.com/tetsato/n/n82d0c23e0857",
-    "https://thrive.trellix.com/s/article/KB90825?language=ja",
-    "https://note.com/kenji_tocho/n/n2c60480396d6",
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://digital-gov.note.jp/n/na8a658bf5ff8/comments",
-    "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
-    "https://www.akamai.com/ja/blog/security-research/patch-wednesday-root-cause-analysis-with-llms",
-    "https://learn.microsoft.com/ja-jp/security-exposure-management/codename-mdash-faq",
-    "https://energychoice.ohio.gov/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） やり方",
    "results": [
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
-    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.1.pdf",
-    "https://www.lrm.jp/security_magazine/scs-evaluation-system-checklist/",
-    "https://ja.na4.teamsupport.com/knowledgeBase/19944130",
-    "https://support.alphatheta.com/ja/articles/16240718993305?",
-    "https://netanswer.t-card.co.jp/PC-TA/USC0102UIP01SCR.do",
-    "https://code41.com/ja/projects/unify/steps/chap72",
-    "https://www8.cao.go.jp/koubuniinkai/iinkaisai/2025/0115/sankoushiryou4.pdf",
-    "https://fixit.co.jp/insights/security-check-sheet-guide/",
-    "https://en.wikipedia.org/wiki/Bow_Lake_(SeaTac,_Washington)"
+    "https://www.sailpoint.com/ja/identity-library/cia-triad",
+    "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-410-self-assess-guide-v1.0.pdf",
+    "https://thrive.trellix.com/s/article/KB90825?language=ja",
+    "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
+    "https://www.se.com/jp/ja/faqs/FA281813?r=48&other.LCC_KnowledgeEditAsDraft.knowledgeEditAsDraft=1/",
+    "https://ja.na4.teamsupport.com/knowledgeBase/22939243",
+    "https://codebook.machinarecord.com/info-security/information-security-cia/",
+    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
+    "https://www.nri-secure.co.jp/blog/security-rating"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 36
+   "n_hits": 9
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） 事例",
    "results": [
-    "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
-    "https://codebook.machinarecord.com/threatreport/silobreaker-cyber-alert/33690/",
-    "https://www.nri-secure.co.jp/blog/security-rating",
-    "https://jp.linkedin.com/pulse/information-security-third-party-evaluation-checklist-singh-i8syc?tl=ja",
-    "http://israting.com/rating/index.html",
-    "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary179.pdf",
-    "https://internet.watch.impress.co.jp/docs/column/security/1438180.html",
-    "https://www.tokyo-keizai.co.jp/consult/iso/cases1.html",
-    "https://www.cybersecurity.metro.tokyo.lg.jp/security/KnowLedge/567/index.html",
-    "https://www.indeed.com/l-Seattle,-WA-jobs.html"
+    "https://www.j-cic.com/column/US-CISA.html",
+    "https://www.cyber.go.jp/pdf/policy/kihon-2/guidance(draft)_honbun.pdf",
+    "https://ofac.treasury.gov/media/44691/download?inline",
+    "https://unit42.paloaltonetworks.com/ja/unit-42-attribution-framework/",
+    "https://www.jnsa.org/result/2005/20060803_pol01/2005incidentsurvey_060731.pdf",
+    "https://www.yglpc.com/column/202003_2227/",
+    "https://www.isaca.gr.jp/cism/img/2014_kouen4.pdf",
+    "https://codebook.machinarecord.com/threatreport/silobreaker-cyber-alert/48673/",
+    "https://www.oblon.com/A11960/assets/files/News/Mr_Signore_vol63_03.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 29
+   "n_hits": 9
   },
   {
    "query": "intelligence grading 3x5x2 handling code dissemination OSINT",
@@ -539,93 +483,77 @@
     "https://www.youtube.com/watch?v=oGZUyHnICGg",
     "https://anticitizenone.medium.com/source-reliability-grading-and-analysis-483eeb57df1a",
     "https://assets.publishing.service.gov.uk/media/6afadeb1740e16c0699ca884/intelligece-collection-analysis-pf.pdf",
-    "https://en.m.wikipedia.org/wiki/Intelligence"
+    "https://www.notiones.eu/2023/03/22/intelligence-grading/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 13
   },
   {
    "query": "site:note.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
    "results": [
-    "https://www.reddit.com/r/HungerGamesSimulation/comments/cwwhfj/heres_a_compilation_of_some_events_that_happened/",
-    "https://www.reddit.com/r/BrantSteele/comments/edvylz/d_hunger_games_simulator_relationship_impact/",
-    "https://www.reddit.com/r/OpenAI/comments/103cw5z/oc_hunger_games_in_chatgpt/",
-    "https://www.reddit.com/r/BattleForDreamIsland/comments/s730ea/i_put_bfdi_and_some_bfdia_characters_in_the/",
-    "https://www.reddit.com/r/gamedesign/comments/4zjq9n/hunger_system_and_other_survival_mechanics_in_rpg/",
-    "https://www.reddit.com/r/HappyTreeFriendsRP/comments/1b3i3vn/updated_the_hunger_games_simulator_thing_now_with/",
-    "https://www.reddit.com/r/roguelikes/comments/zo7xh5/hunger_eww_hunger_the_mechanic_we_all_hate_but/",
-    "https://www.reddit.com/r/BrantSteele/",
-    "https://www.reddit.com/r/BrantSteele/comments/2yzboe/d_how_can_i_put_custom_images_on_hunger_games/",
-    "https://www.reddit.com/r/BrantSteele/comments/1asjowx/thg_image_loading_issue/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo"
-   ],
-   "n_hits": 30
-  },
-  {
-   "query": "site:x.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
-   "results": [
-    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB26150NY_05-21_IHD_2022_VF_wc.pdf",
-    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB26150NJ_IHD_2022_VF_wc.pdf",
-    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB27440PA_VF.pdf",
-    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/aarp-pdfs/WB26150MN_VF.pdf",
-    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/aarp-pdfs/WB26150ST+(03-19)_ART.pdf",
-    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/plan-comparison/WB26150S3_AHD.pdf",
-    "https://www.aarpmedicaresupplement.com/content/dam/aarpmedicaresupplement/redesign/pdfs/value-added-services/SA26038ST_ITI_WB_VF.pdf",
-    "https://origin.aarpmedicaresupplement.com/",
-    "https://origin.aarpmedicaresupplement.com/value.html",
-    "https://www.aarpmedicaresupplement.com/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo"
-   ],
-   "n_hits": 30
-  },
-  {
-   "query": "site:linkedin.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
-   "results": [
-    "https://www.mckinsey.com/capabilities/sustainability/our-insights/sustainability-blog/the-sustainability-reset-decarbonization-as-a-competitive-advantage",
-    "https://www.linkedin.com/pulse/sustainability-careers-consulting-vs-in-house-kealy-herman",
-    "https://clenergize.com/industrial-decarbonization-a-new-competitive-advantage/",
-    "https://reports.weforum.org/docs/WEF_Decarbonizing_Manufacturing_and_Supply_Chains_for_Growth_2026.pdf",
-    "https://www.arcadis.com/en-us/expertise/solutions/resilience/energy-transition/industrial-decarbonization",
-    "https://www.rmagreen.com/rma-blog/hiring-an-environmental-consultant-vs.-building-an-in-house-environmental-team-whats-better",
-    "https://www.greenbusinessbenchmark.com/resources/use-sustainability-consultant-vs-in-house-expert",
-    "https://www.bcg.com/capabilities/climate-change-sustainability/decarbonization",
-    "https://businessoutstanders.com/green-energy/independent-sustainability-consultant-business-guide",
-    "https://www.ey.com/en_us/services/assurance/decarbonization-transformation-services"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:facebook.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
-   "results": [
-    "https://byucougars.com/sports/womens-soccer/schedule",
-    "https://byucougars.com/staff-directory",
-    "https://byucougars.com/sports/softball/schedule",
-    "https://byucougars.com/all-sports-schedule",
-    "https://byucougars.com/sports/womens-basketball/schedule",
-    "https://byucougars.com/sports/womens-volleyball/schedule",
-    "https://byucougars.com/",
-    "https://byucougars.com/sports/mens-basketball",
-    "https://byucougars.com/sports/womens-basketball/roster",
-    "https://byucougars.com/sports/womens-basketball/roster/player/sydney-benally"
+    "https://note.com/of27001/n/neb639e273f47",
+    "https://note.com/tetsu777/n/n0ab1dcaa0192",
+    "https://note.com/pn3/n/nd5ce5222f709",
+    "https://note.com/3aconsulting/n/n7a47030dc182",
+    "https://note.com/cbrdfsmktr/n/n5913ea9ace79",
+    "https://note.com/ityougonet/n/nae94913434e8",
+    "https://note.com/aominant/n/n22055a976cef"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
+   "results": [
+    "https://jf.x.com/images/media-preview/2113178545891750144",
+    "https://jf.x.com/images/media-preview/2101782476331057391",
+    "https://x.com/shoshoism/status/2109536530234831346",
+    "https://x.com/shoshoism/status/2109539009911525442",
+    "https://help.x.com/ja/rules-and-policies/personal-information",
+    "https://help.x.com/ja/about-personalization-across-your-devices",
+    "https://x.com/grok/status/2109536690943496208"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
+   "results": [
+    "https://www.linkedin.com/pulse/information-evaluation-stephen-berry",
+    "https://uk.linkedin.com/company/linkedin",
+    "https://ca.linkedin.com/company/altisrecruitmentandtechnology",
+    "https://sn.linkedin.com/in/amadou-abdoulaye-mbengue/en",
+    "https://www.linkedin.com/posts/jessicastutzman_osint-osint-intelligencefundamentals-activity-7432466365699141632-NFI8",
+    "https://jp.linkedin.com/pulse/2026年度日本企業の格付け開始-セキュリティは品質から取引免許へ-和宏-高島-fqyzc",
+    "https://jp.linkedin.com/posts/yasuhito-hagiwara-4aa1081b7_無料ウェビナー開催msci-アスエネ-2026年msci-esg格付け-activity-7399466413075128320-aOsZ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）",
+   "results": [
+    "https://www.facebook.com/watoin/",
+    "https://www.facebook.com/lina.mayangsari.16/videos/the-distance-between-us-causwaybay-hongkong-admiralty/677480180996520/",
+    "https://www.facebook.com/JenniferLArmentrout/",
+    "https://www.facebook.com/TriRestaurantWeek/",
+    "https://www.facebook.com/ChefDannyVeltri/",
+    "https://www.facebook.com/businessbrain88/photos/tkcwebコラム経理必見最新交際費等の取り扱い全3回連載開始ですhttpswwwtkcjpconsolidatewebcolumngroup_taxcolum/1147343170734597/",
+    "https://www.facebook.com/SUPERDELIVERY/videos/お料理やお菓子作りに安心して使えるサニーファーム有機黒砂糖取り扱い企業富士貿易掲載商品サニーファーム有機黒砂糖300ghttpswwwsuperdelivery/759095512493246/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） note 社長",
@@ -633,12 +561,12 @@
     "https://www.sailpoint.com/ja/identity-library/cia-triad",
     "https://www.ipa.go.jp/security/scs/rcu1hd0000007a2i-att/SCS-420-3rdparty-assess-guide-v1.0.pdf",
     "https://note.com/kenji_tocho/n/n2c60480396d6",
-    "https://note.com/tetsato/n/n82d0c23e0857",
     "https://sanko-ib.co.jp/mail/blog-nw_14-supply-chain/",
-    "https://group.nec/jp/ja/solutions/cybersecurity/intelligence/250530",
+    "https://note.com/tetsato/n/n82d0c23e0857",
     "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://group.nec/jp/ja/solutions/cybersecurity/intelligence/250530",
     "https://www.meti.go.jp/shingikai/mono_info_service/sangyo_cyber/wg_seido/wg_supply_chain/pdf/004_s01_00.pdf",
-    "https://www.cyber.go.jp/news/press/tyuuikanki.html"
+    "https://www.israting.com/basicpolicy.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -648,59 +576,47 @@
   {
    "query": "情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価） X 投稿",
    "results": [
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://www.maxmouse.co.jp/tips/2020/0618_1/",
-    "https://help.x.com/ja/rules-and-policies/personal-information",
-    "https://www.reddit.com/r/Military/comments/1918d0a/please_be_aware_several_of_these_twitter_osint/?tl=ja",
-    "https://unit42.paloaltonetworks.com/ja/github-actions-supply-chain-attack/",
-    "https://docs.hexagonppm.com/r/ja-JP/HxGN-EAM-Help/12.1/1291865",
-    "https://www.lexology.com/library/detail.aspx?g=00fb4551-01ec-4f75-b1b0-3e0b18bf8cc9",
-    "https://learn.microsoft.com/ja-jp/defender-xdr/entity-page-threat-intelligence",
-    "https://note.com/munou_ac/n/nf221c404fc36",
-    "https://www.gadgets360.com/"
+    "https://ja.infiniti.com/stories/_jcr_content.textDisclaimers.html",
+    "https://ofac.treasury.gov/media/44691/download?inline",
+    "https://www.oblon.com/A11960/assets/files/News/Mr_Signore_vol63_03.pdf",
+    "https://www.yglpc.com/column/202003_2227/",
+    "https://www.soumu.go.jp/main_content/000739937.pdf",
+    "https://higashimachi.jp/column/2680/",
+    "https://jp.wsj.com/articles/atlantic-magazine-releases-more-signal-texts-where-hegseth-shared-attack-details-094e3516?eafs_enabled=false",
+    "https://japanese.pillsburylaw.com/legal-wire-no-204",
+    "https://aws.amazon.com/jp/blogs/news/guardduty-extended-threat-detection-has-added-five-new-indicators-to-surface-attack-sequences/"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 9
   },
   {
    "query": "intelligence grading 3x5x2 handling code dissemination OSINT site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/information-evaluation-stephen-berry",
+    "https://uk.linkedin.com/in/sofia-santos-",
     "https://nl.linkedin.com/in/reuser",
-    "https://en.m.wikipedia.org/wiki/Intelligence",
-    "https://en.m.wikipedia.org/wiki/Human_intelligence",
-    "https://www.merriam-webster.com/dictionary/intelligence",
-    "https://www.simplypsychology.org/intelligence.html",
-    "https://www.apa.org/topics/intelligence/",
-    "https://www.psychologytoday.com/us/blog/hide-and-seek/201811/what-is-intelligence",
-    "https://dictionary.cambridge.org/dictionary/english/intelligence",
-    "https://www.britannica.com/science/human-intelligence-psychology"
+    "https://www.linkedin.com/posts/nathanielfried_how-do-you-grade-and-distribute-your-osint-activity-7278806710528446465-WWkO",
+    "https://www.linkedin.com/posts/cybercrimeinvestigations_osint-intelligence-grading-activity-7278894303219736576-LJ3N",
+    "https://pe.linkedin.com/pulse/methodology-helped-me-learn-osint-miguel-morello-f4egf",
+    "https://uk.linkedin.com/company/osint-industries",
+    "https://www.linkedin.com/posts/the-coalition-of-cyber-investigators_osint-cybercrime-intelligenceanalysis-activity-7278890173013118977-q7T_",
+    "https://www.linkedin.com/pulse/cti-data-collection-c4-source-reliability-grading-nomene-chekki-sebwf"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 9
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ24頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ24頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ24頁・検索12回）"
  },
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "The E grade carries no negative connotation. A police officer receiving a call from a member of the public who has never provided information before assigns an E. A corporate compliance team receiving a whistleblower tip through an anonymous hotline assigns the same grade. In both cases, the grade signals “we don’t yet know how reliable this source is” rather than “this source is unreliable.”",
-    "url": "https://pangearesearch.substack.com/p/the-5x5x5-system",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 8,
+ "new_this_run": {},
+ "runs": 9,
  "first_researched_at": "2026-11-07T19:51:37.147261+00:00"
 }

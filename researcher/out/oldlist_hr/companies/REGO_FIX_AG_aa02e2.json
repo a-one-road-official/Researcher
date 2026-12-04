@@ -1,0 +1,457 @@
+{
+ "name": "REGO-FIX AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T01:52:26.686513+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Product Finder | REGO-FIX",
+    "url": "https://us.rego-fix.com/ja/productfinder",
+    "pass": 3
+   },
+   {
+    "quote": "Product availability links",
+    "url": "https://us.rego-fix.com/ja/productfinder",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Product Finder | REGO-FIX — 子会社 REGO-FIX JAPAN K.K. 〒101-0041 東京都千代田区神田須田町 1-14-6 神田荒木ビル8階 電話番号: +81 3-6384-0565 info.jp@rego-fix.com その他サポート キャリア 法的告知 個人情報保護方針 ISO証明書 利用規約 コンタクト ソーシャルメディア © REGO-FIX AG 2026",
+    "url": "https://jp.rego-fix.com/ja/productfinder",
+    "pass": 3
+   },
+   {
+    "quote": "REGO-FIX AG, a Swiss tooling system manufacturer, establishes ... — REGO-FIX AG has been rolling out its products in the Japanese market for many years through distributors. To enhance customer support, it established a Japanese subsidiary in Tokyo in January 2021.",
+    "url": "https://www.jetro.go.jp/en/invest/newsroom/2021/ea7233bd52d94383.html",
+    "pass": 3
+   },
+   {
+    "quote": "スイスのツーリングシステムメーカー、REGO-FIX AGが東京都に日本法人... — 同社の日本拠点設立に際し、ジェトロ対日投資・ビジネスサポートセンター（IBSC）は、コンサルテーション（登記）の提供、サービスプロバイダー（税理士、社労士、不動産会社、銀行）の紹介、PR支援を行った。",
+    "url": "https://www.jetro.go.jp/invest/newsroom/2021/e60cfdfa1cbd075e.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Rego-Fix Group - FacebookRego-fix AG - FacebookThomi - 𝗜𝗻 𝗲𝗶𝗻𝗲𝗺 𝗸𝗹𝗲𝗶𝗻𝗲𝗻 𝗕𝗮𝘀𝗲𝗹𝗯𝗶𝗲𝘁𝗲𝗿 𝗗...Rego-Fix Group - REGO-FIX welcomes a new addition to the ...Fix Ag - FacebookAs smooth as it gets Enjoy some REGO-FIX toolholding ...We really thank Rego-Fix USA and Rego-Fix AG for a great ... As smooth as it gets 💪 Enjoy some REGO-FIX toolholding stability on this #FeatureFriday! Haven’t visited our Center fo",
+    "url": "https://www.facebook.com/regofixna/",
+    "pass": 3
+   },
+   {
+    "quote": "Rego-fix AG - Facebook Rego-fix AG is on Facebook. Join Facebook to connect with Rego-fix AG and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/regofix.ag/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://us.rego-fix.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.rego-fix.com/ja/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.rego-fix.com/ja/productfinder",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/en/invest/newsroom/2021/ea7233bd52d94383.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://us.rego-fix.com/ja/productfinder",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.rego-fix.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.rego-fix.com/ja/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.rego-fix.com/ja/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://regousa.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://regousa.com/case-study/more-than-manufacturing-prototyping-and-beyond/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/rego-fix",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://regoconsulting.com/case-study-vehicle-manufacturer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/regofixna/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/regofix.ag/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "REGO-FIX AG",
+   "results": [
+    "https://rego-fix.com/en",
+    "https://regousa.com/",
+    "https://rego-fix.com/en/productfinder",
+    "https://us.rego-fix.com/en/products",
+    "https://regousa.com/2026/01/rego-fix-announces-operational-leadership-transition/",
+    "https://www.linkedin.com/company/rego-fix-ag",
+    "https://de.rego-fix.com/de"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社REGO-FIX AG",
+   "results": [
+    "https://us.rego-fix.com/ja/about-us",
+    "https://rego-fix.com/en",
+    "https://regousa.com/",
+    "https://me.rego-fix.com/en?lang=en",
+    "https://us.rego-fix.com/ja/about-us/get-touch",
+    "https://www.sandfinc.co.jp/rego-fix",
+    "https://jp.rego-fix.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG 株式会社",
+   "results": [
+    "https://rego-fix.com/en",
+    "https://regousa.com/",
+    "https://us.rego-fix.com/ja/about-us/get-touch",
+    "https://me.rego-fix.com/en?lang=en",
+    "https://us.rego-fix.com/ja/about-us",
+    "https://jp.rego-fix.com/ja",
+    "https://jp.rego-fix.com/system/files/docs/2022-08/Company_Brochure_JP.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＲＥＧＯ－ＦＩＸ　ＡＧ",
+   "results": [
+    "https://rego-fix.com/en",
+    "https://regousa.com/",
+    "https://de.rego-fix.com/de",
+    "http://rego-fix.com/en/productfinder",
+    "https://us.rego-fix.com/en/products",
+    "https://us.rego-fix.com/system/files/docs/2020-08/REGO-FIX_Main_Catalogue.pdf",
+    "https://de.rego-fix.com/de/productfinder?country-detected=true"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIXAG",
+   "results": [
+    "https://rego-fix.com/en",
+    "https://regousa.com/",
+    "https://us.rego-fix.com/en/products/system/powrgrip",
+    "https://us.rego-fix.com/en/products/collets",
+    "https://rego-fix.com/en/productfinder",
+    "https://fr.rego-fix.com/fr",
+    "https://regousa.com/resources/downloads-new/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG Japan",
+   "results": [
+    "https://jp.rego-fix.com/ja/productfinder",
+    "https://jp.rego-fix.com/ja",
+    "https://us.rego-fix.com/ja/products",
+    "https://us.rego-fix.com/ja/about-us",
+    "https://rego-fix.com/en",
+    "https://www.sandfinc.co.jp/rego-fix",
+    "https://rego-fix.com/ja/distribution"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG 日本",
+   "results": [
+    "https://jp.rego-fix.com/ja",
+    "https://us.rego-fix.com/ja/about-us",
+    "https://jp.rego-fix.com/ja/productfinder",
+    "https://www.sandfinc.co.jp/rego-fix",
+    "https://rego-fix.com/en",
+    "https://us.rego-fix.com/ja/products",
+    "https://prtimes.jp/main/html/rd/p/000000003.000074022.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG K.K.",
+   "results": [
+    "https://regousa.com/",
+    "https://rego-fix.com/en/about-us",
+    "https://me.rego-fix.com/en?lang=en",
+    "https://regousa.com/2026/01/rego-fix-announces-operational-leadership-transition/",
+    "https://rego-fix.com/en",
+    "https://us.rego-fix.com/en/distribution",
+    "https://ch.rego-fix.com/de"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG 日本 導入",
+   "results": [
+    "https://jp.rego-fix.com/ja",
+    "https://us.rego-fix.com/ja/about-us",
+    "https://jp.rego-fix.com/ja/productfinder",
+    "https://www.jetro.go.jp/en/invest/newsroom/2021/ea7233bd52d94383.html",
+    "https://www.jetro.go.jp/invest/newsroom/2021/e60cfdfa1cbd075e.html",
+    "https://us.rego-fix.com/ja/products",
+    "https://prtimes.jp/main/html/rd/p/000000003.000074022.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "REGO-FIX AG Japan",
+   "results": [
+    "https://jp.rego-fix.com/ja/productfinder",
+    "https://jp.rego-fix.com/ja",
+    "https://us.rego-fix.com/ja/products",
+    "https://us.rego-fix.com/ja/about-us",
+    "https://rego-fix.com/en",
+    "https://www.sandfinc.co.jp/rego-fix",
+    "https://rego-fix.com/ja/distribution"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG manufacturing customer case study",
+   "results": [
+    "https://regousa.com/resources/case-studies/",
+    "https://regousa.com/case-study/more-than-manufacturing-prototyping-and-beyond/",
+    "https://www.casestudies.com/customer/rego-fix",
+    "https://regoconsulting.com/case-study-vehicle-manufacturer/",
+    "https://www.casestudies.com/company/softeq/case-study/aiding-a-leading-industrial-manufacturer-in-implementing-instant-response-service",
+    "https://www.youtube.com/watch?v=pO3Ps2mCazY",
+    "https://mtdcnc.com/case-studies/rego-fix/step-inside-one-of-the-coolest-automated-factories-on-the-planet/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://partners.target.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.loopexdigital.com/blog/best-seo-reseller-companies",
+    "https://insighto.ai/blog/white-label-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "REGO-FIX AG founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com REGO-FIX AG",
+   "results": [
+    "https://note.com/tag/福袋2027",
+    "https://note.com/keigosakatsume",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/munaz/n/n3c5d9473c556",
+    "https://note.com/iskw_iskw/n/nd60709816a09",
+    "https://note.com/rso_soeasy/n/n2fbcf40740b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com REGO-FIX AG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com REGO-FIX AG",
+   "results": [
+    "https://www.linkedin.com/company/rego-fix-ag",
+    "https://br.linkedin.com/company/rego-fix-ag",
+    "https://jp.linkedin.com/company/rego-fix-ag",
+    "https://cn.linkedin.com/company/rego-fix-ag",
+    "https://ch.linkedin.com/in/stefan-weber-8401564",
+    "https://www.linkedin.com/posts/rego-fix-ag_ceo-succession-as-of-january-1-2026-at-rego-fix-activity-7412436990995898368-X5sI",
+    "https://ch.linkedin.com/in/pascal-forrer-457039148"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com REGO-FIX AG",
+   "results": [
+    "https://www.facebook.com/regofixna/",
+    "https://www.facebook.com/regofix.ag/",
+    "https://www.facebook.com/regofixna/posts/rego-fix-welcomes-a-new-addition-to-the-family-congratulations-to-rego-fix-tool-/1412164462233545/",
+    "https://www.facebook.com/fix.ag.5/",
+    "https://www.facebook.com/regofixna/videos/as-smooth-as-it-gets-enjoy-some-rego-fix-toolholding-stability-on-this-featurefr/2502746063568942/",
+    "https://www.facebook.com/UTILISAG/videos/we-really-thank-rego-fix-usa-and-rego-fix-ag-for-a-great-opening-ceremony-and-al/502550866196720/",
+    "https://www.facebook.com/photo.php/?fbid=628432083407902"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG note 社長",
+   "results": [
+    "https://regousa.com/2026/01/rego-fix-announces-operational-leadership-transition/",
+    "https://me.rego-fix.com/ja/media-center/news/ceo-succession-january-1-2026-rego-fix-ag",
+    "https://engineeringsubcontractor.com/news-archive/10-2025/723-ceo-succession-as-of-january-1-2026-at-rego-fix-ag",
+    "https://www.themanufacturingfrontier.com/ceo-succession-as-of-1st-january-2026-at-rego-fix-ag/",
+    "https://www.advancedmanufacturing.org/news-desk/press-releases/operational-leadership-transition-at-rego-fix/article_23e07c16-d5e9-4186-b723-9252e577e6f6.html",
+    "https://shopmetaltech.com/tool-holding/rego-fix-ag-announces-operational-leadership-transition/",
+    "https://ch.linkedin.com/in/pascal-forrer-457039148"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REGO-FIX AG X 投稿",
+   "results": [
+    "https://regousa.com/",
+    "https://rego-fix.com/en",
+    "http://www.rego-fix.com.cn/",
+    "http://rego-fix.com/en/productfinder",
+    "https://jp.rego-fix.com/ja/productfinder",
+    "https://jp.rego-fix.com/ja",
+    "https://us.rego-fix.com/ja/products"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）"
+ }
+}

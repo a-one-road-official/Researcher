@@ -1,0 +1,828 @@
+{
+ "name": "株式会社由紀精密",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T01:59:07.939834+00:00",
+ "official_url": "https://yukiseimitsu.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設 立",
+    "value": "設 立：1961年7月",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "設 立",
+    "value": "設 立：2015年5月",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "創業年月",
+    "value": "創業年月：1961年7月",
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "38名",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "38名",
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "8 Place Antonin Poncet 69002 Lyon FRANCE",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒253-0084 神奈川県茅ヶ崎市円蔵370",
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "LUNAR DREAM CAPSULE PROJECT",
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "©2026 YUKI Precision Co., Ltd.",
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "フランス リヨンに100％子会社YUKI Précision SASを設立",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "フランス子会社「YUKI Précision SAS」設立",
+    "url": "https://www.yukiseimitsu.co.jp/company/story/",
+    "pass": 1
+   },
+   {
+    "quote": "©2026 YUKI Precision Co., Ltd.",
+    "url": "https://www.yukiseimitsu.co.jp/company/business-day/",
+    "pass": 1
+   },
+   {
+    "quote": "©2026 YUKI Precision Co., Ltd.",
+    "url": "https://www.yukiseimitsu.co.jp/company/environment/",
+    "pass": 1
+   },
+   {
+    "quote": "YUKI Precision Co., Ltd.",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Machining／Space Component・Medical Instrument Development",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Machining／Metal 3D Printing・Machining",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "YUKI Précision SAS（フランス）",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNAR DREAM CAPSULE PROJECT",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "月面に届けるタイムカプセル“LUNAR DREAM CAPSULE PROJECT” には、世界中の子どもたちから集めた夢とともに、人類にとって大切な「水」の象徴としてポカリスエットの粉末が収められています",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNAR DREAM CAPSULE PROJECT オフィシャルページ",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNAR DREAM CAPSULE PROJECT プロジェクトチーム紹介 大塚製薬 プレスリリース",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社由紀精密 YUKI Precision Co., Ltd.",
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "登録組織 ： 株式会社由紀精密 茅ヶ崎工場",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙 ： 株式会社アクセルスペース 株式会社アストロスケールホールディングス 独立行政法人宇宙航空研究開発機構［JAXA］ 他",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空 ： NTN株式会社 横浜ゴム株式会社 株式会社山川機械製作所 他",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電気 ： アンリツ株式会社 ヒロセ電機株式会社 多治見無線株式会社 他",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "大学 ： 東京大学 東京科学大学 青山学院大学 多摩美術大学 早稲田大学 他",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区港南1-9-36 13F",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "茅ヶ崎市矢畑に移転、社名を由紀精密工業株式会社に変更 資本金は200万円",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "社名を由紀精密工業株式会社から株式会社由紀精密に変更",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "大坪正人が、持ち株会社となる由紀ホールディングス株式会社を設立",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2003年 株式会社インクス［現SOLIZE株式会社］入社、研究開発部門所属",
+    "url": "https://www.yukiseimitsu.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "2007年 株式会社ディスコ入社、技術開発部門にて設計業務に従事、後に研究部門に所属",
+    "url": "https://www.yukiseimitsu.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "2014年 株式会社由紀精密入社、マネージャー、開発部長、技術開発事業部長",
+    "url": "https://www.yukiseimitsu.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "2021年 株式会社由紀精密 取締役社長就任",
+    "url": "https://www.yukiseimitsu.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "茅ヶ崎市矢畑に移転、由紀精密工業株式会社を設立",
+    "url": "https://www.yukiseimitsu.co.jp/company/story/",
+    "pass": 1
+   },
+   {
+    "quote": "旧社名 由紀精密工業株式会社から株式会社由紀精密に社名変更",
+    "url": "https://www.yukiseimitsu.co.jp/company/story/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社由紀精密 | SOLIDWORKS",
+    "url": "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "pass": 3
+   },
+   {
+    "quote": "る企業」としてコラム紹介されるなど、日本でも指折りの注目",
+    "url": "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "pass": 3
+   },
+   {
+    "quote": "2009年、日本人で初",
+    "url": "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "pass": 3
+   },
+   {
+    "quote": "由紀ホールディングス株式会社｜ものづくりの力で世界を幸せに",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "由紀ホールディングスは、日本の中小製造業で長年培われた要素技術を深く理解し、先端産業に応用することで、技術の承継と継続的な進化をもたらします",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本超電導応用開発、来年にも量子コンピューター用ケーブルの事業化目指す",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "経営者メディア（note「あの経営者の『オフレコ』」）｜由紀精密・日本超電導応用開発",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の中小製造業の中には、長い年月をかけて培った優れた技術力を持つ企業が多くあります",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "LVMH日本法人の元人事トップと語る製造業の価値（前編）",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Superconductivity Application Development Inc.",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "〒108-0075 東京都港区港南1-9-36 13F",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ウェザーニューズ WNISAT-1",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "日本を代表する独立時計師である浅岡肇氏と、工具メーカーのOSG株式会社との共同プロジェクトです",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "世界最高級品を日本から生み出したいという熱い想いで、機械式時計の中でも超複雑機構と呼ばれる、トゥールビヨンを搭載した時計をムーブメントからすべてオリジナル設計で、130を超える部品を削り出しで作っています",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "2019年現在、バルブメーカーの高砂電気工業株式会社と共同開発を進めています",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Space BD株式会社・たんぽぽ研究チーム",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "「捕集パネル」は簡易曝露実験装置［ExHAM］に取り付け国際宇宙ステーションの「きぼう」日本実験棟の船外に取り付けられています",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "ミネベアミツミ株式会社が開発した直径1.5mm世界最小のボールベアリングが使われている世界最小のハンドスピナーの制作に協力しました",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "イタリア、ミラノで開催されたTOKYO DESIGNERS WEEK in MILANO 2015にて展示を行った「RICE MAPPING」の技術協力を行いました",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "高さ約5mmの浮遊している米粒に映されている鮮明な映像を駆使し、日本の技術をアピールしています",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "また、患者のみならず医師や看護師など、日本人の体格にあったシステムを目指しました",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "「ARTSAT：衛星芸術プロジェクト」は、地球を周回する衛星や深宇宙に投入される宇宙機を「宇宙と地球をつなぐメディア」ととらえ、衛星そのものや、そこから得られるデータを使って、さまざまな芸術実験を展開していく多摩美術大学と東京大学の共同プロジェクトです",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "SOLIZE株式会社［3Dプリンタによる造形部］、株式会社西無線研究所［無線機］がプロジェクトメンバーとして参加し、共同で設計制作を行いました",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社由紀精密 | NAGANOものづくり 諏訪圏企業ガイド",
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社由紀精密 YUKI Precision Co., Ltd.",
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "フランス リヨンに100％子会社YUKI Précision SASを設立",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "フランス子会社「YUKI Précision SAS」設立",
+    "url": "https://www.yukiseimitsu.co.jp/company/story/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Development and manufacturing of ultra-fine superconducting wire",
+    "url": "https://yuki-holdings.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 由紀精密 | SOLIDWORKS — 株式会社 由紀精密 | SOLIDWORKS SolidWorks https://www.solidworks.com > ... > SOLIDWORKS",
+    "url": "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 由紀精密 (@yuki_precision) / X — 株式会社 由紀精密 (@yuki_precision) / X X https://x.com > yuki_precision",
+    "url": "https://x.com/yuki_precision",
+    "pass": 3
+   },
+   {
+    "quote": "開発事例 - 株式会社由紀精密 — 開発事例 - 株式会社由紀精密 株式会社由紀精密 https://www.yukiseimitsu.co.jp > business > case",
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 由紀精密 — 株式会社 由紀精密 株式会社由紀精密 https://www.yukiseimitsu.co.jp",
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 由紀精密 | Chigasaki-shi Kanagawa - Facebook — 株式会社 由紀精密 | Chigasaki-shi Kanagawa - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/yuki.precision/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 由紀精密 | NAGANOものづくり 諏訪圏企業ガイド — 株式会社 由紀精密 | NAGANOものづくり 諏訪圏企業ガイド NAGANOものづくり諏訪圏ガイド https://suwa.monozukuri.or.jp > detail",
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社由紀精密 — そうだ、由紀精密に聞いてみよう。由紀精密は、ミッション「ものづくりの力で世界を幸せに」を掲げ、精密部品の製造、機械の設計、それに伴うサービスにより、エンドユーザーが今よりも豊かに、お客様がより満たされるように、自社で働くメンバーが一層輝けるように、歩み続けます。",
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社由紀精密YUKI PrécisionAnnual Report - global.kyocera.comPrecisely 2026 Company Profile: Valuation, Funding ...由紀ホールディングス株式会社｜ものづくりの力で世界を幸せに — 会社概要 - アクセス - 海外子会社 - 沿革 本社 / 茅ヶ崎工場 〒253-0084 神奈川県茅ヶ崎市円蔵370 TEL 0467-82-4106 FAX 0467-86-9614 TEL 0467-82-4106 FAX 0467-86-9614 電車でお越しの方 JR相模線 北茅ヶ崎駅より徒歩7分 車でお越しの方 新湘南バイパス 茅ヶ崎中央ICより5分 東名高速道路 厚木ICより約25分[11.2km] YUKI Précision SAS entre dans une nouvelle",
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社由紀精密 | Chigasaki-shi Kanagawa - Facebook株式会社由紀精密 - [由紀精密の公式SNS紹介] ... | Facebook株式会社由紀精密 - こちらの写真は由紀精密の前身である大坪螺子製作...株式会社由紀精密 - こちらの写真は由紀精密の前身である大坪螺子製作...株式会社由紀精密 - 「宇宙産業を「3つの投資仮説」から考える」にて...株式会社由紀精密 - #そうだ由紀精密に聞いてみよう 開発事例・宇宙向...株式会社由紀精密 - 株式会社由紀精密 added a new photo. 由紀精密は、精密加工と技術開発の二つの事業を軸に 、宇宙関連分野の開発にも力を入れています。 今回は 、宇宙と由紀精密の取り組みをエンジニアの視点から 紹介したコラムのご案内です。 Apr 10, 2019 · [由紀精密の公式SNS紹介] 由紀精密ではF",
+    "url": "https://www.facebook.com/yuki.precision/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社由紀精密 - [由紀精密の公式SNS紹介] ... | Facebook Apr 10, 2019 · [由紀精密の公式SNS紹介] 由紀精密ではFacebookの他にTwitterとInstagramアカウントを運営しています。 Twitterでは掲載記事や工場の様子などをリアルタイムに紹介していきます。 お気軽にリツイートやリプライをしていただけますと幸いです。",
+    "url": "https://www.facebook.com/yuki.precision/posts/由紀精密の公式sns紹介-由紀精密ではfacebookの他にtwitterとinstagramアカウントを運営しています-twitterでは掲載記事や工場の様子/2689833441033576/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社由紀精密 - こちらの写真は由紀精密の前身である大坪螺子製作... Nov 18, 2025 · ネジの製造から、様々な設計・受託加工品、精密コマ、そしてアナログ・レコードプレーヤーに至るまで、「創業当時から変わらぬ「ものづくり」への想いは由紀精密の存在そのもの」と4代目社長の永松純は表現します。",
+    "url": "https://www.facebook.com/yuki.precision/photos/こちらの写真は由紀精密の前身である大坪螺子製作所時代の工場そして現在の由紀精密の本社工場の様子ですネジの製造から様々な設計受託加工品精密コマそしてアナログレコー/1308839684589726/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社由紀精密 - こちらの写真は由紀精密の前身である大坪螺子製作... Nov 18, 2025 · ネジの製造から、様々な設計・受託加工品、精密コマ、そしてアナログ・レコードプレーヤーに至るまで、「創業当時から変わらぬ「ものづくり」への想いは由紀精密の存在そのもの」と4代目社長の永松純は表現します。 ...",
+    "url": "https://www.facebook.com/yuki.precision/posts/こちらの写真は由紀精密の前身である大坪螺子製作所時代の工場そして現在の由紀精密の本社工場の様子ですネジの製造から様々な設計受託加工品精密コマそしてアナログレコー/1308839727923055/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社由紀精密 (@yuki_precision) / X Mar 24, 2010 · 【お盆も営業中】 由紀精密の2026年営業日カレンダーです。 担当部署で調整して任意の時期に夏休みを取得しているため、企業としてはお盆期間も通常営業しています。 お気軽にご連絡ください。",
+    "url": "https://x.com/yuki_precision",
+    "pass": 3
+   },
+   {
+    "quote": "銀髪推進派 on X: \"人工衛星も時計もやる由紀精密\" / X Jun 29, 2026 · 人工衛星も時計もやる由紀精密",
+    "url": "https://x.com/alpaka/status/2071416190963188194",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/business-day/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/environment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/business-day/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuki-holdings.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/yuki_precision",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/yuki.precision/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://yuki-holdings.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/yuki.precision/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://suwa.monozukuri.or.jp/detail/02120/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/yuki_precision",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E963iXz5PL5iogsQ2k_haTdTX4mLaFkujnmImAS-vjvTHkG487vH1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://syscomgs.com/en/case_study_north_american_factory/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yukiseimitsu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/113640-58",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.juki.co.jp/ir/finance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/yuki.precision/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yuki.precision/posts/由紀精密の公式sns紹介-由紀精密ではfacebookの他にtwitterとinstagramアカウントを運営しています-twitterでは掲載記事や工場の様子/2689833441033576/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yuki.precision/photos/こちらの写真は由紀精密の前身である大坪螺子製作所時代の工場そして現在の由紀精密の本社工場の様子ですネジの製造から様々な設計受託加工品精密コマそしてアナログレコー/1308839684589726/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yuki.precision/posts/こちらの写真は由紀精密の前身である大坪螺子製作所時代の工場そして現在の由紀精密の本社工場の様子ですネジの製造から様々な設計受託加工品精密コマそしてアナログレコー/1308839727923055/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yuki_precision",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alpaka/status/2071416190963188194",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "由紀精密 日本 導入",
+   "results": [
+    "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "https://yuki-holdings.jp/",
+    "https://x.com/yuki_precision",
+    "https://www.yukiseimitsu.co.jp/business/rd/case/",
+    "https://www.youtube.com/watch?v=WrIlT7b9_3U",
+    "https://garage.shiftinc.jp/dreamaga_net/companycontentsid24/",
+    "https://note.com/ceo_offrecord/n/ne596f65c2ace",
+    "https://iot-robot.jp/case/yukiseimitsu/",
+    "https://www.cas.go.jp/jp/seisaku/kyouikumirai/dai1/siryou7-2.pdf",
+    "https://www.yukiseimitsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "由紀精密 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.yukiseimitsu.co.jp/",
+    "https://www.facebook.com/yuki.precision/?locale=ja_JP",
+    "https://yuki-holdings.jp/",
+    "https://www.solidworks.com/ja/story/Yukiseimitsu",
+    "https://suwa.monozukuri.or.jp/detail/02120/",
+    "https://www.youtube.com/watch?v=WrIlT7b9_3U",
+    "https://mono.ipros.com/company/detail/221680/",
+    "https://connect.panasonic.com/jp-ja/gemba/article/00184721",
+    "https://x.com/yuki_precision",
+    "https://b-seeds.com/column/sole-agency-agreement"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "由紀精密 Japan",
+   "results": [
+    "https://www.yukiseimitsu.co.jp/",
+    "https://www.facebook.com/yuki.precision/?locale=ja_JP",
+    "https://suwa.monozukuri.or.jp/detail/02120/",
+    "https://x.com/yuki_precision",
+    "https://yuki-holdings.jp/",
+    "https://connect.panasonic.com/jp-ja/gemba/article/00184721",
+    "https://www.yukiseimitsu.co.jp/company/",
+    "https://compalyze.co.jp/company/2021001007518",
+    "https://www.nippon.com/ja/articles/-/2095",
+    "https://www.nippon.com/hk/articles/-/27035"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "由紀精密 manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E963iXz5PL5iogsQ2k_haTdTX4mLaFkujnmImAS-vjvTHkG487vH1",
+    "https://syscomgs.com/en/case_study_north_american_factory/",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.okuma.co.jp/english/case/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.oaepublish.com/articles/jsegc.2022.11",
+    "https://www.solidworks.com/sites/default/files/189_case_study_yuki_2021.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "由紀精密 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.rubrik.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "由紀精密 founded funding employees revenue",
+   "results": [
+    "https://www.yukiseimitsu.co.jp/",
+    "https://www.yukiseimitsu.co.jp/company/",
+    "https://pitchbook.com/profiles/company/113640-58",
+    "https://www.juki.co.jp/ir/finance/",
+    "https://www.yuki-precision.fr/",
+    "https://global.kyocera.com/ir/library/pdf/20-f/FY25_4Q_ar.pdf",
+    "https://yuki-holdings.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 由紀精密",
+   "results": [
+    "https://note.com/yuyu2000_0908",
+    "https://note.com/ugomeki",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/legit_sorrel1078/n/nb58a20d55768",
+    "https://tales.note.com/",
+    "https://note.com/useful_magazines/n/ne223e10997e9",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 由紀精密",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 由紀精密",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 由紀精密",
+   "results": [
+    "https://www.facebook.com/yuki.precision/",
+    "https://www.facebook.com/yuki.precision/posts/由紀精密の公式sns紹介-由紀精密ではfacebookの他にtwitterとinstagramアカウントを運営しています-twitterでは掲載記事や工場の様子/2689833441033576/",
+    "https://www.facebook.com/yuki.precision/photos/こちらの写真は由紀精密の前身である大坪螺子製作所時代の工場そして現在の由紀精密の本社工場の様子ですネジの製造から様々な設計受託加工品精密コマそしてアナログレコー/1308839684589726/",
+    "https://www.facebook.com/yuki.precision/posts/こちらの写真は由紀精密の前身である大坪螺子製作所時代の工場そして現在の由紀精密の本社工場の様子ですネジの製造から様々な設計受託加工品精密コマそしてアナログレコー/1308839727923055/",
+    "https://www.facebook.com/yuki.precision/photos/そうだ由紀精密に聞いてみよう開発事例宇宙向けジンバル機構ロケットでの打ち上げや宇宙空間での動作を見据えて設計製作した2軸のジンバルです購入品のモータやレゾルバを/1324899862983708/",
+    "https://www.facebook.com/photo/?fbid=1234435125363516",
+    "https://www.facebook.com/yuki.precision/photos/宇宙産業を3つの投資仮説から考えるにて由紀精密の名前を取り上げていただきました私たちはこれからも精密な切削加工技術を通じて宇宙産業をはじめとする未来へと貢献でき/1269771431829885/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "由紀精密 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.yukiseimitsu.co.jp/company/message/",
+    "https://www.yukiseimitsu.co.jp/",
+    "https://yuki-holdings.jp/",
+    "https://www.tokyo-cci.or.jp/market/keieitaisyo/award_company_list/19/17/",
+    "https://note.com/ceo_offrecord/n/ne596f65c2ace",
+    "https://www.tokyokeiki.jp/Portals/0/images/company/report/pdf/tkr126/tkr126_02.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "由紀精密 X 投稿",
+   "results": [
+    "https://x.com/yuki_precision",
+    "https://www.yukiseimitsu.co.jp/",
+    "https://www.instagram.com/yukiseimitsu/",
+    "https://x.com/alpaka/status/2071416190963188194",
+    "https://www.facebook.com/yuki.precision/",
+    "https://www.facebook.com/yuki.precision/posts/由紀精密の公式sns紹介-由紀精密ではfacebookの他にtwitterとinstagramアカウントを運営しています-twitterでは掲載記事や工場の様子/2689833441033576/",
+    "https://kiyoseimitsu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "name": "ユニバーサル造船津事業所協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T02:21:20.628090+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "ユニバーサル造船津事業所協力会日本通運 — ユニバーサル造船津事業所協力会日本通運 in 津市, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in 津市 and beyond.",
+    "url": "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会日本通運-津市",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサル造船津事業所協力会オーシャンテック — ユニバーサル造船津事業所協力会オーシャンテック in 津市, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in 津市 and beyond.",
+    "url": "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサル造船津事業所協力会オーシャンテック - 雲出 鋼管町1-3, ... — ユニバーサル造船津事業所協力会オーシャンテック in 津市, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in 津市 and beyond.",
+    "url": "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサル造船津事業所協力会ワイ・ケーコンストラクション 雲出鋼... — ユニバーサル造船津事業所協力会ワイ・ケーコンストラクション Categories: Unknown ユニバーサル造船津事業所協力会ワイ・ケーコンストラクションのキーの連絡先の詳細 電話 059-238-6480 住所 雲出鋼管町1, 津市三重県, 514-0301",
+    "url": "https://www.hotfrog.jp/company/1131672470110208",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会日本通運-津市",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=170555",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会日本通運-津市",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hotfrog.jp/company/AAtfggZTcfazFecr4KbsYg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=170555",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmuc.co.jp/archives/location/tsu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmuc.co.jp/archives/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://canonical.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universallanguageservice.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unity.com/ja/partners/directory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carahsoft.com/partners",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ユニバーサル造船津事業所協力会",
+   "results": [
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会技研工業-津市",
+    "https://www.hotfrog.jp/company/1131672470110208",
+    "https://p24.everytown.info/p24/476/0592386476/ユニバーサル造船津事業所　協力会　オーシャンテック/top.html",
+    "http://tsu.town-guide.jp/shop/index.php?id=K0008589",
+    "https://www.hotfrog.jp/company/1123301685862400",
+    "http://tsu.town-guide.net/shop/index.php?id=K0008593"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ユニバーサル造船津事業所協力会",
+   "results": [
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会技研工業-津市",
+    "https://p24.everytown.info/p24/476/0592386476/ユニバーサル造船津事業所　協力会　オーシャンテック/top.html",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "https://www.hotfrog.jp/company/1123301685862400",
+    "http://tsu.town-guide.jp/shop/index.php?id=K0008589",
+    "http://tsu.town-guide.jp/pc/shop_detail.php?id=K0008595",
+    "http://tsu.town-guide.net/shop/index.php?id=K0008593"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会技研工業-津市",
+    "https://el.e-shops.jp/local/nsh/5561387405.html",
+    "http://tsu.town-guide.net/shop/index.php?id=K0008593",
+    "https://p24.everytown.info/p24/476/0592386476/ユニバーサル造船津事業所　協力会　オーシャンテック/top.html",
+    "http://tsu.town-guide.jp/pc/shop_detail2.php?id=K0008589"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会日本通運-津市",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "https://www.jmd.co.jp/article.php?no=170555",
+    "https://www.jmuc.co.jp/archives/location/tsu/",
+    "https://www.jstage.jst.go.jp/article/technom/875/0/875_KJ00003227188/_pdf/-char/en",
+    "https://www.shimz.co.jp/works/jp_har_196908_nihonkoukantsu.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会日本通運-津市",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会オーシャンテック-津市",
+    "https://www.hotfrog.jp/company/1131672470110208",
+    "https://www.hotfrog.jp/company/1123301685862400",
+    "https://jp.readymap.info/122448/22104",
+    "https://www.jmd.co.jp/article.php?no=170555"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 manufacturing customer case study",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://www.jmd.co.jp/article.php?no=170555",
+    "https://www.jmuc.co.jp/archives/location/tsu/",
+    "https://www.jmuc.co.jp/archives/",
+    "https://www.jstage.jst.go.jp/article/technom/875/0/875_KJ00003227188/_article/-char/ja",
+    "https://www.jstage.jst.go.jp/article/technom/875/0/875_KJ00003227188/_pdf/-char/en",
+    "https://www.youtube.com/watch?v=L3xSPdhbjcU"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://partners.ubuntu.com/",
+    "https://universallanguageservice.com/reseller-program/",
+    "https://unity.com/partners/directory",
+    "https://www.carahsoft.com/partners",
+    "https://nifty.ai/",
+    "https://maps.google.com/",
+    "https://retailers.bossrevolution.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ユニバーサル造船津事業所協力会",
+   "results": [
+    "https://note.com/sumisys/n/n44de73871a44",
+    "https://note.com/tourism_0415/n/n96dc50a938be",
+    "https://tales.note.com/",
+    "https://note.com/dships32/n/n573f63fe5d6e",
+    "https://note.com/tsucchixi/n/nb29e03d71caa",
+    "https://note.com/sumisys/n/n9933ce5279ce",
+    "https://note.com/juta_news/n/na3a67118024a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ユニバーサル造船津事業所協力会",
+   "results": [
+    "https://x.com/WealthEnrich",
+    "https://x.com/isicojp/status/2120499323175927859",
+    "https://x.com/ginntokii/status/2024227423467033053",
+    "https://x.com/ginntokii/status/1759306793417937275",
+    "https://x.com/NY1/status/2117830065245278636",
+    "https://x.com/ucsp4fXIbzU4gsy/status/2111410148061425909",
+    "https://x.com/unionion/status/2090330294234775782"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ユニバーサル造船津事業所協力会",
+   "results": [
+    "https://in.linkedin.com/in/virat-kohli-444085220",
+    "https://jp.linkedin.com/in/kei-funatsu-57434417/ja",
+    "https://jp.linkedin.com/in/昭雄-船津-14921054",
+    "https://www.linkedin.com/in/barbera-thornhill-65469314a",
+    "https://admincenter.linkedin.com/",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://www.linkedin.com/home/?originalSubdomain=es"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ユニバーサル造船津事業所協力会",
+   "results": [
+    "https://www.facebook.com/nirasaki.city/photos/地域おこし協力隊の船津祐平さんから活動レポートが届きました農地利用状況調査検討会に参加しました穂坂の農地利用状況調査検討会に参加させていただきました各地区の農業/4165875106801774/",
+    "https://www.facebook.com/people/富士市ユニバーサル就労支援センター/100068582020598/",
+    "https://www.facebook.com/nirasaki.city/posts/地域おこし協力隊の船津祐平さんから活動レポートが届きました農地利用状況調査検討会に参加しました穂坂の農地利用状況調査検討会に参加させていただきました各地区の農業/4165895806799704/",
+    "https://www.facebook.com/nirasaki.city/posts/地域おこし協力隊の船津祐平さんからレポートが届きましたワインフロンティアリーダー養成プログラム開始5月10日から始まった山梨大学ワインフロンティアリーダー養成プ/5084263594962916/",
+    "https://www.facebook.com/nirasaki.city/posts/4870466249675986/",
+    "https://www.facebook.com/100068582020598/posts/第9回-ユニバーサル就労-協力企業会を開催unibirdのエンピカンデル氏を迎え外国人従業員とのコミュニケーション術を学びました曖昧さを避け具体的に伝えるなど日/1224802953149094/",
+    "https://www.facebook.com/nirasaki.city/posts/4317603924962224/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会日本通運-津市",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会技研工業-津市",
+    "https://www.jmd.co.jp/article.php?no=60913",
+    "https://blog.canpan.info/nichizoukyou/archive/230",
+    "https://www.jmd.co.jp/article.php?no=111392",
+    "https://www.kaijipress.com/news/old/2008/05/59544/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船津事業所協力会 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会日本通運-津市",
+    "https://www.yelp.com/biz/ユニバーサル造船津事業所協力会技研工業-津市",
+    "https://x.com/USJ_Official",
+    "https://search.yahoo.co.jp/realtime/search/usj/",
+    "https://x.com/isaosan130/status/2128413191940006281",
+    "https://www.instagram.com/p/DDBPIsnBO-x/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）"
+ }
+}

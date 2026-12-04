@@ -1,0 +1,495 @@
+{
+ "name": "CAN PLAST LTD. STI.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-04T02:24:43.420313+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Can Aydemir - Can Plast Dahili Tic Ltd Sti. | LinkedInCANPLAST KİMYA PLASTİK GIDA SAN. VE TİC. LTD. ŞTİ. | LinkedIn#canplast #pigmentpaste #eco | Can Aydemir - LinkedIn PerúCan Plast Dahili Tic Ltd Sti. hiring Laboratuar Teknisyeni in ...#canplast #fromvisiontoglobal #colorwithpurpose # ... - LinkedIn#chemtech #canplast | Can Aydemir - LinkedIn PerúOur team is working! | Can Aydemir - LinkedIn · D",
+    "url": "https://tr.linkedin.com/in/can-aydemir-3185501a",
+    "pass": 3
+   },
+   {
+    "quote": "Can Aydemir - Can Plast Dahili Tic Ltd Sti. | LinkedInHasan Can Aydemir General Manager of Can Plast; Our mission ...#canplast #fromvisiontoglobal #colorwithpurpose # ... - LinkedInCAN PLAST LTD. ŞTİ. - Plastik TürkCanPlast Ambalajda Sanat Plastik Kova imalatı I have been working at CanPlast Ltd. since 2002, continuing our family business with a strong focus on innovation and international growth.",
+    "url": "https://tr.linkedin.com/in/can-aydemir-3185501a",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.canplast.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canplast.com.tr/en/corporate-cp1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://canplas.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.can-net.co.jp/zh/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://plastonline.org/en/exhibitors/list-of-exhibitors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canplast.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canplast.com.tr/en/corporate-cp1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://canplas.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canplast.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canplast.com.tr/en/corporate-cp7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://canplastic.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.canplast.com.tr/en/corporate-cp1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canplast.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kan-plast/__UVfrlrgZgX0uGDDp6K1txQ5G7wRPd9en0Mt_Jnvg_Uw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.can_plast_dahili_ticaret_metal_elektronik_sanayi_ve_pazarlama_limited_sirketi.cdb897090d91f5dec52e55f17066d69d.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/can-aydemir-3185501a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/can-aydemir-3185501a",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CAN PLAST LTD. STI.",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplas.com/",
+    "https://canplastic.net/",
+    "https://canplastikpazarlama.com/",
+    "https://www.dnb.com/business-directory/company-profiles.can_plast_dahili_ticaret_metal_elektronik_sanayi_ve_pazarlama_limited_sirketi.cdb897090d91f5dec52e55f17066d69d.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社CAN PLAST LTD. STI.",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://www.exporthub.com/canplast-ltd-sti/",
+    "https://freshdi.com/supplier/Canplast-Ltd-Sti",
+    "https://www.dnb.com/business-directory/company-profiles.can_plast_dahili_ticaret_metal_elektronik_sanayi_ve_pazarlama_limited_sirketi.cdb897090d91f5dec52e55f17066d69d.html",
+    "https://canplas.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. 株式会社",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplas.com/",
+    "https://canplastic.net/",
+    "https://www.instagram.com/can.plast/",
+    "https://www.canevgerecleri.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＣＡＮ　ＰＬＡＳＴ　ＬＴＤ．　ＳＴＩ．",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplastikpazarlama.com/",
+    "https://canplastic.net/",
+    "https://plasteurasia.com/brand/can-plast-dahili-tic-san-ve-paz-ltd-sti",
+    "https://plasteurasia.com/en/brand/can-plast-dahili-tic-san-ve-paz-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CANPLASTLTD.STI.",
+   "results": [
+    "https://freshdi.com/supplier/Canplast-Ltd-Sti",
+    "https://www.exporthub.com/canplast-ltd-sti/",
+    "https://canplastic.net/",
+    "https://canplas.com/",
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.instagram.com/can.plast/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. Japan",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplas.com/",
+    "https://www.instagram.com/can.plast/",
+    "https://canplastic.net/",
+    "https://www.crpackaging.com/ja/application/can-plast"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. 日本",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplas.com/",
+    "https://www.instagram.com/can.plast/",
+    "https://canplastic.net/",
+    "https://www.crpackaging.com/ja/application/can-plast"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. K.K.",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplastic.net/",
+    "http://canplastik.net/",
+    "https://canplas.com/",
+    "https://canplastic.net/en/anasayfa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. 日本 導入",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://canplas.com/",
+    "https://www.can-net.co.jp/zh/company/",
+    "https://www.can-net.co.jp/zh/",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://www.crpackaging.com/ja/application/can-plast"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://plastonline.org/en/exhibitors/list-of-exhibitors/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://jp.ext.hp.com/hp-information/",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. Japan",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplas.com/",
+    "https://www.instagram.com/can.plast/",
+    "https://canplastic.net/",
+    "https://www.crpackaging.com/ja/application/can-plast"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. manufacturing customer case study",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp7",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplastic.net/",
+    "https://www.scan-plast.com/download/diggy-customer-case-study/",
+    "https://www.codestan.com/case-study/trust-plast",
+    "https://canplas.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.canva.com/partners/reseller/",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.appspace.com/resellers-alliances/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. founded funding employees revenue",
+   "results": [
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://www.canplast.com.tr/en/",
+    "https://tracxn.com/d/companies/kan-plast/__UVfrlrgZgX0uGDDp6K1txQ5G7wRPd9en0Mt_Jnvg_Uw",
+    "https://www.dnb.com/business-directory/company-profiles.can_plast_dahili_ticaret_metal_elektronik_sanayi_ve_pazarlama_limited_sirketi.cdb897090d91f5dec52e55f17066d69d.html",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://prospeo.io/c/la-plast-revenue",
+    "https://prospeo.io/c/plast-plastics-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CAN PLAST LTD. STI.",
+   "results": [
+    "https://note.com/plast/n/n2c85e7707485?hl=en",
+    "https://note.com/plast/n/n94147deeed10?hl=en",
+    "https://note.com/plast/n/nb6124aa730f4?hl=en",
+    "https://note.com/plast/all",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CAN PLAST LTD. STI.",
+   "results": [
+    "https://x.com/STILTD_",
+    "https://x.com/oriplastlimited",
+    "https://jf.x.com/images/media-preview/2122970622661886073",
+    "https://jf.x.com/images/media-preview/2125529941378826666",
+    "https://x.com/Smileplastltd",
+    "https://x.com/canelectricltd",
+    "https://x.com/lineplastgroup"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CAN PLAST LTD. STI.",
+   "results": [
+    "https://tr.linkedin.com/in/can-aydemir-3185501a",
+    "https://tr.linkedin.com/company/canplast",
+    "https://pe.linkedin.com/posts/can-aydemir-3185501a_canplast-pigmentpaste-eco-activity-7173662436699443200-UZyR",
+    "https://www.linkedin.com/jobs/view/laboratuar-teknisyeni-at-can-plast-dahili-tic-ltd-sti-3932586692",
+    "https://www.linkedin.com/posts/can-aydemir-3185501a_canplast-fromvisiontoglobal-colorwithpurpose-activity-7445459777469603840-pGqX",
+    "https://pe.linkedin.com/posts/can-aydemir-3185501a_chemtech-canplast-activity-7195061113770651648-uiAE",
+    "https://pk.linkedin.com/posts/can-aydemir-3185501a_canplast-pigmentpaste-sponge-activity-6996852965277904897-vla3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CAN PLAST LTD. STI.",
+   "results": [
+    "https://www.facebook.com/can.plast/",
+    "https://www.facebook.com/p/Reliance-Can-industries-pvt-Ltd-61583145636652/",
+    "https://www.facebook.com/people/canplast/100028975135072/",
+    "https://www.facebook.com/CanplastMexico/",
+    "https://www.facebook.com/UTECHLA/photos/we-are-delighted-to-welcome-can-plast-şti-to-utech-las-américas-2025-at-centro-c/1573240553394265/",
+    "https://www.facebook.com/UTECHLA/posts/we-are-delighted-to-welcome-can-plast-şti-to-utech-las-américas-2025-at-centro-c/1573240580060929/",
+    "https://www.facebook.com/CANPLAST.COM.AR/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. note 社長",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/en/corporate-cp1",
+    "https://tr.linkedin.com/in/can-aydemir-3185501a",
+    "https://kabloteldunyasi.com/en/hasan-can-aydemir-general-manager-of-can-plast-our-mission-is-to-add-color-to-your-world-canpiast-pigment-paste-manufacturer/",
+    "https://www.linkedin.com/posts/can-aydemir-3185501a_canplast-fromvisiontoglobal-colorwithpurpose-activity-7445459777469603840-pGqX",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplastic.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAN PLAST LTD. STI. X 投稿",
+   "results": [
+    "https://www.canplast.com.tr/en/",
+    "https://www.canplast.com.tr/",
+    "https://www.instagram.com/can.plast/",
+    "https://www.plastikturk.com/en/can-plast-ltd-sti/",
+    "https://canplastic.net/",
+    "https://tr.linkedin.com/in/can-aydemir-3185501a",
+    "https://canplastikpazarlama.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}
