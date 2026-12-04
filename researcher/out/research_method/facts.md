@@ -4155,6 +4155,10 @@
 ## 政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計）（Japanese government statistics notes on use series break retroactive revision symbols）
 - 文脈：
 - 手順・やり方：
+  - 「「毎月勤労統計調査の公表方法等の改善に関する対応」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「本資料では、第１回ＷＧの資料２としてお示しした「毎月勤労統計調査の公表方法等の改善に関する対応（案）」に」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「• 一般・パート別雇用指数について、新たな推計方法でも、パート比率との間には乖離が生じるのではないか」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「（注１）ただし、計算手順の関係から、両者の増減率が数式上、完全に整合的となるわけではない」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
   - 「にはこの現況調査の当時の方法の説明があるが、その後もおなじ方法によっているかどうかは不明）」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「調査対象事業所の選定、調査項目、調査の実施、集計と推計の方法、標本誤差の推定と評価などの詳細な情報は、報告書、公式ウェブサイト、その他の資料から入手できる」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「前年との差分をとっていくと、調査･集計方法の変化が追跡できる」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
@@ -4166,11 +4170,11 @@
   - 「常用労働者29人以下の事業所は、まず地理的な地区を無作為に選定し、その地区を実際に訪問して「現況調査」をおこない、その地区内に存在する事業所をすべてリストアップしたうえでそのリストから対象事業所を抽出する2段階の抽出方法をとっている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「全国調査では、これを平均賃金などの調査数値にかける比推定の方法により、母集団における平均賃金などを求めている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「2018年から全国調査の集計方法が大きく変わり、東京都の一部の事業所で他の道府県と抽出率が違っていたことについて、それを考慮した「復元」がなされるようになったほか、規模区分の境界を超えて労働者数を増減させた事業所の推計母集団労働者数への反映のさせかたも変化した」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「東京都とそれ以外との抽出率のちがいが継続していた2019年5月分まで、この方法による再集計値が作成・公表されている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「東京都とそれ以外との抽出率の差は2019年6月をもって解消したが、それまでの数値との継続に配慮して、2019年5月分までと同様の方法で集計した値を参考値として公表している（2021年3月分まで）」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「この1950年1月から、無作為に抽出した30人以上規模事業所を調査対象とし、推計母集団労働者数による比推定をおこなう集計方法を採用」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「の比推定をおこなうための補助情報をえる方法を整理し、毎月勤労統計調査からわかる労働者数変化に」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
 - 突き合わせ・推定：
+  - 「• 一般・パート別雇用指数について、新たな推計方法でも、パート比率との間には乖離が生じるのではないか」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「比により、令和９年１月以降の参考系列の推計を継続する」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「ベンチマーク更新の影響を反映しない増減差を推計 している」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「推計比率𝑟𝑖𝑁𝑒𝑤,𝑗は集計のためのウェイト」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
   - 「この点で、事業所調査から推計される「労働者数」は、通常の意味での労働者の人数ではない」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「調査対象事業所の選定、調査項目、調査の実施、集計と推計の方法、標本誤差の推定と評価などの詳細な情報は、報告書、公式ウェブサイト、その他の資料から入手できる」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「等による母集団労働者数推計値の調整（ベンチマーク更新）によって集計用ウエイト（「推計比率」」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
@@ -4182,27 +4186,26 @@
   - 「これを求める作業を「母集団労働者数推計」といい、毎月実施する」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「前月の推計母集団労働者数に、当月の毎月勤労統計調査から推計される1か月分の労働者の変動、他のデータから得られる情報を加味して、当月の母集団の労働者数を推計する」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「各集計区分について、推計母集団労働者数を、労働者数合計の調査数値で割った値」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「全国調査では、これを平均賃金などの調査数値にかける比推定の方法により、母集団における平均賃金などを求めている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「リンク・リラティブ方式によって毎月の推計を重ねていく推計母集団労働者数が実態からかけ離れていくのを防ぐため、」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「などの、全国の労働者数の全数調査データが入手できるタイミング（数年程度の周期）で推計母集団労働者数と全数調査データによる労働者数との乖離分を調整する」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「調査対象となったある月について、労働者や平均賃金、平均労働時間などを母集団について推計した値」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
 - 一次情報の探し方：
-  - 「統計不正調査問題サブセクションを切り替えます」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「統計の目的に沿って、雇用・賃金の変動に関する多くの指数について、前年同月比、前月比、季節調整済み前月比が公表される」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「「毎月勤労統計調査」の名前は「年次勤労統計調査」と対になるものである」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「毎月調査のほうだけが1947年以降も継続し、今日の毎月勤労統計調査となっている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「による事業所名簿を作成する（労働省『毎月勤労統計調査70年史』(1994)」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「第13条によれば、基幹統計の作成のために必要な事項について報告を求められた個人、法人、その他の団体は、これを拒んだり虚偽の報告をしてはならない」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「個人情報保護を理由とした報告拒否も認められていない（統計法第52条により、」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「毎月勤労統計調査は事業所を対象とする調査である」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「毎月勤労統計調査の場合、民営の事業所だけでなく、公営の事業所も、「公務」に分類されるもの（」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「毎月勤労統計調査は、雇用・賃金・労働時間等の水準を、全国についてまたは都道府県別に測定することを意図している」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「この方向で統計が利用されている例として、各種」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「毎月勤労統計調査は、」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「賃金動態統計の重要性が高まっているなか、これまでの歴史的な経過に沿って整備されてきた毎月勤労統計調査の体制ではそれにじゅうぶん対応できないことが危惧されている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「毎月勤労統計調査の集計結果は学術研究や政策立案のために分析されるほか、」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「(OECD) に定期的に送付されており、労働統計・経済統計の」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
+  - 「「毎月勤労統計調査の公表方法等の改善に関する対応」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「本資料では、第１回ＷＧの資料２としてお示しした「毎月勤労統計調査の公表方法等の改善に関する対応（案）」に」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「◼ ２．長期時系列表の利用状況等／３． e-statにおける DB表示の取り扱い」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「• 現在、更新が止まっているe-statのDB機能についても更新を検討すべき」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「4（資料出所）毎月勤労統計の「共通事業所」の賃金の実質化をめぐる論点に係る検討会報告書（令和元年９月６日）」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「毎月勤労統計調査では、標本交替やウエイト更新時に、新旧指数をそのまま接続しているため、賃金水準やその変化」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「この点に関し、統計委員会は 「『労働者全体の賃金の水準は本系列、景気指標としての賃」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「平成28年３月 24日第４回経済財政諮問会議議事要旨（西村統計委員会委員長発言抜粋）」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「しているのは、サンプルを継続して調べている継続サンプルによる指標であるので、景気を表わす統計として」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「（※）統計委員会担当室「毎月勤労統計の利用事例等に関する整理」（平成30年9月28日）」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「「毎月勤労統計：賃金データの見方」（平成30年9月）を基に考え方を整理」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「[1] 毎月勤労統計の「共通事業所」の賃金の実質化をめぐる論点に係る検討会報告書（令和元年９月６日）」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「[2]肥後雅博『賃金統計の精度向上に向けてー毎月勤労統計調査の再生への取り組みと今後の課題ー』（「フィナンシャル・レビュー」令和７年第１号）」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「○ e-Stat上に掲載されている毎月勤労統計調査の長期時系列表について、利用実績 （本年１月以降の月別ダウンロー」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「３．毎月勤労統計調査のDB機能の課題」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
 - 失敗・落とし穴：
+  - 「• サンプルサイズが小さいことなど、注意が必要」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「⚫ また、継続サンプルの賃金には、一般に、サバイバル・バイアスが存在することから、共通事業所系列は本系」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「入れ替えによる断層（サバイバル・バイアスを含むと考えられる）を補正するものではない」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
   - 「ただし、前年分の調査についての情報と最新の情報が混在している場合があるので、注意を要する」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「〔2017年12月以前は定義がちがうので注意」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「雇用統計課長の決裁を経た上でおこなわれた企画担当係長名による毎月勤労統計調査に係るシステム担当係長あて事務連絡「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成について」（2003年5月22日付）の添付文書「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成要領」は、「事業所規模500人以上の抽出単位においては、今回から全国調査でなく、東京都の一部の産業で抽出調査を行うため注意すること」としている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
@@ -4215,6 +4218,13 @@
   - 「毎月勤労統計“速報”のクセに注意: 所定内給与は高い頻度で下方修正される傾向」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「政府基幹統計、４割の２２統計に間違い 抽出方法など」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
 - 実例：
+  - 「（※）統計委員会担当室「毎月勤労統計の利用事例等に関する整理」（平成30年9月28日）」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「また、 [1]の計測結果から平均で 𝜌 = 0.97となる」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「• 例えば、令和９年１月においては 、ベンチマーク更新に伴うギャップを、前回のベンチマーク更新時点（図では令」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「• このため、就業形態別の雇用指数とパートタイム労働者比率とでは、整合性がとれない結果 となることがある」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「集団労働者数（ウェイト）を設定するが、 就業形態別にはベンチマークが存在しないため、既存の調査結果を用い」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「一般・パート別の結果がヘッドラインになるようにプレスリリース・概況の記載ぶりを見直」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「じている要因については更なる分析が必要であり、今後のWGで分析結果をお示しする」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
   - 「調査結果データサブセクションを切り替えます」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「調査・集計に関する技術的資料や結果数値はウェブサイトや報告書に掲載される」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「全体についての点検の結果、6割強に不適切な部分が見つかったとされる」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
@@ -4223,13 +4233,6 @@
   - 「ほかが具体的に活用している事例としては、つぎのようなものがある：」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「地方調査については、各都道府県のウェブサイトにおいても結果が報告される」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
   - 「また、年間および年度についての結果もウェブサイトで公開される」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「特別調査の結果は、毎年1回発表される」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「2018年末から2019年頭にかけて発覚した東京都不正抽出問題に対応するため、その影響を受ける期間についてあらためて計算した結果が公表されている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「従来の公表値では、東京都の、特に大規模の事業所の抽出率の違いが適切に反映されていなかったために誤った集計結果となっていた」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「2004年から2018年までの、再集計がおこなわれるまでに公表されていた集計結果と、それに接続させた推計母集団労働者数によって集計した2018年以降の値（2020年12月分まで）」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「毎月勤労統計調査の結果をほかの統計と組み合わせて算出した指標が公表されている」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「この時期の調査結果については、「東日本大震災に関連した特別集計」」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
-  - 「このために過去の統計との比較に問題が生じることを考慮して、新たに「共通事業所」(前年にも調査対象であった事業所のみを抽出して、現在のウエイトに固定して集計した結果) の前年同月比の集計結果を作成・公表することとした」（https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB）
 
 ## 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）（entity resolution gold standard labeled pairs evaluation precision recall manual review）
 - 文脈：同一性
@@ -4753,6 +4756,7 @@
 ## 1人あたり売上の規模別ベンチマーク（中央値と四分位・規模で山になる・帯だけでは弱い信号）（revenue per employee benchmark by company size median quartile）
 - 文脈：推定
 - 手順・やり方：
+  - 「Prospect List Filters: How to Build a List That Fits」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「The average U.S. company brings in about $375,000 per employee. A mid-size manufacturer brings in $456,000. Here are the benchmarks for 17 industries by company size, and how to move your own number.」（https://5k.co/blog/revenue-per-employee-by-industry）
   - 「, released April 2025. Revenue per employee is total receipts divided by paid employment. See the methodology notes at the end.」（https://5k.co/blog/revenue-per-employee-by-industry）
   - 「You can check this in one step. Walmart, the largest general retailer in the country, reported about」（https://5k.co/blog/revenue-per-employee-by-industry）
@@ -4767,7 +4771,6 @@
   - 「Methodology and Sources」（https://5k.co/blog/revenue-per-employee-by-industry）
   - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「Data in this article draws from SaaS Capital's annual private SaaS survey, KeyBanc Capital Markets' Private SaaS Company Survey, Bessemer Venture Partners State of the Cloud, OpenView SaaS Benchmarks, ICONIQ Growth's SaaS benchmarks research, Scale Venture Partners capital efficiency frameworks, and Carta's startup compensation and headcount data.」（https://stealthagents.com/research/startup-arr-per-employee-benchmarks-2026）
-  - 「Sources: ICONIQ Growth SaaS Benchmarks 2024; Bessemer Venture Partners State of the Cloud 2024; Scale Venture Partners Capital Efficiency Framework 2024」（https://stealthagents.com/research/startup-arr-per-employee-benchmarks-2026）
 - 突き合わせ・推定：
   - 「The AI infrastructure companies sit above even that. Epoch AI estimates Anthropic at roughly」（https://www.thesaascfo.com/arr-per-employee-benchmarks/）
   - 「peppereffect measurement, September 2026. Medians, not averages. Quartile spread on the full set: current visits per employee 38 at the 25th percentile, 135 median, 577 at the 75th. Our figures are estimated monthly organic visits, which is close to but not identical with a GA4 session count.」（https://peppereffect.com/blog/revenue-per-employee-benchmarks）
@@ -4780,8 +4783,8 @@
   - 「This metric becomes less useful at a narrow departmental level unless revenue can be credibly attributed. Sales teams may influence revenue more directly than HR or finance, so department-level comparisons need care. In most cases, it is better to use function-specific KPIs and reserve revenue per employee for the company level or business unit level.」（https://strategize.cloud/revenue-per-employee-benchmarks-by-company-size-and-industry）
 - 検索結果の抜粋：
   - 「Revenue Per Employee 2026: $130K-$249K by Stage — Jul 7, 2026 · Startup revenue per employee benchmarks for 2026: median and top-quartile figures by funding stage, sector, and headcount band, what the metric」（https://stealthagents.com/research/startup-revenue-per-employee-benchmarks）
-- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値）（statistical data revisions analysis real-time vintages revision size bias preliminary final）
 - 文脈：改訂
@@ -6873,22 +6876,23 @@
 ## アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析）（anchoring bias analyst research first number prevention）
 - 文脈：失敗
 - 手順・やり方：
-  - 「まだ、従来のやり方で消耗してるの❓ NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順｜☕️サクラ｜カフェ気分でサクッと読める3分株＆読書メモ」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「まだ、従来のやり方で消耗してるの❓ NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「本記事で紹介するのは、その問題を根本から解決する方法です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「NotebookLMの中に「10人の専門家が同時に発言する円卓会議」を構築し、あらゆる課題を多角的に分解する仕組み——その全手順を、初心者でも再現できるレベルで解説します」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「この方法で何が変わるか——具体的なイメージから始める」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「• 財務コンサルタントの視点が「値上げ幅と解約率のトレードオフをシミュレーションする方法」を示す」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「つまり——「10人の専門家の思考法・フレームワーク・優先事項」をテキストドキュメントとして書いて読み込ませれば、NotebookLMはそのドキュメントに沿って回答するようになる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「ステップ１：10人の専門家ペルソナを設計する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「施策が社内でどう受け取られるか、チームのモチベーションへの影響、変化管理の方法を考える」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「ステップ２：ペルソナドキュメントを書く」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「主な専門はPLG（プロダクト主導型成長）とコンテンツマーケティング、」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「ステップ３：NotebookLMにドキュメントを読み込ませる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「ステップ４：課題の投げ方——ここが9割の人が損しているポイント」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「発展的な使い方——円卓をさらに強化する3つのテクニック」（https://note.com/fair_godwit545/n/n1c98a48aa681）
+  - 「しっかりと外的妥当性が担保できる抽出方法を採用しているか」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ1：概念の設計図を先に作る」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ2：質問項目の“使途”を明記する」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：ワーディング／順序のバイアス対策」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ4：スケールの設計（ここ、結構奥が深い）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ5：パイロット」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ1：比較の作り込み（設計段階が8割）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ2：PAP（Pre-Analysis Plan：事前分析計画）を書く」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「固定する項目：主要KPI／副次KPI／統制共変量／除外基準／ロバストネス手順」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：分析は二段構えで」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ4：ロバストネス & 反証可能性」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ5：品質管理を二重化」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ1：母集団の定義を先に固定」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ2：抽出設計（サンプリング）をちゃんとやる」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：回収と補正」（https://note.com/structuring_labo/n/n19771a167659）
 - 突き合わせ・推定：
+  - 「定量調査であれば設計段階から母集団の推定のため調査をすることが大原則だと思いますが、」（https://note.com/structuring_labo/n/n19771a167659）
   - 「「なぜこの機能か」「誰のためか」「どう検証するか」を必ず問う」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「・「最小限（MVP）で何を検証できるか？」」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「・「この意思決定で最も重要な仮定は何か？ それは検証できるか？」」（https://note.com/fair_godwit545/n/n1c98a48aa681）
@@ -6903,8 +6907,8 @@
   - 「Liederほか：アンカリングと数値推定の研究概要（本文は購読制）」（https://gmap-taisaku.org/blog/gmap-ct-anchoring.html）
   - 「無料6問では能力判定・推定スコア・ランクは表示しません」（https://gmap-taisaku.org/blog/gmap-ct-anchoring.html）
   - 「Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)」（https://www.koji.so/docs/anchoring-bias-research）
-  - 「Propensity Score Matching and the Pruning Paradox: When Better Balance Makes Your Estimate Worse (2026)」（https://www.koji.so/docs/anchoring-bias-research）
 - 一次情報の探し方：
+  - 「しっかりと外的妥当性が担保できる抽出方法を採用しているか」（https://note.com/structuring_labo/n/n19771a167659）
   - 「実際の使用例——「採用ブランディングの強化」を円卓にかける」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「「エンジニア採用に苦戦している（月に3名応募、内定承諾率40%）」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「6ヶ月以内にエンジニア5名を採用したい」（https://note.com/fair_godwit545/n/n1c98a48aa681）
@@ -6919,39 +6923,38 @@
   - 「採用のコンピテンシーモデル、」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「・チームの採用・育成・定着に関わるリスクを先回りして指摘する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「・採用・営業・IR・採用のメッセージを一貫したブランド軸で整合させる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「「この人を採用すべきか」という判断は、職種を超えた複合的な視点が必要です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
 - 失敗・落とし穴：
+  - 「、質問順や項目の表示順がバイアスをかけてしまっていないか、」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「欠測・サンプルサイズ不足による測定誤差・選択バイアス・観測期間・再現性」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「質問順序を深く考えない → 前の質問が後の回答にバイアスをかけまくる」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ステップ3：ワーディング／順序のバイアス対策」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「→ 自分では気づかないバイアスは必ずある（とても重要）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「フレーム欠落（Coverage bias）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「選択バイアス（Selection / Self-selection）」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「バイアスとか多変量解析とか、面白いですよね」（https://note.com/structuring_labo/n/n19771a167659）
   - 「• 法務・コンプライアンスの視点が「契約上の注意点と通知義務」を確認する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「失敗①：ペルソナが薄くて全員が同じことを言う」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「失敗②：課題が抽象的すぎて提言が一般論になる」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「失敗③：同じノートブックで全く別のテーマを扱おうとする」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「・施策の失敗パターンと回避策を先に提示する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
   - 「・「作ってみたら誰も使わなかった」という失敗を構造的に防ぐ」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「社会的証明・権威バイアス・希少性の原理、」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「・「完璧を求めて動かない」という罠から引き出す」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「・リソース配分の誤りを大局的な視点で指摘する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「「この施策のリスクは？」ではなく「この施策が失敗するとしたら、最初の兆候は何か？」のように、問いの立て方を変えると出力が変わります」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「最もよくある失敗は「何でも自由に答えてください」という投げ方です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「しかし人間の認知バイアスで最も危険なのは確証バイアス——自分が信じたい情報しか集めない傾向です」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「各専門家は「なぜこの施策は失敗するか」という反証の立場から」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「③この意思決定が失敗するとしたら、最初の兆候は何か」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「自己評価の書き方とは？職種・業種別の例文や注意点、活用方法を解説」（https://hrmos.co/trend/talent-management/10187/）
 - 実例：
-  - 「・成功事例の「再現性」を作ることがCSの最重要任務」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「・顧客の成功事例を再現可能な形にパッケージ化する」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「② 業種・職種別のペルソナカスタマイズ事例」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「各シナリオの「最良の結果」と「最悪の結果」も合わせて示してください」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「PART 2｜業種別・職種別のペルソナカスタマイズ事例」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「カスタマイズ事例①｜スタートアップ創業期（シード〜シリーズA）」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「カスタマイズ事例③｜個人クリエイター・フリーランス」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「カスタマイズ事例④｜製造業・ものづくり企業」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「自分の課題だけでなく、ニュースや事例の他者の意思決定を円卓にかけることで、思考体力が鍛えられます」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「事例：〇〇社が△△という意思決定をした（ニュース記事の内容を貼り付け）」（https://note.com/fair_godwit545/n/n1c98a48aa681）
-  - 「導入企業の事例もまとめた資料はこちらからご覧ください」（https://hrmos.co/trend/talent-management/10187/）
-  - 「独自の分析を行うことでアンカリング効果を防ぎ、より客観的で信頼性の高い判断につながり、よりよい結果を得られるでしょう」（https://hrmos.co/trend/talent-management/10187/）
-  - 「Consider this practical example with ES futures:」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「All trade examples presented for compensation purposes are hypothetical and should not be expected to reflect live trading results. It is important to note that hypothetical and simulated trades do not fully represent the financial risks associated with actual trading. FjordPath, Inc makes no representation that any account will achieve profits or losses similar to those shown.」（https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention）
-  - 「実験の結果「10」と記録したグループは、国連加盟国のうちアフリカ諸国が占める割合は、平均で25%と回答しました」（https://hrmos.co/trend/talent-management/10187/）
+  - 「意思決定は不確実性の下で行われるため、Factベースだけでは不十分で、そのファクトが生成された背景まで考慮しないと将来の結果を正しく予想できません」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「誰にも将来のことは分からないため、意思決定で求められるのはFactだけに基づいた必然性ではなく、意思決定の結果どうなる可能性が高そうかという蓋然性になります」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「これは心理学の概念ですが、つまり取りたい情報が取れるような設計になっているか（または結果として取れたのか）ということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「例えば新商品のコンセプトや価格などを調査する際に、」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「リサーチの結果や解釈がファクトベースになっているかということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「よりラフに言えば、「分析の結果や解釈に思い込みや設計・設定のミスがない」ということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「リサーチで得られた結果・解釈はあくまでその限定された対象から得られた結果ですが、それを想定する母集団や時間的にどこまで一般化して適用できるかということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ここを設計から詰めておかないと、肝心の母集団や時間軸で先の将来では全く異なる結果になってしまいます」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「リサーチの設計・実査・分析・結果の解釈や一般化における制約のことです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「①意思決定の蓋然性を上げるにはどの様にすればいいのか、②腹落ちするように結果を説明するにはどうすればいいのか、この2点について考えたいと思います」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「」ってなるパターンは、クライアントに指摘された場合、やり直しがきかないため最悪なケースです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「100枚とかの結果」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「ラフに言えば、「本当にデータと結果が結びついていると言えるのか？」を詰めるということです」（https://note.com/structuring_labo/n/n19771a167659）
+  - 「分析は、やろうと思えば良い結果や恣意的な見せ方を作れてしまいます」（https://note.com/structuring_labo/n/n19771a167659）
 
 ## 市場の定義・範囲がずれた数字の照合（合算・含む・除く・狭義と広義）の実務（market definition scope mismatch reconcile figures）
 - 文脈：突き合わせ
@@ -7627,11 +7630,11 @@
 
 ## 一次資料の留保語（最大・理論上・見込み）を落とした引用で主張が反転する事例と、ファクトチェックでの確かめ方（週間と月間・総数と率のすり替え）（fact checking dropped qualifier hedge word misquote weekly vs monthly metric total vs rate swap）
 - 文脈：失敗・落とし穴
-- 手順・やり方：記載なし（読んだ23頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
-- 実例：記載なし（読んだ23頁・検索12回）
+- 手順・やり方：記載なし（読んだ24頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+- 実例：記載なし（読んだ24頁・検索12回）
 
 ## 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）（writing investment hypotheses with contemporaneous public information and scoring them at the next disclosure date）
 - 文脈：手順・やり方
@@ -10516,6 +10519,7 @@
   - 「が当該事由が生じたことを知った年月日）を第一項に規定する方法により公表するものとする」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
   - 「第三条 令第三十五条第三項に規定する財務省令で定める方法は、他のいずれの法人番号を構成する同条第一項に規定する基」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
 - 突き合わせ・推定：
+  - 「新規取引先の商号・本店所在地を法人番号公表サイトから取得した最新情報と照合」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
   - 「例えば全半角の混在や改行、空白など、突き合わせを行う際に不都合のあるデータの訂正を行います」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
   - 「さらに、割り当てた法人番号を使ってデータベース間のデータも突き合わせ、統合していきます」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
   - 「そこで今回は、gBizINFOで公開されている全法人番号のデータを取得、加工し、自前でデータ突き合わせを行う方法についてご紹介します」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
@@ -10530,29 +10534,29 @@
   - 「Notion AI で書類を作り、照合する進め方｜指示書とコードの分け方の実例」（https://gomumari.com/knowledge/koukou-data-list/）
   - 「Notion AI に書類を作らせて照合するときは、手順を Notion AI への指示書、読めば決まる処理を添付のコード、1回ごとの結果を記録のデータベースに分けます」（https://gomumari.com/knowledge/koukou-data-list/）
   - 「分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます」（https://gomumari.com/knowledge/koukou-data-list/）
-  - 「数千件の個別照合や差分の自動取り込みはAPI向きです」（https://gomumari.com/knowledge/koukou-data-list/）
 - 一次情報の探し方：
+  - 「法人番号は、①設立登記法人、②国の機関、③地廊公共団体、④これら以外の法人又は人」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「| 設立登記法人の法人番号は、登記事項証明書に記載されている会社法」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「[> 設立登記法人の基本3情報は、 原則、 設立登記完了日の16時又は伴稼働日の1 1時に公」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「I これにより、設立登記法人の基本 3情報の公表がより速や④ひになりました」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「※ 設立登記法人のフリガナは、各法人が管轄の法務局において行った次のいずれかの手続に基づく情報です」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「> 商業・法人登記の申請の際にフリガナを記載した場合」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「> 設立登記法人へは、 原則、 設立登記完了日の2稼働日後に発送します」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「※ 法人設立ワンストップサービスを利用して法人設立登記を行った法人に対しては、基本 3情報」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
+  - 「新規に法人番号を指定した法人等の情報のほか、商号又は名称及び所在地の変更や、登記」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
   - 「これがうまく動作すれば、法人名と登記住所から法人番号を検索することに応用でき、顧客リストの名寄せが簡単になると思います」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
   - 「設立登記法人への指定･･････････････････････････････ ５」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
   - 「設立登記のない法人と人格のない社団等への指定･･････ ６」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
   - 「設立登記法人の基礎番号は、商業登記法に基づき登記簿に記録される12桁の番号（会社法人等番号）です」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
   - 「設立登記法人以外の者の基礎番号は、他のいずれの法人番号の基礎番号や、いずれの会社法人等番号とも異なるよう定められ」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
   - 「登記所コード(４桁)」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「に基づく指定 会社法その他の法令の規定により設立の登記をした法人」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「（外国法人は、設立登記法人ではありません」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「○ 会社法その他の法令の規定により設立の登記をした法人（設立登記法人）に対して、法人番号を指定します」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「○ 国税庁長官は、法人番号の指定のため、法務大臣から登記情報の提供を求めることができます」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「国税庁では、提供を受けた登記情報を基に、法人番号を指定しています」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「※１ 外国法人や有限責任事業組合、投資事業有限責任組合は、設立登記法人ではありません」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「設立登記法人の法人番号（13桁）は、商業登記法に基づき登記簿に記録される12桁の番号（会社法人等」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「設立登記のない法人と人格のない社団等への指 定」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
-  - 「設立登記のない法人と人格のない社団等への指定」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
 - 失敗・落とし穴：
   - 「また、このタイミングで登録誤りや重複が分かっているものは修正しておきます」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
   - 「）及びその前に付された一桁の検査用数字（法人番号を電子計算機に入力するときに誤りのないことを確認することを」（https://www.nta.go.jp/taxes/tetsuzuki/mynumberinfo/houjinbangou/pdf/0022006-114.pdf）
   - 「弊社の導入の事例の試作では、同じ題材で、文章の指示は発注番号を3回のうち2回誤り、添付のコードは2回とも誤りませんでした」（https://gomumari.com/knowledge/koukou-data-list/）
   - 「分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます」（https://gomumari.com/knowledge/koukou-data-list/）
 - 実例：
+  - 「こちらの検索結果画面をHEI-た寺硬は、法欠 03)が規定する法人番号笠の告Xのに、 eal に提示する寺類の で ※ =」（https://www.kamakura-houjinkai.jp/joho/pdf/210816_houjinbangou.pdf）
   - 「例えば全半角の混在や改行、空白など、突き合わせを行う際に不都合のあるデータの訂正を行います」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
   - 「最後に、部分一致した法人情報を検索結果としてファイルに出力します」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
   - 「該当する法人情報が1件以下の場合はCSVファイルの一覧として、2件以上だった場合は検索対象毎に検索結果のファイルを作成することにします」（https://note.com/qkw_dgn_mtr/n/ne8b8359be4be）
@@ -10567,78 +10571,89 @@
   - 「丁目番地等の検索に当たって、例えば「三丁目」を検索する場合には「三」を算用数字の「３」に、「１番１号」を検索する場合には「１番１号」を「１－１」に置き換えて入力してください」（https://www.houjin-bangou.nta.go.jp/）
   - 「Excel の台帳を Notion へ移すには、表の形とキーを決め、型を決めてリレーションと一緒に取り込み、数式と集計を作り直してから、件数・キー・値・先頭のゼロ・空の値・リレーション・計算の結果の7つで照合します」（https://gomumari.com/knowledge/koukou-data-list/）
   - 「Notion AI で書類を作り、照合する進め方｜指示書とコードの分け方の実例」（https://gomumari.com/knowledge/koukou-data-list/）
-  - 「Notion AI に書類を作らせて照合するときは、手順を Notion AI への指示書、読めば決まる処理を添付のコード、1回ごとの結果を記録のデータベースに分けます」（https://gomumari.com/knowledge/koukou-data-list/）
 
 ## データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）（data journalism bad data guide checklist percent change percentage points inflation adjustment）
 - 文脈：検証
 - 手順・やり方：
-  - 「WEBINAR: How to Edit Data Stories in the Age of AI?」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「GitHub - Quartz/bad-data-guide: An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them. · GitHub」（https://github.com/Quartz/bad-data-guide）
-  - 「An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them.」（https://github.com/Quartz/bad-data-guide）
-  - 「Worse than a missing value is when an arbitrary value is used instead. This can be the result of a human not thinking through the implications or it can happen as the result of automated processes that simply don't know how to handle null values. In any case, if you see zeros in a series of numbers you should ask yourself if those values are really the number」（https://github.com/Quartz/bad-data-guide）
-  - 「It's very easy for false assumptions, errors or outright falsehoods to be introduced into these data collection processes. For this reason it's important that methods used be transparent. It's rare that you'll know exactly how a dataset was gathered, but indications of a problem can include numbers that」（https://github.com/Quartz/bad-data-guide）
-  - 「An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「It’s very easy for false assumptions, errors or outright falsehoods to be introduced into these data collection processes. For this reason it’s important that methods used be transparent. It’s rare that you’ll know exactly how a dataset was gathered, but indications of a problem can include numbers that」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「Worse than a missing value is when an arbitrary value is used instead. This can be the result of a human not thinking through the implications or it can happen as the result of automated processes that simply don’t know how to handle null values. In any case, if you see zeros in a series of numbers you should ask yourself if those values are really the number」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「It’s very easy for false assumptions, errors or outright falsehoods to be introduced into these data collection processes. For this reason it’s important that methods used be transparent. It’s rare that you’ll know exactly how a dataset was gathered, but indications of a problem can include numbers that」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「Just as all investigations need a process that works for everyone, so do data investigations. Knowing the process can help editors ask the right questions and backstop reporters. It’s also important (and helpful to the overall story) for all team members to understand the methodology, regardless of whether they’ll be working with the data.」（https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors）
-  - 「If you’re an editor who doesn’t use programming, you should still make sure scripts contain comments, explaining what the code does, so that another person could follow along and understand your reporter’s data and methodology.」（https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors）
-  - 「Check with experts from different sides of the issue about your methods and your findings.」（https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors）
-  - 「, but if you need to do a more complex analysis, here are some suggestions to help you figure out the best methodology:」（https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors）
-  - 「Find an expert to vet your methodology. Many are happy to help, especially once they realise you’re interested in doing a serious analysis. When the Dallas Morning News」（https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors）
+  - 「数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法 | Resixley Blog」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「数字そのものと、その数字に与えられた解釈を区別し、分母、母集団、標本、調査方法、質問文、比較期間、相関と因果などを確認する実践的な方法を提示する」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「しかし、調査対象者の抽出方法、回答者数、回答率、標本誤差を確認しなければ、本当に世論全体が変化したのか、調査上の揺れなのかを判断できない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「報道に登場する数字には、直接測定されたものと、一定の方法で推計されたものがある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「適切な抽出方法と十分な回答数があれば、一部の調査から全体の傾向をかなり正確に推定できる」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「誰に、どのような方法で聞いたかである」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「少人数でも適切に抽出された調査の方が、大人数の自由参加型アンケートより、母集団の傾向を正確に反映する場合がある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「「1万人が回答」という数字だけでなく、抽出方法を確認しなければならない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「無作為抽出とは、母集団の各対象者が、一定の確率で標本へ選ばれる方法である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「自由参加型のアンケートでは、回答するかどうかを本人が決める」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「回答者の属性を調整したり、複数の調査方法を組み合わせたりすることで、偏りを減らすことができる」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第16章 平均値は典型的な人を示すとは限らない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「順位だけでなく、評価方法、得点差、前年からの計算方法の変更を確認する必要がある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「信頼区間は、推計値がどの程度の幅を持つかを示す方法である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
 - 突き合わせ・推定：
-  - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://github.com/Quartz/bad-data-guide）
-  - 「Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.」（https://github.com/Quartz/bad-data-guide）
-  - 「Beware any data that purport to represent something that you could not possibly know. It's not data. It's somebody's estimate and it's probably wrong. Then again...it could be a story, so ask an expert to check it out.」（https://github.com/Quartz/bad-data-guide）
-  - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Beware any data that purports to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「Beware any data that purport to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
+  - 「本記事は、連載「オールドメディアとネット時代の情報検証――認知戦・データサイエンス・OSINTから読み解く誤報と偏向報道【全10回】」の第6回である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「問題は、数字が示された瞬間に、私たちが検証をやめてしまうことである」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第2章 数字は「測定」と「推計」に分けて考える」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「報道に登場する数字には、直接測定されたものと、一定の方法で推計されたものがある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「一方、世論調査、視聴率、平均所得、商品の満足度などは、社会全体の一部を調査し、全体の傾向を推計する場合が多い」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「通常は、選ばれた数百人または数千人の回答を基に、国民全体の傾向を推計している」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「推計であることは、調査が信頼できないという意味ではない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「適切な抽出方法と十分な回答数があれば、一部の調査から全体の傾向をかなり正確に推定できる」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「問題は、推計値を誤差のない確定値のように扱うことである」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「確かに、適切に抽出された標本では、回答者数が増えるほど推計の不確実性は小さくなる」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「標本調査では、母集団の一部を使って全体を推計するため、結果には一定の揺れがある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「問題は、報道が推計値の小さな差を、確定的な変化として扱うことである」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第32章 信頼区間は推計の幅を示す」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「一つの推計値だけでは、その不確実性が分からない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「信頼区間は、推計値がどの程度の幅を持つかを示す方法である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
 - 一次情報の探し方：
-  - 「A tremendous amount of data—especially government data—are only available in PDF format. If you have real, textual data inside the PDF then there are several good options for extracting them. (If you've got」（https://github.com/Quartz/bad-data-guide）
-  - 「. However, if you have Adobe Creative Cloud then you also have access to Acrobat Pro, which has an excellent feature for exporting tables in PDFs to Excel. Either solution should be able to extract most tabular data from a PDF.」（https://github.com/Quartz/bad-data-guide）
-  - 「Thanks to FOIA laws it is frequently the case that governments are required to give you data—even though they really don't want to. A very common tactic in these cases is for them to give you scans or photographs of the pages. These may be actual image files or, more likely, they will be gathered up into a PDF.」（https://github.com/Quartz/bad-data-guide）
-  - 「A tremendous amount of data—especially government data—is only available in PDF format. If you have real, textual data inside the PDF then there are several good options for extracting it. (If you’ve got」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Creative Cloud then also have access to Acrobat Pro, which has an excellent feature for exporting tables in PDFs to Excel. Either solution should be able to extract most tabular data from a PDF.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Thanks to FOIA laws it is frequently the case that governments are required to give you data—even though they really don’t want to. A very common tactic in these cases is for them to give you scans or photographs of the pages. These may be actual image files or, more likely, they will be gathered up into a PDF.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「A tremendous amount of data—especially government data—are only available in PDF format. If you have real, textual data inside the PDF then there are several good options for extracting them. (If you’ve got」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「. However, if you have Adobe Creative Cloud then also have access to Acrobat Pro, which has an excellent feature for exporting tables in PDFs to Excel. Either solution should be able to extract most tabular data from a PDF.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「Thanks to FOIA laws it is frequently the case that governments are required to give you data—even though they really don’t want to. A very common tactic in these cases is for them to give you scans or photographs of the pages. These may be actual image files or, more likely, they will be gathered up into a PDF.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「<li><a href="https://github.com/Quartz/bad-data-guide#data-are-in-a-pdf">Data are in a PDF</a></li>」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
+  - 「数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法 | Resixley Blog」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第6回では、報道で使われる統計、世論調査、割合、平均値、ランキング、グラフを読み解くためのデータリテラシーを扱う」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「統計調査を読むうえで、最も基本的な概念が母集団と標本である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「「過去最高」「過去最低」という表現でも、統計が開始された年を確認する必要がある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「具体的な事例は、統計だけでは分からない現実を理解するために重要である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「個別事例と統計は、どちらか一方を選ぶものではない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「事例は問題の内容を示し、統計は問題の規模を示す」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「しかし、公式統計にまだ表れていない問題を発見する手掛かりになることはある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第31章 統計的に有意でも重要とは限らない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「研究報道では、「統計的に有意な差が確認された」という表現が使われる」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「統計的有意性は、観察された差が偶然だけでは説明しにくいことを示すための一つの基準である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「大規模な調査では、非常に小さな差でも統計的に有意になることがある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「薬によって症状が平均0.1ポイント改善し、その差が統計的に有意でも、患者にとって意味のある改善とは限らない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第36章 統計の定義変更に注意する」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
 - 失敗・落とし穴：
+  - 「はじめに――数字は客観的に見えるからこそ、注意が必要である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「このような違いが調査結果へ影響する場合、非回答バイアスが生じる」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「標本誤差は、調査の失敗ではない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第8章 誤差の範囲以外にも調査の誤りはある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第36章 統計の定義変更に注意する」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「07:認知戦・認知バイアス」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「認知戦に負けない社会をつくる──チェックリストと認知バイアス自己点検」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「認知戦・認知バイアス・ストローマン論法──メディア、政治家、知識人が社会に及ぼす影響と対策【全7回・総合案内】」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「人はなぜ偏った報道を信じるのか―脳科学と認知バイアスで読み解く情報操作」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
   - 「You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.」（https://github.com/Quartz/bad-data-guide）
   - 「is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn't mean you shouldn't use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.」（https://github.com/Quartz/bad-data-guide）
   - 「are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.」（https://github.com/Quartz/bad-data-guide）
   - 「This problem tends to crop up in subjects where people have a strong confirmation bias. ("Just as I thought, crime is up!") Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,」（https://github.com/Quartz/bad-data-guide）
   - 「You can not possibly review every dataset you encounter with for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
   - 「is one very common mistake.) If you find those, you can be pretty sure the data was compiled or edited by hand and that is always a reason to be skeptical of it. Data that has been edited by hand is the most likely to have mistakes. This doesn’t mean you shouldn’t use it but you may need to manually correct those mistakes or otherwise account for them in your reporting.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn’t mean you shouldn’t use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「<li><a href="https://github.com/Quartz/bad-data-guide#sample-is-biased">Sample is biased</a></li>」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
-  - 「jury strikes, one of the leading experts on bias in jury selection reviewed all of the reporting teams’ findings.」（https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors）
 - 実例：
-  - 「Worse than a missing value is when an arbitrary value is used instead. This can be the result of a human not thinking through the implications or it can happen as the result of automated processes that simply don't know how to handle null values. In any case, if you see zeros in a series of numbers you should ask yourself if those values are really the number」（https://github.com/Quartz/bad-data-guide）
-  - 「may be represented in another way. For example a false」（https://github.com/Quartz/bad-data-guide）
-  - 「can help streamline the spelling correction process by suggesting close matches between inconsistent values within a column (for example, matching」（https://github.com/Quartz/bad-data-guide）
-  - 「, but really aren't. This is often the case with surveys where」（https://github.com/Quartz/bad-data-guide）
-  - 「You've got states and you need counties. You've got employers and you need employees. They gave you years, but you want months. In many cases we get data that have been aggregated too much for our purposes.」（https://github.com/Quartz/bad-data-guide）
-  - 「you're using Excel on a Mac, in which case it's」（https://github.com/Quartz/bad-data-guide）
-  - 「In the vast majority of cases your text editor or spreadsheet application will figure out the correct encoding, however, if it screws it up you could be publishing somebody's name with a weird character in the middle. Your source should be able to tell you what encoding your data are in. In the event they can't there are ways of guessing that are about fairly reliable. Ask a programmer.」（https://github.com/Quartz/bad-data-guide）
-  - 「. In this case you've got counties, but you want states or you've got months but you want years. Fortunately this is usually pretty straightforward.」（https://github.com/Quartz/bad-data-guide）
-  - 「In all of these cases the main solution is simply to identify the problem. Obviously trying to perform any analysis on a spreadsheet that has these kinds of problems will fail, sometimes for non-obvious reasons. When looking at new data for the first time it's always a good idea to ensure there aren't extra header rows or other formatting characters inserted amongst the data.」（https://github.com/Quartz/bad-data-guide）
-  - 「? There is no one definitive answer. In general, if you're going to compute aggregates on columns that are missing data, you can safely do so by filtering out the missing rows first, but be careful not to compare aggregates from two different columns where different rows were missing values! In some cases the missing values might also be legitimately interpreted as」（https://github.com/Quartz/bad-data-guide）
-  - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://github.com/Quartz/bad-data-guide）
-  - 「, where 2004 = 100). In either of these cases, 2004 may or may not be an appropriate year for comparison. It could have been an unusually high crime year.」（https://github.com/Quartz/bad-data-guide）
-  - 「seconds. This is a major red flag that something has gone wrong in the production of the data. In this particular case an error in the code I wrote caused some failures to continue counting while all other messages were being sent and received.」（https://github.com/Quartz/bad-data-guide）
-  - 「For example, the United Nations」（https://github.com/Quartz/bad-data-guide）
-  - 「P-hacking is intentionally altering the data, changing the statistical analysis, or selectively reporting results in order to have statistically significant findings. Examples of this include: stop collecting data once you have a significant result, remove observations to get a significant result, or perform many analyses and only report the few that are significant. There has been some」（https://github.com/Quartz/bad-data-guide）
+  - 「標本が母集団を適切に代表していなければ、回答者数が多くても結果は偏る」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「結果は、そのサイト利用者の意見を示していても、国民全体の意見を示しているとは限らない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「投票結果が90％の賛成でも、社会全体の90％が同じ考えとは限らない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「このような違いが調査結果へ影響する場合、非回答バイアスが生じる」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「標本調査では、母集団の一部を使って全体を推計するため、結果には一定の揺れがある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「そのため、前月41％、今月39％という結果だけで、「支持が明確に低下した」と断定できない場合がある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「世論調査の結果だけを読むのではなく、実際の質問文を確認する必要がある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第11章 選択肢の作り方が結果を変える」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「回答者に示される選択肢も、調査結果へ影響する」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「複数の集団の平均値を、そのまま足して割ると誤った結果になることがある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「「ニュースを多く見る人ほど政治的不安が強い」という調査結果があったとする」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「ある要因と結果の間に関係があるように見えても、別の要因が両方へ影響している場合がある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「しかし、重症患者同士、軽症患者同士で比較すると、病院Aの方が良い結果を出している場合がある」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「第29章 少数の事例から全体を判断しない」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
+  - 「具体的な事例は、統計だけでは分からない現実を理解するために重要である」（https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news）
 - 検索結果の抜粋：
   - 「The Quartz guide to bad data — Jul 21, 2022 · This guide presents thorough descriptions and possible solutions to many of the kinds of problems that you will encounter when working with data. Most of these problems can be solved.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
   - 「The Quartz Guide to Bad Data – Global Investigative ... — Jan 15, 2016 · This guide was written to help Quartz staff identify problems with data they report on. After publishing it on GitHub, we heard from folks in many other industries who also found it helpful, so we’re republishing it here for the benefit of all Quartz readers. The most up-to-date version of this guide can always be found on Gi」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
@@ -13022,7 +13037,7 @@
   - 「Commercial PEP databases remain more comprehensive than open alternatives but cost $20K–$100K+ annually. OpenSanctions provides a viable open-source alternative for most use cases and has rapidly closed the coverage gap since 2022.」（https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence）
   - 「7.2 Case: Uyghur Forced Labor Prevention Act (UFLPA, US 2022)」（https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence）
   - 「7.3 Case: Russia Sanctions and Component Diversion」（https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence）
-- 失敗・落とし穴：記載なし（読んだ26頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ0頁・検索12回）
 
 ## 海外メーカーの日本の子会社・販売代理店を本国の届出（米国の年次報告の子会社一覧 Exhibit 21・英国 Companies House・独 Handelsregister）で確かめる実務（verify foreign manufacturer Japan subsidiary distributor exhibit 21 companies house）
 - 文脈：会社・一次
@@ -14750,7 +14765,7 @@
   - 「、実際の成功事例は」（https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1）
   - 「他社の成功事例を学び、自社の」（https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1）
   - 「選択結果を選ぶと、ページが全面的に更新されます」（https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
 
 ## 非上場会社の与信・デューデリジェンスで、提出の遅れ・役員交代・担保設定などの信号を組み合わせて判定する実務（単独の赤信号で決めない・日本の登記と官報で代える）（private company due diligence red flags combination late filing director turnover charges）
 - 文脈：裏取り

@@ -3757,6 +3757,11 @@
 - 「1g（力価）キット×10［溶解液：日本薬局方 生理食塩液100mL、プラスチックバッグ］」（https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059989）
 - 「2g（力価）キット×10［溶解液：日本薬局方 生理食塩液100mL、プラスチックバッグ］」（https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059989）
 
+## CP GRAT-EX MFG. CO.（https://deburringtools.com/）
+- 「JIMTOF2026 第33回日本国際工作機械見本市」（https://bizexpo.jp/companies/deburringtools/products/handles-holders）
+- 「JIMTOF2026 第33回日本国際工作機械見本市に出展した企業」（https://bizexpo.jp/companies/deburringtools/products/handles-holders）
+- 「JIMTOF2026 第33回日本国際工作機械見本市」（https://bizexpo.jp/companies/deburringtools）
+
 ## Dassault Systèmes SolidWorks Corporation（https://www.3ds.com/）
 - 「Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences Perfect Consumer Product and Perfect Product Staging. The 3DEXPERIENCE platform on the cloud allows ASICS to showcase less visible parts of its products to consumers so 」（https://www.3ds.com/）
 - 「Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences」（https://www.3ds.com/insights/customer-stories/asics-personalized-shoes）
@@ -3767,6 +3772,9 @@
 - 「JIMTOF2026 第33回日本国際工作機械見本市」（https://bizexpo.jp/companies/dexcams）
 - 「発売以降、中国、インド、トルコ、韓国、メキシコ、日本、米国などに販売されてきた」（https://bizexpo.jp/companies/dexcams）
 - 「JIMTOF2026 第33回日本国際工作機械見本市に出展した企業」（https://bizexpo.jp/companies/dexcams）
+
+## DEZHOU GUANLU PRECISION MACHINERY CO. LTD.（https://www.guanludrilling.com）
+- 「Our machines has been sold to the following countries: France,Chile,Russia,Serbia,Singapore,Chile,Peru,Agentina,Mexcio,Venezuela,Bolivia,Algeria,Ecuador,South Africa,Egypt,Indonesia,India,Pillippines,Iran,Iraq,Jordan,Spain,Malaysia,Sri Lanka,Bangladesh,Ethiopia,Ukrain,Austrilia,Newsland,Canada, Paki」（https://www.guanludrilling.com/about-us）
 
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
@@ -3806,6 +3814,12 @@
 - 「Japan Haozhi Co Ltd | ImportGenius Company Profile」（https://www.importgenius.com/suppliers/japan-haozhi-co-ltd）
 - 「Related companies to Japan Haozhi Co Ltd」（https://www.importgenius.com/suppliers/japan-haozhi-co-ltd）
 - 「First spindle enterprise listed on the market」（https://haozhispindle.com/）
+
+## HCM（https://4hcm.org/）
+- 「Human Capital Management（HCM）| オラクル | Oracle 日本」（https://www.oracle.com/jp/human-capital-management/）
+- 「HCMとは、日本語で「人的資本管理」を意味し、従業員の能力やスキルを資本と捉えます」（https://hrnote.jp/contents/soshiki-hcm-20230728/）
+- 「日本のHCM市場2025年-2031年：コンポーネント別（ソリューション、サービス）、導入タイプ別（クラウド、オンプレミス）、組織規模別（中小企業、大企業）、競合状況」（https://www.globalresearch.jp/jp/jpw25d05320）
+- 「Quest Diagnostics gives 55,000 employees faster HR support with Oracle Cloud HCM AI agents」（https://www.featuredcustomers.com/vendor/oracle-cloud-hcm/case-studies）
 
 ## HD EXPO SERVİCE TOURİST (HK) LIMITED（https://gateb2b.com/）
 - 「As I mentioned earlier, whether or not there is a bathtub makes an overwhelming difference in how well you recover from fatigue at Disney. Soaking in a bathtub is the best way to relieve physical fatigue. It is also a good idea to bring bath salts from Japan. Massage your feet and arms in the bath t」（https://note.com/rose_techno/n/n27b00d9b4a84?hl=en）
@@ -3884,10 +3898,20 @@
 - 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/katilimci-listesi/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas-126693-2991）
 - 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/brand/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas）
 
+## PALMARY MACHINERY CO. LTD（）
+- 「JIMTOF2026 第33回日本国際工作機械見本市」（https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012）
+- 「現在、日本国内及び海外日系企業150社以上に、PALMARYの研削盤をご使用頂いています」（https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012）
+
 ## PASS（https://pass.securly.com/）
 - 「Web販売サービスでは、日本円で決済されます」（https://japanrailpass.net/purchase/price/）
 - 「日本国外の現地通貨における実勢価格は、引換証発行時のBSR(銀行売値)等により換算されます」（https://japanrailpass.net/purchase/price/）
 - 「日本へ来る前に下記の提携オフィスで引換証をお求めください」（https://japanrailpass.net/purchase/overseas/）
+
+## Peacock（https://www.peacocktv.com/）
+- 「Peacockを日本から見る方法【VPNでアメリカサーバーに繋げば見れる】 | VPN LIFE」（https://vpn-life.com/unblock/peacock/）
+- 「Peacockを日本から見る方法！VPNでアメリカサーバーに繋げば見れる」（https://vpn-life.com/unblock/peacock/）
+- 「日本からPeacockを見るには、」（https://vpn-life.com/unblock/peacock/）
+- 「Subsidiary of Comcast」（https://playshople.com/brands/peacock）
 
 ## QUASER MACHINE TOOLS（https://www.quaser.com/）
 - 「QUASER MACHINE TOOLS, INC.ON BEHALF(日本) 海关进出口数据 - 贸找找」（https://www.mzhaozhao.com/a/company/58fe19b03d8a5efc6a10f5eae5a838f2）

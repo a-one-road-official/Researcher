@@ -8,23 +8,18 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T02:26:45.118799+00:00",
+ "researched_at": "2026-12-03T23:52:38.274001+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
-   {
-    "url": "https://note.com/hacosco/n/n2b5b5a15c47a",
-    "status": "ok",
-    "method": "http"
-   },
    {
     "url": "https://note.com/clean_hound9453/n/n810825ede847",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/daigo_miyoshi/n/n9c0a05f59744",
+    "url": "https://note.com/hacosco/n/n2b5b5a15c47a",
     "status": "ok",
     "method": "http"
    },
@@ -44,12 +39,17 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/infosta/n/nb717c9c3c3d0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/lifeisbeautiful/n/ndce01068b20b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/everywhere30/n/n694e9cd38e39",
+    "url": "https://note.com/chizu0504/n/n66edb31bb571",
     "status": "ok",
     "method": "http"
    },
@@ -64,7 +64,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jun_celeste/n/n4013235dc427",
+    "url": "https://note.com/everywhere30/n/n694e9cd38e39",
     "status": "ok",
     "method": "http"
    },
@@ -99,7 +99,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/nice_violet4637/n/n53883f9268df",
+    "url": "https://www.nttpc.co.jp/technology/github-copilot.html",
     "status": "ok",
     "method": "http"
    },
@@ -109,17 +109,7 @@
     "method": "http"
    },
    {
-    "url": "https://gaaaon.jp/blog/best-practices-pr-generative-ai-news-analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.brainpad.co.jp/doors/contents/about_generative_ai/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nttpc.co.jp/technology/github-copilot.html",
     "status": "ok",
     "method": "http"
    },
@@ -129,7 +119,17 @@
     "method": "http"
    },
    {
+    "url": "https://baigie.me/officialblog/2025/09/03/ai_fuct/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://malna.co.jp/blog/newspaper-ai-adoption/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knowledge-hd.co.jp/ai-misinformation-fix/",
     "status": "ok",
     "method": "http"
    },
@@ -144,14 +144,14 @@
     "method": "http"
    },
    {
-    "url": "https://publicationethics.org/guidance/case/handling-article-produced-ai",
-    "status": "http_403",
+    "url": "https://community.openai.com/t/what-are-your-strategies-for-spotting-ai-writing/1150515",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.quora.com/AI-detector-is-detecting-my-work-as-100-AI-generated-Because-I-ignorantly-used-it-as-an-editing-and-grammar-tool-at-the-request-of-an-academic-advisor-The-words-concept-life-experience-in-the-already-published-piece",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://publicationethics.org/guidance/case/handling-article-produced-ai",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://libguides.northwestern.edu/ai-tools-research/evaluatingaigeneratedcontent",
@@ -159,9 +159,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.quora.com/AI-detector-is-detecting-my-work-as-100-AI-generated-Because-I-ignorantly-used-it-as-an-editing-and-grammar-tool-at-the-request-of-an-academic-advisor-The-words-concept-life-experience-in-the-already-published-piece",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -169,15 +169,15 @@
   {
    "query": "AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す） site:note.com",
    "results": [
-    "https://note.com/hacosco/n/n2b5b5a15c47a",
     "https://note.com/clean_hound9453/n/n810825ede847",
-    "https://note.com/daigo_miyoshi/n/n9c0a05f59744",
+    "https://note.com/hacosco/n/n2b5b5a15c47a",
     "https://note.com/hirokimiyano/n/ndcef31d87449",
     "https://note.com/ose_yosshy/n/n53733218661a",
     "https://note.com/consanddev2030/n/ne1fba72e75c2",
     "https://note.com/infosta/n/nb717c9c3c3d0",
     "https://note.com/shiramichi/n/n2bc2a7254dde",
     "https://note.com/yushirodesu/n/n604bcca89964",
+    "https://note.com/lisalisaann/n/n327875993d84",
     "https://note.com/toshizo2024ip/n/n4bf216028c0e"
    ],
    "engines": [
@@ -192,16 +192,16 @@
     "https://note.com/lifeisbeautiful/n/ndce01068b20b",
     "https://www.youtube.com/watch?v=u41HFnOOzng",
     "https://note.com/clean_hound9453/n/n810825ede847",
-    "https://note.com/everywhere30/n/n694e9cd38e39",
+    "https://note.com/chizu0504/n/n66edb31bb571",
     "https://note.jp/n/n25805fb74add",
     "https://note.com/kyoko_affiliate/n/n05b8c0c96d05",
-    "https://note.com/jun_celeste/n/n4013235dc427",
+    "https://note.com/everywhere30/n/n694e9cd38e39",
     "https://shinsotsu.mynavi-agent.jp/knowhow/article/id_047/",
     "https://www.koukoku.jp/service/suketto/marketer/sns/sns%E6%8A%95%E7%A8%BF%E3%81%ABai%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%8D%E3%82%BF%E7%99%BA%E6%8E%98%E3%81%AE%E5%9E%8B%EF%BD%9C%E6%A5%AD%E7%A8%AE%E5%88%A5%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2/",
-    "https://note.com/aiyoroz/n/nca6ef71c9f8b"
+    "https://note.com/noa_notexai/n/nc7a33bb3190b"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -215,13 +215,13 @@
     "https://www.bunka.go.jp/seisaku/chosakuken/pdf/93903601_01.pdf",
     "https://tenshoku.asiro.co.jp/new-graduate/150770/",
     "https://www.freee.co.jp/kb/kb-ai/getting-caught-using-chatgpt/",
-    "https://note.com/nice_violet4637/n/n53883f9268df",
     "https://www.nttpc.co.jp/technology/github-copilot.html",
-    "https://field-tech-lab.com/2026/09/21/ai-document-fact-check/",
-    "https://knowledge-hd.co.jp/ai-misinformation-fix/"
+    "https://note.com/nice_violet4637/n/n53883f9268df",
+    "https://knowledge-hd.co.jp/ai-misinformation-fix/",
+    "https://www.ai-souken.com/article/detecting-chatgpt-generated-text"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -230,14 +230,14 @@
    "query": "AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す） 事例",
    "results": [
     "https://ai-hack.co.jp/blog",
-    "https://www.youtube.com/watch?v=SftaL55LPbA",
     "https://www.youtube.com/watch?v=4qqPCaAX5s8",
     "https://www.soumu.go.jp/main_content/000820109.pdf",
-    "https://gaaaon.jp/blog/best-practices-pr-generative-ai-news-analysis",
+    "https://www.nttpc.co.jp/technology/github-copilot.html",
     "https://www.bunka.go.jp/seisaku/chosakuken/pdf/93903601_01.pdf",
     "https://www.brainpad.co.jp/doors/contents/about_generative_ai/",
-    "https://www.nttpc.co.jp/technology/github-copilot.html",
     "https://markezine.jp/article/detail/77945",
+    "https://www.youtube.com/watch?v=udEQ2ocQkrs",
+    "https://baigie.me/officialblog/2025/09/03/ai_fuct/",
     "https://malna.co.jp/blog/newspaper-ai-adoption/"
    ],
    "engines": [
@@ -251,17 +251,17 @@
    "results": [
     "https://www.wiley.com/en-us/publishing/article/ai-guidelines",
     "https://www.eastcentral.edu/free/ai-faculty-resources/detecting-ai-generated-text/",
+    "https://community.openai.com/t/what-are-your-strategies-for-spotting-ai-writing/1150515",
     "https://publicationethics.org/guidance/case/handling-article-produced-ai",
-    "https://www.quora.com/AI-detector-is-detecting-my-work-as-100-AI-generated-Because-I-ignorantly-used-it-as-an-editing-and-grammar-tool-at-the-request-of-an-academic-advisor-The-words-concept-life-experience-in-the-already-published-piece",
     "https://libguides.northwestern.edu/ai-tools-research/evaluatingaigeneratedcontent",
-    "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+    "https://www.quora.com/AI-detector-is-detecting-my-work-as-100-AI-generated-Because-I-ignorantly-used-it-as-an-editing-and-grammar-tool-at-the-request-of-an-academic-advisor-The-words-concept-life-experience-in-the-already-published-piece",
     "https://kneopen.com/kne-clues/how-to-detect-ai-use-in-academic-papers/",
-    "https://lib.guides.umd.edu/AI/what-AI-gets-wrong",
+    "https://www.facebook.com/groups/NorthSouthUniversityNSU/posts/29129107616716777/",
     "https://casrai.org/guides/how-to-detect-ai-generated-text-in-academic-writing",
     "https://www.researchgate.net/publication/385392726_Identifying_AI-Generated_Research_Papers_Methods_and_Considerations"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -269,38 +269,39 @@
   {
    "query": "site:note.com AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す）",
    "results": [
-    "https://note.com/pharma_insight/n/n883419105c1b",
-    "https://note.com/calm_iguana9410/n/n170885cb582b",
-    "https://note.com/tsunobuchi/n/nb2b50580f7ec",
-    "https://note.com/hacosco/n/n2b5b5a15c47a",
-    "https://note.com/mochitaro_o/n/n072207ac7bce",
-    "https://note.com/shun2940/n/n26710b3318e1",
-    "https://note.com/alpacapc/n/n7f40479c2194",
-    "https://note.com/shiki__note/n/nf4799d9351fc",
     "https://note.com/clean_hound9453/n/n810825ede847",
-    "https://note.com/chatgpt4graph/n/nc245e5160b71"
+    "https://note.com/shiramichi/n/n2bc2a7254dde",
+    "https://note.com/daigo_miyoshi/n/n9c0a05f59744",
+    "https://note.com/hacosco/n/n2b5b5a15c47a",
+    "https://note.com/kagawatomo/n/n4b2f8f204d70",
+    "https://note.com/hirokimiyano/n/ndcef31d87449",
+    "https://note.com/lisalisaann/n/n327875993d84",
+    "https://note.com/ose_yosshy/n/n53733218661a",
+    "https://note.com/toshizo2024ip/n/n4bf216028c0e",
+    "https://note.com/comix_ceo162230/n/n82d8489b2c87"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "site:x.com AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す）",
    "results": [
-    "https://x.com/ai_jitan/article/2090194196737171862",
-    "https://x.com/masahirochaen/status/2098240730972168378",
-    "https://x.com/MakeAI_CEO/article/2084991158426755538",
-    "https://x.com/MakeAI_CEO/article/2088771807704956960",
-    "https://x.com/masahirochaen/status/1832270568177201217",
-    "https://x.com/i/trending/2088296733834932261",
-    "https://x.com/i/trending/2123993667249504678",
-    "https://x.com/alhincjp/status/2127259537115947120",
-    "https://x.com/madogiwacowork/article/2099256115603341429",
-    "https://x.com/evelyn_mawuli/status/2056943180814360744"
+    "https://x.com/masahirochaen/status/2073548158270144705",
+    "https://x.com/masahirochaen/status/2123973071791177973",
+    "https://x.com/masahirochaen",
+    "https://x.com/masahirochaen/status/2070263514867147147",
+    "https://x.com/masahirochaen/status/2122479089135325613",
+    "https://x.com/masahirochaen/status/2073312583118155931",
+    "https://x.com/masahirochaen/status/2049089824922222697",
+    "https://x.com/masahirochaen/status/2109796091151683799",
+    "https://x.com/masahirochaen/status/2127364670906663113",
+    "https://x.com/masahirochaen/status/2099633570205806866"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -310,17 +311,17 @@
    "results": [
     "https://www.linkedin.com/help/linkedin/answer/a5438538?lang=ja-JP",
     "https://cn.linkedin.com/company/nttdata",
-    "https://jp.linkedin.com/posts/hidetoshitakano_%E9%9D%A2%E6%8E%A5%E3%81%AE%E5%8D%8A%E5%88%86%E3%81%8C%E5%A4%9C%E3%81%A8%E6%97%A9%E6%9C%9D%E3%81%AB%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F-shift%E3%81%95%E3%82%93%E3%81%8Cai%E9%9D%A2%E6%8E%A5%E3%81%AE%E5%AE%9F%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%85%AC%E9%96%8B-activity-7514116193528623104-Z9qU",
     "https://www.linkedin.com/company/jitera",
-    "https://www.linkedin.com/posts/nttdata_nttdata-innovation-advancedtech-activity-7471102018829524992-JIvF",
     "https://jp.linkedin.com/posts/hidetoshitakano_ai%E3%81%A7%E4%BB%95%E4%BA%8B%E3%81%AF%E7%84%A1%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%8B-%E3%81%93%E3%81%AE%E5%95%8F%E3%81%84%E3%81%AB%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E3%81%AEir%E8%B3%87%E6%96%99%E3%81%A7%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89%E7%AD%94%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE%E3%82%92-activity-7452151541639290880-eO0m",
-    "https://jp.linkedin.com/posts/hardmaru_sakana-ai%E3%81%AE%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%96%E7%95%8C%E3%81%AEai%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E3%81%AF%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E7%B1%B3%E5%9B%BD%E3%81%A8%E4%B8%AD%E5%9B%BD%E3%81%AB%E9%9B%86%E4%B8%AD%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-activity-7400778330708463616-NBU-",
-    "https://jp.linkedin.com/pulse/why-only-5-enterprises-win-generative-ai-projects-1fhdc?tl=ja",
+    "https://jp.linkedin.com/posts/hidetoshitakano_ai%E3%81%AB%E4%BB%95%E4%BA%8B%E3%82%92%E5%A5%AA%E3%82%8F%E3%82%8C%E3%82%8B%E3%81%AE%E3%81%AF%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E6%96%B9%E3%81%A0%E3%81%A3%E3%81%9F-%E4%BB%8A%E6%9C%9D%E3%81%AE%E6%97%A5%E7%B5%8C%E3%82%92%E8%A6%8B%E3%81%A6%E6%80%9D%E3%82%8F%E3%81%9A-activity-7388091363977789440-MYsT",
+    "https://www.linkedin.com/posts/nttdata_nttdata-innovation-advancedtech-activity-7471102018829524992-JIvF",
     "https://jp.linkedin.com/pulse/%E4%B8%96%E7%95%8C%E7%9A%84ai%E4%BC%9A%E8%AD%B0%E3%81%A7%E8%A9%95%E4%BE%A1%E3%81%95%E3%82%8C%E3%81%9F%E3%83%9E%E3%83%AB%E3%83%81%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%9E%8B%E7%94%9F%E6%88%90ai%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E7%A0%94%E7%A9%B6honda%E7%8B%AC%E8%87%AA%E3%81%AE%E4%BC%81%E6%A5%AD%E6%96%87%E5%8C%96%E3%83%AF%E3%82%A4%E3%82%AC%E3%83%A4%E3%81%8B%E3%82%89%E7%9D%80%E6%83%B3-honda-xtole",
-    "https://jp.linkedin.com/posts/hidetoshitakano_ai%E3%81%AB%E4%BB%95%E4%BA%8B%E3%82%92%E5%A5%AA%E3%82%8F%E3%82%8C%E3%82%8B%E3%81%AE%E3%81%AF%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%AB%E3%83%A9%E3%83%BC%E3%81%AE%E6%96%B9%E3%81%A0%E3%81%A3%E3%81%9F-%E4%BB%8A%E6%9C%9D%E3%81%AE%E6%97%A5%E7%B5%8C%E3%82%92%E8%A6%8B%E3%81%A6%E6%80%9D%E3%82%8F%E3%81%9A-activity-7388091363977789440-MYsT"
+    "https://jp.linkedin.com/pulse/why-only-5-enterprises-win-generative-ai-projects-1fhdc?tl=ja",
+    "https://nz.linkedin.com/company/nttdata?trk=ppro_cprof",
+    "https://jp.linkedin.com/pulse/how-ai-supercharging-chip-design-workflows-synopsys-9ddqc?tl=ja"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -328,19 +329,19 @@
   {
    "query": "site:facebook.com AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す）",
    "results": [
-    "https://www.facebook.com/casterjp/videos/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%AF%E8%AA%AD%E3%82%80%E3%81%8B%E3%82%89ai%E3%81%AB%E8%A6%81%E7%B4%84%E3%81%95%E3%81%9B%E3%82%8B%E6%99%82%E4%BB%A3%E3%81%B8-%E6%95%B0%E5%B9%B4%E5%89%8D%E3%81%A8%E6%AF%94%E3%81%B9%E3%81%A6%E7%9A%86%E3%81%95%E3%82%93%E3%81%AE%E6%83%85%E5%A0%B1%E5%8F%8E%E9%9B%86%E3%81%AF%E3%81%A9%E3%81%86%E5%A4%89%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B-%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AD%E3%83%A3%E3%82%B9%E3%82%BF%E3%83%BC%E4%BB%A3%E8%A1%A8%E3%81%AE%E4%B8%AD%E5%B7%9D%E3%81%8C%E5%AE%9F%E8%B7%B5%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E6%9C%80%E6%96%B0%E3%81%AEai%E6%83%85%E5%A0%B1%E5%8F%8E%E9%9B%86/1000677595772538/",
-    "https://www.facebook.com/HidetoshiTakano/posts/ai%E3%81%A7%E4%BB%95%E4%BA%8B%E3%81%AF%E7%84%A1%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%8B-%E3%81%93%E3%81%AE%E5%95%8F%E3%81%84%E3%81%AB%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E3%81%AEir%E8%B3%87%E6%96%99%E3%81%A7%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89%E7%AD%94%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE%E3%82%92%E7%A7%81%E3%81%AF%E5%88%9D%E3%82%81%E3%81%A6%E8%A6%8B%E3%81%9Fshift2026%E5%B9%B48%E6%9C%88%E6%9C%9F-%E7%AC%AC2%E5%9B%9B%E5%8D%8A%E6%9C%9F%E6%B1%BA%E7%AE%97%E8%B3%87%E6%96%99-6%E3%83%9A%E3%83%BC%E3%82%B8%E7%9B%AE%E3%82%92%E9%96%8B%E3%81%84%E3%81%9F/10164393305092459/",
+    "https://ja-jp.facebook.com/business/help/1010479435004531",
     "https://www.facebook.com/JAAAofficial/",
     "https://www.facebook.com/takaichisanae/posts/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABai%E9%96%A2%E9%80%A3%E4%BC%81%E6%A5%AD%E3%81%A8%E3%81%AE%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E4%BC%9A1-%E6%9C%AC%E6%97%A5%E5%8D%88%E5%89%8Dugo%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEtelexistence%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEgroove-x%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9F%E3%83%8D%E3%83%99%E3%82%A2%E3%83%9F%E3%83%84%E3%83%9F%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEnoetra%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/1501199068772408/",
     "https://www.facebook.com/autifyhq/posts/ai%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%9F%E3%82%82%E3%81%AE%E3%82%92ai%E3%81%8C%E6%A4%9C%E8%A8%BC%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B-ai%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%A7%E9%96%8B%E7%99%BA%E3%81%8C%E9%80%9F%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%BB%E3%81%A9%E3%83%86%E3%82%B9%E3%83%88%E3%81%8C%E6%AC%A1%E3%81%AE%E3%83%9C%E3%83%88%E3%83%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%81%AB-%E8%A6%81%E4%BB%B6-%E3%83%86%E3%82%B9%E3%83%88%E8%A8%AD%E8%A8%88-%E5%AE%9F%E8%A1%8C-%E4%B8%8D%E5%85%B7%E5%90%88%E5%88%86%E6%9E%90%E3%81%BE%E3%81%A7ai%E3%81%8C%E4%B8%80%E6%B0%97%E9%80%9A%E8%B2%AB%E3%81%A7%E5%9B%9E%E3%81%99/1589829196270689/",
-    "https://www.facebook.com/honken1970/posts/%E6%96%B0%E9%80%A3%E8%BC%89%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88-%E6%9C%AC%E3%81%AE%E7%A0%94%E7%A9%B6%E7%A4%BEnote%E3%81%A7ai%E3%81%A8%E6%9C%AC%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%AE%E9%85%8D%E4%BF%A1%E3%82%92%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F-%E7%94%9F%E6%88%90ai%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E6%9C%AC%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E5%A3%B2%E3%82%8A%E6%96%B9%E8%AA%AD%E3%81%BE%E3%82%8C%E6%96%B9%E3%81%AF%E5%A4%A7%E3%81%8D%E3%81%8F%E5%A4%89%E3%82%8F%E3%82%8A%E5%A7%8B%E3%82%81%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E4%B8%80%E6%96%B9%E3%81%A7%E7%B7%A8%E9%9B%86%E8%80%85/1618005190329171/",
-    "https://www.facebook.com/ZestSchedule/videos/%E9%96%8B%E7%99%BA%E6%9C%AC%E9%83%A8%E9%95%B7%E3%81%B8%E7%AA%81%E6%92%83%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E3%81%AA%E3%82%93%E3%81%A8%E4%BB%8A%E5%9B%9E%E3%81%AF%E9%96%8B%E7%99%BA%E6%9C%AC%E9%83%A8%E9%95%B7%E3%81%B8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E5%85%88%E6%97%A5%E7%99%BA%E8%A1%A8%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E7%94%9F%E6%88%90ai%E3%81%AE%E6%B4%BB%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%8A%E8%A9%B1%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A/1509273190546068/",
     "https://www.facebook.com/takaichisanae/posts/%E7%8F%BE%E5%9C%A8%E5%9F%BA%E7%A4%8E%E7%A7%91%E5%AD%A6%E3%81%AE%E6%88%90%E6%9E%9C%E3%81%8C%E4%B8%80%E6%B0%97%E3%81%AB%E7%A4%BE%E4%BC%9A%E5%AE%9F%E8%A3%85%E3%81%95%E3%82%8C%E6%96%B0%E3%81%9F%E3%81%AA%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%E7%A7%91%E5%AD%A6%E3%81%A8%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AE%E8%BF%91%E6%8E%A5%E5%8C%96%E3%81%A8%E3%82%82%E8%A8%80%E3%81%88%E3%82%8B%E6%96%B0%E3%81%9F%E3%81%AA%E6%99%82%E4%BB%A3%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E4%B8%96%E7%95%8C%E3%81%A7%E3%81%AF%E6%9C%89%E5%8A%9B%E4%BC%81%E6%A5%AD%E3%81%8C%E5%85%88%E7%AB%AF%E6%8A%80%E8%A1%93%E3%81%AB%E5%B7%A8%E9%A1%8D%E3%81%AE%E6%8A%95%E8%B3%87%E7%AB%B6/1423078746584441/",
-    "https://www.facebook.com/ExaWizards/posts/dx%E3%82%B3%E3%83%A9%E3%83%A0-%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AEai%E7%94%9F%E6%88%90ai%E6%B4%BB%E7%94%A8%E4%BA%8B%E4%BE%8B13%E9%81%B8-2025%E5%B9%B4%E7%89%88%E5%B0%8E%E5%85%A5%E5%8A%B9%E6%9E%9C%E8%AA%B2%E9%A1%8C%E3%81%BE%E3%81%A7%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC-57-ai%E5%B0%8E%E5%85%A5%E3%81%AE%E5%A4%B1%E6%95%97%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B35%E9%81%B8-%E6%88%90%E5%8A%9F%E4%BA%8B%E4%BE%8B%E3%81%A0%E3%81%91%E3%81%98%E3%82%83%E3%81%AA%E3%81%8F-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E5%A4%B1%E6%95%97%E3%82%82%E7%9F%A5%E3%81%A3/1357760819700711/",
-    "https://ja-jp.facebook.com/business/help/1010479435004531"
+    "https://www.facebook.com/hcm.jinjer/",
+    "https://www.facebook.com/HidetoshiTakano/posts/ai%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E8%89%B2%E3%80%85%E8%A9%A6%E3%81%97%E3%81%9F%E3%81%8C%E7%B5%90%E5%B1%80%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%9B%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84-%E3%81%9D%E3%81%86%E8%A8%80%E3%81%86%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AF%E6%84%8F%E5%A4%96%E3%81%A8%E5%A4%9A%E3%81%84-%E6%9C%80%E8%BF%91ai%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E3%81%AB%E3%83%8F%E3%83%9E%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B-%E9%9D%A2%E7%99%BD%E3%81%8F%E3%81%A6%E5%A4%9C%E4%B8%AD%E3%81%BE%E3%81%A7%E3%82%84%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%84%E4%BD%93%E3%81%AF%E3%83%9C%E3%83%AD%E3%83%9C%E3%83%AD%E3%81%A0%E3%82%84/10164443390587459/",
+    "https://www.facebook.com/takaichisanae/posts/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABai%E9%96%A2%E9%80%A3%E4%BC%81%E6%A5%AD%E3%81%A8%E3%81%AE%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E4%BC%9A4-%E3%83%9F%E3%83%8D%E3%83%99%E3%82%A2%E3%83%9F%E3%83%84%E3%83%9F%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AE%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E4%BC%9A%E9%95%B7ceo%E3%81%AE%E8%B2%9D%E6%B2%BC-%E7%94%B1%E4%B9%85-%E6%A7%98%E3%81%8B%E3%82%89%E3%81%AF%E8%87%AA%E7%A4%BE%E9%96%8B%E7%99%BA%E3%81%AE%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%83%8F%E3%83%B3%E3%83%89%E3%82%92%E5%AE%9F%E6%BC%94%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8F%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB%E4%BB%A5%E4%B8%8B%E3%81%AE%E3%81%8A/1501204598771855/",
+    "https://www.facebook.com/takaichisanae/posts/%E6%9C%AC%E6%97%A518%E6%99%82%E3%81%8B%E3%82%89%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E4%BF%82%E9%96%A3%E5%83%9A%E4%BC%9A%E8%AD%B0%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%88%91%E3%81%8C%E5%9B%BD%E3%81%AE%E4%BC%81%E6%A5%AD%E3%81%AA%E3%81%A9%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E7%9B%B8%E6%AC%A1%E3%81%90%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%AA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E8%A2%AB%E5%AE%B3%E3%81%AA%E3%81%A9%E3%81%8C%E5%A4%9A%E6%95%B0%E7%94%9F%E3%81%98%E3%81%A6%E3%81%84/1482963790595936/",
+    "https://www.facebook.com/NTTDATAJapan/posts/ntt%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AF%E6%96%B0%E3%81%9F%E3%81%ABintelligence-to-impact%E3%82%92%E6%8E%B2%E3%81%92%E3%81%BE%E3%81%99%E3%81%AE%E6%96%B0%E3%81%97%E3%81%84%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%8C%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99-%E4%BA%BA%E3%81%AE%E7%9F%A5%E8%A6%8B%E3%82%84%E3%83%87%E3%83%BC%E3%82%BFai%E3%81%AA%E3%81%A9%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99in/1440282604908399/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -350,51 +351,49 @@
    "results": [
     "https://note.com/shacho_ai_hisho/n/ne87328ff2d58",
     "https://note.com/kagemusha_ai/n/n59758bbb5fc0",
-    "https://note.com/yuichiokada/n/n3e1da8a22a1a",
+    "https://note.com/seo_tips/n/nfcff60f80652",
     "https://note.com/gyokuto15/n/nc6794e380236",
-    "https://note.com/comix_ceo162230/n/n82d8489b2c87",
+    "https://note.com/rk611/n/nf22e638593aa",
     "https://emanet.jp/column/ai-public-correction/",
-    "https://flagout.co.jp/ai-article-fact-check/",
-    "https://lel-japan.co.jp/ai-article-fact-check/",
-    "https://note.com/aiyoroz/n/nca6ef71c9f8b",
-    "https://note.com/nahouemura/n/n9e519ef21b17"
+    "https://note.com/yuichiokada/n/n3e1da8a22a1a",
+    "https://www.hanano-ya.jp/ai-search/lab/howto/fix-ai-answer-errors/",
+    "https://ascii.jp/elem/000/004/401/4401823/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 9
   },
   {
    "query": "AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す） X 投稿",
    "results": [
-    "https://www.youtube.com/watch?v=_4kPColubY8",
+    "https://www.youtube.com/watch?v=DRmvVR6BorQ",
+    "https://www.youtube.com/watch?v=9j3zhdzQrjY",
+    "https://x.com/tetumemo",
     "https://baigie.me/officialblog/2025/09/03/ai_fuct/",
-    "https://www.youtube.com/watch?v=lsZnE0IXYjk",
-    "https://www.instagram.com/p/Df29BQckyOy/",
-    "https://cosmopier.com/cp-ai-lab/",
     "https://markezine.jp/article/detail/77945",
+    "https://cosmopier.com/cp-ai-lab/",
+    "https://internet.watch.impress.co.jp/docs/yajiuma/2124042.html",
     "https://www.bunka.go.jp/seisaku/chosakuken/pdf/93903601_01.pdf",
-    "https://www.soumu.go.jp/main_content/000820109.pdf",
-    "https://x.com/BIJapan/status/1674710634783703040",
-    "https://agi.webmarks.co.jp/articles/x-post-fact-truth-verification/"
+    "https://qiita.com/newshub/items/c71bb77e77841fb20a71",
+    "https://library.libecity.com/articles/01M696XFWFC4A5AQPSFBEEVCXS"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "how to identify AI-generated research reports and handle sources without corrections policy site:linkedin.com",
    "results": [
     "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/how-to-fact-check-ai-outputs/",
     "https://www.linkedin.com/pulse/why-human-writing-gets-flagged-ai-what-do-next-phrasly-ai-gemle",
-    "https://www.linkedin.com/posts/prof-todd-austin_research-publication-aitools-activity-7397001188879036416-EeS9",
     "https://www.linkedin.com/posts/emmanueltsekleves_i-tested-12-ai-writing-tools-over-3-months-activity-7380218818280824832-eN8_",
-    "https://www.linkedin.com/posts/abhishek-gupta-vkardz_breaking-claude-can-now-research-like-activity-7511235965852524544-Lqyn",
-    "https://www.linkedin.com/top-content/science/ai-in-scientific-research/how-to-use-ai-for-research-without-plagiarism/",
+    "https://www.linkedin.com/posts/prof-todd-austin_research-publication-aitools-activity-7397001188879036416-EeS9",
     "https://www.linkedin.com/posts/dr-faheem-ullah_phd-research-ai-activity-7417505870957252608-hkeO",
+    "https://www.linkedin.com/pulse/7-best-ai-literature-review-tools-scientific-research-irfan--fjagf",
+    "https://www.linkedin.com/posts/zoe-darm%C3%A9-a8661a4_3-3-3-3-what-struck-me-is-that-it-doesnt-activity-7490886203618058240-XqrY",
     "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/how-to-verify-ai-summaries-against-research-papers/",
     "https://www.linkedin.com/top-content/technology/ai-language-processing/how-to-detect-ai-generated-responses/",
     "https://www.linkedin.com/posts/andreas-kokkinis-a1b72688_ai-slop-finding-its-way-to-phd-research-proposals-activity-7513643001869488129-kHK7"
@@ -414,6 +413,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-08T00:52:33.110067+00:00"
 }

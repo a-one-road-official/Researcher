@@ -8,9 +8,99 @@
  ],
  "context": "失敗",
  "kind": "market",
- "researched_at": "2026-12-02T00:55:20.154367+00:00",
+ "researched_at": "2026-12-04T00:08:48.390655+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ1：概念の設計図を先に作る",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ2：質問項目の“使途”を明記する",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ3：ワーディング／順序のバイアス対策",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ4：スケールの設計（ここ、結構奥が深い）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ5：パイロット",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ1：比較の作り込み（設計段階が8割）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ2：PAP（Pre-Analysis Plan：事前分析計画）を書く",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "固定する項目：主要KPI／副次KPI／統制共変量／除外基準／ロバストネス手順",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ3：分析は二段構えで",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ4：ロバストネス & 反証可能性",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ5：品質管理を二重化",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ1：母集団の定義を先に固定",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ2：抽出設計（サンプリング）をちゃんとやる",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ3：回収と補正",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "まだ、従来のやり方で消耗してるの❓ NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順｜☕️サクラ｜カフェ気分でサクッと読める3分株＆読書メモ",
     "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
@@ -320,6 +410,12 @@
   ],
   "一次情報の探し方": [
    {
+    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
     "quote": "実際の使用例——「採用ブランディングの強化」を円卓にかける",
     "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
     "pass": 3,
@@ -434,7 +530,601 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "実例": [
+   {
+    "quote": "意思決定は不確実性の下で行われるため、Factベースだけでは不十分で、そのファクトが生成された背景まで考慮しないと将来の結果を正しく予想できません",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "誰にも将来のことは分からないため、意思決定で求められるのはFactだけに基づいた必然性ではなく、意思決定の結果どうなる可能性が高そうかという蓋然性になります",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "これは心理学の概念ですが、つまり取りたい情報が取れるような設計になっているか（または結果として取れたのか）ということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "例えば新商品のコンセプトや価格などを調査する際に、",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "リサーチの結果や解釈がファクトベースになっているかということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "よりラフに言えば、「分析の結果や解釈に思い込みや設計・設定のミスがない」ということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "リサーチで得られた結果・解釈はあくまでその限定された対象から得られた結果ですが、それを想定する母集団や時間的にどこまで一般化して適用できるかということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ここを設計から詰めておかないと、肝心の母集団や時間軸で先の将来では全く異なる結果になってしまいます",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "リサーチの設計・実査・分析・結果の解釈や一般化における制約のことです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "①意思決定の蓋然性を上げるにはどの様にすればいいのか、②腹落ちするように結果を説明するにはどうすればいいのか、この2点について考えたいと思います",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "」ってなるパターンは、クライアントに指摘された場合、やり直しがきかないため最悪なケースです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "100枚とかの結果",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ラフに言えば、「本当にデータと結果が結びついていると言えるのか？」を詰めるということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "分析は、やろうと思えば良い結果や恣意的な見せ方を作れてしまいます",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "・成功事例の「再現性」を作ることがCSの最重要任務",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・顧客の成功事例を再現可能な形にパッケージ化する",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "② 業種・職種別のペルソナカスタマイズ事例",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各シナリオの「最良の結果」と「最悪の結果」も合わせて示してください",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PART 2｜業種別・職種別のペルソナカスタマイズ事例",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "カスタマイズ事例①｜スタートアップ創業期（シード〜シリーズA）",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "カスタマイズ事例③｜個人クリエイター・フリーランス",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "カスタマイズ事例④｜製造業・ものづくり企業",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "自分の課題だけでなく、ニュースや事例の他者の意思決定を円卓にかけることで、思考体力が鍛えられます",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "事例：〇〇社が△△という意思決定をした（ニュース記事の内容を貼り付け）",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "導入企業の事例もまとめた資料はこちらからご覧ください",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "独自の分析を行うことでアンカリング効果を防ぎ、より客観的で信頼性の高い判断につながり、よりよい結果を得られるでしょう",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Consider this practical example with ES futures:",
+    "url": "https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "All trade examples presented for compensation purposes are hypothetical and should not be expected to reflect live trading results. It is important to note that hypothetical and simulated trades do not fully represent the financial risks associated with actual trading. FjordPath, Inc makes no representation that any account will achieve profits or losses similar to those shown.",
+    "url": "https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "実験の結果「10」と記録したグループは、国連加盟国のうちアフリカ諸国が占める割合は、平均で25%と回答しました",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "その結果、数字を提示した場合に比べ、意味情報のみを提示した場合のアンカリング効果は非常に弱いことが分かりました",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、待ち合わせに20分遅刻してしまうとします",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "事前に「20分くらい遅れそう」と伝えておく場合と「30分くらい遅れそう」と伝えておく場合では、どちらも結果としては同じ「20分の遅刻」にも関わらず、「30分くらい遅れそう」と伝えた場合の方が「30分」がアンカーとなり10分早く到着した事になり「30分遅れると言っていたのに、急いできてくれた」と印象が良くなることがあります",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、株式投資の銘柄を決める際に、過去の株価がアンカーになるケースです",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "そのため、リスクを過小評価しすぎたり、過度な期待を抱いてしまったりして失敗するケースがあります",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "商品ラインナップにアンカリング効果を活用するケースもあります",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "中間の「竹」をアンカーにすることで「松」と「梅」を比較しやすくなり、結果的に「竹」を購入してもらう心理操作です",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "三菱重工業株式会社、川崎重工業株式会社、キリンホールディングス株式会社など、どのような効果が得られたのか分かる事例をご紹介中",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【事例付き】タレントマネジメントとは？目的、システム導入や比較・活用方法",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "キリンホールディングス株式会社、三菱重工業株式会社、川崎重工業株式会社など、どのような効果が得られたのか分かる事例をご紹介中",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この結果、AグループのほうがBグループよりも手術を選択する医師が多いという結果が出ました",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば「朝起きる」という行動を見た後に、その後の行動である「歯磨き」を無意識に認識するなどがあります",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "具体的には「どのような結果を得たいのか」と「誰に対してアンカリング効果を働かせたいのか」を決めることが不可欠です",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "結果を踏まえて戦略を見直し、必要に応じて適切なアンカーを見つけていくとよいでしょう",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "独自ケース：先に提示された100万円をどう扱うか",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "作業量から積み上げる独自ケースで、参考値と根拠を分け、確証バイアス・埋没費用との違いを図解します",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本記事は見積もり判断を練習する独自の架空ケースで、実験による効果の大きさを示したものではありません",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "編集部独自のケースで、実験の測定結果ではありません",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "前回100万円から10%引いた90万円は、提示額を調整した結果です",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "積み上げた5万円は、このケースで定義した費用です",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事の図・数値・ケースは編集部独自の学習用です",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to Create a Customer Feedback Form (with Examples)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Customer Feedback Questions: 60+ Examples by Lifecycle Stage",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Sampling Bias: Types, Examples, and How to Avoid It",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Negative Case Analysis: How to Use the Participants Who Don't Fit",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Nominal Group Technique: Steps, Examples and When to Use It",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Focus Group Questions: 50+ Examples and How to Write Them",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The Case Definition: The Decision That Fixes or Breaks Every Issue Count (2026)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to Write Usability Test Tasks and Scenarios (With Examples)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Survey Question Types: The Complete Guide to 14 Question Types with Examples (2026)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "User Persona Template: 7 Free Templates and Examples for Product Teams (2026)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "What Is Qualitative Research? Methods, Examples, and How AI Changes It",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Case Study Research: The Complete Methodology Guide for UX and Product Teams (2026)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Primary vs. Secondary Research: Differences, Examples, and When to Use Each",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "System Usability Scale (SUS): Complete Guide with Calculator, Benchmarks & Examples",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "User Research Goals and Objectives: A Complete Guide with Examples",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ハカセの調査ラボ on X: \"「今だけ半額」でつい買ってない？ 最初の数... 「今だけ半額」でつい買ってない？ 最初の数字に引っ張られる心理 続きは YouTube「ハカセの調査ラボ」で youtu.be/0A_hOPoVZ2s #心理学 #アンカリング #行動経済学 ☆本編 「定価1万円が今だけ5千円」は本当にお得？",
+    "url": "https://x.com/hakasechosalab/status/2116527624482947200",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "定量調査であれば設計段階から母集団の推定のため調査をすることが大原則だと思いますが、",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "「なぜこの機能か」「誰のためか」「どう検証するか」を必ず問う",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・「最小限（MVP）で何を検証できるか？」",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "・「この意思決定で最も重要な仮定は何か？ それは検証できるか？」",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "期限：6ヶ月でMVP、12ヶ月でPMF検証",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "①この意思決定の背景にある「本当の理由」の仮説",
+    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "アンカリング効果は、直前に与えられた数値情報が後続の数量推定に影響を与える認知バイアスです",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "研究では、その説を検証するため、以下の2つの条件でアンカリング効果の強さを比較しました",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Aグループには「術後1か月の生存率は90％である」と伝え、Bグループには「術後1か月の死亡率は10％である」と伝え、手術を選択する割合を検証した実験です",
+    "url": "https://hrmos.co/trend/talent-management/10187/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実践手順：独立に見積もってから参考値と照合する",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "確認例：納期10日という数字を検証する",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "条件確認・独立した計算・他の根拠との照合を、繰り返し練習するための記事です",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Liederほか：アンカリングと数値推定の研究概要（本文は購読制）",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "無料6問では能力判定・推定スコア・ランクは表示しません",
+    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Propensity Score Matching and the Pruning Paradox: When Better Balance Makes Your Estimate Worse (2026)",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". In the classic experiment, participants spun a wheel of fortune that landed on a number between 0 and 100, then estimated the percentage of African nations in the United Nations. The wheel was rigged. Participants who saw 10 gave a median estimate of 25%; those who saw 65 gave a median estimate of 45% (",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The number was visibly random and had nothing to do with Africa or the UN — yet it pulled estimates toward it. We anchor on whatever number is in front of us and adjust insufficiently from there.",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Asking \"How many hours per week do you spend on this — more or less than 20?\" anchors the estimate near 20.",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Drop \"more or less than X\" framings; ask for the estimate cold.",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "reference point that pulls quantitative estimates toward it.",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Order bias is about how earlier questions reshape the context for later ones; anchoring is about a specific value becoming the starting point a respondent adjusts from. A price shown in question two can anchor an estimate in question five.",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "失敗・落とし穴": [
+   {
+    "quote": "、質問順や項目の表示順がバイアスをかけてしまっていないか、",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "欠測・サンプルサイズ不足による測定誤差・選択バイアス・観測期間・再現性",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "質問順序を深く考えない → 前の質問が後の回答にバイアスをかけまくる",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ3：ワーディング／順序のバイアス対策",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "→ 自分では気づかないバイアスは必ずある（とても重要）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "フレーム欠落（Coverage bias）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "選択バイアス（Selection / Self-selection）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "バイアスとか多変量解析とか、面白いですよね",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "• 法務・コンプライアンスの視点が「契約上の注意点と通知義務」を確認する",
     "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
@@ -825,482 +1515,38 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "「なぜこの機能か」「誰のためか」「どう検証するか」を必ず問う",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・「最小限（MVP）で何を検証できるか？」",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・「この意思決定で最も重要な仮定は何か？ それは検証できるか？」",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "期限：6ヶ月でMVP、12ヶ月でPMF検証",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "①この意思決定の背景にある「本当の理由」の仮説",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "アンカリング効果は、直前に与えられた数値情報が後続の数量推定に影響を与える認知バイアスです",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "研究では、その説を検証するため、以下の2つの条件でアンカリング効果の強さを比較しました",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Aグループには「術後1か月の生存率は90％である」と伝え、Bグループには「術後1か月の死亡率は10％である」と伝え、手術を選択する割合を検証した実験です",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実践手順：独立に見積もってから参考値と照合する",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "確認例：納期10日という数字を検証する",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "条件確認・独立した計算・他の根拠との照合を、繰り返し練習するための記事です",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Liederほか：アンカリングと数値推定の研究概要（本文は購読制）",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "無料6問では能力判定・推定スコア・ランクは表示しません",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Triangulation in Research: Combining Methods for Stronger, More Credible Insights (2026)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Propensity Score Matching and the Pruning Paradox: When Better Balance Makes Your Estimate Worse (2026)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". In the classic experiment, participants spun a wheel of fortune that landed on a number between 0 and 100, then estimated the percentage of African nations in the United Nations. The wheel was rigged. Participants who saw 10 gave a median estimate of 25%; those who saw 65 gave a median estimate of 45% (",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The number was visibly random and had nothing to do with Africa or the UN — yet it pulled estimates toward it. We anchor on whatever number is in front of us and adjust insufficiently from there.",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Asking \"How many hours per week do you spend on this — more or less than 20?\" anchors the estimate near 20.",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Drop \"more or less than X\" framings; ask for the estimate cold.",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "reference point that pulls quantitative estimates toward it.",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Order bias is about how earlier questions reshape the context for later ones; anchoring is about a specific value becoming the starting point a respondent adjusts from. A price shown in question two can anchor an estimate in question five.",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "・成功事例の「再現性」を作ることがCSの最重要任務",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・顧客の成功事例を再現可能な形にパッケージ化する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "② 業種・職種別のペルソナカスタマイズ事例",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "各シナリオの「最良の結果」と「最悪の結果」も合わせて示してください",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "PART 2｜業種別・職種別のペルソナカスタマイズ事例",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "カスタマイズ事例①｜スタートアップ創業期（シード〜シリーズA）",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "カスタマイズ事例③｜個人クリエイター・フリーランス",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "カスタマイズ事例④｜製造業・ものづくり企業",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "自分の課題だけでなく、ニュースや事例の他者の意思決定を円卓にかけることで、思考体力が鍛えられます",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "事例：〇〇社が△△という意思決定をした（ニュース記事の内容を貼り付け）",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "導入企業の事例もまとめた資料はこちらからご覧ください",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "独自の分析を行うことでアンカリング効果を防ぎ、より客観的で信頼性の高い判断につながり、よりよい結果を得られるでしょう",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Consider this practical example with ES futures:",
-    "url": "https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "All trade examples presented for compensation purposes are hypothetical and should not be expected to reflect live trading results. It is important to note that hypothetical and simulated trades do not fully represent the financial risks associated with actual trading. FjordPath, Inc makes no representation that any account will achieve profits or losses similar to those shown.",
-    "url": "https://www.clearedge.trading/post/stop-anchoring-bias-automated-trading-prevention",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "実験の結果「10」と記録したグループは、国連加盟国のうちアフリカ諸国が占める割合は、平均で25%と回答しました",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "その結果、数字を提示した場合に比べ、意味情報のみを提示した場合のアンカリング効果は非常に弱いことが分かりました",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、待ち合わせに20分遅刻してしまうとします",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "事前に「20分くらい遅れそう」と伝えておく場合と「30分くらい遅れそう」と伝えておく場合では、どちらも結果としては同じ「20分の遅刻」にも関わらず、「30分くらい遅れそう」と伝えた場合の方が「30分」がアンカーとなり10分早く到着した事になり「30分遅れると言っていたのに、急いできてくれた」と印象が良くなることがあります",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、株式投資の銘柄を決める際に、過去の株価がアンカーになるケースです",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "そのため、リスクを過小評価しすぎたり、過度な期待を抱いてしまったりして失敗するケースがあります",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "商品ラインナップにアンカリング効果を活用するケースもあります",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "中間の「竹」をアンカーにすることで「松」と「梅」を比較しやすくなり、結果的に「竹」を購入してもらう心理操作です",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "三菱重工業株式会社、川崎重工業株式会社、キリンホールディングス株式会社など、どのような効果が得られたのか分かる事例をご紹介中",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【事例付き】タレントマネジメントとは？目的、システム導入や比較・活用方法",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "キリンホールディングス株式会社、三菱重工業株式会社、川崎重工業株式会社など、どのような効果が得られたのか分かる事例をご紹介中",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この結果、AグループのほうがBグループよりも手術を選択する医師が多いという結果が出ました",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば「朝起きる」という行動を見た後に、その後の行動である「歯磨き」を無意識に認識するなどがあります",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "具体的には「どのような結果を得たいのか」と「誰に対してアンカリング効果を働かせたいのか」を決めることが不可欠です",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "結果を踏まえて戦略を見直し、必要に応じて適切なアンカーを見つけていくとよいでしょう",
-    "url": "https://hrmos.co/trend/talent-management/10187/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "独自ケース：先に提示された100万円をどう扱うか",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "作業量から積み上げる独自ケースで、参考値と根拠を分け、確証バイアス・埋没費用との違いを図解します",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本記事は見積もり判断を練習する独自の架空ケースで、実験による効果の大きさを示したものではありません",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "編集部独自のケースで、実験の測定結果ではありません",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "前回100万円から10%引いた90万円は、提示額を調整した結果です",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "積み上げた5万円は、このケースで定義した費用です",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この記事の図・数値・ケースは編集部独自の学習用です",
-    "url": "https://gmap-taisaku.org/blog/gmap-ct-anchoring.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to Create a Customer Feedback Form (with Examples)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Customer Feedback Questions: 60+ Examples by Lifecycle Stage",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Sampling Bias: Types, Examples, and How to Avoid It",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Negative Case Analysis: How to Use the Participants Who Don't Fit",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Nominal Group Technique: Steps, Examples and When to Use It",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Focus Group Questions: 50+ Examples and How to Write Them",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The Case Definition: The Decision That Fixes or Breaks Every Issue Count (2026)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to Write Usability Test Tasks and Scenarios (With Examples)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Survey Question Types: The Complete Guide to 14 Question Types with Examples (2026)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "User Persona Template: 7 Free Templates and Examples for Product Teams (2026)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "What Is Qualitative Research? Methods, Examples, and How AI Changes It",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Case Study Research: The Complete Methodology Guide for UX and Product Teams (2026)",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Primary vs. Secondary Research: Differences, Examples, and When to Use Each",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "System Usability Scale (SUS): Complete Guide with Calculator, Benchmarks & Examples",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "User Research Goals and Objectives: A Complete Guide with Examples",
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "ハカセの調査ラボ on X: \"「今だけ半額」でつい買ってない？ 最初の数... 「今だけ半額」でつい買ってない？ 最初の数字に引っ張られる心理 続きは YouTube「ハカセの調査ラボ」で youtu.be/0A_hOPoVZ2s #心理学 #アンカリング #行動経済学 ☆本編 「定価1万円が今だけ5千円」は本当にお得？",
-    "url": "https://x.com/hakasechosalab/status/2116527624482947200",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/tatsuya_sabato/n/n4a00bc6d261e",
+    "url": "https://note.com/kumo_96/n/n3cefbc405a3d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
+    "url": "https://note.com/tatsuya_sabato/n/n397b409ff5eb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tata_15/n/n24119fdba6fa",
+    "url": "https://note.com/nakanoam/n/nff7e26d46191",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "url": "https://note.com/time_mach_effect/n/na610dbaaf05e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kuro01115/n/n0466cc139d26",
+    "url": "https://note.com/structuring_labo/n/nd0ecd5d822b7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/masa13_/n/n00408d5466ea",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "status": "ok",
     "method": "http"
    },
@@ -1310,12 +1556,22 @@
     "method": "http"
    },
    {
+    "url": "https://www.consulnote.com/articles/communication/anchoring-effect-negotiation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://hrmos.co/trend/talent-management/10187/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://blog.bizboost.co.jp/anchoring-in-marketing",
+    "url": "https://note.com/taizo_ikeda/n/nbe82998814a4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshibatec.co.jp/useful/rt/202404-topics03.html",
     "status": "ok",
     "method": "http"
    },
@@ -1325,12 +1581,7 @@
     "method": "browser"
    },
    {
-    "url": "https://note.com/kumo_96/n/n3cefbc405a3d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://smbiz.asahi.com/article/15043967",
+    "url": "https://blog.bizboost.co.jp/anchoring-in-marketing",
     "status": "ok",
     "method": "http"
    },
@@ -1345,6 +1596,26 @@
     "method": "http"
    },
    {
+    "url": "https://diamond.jp/zai/articles/-/1053561",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ricoh.co.jp/magazines/direct-marketing/column/p00002/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smbiz.asahi.com/article/15043967",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/ja/item/%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%B3%E3%82%B0%E5%8A%B9%E6%9E%9C/1190063",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
     "url": "https://anagrams.jp/blog/anchoring-effect/",
     "status": "ok",
     "method": "http"
@@ -1355,42 +1626,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.ricoh.co.jp/magazines/direct-marketing/column/p00002/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.issoh.co.jp/column/details/5458/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://sumaho-study.com/anchoring/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://theories.co.jp/terms-anchoring-effect/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://liberal-arts-guide.com/anchoring-effect/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tk252525.work/anchoring-effect/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://makefri.jp/marketing/6480/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.koji.so/docs/anchoring-bias-research",
+    "url": "https://corp.miidas.jp/assessment/16044/",
     "status": "ok",
     "method": "http"
    },
@@ -1400,29 +1636,29 @@
     "method": "http"
    },
    {
-    "url": "https://percipiocompany.com/anchoring-bias/",
+    "url": "https://www.koji.so/docs/anchoring-bias-research",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.suebehaviouraldesign.com/en/blog/anchoring-bias-at-work/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8860899/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.uxmatters.com/mt/archives/2026/07/the-anchoring-effect-in-ai-assisted-decisions-why-the-first-number-ai-shows-you-wins.php",
+    "url": "https://medium.com/illumination/anchoring-bias-how-your-mind-tricks-you-into-wrong-decisions-c60b1ef8728e",
     "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://phys.org/news/2021-03-anchoring-biases-decisions-involving-sight.html",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.cmbinfo.com/insights/the-anchoring-effect-avoiding-bias-in-market-research/",
+    "url": "https://www.nelson.edu/thoughthub/education/the-affects-of-anchoring-bias-on-human-behavior/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://x.com/hakasechosalab/status/2116527624482947200",
-    "status": "robots_disallowed",
-    "method": ""
    }
   ]
  },
@@ -1430,42 +1666,39 @@
   {
    "query": "アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析） site:note.com",
    "results": [
-    "https://note.com/tatsuya_sabato/n/n4a00bc6d261e",
-    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
-    "https://note.com/tata_15/n/n24119fdba6fa",
-    "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "https://note.com/kuro01115/n/n0466cc139d26",
-    "https://note.com/masa13_/n/n00408d5466ea",
     "https://note.com/kumo_96/n/n3cefbc405a3d",
-    "https://note.com/tad_shimizu/n/n36afd517589f",
-    "https://note.com/ample_bonobo3566/n/n27478dc927f9",
-    "https://note.com/magic_cosmos1054/n/n0534080bcddb"
+    "https://note.com/tatsuya_sabato/n/n397b409ff5eb",
+    "https://note.com/nakanoam/n/nff7e26d46191",
+    "https://note.com/time_mach_effect/n/na610dbaaf05e",
+    "https://note.com/structuring_labo/n/nd0ecd5d822b7",
+    "https://note.com/structuring_labo/n/n19771a167659",
+    "https://note.com/tatsuya_sabato/n/n76f31a5c36fe",
+    "https://note.com/deft_knot1002/n/n570116dcbf9b",
+    "https://note.com/micchel2020/n/ne7fc091c7212",
+    "https://note.com/tag/%E3%82%A2%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88%E4%BA%88%E6%B8%AC"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 10
   },
   {
    "query": "アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析） note",
    "results": [
     "https://note.com/io_lab/n/ndb40b46b258f",
+    "https://www.consulnote.com/articles/communication/anchoring-effect-negotiation/",
     "https://hrmos.co/trend/talent-management/10187/",
-    "https://www.youtube.com/watch?v=22yH5LAFfC8",
-    "https://blog.bizboost.co.jp/anchoring-in-marketing",
+    "https://note.com/taizo_ikeda/n/nbe82998814a4",
+    "https://www.toshibatec.co.jp/useful/rt/202404-topics03.html",
     "https://cir.nii.ac.jp/crid/1390001205676631808",
-    "https://note.com/kumo_96/n/n3cefbc405a3d",
-    "https://smbiz.asahi.com/article/15043967",
-    "https://note.com/4leaf_ishizaki/n/n05a846db4935",
-    "https://diamond.jp/zai/articles/-/1053561",
-    "https://note.com/tad_shimizu/n/n36afd517589f"
+    "https://cr-cres.jp/cresight/sales/%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%B3%E3%82%B0%E5%8A%B9%E6%9E%9C%E3%82%92%E5%96%B6%E6%A5%AD%E3%81%A7%E4%BD%BF%E3%81%86%EF%BD%9C%E4%BE%A1%E6%A0%BC%E6%8F%90%E7%A4%BA%E3%81%A8%E4%BF%A1%E9%A0%BC/",
+    "https://blog.bizboost.co.jp/anchoring-in-marketing",
+    "https://note.com/kumo_96/n/n3cefbc405a3d"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析） やり方",
@@ -1474,11 +1707,11 @@
     "https://hrmos.co/trend/talent-management/10187/",
     "https://blog.bizboost.co.jp/anchoring-in-marketing",
     "https://www.sprocket.bz/blog/20220809-anchoring_effect.html",
-    "https://smbiz.asahi.com/article/15043967",
     "https://www.hojosen.co.jp/blog/1303/",
-    "https://anagrams.jp/blog/anchoring-effect/",
-    "https://dhbr.diamond.jp/articles/-/8949",
-    "https://www.ricoh.co.jp/magazines/direct-marketing/column/p00002/"
+    "https://diamond.jp/zai/articles/-/1053561",
+    "https://www.ricoh.co.jp/magazines/direct-marketing/column/p00002/",
+    "https://smbiz.asahi.com/article/15043967",
+    "https://sumaho-study.com/anchoring/"
    ],
    "engines": [
     "yahoo_jp"
@@ -1489,41 +1722,37 @@
    "query": "アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析） 事例",
    "results": [
     "https://hrmos.co/trend/talent-management/10187/",
-    "https://www.issoh.co.jp/column/details/5458/",
-    "https://sumaho-study.com/anchoring/",
-    "https://theories.co.jp/terms-anchoring-effect/",
-    "https://smbiz.asahi.com/article/15043967",
+    "https://blog.bizboost.co.jp/anchoring-in-marketing",
     "https://www.sprocket.bz/blog/20220809-anchoring_effect.html",
-    "https://liberal-arts-guide.com/anchoring-effect/",
-    "https://tk252525.work/anchoring-effect/",
-    "https://makefri.jp/marketing/6480/",
-    "https://shinji.design/anchoring-effect-negotiation/"
+    "https://smbiz.asahi.com/article/15043967",
+    "https://baike.baidu.com/ja/item/%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%AA%E3%83%B3%E3%82%B0%E5%8A%B9%E6%9E%9C/1190063",
+    "https://anagrams.jp/blog/anchoring-effect/",
+    "https://note.com/taizo_ikeda/n/nbe82998814a4",
+    "https://dhbr.diamond.jp/articles/-/8949",
+    "https://corp.miidas.jp/assessment/16044/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "anchoring bias analyst research first number prevention",
    "results": [
-    "https://www.koji.so/docs/anchoring-bias-research",
     "https://thedecisionlab.com/biases/anchoring-bias",
-    "https://percipiocompany.com/anchoring-bias/",
-    "https://www.suebehaviouraldesign.com/en/blog/anchoring-bias-at-work/",
-    "https://www.uxmatters.com/mt/archives/2026/07/the-anchoring-effect-in-ai-assisted-decisions-why-the-first-number-ai-shows-you-wins.php",
-    "https://www.cmbinfo.com/insights/the-anchoring-effect-avoiding-bias-in-market-research/",
-    "https://resolvewith.me/blog/anchoring-bias-how-first-impressions-distort-decisions",
+    "https://www.koji.so/docs/anchoring-bias-research",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8860899/",
+    "https://www.youtube.com/watch?v=JLeyIdWv2Q8",
+    "https://medium.com/illumination/anchoring-bias-how-your-mind-tricks-you-into-wrong-decisions-c60b1ef8728e",
+    "https://phys.org/news/2021-03-anchoring-biases-decisions-involving-sight.html",
     "https://www.nelson.edu/thoughthub/education/the-affects-of-anchoring-bias-on-human-behavior/",
-    "https://ergotrax.com/insights/anchoring-bias-estimation",
-    "https://debatly.com/blog/anchoring-bias"
+    "https://news.rpi.edu/content/2021/03/17/not-just-numbers-anchoring-biases-decisions-involving-sight-sound-and-touch",
+    "https://www.tandfonline.com/doi/full/10.1080/12460125.2020.1840705"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 9
   },
   {
    "query": "site:note.com アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析）",
@@ -1533,33 +1762,34 @@
     "https://note.com/nakanoam/n/nff7e26d46191",
     "https://note.com/sharalyn/n/n34ea9a77514f",
     "https://note.com/structuring_labo/n/nd0ecd5d822b7",
+    "https://note.com/tag/%E3%82%A2%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88%E4%BA%88%E6%B8%AC",
     "https://note.com/time_mach_effect/n/na610dbaaf05e",
     "https://note.com/micchel2020/n/ne7fc091c7212",
-    "https://note.com/tag/%E3%82%A2%E3%83%8A%E3%83%AA%E3%82%B9%E3%83%88%E4%BA%88%E6%B8%AC",
     "https://note.com/tatsuya_sabato/n/n76f31a5c36fe",
-    "https://note.com/ajidai_sidefire/n/n5e488b3fd2a0"
+    "https://note.com/deft_knot1002/n/n570116dcbf9b"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 10
   },
   {
    "query": "site:x.com アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析）",
    "results": [
-    "https://x.com/h_nakatsugawa/status/2065020008544325726",
-    "https://x.com/spcdaisuke/status/2088561405872230883",
-    "https://x.com/misty_blog/status/2091085068034838606",
-    "https://x.com/hakasechosalab/status/2116527624482947200",
-    "https://x.com/sore_shirabeta/status/2081933171449643110",
-    "https://x.com/kawai_design/status/2062051658973237706",
-    "https://x.com/urazatsugaku/status/2070688568885068231"
+    "https://x.com/uehara_sato4/article/2088853133686718647",
+    "https://x.com/jctv_pr",
+    "https://x.com/uehara_sato4",
+    "https://x.com/yukito_ueful/status/2119030464367444048",
+    "https://x.com/coinspace_/status/2085320731370381317",
+    "https://x.com/happygrace82",
+    "https://x.com/kenjiotsuka1",
+    "https://x.com/shiru_keizai?lang=ar",
+    "https://x.com/KatsuFurukawa"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:linkedin.com アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析）",
@@ -1576,43 +1806,28 @@
     "https://jp.linkedin.com/pulse/paper-made-me-rethink-what-reasoning-means-our-sarvex-jatasra-tg11c?tl=ja"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析）",
-   "results": [
-    "https://www.facebook.com/tothosewhoinvest/posts/%E5%8B%95%E7%94%BB%E9%87%91%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E7%B1%B3%E5%9B%BD%E6%A0%AA%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87%E4%B8%8A%E6%98%87%E9%BB%92%E5%B9%95%E3%81%AF%E4%B8%AD%E5%9B%BD%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%A0%E3%81%91%E4%B8%8B%E8%90%BD%E3%81%AE%E7%90%86%E7%94%B1-%E5%9B%BD%E5%AE%B6%E3%83%81%E3%83%BC%E3%83%A0%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2%E4%B8%AD%E5%9B%BD%E5%A0%B1%E9%81%93%E3%82%B3%E3%82%A2%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%96%E7%A4%BE%E5%82%B5%E6%9C%80%E5%AE%89%E5%80%A4%E7%B1%B3%E9%87%91%E5%88%A9493-%E3%81%93%E3%81%AE%E6%88%BB%E3%82%8A%E3%81%AF%E6%9C%AC%E7%89%A9%E3%81%8B1128/122282997512251908/",
-    "https://www.facebook.com/tothosewhoinvest/posts/%E4%B8%8A%E5%B2%A1%E6%AD%A3%E6%98%8E%E6%B0%8F%E3%81%AE%E5%8B%95%E7%94%BB12%E6%9C%88%E7%9B%B8%E5%A0%B4%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E6%97%A5%E6%9C%AC%E6%A0%AA%E3%81%AF%E5%B9%B4%E6%9C%AB%E3%83%A9%E3%83%AA%E3%83%BC%E3%81%AB%E7%AA%81%E5%85%A5%E3%81%8B%E5%BC%B7%E6%B0%97%E5%BC%B1%E6%B0%97%E3%81%AE%E6%9D%90%E6%96%99%E3%82%92%E6%95%B4%E7%90%86-nisa-%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87-%E7%B1%B3%E5%9B%BD%E6%A0%AA-%E8%B3%87%E7%94%A3%E5%BD%A2%E6%88%90%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%81%AA%E8%A6%81%E7%B4%84%E3%81%A8%E6%8A%95%E7%A8%BF%E5%AF%84%E7%A8%BF%E6%96%87%E6%8B%A1%E6%95%A3%E7%94%A8%E3%81%AE%E3%83%8F%E3%83%83%E3%82%B7%E3%83%A5%E3%82%BF/122283001430251908/",
-    "https://www.facebook.com/tothosewhoinvest/posts/youtube%E5%8B%95%E7%94%BB%E4%B8%8A%E5%B2%A1%E6%AD%A3%E6%98%8E%E6%B0%8F%E3%81%AE%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%81%AA%E8%A6%81%E7%B4%84%E3%81%A8sns%E3%81%AA%E3%81%A9%E3%81%A7%E6%8B%A1%E6%95%A3%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8F%E3%83%83%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%B010%E9%81%B8%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E5%8B%95%E7%94%BB%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB-%E3%81%82%E3%81%AE%E4%BA%BA%E6%B0%97%E6%A0%AA2%E6%97%A5%E9%80%A3%E7%B6%9A%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E5%AE%89/122280577700251908/",
-    "https://www.facebook.com/fxpedia.mag/",
-    "https://www.facebook.com/kaoru.morishita.1291/",
-    "https://www.facebook.com/reel/565565396632457/",
-    "https://www.facebook.com/188634327823098/posts/アンカリング効果例えば大特価️️5000円️500円10分の1の値段になんて言われたら安と思いますよねその前になぜそんな値下がりしたのかという疑問が来る気はする/3499167410103090/",
-    "https://www.facebook.com/sho.yokota2/videos/店舗集客の方法無料チケットやサンプリング施策を成功に導くアンカリング効果と返報性の原理を解説していますマーケティング-行動経済学-アンカリング-返報性の原理-横/1793223132040280/",
-    "https://www.facebook.com/huistenbosch/posts/ハウステンボスを舞台にした漫画の連載が決定漫画家高浜寛氏によって描かれる未来の-ハウステンボス-を舞台にした漫画アンカリングダッチマンが2026年5月より連載開/1336947061804218/",
-    "https://www.facebook.com/kaoruozawa.icingcookies/videos/マーケティングや行動経済学でいうフレーミング効果見せ方によって印象が変わるアンカリング効果比較対象によって価値の感じ方が変わるっていうんだって絶対覚えらんないわ/1597650841715807/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 12
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析） note 社長",
    "results": [
     "https://note.com/io_lab/n/ndb40b46b258f",
     "https://www.consulnote.com/articles/communication/anchoring-effect-negotiation/",
-    "https://note.com/taizo_ikeda/n/nbe82998814a4",
     "https://hrmos.co/trend/talent-management/10187/",
     "https://www.youtube.com/watch?v=22yH5LAFfC8",
-    "https://cir.nii.ac.jp/crid/1390001205676631808",
-    "https://www.toshibatec.co.jp/useful/rt/202404-topics03.html",
+    "https://theseus-grp.com/column/anchoring.html",
+    "https://note.com/kumo_96/n/n3cefbc405a3d",
+    "https://uxdaystokyo.com/articles/anchoring-effect-experiments/",
     "https://blog.bizboost.co.jp/anchoring-in-marketing",
-    "https://note.com/kumo_96/n/n3cefbc405a3d"
+    "https://note.com/cute_fish6695/n/n23c24a5b393e"
    ],
    "engines": [
     "yahoo_jp"
@@ -1622,22 +1837,20 @@
   {
    "query": "アンカリング（最初に見つけた数字に引っ張られる）を調査の手順で防ぐ方法（アナリスト・情報分析） X 投稿",
    "results": [
-    "https://www.youtube.com/watch?v=22yH5LAFfC8",
     "https://hrmos.co/trend/talent-management/10187/",
     "https://dhbr.diamond.jp/articles/-/8949",
-    "https://1-byte.com/blog/ux/anchoring-effect-research-summary",
-    "https://www.consulnote.com/articles/communication/anchoring-effect-negotiation/",
     "https://note.com/taizo_ikeda/n/nbe82998814a4",
-    "https://www.toshibatec.co.jp/useful/rt/202404-topics03.html",
+    "https://www.youtube.com/watch?v=W7qzHjGrZZQ",
+    "https://sumaho-study.com/anchoring/",
+    "https://anagrams.jp/blog/anchoring-effect/",
     "https://cir.nii.ac.jp/crid/1390001205676631808",
-    "https://since2020.jp/media/anker/",
-    "https://shinji.design/anchoring-effect-negotiation/"
+    "https://uxdaystokyo.com/articles/glossary/anchoringeffect/",
+    "https://blog.bizboost.co.jp/anchoring-in-marketing"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "anchoring bias analyst research first number prevention site:linkedin.com",
@@ -1646,395 +1859,278 @@
     "https://www.linkedin.com/posts/nick-lechnir-acb-cpd-a770ba10_criticalthinking-cognitivebias-leadershipdevelopment-activity-7384305875483774976-YieQ",
     "https://www.linkedin.com/top-content/technology/data-analysis-and-decision-making/how-data-driven-decisions-can-mislead/",
     "https://www.linkedin.com/pulse/cognitive-biases-heuristics-impact-risk-safety-tony-cs3kc",
+    "https://in.linkedin.com/in/sejal-s-55737824a",
     "https://www.linkedin.com/in/canez-gabrielle",
     "https://www.linkedin.com/in/jennaskeens",
     "https://www.linkedin.com/in/sara-mohaddes-75062534",
     "https://www.linkedin.com/in/alex-le-815826124",
-    "https://www.linkedin.com/in/omar-fareedi-45120432",
-    "https://www.linkedin.com/posts/evidentiauniversity_behavioralscience-forensicpsychology-criminology-activity-7439748571488272384-fc9y"
+    "https://www.linkedin.com/in/omar-fareedi-45120432"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {
   "手順・やり方": [
    {
-    "quote": "まだ、従来のやり方で消耗してるの❓ NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順｜☕️サクラ｜カフェ気分でサクッと読める3分株＆読書メモ",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "まだ、従来のやり方で消耗してるの❓ NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ1：概念の設計図を先に作る",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "NotebookLMに「10人の専門家による最強の円卓会議」を作る方法——あらゆる課題に同時に10の視点が集まる仕組みの全手順",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ2：質問項目の“使途”を明記する",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "本記事で紹介するのは、その問題を根本から解決する方法です",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ3：ワーディング／順序のバイアス対策",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "NotebookLMの中に「10人の専門家が同時に発言する円卓会議」を構築し、あらゆる課題を多角的に分解する仕組み——その全手順を、初心者でも再現できるレベルで解説します",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ4：スケールの設計（ここ、結構奥が深い）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "この方法で何が変わるか——具体的なイメージから始める",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ5：パイロット",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "• 財務コンサルタントの視点が「値上げ幅と解約率のトレードオフをシミュレーションする方法」を示す",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ1：比較の作り込み（設計段階が8割）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "つまり——「10人の専門家の思考法・フレームワーク・優先事項」をテキストドキュメントとして書いて読み込ませれば、NotebookLMはそのドキュメントに沿って回答するようになる",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ2：PAP（Pre-Analysis Plan：事前分析計画）を書く",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "ステップ１：10人の専門家ペルソナを設計する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "固定する項目：主要KPI／副次KPI／統制共変量／除外基準／ロバストネス手順",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "施策が社内でどう受け取られるか、チームのモチベーションへの影響、変化管理の方法を考える",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ3：分析は二段構えで",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "ステップ２：ペルソナドキュメントを書く",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ4：ロバストネス & 反証可能性",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "主な専門はPLG（プロダクト主導型成長）とコンテンツマーケティング、",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ5：品質管理を二重化",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "ステップ３：NotebookLMにドキュメントを読み込ませる",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ1：母集団の定義を先に固定",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "ステップ４：課題の投げ方——ここが9割の人が損しているポイント",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ2：抽出設計（サンプリング）をちゃんとやる",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "発展的な使い方——円卓をさらに強化する3つのテクニック",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ステップ3：回収と補正",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "一次情報の探し方": [
    {
-    "quote": "実際の使用例——「採用ブランディングの強化」を円卓にかける",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "しっかりと外的妥当性が担保できる抽出方法を採用しているか",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「エンジニア採用に苦戦している（月に3名応募、内定承諾率40%）",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "6ヶ月以内にエンジニア5名を採用したい",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "採用広報予算は月30万円」",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "面接で何を感じて辞退しているのか——辞退者へのアンケートを取ったことはありますか？ 採用ブランディングより先に、現在の選考プロセスの体験設計を見直すことを提案します」",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「採用広報の文脈で見落とされがちなのが、既存社員の満足度です",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "社員が自社をどう語るかが、採用ブランドの実態です",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "今すぐ5名採用が必要なら、この施策は補助として考え、リファラル採用を主軸にすべきです」",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "CAC回収期間、NPS、A/Bテストの設計と統計的有意性、",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "大企業の組織変革から、スタートアップの採用・文化設計まで幅広く支援",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・採用は組織の未来への最大の投資——妥協は複利で悪化する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "採用のコンピテンシーモデル、",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・チームの採用・育成・定着に関わるリスクを先回りして指摘する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・採用・営業・IR・採用のメッセージを一貫したブランド軸で整合させる",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「この人を採用すべきか」という判断は、職種を超えた複合的な視点が必要です",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "• 法務・コンプライアンスの視点が「契約上の注意点と通知義務」を確認する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "失敗①：ペルソナが薄くて全員が同じことを言う",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "失敗②：課題が抽象的すぎて提言が一般論になる",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "失敗③：同じノートブックで全く別のテーマを扱おうとする",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・施策の失敗パターンと回避策を先に提示する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・「作ってみたら誰も使わなかった」という失敗を構造的に防ぐ",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "社会的証明・権威バイアス・希少性の原理、",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・「完璧を求めて動かない」という罠から引き出す",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・リソース配分の誤りを大局的な視点で指摘する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「この施策のリスクは？」ではなく「この施策が失敗するとしたら、最初の兆候は何か？」のように、問いの立て方を変えると出力が変わります",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "最もよくある失敗は「何でも自由に答えてください」という投げ方です",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "しかし人間の認知バイアスで最も危険なのは確証バイアス——自分が信じたい情報しか集めない傾向です",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "各専門家は「なぜこの施策は失敗するか」という反証の立場から",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "③この意思決定が失敗するとしたら、最初の兆候は何か",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "「なぜこの機能か」「誰のためか」「どう検証するか」を必ず問う",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・「最小限（MVP）で何を検証できるか？」",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "・「この意思決定で最も重要な仮定は何か？ それは検証できるか？」",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "期限：6ヶ月でMVP、12ヶ月でPMF検証",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "①この意思決定の背景にある「本当の理由」の仮説",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "実例": [
    {
-    "quote": "・成功事例の「再現性」を作ることがCSの最重要任務",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "意思決定は不確実性の下で行われるため、Factベースだけでは不十分で、そのファクトが生成された背景まで考慮しないと将来の結果を正しく予想できません",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "・顧客の成功事例を再現可能な形にパッケージ化する",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "誰にも将来のことは分からないため、意思決定で求められるのはFactだけに基づいた必然性ではなく、意思決定の結果どうなる可能性が高そうかという蓋然性になります",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "② 業種・職種別のペルソナカスタマイズ事例",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "これは心理学の概念ですが、つまり取りたい情報が取れるような設計になっているか（または結果として取れたのか）ということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "各シナリオの「最良の結果」と「最悪の結果」も合わせて示してください",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "例えば新商品のコンセプトや価格などを調査する際に、",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "PART 2｜業種別・職種別のペルソナカスタマイズ事例",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "リサーチの結果や解釈がファクトベースになっているかということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "カスタマイズ事例①｜スタートアップ創業期（シード〜シリーズA）",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "よりラフに言えば、「分析の結果や解釈に思い込みや設計・設定のミスがない」ということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "カスタマイズ事例③｜個人クリエイター・フリーランス",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "リサーチで得られた結果・解釈はあくまでその限定された対象から得られた結果ですが、それを想定する母集団や時間的にどこまで一般化して適用できるかということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "カスタマイズ事例④｜製造業・ものづくり企業",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "ここを設計から詰めておかないと、肝心の母集団や時間軸で先の将来では全く異なる結果になってしまいます",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "自分の課題だけでなく、ニュースや事例の他者の意思決定を円卓にかけることで、思考体力が鍛えられます",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "リサーチの設計・実査・分析・結果の解釈や一般化における制約のことです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "事例：〇〇社が△△という意思決定をした（ニュース記事の内容を貼り付け）",
-    "url": "https://note.com/fair_godwit545/n/n1c98a48aa681",
+    "quote": "限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "①意思決定の蓋然性を上げるにはどの様にすればいいのか、②腹落ちするように結果を説明するにはどうすればいいのか、この2点について考えたいと思います",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "」ってなるパターンは、クライアントに指摘された場合、やり直しがきかないため最悪なケースです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "100枚とかの結果",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ラフに言えば、「本当にデータと結果が結びついていると言えるのか？」を詰めるということです",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "分析は、やろうと思えば良い結果や恣意的な見せ方を作れてしまいます",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ],
-  "SNS・note（X・検索結果の抜粋）": [
+  "突き合わせ・推定": [
    {
-    "quote": "ハカセの調査ラボ on X: \"「今だけ半額」でつい買ってない？ 最初の数... 「今だけ半額」でつい買ってない？ 最初の数字に引っ張られる心理 続きは YouTube「ハカセの調査ラボ」で youtu.be/0A_hOPoVZ2s #心理学 #アンカリング #行動経済学 ☆本編 「定価1万円が今だけ5千円」は本当にお得？",
-    "url": "https://x.com/hakasechosalab/status/2116527624482947200",
+    "quote": "定量調査であれば設計段階から母集団の推定のため調査をすることが大原則だと思いますが、",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "、質問順や項目の表示順がバイアスをかけてしまっていないか、",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "限界はあり、時には制約やバイアスによって全く異なる結果になる場合もあります",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "欠測・サンプルサイズ不足による測定誤差・選択バイアス・観測期間・再現性",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "質問順序を深く考えない → 前の質問が後の回答にバイアスをかけまくる",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ステップ3：ワーディング／順序のバイアス対策",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "→ 自分では気づかないバイアスは必ずある（とても重要）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "フレーム欠落（Coverage bias）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "選択バイアス（Selection / Self-selection）",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "バイアスとか多変量解析とか、面白いですよね",
+    "url": "https://note.com/structuring_labo/n/n19771a167659",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 16,
+ "runs": 17,
  "first_researched_at": "2026-11-06T06:10:30.417367+00:00"
 }

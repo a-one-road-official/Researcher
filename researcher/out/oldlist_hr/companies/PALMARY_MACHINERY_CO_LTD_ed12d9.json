@@ -1,0 +1,545 @@
+{
+ "name": "PALMARY MACHINERY CO. LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T00:39:28.091947+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "JIMTOF2026 第33回日本国際工作機械見本市",
+    "url": "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "pass": 3
+   },
+   {
+    "quote": "現在、日本国内及び海外日系企業150社以上に、PALMARYの研削盤をご使用頂いています",
+    "url": "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "PALMARY (@palmary_tw) / Posts / X Nov 6, 2017 · PALMARY Machinery Co., Ltd. official twitter account. Welcome to follow our latest news about grinding machine.",
+    "url": "https://x.com/palmary_tw",
+    "pass": 3
+   },
+   {
+    "quote": "PALMARY Grinding Machines are set to make a stunning debut ... Nov 21, 2023 · 🌟 PALMARY Grinding Machines are set to make a stunning debut at METALEX 2023 in Thailand! 🌟 Date: 11/22-25, 2023 Booth Number: Hall 102, BM01 - 🇹🇼 PALMARY Machinery Co., Ltd. 🌐 palmary.com ️ palmary@grinding.com.tw ☎️ +886 4 2492 9799",
+    "url": "https://x.com/palmary_tw/status/1726881884729430382",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Palmary Machinery Company Limited - LinkedIn Palmary Machinery Company Limited | 938 followers on LinkedIn. PALMARY Machinery Co., Ltd., was founded in Taichung, Taiwan since 1998.",
+    "url": "https://www.linkedin.com/company/palmary-machinery-company-limited",
+    "pass": 3
+   },
+   {
+    "quote": "Palmary Machinery Co., Ltd. - Company | LinkedInPalmary America - LinkedInJacky Palmary - Global Business Development Leader ... - LinkedIn#imts2024 #imts #palmaryamerica #palmary #wearegrinding ...Palmary Machinery Company Limited on LinkedIn: #palamry #jimtofPalmary Machinery Company Limited on LinkedIn: #imts2024 # ... Company · 工作經歷：Palmary Machinery Co., Ltd. · 地點：臺中市 · 14 位 LinkedIn 聯絡人。 上 L",
+    "url": "https://tw.linkedin.com/in/palmary-machinery-co-ltd-b743571a7",
+    "pass": 3
+   },
+   {
+    "quote": "Jacky Palmary - Global Business Development Leader ... - LinkedIn#imts2024 #imts #palmaryamerica #palmary #wearegrinding ...Palmary Machinery Company Limited on LinkedIn: #palamry #jimtofPalmary Machinery Company Limited on LinkedIn: #imts2024 # ... Responsible for global business development and distributor management for PALMARY Group grinding machine solutions. Specialized in: • Cylindrical Gri",
+    "url": "https://tw.linkedin.com/in/jacky-palmary",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "大光長榮機械股份有限公司 Palmary Machinery Co., Ltd. | TaichungPalmary Machinery Co.,Ltd. (Thailand) | Bangkok - FacebookPalmary Machinery Co.,Ltd. (Thailand) | Bangkok - FacebookPalmary Machinery CO., Ltd. Profiles - FacebookPalmary Machinery Co., Ltd. - Facebook大光長榮機械股份有限公司 Palmary Machinery Co., Ltd.PALMARY @... - 大光長榮機械股份有限公司 Palmary Machinery Co., Lt... Nov 16, 2026 · PALMARY Machinery invites you to vis",
+    "url": "https://www.facebook.com/PalmaryMachine/",
+    "pass": 3
+   },
+   {
+    "quote": "Palmary Machinery Co.,Ltd. (Thailand) | Bangkok - Facebook Palmary Machinery Co.,Ltd. (Thailand), Bangkok. 282 followers · 68 talking about this · 57 were here. Palmary Thailand supply best efficiency services for...",
+    "url": "https://www.facebook.com/p/Palmary-Machinery-CoLtdThailand-100034169633409/",
+    "pass": 3
+   },
+   {
+    "quote": "Palmary Machinery Co.,Ltd. (Thailand) | Bangkok - Facebook Nov 22, 2025 · Palmary Machinery Co.,Ltd. (Thailand) Palmary Thailand supply best efficiency services for customer! Any inquiries relating to grindin... See more",
+    "url": "https://www.facebook.com/100034169633409/",
+    "pass": 3
+   },
+   {
+    "quote": "Palmary Machinery CO., Ltd. Profiles - Facebook View the profiles of people named Palmary Machinery CO., Ltd. Join Facebook to connect with Palmary Machinery CO., Ltd. and others you may know. Facebook...",
+    "url": "https://www.facebook.com/public/Palmary-Machinery-CO.,-Ltd.",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.palmary.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/PalmaryMachine/posts/palmary-at-jimtof-2026-東京見-palmary-大光長榮即將前往東京-10261031-tokyo-big-sight-tokyo-jap/1535254901958500/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bizexpo.jp/companies/palmary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tysia.org/en/product/member/palmary-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TW/Palmary_Machinery_Co_Ltd__Palmary_Machinery_Co_Ltd__en_3568500.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/Palmary-Machinery-CoLtdThailand-100034169633409/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mtb2b.tw/en/exhibitors/1906/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/palmary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/83026-palmary-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.palmary.com/en/news/blog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=f-_-pnbLfog",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=s1qkYwkxkeI",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://palmaryamerica.com/wp-content/uploads/2022/09/Palmary-company-profileEV.2109_00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/palmary_tw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/palmary_tw/status/1726881884729430382",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/palmary-machinery-company-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/palmary-machinery-co-ltd-b743571a7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/jacky-palmary",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PalmaryMachine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Palmary-Machinery-CoLtdThailand-100034169633409/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100034169633409/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Palmary-Machinery-CO.,-Ltd.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/palmary_tw/status/1726881884729430382",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PALMARY MACHINERY CO. LTD",
+   "results": [
+    "https://www.palmary.com/",
+    "https://thai.emidas.com/en/company/detail/351",
+    "https://en.industryarena.com/palmary",
+    "https://www.facebook.com/p/Palmary-Machinery-CoLtdThailand-100034169633409/",
+    "https://palmaryamerica.com/",
+    "https://www.palmary.com/en/about",
+    "https://www.palmarygrinding.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社PALMARY MACHINERY CO. LTD",
+   "results": [
+    "https://www.emis.com/php/company-profile/TH/Palmary_Machinery_Company_Limited_en_7100145.html",
+    "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "https://www.emis.com/php/company-profile/TW/Palmary_Machinery_Co_Ltd__Palmary_Machinery_Co_Ltd__en_3568500.html",
+    "https://thai.emidas.com/en/company/detail/351",
+    "https://www.palmary.com/",
+    "https://www.palmarygrinding.com/",
+    "https://www.palmary.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD 株式会社",
+   "results": [
+    "https://www.palmary.com/",
+    "https://btob-navi.com/en/company/th-002531/",
+    "https://www.emis.com/php/company-profile/TH/Palmary_Machinery_Company_Limited_en_7100145.html",
+    "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "https://www.emis.com/php/company-profile/TW/Palmary_Machinery_Co_Ltd__Palmary_Machinery_Co_Ltd__en_3568500.html",
+    "https://www.palmary.com/ja",
+    "https://www.palmarygrinding.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＰＡＬＭＡＲＹ　ＭＡＣＨＩＮＥＲＹ　ＣＯ．　ＬＴＤ",
+   "results": [
+    "https://www.palmary.com/",
+    "https://www.palmarygrinding.com/",
+    "https://www.palmary.com/ja",
+    "https://palmaryamerica.com/",
+    "https://www.youtube.com/c/PALMARYMachineryCoLtd",
+    "https://www.facebook.com/p/Palmary-Machinery-CoLtdThailand-100034169633409/",
+    "https://www.facebook.com/PalmaryMachine/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARYMACHINERYCO.LTD",
+   "results": [
+    "https://www.palmary.com/",
+    "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "https://thai.emidas.com/en/company/detail/351",
+    "https://www.palmarygrinding.com/",
+    "https://www.palmary.com/en/about",
+    "https://palmaryamerica.com/",
+    "https://www.emis.com/php/company-profile/TH/Palmary_Machinery_Company_Limited_en_7100145.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "https://en.industryarena.com/palmary",
+    "https://www.machinetools.com/en/companies/83026-palmary-machinery-co-ltd",
+    "https://thai.emidas.com/ja/company/detail/351",
+    "https://www.palmary.com/ja/about/company",
+    "https://www.palmary.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD 日本",
+   "results": [
+    "https://www.palmary.com/ja/about",
+    "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "https://www.machinetools.com/en/companies/83026-palmary-machinery-co-ltd",
+    "https://directory.imts.com/8_0/exhibitor/00047247/PALMARY-MACHINERY-CO-LTD",
+    "https://ja.nc-net.or.jp/company/90448/",
+    "https://www.palmary.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD K.K.",
+   "results": [
+    "https://www.palmary.com/",
+    "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "https://www.emis.com/php/company-profile/TH/Palmary_Machinery_Company_Limited_en_7100145.html",
+    "https://www.emis.com/php/company-profile/TW/Palmary_Machinery_Co_Ltd__Palmary_Machinery_Co_Ltd__en_3568500.html",
+    "https://palmary.en.taiwantrade.com/",
+    "https://www.palmary.com/en/about",
+    "https://www.palmarygrinding.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD 日本 導入",
+   "results": [
+    "https://www.palmary.com/",
+    "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "https://www.facebook.com/PalmaryMachine/posts/palmary-at-jimtof-2026-東京見-palmary-大光長榮即將前往東京-10261031-tokyo-big-sight-tokyo-jap/1535254901958500/",
+    "https://bizexpo.jp/companies/palmary",
+    "https://ja.nc-net.or.jp/company/90448/",
+    "https://www.palmary.com/ja",
+    "https://www.manufacturing-world.jp/osaka/ja-jp/search/2026mdk1008/directory/directory-details.palmary+machinery+co+ltd.org-0e724191-19fd-4ca6-bfaf-a45f36940c11.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tysia.org/en/product/member/palmary-machinery-co-ltd",
+    "https://www.emis.com/php/company-profile/TW/Palmary_Machinery_Co_Ltd__Palmary_Machinery_Co_Ltd__en_3568500.html",
+    "https://www.facebook.com/p/Palmary-Machinery-CoLtdThailand-100034169633409/",
+    "https://www.mtb2b.tw/en/exhibitors/1906/product",
+    "https://www.machinetools.com/zh-TW/companies/83026-palmary-machinery-co-ltd",
+    "https://www.palmary.com/ja",
+    "https://www.palmary.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.palmary_machinery_co_ltd.a1fe246c7bec13f25b8105f1f0a9cee9.html",
+    "https://www.jimtof.org/search/jp/ExhibitorDetails?b=S2012",
+    "https://en.industryarena.com/palmary",
+    "https://www.machinetools.com/en/companies/83026-palmary-machinery-co-ltd",
+    "https://thai.emidas.com/ja/company/detail/351",
+    "https://www.palmary.com/ja/about/company",
+    "https://www.palmary.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD manufacturing customer case study",
+   "results": [
+    "https://www.palmary.com/en/news/blog",
+    "https://www.youtube.com/watch?v=f-_-pnbLfog",
+    "https://www.youtube.com/watch?v=s1qkYwkxkeI",
+    "https://palmaryamerica.com/wp-content/uploads/2022/09/Palmary-company-profileEV.2109_00.pdf",
+    "https://palmaryamerica.com/",
+    "https://palmary-tech.com/product_mfg.html",
+    "https://www.palmary.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com PALMARY MACHINERY CO. LTD",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/geoscience16",
+    "https://note.com/hirokimiyano",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PALMARY MACHINERY CO. LTD",
+   "results": [
+    "https://x.com/palmary_tw",
+    "https://x.com/palmaryservices",
+    "https://x.com/palmary_tw/status/1726881884729430382",
+    "https://x.com/hashtag/palmary",
+    "https://x.com/dennistlin/status/2127789246119600283",
+    "https://x.com/p0ptartkitty/status/2115927172414128364",
+    "https://x.com/nos_mtshali/status/2119534952710631865"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PALMARY MACHINERY CO. LTD",
+   "results": [
+    "https://www.linkedin.com/company/palmary-machinery-company-limited",
+    "https://tw.linkedin.com/in/palmary-machinery-co-ltd-b743571a7",
+    "https://www.linkedin.com/company/palmary-america",
+    "https://tw.linkedin.com/in/jacky-palmary",
+    "https://www.linkedin.com/posts/palmary-machinery-company-limited_palmary-activity-7239466805444894721-t_ST",
+    "https://www.linkedin.com/posts/palmary-machinery-company-limited_palamry-jimtof-activity-7252845834763935746-7py0",
+    "https://www.linkedin.com/posts/palmary-machinery-company-limited_imts2024-palmary-palmaryamerca-activity-7239836994598490114--Cpb"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PALMARY MACHINERY CO. LTD",
+   "results": [
+    "https://www.facebook.com/PalmaryMachine/",
+    "https://www.facebook.com/p/Palmary-Machinery-CoLtdThailand-100034169633409/",
+    "https://www.facebook.com/100034169633409/",
+    "https://www.facebook.com/public/Palmary-Machinery-CO.,-Ltd.",
+    "https://www.facebook.com/groups/909860632843404/",
+    "https://www.facebook.com/PalmaryMachine/posts/palmary-at-jimtof-2026-東京見-palmary-大光長榮即將前往東京-10261031-tokyo-big-sight-tokyo-jap/1535254901958500/",
+    "https://www.facebook.com/PalmaryMachine/posts/-palmary-metalex-2026-bangkok-thailand-️-date-nov-18-wed-nov-21-sat-2026-venue-b/1563750009108989/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PALMARY MACHINERY CO. LTD X 投稿",
+   "results": [
+    "https://x.com/palmary_tw",
+    "https://www.palmary.com/",
+    "https://x.com/palmary_tw/status/1726881884729430382",
+    "https://www.facebook.com/PalmaryMachine/posts/pallmary-x-phillips-大光長榮機械股份有限公司-palmary-machinery-co-ltdphillips-machine-tools/1155079066642754/",
+    "https://www.facebook.com/PalmaryMachine/",
+    "https://www.palmary.com/ja",
+    "https://www.palmarygrinding.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部30頁・検索20回）"
+ }
+}

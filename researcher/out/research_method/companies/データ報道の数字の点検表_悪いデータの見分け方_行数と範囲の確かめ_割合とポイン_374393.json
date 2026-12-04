@@ -9,9 +9,99 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-02T00:58:10.552063+00:00",
+ "researched_at": "2026-12-04T00:11:31.171043+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法 | Resixley Blog",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "数字そのものと、その数字に与えられた解釈を区別し、分母、母集団、標本、調査方法、質問文、比較期間、相関と因果などを確認する実践的な方法を提示する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "しかし、調査対象者の抽出方法、回答者数、回答率、標本誤差を確認しなければ、本当に世論全体が変化したのか、調査上の揺れなのかを判断できない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "報道に登場する数字には、直接測定されたものと、一定の方法で推計されたものがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "適切な抽出方法と十分な回答数があれば、一部の調査から全体の傾向をかなり正確に推定できる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "誰に、どのような方法で聞いたかである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "少人数でも適切に抽出された調査の方が、大人数の自由参加型アンケートより、母集団の傾向を正確に反映する場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "「1万人が回答」という数字だけでなく、抽出方法を確認しなければならない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "無作為抽出とは、母集団の各対象者が、一定の確率で標本へ選ばれる方法である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "自由参加型のアンケートでは、回答するかどうかを本人が決める",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "回答者の属性を調整したり、複数の調査方法を組み合わせたりすることで、偏りを減らすことができる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第16章 平均値は典型的な人を示すとは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "順位だけでなく、評価方法、得点差、前年からの計算方法の変更を確認する必要がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "信頼区間は、推計値がどの程度の幅を持つかを示す方法である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "WEBINAR: How to Edit Data Stories in the Age of AI?",
     "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
@@ -179,6 +269,96 @@
   ],
   "一次情報の探し方": [
    {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法 | Resixley Blog",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第6回では、報道で使われる統計、世論調査、割合、平均値、ランキング、グラフを読み解くためのデータリテラシーを扱う",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計調査を読むうえで、最も基本的な概念が母集団と標本である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "「過去最高」「過去最低」という表現でも、統計が開始された年を確認する必要がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "具体的な事例は、統計だけでは分からない現実を理解するために重要である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "個別事例と統計は、どちらか一方を選ぶものではない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "事例は問題の内容を示し、統計は問題の規模を示す",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "しかし、公式統計にまだ表れていない問題を発見する手掛かりになることはある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第31章 統計的に有意でも重要とは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "研究報道では、「統計的に有意な差が確認された」という表現が使われる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計的有意性は、観察された差が偶然だけでは説明しにくいことを示すための一つの基準である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "大規模な調査では、非常に小さな差でも統計的に有意になることがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "薬によって症状が平均0.1ポイント改善し、その差が統計的に有意でも、患者にとって意味のある改善とは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第36章 統計の定義変更に注意する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
     "quote": "A tremendous amount of data—especially government data—are only available in PDF format. If you have real, textual data inside the PDF then there are several good options for extracting them. (If you've got",
     "url": "https://github.com/Quartz/bad-data-guide",
     "pass": 3,
@@ -239,149 +419,97 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn't mean you shouldn't use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (\"Just as I thought, crime is up!\") Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "You can not possibly review every dataset you encounter with for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data was compiled or edited by hand and that is always a reason to be skeptical of it. Data that has been edited by hand is the most likely to have mistakes. This doesn’t mean you shouldn’t use it but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn’t mean you shouldn’t use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "<li><a href=\"https://github.com/Quartz/bad-data-guide#sample-is-biased\">Sample is biased</a></li>",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "jury strikes, one of the leading experts on bias in jury selection reviewed all of the reporting teams’ findings.",
-    "url": "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Beware any data that purport to represent something that you could not possibly know. It's not data. It's somebody's estimate and it's probably wrong. Then again...it could be a story, so ask an expert to check it out.",
-    "url": "https://github.com/Quartz/bad-data-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Beware any data that purports to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Beware any data that purport to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "実例": [
+   {
+    "quote": "標本が母集団を適切に代表していなければ、回答者数が多くても結果は偏る",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "結果は、そのサイト利用者の意見を示していても、国民全体の意見を示しているとは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "投票結果が90％の賛成でも、社会全体の90％が同じ考えとは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "このような違いが調査結果へ影響する場合、非回答バイアスが生じる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "標本調査では、母集団の一部を使って全体を推計するため、結果には一定の揺れがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "そのため、前月41％、今月39％という結果だけで、「支持が明確に低下した」と断定できない場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "世論調査の結果だけを読むのではなく、実際の質問文を確認する必要がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第11章 選択肢の作り方が結果を変える",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "回答者に示される選択肢も、調査結果へ影響する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "複数の集団の平均値を、そのまま足して割ると誤った結果になることがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "「ニュースを多く見る人ほど政治的不安が強い」という調査結果があったとする",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ある要因と結果の間に関係があるように見えても、別の要因が両方へ影響している場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "しかし、重症患者同士、軽症患者同士で比較すると、病院Aの方が良い結果を出している場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第29章 少数の事例から全体を判断しない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "具体的な事例は、統計だけでは分からない現実を理解するために重要である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Worse than a missing value is when an arbitrary value is used instead. This can be the result of a human not thinking through the implications or it can happen as the result of automated processes that simply don't know how to handle null values. In any case, if you see zeros in a series of numbers you should ask yourself if those values are really the number",
     "url": "https://github.com/Quartz/bad-data-guide",
@@ -694,23 +822,329 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "本記事は、連載「オールドメディアとネット時代の情報検証――認知戦・データサイエンス・OSINTから読み解く誤報と偏向報道【全10回】」の第6回である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "問題は、数字が示された瞬間に、私たちが検証をやめてしまうことである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第2章 数字は「測定」と「推計」に分けて考える",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "報道に登場する数字には、直接測定されたものと、一定の方法で推計されたものがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一方、世論調査、視聴率、平均所得、商品の満足度などは、社会全体の一部を調査し、全体の傾向を推計する場合が多い",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "通常は、選ばれた数百人または数千人の回答を基に、国民全体の傾向を推計している",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "推計であることは、調査が信頼できないという意味ではない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "適切な抽出方法と十分な回答数があれば、一部の調査から全体の傾向をかなり正確に推定できる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "問題は、推計値を誤差のない確定値のように扱うことである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "確かに、適切に抽出された標本では、回答者数が増えるほど推計の不確実性は小さくなる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "標本調査では、母集団の一部を使って全体を推計するため、結果には一定の揺れがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "問題は、報道が推計値の小さな差を、確定的な変化として扱うことである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第32章 信頼区間は推計の幅を示す",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一つの推計値だけでは、その不確実性が分からない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "信頼区間は、推計値がどの程度の幅を持つかを示す方法である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory's emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it's important to be transparent about estimates. They are often wrong.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Beware any data that purport to represent something that you could not possibly know. It's not data. It's somebody's estimate and it's probably wrong. Then again...it could be a story, so ask an expert to check it out.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Beware any data that purports to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Beware any data that purport to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "はじめに――数字は客観的に見えるからこそ、注意が必要である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "このような違いが調査結果へ影響する場合、非回答バイアスが生じる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "標本誤差は、調査の失敗ではない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第8章 誤差の範囲以外にも調査の誤りはある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第36章 統計の定義変更に注意する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "07:認知戦・認知バイアス",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "認知戦に負けない社会をつくる──チェックリストと認知バイアス自己点検",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "認知戦・認知バイアス・ストローマン論法──メディア、政治家、知識人が社会に及ぼす影響と対策【全7回・総合案内】",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "人はなぜ偏った報道を信じるのか―脳科学と認知バイアスで読み解く情報操作",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn't mean you shouldn't use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (\"Just as I thought, crime is up!\") Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "You can not possibly review every dataset you encounter with for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data was compiled or edited by hand and that is always a reason to be skeptical of it. Data that has been edited by hand is the most likely to have mistakes. This doesn’t mean you shouldn’t use it but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
+    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "You cannot possibly review every dataset you encounter for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "is one very common mistake.) If you find those, you can be pretty sure the data were compiled or edited by hand and that is always a reason to be skeptical of it. Data that have been edited by hand are the most likely to have mistakes. This doesn’t mean you shouldn’t use them but you may need to manually correct those mistakes or otherwise account for them in your reporting.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "<li><a href=\"https://github.com/Quartz/bad-data-guide#sample-is-biased\">Sample is biased</a></li>",
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "jury strikes, one of the leading experts on bias in jury selection reviewed all of the reporting teams’ findings.",
+    "url": "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/report_check_lab",
+    "url": "https://note.com/joyous_swift3677/n/n4259a15c7585",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
+    "url": "https://note.com/pr_analytics_lab/n/nd2c23aeecfea",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/report_check_lab/n/n710cbd0ecc36",
+    "url": "https://note.com/kazukio/n/n52d5abe57ef2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yomi_tokyo_saiyo/n/n4ba3264cd551",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/relmea/n/n2806c9df136d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/n2fccd4795353",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mirocrea/n/nacd5b73d39e9",
     "status": "ok",
     "method": "http"
    },
@@ -720,92 +1154,82 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4",
+    "url": "https://note.com/kai_ai_note1212/n/n692eb4d706a7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_company30/n/n36c20b984d9e",
+    "url": "https://note.jp/n/n147d6ef47c22?cdr=1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.saycom.jp/product/see-note",
+    "url": "https://vdata.nikkei.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kazukio/n/n6d006d6486c3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kodachi.jp/column/claude-data-anomaly-check/",
+    "url": "https://digital-supporter.net/giin/0762.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sns-unyo-note.jp/tools/data-suji-toukou-misekata/",
+    "url": "https://www.01p.co.jp/tegaki-shorui-dataka/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://debono.co.jp/media/ai-usecase/rd-report-number-consistency-check/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://machikoba-kaizen.com/daily-inspection-sheet/",
+    "url": "https://www.aspicjapan.org/asu/article/118784",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.trash-b.tech/tenken-hyo-tsukurikata-2026/",
+    "url": "https://www.soumu.go.jp/menu_news/s-news/01toukatsu01_02000186.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shinshujihen6/n/n4981fe62ca8e",
+    "url": "https://setsubi-takumi.com/blog/inspection-sheet/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://maebashi-data.com/method/",
+    "url": "https://career-survival.com/columns/daily-inspection-checklist/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://japankaikei.com/blog/report-template.html",
+    "url": "https://corp.sai-labs.co.jp/blog/ai-information-leak-cases/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tenkenban.com/column/tenkenhyou-tsukurikata/",
+    "url": "https://sai31.co.jp/blog/genai-fact-check",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://numtr.jp/team-report-numbers-system-fix/",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000644846.pdf",
+    "url": "https://www.moji-inc.com/articles/data-breach-checklist-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000645674.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qz.com/572338/the-quartz-guide-to-bad-data",
+    "url": "https://www.hcs.co.jp/casestudy/223-maintenance-streamlining-paperless-case/",
     "status": "ok",
     "method": "http"
    },
@@ -815,7 +1239,27 @@
     "method": "http"
    },
    {
+    "url": "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
     "url": "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/Quartz/bad-data-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
     "status": "ok",
     "method": "http"
    }
@@ -825,198 +1269,651 @@
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） site:note.com",
    "results": [
-    "https://note.com/report_check_lab",
-    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "https://note.com/report_check_lab/n/n710cbd0ecc36",
-    "https://note.com/barumskit/n/n1100704d8255",
-    "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4",
-    "https://note.com/ai_company30/n/n36c20b984d9e",
-    "https://note.com/report_check_lab/n/n778340086601"
+    "https://note.com/joyous_swift3677/n/n4259a15c7585",
+    "https://note.com/pr_analytics_lab/n/nd2c23aeecfea",
+    "https://note.com/kazukio/n/n52d5abe57ef2",
+    "https://note.com/yomi_tokyo_saiyo/n/n4ba3264cd551",
+    "https://note.com/relmea/n/n2806c9df136d",
+    "https://note.com/kazukio/n/n2fccd4795353",
+    "https://note.com/asahi_ictrad/n/n47f391a81015",
+    "https://note.com/fine_weasel3750/n/n177bcdcd3b88",
+    "https://note.com/kazukio/n/nedb9fb057839",
+    "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） note",
    "results": [
-    "https://www.saycom.jp/product/see-note",
-    "https://note.com/report_check_lab",
+    "https://note.com/joyous_swift3677/n/n4259a15c7585",
+    "https://note.com/mirocrea/n/nacd5b73d39e9",
     "https://note.com/barumskit/n/n1100704d8255",
-    "https://kodachi.jp/column/claude-data-anomaly-check/",
-    "https://sns-unyo-note.jp/tools/data-suji-toukou-misekata/",
-    "https://debono.co.jp/media/ai-usecase/rd-report-number-consistency-check/",
-    "https://machikoba-kaizen.com/daily-inspection-sheet/"
+    "https://note.com/kai_ai_note1212/n/n692eb4d706a7",
+    "https://note.jp/n/n147d6ef47c22",
+    "https://vdata.nikkei.com/",
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://note.com/yomi_tokyo_saiyo/n/n4ba3264cd551",
+    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） やり方",
    "results": [
-    "https://kodachi.jp/column/claude-data-anomaly-check/",
-    "https://www.trash-b.tech/tenken-hyo-tsukurikata-2026/",
-    "https://note.com/shinshujihen6/n/n4981fe62ca8e",
-    "https://maebashi-data.com/method/",
-    "https://japankaikei.com/blog/report-template.html",
-    "https://tenkenban.com/column/tenkenhyou-tsukurikata/",
-    "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4"
+    "https://digital-supporter.net/giin/0762.html",
+    "https://www.01p.co.jp/tegaki-shorui-dataka/",
+    "https://www.aspicjapan.org/asu/article/118784",
+    "https://note.com/joyous_swift3677/n/n4259a15c7585",
+    "https://www.soumu.go.jp/menu_news/s-news/01toukatsu01_02000186.html",
+    "https://setsubi-takumi.com/blog/inspection-sheet/",
+    "https://career-survival.com/columns/daily-inspection-checklist/",
+    "https://sai31.co.jp/blog/genai-fact-check"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） 事例",
    "results": [
-    "https://numtr.jp/team-report-numbers-system-fix/",
-    "https://note.com/barumskit/n/n1100704d8255",
-    "https://kodachi.jp/column/claude-data-anomaly-check/",
-    "https://note.com/ai_company30/n/n36c20b984d9e",
-    "https://www.trash-b.tech/tenken-hyo-tsukurikata-2026/",
-    "https://japankaikei.com/blog/report-template.html",
-    "https://www.soumu.go.jp/main_content/000644846.pdf"
+    "https://digital-supporter.net/giin/0762.html",
+    "https://corp.sai-labs.co.jp/blog/ai-information-leak-cases/",
+    "https://sai31.co.jp/blog/genai-fact-check",
+    "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "https://www.moji-inc.com/articles/data-breach-checklist-2026",
+    "https://www.soumu.go.jp/main_content/000645674.pdf",
+    "https://www.hcs.co.jp/casestudy/223-maintenance-streamlining-paperless-case/",
+    "https://www.xc-times.com/use_case/5259/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "data journalism bad data guide checklist percent change percentage points inflation adjustment",
    "results": [
-    "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
-    "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "https://qz.com/572338/the-quartz-guide-to-bad-data",
     "https://journalistsresource.org/home/percent-change-math-for-journalists/",
+    "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
     "https://ewa.org/data-research-tips/tips-for-avoiding-math-errors-data-journalism-jennifer-lafleur",
-    "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/"
+    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
+    "https://github.com/Quartz/bad-data-guide",
+    "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "https://www.varsitytutors.com/learner/subjects/high-school-economics/lessons/interpreting-economic-data",
+    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
+    "https://www.bls.gov/cpi/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:note.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://note.com/report_check_lab",
-    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "https://note.com/holy_deer1748/n/n32cb78b1c993",
-    "https://note.com/barumskit/n/n1100704d8255",
-    "https://note.com/taiki_kaizen_ai/n/naa7d6036d9c4",
-    "https://note.com/ai_company30/n/n36c20b984d9e",
-    "https://note.com/report_check_lab/n/n778340086601"
+    "https://note.com/joyous_swift3677/n/n4259a15c7585",
+    "https://note.com/pr_analytics_lab/n/nd2c23aeecfea",
+    "https://note.com/kazukio/n/n52d5abe57ef2",
+    "https://note.com/yomi_tokyo_saiyo/n/n4ba3264cd551",
+    "https://note.com/fine_weasel3750/n/n177bcdcd3b88",
+    "https://note.com/kazukio/n/n2fccd4795353",
+    "https://note.com/relmea/n/n2806c9df136d",
+    "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
+    "https://note.com/asahi_ictrad/n/n47f391a81015",
+    "https://note.com/kazukio/n/nedb9fb057839"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:x.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://x.com/kanautechjp/status/2113472984295862644",
-    "https://x.com/h_engineer08/status/2120537009358020638",
-    "https://x.com/digital_jpn/status/2117081044860154331",
-    "https://x.com/gomachandakedo/status/2127243081766273130",
-    "https://x.com/issei_vaigate/status/2120480259359523055",
-    "https://x.com/jidoka_kensho/status/2126284915704840575",
-    "https://x.com/shigotoraku_ai7/status/2121858235569213566"
+    "https://x.com/nkinvestigation",
+    "https://x.com/DataYomiuri",
+    "https://x.com/GIS_MLIT/status/2038869287927251412",
+    "https://x.com/JMA_kishou/status/2094971001033588795",
+    "https://x.com/shukatuteku/status/2008526723344957699",
+    "https://x.com/JMA_kishou/status/712895685427798016/photo/1",
+    "https://x.com/nkinvestigation/status/2123151336049152102",
+    "https://x.com/nkinvestigation/status/2125352883340431391",
+    "https://x.com/kaz_ogiwara",
+    "https://x.com/HYT4ALL/status/2020457433684906252"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://au.linkedin.com/in/rheeley",
-    "https://www.linkedin.com/showcase/monoscope-media-ja/",
-    "https://th.linkedin.com/in/hiroki-ito-b970b312b",
-    "https://ca.linkedin.com/in/kathleen-mochnacki-a4589b52",
-    "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c",
-    "https://jp.linkedin.com/pulse/data-storytelling-how-turn-numbers-narratives-drive-adebola-a--weynf?tl=ja",
-    "https://www.linkedin.com/posts/issei-takahashi-233022172_決算短信のpdfをaiが取得できても中の数字を正しく取り出せているとは限りません-activity-7525815613437448192-ZT3M"
+    "https://www.linkedin.com/posts/kenjiasada_%E8%AA%BF%E6%9F%BB%E5%A0%B1%E9%81%93%E5%A4%A7%E8%B3%9E-%E8%AA%BF%E6%9F%BB%E5%A0%B1%E9%81%93-osint-activity-7530756145464967168-_rui",
+    "https://www.linkedin.com/in/kenjiasada",
+    "https://jp.linkedin.com/pulse/reflections-risjs-ai-future-news-conference-2025-felix-m-simon-94jue?tl=ja",
+    "https://jp.linkedin.com/posts/kenjiasada_%E5%A0%B1%E9%81%93%E5%AE%9F%E5%8B%99%E5%AE%B6%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0-osint-%E8%AA%BF%E6%9F%BB%E5%A0%B1%E9%81%93-activity-7529582519852306432-8CzA",
+    "https://jp.linkedin.com/pulse/cost-bad-reporting-decisions-delayed-opportunities-ahmad-areyc?tl=ja",
+    "https://jp.linkedin.com/pulse/traditional-journalism-artificial-intelligence-dr-naureen-aleem-7yjef?tl=ja",
+    "https://jp.linkedin.com/pulse/myth-massive-data-breach-busted-big-headlines-mask-minor-threat-eueze?tl=ja",
+    "https://jp.linkedin.com/pulse/traditional-journalism-artificial-intelligence-dr-naureen-aleem-m25uf?tl=ja",
+    "https://www.linkedin.com/posts/nogami_journalismawards-datajournalism-geopolitics-activity-7475747430328651776-FkKh",
+    "https://jp.linkedin.com/pulse/how-ai-tools-can-help-investigative-journalists-dr-naureen-aleem-iaisf?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め）",
    "results": [
-    "https://ka-ge.facebook.com/tbs.houtoku/videos/21日の-報道特集-後半は入管女性死見過ごされた異常数値スリランカ人女性の死を巡って新たに明らかになった事実見過ごされた重要な証拠こんなことは誰にも起きて欲しく/356941102645253/",
-    "https://www.facebook.com/toacorporation.jp/posts/非常用放送設備-点検報告書作成サービス-β版の無償提供を開始しました-使い方は簡単スマホに点検データをアップロードするだけ業務効率化-の第一歩としてぜひこの機会/1580906970705680/",
-    "https://www.facebook.com/61566400814756/posts/紙やfaxの点検表の集計作業も日報dxで効率化日報dxでエレベーター点検表をocrする動画を公開しました日報dxを使えば紙やfaxで受け取った点検表の集計作業が/122119578566546693/",
-    "https://www.facebook.com/takenori.furuya/photos/threadsを眺めていたらマンジャロがトレンドに上がっていました目に留まったのは大阪のジム関係者が貼っていた日本のニュース番組が韓国のジム事情を報じた画面そこ/29629316733353077/",
-    "https://www.facebook.com/shiga.datasience/posts/エレベータ保全データを分析し異常検知時の点検内容通知アプリを構築httpswwwdsshiga-uacjpdscenter_infop4735滋賀大ds/3301865349838748/",
-    "https://www.facebook.com/mbsdnews/",
-    "https://www.facebook.com/SOGOHODO.Page/photos/新聞総合報道1月5日号を発刊しました1面トップは今年4月から刷新して運用開始となる東京都の屋外広告物点検報告書について報じます周知の現状を東京都の担当課長にイン/1488786256584514/"
+    "https://www.facebook.com/photo.php?fbid=40230160676631346&set=a.549956211745285&type=3",
+    "https://www.facebook.com/Gakuwana/posts/%E6%9C%AC%E6%97%A5%E3%81%AE%E4%BF%A1%E6%BF%83%E6%AF%8E%E6%97%A5%E6%96%B0%E8%81%9E%E3%81%A7%E5%A0%B1%E9%81%93%E3%81%95%E3%82%8C%E3%81%9F%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%E3%81%AE%E6%9D%A5%E5%A0%B4%E8%80%85%E6%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E5%B1%B1%E3%83%8E%E5%86%85%E7%94%BA%E3%81%A7%E3%81%AF%E5%BF%97%E8%B3%80%E9%AB%98%E5%8E%9F%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%E6%9D%A5%E5%A0%B4%E8%80%85%E6%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E3%83%AA%E3%83%95%E3%83%88%E4%B9%97%E8%BB%8A%E5%9B%9E%E6%95%B0%E3%82%92%E5%9F%BA%E3%81%AB%E3%81%97%E3%81%9F%E6%8E%A8%E8%A8%88%E6%95%B0%E5%80%A4%E3%81%8B%E3%82%89%E3%82%B2/10244102638603852/",
+    "https://www.facebook.com/masashi.hagihara/posts/%E6%97%A5%E7%B5%8C%E3%81%8C%E6%9C%88%E6%9C%AB%E3%81%AB%E3%81%84%E3%81%A4%E3%82%82%E5%A0%B1%E9%81%93%E5%90%84%E7%A4%BE%E3%81%AE%E4%B8%96%E8%AB%96%E8%AA%BF%E6%9F%BB%E3%81%A8%E3%81%84%E3%81%86%E8%A8%98%E4%BA%8B%E3%82%92%E6%8E%B2%E8%BC%896%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8Crdd%E9%9B%BB%E8%A9%B1%E4%B8%96%E8%AB%96%E8%AA%BF%E6%9F%BB%E3%81%97%E3%81%8B%E4%B8%96%E8%AB%96%E8%AA%BF%E6%9F%BB%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E3%82%81%E3%81%AA%E3%81%84%E3%82%89%E3%81%97%E3%81%84%E3%81%AE%E3%81%AF%E4%B8%8D%E5%85%AC%E5%B9%B3%E3%81%AA%E3%81%AE%E3%81%A7%E6%99%82%E4%BA%8B%E8%A8%AA%E5%95%8F%E6%B3%95%E3%82%84%E6%AF%8E/10245743016811018/",
+    "https://www.facebook.com/onoring/posts/instagram%E3%81%8C%E6%9C%80%E5%A4%A790%E5%88%86%E3%81%AE%E5%8B%95%E7%94%BB%E6%9E%A0features%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88%E3%82%92%E7%99%BA%E8%A1%A8%E3%81%97%E3%81%9Freels%E3%81%AE%E4%B8%8A%E9%99%90%E3%81%8C3%E5%88%86180%E7%A7%92%E3%81%A0%E3%81%8B%E3%82%895400180%E3%81%A730%E5%80%8D%E3%81%AB%E3%81%AA%E3%82%8B%E5%8B%95%E7%94%BB%E3%81%AE%E5%AD%A6%E6%A0%A1%E3%81%AE%E5%8F%97%E8%AC%9B%E7%94%9F%E3%81%AEh%E3%81%95/10233469339946577/",
+    "https://www.facebook.com/nied.bosai/posts/%E5%A0%B1%E9%81%93%E7%99%BA%E8%A1%A8-%E9%98%B2%E7%81%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E6%89%80%E3%81%A8%E5%8F%B0%E6%B9%BE%E4%BA%A4%E9%80%9A%E9%83%A8%E4%B8%AD%E5%A4%AE%E6%B0%97%E8%B1%A1%E7%BD%B2%E3%81%8A%E3%82%88%E3%81%B3%E9%98%B2%E7%81%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E6%89%80%E3%81%A8%E5%8F%B0%E6%B9%BE%E4%B8%AD%E5%A4%AE%E7%A0%94%E7%A9%B6%E9%99%A2%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%89%80%E5%9C%B0%E9%9C%87%E9%98%B2%E7%81%BD%E7%A0%94%E7%A9%B6%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%8D%94%E5%8A%9B%E8%A6%9A%E6%9B%B8%E3%82%92%E7%B7%A0%E7%B5%90-%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%E3%81%AE%E5%9C%B0%E9%9C%87%E8%A6%B3/1140790818561952/",
+    "https://www.facebook.com/marugamesports/posts/%E6%97%A5%E9%A0%83%E3%82%88%E3%82%8A%E4%B8%B8%E4%BA%80%E5%B8%82%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%8D%94%E4%BC%9A%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E5%90%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%A7%E5%A0%B1%E9%81%93%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E9%80%9A%E3%82%8A%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9Ephp%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%B7%B1%E5%88%BB%E3%81%AA%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%8C%E7%A2%BA%E8%AA%8D%E3%81%95%E3%82%8C/1617449903512094/",
+    "https://www.facebook.com/kankyo.metro.tokyo.jp/posts/%E5%A0%B1%E9%81%93%E7%99%BA%E8%A1%A8%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AE%E6%8E%92%E7%86%B1%E3%81%AE%E6%9C%89%E5%8A%B9%E6%B4%BB%E7%94%A8%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AE%E5%85%AC%E5%8B%9F-%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF%E4%BB%A5%E4%B8%8Burl%E3%82%92%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1470528138450556/",
+    "https://www.facebook.com/ipaprjp/posts/1824007096396163/",
+    "https://www.facebook.com/thejapantimes/posts/commentary-the-gaza-war-has-produced-an-unprecedented-number-of-journalist-death/1429805235851727/",
+    "https://www.facebook.com/tbsnewsdig/videos/%E3%83%95%E3%82%B8%E7%94%A3%E7%B5%8C-%E4%B8%96%E8%AB%96%E8%AA%BF%E6%9F%BB%E3%81%AB%E4%B8%8D%E6%AD%A3%E3%81%AA%E5%85%A5%E5%8A%9B%E8%AA%BF%E6%9F%BB%E4%BC%9A%E7%A4%BE%E3%81%8C%E6%9E%B6%E7%A9%BA%E3%83%87%E3%83%BC%E3%82%BF/880906159101145/"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） note 社長",
    "results": [
-    "https://note.com/dokugakulog/n/n6778e3bccf25",
-    "https://library.libecity.com/articles/01M2A5WFP1CENZGE032V4H839J",
-    "https://note.com/ai_kotsukotsu/n/nb0b985e4efc6",
-    "https://partnersense.co.jp/media/funding/1035/",
-    "https://board.untrois.co.jp/system-to-detect-anomaly/",
-    "https://kodachi.jp/column/claude-data-anomaly-check/",
-    "https://sns-unyo-note.jp/tools/data-suji-toukou-misekata/"
+    "https://note.com/joyous_swift3677/n/n4259a15c7585",
+    "https://note.com/strategy_shimura/n/n384ba5bc5984",
+    "https://note.com/yomi_tokyo_saiyo/n/n4ba3264cd551",
+    "https://note.jp/n/n147d6ef47c22",
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://vdata.nikkei.com/",
+    "https://note.com/asahi_ictrad/n/n47f391a81015",
+    "https://note.com/strategy_shimura"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "データ報道の数字の点検表（悪いデータの見分け方・行数と範囲の確かめ・割合とポイントの取り違え・物価の調整・丸め） X 投稿",
    "results": [
+    "https://www.jbec.or.jp/c/wp-content/uploads/2025/01/%E9%81%93%E8%B7%AF%E6%A9%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9-%E6%93%8D%E4%BD%9C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB77%E6%9D%A1%E8%AA%BF%E6%9F%BB_%E7%82%B9%E6%A4%9C%E7%B5%90%E6%9E%9C%E3%81%AE%E8%BF%BD%E5%8A%A0%E3%83%BB%E7%B7%A8%E9%9B%86.pdf",
     "https://note.com/barumskit/n/n1100704d8255",
-    "https://x.com/h_engineer08/status/2120537009358020638",
-    "https://x.com/kanautechjp/status/2113472984295862644",
-    "https://digital-supporter.net/giin/0840.html",
-    "https://snsschool.net/column/sns-marketing/check-list",
-    "https://www.comnico.jp/we-love-social/how-to-use-twitter-analytics",
-    "https://note.com/hearty_peony3806/n/n4b6091d9c19b"
+    "https://hasshin-lab.comtri.jp/x-community-notes/",
+    "https://help.x.com/ja/using-x/articles",
+    "https://nipo-plus-doc.sndbox.jp/lp/checksheet/",
+    "https://vdata.nikkei.com/",
+    "https://coplus-one.jp/shadow-ai-keishicho/",
+    "https://sinis-x.tetemarche.co.jp/blog/X-report",
+    "https://erevista.co.jp/column/x-marketing/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "data journalism bad data guide checklist percent change percentage points inflation adjustment site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/advice/3/what-most-common-data-journalism-pitfalls-avoid-skills-journalism-vmswc",
-    "https://www.linkedin.com/pulse/bad-data-doesnt-happen-magically-guide-finding-fixing-beth-hegland-xcpse",
-    "https://in.linkedin.com/posts/bdoremus_bad-data-in-risk-adjustment-root-causes-activity-7051966892185419776-935A",
-    "https://www.linkedin.com/advice/0/how-do-you-adjust-economic-data-skills-economics",
-    "https://www.linkedin.com/advice/0/whats-your-strategy-handling-bad-data-skills-data-analytics",
-    "https://www.linkedin.com/pulse/phantom-inflation-problem-how-statistical-agencies-handle-bo-xu-lp0cc",
-    "https://www.linkedin.com/pulse/how-bad-data-sneaks-your-insights-common-mistakes-avoid-amol-pawar-s7pne"
+    "https://www.linkedin.com/in/jannekehratcliffe",
+    "https://www.linkedin.com/in/elizabethrenter",
+    "https://uk.linkedin.com/in/joel-suss-b2451156",
+    "https://www.linkedin.com/in/palewire",
+    "https://in.linkedin.com/in/tanaysukumar",
+    "https://www.linkedin.com/in/d-parris",
+    "https://www.linkedin.com/in/amyaharder",
+    "https://www.linkedin.com/in/andrew-van-dam-38379ba1",
+    "https://www.linkedin.com/in/nic-dawes-15081694",
+    "https://www.linkedin.com/in/ageduld"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 11,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法 | Resixley Blog",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "数字そのものと、その数字に与えられた解釈を区別し、分母、母集団、標本、調査方法、質問文、比較期間、相関と因果などを確認する実践的な方法を提示する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "しかし、調査対象者の抽出方法、回答者数、回答率、標本誤差を確認しなければ、本当に世論全体が変化したのか、調査上の揺れなのかを判断できない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "報道に登場する数字には、直接測定されたものと、一定の方法で推計されたものがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "適切な抽出方法と十分な回答数があれば、一部の調査から全体の傾向をかなり正確に推定できる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "誰に、どのような方法で聞いたかである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "少人数でも適切に抽出された調査の方が、大人数の自由参加型アンケートより、母集団の傾向を正確に反映する場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "「1万人が回答」という数字だけでなく、抽出方法を確認しなければならない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "無作為抽出とは、母集団の各対象者が、一定の確率で標本へ選ばれる方法である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "自由参加型のアンケートでは、回答するかどうかを本人が決める",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "回答者の属性を調整したり、複数の調査方法を組み合わせたりすることで、偏りを減らすことができる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第16章 平均値は典型的な人を示すとは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "順位だけでなく、評価方法、得点差、前年からの計算方法の変更を確認する必要がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "信頼区間は、推計値がどの程度の幅を持つかを示す方法である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法 | Resixley Blog",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "数字でだまされないメディアリテラシー―統計・世論調査・グラフの嘘を見抜く方法",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第6回では、報道で使われる統計、世論調査、割合、平均値、ランキング、グラフを読み解くためのデータリテラシーを扱う",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計調査を読むうえで、最も基本的な概念が母集団と標本である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "「過去最高」「過去最低」という表現でも、統計が開始された年を確認する必要がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "具体的な事例は、統計だけでは分からない現実を理解するために重要である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "個別事例と統計は、どちらか一方を選ぶものではない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "事例は問題の内容を示し、統計は問題の規模を示す",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "しかし、公式統計にまだ表れていない問題を発見する手掛かりになることはある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第31章 統計的に有意でも重要とは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "研究報道では、「統計的に有意な差が確認された」という表現が使われる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "統計的有意性は、観察された差が偶然だけでは説明しにくいことを示すための一つの基準である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "大規模な調査では、非常に小さな差でも統計的に有意になることがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "薬によって症状が平均0.1ポイント改善し、その差が統計的に有意でも、患者にとって意味のある改善とは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第36章 統計の定義変更に注意する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "標本が母集団を適切に代表していなければ、回答者数が多くても結果は偏る",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "結果は、そのサイト利用者の意見を示していても、国民全体の意見を示しているとは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "投票結果が90％の賛成でも、社会全体の90％が同じ考えとは限らない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "このような違いが調査結果へ影響する場合、非回答バイアスが生じる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "標本調査では、母集団の一部を使って全体を推計するため、結果には一定の揺れがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "そのため、前月41％、今月39％という結果だけで、「支持が明確に低下した」と断定できない場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "世論調査の結果だけを読むのではなく、実際の質問文を確認する必要がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第11章 選択肢の作り方が結果を変える",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "回答者に示される選択肢も、調査結果へ影響する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "複数の集団の平均値を、そのまま足して割ると誤った結果になることがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "「ニュースを多く見る人ほど政治的不安が強い」という調査結果があったとする",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ある要因と結果の間に関係があるように見えても、別の要因が両方へ影響している場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "しかし、重症患者同士、軽症患者同士で比較すると、病院Aの方が良い結果を出している場合がある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第29章 少数の事例から全体を判断しない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "具体的な事例は、統計だけでは分からない現実を理解するために重要である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "本記事は、連載「オールドメディアとネット時代の情報検証――認知戦・データサイエンス・OSINTから読み解く誤報と偏向報道【全10回】」の第6回である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "問題は、数字が示された瞬間に、私たちが検証をやめてしまうことである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第2章 数字は「測定」と「推計」に分けて考える",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "報道に登場する数字には、直接測定されたものと、一定の方法で推計されたものがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一方、世論調査、視聴率、平均所得、商品の満足度などは、社会全体の一部を調査し、全体の傾向を推計する場合が多い",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "通常は、選ばれた数百人または数千人の回答を基に、国民全体の傾向を推計している",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "推計であることは、調査が信頼できないという意味ではない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "適切な抽出方法と十分な回答数があれば、一部の調査から全体の傾向をかなり正確に推定できる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "問題は、推計値を誤差のない確定値のように扱うことである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "確かに、適切に抽出された標本では、回答者数が増えるほど推計の不確実性は小さくなる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "標本調査では、母集団の一部を使って全体を推計するため、結果には一定の揺れがある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "問題は、報道が推計値の小さな差を、確定的な変化として扱うことである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第32章 信頼区間は推計の幅を示す",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一つの推計値だけでは、その不確実性が分からない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "信頼区間は、推計値がどの程度の幅を持つかを示す方法である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "はじめに――数字は客観的に見えるからこそ、注意が必要である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "このような違いが調査結果へ影響する場合、非回答バイアスが生じる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "標本誤差は、調査の失敗ではない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第8章 誤差の範囲以外にも調査の誤りはある",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第36章 統計の定義変更に注意する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "07:認知戦・認知バイアス",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "認知戦に負けない社会をつくる──チェックリストと認知バイアス自己点検",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "認知戦・認知バイアス・ストローマン論法──メディア、政治家、知識人が社会に及ぼす影響と対策【全7回・総合案内】",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "人はなぜ偏った報道を信じるのか―脳科学と認知バイアスで読み解く情報操作",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/data-literacy-for-news",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
+ },
+ "runs": 12,
  "first_researched_at": "2026-11-07T03:57:50.447625+00:00"
 }

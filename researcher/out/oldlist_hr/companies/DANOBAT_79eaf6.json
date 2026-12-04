@@ -1,0 +1,1243 @@
+{
+ "name": "DANOBAT",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T00:03:43.088933+00:00",
+ "official_url": "https://www.danobat.com/en",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$889,000",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Arriaga Kalea, 21, Elgóibar, Basque Country 20860, ES",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1954",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Danobat | Grinding, hard turning, turning, precision robotics",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Grinding, turning, hard turning, hybrid machines, CNC precision robots",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Products promoted on home",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Highest precision heavy duty grinding machine",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Versatile and high-speed production grinding machine",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "High precision horizontal hard turning machine",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With over 70 years of expertise, Danobat is a global leader in manufacturing innovative equipment, including precision grinding machines, lathes, and robotic systems for machining.",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Hembrug is a Dutch leader in ultra precision hard turning lathes and hybrid machines, bringing its fine turning and grinding capabilities to the forefront.",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With a century of proven excellence, Overbeck stands as a distinguished German manufacturer focused on high-precision internal grinding machines.",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "CNC precision robots for manufacturing",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Is robotic machining productive and profitable?",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Making complex shapes simple to program",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Customer success stories by machine brand, cutting type and product",
+    "url": "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "pass": 3
+   },
+   {
+    "quote": "Below are case studies from a small selection of customers that are using JETCAM Expert with their machines and have provided us with a review of their CADCAM software experience. Click on the links below to read more..",
+    "url": "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "pass": 3
+   },
+   {
+    "quote": "We're adding new case studies to our website regularly. If you're interested in free promotion for your company please contact your reseller. You have full editorial control, and the case study can be done completely remotely. Alternatively,",
+    "url": "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "pass": 3
+   },
+   {
+    "quote": "created with and for the customers, that revolutionise the manufacturing processes",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "With a strong proficiency in",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "grinding, turning, milling, boring, and precision robotics",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "technologies, our leading machine tool and advanced manufacturing companies are at the forefront of designing and crafting solutions tailored for the production of high-value components across the most demanding industries.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Our offer encompasses a solid and comprehensive suite of",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Portal lathe for wheelset reprofiling and brake disc turning",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "dBOT — CNC precision robot",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "+ About precision robots at Danobat.com",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "DMTR — Danobat high precision robot",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In the aerospace sector, staying at the forefront is imperative and for this reason this sector poses significant challenges in terms of manufacturing. The need for lightweight, yet highly resistant components with intricate geometries requires a new approach and innovation in machining processes.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In the automotive and electric mobility sector, manufacturing components presents diverse challenges. The advent of electric and hybrid vehicles brings the opportunity for a more sustainable paradigm.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Faced with this new paradigm, we continue to innovate to address the production challenges of this new generation of vehicles.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "For rolling stock and structural materials used in trams, subways, intercity trains, high-speed trains, and freight trains, Danobat and Soraluce provide integrated solutions for manufacturing and maintenance.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Our solutions demand high precision and stringent tolerances to ensure optimal performance and safety of components that often operate under extreme conditions.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In a sector where production efficiency and quality are paramount, Danobat and Soraluce deliver advanced solutions for machining high-value-added components in diverse industries such as machine tools, agricultural machinery, mining equipment, food processing machinery, textile machinery, and metallurgical plant machinery.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "such as turnkey production lines, seamlessly integrated automation systems, and advanced digital services.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Distinguished by our unwavering commitment to embracing new challenges, our group companies consistently embark on extraordinary projects that redefine industry standards.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "These projects broaden our horizons, open up new niches and enable us to create value across diverse sectors. Challenges that are the driving force behind our evolution, propelling us forward and reinforcing our growth. Together with our clients who stand as industry leaders, we forge the path towards ground-breaking achievements.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Discover our most recent flagship projects.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Origin, a leading aerospace transportation company based in the USA, has incorporated an automated line comprising nine multitasking milling and turning centres for machining various rocket engine components, Inconel nozzles of the recoverable launchers, for its Blue Engine facility in Alabama.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The project developed by Soraluce is a customised solution, consisting of a palletised automated line that integrates nine milling-turning machines, with high torque 5 axis multitasking contouring head and milling-turning table.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Some of the main advantages of this solution are the optimisation and increase in production capacity, the reduction of part handling, greater precision in machining and the overall quality of the parts, as well as the reduction of production costs with improvements in the useful life of the tools and a reduction in machining cycle times.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Characteristics of the project",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Customer’s previous machining process:",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The process was not automatic",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat is a global leader in designing and manufacturing advanced, precise, high-value-added and engineered-to-order manufacturing solutions.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "➔ With over seven decades of expertise, Danobat specializes in creating innovative equipment, including precision grinding machines, lathes, and robotic systems for machining.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "➔ Overbeck, with a century of proven excellence, stands as a distinguished German manufacturer focused on high-precision internal grinding machines.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "➔ Hembrug, the leader in ultra precision hard turning lathes and hybrid machines, brings its fine turning and grinding capabilities to the forefront.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Unified under a single company, Danobat, Overbeck, and Hembrug share a common goal: placing the customer at the center. Their commitment involves delivering personalized solutions that address market challenges, enhance competitiveness, and embrace a digital approach throughout the entire product life cycle.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat's journey in internationalization is marked by the establishment of production plants and TechCenters in Spain, Germany, the UK, the Netherlands, Italy, the USA, and China. A robust sales and service network spans 40 countries, reinforcing their dedication to a global presence.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the Mondragon Group, Danobat contributes to a cooperative network comprising over 90 self-governing cooperatives, with a workforce exceeding 69,000 individuals and backed by 12 research and development centers.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT has approximately",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile & Annual Report for Danobat",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Access the complete profile.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat's Annual Report & Profile shows critical firmographic facts:",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Details in Premium Report",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Competitive advantage comes from offering better pricing or superior products/service.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CNC robots for manufacturing",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We are experts in the design and manufacture of advanced, high value-added, and engineered-to-order manufacturing solutions.",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Find your manufacturing solution",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With over 70 years of expertise, Danobat is a global leader in manufacturing innovative equipment, including precision grinding machines, lathes, and robotic systems for machining.",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With a century of proven excellence, Overbeck stands as a distinguished German manufacturer focused on high-precision internal grinding machines.",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "CNC precision robots for manufacturing",
+    "url": "https://www.danobat.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We're adding new case studies to our website regularly. If you're interested in free promotion for your company please contact your reseller. You have full editorial control, and the case study can be done completely remotely. Alternatively,",
+    "url": "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced manufacturing - Danobatgroup I Grupo Industrial",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "created with and for the customers, that revolutionise the manufacturing processes",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "technologies, our leading machine tool and advanced manufacturing companies are at the forefront of designing and crafting solutions tailored for the production of high-value components across the most demanding industries.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing technologies",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Aeronautics and aerospace",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive and electric mobility",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In the aerospace sector, staying at the forefront is imperative and for this reason this sector poses significant challenges in terms of manufacturing. The need for lightweight, yet highly resistant components with intricate geometries requires a new approach and innovation in machining processes.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat and Soraluce offer unique solutions for the manufacturing and maintenance of critical components for aircraft, helicopters, satellites, and rockets, including engines, aerostructures, landing gear, and more.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "+ Solutions for the aerospace sector at Danobat.com",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "+ Solutions for the aerospace sector at Soraluce.com",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In the automotive and electric mobility sector, manufacturing components presents diverse challenges. The advent of electric and hybrid vehicles brings the opportunity for a more sustainable paradigm.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Danobatgroup companies have always been industry leaders, developing solutions for automotive component manufacturing in collaboration with leading vehicle manufacturers. This includes applications like camshafts, tulips, gear case shafts, diesel injection pump shafts, steering rack components, moulds for vehicle doors, bonnets, and more.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "+ Solutions for the automotive sector at Danobat.com",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "+ Solutions for the automotive sector at Soraluce.com",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "For rolling stock and structural materials used in trams, subways, intercity trains, high-speed trains, and freight trains, Danobat and Soraluce provide integrated solutions for manufacturing and maintenance.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat and Soraluce offer manufacturing solutions for various components in the energy sector, including renewable energy, hydropower, gas, and nuclear power.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In a sector where production efficiency and quality are paramount, Danobat and Soraluce deliver advanced solutions for machining high-value-added components in diverse industries such as machine tools, agricultural machinery, mining equipment, food processing machinery, textile machinery, and metallurgical plant machinery.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "such as turnkey production lines, seamlessly integrated automation systems, and advanced digital services.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Origin, a leading aerospace transportation company based in the USA, has incorporated an automated line comprising nine multitasking milling and turning centres for machining various rocket engine components, Inconel nozzles of the recoverable launchers, for its Blue Engine facility in Alabama.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Krones AG, German leading packaging and bottling machine manufacturer, has incorporated a large size Soraluce multitasking portal machine SORALUCE PR 6000 2T with two Ø 6000 mm milling-turning tables with high dree of automation, which includes a robotized tool magazine system with capability for 500 tools.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Goimek worked together with SENER Aerospace on the JUICE -JUpiter ICy moons Explorer- mission, led by the European Space Agency (ESA), the aim of which was to explore the planet Jupiter and its three largest moons: Ganymede, Callisto and Europa.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Goimek was entrusted with the manufacturing of the MGAMA Medium Gain Antenna Main Assembly of the JUICE explorer. This two-axis steerable antenna operates in X- and Ka-bands and facilitates both the two-way communication between the spacecraft and Earth and the operation of the radio-frequency experiment carried by the probe.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Specifically, Goimek was in charge of manufacturing the main reflector, a titanium component with a thickness of 0.7mm, 500 mm in diameter and demanding exceptionally high-precision geometric tolerances, as well as the auxiliary elements necessary for the correct operation of the system: the struts and the sub-reflector.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In essence, the endeavour posed a significant challenge for Goimek, nonetheless one that has enabled the company to gain a deeper insight into this type of parts and to consolidate its market position as true specialists in precision machining for the aerospace sector.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "ADVANCED MANUFACTURING",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Danobatgroup I Grupo Industrial",
+    "url": "https://www.danobatgroup.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Benchmarks in machine tools and advanced manufacturing",
+    "url": "https://www.danobatgroup.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Danobatgroup Drives Industrial Talent at TFG-TFM MONDRAGON Sariak Awards",
+    "url": "https://www.danobatgroup.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Danobatgroup strengthens its sustainability strategy to maximise the impact of its industrial activity",
+    "url": "https://www.danobatgroup.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "The most ambitious challenges in advanced manufacturing",
+    "url": "https://www.danobatgroup.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "ADVANCED MANUFACTURING",
+    "url": "https://www.danobatgroup.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat is a global leader in designing and manufacturing advanced, precise, high-value-added and engineered-to-order manufacturing solutions.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "➔ Overbeck, with a century of proven excellence, stands as a distinguished German manufacturer focused on high-precision internal grinding machines.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat's journey in internationalization is marked by the establishment of production plants and TechCenters in Spain, Germany, the UK, the Netherlands, Italy, the USA, and China. A robust sales and service network spans 40 countries, reinforcing their dedication to a global presence.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SGS Industrial Services",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "333517 Machine Tool Manufacturing",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat is classified as operating in the Machine Tool Manufacturing industry, NAICS Code 333517.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "P & L DEVELOPMENT & MANUFACTURING",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHMIDT TOOL & MANUFACTURING",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Danobat and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DANOBATモデル、販売、オークション、募集、営業所、販売代理店、サー... — With more than 600 employees, danobat aims is to provide the market with hi-tech machinery and turnkey solutions. Danobat has its own technological research and development centre, ideko. This is where it carries out the specialised innovation and creation of state-of-the-art machine tool products.",
+    "url": "https://www.machinetools.com/ja/brands/danobat",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat | Grinding, hard turning, turning, precision robotics — With over 70 years of expertise, Danobat is a global leader in manufacturing innovative equipment, including precision grinding machines, lathes, and robotic systems for machining.",
+    "url": "https://www.danobat.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat | Danobat — With over 70 years of expertise, Danobat is a global leader in manufacturing innovative equipment, including precision grinding machines, lathes, and robotic systems for machining.",
+    "url": "https://www.danobat.com/en/danobat",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT利用可能なモデル - MachineTools.com — The DANOBAT CNC controlled portal lathe, model DPL-2600, has been specifically designed and manufactured for railway locomotive, coach and wagon individual wheelset maintenance applications.",
+    "url": "https://www.machinetools.com/ja/brands/danobat/models",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBATGROUPのすべてのカタログと技術パンフレット — WT-external-grinding-machine-DANOBAT 3 ページ HG-external-grinding-machine-DANOBAT 3 ページ CG-PG-external-grinding-machine-DANOBAT 2 ページ LG-external-grinding-machine-DANOBAT 3 ページ SORALUCE FL floor type milling boring machine 20 ページ SORALUCE FP floor type milling boring machine 20 ページ DANOBAT LB LASER BLANKING 4 ...",
+    "url": "https://pdf.directindustry.com/ja/pdf/danobatgroup-5654.html",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat - Wikipedia — Danobat, part of the industrial branch of the Mondragon Corporation, has a 65-year track record in the development of high-precision grinding machines and lathes and invests 8–10% of its income in innovation.",
+    "url": "https://en.wikipedia.org/wiki/Danobat",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat | Grinding, hard turning, turning, precision robotics — With over seven decades of expertise, Danobat is a global leader in manufacturing innovative equipment, including precision grinding machines, lathes, and robotic systems for machining.",
+    "url": "https://www.danobat.com/en-us",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT | LinkedIn — Danobat is a global manufacturer of high precision machine tools and advanced manufacturing systems. Its strategic approach combines innovative solutions, specialised and diversified...",
+    "url": "https://jp.linkedin.com/company/danobat",
+    "pass": 3
+   },
+   {
+    "quote": "Jaes srl - DANOBAT Products — Jaes srl - Japan American European Solutions - DANOBAT Products",
+    "url": "https://jaescompany.com/catalogo_prodotti.php?lang=en&producerid=13457&producer=DANOBAT",
+    "pass": 3
+   },
+   {
+    "quote": "CADCAM Software Reviews for Danobat - JETCAM — Below are case studies from a small selection of customers that are using JETCAM Expert with their machines and have provided us with a review of their CADCAM software experience.",
+    "url": "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced manufacturing - Danobatgroup I Grupo Industrial — Danobat and Soraluce offer unique solutions for the manufacturing and maintenance of critical components for aircraft, helicopters, satellites, and rockets, including engines, aerostructures, landing gear, and more.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Danobatgroup I Grupo Industrial — The most ambitious challenges in advanced manufacturing are awaiting to you. Estamos especializado en el diseño y fabricación de soluciones de máquina-herramienta y fabricación avanzada, innovador y que apuesta por la sostenibilidad.",
+    "url": "https://www.danobatgroup.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat Strengthens Its Position in the U.S. Rail ... - MTDCNC — Jul 6, 2024 · Danobat, a leader in advanced manufacturing solutions, has acquired Delta Wheel Truing Solutions, enhancing its presence in the North American rail sector. The acquisition was finalized at Delta’s headquarters in Escanaba, Michigan.",
+    "url": "https://mtdcnc.com/case-studies/mtdcnc/danobat-strengthens-its-position-in-the-u-s-rail-market-with-strategic-acquisition-of-delta-wheel-truing-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT Revenue, Funding & Valuation - prospeo.io — As part of the Mondragon Group, Danobat contributes to a cooperative network comprising over 90 self-governing cooperatives, with a workforce exceeding 69,000 individuals and backed by 12 research and development centers.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBATGROUP - 2026 Company Profile, Funding | The Company Check — Oct 15, 2026 · DANOBATGROUP is a company based in Elgoibar, Spain, founded in 1954. Develop and supply machine tools, grinding milling machines, and composites.",
+    "url": "https://www.thecompanycheck.com/company/b/danobatgroup/jpf2nl2yb5lsr43hf",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...Danobat — Company Profile | The Company CheckDANOBAT Information - RocketReachDANOBAT - Crunchbase Company Profile & FundingDanobat Inc Information - RocketReach — Nov 16, 2026 · A competitive analysis shows these companies are in the same general field as Danobat, even though they may not compete head-to-head. These are the largest compan",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat — Company Profile | The Company Check — Danobat is involved in the design and manufacture of advanced, high value-added manufacturing solutions, including precision grinding machines, hard turning lathes, and robotic systems.",
+    "url": "https://www.thecompanycheck.com/company/b/danobat/5v3356keefp475xj9",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT Information - RocketReachDANOBAT - Crunchbase Company Profile & FundingDanobat Inc Information - RocketReach — DANOBAT is an Industrial Machinery Manufacturing, Industrial Machinery & Equipment, and Grinding technology company located in Elgoibar, Basque Country with $380.2 million in revenue and 403 employees. Find top employees, contact details and business statistics at RocketReach. DAN",
+    "url": "https://rocketreach.co/danobat-profile_b5c0559bf42e0802",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "We're adding new case studies to our website regularly. If you're interested in free promotion for your company please contact your reseller. You have full editorial control, and the case study can be done completely remotely. Alternatively,",
+    "url": "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Goimek was entrusted with the manufacturing of the MGAMA Medium Gain Antenna Main Assembly of the JUICE explorer. This two-axis steerable antenna operates in X- and Ka-bands and facilitates both the two-way communication between the spacecraft and Earth and the operation of the radio-frequency experiment carried by the probe.",
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arriaga Kalea, 21, Spain",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At DANOBAT",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arriaga Kalea, 21, Elgóibar, Basque Country 20860, ES",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the Mondragon Group, Danobat contributes to a cooperative network comprising over 90 self-governing cooperatives, with a workforce exceeding 69,000 individuals and backed by 12 research and development centers.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT is located in Arriaga Kalea, 21, ES.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of DANOBAT?",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does DANOBAT have?",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Danobat - IncFact",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "See Exact Annual Revenue",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the company's size? (Annual sales and employees)",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat's annual revenues are $1 - $10 million",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "(see exact revenue data)",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Danobat's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Danobat and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DANOBAT (@DANOBAT) / Posts / X With up to 4 grinding spindles, the Danobat-Overbeck ILD is the perfect solution for internal, external, face and other grinding applications. Want to learn more?",
+    "url": "https://x.com/DANOBAT",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat Marketing (@danobatmkt) / X 1 Danobat Marketing @danobatmkt Sep 26, 2016 : Se parte de nuestro equipo : Buscamos degustadoras para las siguientes zonas - Santa Fe - Interlomas - Jesús del Monte - Bosque Esmeralda",
+    "url": "https://x.com/danobatmkt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DANOBAT - LinkedIn Danobat is a global manufacturer of high precision machine tools and advanced manufacturing systems. Its strategic approach combines innovative solutions, specialised and diversified capabilities...",
+    "url": "https://www.linkedin.com/company/danobat/",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBATGROUP - LinkedIn The group's core companies are Danobat, one of the leading manufacturers of grinding machines, hard turning machines and precision robots in Europe, along with its subsidiaries Hembrug and...",
+    "url": "https://www.linkedin.com/company/danobatgroup",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT - LinkedIn Danobat is a global manufacturer of high precision machine tools and advanced manufacturing systems. Its strategic approach combines innovative solutions, specialised and diversified...",
+    "url": "https://es.linkedin.com/company/danobat",
+    "pass": 3
+   },
+   {
+    "quote": "DANOBAT | LinkedIn Danobat is a global manufacturer of high precision machine tools and advanced manufacturing systems. Its strategic approach combines innovative solutions, specialised and diversified...",
+    "url": "https://mx.linkedin.com/company/danobat",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Danobat - Facebook Danobat. 580 likes · 1 talking about this. Machines for grinding, turning and hard turning, advanced engineering services & automation systems",
+    "url": "https://www.facebook.com/p/Danobat-100065170535650/",
+    "pass": 3
+   },
+   {
+    "quote": "Danobat - Facebook Apr 13, 2020 · DANOBAT Band Sawing Machines: Our band saw machines provide solutions for solid bars, pipes and plates with the highest accuracy. Automatic band saw machines, wagon style or gantry for big dimensions and vertical plate saws are the solutions offered by DANOBAT.",
+    "url": "https://www.facebook.com/profile.php/?id=100065170535650",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.danobat.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.machinetools.com/ja/brands/danobat",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/danobat/models",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Danobat",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/danobat",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/danobat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.danobatgroup.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/danobat-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/danobatgroup/jpf2nl2yb5lsr43hf",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/danobat/5v3356keefp475xj9",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DANOBAT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/danobatmkt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/danobat/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/danobatgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/danobat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/danobat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Danobat-100065170535650/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100065170535650",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DANOBAT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/danobatmkt",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DANOBAT 日本 導入",
+   "results": [
+    "https://www.machinetools.com/ja/brands/danobat",
+    "https://www.danobat.com/en",
+    "https://www.danobat.com/en/danobat",
+    "https://www.machinetools.com/ja/brands/danobat/models",
+    "https://pdf.directindustry.com/ja/pdf/danobatgroup-5654.html",
+    "https://machineryline.jp/-/portable-sawmills/Danobat--c4944tm11294",
+    "https://www.robot-digest.com/contents/?id=1740840516-007557"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DANOBAT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.houjin-bangou.nta.go.jp/index.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://dan-cc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DANOBAT Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Danobat",
+    "https://www.danobat.com/en-us",
+    "https://www.machinetools.com/ja/brands/danobat",
+    "https://jp.linkedin.com/company/danobat",
+    "https://jaescompany.com/catalogo_prodotti.php?lang=en&producerid=13457&producer=DANOBAT",
+    "https://www.danobat.com/en/locations",
+    "https://pdf.directindustry.com/ja/pdf/danobatgroup-5654.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DANOBAT manufacturing customer case study",
+   "results": [
+    "https://files.jetcam.net/down/listcase3.cfm?machineid=15",
+    "https://www.danobat.com/en/danobat",
+    "https://www.danobatgroup.com/en/advanced-manufacturing",
+    "https://www.danobatgroup.com/en",
+    "https://mtdcnc.com/case-studies/mtdcnc/danobat-strengthens-its-position-in-the-u-s-rail-market-with-strategic-acquisition-of-delta-wheel-truing-solutions/",
+    "https://metalworking.in/starline-windows-automatic-solution-for-the-manufacturing-of-insulation-panels-by-danobat-group/",
+    "https://www.danobat.com/en/knowledge"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DANOBAT white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://upcloud.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DANOBAT founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/danobat-revenue",
+    "https://www.thecompanycheck.com/company/b/danobatgroup/jpf2nl2yb5lsr43hf",
+    "https://incfact.com/company/danobatmachinetool-humble-tx/",
+    "https://www.thecompanycheck.com/company/b/danobat/5v3356keefp475xj9",
+    "https://rocketreach.co/danobat-profile_b5c0559bf42e0802",
+    "https://www.crunchbase.com/organization/danobat-216a",
+    "https://rocketreach.co/danobat-inc-profile_b664c3bdcb29e517"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DANOBAT",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DANOBAT",
+   "results": [
+    "https://x.com/DANOBAT",
+    "https://x.com/danobatmkt",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://x.com/DANOBATGROUP",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DANOBAT",
+   "results": [
+    "https://www.linkedin.com/company/danobat/",
+    "https://www.linkedin.com/company/danobatgroup",
+    "https://es.linkedin.com/company/danobat",
+    "https://mx.linkedin.com/company/danobat",
+    "https://br.linkedin.com/company/danobat",
+    "https://nl.linkedin.com/company/danobat",
+    "https://de.linkedin.com/company/danobat"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DANOBAT",
+   "results": [
+    "https://www.facebook.com/p/Danobat-100065170535650/",
+    "https://www.facebook.com/profile.php/?id=100065170535650",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Grupo-Danobat-114443728569091/",
+    "https://www.facebook.com/danobatmarketing/",
+    "https://www.facebook.com/danobatmkt/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DANOBAT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://plus-note.jp/message.html",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DANOBAT X 投稿",
+   "results": [
+    "https://x.com/DANOBAT",
+    "https://x.com/danobatmkt",
+    "https://www.danobat.com/en",
+    "https://www.danobat.com/en/danobat",
+    "https://www.danobat.cn/cn-cn/external-grinding-machines/danuni",
+    "https://www.danobat.cn/cn-cn/",
+    "https://xbot-jp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

@@ -1,0 +1,483 @@
+{
+ "name": "HAM TOOLS",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T00:03:39.556789+00:00",
+ "official_url": "https://hamtools.org/",
+ "identified_by": "search:yahoo_jp:HAM TOOLS",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "provides CW training in a",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "multiple-step process. It concentrates on getting your accuracy",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "including some training games.",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "provides the ability to control a",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "CAT controlled radio. It is designed to provide intelligent,",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "prioritized frequency scanning.",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "for processing (or to your own tool; the output",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "and GPS track data to produce receiption quality maps either in",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   },
+   {
+    "quote": "recorded in the output from signalrecord and produces output",
+    "url": "https://hamtools.org/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "What tools do you carry in a basic ham radio mobile tool kit? What tools do you carry in a basic ham radio mobile tool kit? Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/234036514313135/posts/1853960352320735/",
+    "pass": 3
+   },
+   {
+    "quote": "Soldering techniques and tools for ham radio operators Soldering techniques and tools for ham radio operators Facebook https://www.facebook.com > groups > hamops > posts",
+    "url": "https://www.facebook.com/groups/hamops/posts/10162119013093840/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hamtools.org/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ham-japan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.intra-mart.jp/case-study/006475.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enterprisezine.jp/article/detail/22818",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.too.com/fun/case/fault-finder-pro/nippon-ham.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ham-japan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/394580/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/ham-japan/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/16466/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.reddit.com/r/HamRadio/comments/1ift976/how_to_get_a_ham_radio_license_in_japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dxzone.com/catalog/Shopping_and_Services/Regional/Japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jarl.org/English/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/115600401804414/posts/9869311223099901/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962p_dd69bPAWBSR7YVKpZRNGdxPk3AaIi2FfBU32juCATxBG2ew",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highqa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.manufacturingsuccess.org/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sharpnetsolutions.com/marketing-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reseller.hamro.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thehoth.com/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/hammertech-global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.crunchbase.com/venture/carpenter-founder-ai-construction-startup-trunk-tools-buchner/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/henrythe9th_theres-a-founder-who-generates-1b-in-arr-activity-7301243523054329857-WCj9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.owler.com/company/ham-let",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/234036514313135/posts/1853960352320735/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/hamops/posts/10162119013093840/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HAM TOOLS",
+   "results": [
+    "https://examtools.org/",
+    "https://hamstudy.org/",
+    "https://hamtools.org/",
+    "https://ham-radio-apps.com/ham-toolbox/",
+    "https://ham-tools.com/en/electronics/",
+    "https://www.hamradio.com/?srsltid=AY6E962NNHXBE_2h_4NF8wHMZk9l0BeD1x4i5JZfoyt5e1oFITkmpk_z",
+    "https://apps.apple.com/us/app/ham-toolbox/id1630108109",
+    "https://www.dxengineering.com/?srsltid=AY6E960kkFdjb0ViUNlYfhCc3c02R2kAUb9CM0h_QqC85P8wlrF3nxnE",
+    "https://ham-tools.com/en/ham_precision_solid-carbide/",
+    "https://ham-tools.com/en/ham_catalogue/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "HAM TOOLS 日本 導入",
+   "results": [
+    "https://www.ham-japan.com/",
+    "https://www.intra-mart.jp/case-study/006475.html",
+    "https://enterprisezine.jp/article/detail/22818",
+    "https://www.too.com/fun/case/fault-finder-pro/nippon-ham.html",
+    "https://www.reddit.com/r/amateurradio/comments/j19wgo/us_ham_in_japan/",
+    "https://apps.apple.com/cn/app/ham%E4%BA%A4%E4%BF%A1%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88-%E3%82%A2%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2%E7%84%A1%E7%B7%9A%E3%81%AE%E3%83%AD%E3%82%B0%E3%82%A2%E3%83%97%E3%83%AA/id6645736263",
+    "https://www.youtube.com/watch?v=f1SG0qAcwjQ",
+    "https://www.nipponham.co.jp/corporate/ir/library/events-materials/pdf/20220114_02.pdf",
+    "https://www.facebook.com/groups/234036514313135/posts/1602670997449673/",
+    "https://github.com/IamKenae/HAMTool"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HAM TOOLS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ham-japan.com/",
+    "https://mono.ipros.com/company/detail/394580/",
+    "https://www.atengineer.com/pr/ham-japan/company",
+    "https://metoree.com/companies/16466/",
+    "https://toolnavi.jp/makerlist/3044",
+    "http://fs-jp.uct.com/content/page/japan-distributor",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5601",
+    "https://www.ham-japan.com/company/business.html",
+    "https://taobao-ham.com/",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HAM TOOLS Japan",
+   "results": [
+    "https://www.reddit.com/r/HamRadio/comments/1ift976/how_to_get_a_ham_radio_license_in_japan/",
+    "https://www.dxzone.com/catalog/Shopping_and_Services/Regional/Japan/",
+    "https://www.jarl.org/English/",
+    "https://www.facebook.com/groups/115600401804414/posts/9869311223099901/",
+    "https://blog.fluxcoil.net/posts/2024/03/japan-ham-radio-training/",
+    "https://daitool.com/collections/japanese-hammers?srsltid=AY6E960s2LEzUCmFzcYlS5Wi4oMx5X2gPEXNAK6nFHfZtx_9zFR00eeb",
+    "https://www.youtube.com/watch?v=gHhGp24i6nI",
+    "https://e2japan.com/radio/guides/japanese-ham-radio-guide",
+    "https://www.ham-japan.com/",
+    "https://www.ham-japan.com/product/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HAM TOOLS manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962p_dd69bPAWBSR7YVKpZRNGdxPk3AaIi2FfBU32juCATxBG2ew",
+    "https://highqa.com/case-studies/",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://www.manufacturingsuccess.org/case-studies",
+    "https://markforged.com/resources/case-studies",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.econstor.eu/bitstream/10419/310245/1/1811930816.pdf",
+    "https://www.youtube.com/watch?v=fk1-EWQg0LQ",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://web.ornl.gov/sci/buildings/conf-archive/2004+B9+papers/080_Kalagasidis.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HAM TOOLS white label OR reseller OR partner program",
+   "results": [
+    "https://www.sharpnetsolutions.com/marketing-reseller/",
+    "https://reseller.hamro.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.thehoth.com/resellers/",
+    "https://www.sharpnetsolutions.com/seo-reseller/",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://textus.com/blog/white-label-tools-for-agencies",
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HAM TOOLS founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/hammertech-global",
+    "https://news.crunchbase.com/venture/carpenter-founder-ai-construction-startup-trunk-tools-buchner/",
+    "https://www.linkedin.com/posts/henrythe9th_theres-a-founder-who-generates-1b-in-arr-activity-7301243523054329857-WCj9",
+    "https://www.owler.com/company/ham-let",
+    "https://trunktools.com/blog/trunk-tools-closes-40m-series-b-construction-ai-transformation/",
+    "https://tracxn.com/d/companies/ham/__VwyV4OpGNEdC4TQGNlVBSzZYu98wYU4NvZsz3SDCzAk",
+    "https://evilmartians.com/chronicles/we-analyzed-1140-devtools-funding-rounds",
+    "https://www.reveliolabs.com/news/tech/startups-are-hiring-less-and-raising-more",
+    "https://www.businessofapps.com/data/chatgpt-statistics/",
+    "https://compworth.com/company/ham"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com HAM TOOLS",
+   "results": [
+    "https://note.com/kinetech_2501/n/nca3313ad124c?hl=en",
+    "https://note.com/niku_hamuzo/n/n251bbf5ddac5?hl=en",
+    "https://note.com/kinetech_2501/n/n67915025534d?hl=en",
+    "https://note.com/youka_ptl/n/nc38995ebec95?hl=en",
+    "https://note.com/jazzywada/n/n5269f7874699?hl=en",
+    "https://note.com/zukai_ai_ham/n/n54fb7d8c67af?hl=en",
+    "https://note.com/ham_ai_skill/n/n6cf4e6417f16?hl=en",
+    "https://note.com/kinshoku_plus/n/nb92d14aca6ac?hl=en",
+    "https://note.com/momoco_spain/n/n1e51b723eb22?hl=en",
+    "https://note.com/ham6344/n/nbf2b95e45922?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com HAM TOOLS",
+   "results": [
+    "https://x.com/obikoyaemmanue1/status/2128160841820151924",
+    "https://x.com/air_hamlog",
+    "https://x.com/HamRadioOutlet/all?lang=bn",
+    "https://x.com/K4KHOMetroATL/status/2128540398226112786/photo/3",
+    "https://x.com/HSerunjogi",
+    "https://x.com/f1fantasytools/status/1642919976565653508?t=_tkmYECb6lmph3ZdkqajqA&s=19",
+    "https://x.com/f1fantasytools/status/2081844354990092624",
+    "https://x.com/WHUEastEndPride/status/2094359315842797671",
+    "https://x.com/jerols/status/2112570909328294335",
+    "https://x.com/Ham_Radio_World/status/2086911508877816154"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com HAM TOOLS",
+   "results": [
+    "https://www.linkedin.com/in/william-ham-211708220",
+    "https://www.linkedin.com/in/lauren-ham-7a691527",
+    "https://de.linkedin.com/company/ham-praezision",
+    "https://www.linkedin.com/posts/craigfugateconsultingllc_ares-activity-7322666797734801408-5P5J",
+    "https://www.linkedin.com/in/william-ham-2525b830",
+    "https://www.linkedin.com/jobs/view/remote-ham-equipment-accountability-team-lead-va-esom-at-kentro-4497852920",
+    "https://fi.linkedin.com/in/david-ham-9a428a272",
+    "https://www.linkedin.com/posts/craigfugateconsultingllc_ham-radio-has-been-in-disasters-longer-than-activity-7361812663632318464-tD_f",
+    "https://www.linkedin.com/in/tony-ham-54255311"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com HAM TOOLS",
+   "results": [
+    "https://www.facebook.com/groups/234036514313135/posts/1853960352320735/",
+    "https://www.facebook.com/groups/hamops/posts/10165397537808840/",
+    "https://www.facebook.com/groups/hamops/posts/10162119013093840/",
+    "https://www.facebook.com/p/HAM-Tools-LLC-100049647314656/",
+    "https://www.facebook.com/groups/hamops/posts/10164337164618840/",
+    "https://www.facebook.com/groups/hamops/posts/10161779062508840/",
+    "https://www.facebook.com/groups/hamops/posts/10154818969283840/",
+    "https://www.facebook.com/groups/12699105116/posts/10167399937210117/",
+    "https://www.facebook.com/groups/hamradioforbeginners2.0/posts/1133089266381014/",
+    "https://www.facebook.com/profile.php/?id=61581296030454"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HAM TOOLS note 社長",
+   "results": [
+    "https://note.com/ham_ai_skill",
+    "https://www.youtube.com/watch?v=P3u__PIRbDo",
+    "https://note.com/ham_ai_skill/n/n9132bcaf5af4",
+    "https://x.com/sadaaki",
+    "https://note.com/hamchance",
+    "https://www.servicenow.com/community/ham-articles/the-path-to-value-for-hardware-asset-management/ta-p/3044907",
+    "https://polo.ham2k.com/docs/polo-features/callsign-notes/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HAM TOOLS X 投稿",
+   "results": [
+    "https://ham-radio-apps.com/ham-toolbox/",
+    "https://www.youtube.com/watch?v=Sgrkly2KElo",
+    "https://hamradiotools.io/",
+    "https://apps.apple.com/fr/app/ham-radio-toolbox/id6745102884?l=en-GB",
+    "https://examtools.org/",
+    "https://wiki.gentoo.org/wiki/Amateur_radio",
+    "https://ke2yk.com/ham-radio-tools/",
+    "https://play.google.com/store/apps/details?id=com.talixa.hamradiotools",
+    "https://publish.x.com/",
+    "https://ham-tools.com/en/ham_precision_solid-carbide/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）"
+ }
+}

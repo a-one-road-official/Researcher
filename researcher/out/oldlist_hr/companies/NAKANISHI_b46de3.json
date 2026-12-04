@@ -1,0 +1,1816 @@
+{
+ "name": "NAKANISHI",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-04T00:26:24.928128+00:00",
+ "official_url": "https://en.nakanishi-spindle.com/",
+ "identified_by": "search:ddgs:google:NAKANISHI",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：February, 1930",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "New products are now on sale: Motor spindles for the E3000i series",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi motor spindles are mounted on lathes, machining centers, robots, and special purpose machines. They are used in a wide range of processes, including drilling, milling with end mills, grinding with wheels, and deburring with carbide cutters and brushes.",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi micro grinders are precision grinders for manual work that were designed based on know-how from the medical field.",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "They can be used for deburring, grinding, and finishing at worksites in various industries where precision and accuracy are required. We support the manufacture of products that bring convenience and prosperity to our daily lives.",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "New products are now on sale: Motor spindles for the E3000i series (Angle cord type)",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "‘A thing that protects’, Passing on the samurai spirit to the present age.",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This time we visit GR COMPANY in Obihiro City, Hokkaido. They produce and sell full-scale chandeliers made from the antlers of Ezo Shika, ‘DEER HORN SMITH’S'.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/26/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "A visit to GR COMPANY that produces deer antler chandeliers in Obihiro City, Hokkaido.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/26/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture high-quality products with 90% in-house production rate and Made in Japan quality.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A motor spindle is a device that combines a spindle and a motor. To rotate cutting tools such as drills and end mills at high speed, stable rotational performance, sufficient torque, and high precision are required.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "They are used in a wide range of processes, including drilling, milling with end mills, grinding with wheels, and deburring with carbide cutters and brushes.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "high-speed rotation, high precision, and compactness",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "They provide the optimum peripheral speed for",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "High feed rate is possible, which reduces processing time.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision processing is possible with small-diameter tools.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "They can be mounted on robots with small payloads.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our extensive experience enables us to develop products completely in-house to meet the needs of the market.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "We have various sales achievements and provide after-sales service around the world.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "The wide variety of product lines specialized in compact size",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi motor spindles are used for processing parts in various fields.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi motor spindles are mounted on lathes, machining centers, robots, and special purpose machines. They are used in a wide range of processes, including drilling, milling with end mills, grinding with wheels, and deburring with carbide cutters and brushes.",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "The largest range of products",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi motor spindles specialize in high-speed rotation, high precision, and compactness.",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "They provide the optimum peripheral speed for",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "High feed rate is possible, which reduces processing time.",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision processing is possible with small-diameter tools.",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "They can be mounted on robots with small payloads.",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "It can be used for deburring, grinding, finishing at work sites of various industries that require precise and accurate work.",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "Stable processing while maintaining oscillating frequency",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "Comparison of Electric Products",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "Capabilities include deburring, grinding and polishing of precision components, electronic and ceramic components.",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "Demonstrates particular ability in cutting and deburring complex materials such as FRP and plastic products, and cutting printed-circuit boards and fabrics.",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "*Search by code No., model, or product name",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "Mr. Nobuaki Hayashi, the representative of Hayashi Scissors, peddled to hairdressing salons all over the country by himself with his disability in order to develop new customers after went independent.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "By listening to them, he succeeded in providing scissors that meet each customer's detailed requests, and many of his customers who were touched have become repeaters.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "Mr. Hidetoshi Morii who represents GR COMPANY, decided to use natural resouce of Ezo Shika which was originated in Hokkaido, as a cowboy culture. Seven years after the concept came up with, his authentic deer antler chandeliers are spread nationwide, and keep illuminating.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "Mr. Tetsuya Yokoyama from Yokoyama Kogyo has developed a cocktail shaker using their company’s mastery of polishing technique. Visiting many bartenders on foot, he finally perfected the shaker after repeated improvements and confirmations. His shaker has changed the conventions of cocktail taste, leaving some bartenders speechless.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "‘A thing that protects’, Passing on the samurai spirit to the present age.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "Mr.Senshu Ishikawa is a second-generation sculptor of ‘Oga no Namahage’. These masks were registered as UNESCO Intangible Cultural Heritage items in 2018. Ishikawa pushes forward with his work every single day as a sole Namahage Mask engraver, while at the same time updating his predecessor's designs.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "The eldest son and the second daughter followed their father’s path, but rejected their father's tough guidance. However, after realizing the masterful work of their father, they became determined to further improve as apprentices and as a family.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "In Takizawa City, Iwate Prefecture, Mr. Kazuyasu Tayama has been a Nanbu Tekki (Nanbu iron kettle) craftsman for 50 years and founded his own workshop in 2011: the same year as The Great East Japan Earthquake.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI | Industrial | Company Profile",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "President & Group CEO, Eiichi Nakanishi",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sales of dental products, surgical products, and general industrial products.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The new headquarters R&D center, RD1, completed in April 2017, combines headquarters and R&D functions, specifically to increase the level and speed of new product development, with state-of-the-art research facilities and a comfortable working environment for R&D engineers.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The new factory, A1, completed in March 2018, is a state-of-the-art factory that is at the core of Nakanishi's medium- to long-term growth strategy and is capable of integrated production of approximately 90% of the precision parts required for Nakanishi products.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", the factory is equipped with approximately 650 machines and operates 24 hours a day, 7 days a week throughout the year.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi ultra-high-speed and ultra-precision spindles are used for ultra-precision processing of various parts on special purpose machines and robots in production lines in the automotive, smartphone, aircraft, medical equipment, and precision parts processing industries.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "High-performance micro grinders are used in fine deburring, mold making, handicrafts, and jewelry industries that require precise and accurate work, and are highly regarded as high-end products.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "To achieve dental health, we develop innovative products in the fields of restorative and prosthetic dentistry, preventive and periodontal dentistry, implant treatment, house call dentistry, and infection prevention equipment (autoclaves).",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi ultra-high-speed rotating and ultrasonic products are also needed in these fields.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We sincerely appreciate many customers’ visit.",
+    "url": "https://en.nakanishi-spindle.com/exhibition/manufacturing-engineering-north-east2026/",
+    "pass": 1
+   },
+   {
+    "quote": "We sincerely appreciate many customers’ visit.",
+    "url": "https://en.nakanishi-spindle.com/exhibition/scotland-manufacturing-supply-chain-conference-exhibition-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "We are currently running 3 business fields in dental, surgical and industrial products by applying our core technology.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "“Technology Book - I am NSK” that showcases specific indicators that serve to demonstrate own innovative products and preeminent technical capability. It is our philosophy that has underpinned NSK since its foundation.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Toured round the factories of traditional crafts over Japan. Our products are always in their hands.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Highly rated for their superior quality and reliability and unsurpassed cost performance, NSKʼs products sell in over 140 countries around the world. Overseas sales now account for 88% of our turnover, and we have become a global player. Meanwhile, however, competition with our competitors is becoming increasingly fierce.",
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "pass": 3
+   },
+   {
+    "quote": "NSK takes full advantage of it worldwide network, grasping the needs of customers on a global basis, leading to the development of new products. We develop products which meet the common needs of the global market and, at the same time, we also possess the attention to detail which enables us to respond to specific local needs.",
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Inc. Thailand Representative Office",
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Hertfordshire SG1 2EF",
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "NAKANISHI | Industrial website",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Engineering North East",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scotland Manufacturing & Supply Chain Conference & Exhibition 2026",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI | Industrial | For New Customers",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi, Manufacturer of Compact Motor Spindles",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi is a compact motor spindle manufacturer specializing in",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI | Industrial | Motor Spindles",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI | Industrial | Micro Grinders",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI | Industrial | Company Profile",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sales of dental products, surgical products, and general industrial products.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "A1 Factory",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The new factory, A1, completed in March 2018, is a state-of-the-art factory that is at the core of Nakanishi's medium- to long-term growth strategy and is capable of integrated production of approximately 90% of the precision parts required for Nakanishi products.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", the factory is equipped with approximately 650 machines and operates 24 hours a day, 7 days a week throughout the year.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi ultra-high-speed and ultra-precision spindles are used for ultra-precision processing of various parts on special purpose machines and robots in production lines in the automotive, smartphone, aircraft, medical equipment, and precision parts processing industries.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "To achieve dental health, we develop innovative products in the fields of restorative and prosthetic dentistry, preventive and periodontal dentistry, implant treatment, house call dentistry, and infection prevention equipment (autoclaves).",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "In the companion animal market, we have also developed equipment used by veterinarians to treat the teeth and body of companion animals, thereby contributing to their health.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "With the super-aging population, the number of neurosurgical operations (subarachnoid hemorrhage, cerebral infarction, etc.), spinal surgeries (spinal canal stenosis, herniated disc, etc.), orthopedic surgeries (knee and hip implant surgeries, etc.), and various endoscopic surgeries will greatly increase.",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI｜Exhibition Information｜Manufacturing & Engineering North East",
+    "url": "https://en.nakanishi-spindle.com/exhibition/manufacturing-engineering-north-east2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Engineering North East",
+    "url": "https://en.nakanishi-spindle.com/exhibition/manufacturing-engineering-north-east2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Thank you for visiting us during Manufacturing & Engineering North East",
+    "url": "https://en.nakanishi-spindle.com/exhibition/manufacturing-engineering-north-east2026/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI｜Exhibition Information｜Scotland Manufacturing & Supply Chain Conference & Exhibition 2026",
+    "url": "https://en.nakanishi-spindle.com/exhibition/scotland-manufacturing-supply-chain-conference-exhibition-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Scotland Manufacturing & Supply Chain Conference & Exhibition 2026",
+    "url": "https://en.nakanishi-spindle.com/exhibition/scotland-manufacturing-supply-chain-conference-exhibition-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Thank you for visiting us during Scotland Manufacturing & Supply Chain Conference & Exhibition 2026",
+    "url": "https://en.nakanishi-spindle.com/exhibition/scotland-manufacturing-supply-chain-conference-exhibition-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "We are currently running 3 business fields in dental, surgical and industrial products by applying our core technology.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Environment",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Toured round the factories of traditional crafts over Japan. Our products are always in their hands.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Indusfood Manufacturing 2027 出展のお知らせ",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Edificio Roma Planta baja, Oficina A",
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "pass": 3
+   },
+   {
+    "quote": "No. 8-3, Information Industrial Park,",
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Seksyen U1, Temasya Industrial Park",
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "pass": 3
+   },
+   {
+    "quote": "Plot No. 17-H, Sector I, Phase II, Bidadi Industrial Area, Bidadi - 562109",
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "pass": 3
+   },
+   {
+    "quote": "List of Offices and Plants",
+    "url": "https://www.nkc-j.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "increases manufacturing volume",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ishi was looking for 3 manufacturing soluti",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "take with traditional manufacturing methods.”",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ Soft tissue for implant moe",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Manufacturing: School-meal delivery-route and container-loading optimization · AI Field Notes",
+    "url": "https://aicases.chaekzom.com/cases/nakanishi-school-meal-route-loading-optimization",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi worked with pluszero to translate operational constraints into route and loading algorithms. An initial routing system was slower and worse than staff plans, prompting a redesign. Nakanishi subsequently used the system repeatedly on actual projects and supplied routes to meal-center operators.",
+    "url": "https://aicases.chaekzom.com/cases/nakanishi-school-meal-route-loading-optimization",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Manufacturing's AI work on delivery routes and container loading",
+    "url": "https://aicases.chaekzom.com/cases/nakanishi-school-meal-route-loading-optimization",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Having stood for innovation and tradition in machine tool manufacturing for over 40 years, Alfred Jäger GmbH has grown to over 140 employees and 3 locations worldwide.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Managed by the second generation, the Jäger name has become one of the world leaders in manufacturing high-frequency spindles. Our products provide the highest quality in milling, engraving, drilling and grinding of a wide variety of materials.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Treatments in dental clinics around the world would slow down simultaneously, and routine procedures such as implant surgery, tartar removal, and root canal treatment would structurally stall",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi (TSE Standard: 7716) is a precision medical device manufacturer headquartered in Kanuma City, Tochigi Prefecture. Starting as a manufacturer of tools for dental technicians founded in 1930, it is now composed of four business segments.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial ultra-high-speed spindles, semiconductor and electronic component processing machinery",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial application of high-speed rotation technology",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\" (VISION 2030), the company is promoting a growth strategy driven by the dual engines of expanding dental care demand in a super-aging society and the trend toward factory automation.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you view Nakanishi merely as a dental instrument manufacturer, you will miss the essence. What the company has built over more than 90 years is an",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". Creating an equivalent product requires at least a decade of trial and error, as well as cumulative know-how in ultra-precision bearings, motors, and lubrication technology. This is not a field that emerging manufacturers can enter in the short term.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "5. Industrial application of high-speed rotation technology—another pillar of revenue",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". In its industrial business segment, it supplies spindles for IC package processing, flexible circuit board processing machines, and precision mold processing machines, providing customers with ultra-high-speed spindles that rotate at 200,000 to 300,000 revolutions per minute.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The global dental handpiece market is worth several billion dollars. This is a niche category within the broader medical device industry (worth hundreds of billions of dollars), making it an area where there is little economic rationale for major medical device manufacturers like Medtronic, Johnson & Johnson, and Stryker to enter in earnest.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". Major medical device manufacturers concentrate their management resources on larger markets (cardiology, orthopedics, oncology), leaving them with little",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Expansion of the implant treatment market (growing particularly in Japan and Asia)",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Driver 3: Expansion of the Industrial Business in the Precision Machining Market",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Pressure from Chinese manufacturers catching up in the mid-price range",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Rise of Chinese manufacturers",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI Special Site「Beautiful people,Beautiful Japan」GR COMPANY in Hokkaido",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/26/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture high-quality products with 90% in-house production rate and Made in Japan quality.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "pass": 1
+   },
+   {
+    "quote": "NAKANISHI Special Site「Beautiful people,Beautiful Japan」",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Sangenshi Kikuoka",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "In Takizawa City, Iwate Prefecture, Mr. Kazuyasu Tayama has been a Nanbu Tekki (Nanbu iron kettle) craftsman for 50 years and founded his own workshop in 2011: the same year as The Great East Japan Earthquake.",
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "pass": 1
+   },
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Stock Exchange, Standard market (code No. 7716)",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "700 Shimohinata, Kanuma, Tochigi 322-8666, Japan",
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://en.nakanishi-spindle.com/exhibition/manufacturing-engineering-north-east2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://en.nakanishi-spindle.com/exhibition/scotland-manufacturing-supply-chain-conference-exhibition-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "It was here in Kanuma that we first started and it is here where we will continue to create the best in class, high-speed rotation technology in the world. “Made in Japan” symbolizes world class quality and craftsmanship and now “Made in Kanuma” will define the finest quality in dental handpieces the world over.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Beautiful People, Beautiful Japan",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Toured round the factories of traditional crafts over Japan. Our products are always in their hands.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "総合厨房機器メーカー NAKANISHI 株式会社中西製作所",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社社員が技能検定成績優秀者として東京都「産業労働局長賞」を受賞しました",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "学校給食市場を牽引する中西製作所、 東京ゲームショウへ初出展！",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【開催報告】株式会社東洋食品 荻久保瑞穂様を招き「女性活躍」をテーマに講演会を開催しました",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本経済新聞に当社新人事制度の記事が掲載されました",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "NHK「ニュースウオッチ9」ほか2番組で、「東京ゲームショウ2026」出展が紹介されました",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本経済新聞でゲームアプリ「給食マスター！」が紹介されました",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "これからの海外の食文化と日本の食文化をナカニシが繋げる",
+    "url": "https://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Asia｜NSK-Nakanishi Japan",
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, 110-0015,",
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "pass": 3
+   },
+   {
+    "quote": "2-12-7 Sonezaki, Kita-ku, Osaka-city,",
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka 530-0057,",
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "pass": 3
+   },
+   {
+    "quote": "The concept of finding harmony between economic growth and a better society has long been advocated and passed down in Japan. As the NKC Group marks its 100th anniversary, we have returned to this founding principle and formulated a new three-year medium-term sustainability management plan that looks toward the future. This is NKC Sustainability Vision 2024.",
+    "url": "https://www.nkc-j.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": ". The figure of 88% for overseas sales ratio shows that this company's influence is not limited to Japan, but is embedded as part of the global dental medical infrastructure.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi's overseas sales ratio is 88% (fiscal year ending December 2025). This figure indicates that while the company is a Japanese corporation, it is",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi (Japan): Top tier (Industry estimates place it as one of the top 3 companies in global market share)",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Expansion of the implant treatment market (growing particularly in Japan and Asia)",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The volatility in business performance due to exchange rate fluctuations is high even among Japanese companies",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Possibility of Website Inquiry Emails Not Being Received",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Before Nakanishi could even dial the Caroon customer support number, she had received an email from Carbon with steps for troubleshooting,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "They can be installed in narrow spaces.",
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "pass": 1
+   },
+   {
+    "quote": "They can be installed in narrow spaces.",
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanishi Research and Consulting Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Research and Consulting Revenue",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Nakanishi Research and Consulting",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Nakanishi Research and Consulting?",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Research and Consulting generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nakanishi Research and Consulting have?",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Jaeger Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Jaeger Revenue",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Nakanishi Jaeger",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Having stood for innovation and tradition in machine tool manufacturing for over 40 years, Alfred Jäger GmbH has grown to over 140 employees and 3 locations worldwide.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Development, production and assembly are all completely carried out in-house. In this way, we can guarantee that our products are of the highest technical standard and ensure the shortest possible production and delivery periods.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our forward-looking management team and our expert, committed employees ensure that development potential is used to continually improve our products; for a flexible, customer-oriented company structure and, last but not least, for excellent service and comprehensive consultation.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Nakanishi Jaeger?",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Jaeger generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nakanishi Jaeger have?",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". The figure of 88% for overseas sales ratio shows that this company's influence is not limited to Japan, but is embedded as part of the global dental medical infrastructure.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\" observed with the da Vinci arm of the surgical robot Intuitive Surgical (ISRG). As long as individual dentists have acquired the \"Nakanishi feel,\" there is little economic rationale for clinics to switch equipment.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "5. Industrial application of high-speed rotation technology—another pillar of revenue",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi: Over 135 countries, 88% overseas revenue ratio",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Structure of Barriers to Entry:",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Regionality of certification acquisition: Medical device certification processes in each country",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company carried out a cancellation of treasury stock in December 2025, clearly demonstrating its commitment to shareholder returns. Increases in the dividend payout ratio and continuous share buybacks will serve as sources of additional returns for long-term investors.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The signboard cat is fickle. There are times when you can meet it, and times when you can't. It is not a pet owned by Nakanishi Shoten, but a community cat cherished by the entire Nachikatsuura area.",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TOP | NAKANISHI INC. — Welcome to Nakanishi's official company website. We are currently running 3 business fields in dental, industrial and surgical products by applying our proprietary precision technology.",
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "NAKANISHI MFG. CO., LTD. — NAKANISHI is a “TOTAL KITCHEN COORDINATOR” that manufactures and sells commercial Kitchen equipment.",
+    "url": "http://www.nakanishi.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "NAKANISHI | Industrial website — NAKANISHI is a small motor spindle and micro grinder manufacturer specializing in “high-speed rotation technology.” With a 90% in-house production rate and “Made in Japan” quality, we supply high-quality products to the world.",
+    "url": "https://en.nakanishi-spindle.com/",
+    "pass": 3
+   },
+   {
+    "quote": "総合厨房機器メーカー NAKANISHI 株式会社中西製作所 — 株式会社中西製作所のコーポレートサイトです。学校・病院・事業所・ファストフードショップ・レストラン向け業務用厨房機器の製造・販売を行っています。",
+    "url": "http://www.nakanishi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Global Network｜COMPANY｜NAKANISHI INC. — Global Network - Nakanishi is running 3 business fields in dental, industrial and surgical products by applying our proprietary precision technology.",
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Asia｜NSK-Nakanishi Japan — We mainly offer dental handpieces as well as a wide range of dental equipments. Our development of new products are corresponding to new therapeutic fields in a timely manner.",
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "pass": 3
+   },
+   {
+    "quote": "NAKANISHI MFG. CO., LTD. — NAKANISHI is a “TOTAL KITCHEN COORDINATOR” that manufactures and sells commercial Kitchen equipment.",
+    "url": "https://www.nakanishi.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Metal Works Co., Ltd. (NKC) — The official website of Nakanishi Metal Works Co., Ltd. (NKC). Through its business activities, NKC promotes social contribution and medium-term sustainability management, aiming for growth and a sustainable future over the next 100 years.",
+    "url": "https://www.nkc-j.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile | NAKANISHI MFG. CO., LTD. — Provides information about NAKANISHI Overview.",
+    "url": "https://www.nakanishi.co.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Nakanishi Dental Laboratory, Inc ... — Explore case studies featuring Nakanishi Dental Laboratory, Inc. as the customer — learn how vendors and partners helped Nakanishi Dental Laboratory, Inc. solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/nakanishi-dental-laboratory-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Nakanishi Dental Laboratory, Inc. achieves 54% ... — Nakanishi Dental Laboratory, Inc. increases manufacturing volume by 54% with Carbon Nakanishi Dental Laboratory, Inc., a family-owned full‑service dental lab in Bellevue, Washington, was struggling to scale its manufacturing as demand grew: an earlier 3D printer lacked the accuracy needed, production capacity was maxed out and portio",
+    "url": "https://www.casestudies.com/company/carbon3d/case-study/nakanishi-dental-laboratory-inc-increases-manufacturing-volume-by-54-with-carbon",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Dental Laboratory, Inc. increases manufacturing ... — Founded in 1953 by Ray Nakanishi, Nakanishi Dental Laboratory, Inc. is a family-owned full-service dental laboratory in Bellevue, Washington. Representing three generations of the Nakanishi family, the dental lab prides itself on providing only the highest quality products and exceptional and personalized customer service to dentists ",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Manufacturing: School-meal delivery-route and ... — Nov 10, 2026 · School-meal delivery-route and container-loading optimization Nakanishi used a route optimizer developed in about 6 months on school-meal delivery projects WorkingVendor case study Vendor ↗",
+    "url": "https://aicases.chaekzom.com/cases/nakanishi-school-meal-route-loading-optimization",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Manufacturing Corporation | United States — Learn more about the precision parts and Nakanishi Manufacturing Corporation is great place to work with as an employee or customer.",
+    "url": "https://www.nakanishi-manufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi – Industry Ranking & Company Valuation – 2026 — About This Data Revenue, valuation, and funding figures for Nakanishi are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While w",
+    "url": "https://compworth.com/company/nakanishi",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Research and Consulting Revenue, Funding & Valuation — What are the revenues of Nakanishi Research and Consulting? Nakanishi Research and Consulting generates an estimated annual revenue of $171,110. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Jaeger Revenue, Funding & Valuation - prospeo.io — Nakanishi Jaeger has revenue of $2,309,985, estimated valuation of $7,400,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi (Clothing) 2026 Company Profile: Valuation ... — Information on acquisition, funding, investors, and executives for Nakanishi (Clothing). Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/1474401-61",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi: Revenue, Competitors, Alternatives — What Is Nakanishi? Nakanishi Inc is a medical devices company. keywords: N/A N/A Total Funding 71 Number of Employees $17.8M Revenue (est)",
+    "url": "https://growjo.com/company/Nakanishi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Visiting Mr. Nakanishi in Kameoka | Fields transitioned to ... This is Kyoto Yaoyoshi. Today, we visited Mr. Nakanishi's farm in Kameoka City, Kyoto Prefecture (November 6, 2026). Mr. Nakanishi currently supplies us mainly with komatsuna and mizuna. Mr. Nakanishi's farm surrounded by mountains (Kameoka City, Kyoto Prefecture) Inside the greenhouse, leafy ...",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Bottleneck Stock] Nakanishi (7716) — That \"sound\" heard ... May 22, 2026 · Nakanishi (7716, Nakanishi Group Headquarters) is a global niche top company known to those in the know, holding a top global market share in dental air turbines, handpieces, and handpiece motors. Nakanishi Motor Spindle What would happen if Nakanishi disappeared?",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I visited \"Nakanishi Shoten,\" a mandarin orange shop where a ... It is not a pet owned by Nakanishi Shoten, but a community cat cherished by the entire Nachikatsuura area. So cute. At some point, the community cat Shiro appears with a slow, lumbering gait. Apparently, when they rescued it, it was a pure white cat, but as it grew, patterns started to appear. Can such a thing really happen? Enchante",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#00 About Makoto Nakanishi and the \"Leadership Lab\" About Makoto Nakanishi Makoto Nakanishi is the Representative Director of Deple Co., Ltd. He established the company in 2006 and began team building training camps in 2008. Since then, he has been involved in team building support for business owners and managers, working with over 12,000 people to date.",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi｜note noteプレミアム note pro ヘルプ プライバシー クリエイターへのお問い合わせ フィードバック ご利用規約 通常ポイント利用 ...",
+    "url": "https://note.com/nakkanishi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Visiting Mr. Nakanishi in Kameoka | Fields transitioned to winter vegetables｜京都やおよし",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Visiting Mr. Nakanishi in Kameoka | Fields transitioned to winter vegetables",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is Kyoto Yaoyoshi.",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today, we visited Mr. Nakanishi's farm in Kameoka City, Kyoto Prefecture (November 6, 2026).",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mr. Nakanishi currently supplies us mainly with komatsuna and mizuna.",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mr. Nakanishi's farm surrounded by mountains (Kameoka City, Kyoto Prefecture)",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Inside the greenhouse",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Inside the greenhouse, leafy vegetables like mizuna and green onions were growing.",
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Bottleneck Stock] Nakanishi (7716) — That \"sound\" heard every day in dental clinics around the world comes from Kanuma City, Tochigi Prefecture｜イコスさん",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Bottleneck Stock] Nakanishi (7716) — That \"sound\" heard every day in dental clinics around the world comes from Kanuma City, Tochigi Prefecture",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The high-pitched \"whine\" heard from morning to night every day in dental clinics around the world.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Whether it is a private practice in New York, a university hospital in London, or a local dentist in Tokyo, many of the small devices that produce that sound are shipped from a single company in Kanuma City, Tochigi Prefecture. Nakanishi (7716, Nakanishi Group Headquarters) is a global niche top company known to those in the know, holding a top global market share in dental air turbines, handpiece",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Motor Spindle",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What would happen if Nakanishi disappeared?",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Treatments in dental clinics around the world would slow down simultaneously, and routine procedures such as implant surgery, tartar removal, and root canal treatment would structurally stall",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". The figure of 88% for overseas sales ratio shows that this company's influence is not limited to Japan, but is embedded as part of the global dental medical infrastructure.",
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I visited \"Nakanishi Shoten,\" a mandarin orange shop where a cat keeps the store｜Sato",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I visited \"Nakanishi Shoten,\" a mandarin orange shop where a cat keeps the store",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Shops with a signboard cat are unfair. Just the fact that there is a cat makes me want to visit. Furthermore, such shops never disappoint, so I end up buying all sorts of things, and what's more, I become a repeat customer.",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A cat is keeping the store",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A 3-minute walk from Nigiwai Market in Nachikatsuura Town, Higashimuro District, Wakayama Prefecture. Nakanishi Shoten, which I am introducing this time, is no exception, and I have been visiting it for over a decade now.",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The exterior of the store is all orange",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since this is a mandarin orange shop, they sell large quantities of mandarin oranges. However, I don't recall buying any oranges here for at least the last few years. Every time I stop by, I order the \"mandarin orange juice.\"",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since it's a mandarin orange juice from a mandarin orange shop, they carefully squeeze it one cup at a time upon order. And every single time, it is somehow sweet. I know that since it's fruit, there should be hits and misses, but for some reason, they serve me a super sweet juice every time.",
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#00 Makoto Nakanishi and the 'Leadership Lab'—The Reason This Note Was Born｜チームビルディングアカデミー",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#00 Makoto Nakanishi and the 'Leadership Lab'—The Reason This Note Was Born",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nice to meet you. I am Kondo, the administrative staff at the Team Building Academy.",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this note, I write about organization and team building based on what our representative, Makoto Nakanishi, has talked about in his videos so far.",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The names 'Nakanishi' and 'Leadership Lab' appear frequently in these articles.",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I think some of you might be wondering, 'Who are they exactly?' or 'What kind of videos are these?', so I will introduce them a little on this page.",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "▼ Contents of this article",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "About Makoto Nakanishi",
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【なんでも企画部】コミュニティを一人で立てた",
+    "url": "https://note.com/nakkanishi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Jesse Nakanishi (@coachjnak) / X Jesse Nakanishi @coachjnak HPU Men’s Basketball Head Coach Honolulu, HI Joined November 2015",
+    "url": "https://x.com/coachjnak",
+    "pass": 3
+   },
+   {
+    "quote": "Kotaro Nakanishi (@ktr_nakanishi) / X Join the Nakanishi Lab at The Ohio State University as a Postdoctoral Scholar. Seeking candidates with experience in protein expression/purification (baculovirus or human cells).",
+    "url": "https://x.com/ktr_nakanishi",
+    "pass": 3
+   },
+   {
+    "quote": "Daisuke NAKANISHI (@daihiko) / X Daisuke NAKANISHI @daihiko Nov 18 検索したら以下の2つのメイル、いずれも5分程度で返していて、いかにも当時の僕はワーカホリックだったw",
+    "url": "https://x.com/daihiko",
+    "pass": 3
+   },
+   {
+    "quote": "Kyoko Nakanishi (@mmktn) / X Kyoko Nakanishi @mmktn 14h もっかいピーター・グライムズが見に行きたいのと、東現美に行くべきなのと、宿題をいろいろやらないといけないのとで体力がもたないですね",
+    "url": "https://x.com/mmktn",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "NSK NAKANISHI INC. - Dental - LinkedIn NSK NAKANISHI INC. - Dental Medical Equipment Manufacturing Kanuma, Tochigi 1,920 followers Pioneers of high-quality dental turbines, handpieces and equipment embodying Japan's craftsmanship ...",
+    "url": "https://www.linkedin.com/company/nskdental-global",
+    "pass": 3
+   },
+   {
+    "quote": "NAKANISHI INC._Industrial - LinkedIn NAKANISHI INC._Industrial Industrial Machinery Manufacturing Nakanishi is a compact motor spindle manufacturer specializing in high-speed rotation technology.",
+    "url": "https://www.linkedin.com/company/nakanishi-spindle",
+    "pass": 3
+   },
+   {
+    "quote": "Julia Nakanishi - Designer/Researcher | LinkedInNao Nakanishi - Digital News Editor & Producer at NHK ...Itsuto Nakanishi - -- | LinkedInShoi Nakanishi - Singapore | Professional Profile | LinkedInTakumi Nakanishi - IBM | LinkedIn Designer/Researcher · Experience: Ouroboros Deconstruction · Education: University of Waterloo · Location: Canada · 481 connections on LinkedIn. View Julia Nakanishi’s p",
+    "url": "https://ca.linkedin.com/in/julia-nakanishi",
+    "pass": 3
+   },
+   {
+    "quote": "Nao Nakanishi - Digital News Editor & Producer at NHK ...Itsuto Nakanishi - -- | LinkedInShoi Nakanishi - Singapore | Professional Profile | LinkedInTakumi Nakanishi - IBM | LinkedIn Nao Nakanishi is an editor and digital news producer specializing in international news and digital publishing in the search and AI era. Her work is rooted in a belief that access to trustworthy information is a publi",
+    "url": "https://jp.linkedin.com/in/nao-nakanishi-533a4967",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nakanishi Dental Laboratory, Inc. | Bellevue WA - FacebookNakanishi Cakes - FacebookChad Akoni Nakanishi (@chad.nakanishi) - FacebookNakanishi Equine | Susanville CA - FacebookTeam Nakanishi | Kapolei HI - FacebookTakumi Nakanishi - FacebookRika Nakanishi - Facebook Nov 6, 2026 · Nakanishi Dental Laboratory, Inc., Bellevue. 1,080 followers · 3 talking about this · 66 were here. Your Partner in Exc",
+    "url": "https://www.facebook.com/nakanishilab/",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Cakes - FacebookChad Akoni Nakanishi (@chad.nakanishi) - FacebookNakanishi Equine | Susanville CA - FacebookTeam Nakanishi | Kapolei HI - FacebookTakumi Nakanishi - FacebookRika Nakanishi - Facebook Dec 15, 2025 · Nakanishi Cakes. 443 followers · 14 were here. Freshly Baked Everyday ~ Nakanishi Japanese Banana Cakes Chad Akoni Nakanishi is on Facebook. Join Facebook to connect with Chad ",
+    "url": "https://www.facebook.com/nakanishicakes/",
+    "pass": 3
+   },
+   {
+    "quote": "Chad Akoni Nakanishi (@chad.nakanishi) - Facebook Chad Akoni Nakanishi is on Facebook. Join Facebook to connect with Chad Akoni Nakanishi and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/chad.nakanishi/",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanishi Equine | Susanville CA - FacebookTeam Nakanishi | Kapolei HI - FacebookTakumi Nakanishi - FacebookRika Nakanishi - Facebook 2 days ago · Nakanishi Equine, Susanville. 7,744 followers · 327 talking about this. Lessons, Training, and Sales English & Western Riding All levels of riders welcomed Dog training Team Nakanishi, Kapolei. 28 followers · 4 talking about this. With nearly 2,000 home",
+    "url": "https://www.facebook.com/Nakanishi.Equine/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://en.nakanishi-spindle.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/26/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/for-new-customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/hpms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/mgt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/itoshikimonotachi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/exhibition/manufacturing-engineering-north-east2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/exhibition/scotland-manufacturing-supply-chain-conference-exhibition-2026/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://en.nakanishi-spindle.com/wp-content/uploads/b13376ccac1e1b50ccddbe4d15a01b3f.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/wp-content/themes/nakanishi-spindle/common/images/common/noimg.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakanishi.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakanishi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.en.nakanishi-inc.jp/company/global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakanishi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.nsk-dental.com/contacts/asia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakanishi-inc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.en.nakanishi-inc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakanishi.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkc-j.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/nakanishi-dental-laboratory-inc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/carbon3d/case-study/nakanishi-dental-laboratory-inc-increases-manufacturing-volume-by-54-with-carbon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://aicases.chaekzom.com/cases/nakanishi-school-meal-route-loading-optimization",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/nakanishi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1474401-61",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/coachjnak",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ktr_nakanishi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/daihiko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mmktn",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nskdental-global",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nakanishi-spindle",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/julia-nakanishi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/nao-nakanishi-533a4967",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nakanishilab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nakanishicakes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chad.nakanishi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nakanishi.Equine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/nakkanishi",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NAKANISHI",
+   "results": [
+    "https://grokipedia.com/page/kie_nakanishi",
+    "https://en.nakanishi-spindle.com/",
+    "https://www.nakanishidentallab.com/",
+    "https://www.en.nakanishi-inc.jp/",
+    "https://www.nakanishi-manufacturing.com/",
+    "https://www.nakanishi.co.jp/en/",
+    "https://en.nakanishi-spindle.com/mgt/",
+    "https://www.nskdental.com/",
+    "https://ja.wikipedia.org/wiki/Nakanoshima_Qross"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NAKANISHI 日本 導入",
+   "results": [
+    "https://www.en.nakanishi-inc.jp/",
+    "http://www.nakanishi.co.jp/en/",
+    "https://en.nakanishi-spindle.com/",
+    "http://www.nakanishi.co.jp/",
+    "https://www.nakanishi-inc.jp/",
+    "https://www.nakanishi-inc.jp/company/global_factory/",
+    "https://nakanishi-spindle.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANISHI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.en.nakanishi-inc.jp/company/global/",
+    "http://www.nakanishi.co.jp/",
+    "https://www.japan.nsk-dental.com/contacts/asia/",
+    "https://www.nakanishi-inc.jp/",
+    "https://www.japan.nsk-dental.com/products/contra-angles/",
+    "https://www.nakamichi.com/",
+    "https://www.tanacho.com/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANISHI Japan",
+   "results": [
+    "https://www.en.nakanishi-inc.jp/",
+    "https://www.nakanishi.co.jp/en/",
+    "https://en.nakanishi-spindle.com/",
+    "https://www.nkc-j.co.jp/en/",
+    "https://www.nakanishi.co.jp/en/company/",
+    "https://www.en.nakanishi-inc.jp/company/profile/",
+    "https://www.nakanishi-inc.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANISHI manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/nakanishi-dental-laboratory-inc",
+    "https://www.casestudies.com/company/carbon3d/case-study/nakanishi-dental-laboratory-inc-increases-manufacturing-volume-by-54-with-carbon",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Nakanishi_Dental_Laboratory_Inc.pdf",
+    "https://aicases.chaekzom.com/cases/nakanishi-school-meal-route-loading-optimization",
+    "https://www.nakanishi-manufacturing.com/",
+    "https://en.nakanishi-spindle.com/case/endmill038/",
+    "https://en.nakanishi-spindle.com/case/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANISHI white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANISHI founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/nakanishi",
+    "https://prospeo.io/c/nakanishi-research-and-consulting-revenue",
+    "https://prospeo.io/c/nakanishi-jaeger-revenue",
+    "https://pitchbook.com/profiles/company/1474401-61",
+    "https://growjo.com/company/Nakanishi",
+    "https://compworth.com/company/nakanishi-dental-laboratory",
+    "https://pitchbook.com/profiles/company/61461-19"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NAKANISHI",
+   "results": [
+    "https://note.com/kyoto_yaoyoshi/n/ncae50f9e323e?hl=en",
+    "https://note.com/iqoys/n/n6030f2c068d4?hl=en",
+    "https://note.com/6301/n/nb26f130dab6f?hl=en",
+    "https://note.com/tba_official/n/nb3df219764ca?hl=en",
+    "https://note.com/tatsuya_sabato/n/n545191ef73c0?hl=en",
+    "https://note.com/nakanishiriku",
+    "https://note.com/ballpark_life89/n/n9dd984c04dd4?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NAKANISHI",
+   "results": [
+    "https://x.com/coachjnak",
+    "https://x.com/ktr_nakanishi",
+    "https://x.com/daihiko",
+    "https://x.com/mmktn",
+    "https://x.com/kananakanishi",
+    "https://x.com/NAKANISHIjp",
+    "https://x.com/naka_nishi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NAKANISHI",
+   "results": [
+    "https://www.linkedin.com/company/nskdental-global",
+    "https://www.linkedin.com/company/nakanishi-spindle",
+    "https://ca.linkedin.com/in/julia-nakanishi",
+    "https://jp.linkedin.com/in/nao-nakanishi-533a4967",
+    "https://ca.linkedin.com/in/itsuto-nakanishi-008b3085",
+    "https://ph.linkedin.com/in/takumi-nakanishi-3585781ab",
+    "https://sg.linkedin.com/in/shoi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NAKANISHI",
+   "results": [
+    "https://www.facebook.com/nakanishilab/",
+    "https://www.facebook.com/nakanishicakes/",
+    "https://www.facebook.com/chad.nakanishi/",
+    "https://www.facebook.com/Nakanishi.Equine/",
+    "https://www.facebook.com/RealTeamNakanishi/",
+    "https://www.facebook.com/TakoBoyTagaytay/",
+    "https://www.facebook.com/rnakanishi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANISHI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/nakkanishi",
+    "https://shachomeikan.jp/industry_article/5902",
+    "https://www.nakanishi-inc.jp/company/board_members/",
+    "https://www.nakanishi-inc.jp/company/message/",
+    "https://shachojp.com/p/nakanishi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANISHI X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部39頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部39頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部39頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部39頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部39頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部39頁・検索13回）"
+ }
+}

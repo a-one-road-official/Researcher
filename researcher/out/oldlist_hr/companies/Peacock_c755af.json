@@ -1,0 +1,1688 @@
+{
+ "name": "Peacock",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-04T00:46:45.346580+00:00",
+ "official_url": "https://www.peacocktv.com/",
+ "identified_by": "search:ddgs:google:Peacock",
+ "profile": {
+  "料金": [
+   {
+    "label": "月額料金",
+    "value": "7.99ドル（約1,200円） 13.99ドル（約2,100円）",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "label": "年額料金",
+    "value": "79.99ドル（約12,000円） 139.99ドル（約21,000円）",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "label": "料金 (2年)",
+    "value": "450円～ 396円 718円 380〜450円",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "label": "料金 (1年)",
+    "value": "690円 ～ 594円 (初回のみ) 958円 518~700 円",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "label": "料金 (1ヶ月)",
+    "value": "1810円〜 1738円 2235円 1998 円〜",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Watch TV, with ads.",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Excludes Sports, Movies, Live Programming & Peacock Originals",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get 12 months for the Price of 10",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch TV, movies, sports & more, with ads.",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get 12 Months for the Price of 10",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch TV, movies, sports & more, with no ads (limited exceptions)*",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "& No Ads (limited exceptions)*",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Peacock is a streaming service from NBCUniversal. With tons of hit movies and TV shows, Originals, current NBC & Bravo hits, and LIVE Sports including Premier League, WWE, Golf, Cycling, and more, Peacock is here for whatever you’re in the mood for, from bingewatching to",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What can I watch with Peacock Premium vs. Peacock Premium Plus?",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With Peacock Premium, you can stream hundreds of hit movies, full seasons of iconic TV shows and bingeworthy Peacock Original series, the latest hits from NBC & Bravo, can't-miss live sports, and Peacock Channels 24/7, plus daily live news, late night, and more to satisfy your FOMO. You’ll also get access to kids’ movies and shows, hit Spanish-language TV shows, and news from Telemundo.",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To watch Peacock without ads (limited exclusions)* or download select shows and movies to watch offline on your mobile device, upgrade to Peacock Premium Plus. You'll also get access to your local NBC channel LIVE, 24/7.",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". (If you don’t see it listed, we’re probably working on it!)",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, eligible college/university students can get 12 months of Peacock Premium at $6.99/mo, instead of the current rate of $12.99/mo. Existing Peacock subscribers may need to take additional steps to redeem. To learn more, visit",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MM <9 Premier",
+    "url": "https://www.peacocktv.com/dam/growth/assets/Home/merchandising/100726-merchandising-sports-logos-crop.png?downsize=3840%3A*&output-format=webp&output-quality=75",
+    "pass": 2
+   },
+   {
+    "quote": "Private Internet Access",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Access（Alabama・Alaska）",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "ExpressVPN（Albuquerque・Anchorage）",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Surfshark、Private Internet Accessなど3社が台数を無制限と公表しています",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Surfshark、Private Internet Accessなど3社",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Surfshark、Private Internet Accessなど3社が無制限と公表しています",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "ExpressVPN：アメリカのAlbuquerque・Anchorageにサーバーを設置",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "「再生の実測」以外はExpressVPNが公式に出している値です",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "ExpressVPNはアメリカにサーバーを置いています",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "ExpressVPNは、",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "運営会社は Mullvad VPN AB（イェーテボリ）で、スウェーデンの法律とGDPRの適用を受けると公式サイトに明記されています",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Access：アメリカのAlabama・Alaskaにサーバーを設置",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Access の公式サイト",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "www.privateinternetaccess.com",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "「再生の実測」以外はPrivate Internet Accessが公式に出している値です",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Accessはアメリカにサーバーを置いています",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "サイトは日本語あり（privateinternetaccess.com/ja）",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Accessがおすすめなのは",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Accessの公式データと確認日は、",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Accessのレビュー",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Internet Accessの公式サイトへ",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "対応国の数がいちばん多いのはPrivate Internet Accessの113カ国です",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "VPN（Virtual Private Network）！",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "「GET PREMIUM」もしくは「GET PREMIUM PLUS」をクリックします",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "ExpressVPNは必要か？ 評判からわかる特徴やメリット・デメリットを解説！",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVのプランには「Peacock Premium」と「Peacock Premium Plus」があります",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "すべてのコンテンツを視聴したいだけであれば、基本的にPeacock Premiumで問題ありません",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Premium Plusでは「動画を基本的に広告なしで視聴できる」「ダウンロードしてオフラインで再生できる」など、より快適に利用できます",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年12月時点で案内されている料金プランは、Peacock Select・Peacock Premium・Peacock Premium Plusの3つです",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Premium Plusは広告が大幅に減り、対象作品のダウンロード視聴にも対応します",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "ライブスポーツを見るにはPremium以上のプランが必要です",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Apple TV + Peacock Premiumが月額$17.99、Apple TV + Peacock Premium Plusが月額$22.99",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえばHBO Maxの作品は、日本ではHuluとPrime Videoを通じて見られるようになりました",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "VPNとは、Virtual Private Network（バーチャルプライベートネットワーク）の略です",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "ExpressVPNが56都市、NordVPNとPrivate Internet Accessが55都市",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "ただしライブスポーツの視聴にはPremium以上のプランが必要です",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "【Amazon】海外から日本のAmazon Prime Video（アマプラ）を視聴する方法",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "【アメリカ】F1 TV Pro",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "料金はPeacock Selectが月額$8.99、Premiumが$12.99、Premium Plusが$19.99（2026年12月時点）",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Netflix、Amazon Prime Video、Disney+といった動画配信サービスは日本でもおなじみですよね",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "quote": "特にスポーツ中継は、NetflixやAmazon Prime Videoでは見られないPeacock TVの独壇場です！",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "quote": "「Peacock Premium（月額7.99ドル）」",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "quote": "Premiumプランは広告は入りますが、",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "quote": "まずはこちらで試してみて、広告がどうしても気になるなら Premium Plus にアップグレードするのがいいかもしれません",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "quote": "これらの作品はNetflix、Amazon Prime Video、Disney+のどれでも配信されていません！",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "quote": "おすすめは「Peacock Premium（月額7.99ドル）」",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ". (If you don’t see it listed, we’re probably working on it!)",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Married at First Sight",
+    "url": "https://www.peacocktv.com/",
+    "pass": 1
+   },
+   {
+    "quote": "240 Employees (85 Males / 155 Females)",
+    "url": "https://www.peacock-japan.co.jp/en/company/overview.php",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Foundation Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Foundation Revenue",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Peacock Foundation",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Peacock Foundation?",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Foundation generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Peacock Foundation have?",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock: Revenue, HQ, Founded, and More | Shople",
+    "url": "https://playshople.com/brands/peacock",
+    "pass": 3
+   },
+   {
+    "quote": "Subsidiary of Comcast",
+    "url": "https://playshople.com/brands/peacock",
+    "pass": 3
+   },
+   {
+    "quote": "This company does not publish audited accounts, so the revenue figure is an estimate. The band it falls into is what the game compares.",
+    "url": "https://playshople.com/brands/peacock",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Parent Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Parent Revenue",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Peacock Parent",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Andy Carroll & Son Tiling",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Peacock Parent?",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Parent generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Peacock Parent have?",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "An Unexplained, Bizarre Profession",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The protagonist, Matthias (Albrecht Schuch), works playing whatever role his clients ask of him. He becomes a friend, a son, or even a sparring partner for arguments.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Matthias served as her sparring partner so that she could stand up to her husband during arguments. However, as a result, Vera ends up leaving her husband.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For Matthias, it was just a job. For Vera, it was satisfactory service. But for Johann, his own marriage had collapsed.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "His work, his marriage, his soul-searching, and his terrifying exchanges with Johann, all unfolding in German.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In that film as well, there was a truly bizarre turn of events where guests were told to get naked if they wanted to attend a birthday party. And little by little, the people around them came to accept that abnormal situation.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even to the very end, however, I did not arrive at the interpretation that Matthias had found his \"true self.\"",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With their large, beautiful feathers, peacocks might seem to tourists like just another part of the tropical scenery.",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Peacockを日本から見る方法【VPNでアメリカサーバーに繋げば見れる】 | VPN LIFE",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockを日本から見る方法！VPNでアメリカサーバーに繋げば見れる",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からPeacockを見るには、",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のIPで開くと、地域の制限で止まることがあります",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からPeacockを開くときに必要な条件です（2026年12月03日時点）",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のIPでPeacockを開くと、「お住まいの地域では利用できません」と表示されて止まります",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "したがって日本にいながらPeacockを開けるようになります",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からPeacockを見るために必要なのは、",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせ窓口が日本語だと公表しているのはSurfsharkです",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "つながらなくなったときに日本語で相談できるかどうかは、安心感が変わります",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "サイトは日本語あり（mullvad.net/ja）",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "サイトは日本語あり（privateinternetaccess.com/ja）",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "サイト・アプリ・問い合わせ窓口とも日本語あり",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "NordVPN：問い合わせ窓口の日本語対応を公表",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "アプリと問い合わせ窓口はどちらも日本語あり",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "前に日本のIPで開いたときの記録が残っていると、地域の判定がそのままになることがあります",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は「日本から海外のサービスを見る」側の話です",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本からの視聴可否」は当サイトが実際につないで確かめたぶんだけを出しています",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からPeacockを見るために確かめた項目を、1つの表にまとめました",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Rakuten Vikiを日本から見る方法",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVを日本で見る方法は？VPNを使ってアメリカの動画コンテンツを楽しもう | マクリンネット",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からでもサイトにアクセスはできますが、アメリカ国内など配信エリアからでなければ動画の視聴は",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "VPNを利用すれば日本からでもPeacock TVのコンテンツを視聴可能です",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TV（ピーコックTV）を日本から見るにはVPNが必要",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVは日本からでもアクセスができますが、トップページから以下のような表示になり、",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVを日本から視聴したい人は、VPNを活用しましょう",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "日本から海外のサイトを見る方法は？VPNで視聴するやり方とおすすめをくわしく解説",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "は日本のVPNのため、",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVを日本から見るのによくある質問",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVを日本から見るのによくある質問をまとめました",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVは日本語で視聴できる？",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVは日本向けに提供されているサービスではないため、",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "まとめ：VPNを使って日本からPeacockを楽しもう",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVは日本からでもアクセスできますが、動画を視聴するためにはVPNが必要です",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Fox Newsは日本から無料で見れる？VPNでリアルタイム視…",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】Peacockを日本で見る方法！VPNの使い方と規約上の注意点 - VPN UNIVERSITY",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本から海外のサイトやサービスを見る・使う",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】Peacockを日本で見る方法！VPNの使い方と規約上の注意点",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockで配信されているアメリカのドラマやドキュメンタリーを日本で見たいんだけど……",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockを日本で見る方法ってある？そもそも日本で使っていいの？",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock（ピーコック）はアメリカのNBCUniversalが運営する動画配信サービスで、日本では提供されていません",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本から公式サイトを開くと「あなたの地域ではまだ利用できない」という英語のメッセージが出るだけで、動画を再生することができません",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "VPNでアメリカのサーバーに接続すれば、技術的には日本からでもPeacockの画面を開けるようになります",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では手順だけでなく、その規約上のリスクと、日本で合法的に同じ作品を探す方法もあわせて整理します",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockが日本から見れない理由とエラー表示",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "VPNでアメリカのサーバーに接続して日本でPeacockを開く手順",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で正規に見られる作品がないかを先に確かめる",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からPeacockを見るにはVPNが必要",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年12月最新】VPNで日本からPeacockを見る手順",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockのアプリは日本のApp Storeでは配信されていない",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からPeacockを見るのにおすすめのVPN",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockを日本で見るときによくある質問",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "VPNでPeacockを日本で見るのは違法？",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockのアプリは日本のスマホに入れられる？",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockは日本でサービスを始める予定はある？",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "まとめ：Peacockを日本で見るには規約上のリスクを理解したうえで判断する",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "で、日本から見られるようになったという発表ではありません",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からは公式の料金ページが開けないため、アメリカのApp Storeに掲載された金額で確認しています",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacockが日本から見れないのは、",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "NBCUniversalが押さえているのはアメリカ向けの配信権であり、日本の視聴者に配信する権利は別の事業者が持っていることも多くあります",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Peacockを日本から見る方法！VPNでアメリカサーバーに繋げば見れる — Sep 1, 2026 · 日本からPeacockを見るには、 アメリカにサーバーがあるVPN を選びます。 当サイトが公式データを取れている6社のうち、アメリカにサーバーがあるのは 6社 です。 アメリカのサーバー台数を公表しているなかでいちばん多いのはCyberGhost VPNの1,275台です。",
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TVを日本で見る方法は？VPNを使ってアメリカの動画コンテンツ... — 2 days ago · Peacock TV（ピーコック）はアメリカの動画配信サービスで、ドラマや映画・バラエティ・ニュースなどさまざまなジャンルを配信しています。 通常はアメリカなど配信エリアでないと見れませんが、VPNを利用すれば日本からでも視聴可能です。",
+    "url": "https://makuring.jp/internet/peacock/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】Peacockを日本で見る方法！VPNの使い方と規約上の注意点 — Dec 2, 2022 · Peacock（ピーコック）はアメリカのNBCUniversalが運営する動画配信サービスで、日本では提供されていません。 日本から公式サイトを開くと「あなたの地域ではまだ利用できない」という英語のメッセージが出るだけで、動画を再生することができません。",
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】Peacock TVを日本で見る方法と料金を徹底解説！ — Mar 7, 2026 · Peacock TVを日本で見る方法を実際に試して、分かりやすく解説します！ VPNの設定からアカウント登録、PeacokTVの料金や支払い方法まで初心者でも10分で完了する手順をステップ形式で紹介！ 月額1,600円〜で独占ドラマやNFL中継が楽しめますよ！",
+    "url": "https://nttexpress.com/peacock-tv/",
+    "pass": 3
+   },
+   {
+    "quote": "PeacockTVを日本から見る方法【2026年版】 - VPN選び方ラボ — Feb 2, 2026 · PeacockTVを日本から視聴する方法を2026年最新情報で徹底解説。 VPN接続で3ステップ・約10分で視聴開始可能。 無料プラン廃止後の有料プラン詳細、ExpressVPN・Surfshark・MillenVPNの比較、デバイス別設定方法、トラブル対処法まで完全網羅。",
+    "url": "https://diversity-for-peace.com/peacocktv-japan-watch/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Vacuum Bottle Co., Ltd. Official Store — The official website of Peacock Vacuum Bottle Industry, founded in 1950. It contains product information on glass thermoses and stainless steel bottles, as well as company information and its history.",
+    "url": "https://www.the-peacock.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock — Peacock brings your family Japanese style fast food sure to put a smile on your face.",
+    "url": "https://www.peacock-japan.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PEACOCK OZAKI MFG.CO.,LTD. ; Top — \"PEACOCK\" can be developed to meet your needs with high quality. When there are some doubts and problems for your measurement or if you have any inquiries, please feel free to contact us at the following:",
+    "url": "http://www.peacockozaki.jp/e_top01.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Company profile - Peacock — At Peacock we serve the same guaranteed taste and quality in all our shops throughout Japan. We always strive to improve the quality of our products and services with our customers in mind.",
+    "url": "https://www.peacock-japan.co.jp/en/company/overview.php",
+    "pass": 3
+   },
+   {
+    "quote": "PEACOCK POCKET WARMERS|HAKKIN WARMERS CO., LTD. — It provides warmth like being in front of a fireplace outdoors. Not only is it functional, but its functional beauty has also earned it the prestigious Good Design Award in Japan.Founded in 1923, it has now become a product loved all over the world.",
+    "url": "http://www.hakkin.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Alley - Customer Case Study — Peacock Alley (Textile Manufacturing) partnered with Tractorbeam to solve key challenges. \"Peacock Alley - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/tractorbeam/case-study/peacock-alley-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock - Customer Case Study — Peacock partnered with MOCEAN (Marketing & Advertising) to solve key challenges. \"Peacock - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/mocean/case-study/peacock-customer-case-study-3",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Peacock Marketing — Feb 13, 2026 · Yes, we have a dedicated section for case studies showcasing our successful partnerships. These highlight the challenges faced by clients, the solutions we provided, and the measurable results achieved, demonstrating our impact.",
+    "url": "https://peacock25.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Inkjet Printers | Peacock Engineering | Case Study ... — \"I think they came out maybe not the least expensive but at least when you add the whole package, service, salesman, history and just what we're looking for, I think it made sense for Peacock,\" Mr. Martinez agreed.",
+    "url": "https://mc.hitachi-iesa.com/sites/default/files/case_study_file/case-study-peacock-engineering-food-industry-hitachi-cij-printer.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies — The Peacock Group — From statewide campaigns to targeted communications strategies, these case studies showcase how we’ve helped organizations across Arkansas navigate complex challenges, elevate their message and achieve meaningful impact.",
+    "url": "https://www.peacockgrp.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Foundation Revenue, Funding & Valuation — Peacock Foundation has revenue of $684,440, estimated valuation of $2,200,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TV – Company Profile & Market Insights – 2026 — Discover Peacock TV's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/peacock-tv",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock: Revenue, HQ, Founded, and More | Shople — How big is Peacock? Revenue, employee count, headquarters, founding year, and industry, sourced and explained.",
+    "url": "https://playshople.com/brands/peacock",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Parent Revenue, Funding & Valuation - prospeo.io — Peacock Parent has revenue of $171,110, estimated valuation of $547,552. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Foundation — Financials & Trends (990) — Over the past 6 years, Peacock Foundation's revenue has grown from $2.2M to $4.6M, a 111.7% increase. Revenue increased 154.6% year-over-year, while expenses grew 19.0%. net assets rose to $53.2M, up 3.9% from the prior year. Peacock Foundation derives 91% from investment income.",
+    "url": "https://www.roundpaper.com/nonprofits/org/peacock-foundation-inc-590999759",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "if you have any inquiries, please feel free to contact us at the following:",
+    "url": "http://www.peacockozaki.jp/e_top01.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Email, Tel, Fax INQUIRY",
+    "url": "http://www.peacockozaki.jp/e_top01.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Frozen Food factory is built. Peacock Japan Corporation is started.",
+    "url": "https://www.peacock-japan.co.jp/en/company/overview.php",
+    "pass": 3
+   },
+   {
+    "quote": "Frozen Food section obtains ISO22000 for the Oguni factory.",
+    "url": "https://www.peacock-japan.co.jp/en/company/overview.php",
+    "pass": 3
+   },
+   {
+    "quote": "For Matthias, it was just a job. For Vera, it was satisfactory service. But for Johann, his own marriage had collapsed.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In recent years on Miyako Island, damage to livestock caused by feral dogs has also become an issue. In 2026, a series of attacks on goats suspected to be by feral dogs occurred, prompting farmers to call for countermeasures.",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "\"Peacock\" — What Is \"Echt\"? Was Matthias Real All Along? In that respect, the comparison with \"Peacock\" is intriguing. While English was the language of business in \"Toni Erdmann,\" in \"Peacock,\" English became a language that liberated Matthias from everyday life. Furthermore, in both works, people come to embrace nudity, a deviation from social norms.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ピーコック／Peacock──南天に輝く“孔雀の星”｜DB.everGreen Dec 9, 2025 · それが今回紹介する「ピーコック／Peacock」です。 ピーコックは、孔雀座の最も明るい恒星であり、南半球の星空観察でひときわ目立つ存在です。 この記事では、ピーコックの特徴や見つけ方についてわかりやすく紹介します。",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "【感想】Peacockドラマ『ポーカー・フェイス』シーズン1 Mar 3, 2024 · 2023年に一足先に配信が開始された米国では高評価を得ており、シーズンを通じて平均 694 万人の視聴者を獲得し、Peacock 史上 No.1 のタイトルを獲得しことに加え（※1）辛口批評で知られるロッテントマトでも、トマトメーター98%を獲得しました。",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "Beautiful Peacocks, a Nuisance on Miyako Island? Reflecting ... 6 days ago · 2. Today's Perspective A Hit with Tourists, a Nuisance for Farmers Have you ever spotted a peacock on Miyako Island? At a golf course near Higashi-Hennazaki, peacocks strolling across the course have become one of the local attractions. With their large, beautiful feathers, peacocks might seem to tourists like just anothe",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "\"Peacock\" — What Is \"Echt\"? Was Matthias Real All Along?｜kaihoug",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Peacock\" — What Is \"Echt\"? Was Matthias Real All Along?",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "*This article contains spoilers, including the ending of the film Peacock. It also mentions Toni Erdmann.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The real you, the real me.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "These words came to mind after finishing Peacock. It is not a line from the film, but rather the theme I felt throughout it.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What does echt mean in the first place?",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An Unexplained, Bizarre Profession",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The protagonist, Matthias (Albrecht Schuch), works playing whatever role his clients ask of him. He becomes a friend, a son, or even a sparring partner for arguments.",
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ピーコック／Peacock──南天に輝く“孔雀の星”｜DB.everGreen",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "ピーコック／Peacock──南天に輝く“孔雀の星”",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "南天の夜空で、鮮やかな青白い光を放つ星があります。",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "座の最も明るい恒星であり、南半球の星空観察でひときわ目立つ存在です。",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、ピーコックの特徴や見つけ方についてわかりやすく紹介します。",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "・名称：Peacock、孔雀座α星（アルファ星）",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "ピーコックは、孔雀座の中心付近に位置する青白い準巨星です。",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "南半球の夜空で最も明るい星のひとつであり、星座の形を見つける際の目印となります。",
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "pass": 3
+   },
+   {
+    "quote": "【感想】Peacockドラマ『ポーカー・フェイス』シーズン1｜林昌弘，Masahiro Hayashi",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "【感想】Peacockドラマ『ポーカー・フェイス』シーズン1",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "2023年1月から3月にアメリカで放送されて絶賛の嵐だったPeacockドラマ『ポーカー・フェイス』",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "約1年後に遂にU-NEXTで配信がスタート。",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "2023年に一足先に配信が開始された米国では高評価を得ており、シーズンを通じて平均 694 万人の視聴者を獲得し、Peacock 史上 No.1 のタイトルを獲得しことに加え（※1）辛口批評で知られるロッテントマトでも、トマトメーター98%を獲得しました。",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.unext.co.jp/ja/press-room/pokeface-announcement-2024-03-01",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "本作のクリエイター（企画・製作総指揮・脚本・監督）は映画監督のライアン・ジョンソン。",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "歴史に燦然と名を残すはずだった『スター・ウォーズ／最後のジェダイ』は残念ながら全世界から酷評されてしまった。",
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "pass": 3
+   },
+   {
+    "quote": "Beautiful Peacocks, a Nuisance on Miyako Island? Reflecting on Island Ecosystems and Regional Community Education Through Junior High Students' Trapping Campaign｜ミヤコビジネスサテライト",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Beautiful Peacocks, a Nuisance on Miyako Island? Reflecting on Island Ecosystems and Regional Community Education Through Junior High Students' Trapping Campaign",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Miyako Business Satellite | November 28, 2026",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Today's News: \"Ueno Junior High School Students Capture Two Peacocks with Homemade Traps\"",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The November 28 edition of the Miyako Mainichi Shimbun reported that students from Ueno Junior High School successfully captured two peacocks using homemade traps.",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The students built the traps to prevent agricultural damage in their community. They set them up on school grounds and continued their efforts while making repeated improvements.",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Although they could not catch any in their first year, their efforts bore fruit in the second year.",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative represents a case where junior high school students took it upon themselves to address the peacock issue troubling their local community.",
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Peacock (@peacock) / X Making spirits bright, one episode at a time. These titles and more are streaming on Peacock.",
+    "url": "https://x.com/peacock",
+    "pass": 3
+   },
+   {
+    "quote": "PeacockTVCare (@PeacockTVCare) / X The official @Peacock support team happy to help 9AM-1AM ET every day.",
+    "url": "https://x.com/PeacockTVCare",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TV (@peacocktv) / X Peacock TV 0 posts Peacock TV @peacocktv We have moved to @ Peacock 👋 Joined September 2022 1 Following",
+    "url": "https://x.com/peacockTV",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock on X: \"Typical Bennett family reunion #ted: The ... Typical Bennett family reunion 🤗 #ted: The Animated Series arrives December 17 on Peacock.",
+    "url": "https://x.com/peacock/status/2125273412503294278",
+    "pass": 3
+   },
+   {
+    "quote": "𝒸 (@peacock832) / X 成人済み ROM＆投稿テスト用 These posts are protected Only approved followers can see @peacock832’s posts.",
+    "url": "https://x.com/peacock832",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Edwin Peacock III - Helping families & companies with ...Jon Peacock - Healthcare Executive, Chairman, Board Member ...Peacock.Claims | LinkedInPeacock Alley Entertainment - LinkedInBen Peacock - Group CFO | LinkedInPeacock Bros. - LinkedInDavid Peacock - Destinations International | LinkedIn May 20, 2025 · View Edwin Peacock III’s profile on LinkedIn, a professional community of 1 billion members",
+    "url": "https://www.linkedin.com/in/edwinpeacockiii",
+    "pass": 3
+   },
+   {
+    "quote": "Jon Peacock - Healthcare Executive, Chairman, Board Member ...Peacock.Claims | LinkedInPeacock Alley Entertainment - LinkedInBen Peacock - Group CFO | LinkedInPeacock Bros. - LinkedInDavid Peacock - Destinations International | LinkedIn View Jon Peacock’s profile on LinkedIn, a professional community of 1 billion members. Peacock.Claims | 1717 seguidores en LinkedIn. Adjusting - Forensic - Legal S",
+    "url": "https://www.linkedin.com/in/jon-peacock-a2263890",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock.Claims | LinkedIn Peacock.Claims | 1717 seguidores en LinkedIn. Adjusting - Forensic - Legal Services | We are a firm of professionals committed to the insurance and reinsurance industries.",
+    "url": "https://mx.linkedin.com/company/peacockclaims",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Alley Entertainment - LinkedIn Peacock Alley Entertainment Broadcast Media Production and Distribution Toronto, Ontario 1,008 followers Peacock Alley Entertainment produces ground-breaking, award-winning film, television and new media content. About us We are a film and television production company, located in Toronto and produce reality, lifestyle and factual entertainment.",
+    "url": "https://jm.linkedin.com/company/peacock-alley-entertainment",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Peacock TV - FacebookPeacock TV - FacebookPeacock Performing Arts Center in Hayesville, NC - FacebookFacebookPeacock Restaurant, Vietnamese Cuisine | Sierra Vista AZPeacock and peahen for adoption and rehoming | FacebookDr. Peacock - Facebook 5 days ago · You can't just hit Amy! Watch #DIG: The Podcast on Peacock, or wherever you get your podcasts. Momma Tina is always prepared. Season 2 of Nelly ",
+    "url": "https://www.facebook.com/PeacockTV/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock TV - Facebook Peacock TV's official Facebook page for updates, streaming content, and engaging with the community.",
+    "url": "https://www.facebook.com/PeacockTV/tv/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Performing Arts Center in Hayesville, NC - FacebookFacebookPeacock Restaurant, Vietnamese Cuisine | Sierra Vista AZPeacock and peahen for adoption and rehoming | FacebookDr. Peacock - Facebook Oct 20, 2026 · The Dave Matthews Tribute Band - Burnin’ One Tour is coming to the Peacock on Friday, October 23! Join us for an upbeat, feel-good night of acoustic rock, funk, and jazz-infused groove",
+    "url": "https://www.facebook.com/ThePeacockNC/",
+    "pass": 3
+   },
+   {
+    "quote": "Peacock Restaurant, Vietnamese Cuisine | Sierra Vista AZPeacock and peahen for adoption and rehoming | FacebookDr. Peacock - Facebook Peacock Restaurant, Vietnamese Cuisine, Sierra Vista. 1,291 followers · 6 talking about this · 1,142 were here. Experience traditional Vietnamese dishes... Oct 11, 2026 · About this group Peacock and Peahen Adoption & Rehoming Group . A community for those looking t",
+    "url": "https://www.facebook.com/peacockrestaurantsv/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.peacocktv.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.peacocktv.com/dam/growth/assets/Logos/peacock-logo-color.png?downsize=1200:*&image-quality=7&output-format=webp&output-quality=70",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.peacocktv.com/dam/growth/assets/Home/merchandising/100726-merchandising-sports-logos-crop.png?downsize=3840%3A*&output-format=webp&output-quality=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://vpn-life.com/unblock/peacock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://makuring.jp/internet/peacock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nttexpress.com/peacock-tv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.the-peacock.co.jp/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.peacock-japan.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.peacockozaki.jp/e_top01.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.peacock-japan.co.jp/en/company/overview.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tractorbeam/case-study/peacock-alley-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mocean/case-study/peacock-customer-case-study-3",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://peacock25.com/case-studies/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mc.hitachi-iesa.com/sites/default/files/case_study_file/case-study-peacock-engineering-food-industry-hitachi-cij-printer.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/peacock-foundation-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/peacock-tv",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://playshople.com/brands/peacock",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/peacock-parent-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/masahiro884/n/n4d34b6325794",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/peacock",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PeacockTVCare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/peacockTV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/peacock/status/2125273412503294278",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/edwinpeacockiii",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jon-peacock-a2263890",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/peacockclaims",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jm.linkedin.com/company/peacock-alley-entertainment",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PeacockTV/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PeacockTV/tv/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ThePeacockNC/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/peacockrestaurantsv/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/peacock",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/peacock832",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Peacock",
+   "results": [
+    "https://en.wikipedia.org/wiki/Peafowl",
+    "https://en.wikipedia.org/wiki/Peacock_(streaming_service)",
+    "https://grokipedia.com/page/albert_e_peacock_collegiate",
+    "https://www.peacocktv.com/",
+    "https://www.peacocktv.com/stream/tv",
+    "https://www.nbc.com/networks/peacock",
+    "https://www.tvguide.com/news/best-shows-on-peacock/",
+    "https://www.amazon.com/gp/video/channel/b3f37c55-59d4-46fc-872a-cbcc430b45b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Peacock 日本 導入",
+   "results": [
+    "https://vpn-life.com/unblock/peacock/",
+    "https://makuring.jp/internet/peacock/",
+    "https://vpn-university.com/watch-peacocktv-in-japan/",
+    "https://nttexpress.com/peacock-tv/",
+    "https://diversity-for-peace.com/peacocktv-japan-watch/",
+    "https://pilotz.jp/column/peacock-tv-howtowatch/",
+    "https://familylifecentral.com/how-to-watch-peacock-in-japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Peacock 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Peacock Japan",
+   "results": [
+    "https://www.the-peacock.co.jp/en",
+    "https://www.peacock-japan.co.jp/en/",
+    "http://www.peacockozaki.jp/e_top01.htm",
+    "https://www.peacock-japan.co.jp/en/company/overview.php",
+    "http://www.hakkin.co.jp/",
+    "http://www.peacockozaki.jp/",
+    "https://www.the-peacock.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Peacock manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/tractorbeam/case-study/peacock-alley-customer-case-study",
+    "https://www.casestudies.com/company/mocean/case-study/peacock-customer-case-study-3",
+    "https://peacock25.com/case-studies/",
+    "https://mc.hitachi-iesa.com/sites/default/files/case_study_file/case-study-peacock-engineering-food-industry-hitachi-cij-printer.pdf",
+    "https://www.peacockgrp.com/case-studies",
+    "https://movableink.com/case-studies/peacock-case-study",
+    "https://vucustom.com/case-study-peacock-alley/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Peacock white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Peacock founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/peacock-foundation-revenue",
+    "https://compworth.com/company/peacock-tv",
+    "https://playshople.com/brands/peacock",
+    "https://prospeo.io/c/peacock-parent-revenue",
+    "https://www.roundpaper.com/nonprofits/org/peacock-foundation-inc-590999759",
+    "https://projects.propublica.org/nonprofits/organizations/590999759",
+    "https://axis-intelligence.com/peacock-statistics/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Peacock",
+   "results": [
+    "https://note.com/kaihoug/n/nb131ebe35d90?hl=en",
+    "https://note.com/db_evergreen/n/nf7ad8f79fc77",
+    "https://note.com/masahiro884/n/n4d34b6325794",
+    "https://note.com/royal_clam4087/n/nef952be4eef2?hl=en",
+    "https://note.com/jolly_pansy7573/n/nefe5d32213d9?hl=en",
+    "https://note.com/ikumatsuda/n/n2393845bc8ce?hl=en",
+    "https://note.com/bunko_x/n/nc72e6beb4cb2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Peacock",
+   "results": [
+    "https://x.com/peacock",
+    "https://x.com/PeacockTVCare",
+    "https://x.com/peacockTV",
+    "https://x.com/peacock/status/2125273412503294278",
+    "https://x.com/BDPeacock",
+    "https://x.com/DaysPeacock",
+    "https://x.com/peacock_theater"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Peacock",
+   "results": [
+    "https://www.linkedin.com/in/edwinpeacockiii",
+    "https://www.linkedin.com/in/jon-peacock-a2263890",
+    "https://mx.linkedin.com/company/peacockclaims",
+    "https://jm.linkedin.com/company/peacock-alley-entertainment",
+    "https://uk.linkedin.com/in/ben-peacock-68b76572",
+    "https://au.linkedin.com/company/peacock-bros-pty-ltd",
+    "https://ca.linkedin.com/in/peacockcanada"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Peacock",
+   "results": [
+    "https://www.facebook.com/PeacockTV/",
+    "https://www.facebook.com/PeacockTV/tv/",
+    "https://www.facebook.com/ThePeacockNC/",
+    "https://www.facebook.com/peacockrestaurantsv/",
+    "https://www.facebook.com/groups/633765466271132/",
+    "https://www.facebook.com/dr.peacock.official/",
+    "https://www.facebook.com/ExperienceThePeacock/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Peacock note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/peacockn",
+    "https://note.com/fit_quince943/n/n342e06bca864"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Peacock X 投稿",
+   "results": [
+    "https://x.com/peacock",
+    "https://x.com/peacock832",
+    "https://www.peacocktv.com/",
+    "https://www.youtube.com/@peacockx",
+    "https://note.com/no_autumn/n/nf4d6f036440d",
+    "https://note.com/aishikumi_lab/n/n7f85f36e302b",
+    "https://addness.co.jp/media/twitter-video-posting/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部42頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部42頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部42頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部42頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部42頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部42頁・検索13回）"
+ }
+}

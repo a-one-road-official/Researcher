@@ -1,0 +1,979 @@
+{
+ "name": "NGK BERYLCO FRANCE",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T00:37:37.392546+00:00",
+ "official_url": "https://www.ngk-alloys.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "¥578.9 billion (consolidated, as of March 31, 2024) — approx. €3.5 billion",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/history-of-the-group/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "World leader in the production of beryllium-copper alloys.",
+    "url": "https://www.ngk-alloys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco France, located in Couëron near Nantes (France), relying on its sister companies NGK Deutsche Berylco GmbH (Germany) and NGK Berylco UK (United Kingdom), has unquestionably positioned itself, since 1971, among the European leaders in the high-precision processing of beryllium-copper alloy strips.",
+    "url": "https://www.ngk-alloys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Committed to complying with environmental regulations and ensuring the compliance of our products, we have implemented actions to meet the numerous requirements of the sector.",
+    "url": "https://www.ngk-alloys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.ngk-alloys.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco France has specialised for over 50 years in the processing and distribution of semi-finished products in beryllium-copper alloys in the form of strips, plates, rods, wires, and more.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/",
+    "pass": 1
+   },
+   {
+    "quote": "Our headquarters for both France and Europe are located in Couëron, near Nantes, along with a production and storage facility that allows us to serve our European customers and beyond with speed and efficiency. The site’s proximity to major seaports is a key logistical advantage.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "Our clients not only expect high-performing, cost-effective products and services, but also demand technical support that adapts to the evolving needs of their markets. The commitment of our teams, combined with decades of technical expertise, enables us to meet the most stringent requirements and become a trusted long-term partner.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to our reliability, experience, and continuous improvement of our management systems, NGK Berylco meets all customer requirements and complies with ISO 9001, EN 9100, ISO 14001, and ISO 45001 standards. These certifications demonstrate our responsible and proactive management approach, both in terms of quality and with regard to environmental protection and worker health and safety.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "The company was established in October 1971 as a public limited company with two shareholders: French firm Tréfimétaux, a subsidiary of Péchiney, and American company Kawecki Berylco Industries (KBI), each holding a 50% stake. The company’s original name was Tréfimétaux Berylco SA (TMB), with headquarters in Paris and a production unit in Couëron, near Nantes.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "In the early years, all production was subcontracted. Gradually, TMB invested in the Tréfimétaux site in Couëron (Loire-Atlantique) to produce strip from billets supplied by the parent companies. Bar, wire, and ingot production continued to be subcontracted.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco France specializes in the production and distribution of copper-beryllium alloys in the form of strip, rod, wire, plate, and ingot, as well as copper-nickel-tin alloys in the form of strip and rod.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "Since its founding in 1971, NGK Berylco France has pursued a policy of delivering the highest possible product quality, meeting the most demanding customer requirements. This commitment to quality and customer satisfaction enables us to produce strip, rod, and wire with extremely high precision, ranging in thickness and diameter from several millimeters down to just a few microns.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "Production and Distribution Network",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "Our copper-beryllium alloys are processed using the most advanced equipment. Our rolling mill is capable of producing strip products to the most stringent specifications.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "We perform the following operations continuously: cold rolling, slitting, pickling, heat treatment in closed furnaces, and logistics (receipt, storage, and shipment of semi-finished products).",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco France is also responsible for the sales and distribution of finished products across Europe and worldwide. In Europe, we are supported by our sister companies in the United Kingdom (NGK Berylco U.K. Ltd) and Germany (NGK Deutsche Berylco GmbH), as well as a network of agents and distributors covering the rest of the continent.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "See our section Global Presence",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "Beryllium copper has been industrially produced since 1935 and remains the primary use of beryllium today—as an alloying element in copper at concentrations ranging from 0.2% to 2% by weight. The addition of beryllium results in a dramatic increase in the mechanical strength of copper without compromising its conductivity.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "Berylco alloys combine a unique set of properties that make them essential and ideal materials for manufacturing high-precision, complex-shaped components. They are used across a wide range of industries and sectors including aerospace, aeronautics, automotive, rail, IT, electronics, telecommunications, medical, household appliances, watchmaking, energy, and defense.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "The NGK Group operates three main production sites dedicated to special metals worldwide: in Couëron, France for the European market, in Nagoya, Japan for the Asian market, and in Sweetwater, Tennessee, USA for the American market.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco Europe is supported by three sites located in France (near Nantes), Germany (near Frankfurt), and the United Kingdom (near Manchester). A network of long-standing distributors further strengthens our presence across Europe in countries such as Italy, Spain, Turkey, and Poland.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco Europe operates from three key European locations: in France near Nantes, in Germany near Frankfurt, and in the United Kingdom near Manchester. This presence is complemented by a historic network of distributors in Spain, Italy, Poland, and Turkey.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco France ensures excellent responsiveness thanks to its permanent stock of strips, rods, and wires in a wide range of thicknesses and diameters, allowing for rapid fulfillment of production needs, special requests, or simply quick sampling.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "Berylco alloys combine a unique set of properties that make them indispensable and ideal materials for the manufacture of high-precision, complex-shaped components used in a wide range of fields and applications:",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "Springs and elastic parts",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "Special anti-sparking and explosion-proof tools",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "For clips, washers, springs, diaphragms, bellows, and driveshaft suspensions requiring excellent fatigue resistance.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "For contactors, relays, switches, and all springs subjected to prolonged vibrations.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": ", or support on an aerospace, automotive or electronics project.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "Our three historic subsidiaries provide close technical and commercial support, from quotation to delivery of your",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "Promak Pres Otomasyon San.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "makgol@promakmakina.com",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "Our International Presence",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond Europe, the NGK group maintains a direct presence in North America and Asia, ensuring consistent coverage for your international projects.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "marketing@ngkmetals.com",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "Building a career at NGK Berylco means becoming part of an industrial group that plays a major role on the international stage. NGK Berylco has been the European leader in the processing and transformation of copper-beryllium alloys for over 50 years.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "(Energy Storage, Insulators, Industrial Processes). NGK Berylco France is part of the Digital Society Division, Advanced Metals segment.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Information on employee data protection:",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Employee data protection",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/organization-chart/",
+    "pass": 1
+   },
+   {
+    "quote": "Europe Marketing & Sales Coordinator",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/organization-chart/",
+    "pass": 1
+   },
+   {
+    "quote": "Below are some useful links to organizations related to our activities. We are members and active participants in several European and French associations representing the interests of our products and our industry.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "Beryllium Product Stewardship Program",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "– Best practices for workplace safety",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "(Society Advancement Material Process Engineering)",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Metal Forming Association",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality of people, quality of products, quality of management.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "Kuruko, a character from Japanese Kabuki theatre, is the mascot of the NGK Group. He works discreetly behind the scenes to provide valuable assistance during changes of stage sets and actors’ costumes.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "Like Kuruko, our products are rarely visible to the general public but are essential to the energy and digital transition.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the Président",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Insulators Ltd Japan | Message from the President",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/message-from-the-president/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/message-from-the-president/",
+    "pass": 1
+   },
+   {
+    "quote": "Since its founding in 1919, the NGK Group has continuously developed and delivered products that support the foundations of our society and contribute to environmental preservation. With ceramics as our core technology, we harness their potential by combining them with our proprietary technologies in molding, firing, processing, and evaluation to create groundbreaking products.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/message-from-the-president/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Group Corporate Business Principles and Code of Conduct",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "As a member of the NGK Group, NGK BERYLCO fulfills its social responsibilities and earns society’s trust by adhering to the NGK Group Corporate Business Principles and Code of Conduct.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Group Corporate Business Principles and Code of Conduct page",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK BERYLCO protects, manages, and handles all personal information strictly in accordance with its Privacy Policy.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK is committed to quality and continuously works to provide valuable products and services that earn customer trust and are respected by society.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "We strive to develop, design, and manufacture environmentally friendly products that contribute to environmental preservation and have a low ecological impact.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "In 1986, Japanese group NGK Corporation, headquartered in Nagoya, acquired BCMS from Cabot Corporation, which had decided to divest all its metallurgical businesses. The company was renamed NGK Berylco France. The name “Berylco”—a contraction of “Beryllium” and “Copper”—has since become a well-known term among copper metallurgy experts.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "The NGK Group operates three main production sites dedicated to special metals worldwide: in Couëron, France for the European market, in Nagoya, Japan for the Asian market, and in Sweetwater, Tennessee, USA for the American market.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "2-56, Suda-cho, Mizuho-ku, Nagoya 467-8530, Japan",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "– Japanese Business Council in Europe",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-ecosystem/",
+    "pass": 1
+   },
+   {
+    "quote": "The NGK Insulators Group in Japan | NGK Berylco",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Corporation is a Japanese group established over 100 years ago, and a leader in the field of industrial ceramics, batteries, equipment for the semiconductor industry, special metals, and more.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Corporation, headquartered in Nagoya, Japan, and founded in 1919, has more than 20,000 employees worldwide, operating in three main business sectors:",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "Kuruko, a character from Japanese Kabuki theatre, is the mascot of the NGK Group. He works discreetly behind the scenes to provide valuable assistance during changes of stage sets and actors’ costumes.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Insulators Ltd Japan | Message from the President",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/message-from-the-president/",
+    "pass": 1
+   },
+   {
+    "quote": "History of the NGK Insulators Ltd Group in Japan",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/history-of-the-group/",
+    "pass": 1
+   },
+   {
+    "quote": "47 subsidiaries (Asia: Japan, South Korea, China, Indonesia, Thailand…",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/history-of-the-group/",
+    "pass": 1
+   },
+   {
+    "quote": "ヨーロッパ 拠点情報 | 企業情報 | NGK株式会社（旧:日本ガイシ株式会社）",
+    "url": "https://www.ngk.co.jp/info/network/sort-europe/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The company was established in October 1971 as a public limited company with two shareholders: French firm Tréfimétaux, a subsidiary of Péchiney, and American company Kawecki Berylco Industries (KBI), each holding a 50% stake. The company’s original name was Tréfimétaux Berylco SA (TMB), with headquarters in Paris and a production unit in Couëron, near Nantes.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "In 1973, TMB acquired Deutsche Berylco GmbH (DBG), the German subsidiary of KBI.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "In 1986, Japanese group NGK Corporation, headquartered in Nagoya, acquired BCMS from Cabot Corporation, which had decided to divest all its metallurgical businesses. The company was renamed NGK Berylco France. The name “Berylco”—a contraction of “Beryllium” and “Copper”—has since become a well-known term among copper metallurgy experts.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "pass": 1
+   },
+   {
+    "quote": "For European users of beryllium copper, choosing NGK Berylco France means choosing a long-standing expert in beryllium copper alloys, with transformation carried out in France and across Europe.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "Building a career at NGK Berylco means becoming part of an industrial group that plays a major role on the international stage. NGK Berylco has been the European leader in the processing and transformation of copper-beryllium alloys for over 50 years.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Berylco is part of the international NGK Corporation, which is organized into three main divisions or business groups:",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "(Energy Storage, Insulators, Industrial Processes). NGK Berylco France is part of the Digital Society Division, Advanced Metals segment.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Corporation, headquartered in Nagoya, Japan, and founded in 1919, has more than 20,000 employees worldwide, operating in three main business sectors:",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK BERYLCO is a subsidiary of",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "Marriott International",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   },
+   {
+    "quote": "or identify new suppliers as part of their overall Digital and IT transformation projects to stay competitive, fend off threats from disruptive forces, or comply with internal mandates to improve overall enterprise efficiency.",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   },
+   {
+    "quote": "In 2016, Ngk Berylco France implemented Google Workspace (Formerly Google G-Suite) as its Collaboration platform. The small manufacturing firm with about 69 employees deployed the application to support corporate email, document collaboration, and calendar services across its France operations.",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   },
+   {
+    "quote": "APPS RUN THE WORLD tracks software evaluation trends across 2 million companies worldwide, including buyer insights from Ngk Berylco France IT executives and key decision makers. As part of ARTW Buyer Intent and technographics insights, these findings provide useful visibility into the Ngk Berylco France digital transformation priorities and AI adoption trends.",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   },
+   {
+    "quote": "with around 69 employees and annual revenues of $7.0 million.",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Beryllium copper has been industrially produced since 1935 and remains the primary use of beryllium today—as an alloying element in copper at concentrations ranging from 0.2% to 2% by weight. The addition of beryllium results in a dramatic increase in the mechanical strength of copper without compromising its conductivity.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "Berylco alloys combine a unique set of properties that make them essential and ideal materials for manufacturing high-precision, complex-shaped components. They are used across a wide range of industries and sectors including aerospace, aeronautics, automotive, rail, IT, electronics, telecommunications, medical, household appliances, watchmaking, energy, and defense.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "pass": 1
+   },
+   {
+    "quote": "French Manufacturing: Safety, Reliability, Performance",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "Interconnects in electrical and electronic industries (IT, telecommunications, aerospace, automotive, etc.)",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact blades in electromechanical, appliance, and automotive industries",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "For automotive, aerospace, space, and cryogenic applications.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": "For industrial environments (especially petrochemicals), marine, and oceanographic uses.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "pass": 1
+   },
+   {
+    "quote": ", or support on an aerospace, automotive or electronics project.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "pass": 1
+   },
+   {
+    "quote": "Building a career at NGK Berylco means becoming part of an industrial group that plays a major role on the international stage. NGK Berylco has been the European leader in the processing and transformation of copper-beryllium alloys for over 50 years.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "(Energy Storage, Insulators, Industrial Processes). NGK Berylco France is part of the Digital Society Division, Advanced Metals segment.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "NGK Corporation is a Japanese group established over 100 years ago, and a leader in the field of industrial ceramics, batteries, equipment for the semiconductor industry, special metals, and more.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sales of various industrial ceramic products, including ceramic catalyst supports for emission control, ceramic products for electronic components and devices, specialty metal products, energy storage systems, insulators, and energy-related equipment.",
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/history-of-the-group/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2016, Ngk Berylco France implemented Google Workspace (Formerly Google G-Suite) as its Collaboration platform. The small manufacturing firm with about 69 employees deployed the application to support corporate email, document collaboration, and calendar services across its France operations.",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   },
+   {
+    "quote": "Ngk Berylco France is a Manufacturing organization based in France,",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   },
+   {
+    "quote": "Q7. How can I access the full list of applications used by Ngk Berylco France?",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Human resources are a key asset at NGK, the European leader in each of the sectors in which we operate. For more information, please contact us.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2016, Ngk Berylco France implemented Google Workspace (Formerly Google G-Suite) as its Collaboration platform. The small manufacturing firm with about 69 employees deployed the application to support corporate email, document collaboration, and calendar services across its France operations.",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Beryllium Copper, Beryllium & Copper Nickel Tin Alloys | NGK — For over 50 years, NGK Berylco France has been supplying strips, wires, rods and other beryllium-copper alloy products for all industries.",
+    "url": "https://www.ngk-alloys.com/",
+    "pass": 3
+   },
+   {
+    "quote": "NGK BERYLCO FRANCE｜MONOMIZA — NGK BERYLCO FRANCE（海外）の企業情報。本社所在地、主な製品、工場・拠点、設備投資と情報源を公開資料から掲載。主な製品：ベリリウム銅製品の製造・販売。",
+    "url": "https://www.monomiza.jp/companies/db-com-000036/",
+    "pass": 3
+   },
+   {
+    "quote": "Ngk Berylco France - 103 Quai Jean-Pierre Fougerat Cs Coueron ... — Ngk Berylco France's full export history & customer list. Ngk Berylco France's top customer is Ngk Metals. They primarily export from undefined with 25 shipments",
+    "url": "https://www.importyeti.com/supplier/ngk-berylco-france",
+    "pass": 3
+   },
+   {
+    "quote": "NGK Berylco France à Couëron | 3 Avis - 1 Photos — Nov 12, 2026 · Voici toutes les informations sur le Entreprise de transformation des métaux NGK Berylco France qui se trouve au 103 Quai Jean-Pierre-Fougerat, 44220 Couëron (44). Sur cette fiche vous trouverez les photos, l'adresse, les horaires d'ouverture, le numéro de téléphone et les avis clients.",
+    "url": "https://entreprise-de-transformation-des-metaux.autour-de-moi.com/f/ngk-berylco-france-9684895/",
+    "pass": 3
+   },
+   {
+    "quote": "About NGK BERYLCO FRANCE | History and Activities — NGK Berylco NGK Berylco France has specialised for over 50 years in the processing and distribution of semi-finished products in beryllium-copper alloys in the form of strips, plates, rods, wires, and more.",
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/",
+    "pass": 3
+   },
+   {
+    "quote": "Ngk Berylco France Software Purchases and Digital ... — Discover the latest software purchases and digital transformation initiatives being undertaken by Ngk Berylco France and its business and technology executives. Each quarter our research team identifies on-prem and cloud applications that are being used by the 69 Ngk Berylco France employees from the public (Press Releases, Customer Reference",
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "pass": 3
+   },
+   {
+    "quote": "Société NGK BERYLCO FRANCE : Chiffre d'affaires, statuts ... — NGK BERYLCO FRANCE à COUERON (44220) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ...",
+    "url": "https://www.pappers.fr/entreprise/ngk-berylco-france-712053412",
+    "pass": 3
+   },
+   {
+    "quote": "Ngk Berylco France Company Profile: Financials, Valuation ... — Ngk Berylco France is a publicly-traded company that operates in the coal & mining industry. Ngk Berylco France was founded in 1985. Ngk Berylco France headquarters are located in Coueron, France.",
+    "url": "https://www.privco.com/company/ngk-berylco-france",
+    "pass": 3
+   },
+   {
+    "quote": "Company NGK BERYLCO FRANCE in COUERON -revenue, balance sheet ... — Corporation with a shared capital of 1,771,000 euros, NGK BERYLCO FRANCE has been created in 1985 with the local identification number 712053412. It is managed by Gabriel UNQUERA, as President According to the latest balance sheet published on 31/03/2023, NGK BERYLCO FRANCE achieved a turnover of 17,037,459 euros.",
+    "url": "https://www.verif.com/en/company/NGK-BERYLCO-FRANCE-7f2debd88771b9005745f41278d92e6c6fd42c15d29263f37ab15db5bcc66e15/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "NGK BERYLCO FRANCE - LinkedIn NGK BERYLCO FRANCE | 336 followers on LinkedIn. Our products contribute to building a sustainable society - Nos produits contribuent à bâtir une société durable | Copper Beryllium and Copper ...",
+    "url": "https://www.linkedin.com/company/ngk-berylco-france",
+    "pass": 3
+   },
+   {
+    "quote": "Yohei Tomita - NGK BERYLCO FRANCE - マーケティングマネージャー | ... NGK BERYLCO FRANCE - マーケティングマネージャー · Expérience : NGK BERYLCO FRANCE · Formation : 早稲田大学 WASEDA University · Lieu : France · 13 relations sur LinkedIn. Consultez le profil de Yohei Tomita sur LinkedIn, une communauté professionnelle d’un milliard de membres.",
+    "url": "https://fr.linkedin.com/in/yohei-tomita-59780a331",
+    "pass": 3
+   },
+   {
+    "quote": "David LE MEUR - NGK BERYLCO FRANCE | LinkedIn Expérience : NGK BERYLCO FRANCE · Formation : Ecole centrale de Nantes · Lieu : Nantes · 42 relations sur LinkedIn. Consultez le profil de David LE MEUR sur LinkedIn, une communauté professionnelle d’un milliard de membres.",
+    "url": "https://fr.linkedin.com/in/david-le-meur-7118759a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "NGK Berylco France - Facebook NGK Berylco France",
+    "url": "https://www.facebook.com/NGK-Berylco-France-107924288388046/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ngk-alloys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/activities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-strengths/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/join-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/organization-chart/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/ngk-berylco/our-ecosystem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/message-from-the-president/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/ngk-group-philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk-alloys.com/about-us/the-ngk-group/history-of-the-group/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ngk.co.jp/product/becu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk.co.jp/info/network/sort-europe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngk.co.jp/info/network/sort-europe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.importyeti.com/supplier/ngk-berylco-france",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ngkmetals.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pappers.fr/entreprise/ngk-berylco-france-712053412",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/ngk-berylco-france",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verif.com/en/company/NGK-BERYLCO-FRANCE-7f2debd88771b9005745f41278d92e6c6fd42c15d29263f37ab15db5bcc66e15/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/ngk-metals-careers-63975/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ngk-berylco-france",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/yohei-tomita-59780a331",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/david-le-meur-7118759a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NGK-Berylco-France-107924288388046/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NGK BERYLCO FRANCE 日本 導入",
+   "results": [
+    "https://www.ngk.co.jp/product/becu.html",
+    "https://www.ngk.co.jp/info/network/sort-europe/",
+    "https://www.ngk-alloys.com/",
+    "https://www.ngk-alloys.com/about-us/ngk-berylco/our-history/",
+    "https://www.monomiza.jp/companies/db-com-000036/",
+    "https://www.ngkmetals.com/",
+    "https://www.ngkmetals.com/about/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NGK BERYLCO FRANCE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ngk-alloys.com/about-us/ngk-berylco/our-locations/",
+    "https://www.ngk-alloys.com/",
+    "https://www.ngk.co.jp/info/network/sort-europe/",
+    "https://www.importyeti.com/supplier/ngk-berylco-france",
+    "https://entreprise-de-transformation-des-metaux.autour-de-moi.com/f/ngk-berylco-france-9684895/",
+    "https://www.ngkmetals.com/",
+    "https://www.linkedin.com/company/ngk-berylco-france",
+    "https://www.importgenius.com/suppliers/ngk-berylco-france",
+    "https://www.ngk-alloys.com/wp-content/uploads/ISO-9001_NGK-BERYLCO-FRANCE_19.02.2028_EN.pdf",
+    "https://www.ngk-global.com/info/network/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "NGK BERYLCO FRANCE Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NGK BERYLCO FRANCE manufacturing customer case study",
+   "results": [
+    "https://www.ngk-alloys.com/",
+    "https://www.ngk-alloys.com/about-us/ngk-berylco/",
+    "https://www.ngkmetals.com/",
+    "https://www.appsruntheworld.com/customers-database/customers/view/ngk-berylco-france-france",
+    "https://www.ngkmetals.com/contact/",
+    "https://www.3ds.com/sites/default/files/2021-06/nk-spark-plug-case-study-en.pdf",
+    "https://www.ngk-global.com/info/network/sort-europe/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NGK BERYLCO FRANCE white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NGK BERYLCO FRANCE founded funding employees revenue",
+   "results": [
+    "https://www.pappers.fr/entreprise/ngk-berylco-france-712053412",
+    "https://www.privco.com/company/ngk-berylco-france",
+    "https://www.verif.com/en/company/NGK-BERYLCO-FRANCE-7f2debd88771b9005745f41278d92e6c6fd42c15d29263f37ab15db5bcc66e15/",
+    "https://www.zippia.com/ngk-metals-careers-63975/revenue/",
+    "https://pitchbook.com/profiles/company/232851-43",
+    "https://www.xerfi.com/etudes-par-entreprise/ngk-berylco-france_712053412",
+    "https://rocketreach.co/ngk-berylco-france-profile_b4781e0efc3191b1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NGK BERYLCO FRANCE",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/fp_tax_note/n/n4ad9f119c0d2",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NGK BERYLCO FRANCE",
+   "results": [
+    "https://x.com/",
+    "https://x.com/dmalikyar/status/2127508863809356286",
+    "https://x.com/dennistlin/status/2127789246119600283",
+    "https://x.com/geenstijl/status/2110010535815102609",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496",
+    "https://x.com/NourHammoury/status/2107910671866425734",
+    "https://x.com/bigmonkeong/status/2125283574727282817"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NGK BERYLCO FRANCE",
+   "results": [
+    "https://www.linkedin.com/company/ngk-berylco-france",
+    "https://www.linkedin.com/company/ngk-berylco",
+    "https://fr.linkedin.com/in/yohei-tomita-59780a331",
+    "https://fr.linkedin.com/in/david-le-meur-7118759a",
+    "https://jp.linkedin.com/in/yuki-ueda-347a56125",
+    "https://pe.linkedin.com/posts/ngk-berylco-france_toute-léquipe-ngk-berylco-france-vous-souhaite-activity-7282059530627080192-jg55",
+    "https://be.linkedin.com/posts/ngk-berylco_we-are-very-honored-to-have-shared-our-experience-activity-6908012911579824128-mkH6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NGK BERYLCO FRANCE",
+   "results": [
+    "https://www.facebook.com/NGK-Berylco-France-107924288388046/",
+    "https://www.facebook.com/ngk-bérylco-france-301011440037872/",
+    "https://www.facebook.com/NGK-BERYLCO-429284797140098/",
+    "https://www.facebook.com/pages/NGK+Berylco+Corporation/714004608695600/",
+    "https://www.facebook.com/AngersOFemploi/posts/ngk-berylco-france-société-basée-à-couëron-spécialisée-depuis-plus-de-45-ans-dan/666093816931540/",
+    "https://www.facebook.com/p/Benmoussi-Sidi-61591339812528/",
+    "https://www.facebook.com/ngkntkFR/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NGK BERYLCO FRANCE note 社長",
+   "results": [
+    "https://www.ngk-alloys.com/about-us/",
+    "https://www.ngk-alloys.com/about-us/ngk-berylco/",
+    "https://lesentreprises.com/dirigeants/66aa3f6d5da7ac2c4be1708d/",
+    "https://www.pappers.fr/dirigeant/gabriel_unquera_1969-01",
+    "https://www.ngk.co.jp/info/network/sort-europe/",
+    "https://www.ngkmetals.com/",
+    "https://www.monomiza.jp/companies/db-com-000036/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NGK BERYLCO FRANCE X 投稿",
+   "results": [
+    "https://www.ngk-alloys.com/about-us/",
+    "https://www.ngk-alloys.com/",
+    "https://www.ngkmetals.com/",
+    "https://www.ngk.co.jp/info/network/sort-europe/",
+    "https://www.ngk-global.com/cn/info/network/sort-europe/",
+    "https://www.ngk-global.com/info/network/sort-europe/",
+    "https://www.maktekfuari.com/en/brand/ngk-berylco-france"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

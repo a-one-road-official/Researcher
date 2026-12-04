@@ -1,0 +1,712 @@
+{
+ "name": "HVR MAGNETİCS",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T00:37:27.471389+00:00",
+ "official_url": "https://www.hvr-magnet.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "No. 88 Majiahe Road, Tianyuan District, Zhuzhou Hunan, China",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "No. 88 Majiahe Road, Tianyuan District, Zhuzhou Hunan, China",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "No. 88 Majiahe Road, Tianyuan District, Zhuzhou Hunan, China",
+    "url": "https://hvr-magnet.com/75-tons-heavy-steel-plates-in-a-marine-construction-company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Global project experience with",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "certifications proving European quality standards.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern production and strict",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HVR MAG Magnetic Products are Widely used All Over the World",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Currently, HVR MAG magnetic products are shipped to",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide Highest Quality Magnetic Product",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "for all industries. Our core product includes",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most efficient solution for moving heavy loads, like steel plate, sheet metal,coil, tube, profiles, etc.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate with robotic arm and intelligentcrane to hold, pick and place workpieces during steel processing",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handle steel plates, coils, and finished steel products including bundles, beams, and pipes.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Clamp, load and upload workpiece during the cutting and welding process",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handle and hold car frame and heavy component in painting and assembly processes",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Quick and precise mold changes in injection molding machines, or extrusion lines",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Profiles Battery-Powered Lifting Beam",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HVR MAG delivered 2 set of Battery-Powered Magnetic Lifters for French Metallurgy Company, to realize swift and safe handling of 15m profiles, lifting up to 2,600 kg.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HVR MAG Marketing Team",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "and let them know your working conditions and technical requirement, HVR MAG will provide you with a customized magnetic solution.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Some of HVR MAG’s local agents can provide technical services, and the Technical Consulting Window available at any time from",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2010 and dedicated to providing",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "for the steel &plastic manufacturing industry. Our electro-permanent products require",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our products meet international safety standards and carry relevant industry certifications and quality inspection reports, providing global customers with reliable, high-quality magnetic lifting solutions.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional After-Sales Service and Technical Support",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "HVR MAG provides global after-sales service and technical support, ensuring that customers receive expert guidance and assistance at every stage of equipment use for long-term stable operation.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieved ISO 9001 certification, underscoring our dedication to quality management practices.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched international exports to Japan, Australia, and South America, broadening our global presence.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Obtained National High-Tech Enterprise Certification, highlighting our commitment to innovation and technological excellence.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Moved to a new workshop and forged strategic alliances with ABB and Fanuc, improving our manufacturing capabilities.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieved CE certification for our entire product line from TUV, ensuring adherence to European safety regulations.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Secured an exclusive distributor in Japan, strengthening our presence in the Japanese market.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborated with an exclusive distributor in Taiwan and filed patents in the USA, EU, and Japan to safeguard our intellectual property.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Received government technology certification and was recognized as a specialized, refined, and innovative enterprise.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We have established a new professional factory spanning 30,000 square meters, underscoring our dedication to advanced manufacturing techniques and product excellence.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", excels in precision and innovation.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "for efficient, large-scale production, ensuring quality and performance.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "staff team with more than 20 years of professional industry experience. Our products are patented in China, including 6 invention patents and over 40 utility model patents. This enables us to manufacture products according to your requirements.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "HVR strictly adheres to the requirements of ISO9001:2015 and the entire product range has received TUV CE certification. HVR utilises its outstanding capabilities to guarantee the safety and superior performance to meet the high efficiency and cost reduction requirements with our most sincere services.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "In the marine construction sector, efficient handling of heavy steel plates is crucial for productivity and safety. However, HVR MAG has partnered with Haizea Wind, a marine construction company based in Bilbao, to deliver a cutting-edge solution that addresses the challenges of manipulating massive steel components. This collaboration highlights how […]",
+    "url": "https://hvr-magnet.com/75-tons-heavy-steel-plates-in-a-marine-construction-company/",
+    "pass": 1
+   },
+   {
+    "quote": "The implementation of HVR MAG’s beams has led to a significant improvement in Haizea Wind’s production processes. The beams allow for precise and controlled manipulation of steel plates, reducing the risk of accidents and minimizing material damage. This precision and safety are vital in an industry where even minor errors can lead to substantial delays and increased costs.",
+    "url": "https://hvr-magnet.com/75-tons-heavy-steel-plates-in-a-marine-construction-company/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "HVR MAG-China's Leading Manufacturer of Magnetic Solution",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation and Robotics",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "China's Leading Manufacturer of Custom-Made Magnetic Solution",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 2,000+ world-class brands and organizations of all sizes",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "— all designed for safer, smarter, and more efficient manufacturing.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "in industrial magnetic equipment worldwide.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Experience",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". It owns an advanced manufacturing facility with an area of 24,000 square meters, and",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether in steel mills or steel stock holders, in the automotive industry, in wind power, in shipyards, ports or injection workshop: HVR MAG electro-permanent magnet systems are your first choice.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handle heavy steel plate for turbine monopile manufacturing in offshore wind power industry.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Magnetic Gripper in Automotive: Wheel Assembly",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HVR MAG introduced electro-permanent magnetic grippers solution to automotive industry to managing heavy wheel hubs, avoiding oil leaks and scratches.",
+    "url": "https://hvr-magnet.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation and Robotics",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Experience",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "for the steel &plastic manufacturing industry. Our electro-permanent products require",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Moved to a new workshop and forged strategic alliances with ABB and Fanuc, improving our manufacturing capabilities.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "2024: Cutting-Edge Manufacturing",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We have established a new professional factory spanning 30,000 square meters, underscoring our dedication to advanced manufacturing techniques and product excellence.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Chinese Electro-Permanent Magnet Manufacturer",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our 24,000 m² state-of-the-art factory features",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "intelligent manufacturing",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation and Robotics",
+    "url": "https://hvr-magnet.com/75-tons-heavy-steel-plates-in-a-marine-construction-company/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Launched international exports to Japan, Australia, and South America, broadening our global presence.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "2019: Deepening Japanese Engagement",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Secured an exclusive distributor in Japan, strengthening our presence in the Japanese market.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborated with an exclusive distributor in Taiwan and filed patents in the USA, EU, and Japan to safeguard our intellectual property.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our products meet international safety standards and carry relevant industry certifications and quality inspection reports, providing global customers with reliable, high-quality magnetic lifting solutions.",
+    "url": "https://hvr-magnet.com/about-us/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hvr-magnet.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.com/75-tons-heavy-steel-plates-in-a-marine-construction-company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hvrmagnet.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.m.en.alibaba.com/ja_JP/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese.alibaba.com/product-detail/HVR-MAG-ce-certification-electro-permanent-1600789555653.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rvmagnetics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QLMkQWNMwkg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://br.linkedin.com/company/hvrmagnet",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/@HVRMagneticsCoLtd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hvrmagnet.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvrmagnet.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.com/magnetic-gripper-efficiency-in-specialized-vehicle-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvrmagnet.com/case/case-study-automatic-container-manufacturing-with-electro-permanent-magnetic-grippers-202.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvr-magnet.com/magnetic-gripper-in-robotics-for-loading-and-unloading/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/hvrmagnet_electropermanentmagnet-steelhandling-lasercutting-activity-7500390893624102913-dk2J",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/hvr-magnetics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/hvr",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/hvr-magnetics-co-ltd/346178324",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/hvr-magnetics-coltd-profile_b5f467aaf42d2b15",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HVR MAGNETİCS 日本 導入",
+   "results": [
+    "https://www.hvrmagnet.com/",
+    "https://hvr-magnet.com/",
+    "https://hvr-magnet.m.en.alibaba.com/ja_JP/",
+    "https://japanese.alibaba.com/product-detail/HVR-MAG-ce-certification-electro-permanent-1600789555653.html",
+    "https://jp.linkedin.com/company/hvrmagnet",
+    "https://www.hvrmagnet.com/products.html",
+    "https://www.hvr-magnetics.com/",
+    "https://www.dreamnews.jp/press/0000258858/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "HVR MAGNETİCS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.rvmagnetics.com/",
+    "https://www.youtube.com/watch?v=QLMkQWNMwkg",
+    "https://br.linkedin.com/company/hvrmagnet",
+    "https://www.youtube.com/@HVRMagneticsCoLtd",
+    "https://www.hvrmagnet.com/category/battery-electro-permanent-lifting-magnet-2.html",
+    "https://www.duramag.com/",
+    "https://www.qcc.com/firm/ddd74c0eae1b66e5005d3d3fc42ac723.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HVR MAGNETİCS Japan",
+   "results": [
+    "https://www.hvrmagnet.com/",
+    "https://hvr-magnet.com/about-us/",
+    "https://www.hvrmagnet.com/about.html",
+    "https://hvr-magnet.com/",
+    "https://hvr-magnet.m.en.alibaba.com/ja_JP/",
+    "https://hvr-magnet.en.alibaba.com/",
+    "https://www.facebook.com/HVRMAG/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HVR MAGNETİCS manufacturing customer case study",
+   "results": [
+    "https://hvr-magnet.com/magnetic-gripper-efficiency-in-specialized-vehicle-manufacturing/",
+    "https://www.hvrmagnet.com/case/case-study-automatic-container-manufacturing-with-electro-permanent-magnetic-grippers-202.html",
+    "https://hvr-magnet.com/magnetic-gripper-in-robotics-for-loading-and-unloading/",
+    "https://www.linkedin.com/posts/hvrmagnet_electropermanentmagnet-steelhandling-lasercutting-activity-7500390893624102913-dk2J",
+    "https://www.youtube.com/watch?v=hpoi_hB0gA4",
+    "https://www.youtube.com/watch?v=FAc38AeXRVQ",
+    "https://www.hvrmagnet.com/case.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HVR MAGNETİCS white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partners.spectrum.com/",
+    "https://www.arista.com/en/partner/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HVR MAGNETİCS founded funding employees revenue",
+   "results": [
+    "https://craft.co/hvr-magnetics",
+    "https://compworth.com/company/hvr",
+    "https://www.zoominfo.com/c/hvr-magnetics-co-ltd/346178324",
+    "https://rocketreach.co/hvr-magnetics-coltd-profile_b5f467aaf42d2b15",
+    "https://www.crunchbase.com/organization/hvr-magnetics-co",
+    "https://craft.co/hvr",
+    "https://pitchbook.com/profiles/company/460217-17"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HVR MAGNETİCS",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/sai_ai_master/n/ne7889c1a1b39",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/suits_ceo/n/n429efb1a3965",
+    "https://note.com/hashimoto_blog/n/n1bcc8efab121",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HVR MAGNETİCS",
+   "results": [
+    "https://x.com/HVRAwards",
+    "https://x.com/HVR_Studios",
+    "https://jf.x.com/images/media-preview/2120714104507961593",
+    "https://x.com/NironMagnetics",
+    "https://x.com/",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HVR MAGNETİCS",
+   "results": [
+    "https://www.linkedin.com/company/hvrmagnet",
+    "https://www.linkedin.com/pulse/our-culture-team-heart-hvr-mag-hvrmagnet-xgg3c",
+    "https://cn.linkedin.com/in/hvrmagnet/zh-cn",
+    "https://www.linkedin.com/posts/hvrmagnet_electro-permanent-magnetic-technology-innovation-activity-7247062763695419393-gw5E",
+    "https://www.linkedin.com/posts/hvrmagnet_steel-coil-handling-activity-7438030756209192962-uWsj",
+    "https://cn.linkedin.com/in/hvr-latam-4a2481314/en",
+    "https://www.linkedin.com/posts/hvrmagnet_hvrmag-magneticgripper-automation-activity-7416646178626285568-6bSz"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HVR MAGNETİCS",
+   "results": [
+    "https://www.facebook.com/HVRMAG/",
+    "https://www.facebook.com/www.hvr18229159803/",
+    "https://www.facebook.com/HVRMAG/photos/148899655744848/",
+    "https://www.facebook.com/HVRMAG/posts/hvr-magnetics-co-ltd-is-a-high-tech-enterprise-that-is-committed-to-researching-/146017589366388/",
+    "https://www.facebook.com/HVRMAG/posts/we-are-not-just-specialized-in-products-but-also-in-our-service-we-are-hvr-mag-y/148900395744774/",
+    "https://www.facebook.com/hvrmagbrasil/",
+    "https://www.facebook.com/HVRMAG/videos/hvr-mag-electro-permanent-lifting-magnet-for-thin-steel-plates/146017589366388/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HVR MAGNETİCS note 社長",
+   "results": [
+    "https://www.hvrmagnet.com/",
+    "https://www.hvrmagnet.com/contact.html",
+    "https://hvr-magnet.com/",
+    "https://cn.linkedin.com/in/hvrmagnet/zh-cn",
+    "https://hvr-magnet.com/contact/",
+    "https://jp.linkedin.com/company/hvrmagnet",
+    "https://hvr-magnet.en.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HVR MAGNETİCS X 投稿",
+   "results": [
+    "https://www.hvrmagnet.com/",
+    "https://hvr-magnet.com/",
+    "https://www.hvrmagnet.com/inquery.html",
+    "https://x.com/hvr_world_",
+    "https://www.x-magnet.com/",
+    "https://www.youtube.com/channel/UC2xSOO5DhpcSV8M-V9NJAeA",
+    "https://www.hvr-magnetics.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

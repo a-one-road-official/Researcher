@@ -1,0 +1,631 @@
+{
+ "name": "中央可鍛工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T00:17:52.970569+00:00",
+ "official_url": "https://chuokatan.co.jp/",
+ "identified_by": "search:ddgs:google:中央可鍛工業",
+ "profile": {
+  "株主": [
+   {
+    "label": "主要株主",
+    "value": "トヨタ自動車株式会社 CMC協力会持株会 株式会社三菱UFJ銀行 株式会社豊田自動織機 株式会社三井住友銀行 第一生命保険株式会社 新東工業株式会社 株式会社名古屋銀行 武山尚生 中央可鍛持株会",
+    "url": "https://chuokatan.co.jp/corporate/about.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Company introduction Special contents",
+    "url": "https://chuokatan.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Company introduction Special contents",
+    "url": "https://chuokatan.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "METAL 3D PRINTING SERVICE",
+    "url": "https://www.chuokatan.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "OFFICE FURNITURE PRODUCTS",
+    "url": "https://www.chuokatan.co.jp/products/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "三菱重工エンジン＆ターボチャージャ株式会社",
+    "url": "https://chuokatan.co.jp/corporate/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他のやむを得ない事由が生じたときには、日本経済新聞に公告",
+    "url": "https://chuokatan.co.jp/corporate/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "中央可鍛工業株式会社 岐阜久尻工場さま×中部電力ミライズ｜法人のお客さま｜中部電力ミライズ",
+    "url": "https://miraiz.chuden.co.jp/business/carbon-free/case/60/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 岐阜久尻工場さま × 中部電力ミライズ",
+    "url": "https://miraiz.chuden.co.jp/business/carbon-free/case/60/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ギフ加藤製作所 穂積第3工場さま",
+    "url": "https://miraiz.chuden.co.jp/business/carbon-free/case/60/",
+    "pass": 3
+   },
+   {
+    "quote": "歴史・沿革｜企業情報｜中央可鍛工業株式会社",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "1948年5月 トヨタ自動車株式会社の協力工場として取引開始",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "1960年7月 トヨタ自動車株式会社の当社への資本参加",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "1967年4月 土岐可鍛工業株式会社設立",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "2019年02月 株式会社豊田自動織機と資本業務提携",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "2019年04月 武山鋳造株式会社を子会社化",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業がわかる事典2014-2015",
+    "url": "https://kotobank.jp/word/%E4%B8%AD%E5%A4%AE%E5%8F%AF%E9%8D%9B%E5%B7%A5%E6%A5%AD-1450779",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業がわかる事典2014-2015について",
+    "url": "https://kotobank.jp/word/%E4%B8%AD%E5%A4%AE%E5%8F%AF%E9%8D%9B%E5%B7%A5%E6%A5%AD-1450779",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 - CoA Career（コア キャリア）",
+    "url": "https://coanexus.com/coaresearcher/interview/chuokatan/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社は、昭和19年の創業以来、鋳鉄やアルミを活用した自動車部品、産業機械部品、オフィス家具を「粗加一貫」で製造・提供するものづくり企業です",
+    "url": "https://coanexus.com/coaresearcher/interview/chuokatan/",
+    "pass": 3
+   },
+   {
+    "quote": "鋳造の世界では、「1時間あたり何枠できるか（砂型を1つ造型し、その型内へ必要な量の溶けた金属を流し込み、徐冷・取り出すまでの一連のプロセスを一定時間でいくつこなせるか）」が１つの指標になっているのですが、それでいくと、日本一もしかすると世界一かもしれないレベルのスピードで処理できるようになっています",
+    "url": "https://coanexus.com/coaresearcher/interview/chuokatan/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用途に耐えられる金属3Dプリンタが普及すれば、日本のモノづくりがきっと大きく変わります",
+    "url": "https://coanexus.com/coaresearcher/interview/chuokatan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本株、国内指数、ETF、REIT等",
+    "url": "https://finance.yahoo.co.jp/quote/5607.N/profile",
+    "pass": 3
+   },
+   {
+    "quote": "また重要度の★印は、当ページを運営する株式会社ミンカブ・ジ・インフォノイドの判断に基づくもので、 特定の通貨やその他の金融商品の購入・売却を勧誘するものでは一切ありません",
+    "url": "https://finance.yahoo.co.jp/quote/5607.N/profile",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "1961年10月 当社株式を店頭公開（名証第二部上場）（資本金7千5百万円）",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "2019年04月 武山鋳造株式会社を子会社化",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋証券取引所第2部上場",
+    "url": "https://kotobank.jp/word/%E4%B8%AD%E5%A4%AE%E5%8F%AF%E9%8D%9B%E5%B7%A5%E6%A5%AD-1450779",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "中央可鍛工業 - Wikipedia — 社名の可鍛（かたん）とは 可鍛鋳鉄 のことであるが、現在はより高強度な ダクタイル鋳鉄 に材質変更されている。 また、 アルミ ダイカスト なども製造している。 名古屋証券取引所 メイン市場単独上場銘柄である。",
+    "url": "https://ja.wikipedia.org/wiki/中央可鍛工業",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業 - Wikiwand — 中央可鍛工業株式会社 （ちゅうおうかたんこうぎょう、 英:CHUO MALLEABLE IRON CO., LTD.）は、愛知電日進市に本社を置く日本の金属素形材メーカーである。",
+    "url": "https://www.wikiwand.com/ja/中央可鍛工業",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 岐阜久尻工場さま×中部電力ミライズ｜法人のお... — 中央可鍛工業岐阜久尻工場の鋳鉄鋳造の注湯工程おいて、熱電対による人的な計測から画像解析により外乱に強く、鋳型ごとに安定的な計測が可能なシステムを導入。 中央可鍛工業さまの品質改善とのきっかけとなるデータ取得に貢献。",
+    "url": "https://miraiz.chuden.co.jp/business/carbon-free/case/60/",
+    "pass": 3
+   },
+   {
+    "quote": "歴史・沿革｜企業情報｜中央可鍛工業株式会社 — 1961年～1980年 1962年8月 金属家具製品（回転・折椅子等）の販売開始 1967年4月 土岐可鍛工業株式会社設立 1970年3月 日進工場鋳造部門／溶解・造型設備増強（資本金6億円） 1973年10月 熊本工場／作業工具、椅子組立及び切削加工等の操業開始 操業時の熊本工場",
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 — 品質保証 QUALITY ASSURANCE お客様の要求に万全のお応えをするためISO9001などの認証を取得。 また様々な測定・検査機器などのハードウェアを導入し、高い品質レベルを実現。 信頼ある製品を生み出すための厳しい品質管理をご紹介します。",
+    "url": "http://chuokatan.co.jp/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報 - 中央可鍛工業株式会社 — 鋳鉄・アルミを用いた自動車部品や産業機械用部品、オフィス家具を「粗加一貫」で製造・提供するものづくり企業、中央可鍛工業株式会社の公式サイトです。",
+    "url": "https://www.chuokatan.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業 - Wikipedia — 中央可鍛工業 ... 中央可鍛工業株式会社 （ちゅうおうかたんこうぎょう、 英: CHUO MALLEABLE IRON CO., LTD.）は、愛知電日進市に本社を置く日本の金属素形材メーカーである。",
+    "url": "https://ja.wikipedia.org/wiki/中央可鍛工業",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 — 昭和19年の創業以来、鋳鉄・アルミを用いた自動車部品や産業機械用部品、オフィス家具を「粗加一貫」で製造・提供するものづくり企業です。 顧客のニーズにベストの製品をつくるため、業界トップクラスの鋳造製品への技術力を武器に設計から鋳造〜加工〜アッセンブリー〜検査まで自社 ...",
+    "url": "http://chuokatan.co.jp/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 — Nov 6, 2026 · 2026.07.1 数字で見る中央可鍛の情報を更新しました。 IR情報 2026.06.25 役員体制に関するお知らせ IR情報 2026.06.25 執行役員に対する譲渡制限付株式報酬制度の導入に関するお知らせ IR情報 2026.06.25 譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+    "url": "http://chuokatan.co.jp/cms/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業(ちゅうおうかたんこうぎょう)とは？ 意味や使い方 - コ... — 鉄鋼業。 昭和5年 (1930) 前身 の「武山鋳造所」創業。 同19年 (1944) 設立。 本社 事務所は愛知県日進市浅田町平子。 本社は名古屋市中川区富川町。 金属素形材メーカー。 自動車部品用の鋳鉄製品が 主力。 主な 取引先 は トヨタ自動車 ・ 日野自動車 など。",
+    "url": "https://kotobank.jp/word/中央可鍛工業-1450779",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 — Nov 6, 2026 · 中央可鍛工業株式会社（ちゅうおうかたん）のウェブサイトです。製品情報から、会社情報、IR情報、採用情報などについ ...",
+    "url": "http://chuokatan.co.jp/cms/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業株式会社 - CoA Career（コア キャリア） — トップページ インタビュー 中央可鍛工業株式会社 中央可鍛工業株式会社： https://chuokatan.co.jp/index.php ビジネスイノベーション室 徳力 慎一、和田 昌之 事業内容：可鍛鋳鉄鋳物、ダクタイル鋳鉄鋳物、普通鋳鉄鋳物、軽合金鋳物、アルミダイカスト等の製造加工および販売 中央可鍛工業 ...",
+    "url": "https://coanexus.com/coaresearcher/interview/chuokatan/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業 · GitHub — GitHub is where 中央可鍛工業 builds software.",
+    "url": "https://github.com/chuokatan",
+    "pass": 3
+   },
+   {
+    "quote": "有価証券報告書｜IR資料｜株主・投資家情報｜中央可鍛工業株式会社 — 中央可鍛工業株式会社（ちゅうおうかたん）のIR情報、有価証券報告書を掲載しています。",
+    "url": "https://chuokatan.co.jp/ir/financial_report.php",
+    "pass": 3
+   },
+   {
+    "quote": "IR情報 - 中央可鍛工業株式会社 — Aug 6, 2026 · 中央可鍛工業株式会社（ちゅうおうかたん）のIR情報。中央可鍛工業は「細心の注意、最良の品」を社是に、お客様にとっての価値を追求・創造し続けます。",
+    "url": "https://chuokatan.co.jp/ir/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "5607 中央可鍛工業 | 株式情報、企業分析 — Nov 26, 2026 · 企業の概要 法人番号 3180001020051 証券コード 5607 会社名 中央可鍛工業株式会社 英語名称 CHUO MALLEABLE IRON CO., LTD. 読み仮名 ちゅうおうかたんこうぎょう 所在地 名古屋市中川区富川町三丁目1番地の1 電話番号 361-3141 決算日 3月31日 株主総会 （2026年） 6月25日 資本金 10億3600万円 親会社・連結子会社 ...",
+    "url": "https://irbank.net/E01284",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業(株)【5607】：企業情報（決算時期・代表者名・大株主情...中央可鍛工業（5607）のプロフィール | 会社四季報オンライン中央可鍛工業（5607）の株価・業績・比較銘柄 | 会社四季報オンライン中央可鍛工業の平均年収675万円（2026年3月期） — 1 day ago · 中央可鍛工業(株)【5607】の決算時期や平均年収、代表者名、大株主情報、大量保有報告状況、IR動画などの企業情報をご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。 Nov 6, 2026 · 中央可鍛工業（5607）のプロフィール情報です。「トヨタグループ向けが8割超の鋳造製品メーカー。トラックの比率高い。オフィス家具製造も」 Nov 6, 2026 · 中央可鍛工業（5607）の株価、チャート、",
+    "url": "https://finance.yahoo.co.jp/quote/5607.N/profile",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業（5607）のプロフィール | 会社四季報オンライン中央可鍛工業（5607）の株価・業績・比較銘柄 | 会社四季報オンライン中央可鍛工業の平均年収675万円（2026年3月期） — Nov 6, 2026 · 中央可鍛工業（5607）のプロフィール情報です。「トヨタグループ向けが8割超の鋳造製品メーカー。トラックの比率高い。オフィス家具製造も」 Nov 6, 2026 · 中央可鍛工業（5607）の株価、チャート、特色、事業構成、業種、所属業界、平均年収、予想PER、予想配当利回り、業績推移、ライバル比較、大株主、適時開示情報、大量保有報告書、四季報スコアなど多彩なデータをご覧いただけます。中央可鍛工業の特色は、「トヨタグループ向けが8割超の ... 中央可鍛工業の平均年収は675万円（2026年3月期・単体）、平均年齢39.4歳・平均勤続年数14.7年。従業員数は連結970人",
+    "url": "https://shikiho.toyokeizai.net/stocks/5607/corporate",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "中央可鍛工業（5607）最新株価・配当情報と今後の見通し | noteマネー 中央可鍛工業（5607）の最新株価、配当情報、業績動向を徹底解説！ 今後の見通しや投資のポイントを専門家視点でわかりやすく紹介。 初心者から上級者まで役立つnoteの記事が満載！",
+    "url": "https://note.com/tag/vm/investment_money/company-5607",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "中央可鍛工業（5607）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-5607",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "中央可鍛工業 - Facebook 中央可鍛工業. 6 followers. Local business",
+    "url": "https://www.facebook.com/people/中央可鍛工業/100066406515747/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業 - Facebook 中央可鍛工業",
+    "url": "https://www.facebook.com/pages/中央可鍛工業/177901112417141/",
+    "pass": 3
+   },
+   {
+    "quote": "中央可鍛工業 - Facebook 中央可鍛工業. 6 followers. Local business",
+    "url": "https://www.facebook.com/p/中央可鍛工業-100066406515747/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://chuokatan.co.jp/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuokatan.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuokatan.co.jp/corporate/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuokatan.co.jp/aboutus/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8F%AF%E9%8D%9B%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wikiwand.com/ja/%E4%B8%AD%E5%A4%AE%E5%8F%AF%E9%8D%9B%E5%B7%A5%E6%A5%AD",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://miraiz.chuden.co.jp/business/carbon-free/case/60/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuokatan.co.jp/corporate/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuokatan.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8F%AF%E9%8D%9B%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://kotobank.jp/word/%E4%B8%AD%E5%A4%AE%E5%8F%AF%E9%8D%9B%E5%B7%A5%E6%A5%AD-1450779",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://coanexus.com/coaresearcher/interview/chuokatan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://irbank.net/E01284",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.co.jp/quote/5607.N/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-5607",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/people/中央可鍛工業/100066406515747/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/中央可鍛工業/177901112417141/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/中央可鍛工業-100066406515747/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中央可鍛工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/中央可鍛工業",
+    "https://finance.yahoo.co.jp/quote/5607.N",
+    "https://finance.yahoo.co.jp/quote/5607.N/profile",
+    "https://shikiho.toyokeizai.net/stocks/5607",
+    "https://chuokatan.co.jp/corporate/index.php",
+    "https://chuokatan.co.jp/index.php",
+    "https://chuokatan.co.jp/cms/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央可鍛工業 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/中央可鍛工業",
+    "https://www.wikiwand.com/ja/中央可鍛工業",
+    "https://miraiz.chuden.co.jp/business/carbon-free/case/60/",
+    "https://www.chuokatan.co.jp/corporate/history.html",
+    "http://chuokatan.co.jp/index.php",
+    "https://prtimes.jp/main/html/rd/p/000000017.000085932.html",
+    "https://kickflow.com/casestudy/chuokatan"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央可鍛工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.chuokatan.co.jp/products/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央可鍛工業 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/中央可鍛工業",
+    "http://chuokatan.co.jp/index.php",
+    "http://chuokatan.co.jp/cms/",
+    "https://kotobank.jp/word/中央可鍛工業-1450779",
+    "https://www.chuoh-tanko.co.jp/",
+    "https://www.tokikatan.co.jp/",
+    "http://www.chuo-kogyo.co.jp/forging/tanzo_chuo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央可鍛工業 manufacturing customer case study",
+   "results": [
+    "http://chuokatan.co.jp/cms/",
+    "https://coanexus.com/coaresearcher/interview/chuokatan/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://github.com/chuokatan",
+    "https://chuokatan.co.jp/index.php",
+    "https://aichi-nagoya-aerospace.jp/companies/files/pdf/b3908d8c8f86b4f94c49d8bc34de9daa85acd110.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央可鍛工業 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://upcloud.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.mycompanyworks.com/reseller"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央可鍛工業 founded funding employees revenue",
+   "results": [
+    "https://chuokatan.co.jp/ir/financial_report.php",
+    "https://chuokatan.co.jp/ir/index.php",
+    "https://irbank.net/E01284",
+    "https://finance.yahoo.co.jp/quote/5607.N/profile",
+    "https://shikiho.toyokeizai.net/stocks/5607/corporate",
+    "https://shikiho.toyokeizai.net/stocks/5607",
+    "https://the-shashi.com/tse/5607/workforce/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 中央可鍛工業",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-5607",
+    "https://note.com/toyoforgingworks",
+    "https://note.com/toyoforgingworks/n/n7ac965564abc",
+    "https://note.com/toyoforgingworks/n/nf1a6df3f4408",
+    "https://note.com/toyoforgingworks/n/n6565de820bc0",
+    "https://note.com/toyoforgingworks/n/n787149c2d607",
+    "https://note.com/toyoforgingworks/n/nabb7026c3933"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 中央可鍛工業",
+   "results": [
+    "https://jf.x.com/images/media-preview/2123508859587404078",
+    "https://x.com/QQ_Timmy/status/2128283312351523128",
+    "https://x.com/CivicOrderism/status/2104910906970767594",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/miaoonion",
+    "https://x.com/mizpi/status/2044644673785086287",
+    "https://x.com/Frontieresmedia/status/2113922575898144841"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中央可鍛工業",
+   "results": [
+    "https://jp.linkedin.com/in/一賢-清水-769bb0b2",
+    "https://www.linkedin.com/in/yuli-andre",
+    "https://tw.linkedin.com/in/如玉-劉-1a9a53129",
+    "https://tw.linkedin.com/in/巧蓮-陳-32919b102",
+    "https://www.linkedin.com/pub/dir/Jacob/Coxon",
+    "https://jp.linkedin.com/in/智仁-渡辺-976204235",
+    "https://cn.linkedin.com/in/云海-周-6aa120142"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 中央可鍛工業",
+   "results": [
+    "https://www.facebook.com/people/中央可鍛工業/100066406515747/",
+    "https://www.facebook.com/pages/中央可鍛工業/177901112417141/",
+    "https://www.facebook.com/100002021544002/",
+    "https://www.facebook.com/people/株式会社共栄鍛工所/100057364693592/",
+    "https://www.facebook.com/株式会社-中央鍛工所-609568272233989/",
+    "https://www.facebook.com/p/株式会社共栄鍛工所-100057364693592/",
+    "https://www.facebook.com/金鍛工業股份有限公司-129687767131165/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央可鍛工業 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中央可鍛工業 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/中央可鍛工業",
+    "https://jobtalk.jp/companies/1791/answers",
+    "https://www.tiktok.com/tag/中央可鍛工業",
+    "https://www.facebook.com/p/中央可鍛工業-100066406515747/",
+    "https://tjfreelife.com/analysis-scoresheet-5607/",
+    "https://chuokatan.co.jp/cms/",
+    "http://chuokatan.co.jp/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索13回）"
+ }
+}

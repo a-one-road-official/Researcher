@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T02:29:26.800651+00:00",
+ "researched_at": "2026-12-03T23:57:02.095303+00:00",
  "evidence": {
   "一次情報の探し方": [
    {
@@ -187,244 +187,6 @@
    },
    {
     "quote": "しかし、工業統計調査は、コモディティ・フロー法による",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "ビアマット知識のような断片的な情報ではなく、推論によって具体的な事例に適用したりできるような、ある程度まとまった観念を指しています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "前者の場合は、非常に複雑ではあるがそれ単体で習得可能で、例えば村田製作所の\"ムラタセイサク君\"のような形で機械にも模倣可能です",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一方で、例えば芸術家のような専門家の場合、素晴らしい芸術作品を作ることはできるが、それについて流暢に言語化することは難しい、という場合があります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "このような場合も、例えば芸術評論家が持つような言語化能力を身に付けることができれば、その芸術作品について対話をすることが可能でしょう",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「専門的目利き」は、例えばワインのソムリエがワインの良し悪しについて判断できるような鑑定能力のことを指しています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここでは、例えば自然科学では対応説、人文科学では整合説、みたいな形で、ドメインごとに別々の説による真理が成り立つ、ということが考えられます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "非専門家にとっては、例えば対応説的な真理を直接得ることはできず、専門家によって見出されたもの、という媒介を通してしか真理を見ることができません",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "真純性に問題があるケースとしては、一つは史料が偽作である場合、またもう一つとして錯誤もしくは誤認に基づいている場合があります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "本原史料が残っていない、ないし状態が悪い時には借用史料の情報を組み合わせてオリジナルな内容を復元することになりますが、特に印刷技術が不十分な時代の史料には複写の際に誤りが含まれるようなケースが頻繁に起こります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "このような錯誤や虚偽の吟味は、外的批判の結果とも組み合わせて検討されます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし、そのような信頼性の高い複製プロセスを経ていないものを対象としている場合や、版の違いによる改訂の差などが重要になってくる場合などでは、真純性の吟味が重要なケースは残ります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Web上の情報については、アクセス日時によってサーバーから返されるデータが変わっている可能性があるため、魚拓的なアーカイブを参照したり、間接的に来歴を推定するような方法が必要なケースがあるでしょう",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、虚偽については、現代の文献の場合、文献の作成にあたって想定する読者（情報の受け手）が現代に生きる我々自身であるケースがあることには注意が必要です",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その結果、モデル化された説明や教育的なスローガンが、適用範囲の限られた記述であるにもかかわらず、普遍的な事実や唯一の見方として理解されてしまうことがあります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その結果、「試験で正解とされる理解」と、実務現場における運用や学術的な理解とのあいだに一定のずれが生じます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "月期まで遡及改定）の結果が反映されたためである",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、第一生命経済研究所は「",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、消費増税については、消費税率が",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "冒頭で述べたように、政策決定の適切な評価は、政策決定時点の実績値で行われるのが原則ではあるが、その実績値がどのように改定され、改定された結果、その時点の判断が適切であったのかを事後検証することも求められているのではないだろうか",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "次年次推計が公表されているが、それを例えば、現在のタイミングから",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "この中では、学問の探究が対象に応じてどのような方法論をとるか、ということを論じていました",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは人類の探究活動の最極致にある学術研究においてどのようなやり方が使われるか、という部分を扱ったものですが、社会の大多数を占める人々は専門家ではありません",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "専門家に関する研究の中では、科学技術社会論（Science and technology studies, または science, technology, and society, STS）の中で、ハリー・コリンズとロバート・エヴァンズによって論じられた専門知の類型論が注目に値します",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "コリンズ＆エヴァンズ（2007、邦訳 2020）『専門知を再考する』では、\"専門知の周期表\"として専門知の類型が論じられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは「ビアマット知識」「通俗的理解」「一次資料知識」「対話型専門知」「貢献型専門知」の5つの類型に分けられます",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「貢献型専門知」は、一般に\"専門家\"という言葉から連想されるような、特定の分野において実践的にことを為すことができるような能力をもたらす専門知のことです",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一方「対話型専門知」は、その分野において実践的な貢献は行わないが、分野のコミュニティに関わり、その特定分野に固有の暗黙知を身に付けた状態で、専門的なトピックに関して流暢なコミュニケーションを行うことを可能にするような専門知を指します",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "対話型専門知はコリンズとエヴァンズが新たに着想した概念で、『専門知を再考する』の中ではかなり詳しく論じられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "対話型専門知および貢献型専門知には特定分野のコミュニティにおける社会的な暗黙知が必要となります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、特にその分野の実践を伴う貢献型専門知においては、物真似単形性のような技能の身体化が見られるようになります",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "コリンズとエヴァンズの議論では、貢献型専門知を持った人々は、少なくとも潜在的には対話型専門知をも身に付けている、と論じられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "学術コミュニティの場合は学会などでのやりとりとして言語によるコミュニケーションが行われるので、多くの場合対話型専門知が顕在化していることが多いと思います",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "なお、芸術評論家は貢献型専門知を持たず対話型専門知のみを持っているような例になっています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは、他の言葉で言えば批判的思考（クリティカル・シンキング）のようなものを行えるような資質のことを意味していて、特に学術分野における貢献型専門知の実践に深く関与しています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これらの「対話能力」「熟慮能力」は特定の分野に限った能力ではないためこの行とは別に立てられていて、対話型専門知や貢献型専門知を顕在化させたり習熟させるのに役立つような資質として位置づけられています",
-    "url": "https://note.com/wattson496/n/n853a10f28714",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "年次推計ではコモディティ・フロー法と呼ばれる手法で財・サービスの品目ごとに産出額などを推計するが、速報時点では得られる基礎統計に限りがあり、簡易な方法で推計を行っているためである",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "次年次推計にあたり、新型コロナウイルス感染症等に起因する主な予算関連施策を織り込んだことを明記しており、これが改定要因であろう",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、政府の決算などの基礎統計は、可能な時点で速報値に織り込むという方法も考えられよう",
-    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "年（令和２年）は新型コロナウイルス感染症の感染拡大の影響を踏まえ、一部の品目について、固定された配分比率では捉えられない直近の経済構造の変化を反映するよう、各種統計等を活用し、配分比率の見直し」を行ったとしている",
     "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -612,6 +374,244 @@
     "first_seen": "2026-11-08"
    }
   ],
+  "手順・やり方": [
+   {
+    "quote": "この中では、学問の探究が対象に応じてどのような方法論をとるか、ということを論じていました",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは人類の探究活動の最極致にある学術研究においてどのようなやり方が使われるか、という部分を扱ったものですが、社会の大多数を占める人々は専門家ではありません",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "専門家に関する研究の中では、科学技術社会論（Science and technology studies, または science, technology, and society, STS）の中で、ハリー・コリンズとロバート・エヴァンズによって論じられた専門知の類型論が注目に値します",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "コリンズ＆エヴァンズ（2007、邦訳 2020）『専門知を再考する』では、\"専門知の周期表\"として専門知の類型が論じられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは「ビアマット知識」「通俗的理解」「一次資料知識」「対話型専門知」「貢献型専門知」の5つの類型に分けられます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「貢献型専門知」は、一般に\"専門家\"という言葉から連想されるような、特定の分野において実践的にことを為すことができるような能力をもたらす専門知のことです",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一方「対話型専門知」は、その分野において実践的な貢献は行わないが、分野のコミュニティに関わり、その特定分野に固有の暗黙知を身に付けた状態で、専門的なトピックに関して流暢なコミュニケーションを行うことを可能にするような専門知を指します",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "対話型専門知はコリンズとエヴァンズが新たに着想した概念で、『専門知を再考する』の中ではかなり詳しく論じられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "対話型専門知および貢献型専門知には特定分野のコミュニティにおける社会的な暗黙知が必要となります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、特にその分野の実践を伴う貢献型専門知においては、物真似単形性のような技能の身体化が見られるようになります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "コリンズとエヴァンズの議論では、貢献型専門知を持った人々は、少なくとも潜在的には対話型専門知をも身に付けている、と論じられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "学術コミュニティの場合は学会などでのやりとりとして言語によるコミュニケーションが行われるので、多くの場合対話型専門知が顕在化していることが多いと思います",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "なお、芸術評論家は貢献型専門知を持たず対話型専門知のみを持っているような例になっています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは、他の言葉で言えば批判的思考（クリティカル・シンキング）のようなものを行えるような資質のことを意味していて、特に学術分野における貢献型専門知の実践に深く関与しています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これらの「対話能力」「熟慮能力」は特定の分野に限った能力ではないためこの行とは別に立てられていて、対話型専門知や貢献型専門知を顕在化させたり習熟させるのに役立つような資質として位置づけられています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "年次推計ではコモディティ・フロー法と呼ばれる手法で財・サービスの品目ごとに産出額などを推計するが、速報時点では得られる基礎統計に限りがあり、簡易な方法で推計を行っているためである",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "次年次推計にあたり、新型コロナウイルス感染症等に起因する主な予算関連施策を織り込んだことを明記しており、これが改定要因であろう",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、政府の決算などの基礎統計は、可能な時点で速報値に織り込むという方法も考えられよう",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "年（令和２年）は新型コロナウイルス感染症の感染拡大の影響を踏まえ、一部の品目について、固定された配分比率では捉えられない直近の経済構造の変化を反映するよう、各種統計等を活用し、配分比率の見直し」を行ったとしている",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "ビアマット知識のような断片的な情報ではなく、推論によって具体的な事例に適用したりできるような、ある程度まとまった観念を指しています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "前者の場合は、非常に複雑ではあるがそれ単体で習得可能で、例えば村田製作所の\"ムラタセイサク君\"のような形で機械にも模倣可能です",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一方で、例えば芸術家のような専門家の場合、素晴らしい芸術作品を作ることはできるが、それについて流暢に言語化することは難しい、という場合があります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "このような場合も、例えば芸術評論家が持つような言語化能力を身に付けることができれば、その芸術作品について対話をすることが可能でしょう",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「専門的目利き」は、例えばワインのソムリエがワインの良し悪しについて判断できるような鑑定能力のことを指しています",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ここでは、例えば自然科学では対応説、人文科学では整合説、みたいな形で、ドメインごとに別々の説による真理が成り立つ、ということが考えられます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "非専門家にとっては、例えば対応説的な真理を直接得ることはできず、専門家によって見出されたもの、という媒介を通してしか真理を見ることができません",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "真純性に問題があるケースとしては、一つは史料が偽作である場合、またもう一つとして錯誤もしくは誤認に基づいている場合があります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本原史料が残っていない、ないし状態が悪い時には借用史料の情報を組み合わせてオリジナルな内容を復元することになりますが、特に印刷技術が不十分な時代の史料には複写の際に誤りが含まれるようなケースが頻繁に起こります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "このような錯誤や虚偽の吟味は、外的批判の結果とも組み合わせて検討されます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし、そのような信頼性の高い複製プロセスを経ていないものを対象としている場合や、版の違いによる改訂の差などが重要になってくる場合などでは、真純性の吟味が重要なケースは残ります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Web上の情報については、アクセス日時によってサーバーから返されるデータが変わっている可能性があるため、魚拓的なアーカイブを参照したり、間接的に来歴を推定するような方法が必要なケースがあるでしょう",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、虚偽については、現代の文献の場合、文献の作成にあたって想定する読者（情報の受け手）が現代に生きる我々自身であるケースがあることには注意が必要です",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その結果、モデル化された説明や教育的なスローガンが、適用範囲の限られた記述であるにもかかわらず、普遍的な事実や唯一の見方として理解されてしまうことがあります",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その結果、「試験で正解とされる理解」と、実務現場における運用や学術的な理解とのあいだに一定のずれが生じます",
+    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "月期まで遡及改定）の結果が反映されたためである",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、第一生命経済研究所は「",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、消費増税については、消費税率が",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "冒頭で述べたように、政策決定の適切な評価は、政策決定時点の実績値で行われるのが原則ではあるが、その実績値がどのように改定され、改定された結果、その時点の判断が適切であったのかを事後検証することも求められているのではないだろうか",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "次年次推計が公表されているが、それを例えば、現在のタイミングから",
+    "url": "https://www.tkfd.or.jp/research/detail.php?id=4396",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "これには、「軽信によって起こったもの、不注意から来たもの、独断によって誤られたもの、批判的誤りから生じたもの等」のような種類があることが言及されています",
@@ -727,154 +727,94 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/wattson496/n/n853a10f28714",
+    "url": "https://note.com/aerotanz/n/n3a34846d0f4c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/modern_flea8708/n/neea3d06a2a7b",
+    "url": "https://note.com/apotheke_umschau/n/n07c27ad9993d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/konkon4192/n/nc04b0ed3a10f",
+    "url": "https://note.com/apotheke_umschau/n/ndb870905ba54",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/2_validate_ai/n/n63b49320e166",
+    "url": "https://note.com/apotheke_umschau/n/n2fafe85986cf",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/loyal_ivy9071/n/n1b4a4b6fcd01",
+    "url": "https://note.com/soudancm/n/n7ca2a01b8c7d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ocaml/n/n7d712123cbea",
+    "url": "https://note.com/apotheke_umschau/n/n77acf38e2a57",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/blogs/blog_entries/view/151694/7eab7335ed0cf5e16d30755893a7bc98",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/001086512.pdf",
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/sna_ronbun/pdf/sna_ronbun021.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/reference1/h23/pdf/kaisetsu_q_20191129.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://waidai-csc.jp/updata/2019/05/465e2d5378a224f185794e58d59389e9.pdf",
+    "url": "https://www.soumu.go.jp/main_content/000729295.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://stat-expert.ism.ac.jp/wp/wp-content/uploads/2024/02/SSE-DP-2024-2.pdf",
+    "url": "https://www.crepe.e.u-tokyo.ac.jp/results/2023/CREPEDP137.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20220525/04.pdf",
+    "url": "https://www.soumu.go.jp/main_content/001003748.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.lifescience.co.jp/yk/pdf_toko.pdf",
+    "url": "https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.jsac.or.jp/bunseki/pdf/bunseki2010/201004nyumon.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://link.springer.com/article/10.1007/s00181-021-02065-9",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/dd_techblog/n/n8907f500b7e1",
+    "url": "https://apps.bea.gov/scb/issues/2026/01-january/0126-regional-annual-update.htm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://link.springer.com/article/10.1007/s41549-022-00080-y",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://packages.ropensci.org/articles/reviser/efficient-release.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://trexlabel.com/ja/glossary/516/",
+    "url": "https://swopec.hhs.se/dispap/abs/dispap924.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://minato.sip21c.org/ebhc/ebhc-text.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mlit.go.jp/tec/content/001751888.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/66-1-all.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/content/10601000/000864852.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.j-lis.go.jp/file.jsp?/file/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e5%b8%82%e7%94%ba%e6%9d%91%e7%a0%94%e7%a9%b6%e4%bc%9a%e5%a0%b1%e5%91%8a%e6%9b%b8.pdf",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0165176525002447",
     "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94232/",
-    "status": "http_404",
     "method": "http"
-   },
-   {
-    "url": "https://www.bea.gov/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ideas.repec.org/a/taf/jnlbes/v35y2017i3p389-406.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nber.org/system/files/working_papers/w30638/w30638.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://accounting.wharton.upenn.edu/wp-content/uploads/2015/04/IPV-11_9_17.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://rady.ucsd.edu/_files/faculty-research/timmermann/forecast-optimality.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.semanticscholar.org/paper/On-Testing-for-Unbiasedness-and-Efficiency-of-Holden-Peel/c3a1ecbba8c93e593cf1cde393f6416e22b06369",
-    "status": "ok",
-    "method": "browser"
    }
   ]
  },
@@ -882,123 +822,85 @@
   {
    "query": "速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例 site:note.com",
    "results": [
-    "https://note.com/wattson496/n/n853a10f28714",
-    "https://note.com/modern_flea8708/n/neea3d06a2a7b",
-    "https://note.com/konkon4192/n/nc04b0ed3a10f",
-    "https://note.com/2_validate_ai/n/n63b49320e166",
-    "https://note.com/loyal_ivy9071/n/n1b4a4b6fcd01",
-    "https://note.com/ocaml/n/n7d712123cbea",
-    "https://note.com/usamimn/n/n7ef759680f53",
-    "https://note.com/apotheke_umschau/n/n07c27ad9993d",
     "https://note.com/aerotanz/n/n3a34846d0f4c",
-    "https://note.com/apotheke_umschau/n/n2fafe85986cf"
+    "https://note.com/apotheke_umschau/n/n07c27ad9993d",
+    "https://note.com/apotheke_umschau/n/ndb870905ba54",
+    "https://note.com/apotheke_umschau/n/n2fafe85986cf",
+    "https://note.com/soudancm/n/n7ca2a01b8c7d",
+    "https://note.com/apotheke_umschau/n/n77acf38e2a57",
+    "https://note.com/good_fairy858/n/n16f384961a70"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例 note",
    "results": [
-    "https://researchmap.jp/blogs/blog_entries/view/151694/7eab7335ed0cf5e16d30755893a7bc98",
-    "https://www.soumu.go.jp/main_content/001086512.pdf",
-    "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
-    "https://waidai-csc.jp/updata/2019/05/465e2d5378a224f185794e58d59389e9.pdf",
-    "https://stat-expert.ism.ac.jp/wp/wp-content/uploads/2024/02/SSE-DP-2024-2.pdf",
-    "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20220525/04.pdf",
-    "https://recog.works/ja/news/detail/584",
-    "https://www.mext.go.jp/content/20250528-app_dev04-000042811_6.pdf",
-    "https://minato.sip21c.org/ebhc/ebhc-text.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/h23/pdf/kaisetsu_q_20191129.pdf"
+    "https://www.esri.cao.go.jp/jp/sna/data/sna_ronbun/pdf/sna_ronbun021.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/h23/pdf/kaisetsu_q_20191129.pdf",
+    "https://www.soumu.go.jp/main_content/000729295.pdf",
+    "http://www.crepe.e.u-tokyo.ac.jp/results/2023/CREPEDP137.pdf",
+    "https://www.soumu.go.jp/main_content/001003748.pdf",
+    "https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline.pdf",
+    "https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjo1MzgxOCwiZmlsZV9wb3N0X2lkIjoiNTM4MTMifQ==&post_id=53818&file_post_id=53813"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例 やり方",
-   "results": [
-    "https://www.lifescience.co.jp/yk/pdf_toko.pdf",
-    "https://www.jsac.or.jp/bunseki/pdf/bunseki2010/201004nyumon.pdf",
-    "https://note.com/dd_techblog/n/n8907f500b7e1",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://minato.sip21c.org/ebhc/ebhc-text.pdf",
-    "https://www.mlit.go.jp/tec/content/001751888.pdf",
-    "https://www.emuyn.net/stats/lecture/%E3%83%87%E3%83%BC%E3%82%BF%E5%B0%BA%E5%BA%A6",
-    "https://www.mhlw.go.jp/file/05-Shingikai-10601000-Daijinkanboukouseikagakuka-Kouseikagakuka/0000169569_1.pdf",
-    "https://www.soumu.go.jp/main_content/000422928.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例 事例",
-   "results": [
-    "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/66-1-all.pdf",
-    "https://minato.sip21c.org/ebhc/ebhc-text.pdf",
-    "https://www.mhlw.go.jp/content/10601000/000864852.pdf",
-    "https://researchmap.jp/blogs/blog_entries/view/151694/7eab7335ed0cf5e16d30755893a7bc98",
-    "https://www.j-lis.go.jp/file/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E5%B8%82%E7%94%BA%E6%9D%91%E7%A0%94%E7%A9%B6%E4%BC%9A%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
-    "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/01.pdf",
-    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94232"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "testing unbiasedness and efficiency of first release estimates regional accounts revisions",
    "results": [
-    "https://www.bea.gov/",
-    "https://ideas.repec.org/a/taf/jnlbes/v35y2017i3p389-406.html",
-    "https://www.nber.org/system/files/working_papers/w30638/w30638.pdf",
-    "https://accounting.wharton.upenn.edu/wp-content/uploads/2015/04/IPV-11_9_17.pdf",
-    "https://rady.ucsd.edu/_files/faculty-research/timmermann/forecast-optimality.pdf",
-    "https://www.semanticscholar.org/paper/On-Testing-for-Unbiasedness-and-Efficiency-of-Holden-Peel/c3a1ecbba8c93e593cf1cde393f6416e22b06369",
-    "https://www.census.gov/economic-indicators/",
-    "https://deepblue.lib.umich.edu/bitstreams/981968f7-9cb6-4086-be2d-1e9d45d532b7/download",
-    "https://academic.oup.com/restud/article/91/6/3253/7601390",
-    "https://link.springer.com/article/10.1007/s00181-021-02065-9"
+    "https://link.springer.com/article/10.1007/s00181-021-02065-9",
+    "https://apps.bea.gov/scb/issues/2026/01-january/0126-regional-annual-update.htm",
+    "https://link.springer.com/article/10.1007/s41549-022-00080-y",
+    "https://packages.ropensci.org/articles/reviser/efficient-release.html",
+    "https://swopec.hhs.se/dispap/abs/dispap924.htm",
+    "https://www.sciencedirect.com/science/article/pii/S0165176525002447",
+    "https://www.researchgate.net/publication/351684525_Revisions_in_the_Norwegian_National_Accounts_accuracy_unbiasedness_and_efficiency_in_preliminary_figures"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例",
    "results": [
-    "https://note.com/ocaml/n/n7d712123cbea",
     "https://note.com/aerotanz/n/n3a34846d0f4c",
     "https://note.com/apotheke_umschau/n/n07c27ad9993d",
+    "https://note.com/apotheke_umschau/n/ndb870905ba54",
     "https://note.com/apotheke_umschau/n/n2fafe85986cf",
-    "https://note.com/soudancm/n/n7ca2a01b8c7d",
     "https://note.com/seodoa_academy/n/n50ead55bace2",
-    "https://note.com/tomatotoginger01/n/ncd609925068f",
-    "https://note.com/apotheke_umschau/n/n77acf38e2a57"
+    "https://note.com/soudancm/n/n7ca2a01b8c7d",
+    "https://note.com/kangodxlab/n/n8c463c0084de"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 7
   },
   {
    "query": "site:x.com 速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例",
    "results": [
     "https://x.com/47maps/status/2109839038215549420",
-    "https://x.com/peter19740308/status/2060201984360374336",
     "https://x.com/peter19740308/status/2058416053647217041",
+    "https://x.com/peter19740308/status/2060201984360374336",
     "https://x.com/umoregi01/status/2057373371437129983",
     "https://x.com/municipal_smr/status/2122247647897534824",
     "https://x.com/municipal_smr/status/2110471158479179879",
@@ -1011,85 +913,67 @@
   },
   {
    "query": "site:linkedin.com 速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/posts/hiroaki-takahashi-44693841_2040年の必要病床数病床利用実態業務効率化等加味し急性期は少なめ包括期は-activity-7436607536197279744-pXQT",
+    "https://jp.linkedin.com/posts/medicoorde_115水-中医協速報レポート-来年度診療報酬改定における入院医療と透析-activity-7391797609247637504-F8KR",
+    "https://www.linkedin.com/jobs/view/full-time-telehealth-dietitian-–-women’s-health-salary-+-benefits-at-simplex-health-4409574318?pageNum=0",
+    "https://jp.linkedin.com/posts/rearrangeinc_速報2026年度診療報酬改定訪問看護の大転換同一建物評価の細分化と包括型新設-activity-7435438142087737344-SUED",
+    "https://jp.linkedin.com/posts/rearrangeinc_速報2026年度診療報酬改定在宅医療充実体制への道重症患者2割要件と新加算-activity-7435233934982025216-wG-4",
+    "https://jp.linkedin.com/posts/sompoインスティチュート・プラス_今後子どもや高齢者も多極集住地域別将来推計人口から見る2050年の地域②-activity-7173452705519091712-TA7z",
+    "https://jp.linkedin.com/posts/yamadatakashi_出生数過去最少の70万人-推計より17年早い少子化-25年速報値-activity-7432715889449447424-rYPR"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例",
    "results": [
     "https://www.facebook.com/stat.japan/",
     "https://www.facebook.com/nccgojp/posts/研究トピックス国勢調査と人口動態統計の個票データリンケージにより日本人の教育歴ごとの死因別死亡率を初めて推計発表のポイント健康格差の実態を明らかにする以下モニタ/823450556490293/",
-    "https://www.facebook.com/stat.japan/posts/9月19日総務省統計局からお知らせします人口推計2025年令和7年-9月1日現在概算値〇総人口は1億2317万人で前年同月に比べ61万人の減少人口推計2025年/1214473947383298/",
     "https://www.facebook.com/iihoe/photos/iihoe主催セミナー-お申込み受付スタート社人研-地域別将来推計人口23年スナップショット解説-各都道府県市区町村の残存生残率はどう変わったか-新年早々の開催/771403055010781/",
-    "https://www.facebook.com/stat.japan/posts/7月22日総務省統計局からお知らせします人口推計2025年令和7年-7月1日現在概算値〇総人口は1億2330万人で前年同月に比べ68万人の減少人口推計2025年/1166148942215799/",
     "https://www.facebook.com/hiro.atsumi.3/videos/出典-総務省統計局国勢調査令和7年国勢調査-人口速報集計結果国立社会保障人口問題研究所人口統計資料集日本の地域別将来推計人口令和5年推計総務省統計局-統計トピッ/1679060733896869/",
-    "https://www.facebook.com/pref.saitama/posts/埼玉県の将来人口を瞬時に見える化するツールを公開中埼玉県では県や市町村の将来人口を簡単に分析できる埼玉県の市町村別将来人口推計ツールを公開しています埼玉県のホー/734995262004763/"
+    "https://www.facebook.com/KenInohara/posts/超速報-診療報酬改定短冊発表live本日の中医協でいわゆる短冊と呼ばれる個別改定項目が発表されますこの短冊とは改定されるそれぞれの項目についてその内容と点のよう/25537358339252299/",
+    "https://www.facebook.com/shunichi.kamiya/posts/千葉市の人口令和7年10月1日現在は994970人国勢調査結果速報国調結果に基づく5月1日推計人口は998120人に-国勢調査の集計結果速報値ですがまとまり千葉/26732274299727498/",
+    "https://www.facebook.com/stat.japan/posts/9月19日総務省統計局からお知らせします人口推計2025年令和7年-9月1日現在概算値〇総人口は1億2317万人で前年同月に比べ61万人の減少人口推計2025年/1214473947383298/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例 note 社長",
-   "results": [
-    "https://www.amed.go.jp/content/000034160.pdf",
-    "https://note.com/chokuzen_note/n/n1f40f3103bc2",
-    "https://note.com/chokuzen_note/n/n564a9de73cf8",
-    "https://researchmap.jp/nakashimay/presentations/55368050",
-    "https://note.com/chokuzen_note/n/n0f8c2e1c37ef",
-    "https://www.nishi.or.jp/shisei/koho/shiseinews/bk/shiseinewsweb2021.files/R03072505-07.pdf",
-    "https://www.taikou-reform.com/content/1789",
-    "https://note.com/saitangoukakulab/n/n230533366219",
-    "https://www.nikkeibp.co.jp/atcl/column/112500825/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例 X 投稿",
-   "results": [
-    "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "https://mawi.wide.ad.jp/mawi/samplepoint-F/2020/202002161400.html",
-    "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
-    "https://minato.sip21c.org/ebhc/ebhc-text.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/74-1-all.pdf",
-    "http://www.tokyu-ooh.jp/medias2022/files/020-021.pdf",
-    "http://www.biometrics.gr.jp/newsletter/all/kaiho68.pdf",
-    "https://researchmap.jp/blogs/blog_entries/view/397812/161fed5ba20f9d0917910c476c4edf74?frame_id=859130",
-    "https://kensetsu.ipros.jp/news/detail/24145/attachFile/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "testing unbiasedness and efficiency of first release estimates regional accounts revisions site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/anup-srivastava-81ab15_cpa-cfa-conservatism-activity-7457119982968012800-EbpM",
-    "https://www.linkedin.com/posts/jasontmachan_lets-close-out-2025-and-ring-in-2026-with-activity-7412159122520825858-M5R-",
-    "https://www.linkedin.com/posts/bruceratner_what-experienced-data-scientists-still-activity-7497299580359880704-nL-E",
-    "https://www.linkedin.com/posts/anup-srivastava-81ab15_among-the-top-accounting-journals-contemporary-activity-7439753403334873088-bilb",
-    "https://www.linkedin.com/posts/luminita-enache-phd-rn-46b4b6134_current-program-bretton-woods-accounting-activity-7432197435550224384-3IMi",
-    "https://www.linkedin.com/in/thomasragone1",
-    "https://www.linkedin.com/in/staskolenikov",
-    "https://www.linkedin.com/in/shaochenhuang",
-    "https://www.linkedin.com/in/simon-ejdemyr-22b920123",
-    "https://www.linkedin.com/in/kekoura-sakouvogui-phd-54497782"
+    "https://www.linkedin.com/pulse/understanding-changes-accounting-estimates-disclosure-amit-jain-p7ydc",
+    "https://www.linkedin.com/pulse/accounting-estimates-finally-defined-aamer-abdul-razzak-7cxdf",
+    "https://ca.linkedin.com/in/richard-evans-a17aa189",
+    "https://de.linkedin.com/posts/andreas-peichl-67041812a_read-ger-introducing-german-real-time-regional-activity-7046151881013780481-HB5P",
+    "https://nz.linkedin.com/company/first-estimates",
+    "https://pe.linkedin.com/pulse/key-epa-updates-proposed-nhv-testing-flaring-revisions-under-xaqee",
+    "https://pe.linkedin.com/pulse/preparing-new-salary-possible-duties-test-revisions-changes-jones"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-08T00:54:59.780076+00:00"
 }

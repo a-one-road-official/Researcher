@@ -1,0 +1,415 @@
+{
+ "name": "NEHER DIA.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T00:32:02.264228+00:00",
+ "official_url": "https://www.neher-group.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "NEHER Group - Precision tools, automation and manufacturing",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "As the Neher Group, we are your expert for precision tools, fixture construction, automation, additive manufacturing and energy solutions.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to Neher Group – your trusted partner for innovative solutions in the fields of precision tools, fixture construction & automation, additive manufacturing and Neher Energy.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Our services are as diverse as our customers’ requirements. With a wealth of experience and tireless dedication, we strive to ensure the highest precision and quality in every phase of our work. At Neher Group, we understand the complexity of modern industrial requirements and offer customized solutions tailored to your specific needs.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The “NEHER” name in metal machining and woodworking is synonymous with high quality custom PCD tools that optimise the production process of gearbox and steering casings, motor blocks and cylinder heads.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Instagram gallery is more than just a collection of images. Here we share moments of pride, innovation and collaboration. See our experts in action, explore the fascinating details of our precision tools, experience how we develop complex fixtures and automation solutions, admire the art of additive manufacturing, and discover our latest renewable energy projects.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "💎 Präzisionswerkzeuge",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "NEHER stands for innovation. For progress. For s",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The NEHER Group offers customized solutions in precision tools, fixture construction, automation, additive manufacturing and energy solutions for various industries. It develops high-precision tools, customized fixtures, automated systems, uses 3D printing technology and works on energy solutions to meet the needs of its customers.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "What are precision tools?",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "NEHER Group - Precision tools, automation and manufacturing",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "As the Neher Group, we are your expert for precision tools, fixture construction, automation, additive manufacturing and energy solutions.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to Neher Group – your trusted partner for innovative solutions in the fields of precision tools, fixture construction & automation, additive manufacturing and Neher Energy.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Our services are as diverse as our customers’ requirements. With a wealth of experience and tireless dedication, we strive to ensure the highest precision and quality in every phase of our work. At Neher Group, we understand the complexity of modern industrial requirements and offer customized solutions tailored to your specific needs.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ADDITIVE MANUFACTURING",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Instagram gallery is more than just a collection of images. Here we share moments of pride, innovation and collaboration. See our experts in action, explore the fascinating details of our precision tools, experience how we develop complex fixtures and automation solutions, admire the art of additive manufacturing, and discover our latest renewable energy projects.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The NEHER Group offers customized solutions in precision tools, fixture construction, automation, additive manufacturing and energy solutions for various industries. It develops high-precision tools, customized fixtures, automated systems, uses 3D printing technology and works on energy solutions to meet the needs of its customers.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "What is additive manufacturing?",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract manufacturing",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The greatest asset of our company and the secret of our success are not only the materials and machines, but much more the people behind them. The performance of qualified and motivated employees. They are at the center of everything we do.",
+    "url": "https://www.neher-group.com/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.neher-group.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.neher-group.com/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.neher-group.com/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.neher-group.com/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.danaher.com/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.neher-dia.de/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://diajapan.org/meetings/26303/index.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://nexergroup.com/services/industries-cases/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.dmgmori.com/news-and-media/customer-stories/neher",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.neher-dia.de/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/neher-partners-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/neher-dia-gmbh--co-kg/367822942",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/NEHER+DIA+GmbH+&+Co.+KG,+Ostrach/Amtsgericht+Ulm+HRA+560807",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/NEHER+DIA+GmbH+&+Co%C2%B7+KG,+Ostrach/Amtsgericht+Ulm+HRA+560807",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NEHER DIA. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NEHER DIA. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.neher-group.com/en/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.danaher.com/global-locations",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.daia-net.co.jp/roadmain.html",
+    "https://www.dia-elec.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEHER DIA. Japan",
+   "results": [
+    "https://www.neher-group.com/en/",
+    "http://www.neher-dia.de/",
+    "https://diajapan.org/meetings/26303/index.html",
+    "https://www.neher-group.com/en/company/",
+    "https://www.bloomberg.com/profile/company/2266529D:GR",
+    "https://www.tradeindata.com/detail/?id=e45c3e9ee7f527c11c1d63518679d58a",
+    "https://www.europages.co.uk/NEHER-DIA-GMBH-CO-KG/00000005315655-001.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEHER DIA. manufacturing customer case study",
+   "results": [
+    "https://www.neher-group.com/en/",
+    "https://nexergroup.com/services/industries-cases/manufacturing-case-studies/",
+    "https://us.dmgmori.com/news-and-media/customer-stories/neher",
+    "http://www.neher-dia.de/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.neher-group.com/en/Additive-manufacturing/",
+    "https://fr.dmgmori.com/actualites-et-medias/success-stories-de-nos-clients/neher"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEHER DIA. white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners",
+    "https://partner.vw.com/partner",
+    "https://www.cohesity.com/partners/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEHER DIA. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/neher-partners-revenue",
+    "https://www.zoominfo.com/c/neher-dia-gmbh--co-kg/367822942",
+    "https://www.northdata.com/NEHER+DIA+GmbH+&+Co.+KG,+Ostrach/Amtsgericht+Ulm+HRA+560807",
+    "https://www.northdata.com/NEHER+DIA+GmbH+&+Co·+KG,+Ostrach/Amtsgericht+Ulm+HRA+560807",
+    "https://www.cbinsights.com/company/dia-3/financials",
+    "https://prospeo.io/c/dia-association-revenue",
+    "https://pitchbook.com/profiles/company/150527-98"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NEHER DIA.",
+   "results": [
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/webdir50/n/n552c8c911177"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NEHER DIA.",
+   "results": [
+    "https://x.com/SamNeher24",
+    "https://x.com/david_neher",
+    "https://x.com/diabrowser",
+    "https://x.com/brianneher",
+    "https://x.com/TylerNeher2",
+    "https://x.com/DiaMillerUSA",
+    "https://x.com/DefenseIntel"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NEHER DIA.",
+   "results": [
+    "https://www.linkedin.com/company/nehergroup/",
+    "https://de.linkedin.com/in/gerd-neher-0678b6b2",
+    "https://www.linkedin.com/pub/dir/+/Neher/",
+    "https://de.linkedin.com/posts/nehergroup_maktek-proart-neherdia-activity-7510958952441016320-9jq9",
+    "https://ca.linkedin.com/in/lauraneher",
+    "https://ie.linkedin.com/in/cecilianeher",
+    "https://es.linkedin.com/in/jake-neher-cfa"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NEHER DIA.",
+   "results": [
+    "https://www.facebook.com/Neher-DIA-394170440446882/",
+    "https://www.facebook.com/neher.dia/",
+    "https://www.facebook.com/neher.dai/",
+    "https://www.facebook.com/Neher-Dia-GmbH-CoKG-420529631300954/",
+    "https://www.facebook.com/public/Diana-Neher/",
+    "https://www.facebook.com/NeherGroup/",
+    "https://www.facebook.com/Firma-Neher-Dia-GmBH-1390849054481562/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEHER DIA. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.neher-dia.de/",
+    "https://www.facebook.com/Neher-DIA-394170440446882/",
+    "https://www.bloomberg.com/profile/company/2266529D:GR",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.neher-group.com/en/",
+    "https://www.neher-group.com/en/imprint/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEHER DIA. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索12回）"
+ }
+}

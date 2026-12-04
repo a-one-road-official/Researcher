@@ -1,0 +1,429 @@
+{
+ "name": "常石三保造船株式会社 三崎工場",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T00:05:15.798067+00:00",
+ "official_url": "https://kaikoukan.jp/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "海に囲まれた日本は、貿易量全体の99%以上を船が運び、国内でも約40%以上を船が運んでいます",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol24 隅田船舶工業株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "先輩に聞いてみた! vol23 三信船舶電具株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "vol22サンコーエンジニアリング株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol21三洋商事株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol20富士貿易株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol19株式会社横浜通商」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "常石三保造船 三保工場で新型海外まき網漁船「第三ふじ丸」を竣工 ― 日本の海外まき網漁船では初となる乗組員の完全個室化を実現 ―",
+    "url": "https://www.tsuneishi.co.jp/miho/",
+    "pass": 3
+   },
+   {
+    "quote": "常石三保造船 新潟工場にてモーリタニア向け漁業調査船の命名・進水式を開催 ― モーリタニア漁業発展の日本人立役者を讃えた調査船が進水 ―",
+    "url": "https://www.tsuneishi.co.jp/miho/",
+    "pass": 3
+   },
+   {
+    "quote": "常石三保造船は7月23日（木）と24日（金）に公益財団法人日本財団の助成プログラム「こどもわーくin清水港」の一環として、小学生親子を対象に仕事体験と工場見学を実施しました",
+    "url": "https://www.tsuneishi.co.jp/miho/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kaikoukan.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9F%B3%E4%B8%89%E4%BF%9D%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp240748/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=240748&recruitingCourseId=27056229",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi-g.jp/news/press/2025/07/28170/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9F%B3%E4%B8%89%E4%BF%9D%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp240748/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.sharp/business/casestudy/agv/agv002.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.huskylabels.com/reseller-program/?srsltid=AY6E960Hv0Uz8jaEDtLWUEV1PETcjli39ngFCQfz-bxN0EAFcKwZmvpt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ashisuto.co.jp/english/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawamotor.com/partners/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://globalventuring.com/corporate/asia/japans-tsuneishi-group-launches-6-5m-corporate-venture-fund/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9F%B3%E4%B8%89%E4%BF%9D%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/miho/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "常石三保造船 三崎工場 日本 導入",
+   "results": [
+    "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "https://www.tsuneishi.co.jp/miho/",
+    "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9F%B3%E4%B8%89%E4%BF%9D%E9%80%A0%E8%88%B9",
+    "https://job.mynavi.jp/28/pc/search/corp240748/outline.html",
+    "https://www.kaikoukan.jp/2022/03/24/%E6%96%B0%E6%BD%9F%E9%80%A0%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%B4%8E%E5%B7%A5%E5%A0%B4/",
+    "https://www.tsuneishi-g.jp/news/press/2025/07/28170/",
+    "https://www.tsuneishi.co.jp/miho/company/access/",
+    "https://www.kaijipress.com/news/shipbuilding/2026/11/205924/",
+    "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=240748&recruitingCourseId=27056229",
+    "https://ja.wikipedia.org/wiki/常石三保造船"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "常石三保造船 三崎工場 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "https://www.tsuneishi.co.jp/miho/company/about/",
+    "https://job.mynavi.jp/27/pc/corpinfo/displayEmployment/index/?corpId=240748&recruitingCourseId=27056229",
+    "https://www.tsuneishi-g.jp/news/press/2025/07/28170/",
+    "https://job.rikunabi.com/selection/job_descriptions/f3da0b1c3da365c0",
+    "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9F%B3%E4%B8%89%E4%BF%9D%E9%80%A0%E8%88%B9",
+    "https://www.kaijipress.com/news/shipbuilding/2026/11/205924/",
+    "https://www.kaikoukan.jp/2022/03/24/%E6%96%B0%E6%BD%9F%E9%80%A0%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%B4%8E%E5%B7%A5%E5%A0%B4/",
+    "https://fakuhaku.com/factories/2026_mihoshipyard/",
+    "https://ja.wikipedia.org/wiki/常石三保造船"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "常石三保造船 三崎工場 Japan",
+   "results": [
+    "https://www.tsuneishi.co.jp/miho/",
+    "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9F%B3%E4%B8%89%E4%BF%9D%E9%80%A0%E8%88%B9",
+    "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "https://job.mynavi.jp/28/pc/search/corp240748/outline.html",
+    "https://jsite.mhlw.go.jp/niigata-hellowork/content/contents/002728456.pdf",
+    "https://x.com/Kaiji_Press/status/2127160547066155326",
+    "https://www.kaikoukan.jp/2022/03/24/%E6%96%B0%E6%BD%9F%E9%80%A0%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%B4%8E%E5%B7%A5%E5%A0%B4/",
+    "https://www.tsuneishi.co.jp/miho/company/history/",
+    "https://www.tsuneishi-g.jp/news/topics/shipbuilding/",
+    "https://ja.wikipedia.org/wiki/常石三保造船"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "常石三保造船 三崎工場 manufacturing customer case study",
+   "results": [
+    "https://www.tsuneishi.co.jp/miho/",
+    "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "https://global.sharp/business/casestudy/agv/agv002.html",
+    "https://www.tsuneishi-g.jp/news/press/tshipbuilding/",
+    "https://eftax.co.jp/en/case-studies/ai-iot-kanem/",
+    "https://www.macnica.co.jp/en/business/ai_iot/cases/",
+    "https://researchmap.jp/read0143989/presentations/49798676",
+    "https://www.mhi.com/news/25110601.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "常石三保造船 三崎工場 white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://www.huskylabels.com/reseller-program/?srsltid=AY6E960Hv0Uz8jaEDtLWUEV1PETcjli39ngFCQfz-bxN0EAFcKwZmvpt",
+    "https://www.ashisuto.co.jp/english/partner/",
+    "https://sawamotor.com/partners/white-label",
+    "https://mitsumonoai.jp/partners",
+    "https://www.sensormatic.com/ja_jp/become-a-partner",
+    "https://www.jpd.co.jp/en/business/partner.html",
+    "https://shinkatalent.com/market-entry/japan-enterprise-technology-channel",
+    "https://www.ykbridge.net/blog/how-to-find-a-distributor-in-japan",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "常石三保造船 三崎工場 founded funding employees revenue",
+   "results": [
+    "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "https://globalventuring.com/corporate/asia/japans-tsuneishi-group-launches-6-5m-corporate-venture-fund/",
+    "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9F%B3%E4%B8%89%E4%BF%9D%E9%80%A0%E8%88%B9",
+    "https://www.tsuneishi.co.jp/miho/",
+    "https://www.youtube.com/watch?v=AvpEWFiej38",
+    "https://tsuneishi-fc.com/en/company/",
+    "https://www.imarinenews.com/28976.html",
+    "https://satoship.co.jp/en/profile/",
+    "https://www.namura.co.jp/en/company/history.html",
+    "https://en.wikipedia.org/wiki/China_State_Shipbuilding_Corporation"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 常石三保造船 三崎工場",
+   "results": [
+    "https://note.com/megumik44/n/nf03174467704",
+    "https://note.com/theruleofoceans/n/n3809939d09de",
+    "https://note.com/theruleofoceans/n/n872c6645990c",
+    "https://note.com/theruleofoceans/n/na8b90bafe68e",
+    "https://note.com/jdsc/n/n9c4e4d72337a",
+    "https://note.com/deltacf/n/nc2972247e460",
+    "https://note.com/shizuoka_factory/n/nec8b6f3f4cf9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 常石三保造船 三崎工場",
+   "results": [
+    "https://x.com/Kaiji_Press/status/2127160547066155326",
+    "https://x.com/Kaiji_Press",
+    "https://x.com/JMSA4999_/status/2052943395711254864",
+    "https://x.com/hashtag/常石三保造船",
+    "https://x.com/zosen_ojisan/status/2122683821921620201",
+    "https://x.com/Pugachove/status/2127661064905183555",
+    "https://x.com/share_maritime/status/2120107261985259683",
+    "https://x.com/08_anchan/status/2116159221708603825",
+    "https://x.com/FunecoJp/status/2119561779424759866"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 常石三保造船 三崎工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 常石三保造船 三崎工場",
+   "results": [
+    "https://www.facebook.com/dearastrology/posts/%E6%A6%AE%E5%80%89%E5%A5%88%E3%80%85%E8%B5%A4%E6%A5%9A%E8%A1%9B%E4%BA%8C%E4%B8%BB%E6%BC%94%E6%97%A5%E5%8A%87%E3%81%82%E3%81%AB%E3%81%84%E3%82%82%E3%81%86%E3%81%A8-%E5%8D%83%E8%91%89%E7%B8%A3%E6%88%BF%E7%B8%BD%E5%8D%8A%E5%B3%B6%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%B8%A3%E7%9C%9F%E9%B6%B4%E6%B8%AF%E8%88%87%E5%9F%8E%E3%83%B6%E5%B3%B6%E7%9A%84%E6%B5%B7%E5%B2%B8%E9%A2%A8%E5%85%89%E6%BC%81%E6%A5%AD%E5%8F%8A%E5%9C%B0%E6%96%B9%E7%BE%8E%E9%A3%9F-%E5%9C%A8%E6%B2%BF%E6%B5%B7%E5%9F%8E%E5%B8%82%E6%B1%90%E8%A6%8B%E5%B4%8E%E7%9A%84%E5%B8%82%E7%AB%8B%E9%86%AB%E9%99%A2%E7%B6%9C%E5%90%88%E5%85%A7%E7%A7%91%E9%86%AB%E5%B8%AB%E6%98%A5%E6%9C%A8%E5%A5%88%E7%B7%92%E6%A6%AE%E5%80%89%E5%A5%88%E3%80%85%E9%A3%BE%E6%AF%8F%E5%A4%A9/1153513100788789/",
+    "https://www.facebook.com/dearastrology/posts/%E4%B8%98%E3%81%BF%E3%81%A9%E3%82%8A%E4%B8%BB%E6%BC%94%E9%9B%BB%E5%BD%B1%E6%BC%94%E6%AD%8C%E3%81%AE%E5%9D%82%E9%81%93-%E5%BE%9E%E9%9D%9C%E5%B2%A1%E6%B8%85%E6%B0%B4%E5%95%86%E5%BA%97%E8%A1%97%E5%94%B1%E5%90%91%E6%97%A5%E6%9C%AC%E6%AD%A6%E9%81%93%E9%A4%A8-%E6%BC%94%E6%AD%8C%E6%AD%8C%E6%89%8B%E4%B8%98%E3%81%BF%E3%81%A9%E3%82%8A%E9%A6%96%E6%AC%A1%E6%93%94%E4%BB%BB%E9%9B%BB%E5%BD%B1%E4%B8%BB%E8%A7%92%E9%A3%BE%E6%BC%94%E5%9C%A8%E5%9C%B0%E6%96%B9%E5%95%86%E5%BA%97%E8%A1%97%E7%B6%93%E7%87%9F%E4%B9%BE%E8%B2%A8%E5%BA%97%E7%9A%84%E9%AB%98%E6%A9%8B%E8%89%AF%E5%AD%90%E8%89%AF%E5%AD%90%E8%88%87%E4%B8%88%E5%A4%AB%E9%AB%98%E6%A9%8B%E8%8F%8A%E9%9B%84%E4%BD%8F%E5%9C%A8%E7%BE%A4%E5%B1%B1%E7%92%B0%E7%B9%9E%E7%9A%84/1070793295727437/",
+    "https://www.facebook.com/TsuneishiGroup/",
+    "https://www.facebook.com/新潟造船-三崎工場-243670242446436/",
+    "https://www.facebook.com/常石造船因島工場-457688694338608/",
+    "https://www.facebook.com/常石造船-本社工場-Tsuneishi-Shipyard-415982972268134/",
+    "https://www.facebook.com/pages/常石造船/420791738281191/",
+    "https://www.facebook.com/常石造船株式会社-698938260120662/",
+    "https://www.facebook.com/TsuneishiGroup/videos/tsuneishi-scenery福山の海辺に構える常石造船産業と風景が重なるこの場所で船づくりの基盤が整えられています常石グループツネイシ常石造船瀬戸内tsu/1564705234955330/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "常石三保造船 三崎工場 note 社長",
+   "results": [
+    "https://www.tsuneishi.co.jp/miho/",
+    "https://www.tsuneishi-g.jp/news/press/2025/07/28170/",
+    "https://www.tsuneishi.co.jp/miho/company/about/",
+    "https://www.niigata-nippo.co.jp/articles/-/886945",
+    "https://prtimes.jp/main/html/rd/p/000000063.000115319.html",
+    "https://www.kaijipress.com/person/logbook/2025/07/194315/",
+    "https://bizzine.jp/news/detail/11851",
+    "https://www.tsuneishi-g.jp/news/topics/shipbuilding/",
+    "https://ja.wikipedia.org/wiki/常石三保造船",
+    "https://ja.wikipedia.org/wiki/新潟造船"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "常石三保造船 三崎工場 X 投稿",
+   "results": [
+    "https://www.tsuneishi.co.jp/miho/company/factory/misaki/",
+    "https://x.com/Kaiji_Press/status/2127160547066155326",
+    "https://www.tsuneishi.co.jp/miho/",
+    "https://www.tsuneishi-g.jp/news/press/2025/07/28170/",
+    "https://www.kaijipress.com/news/shipbuilding/2025/11/196979/",
+    "https://prtimes.jp/main/html/rd/p/000000063.000115319.html",
+    "https://x.com/Kaiji_Press/status/1985841647733915725",
+    "https://www.instagram.com/p/DSum9mwAWUM/",
+    "https://ja.wikipedia.org/wiki/常石三保造船",
+    "https://www.kaijipress.com/news/shipbuilding/2026/10/205054/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,1200 @@
+{
+ "name": "Oberlin Filter Company",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信失敗",
+ "researched_at": "2026-12-04T00:49:47.090266+00:00",
+ "official_url": "https://www.oberlinfilter.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$354,000",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "827 Silvernail Rd, Pewaukee, Wisconsin 53072, US",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1964",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve Product Quality | Extend Equipment Life | Reduce Operating Costs",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why do smart manufacturers keep missing this costly problem?",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "as hidden contaminants built up, forcing endless tool changes that killed productivity.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Signature products started tasting wrong",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Once manufacturers discovered what was really attacking their systems, everything changed. An Oberlin Filter didn’t just solve the contamination problem, it helped turn their operations into a profit-generating machine.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "when the real problem was addressed.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "with proper controls.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product quality stabilized permanently",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Oberlin has provided coolant filtration for over 50 years for oil, water-soluble emulsions, and pure synthetics.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reclaim your elemental sulfur, maintaining your chemistry. Select the number of washes to fit your process.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The OLIMIN8R™ is a pressure filter that removes chips and fines that bypass your CNC chip conveyor.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate waste storage, produces easily disposed solids, and allows ships to burn cheaper fuel.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operate fully-automatic filtration up to 40-PSI differential pressure to remove solids from liquids.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Effectively remove salt solids from concentrated and precipitated salt slurries with an Oberlin Filter.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INDUSTRIAL PROCESS WASTEWATER",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solve a large variety of Water-Solid separation problems so you can reach sewage discharge requirements.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "other filtration methods just move your problem around",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See proof of what we removed",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The 4-Stage Process That Can Save You Thousands",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your dirty oil, coolant, or process fluid gets pumped into our pressure chamber",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "40 PSI Pressure Force",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High pressure forces fluid through our filter media - 4X more powerful than gravity filters",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve Product Quality",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve consistent purity and clarity in your products.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "As a family-owned and operated company, we value the relationships we build with our customers, employees, and communities. We take pride in our legacy and look forward to continuing to make filtration systems that really work, bringing solutions to a global clientele.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "At Oberlin Filter, I've discovered more than just a job; it's been a journey of professional growth and personal fulfillment. The genuine sense of camaraderie among colleagues creates a supportive environment where I feel valued and appreciated, not just as an employee, but as a person.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The benefits are great. I'd also like to say that what we build here brings pride to my work, being able to make the perfect equipment and knowing the customers will love it is a very satisfying feeling for me personally.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "It feels like there is promise for my future. My ability to grow within a company is very important to me.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Proudly voted as one of Wisconsin’s Top Workplaces for 14 out of the last 15 years, including 2024.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe our strength lies in our diverse team of professionals, working together to achieve greatness.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our culture values not only the professional but also the personal growth of each team member. Here’s why Oberlin Filter stands out as an employer of choice:",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer competitive wages along with an annual bonus based on the company’s profitability.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Plan for the future with our 401K and profit-sharing retirement accounts.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Pursue your career goals with our tuition reimbursement program.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Insurance Plans:",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide health, dental, vision, short and long-term disability, life and accident insurance, along with a Flexible Spending Account (FSA).",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are fundamentally an engineering-driven enterprise. Our engineers take the helm as project managers, ensuring the performance of your filters from concept to ongoing operation. Their responsibility is to oversee the journey of your order from the drawing board, through the production phase, to the startup, and beyond, always within reach for support.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "At Oberlin, we’re about creating a partnership that starts with our first meeting and extends through the entire lifespan of your investment. Our process is designed to adapt to your unique needs and applications.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "In our introductory meeting, we delve into the heart of your operations. We discuss your goals, learn about your challenges, and introduce you to the tailored approach we take. Our process is flexible, catering to seasoned veterans and newcomers alike.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Your goals are our blueprint. We propose solutions that not only meet your capacity needs but also optimize your footprint and ensure a strong return on investment (ROI). Our dedicated project engineers become your point of contact, bringing full accountability and seamless communication to the table.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "From the building phase to the final runoff, we handle every step with precision. But it doesn’t end there – we’re there for the startup, fine-tuning, and team training to make sure your operations run smoothly.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The ‘Oberlin Process’ isn’t just a phase – it’s a commitment. We offer unlimited phone support, after-hours assistance, on-site visits, performance monitoring, and continuous process improvements.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our teams in Applications, Sales, Engineering, Operations, and Support work in unison to provide you with a comprehensive service experience that stands unrivaled.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We face every challenge with a resilient “Can Do” spirit. Our team members embrace new opportunities with enthusiasm and a forward-thinking mindset. This positivity is contagious and integral to our innovative approach to problem-solving and our dedication to success.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are self-starters, fueled by a deep personal initiative that drives us to achieve excellence. Our passion for growth propels us forward, and our unwavering commitment to success is reflected in the quality of our work and the relationships we build.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our customers are our top priority. We place their satisfaction at the forefront of everything we do, going above and beyond to deliver exceptional experiences. We understand the value of our customers and are dedicated to meeting their needs with diligence and care.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a team in every sense of the word, always prepared to lend a helping hand. Our culture is one of mutual support, extending to our colleagues, customers, and community. We believe in the power of collaboration and the importance of contributing to the success of others.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrity is the foundation of our business. We are committed to doing the right thing, always and without compromise. This means making the right choices, even when they are not the easiest or the most convenient. Our reputation for honesty and ethical behavior is as important as the services we provide.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "At Oberlin, these core values are not just principles – they are practices. We live by them, work by them, and are inspired by them as we continue to strive for excellence in every aspect of our business.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "The journey of the Oberlin Filter Company began with the creation of our first (Olson) Pressure Filter, which was produced under license. This marked our initial first steps into the filtration industry, setting a foundation for innovation and quality.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "This year, we integrated an airbag into our filter design, marking the transition to the higher-pressure Oberlin Pressure Filter. This advancement was a leap forward in our design and engineering capabilities.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "A pivotal year in our history, we officially started operating under the name Oberlin Filter Company, becoming the sole division of Production Service Company. This was a significant milestone that established our independent identity in the market.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "To accommodate our growth and the increasing demand for our products, we moved into a new facility that boasted 25,000 square feet of manufacturing space coupled with 10,800 square feet dedicated to our offices.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "The dawn of a new millennium saw us expand our plant to 43,300 square feet and our office space to 13,000 square feet, a reflection of our growing team and increased production capabilities.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "A testament to our dedication and the quality of our products, we exceeded $20 million in sales, a milestone that underscores our market presence and the trust that customers place in our solutions.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Our international footprint grew even further as we expanded our presence into the markets of Israel and Turkey, reaching out to new industries and sectors.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why do smart manufacturers keep missing this costly problem?",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Once manufacturers discovered what was really attacking their systems, everything changed. An Oberlin Filter didn’t just solve the contamination problem, it helped turn their operations into a profit-generating machine.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Oberlin Hot Oil Filter is the top-performing filter for the world’s largest frying and roasting food manufacturers.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INDUSTRIAL PROCESS WASTEWATER",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most manufacturers are using filtration technology that’s up to 75% less effective, and don’t even know it.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "join 380+ manufacturers",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 global manufacturers",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "To accommodate our growth and the increasing demand for our products, we moved into a new facility that boasted 25,000 square feet of manufacturing space coupled with 10,800 square feet dedicated to our offices.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "The dawn of a new millennium saw us expand our plant to 43,300 square feet and our office space to 13,000 square feet, a reflection of our growing team and increased production capabilities.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "To align with our global expansion and increase in demand, Oberlin Filter's manufacturing headquarters in the USA moved into a new state-of-the-art 97,000 square foot plant.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Oberlin Filter introduces Phil as their friendly spokescharacter a personable representative who helps customers navigate industrial filtration solutions and brings a welcoming face to the company's technical expertise.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/community-involvement/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Process Wastewater Treatment",
+    "url": "https://www.oberlinfilter.com/company/map/",
+    "pass": 1
+   },
+   {
+    "quote": "For over 55 years the Oberlin Filter Company has been guided by the principle: Make Filtration Systems that Really Work. They have an excellent group of experienced engineers, salesmen, designers, welders, plumbers, electricians, servicemen, and laboratory technicians.",
+    "url": "https://www.potatopro.com/companies/oberlin-filter-company",
+    "pass": 3
+   },
+   {
+    "quote": "Subsidiaries and Factory Locations",
+    "url": "https://www.potatopro.com/companies/oberlin-filter-company",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Water Treatment, Food Processing, Sludge Dewatering, Industrial Filtration, Coolant Filtration, Sulfur Recovery, Chemical Separations, Hot Oil Filtration, Maritime Scrubber",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are an engineering company. Our engineers are your project managers and are responsible to you for the filter’s satisfactory operation. They supervise your order from initial design stage, through production and startup. They are always available for support.",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our goal is to provide better solutions to solid / liquid filtration problems in industrial applications by supplying engineered, reliable, high quality products.",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are an engineering company. Our engineers are your project managers and are responsible to you for the filter's satisfactory operation. They supervise your order from initial design stage, through production and startup. They are always available for support.",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   },
+   {
+    "quote": "Our goal is to provide better solutions to solid / liquid filtration problems in industrial applications by supplying engineered, reliable, high quality products.",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Fortune 500 global manufacturers",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a family-owned and operated company, we value the relationships we build with our customers, employees, and communities. We take pride in our legacy and look forward to continuing to make filtration systems that really work, bringing solutions to a global clientele.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "See What Our Employees Are Saying",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "I really do love my job here because of how Oberlin treats its employees. It's the best place I've ever worked! And I've worked for a few other big companies in the area that were \"supposed\" to be good to work for.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Pleasant atmosphere, great people, company takes care of its employees.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "As an employee of Oberlin Filter Company I feel like part of the family when it comes to being a small part of the big picture.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "I like that Oberlin is very open to new ideas and strives to make the employees feel welcome and a chance to grow into the company. The direction Oberlin is taking is very positive for the community and employees.",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of our strategy to serve our customers on a global scale, we established Oberlin Filter Ltd in Newton Aycliffe, Co. Durham, England, signifying our first major international expansion.",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Oberlin Filter Ltd. was founded as a subsidiary of Oberlin Filter Company in 1999 to further develop their market in the United Kingdom, Ireland and throughout Europe including the Netherlands, Belgium and France.",
+    "url": "https://www.potatopro.com/companies/oberlin-filter-company",
+    "pass": 3
+   },
+   {
+    "quote": "The Oberlin Filter company has appointed Florigo Industry to become their global agent for the potato part of the Food Industry.",
+    "url": "https://www.potatopro.com/companies/oberlin-filter-company",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company Revenue",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Oberlin Filter Company",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Oberlin Filter Company?",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Oberlin Filter Company have?",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "✆ 866-460-6466 ✉ info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to discuss your unique filtration application and discover the possibilities of an Oberlin Filter.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 1
+   },
+   {
+    "quote": "✆ 866-460-6466 ✉ info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Need more information? Contact Eric Kettenhofen – Human Resources Manager, 262-547-4900 × 215 or email",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "✆ 866-460-6466 ✉ info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "✆ 866-460-6466 ✉ info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "✆ 866-460-6466 ✉ info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/community-involvement/",
+    "pass": 1
+   },
+   {
+    "quote": "info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/community-involvement/",
+    "pass": 1
+   },
+   {
+    "quote": "✆ 866-460-6466 ✉ info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/map/",
+    "pass": 1
+   },
+   {
+    "quote": "info@oberlinfilter.com",
+    "url": "https://www.oberlinfilter.com/company/map/",
+    "pass": 1
+   },
+   {
+    "quote": "info@oberlinfilter.com",
+    "url": "https://www.potatopro.com/companies/oberlin-filter-company",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Oberlin Filter Company – Clean Liquids. Dry Solids. — Oberlin makes a quality filter and a reasonable price but the icing on the cake was the government funding they helped us find to subsidize the cost of the filter.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company – Clean Liquids. Dry Solids. — While other filtration methods just move your problem around, creating wet, messy sludge that brings disposal headaches and compliance nightmares, the Oberlin Filter takes your contaminated particles and transforms them into something valuable: a dry filter cake. See proof of what we removed from your contaminated fluids instantly.",
+    "url": "https://www.oberlinfilter.com/es/",
+    "pass": 3
+   },
+   {
+    "quote": "Find Representative – Oberlin Filter Company — \"The results were immediate; the tools did not clog, per shift filter changes went away due to a roll of filter paper in the OLIMINI8R last 2-3 months and tank cleanings went from every 30 days to 180 days. Even our Operators are impressed with how easy the controls are to use and maintain. The OLIMIN8R has significantly improved our operations, saved",
+    "url": "https://www.oberlinfilter.com/find-representative/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company – Clean Liquids. Dry Solids. — The secret to our filtration isn’t just removing particles, it’s what happens to them next. While other filtration methods just move your problem around, creating wet, messy sludge that brings disposal headaches and compliance nightmares, the Oberlin Filter takes your contaminated particles and transforms them into something valuable: a dry fil",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company | Filtering System ManufacturersOberlin Filter Company USA (@oberlinfilterus) - InstagramOberlin Filter Company - LinkedInOberlin Filter Company USA | Pewaukee WI - FacebookOberlin Filter Company, USA Employee Directory, Headcount ... — Oberlin Filter provides a variety of filtration equipment and filtration systems. We offer cartridge filtration, membrane filtration, air fi",
+    "url": "https://filteringsystems.com/oberlin-filter-company/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company USA (@oberlinfilterus) - Instagram — 74 Followers, 29 Following, 59 Posts - Oberlin Filter Company USA (@oberlinfilterus) on Instagram: \"Completely automated filtration systems that provide Clean Liquids and Dry Solids using the Oberlin pressure filter.\"",
+    "url": "https://www.instagram.com/oberlinfilterus/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company - LinkedIn — Oberlin Filter Company | 1,868 followers on LinkedIn. Automated Filtration Systems, Made for Manufacturing. Runs clean. Runs long. USA-built. Trusted globally since 1964. | Oberlin Filter Company ...",
+    "url": "https://www.linkedin.com/company/oberlinfiltercompany",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company – Clean Liquids. Dry Solids. — An Oberlin Filter didn’t just solve the contamination problem, it helped turn their operations into a profit-generating machine. ROI appeared in 6-12 months as hidden costs finally came to the surface. Equipment started lasting 3-5x longer once contaminants were filtered. Downtime was slashed as machines ran without “random” breakdowns.",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company — At Oberlin Filter Company, we have upheld a singular vision for over 60 years: to engineer filtration systems that just really work. Our heritage is built upon a team of highly skilled professionals—comprising engineers, sales experts, designers, welders, plumbers, electricians, servicemen, and lab technicians. We collaborate closely with our customers to tailor the optima",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company - PotatoPro — Aug 14, 2026 · The Oberlin Filter Company offers filtration solutions and filtration media. Their portfolio includes filter units suitable for filtration of frying oil.",
+    "url": "https://www.potatopro.com/companies/oberlin-filter-company",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company - IMTS — Clean liquids. Dry solids. Oberlin Filter Company builds automated pressure filtration systems that pull up to 99.99% of solids from coolant, hot oil, and process wastewater, down to 1 micron, then discharge a dry filter cake instead of wet sludge. Oberlin is the Authority in Pressure Filtration since 1964.",
+    "url": "https://directory.imts.com/8_0/exhibitor/00003969/Oberlin-Filter-Company/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company – Clean Liquids. Dry Solids. — The secret to our filtration isn’t just removing particles, it’s what happens to them next. While other filtration methods just move your problem around, creating wet, messy sludge that brings disposal headaches and compliance nightmares, the Oberlin Filter takes your contaminated particles and transforms them into something valuable: a dry ...",
+    "url": "https://www.oberlinfilter.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company — Oberlin Filter’s innovation and quality have crossed continents, establishing a robust presence internationally. Our manufacturing facilities in England and Germany not only craft our filters but also offer comprehensive sales, design, manufacturing, and service support across Europe.",
+    "url": "https://www.oberlinfilter.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company Filtering Through Time - YouTube — Jan 2, 2024 · Through each era, Oberlin Filter Company has remained dedicated to innovation, quality, and customer service.",
+    "url": "https://www.youtube.com/watch?v=kqqtlbG5p_w",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company Revenue, Funding & Valuation — Oberlin Filter Company has revenue of $21,600,000, estimated valuation of $69,100,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company – Competitor List & Expansion Signals –… — Discover Oberlin Filter Company's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/oberlin-filter-company",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company, USA Information - RocketReachOberlin Filter Company: Revenue, Competitors, AlternativesOberlin - Overview, News & Similar companies | ZoomInfo.comOberlin Filter Company - Crunchbase Company Profile & FundingOberlin Filter Company – Clean Liquids. Dry Solids. — Oberlin Filter Company, USA is a Manufacturing, Machinery Manufacturing, and Manufacturing General company located ",
+    "url": "https://rocketreach.co/oberlin-filter-company-usa-profile_b5c16d03f42e08f1",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company: Revenue, Competitors, Alternatives — Oberlin Filter Company top competitors are Girbau North America, Rite-Hite Corporation and In-Place Machining Company and they have annual revenue of $35.3M and 100 employees.",
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Oberlin Filter Company - LinkedIn Oberlin Filter Company has always been guided by one thought: making filters that really work. We have an excellent group of experienced engineers, salesmen, designers, welders, plumbers ...",
+    "url": "https://www.linkedin.com/company/oberlinfiltercompany",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company - LinkedIn Oberlin Filter Company | 1,871 followers on LinkedIn. Automated Filtration Systems, Made for Manufacturing. Runs clean. Runs long. USA-built. Trusted globally since 1964. | Oberlin Filter Company has always been guided by one thought: making filters that really work. We have an excellent group of experienced engineers, salesmen, designers, welders, plumbers, elect",
+    "url": "https://uk.linkedin.com/company/oberlinfiltercompany",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company, USA - LinkedIn Oberlin Filter Company, USA | 199 followers on LinkedIn. Dry Solid and Clean Liquid, the most prestigious filtration system for wide range of application, offered by Oberlin Filter, USA",
+    "url": "https://www.linkedin.com/company/oberlin-filter-company-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company | LinkedIn Oberlin Filter Company | 1.871 Follower:innen auf LinkedIn. Automated Filtration Systems, Made for Manufacturing. Runs clean. Runs long. USA-built. Trusted globally since 1964. | Oberlin Filtersysteme - Über 40 Jahre Erfahrung Oberlin beliefert seit über 40 Jahren die Industrie mit vollautomatischen Filtersystemen. Heute vertrauen bereits mehr als 2000 Kunden auf ",
+    "url": "https://de.linkedin.com/company/oberlinfiltercompany",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas L. Oberlin - President at Oberlin Filter Company ...Oberlin Filter Company, USA Management Team | Org ChartOberlin Filter Company USA - Leadership Team | The OrgMike Ignatowski - Retired at Oberlin Filter Company, USA ...Oberlin Filter Company, USA Employee Directory, Headcount ... President at Oberlin Filter Company · Experience: Oberlin Filter Company · Education: UW Madison-BS, Purdue-Ph",
+    "url": "https://www.linkedin.com/in/thomas-l-oberlin-7a310216",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Oberlin Filter Company USA | Pewaukee WI - FacebookOberlin Filter Ltd | Newton Aycliffe - FacebookOberlin Filter Company - FacebookOberlin Filter Co. - FacebookOberlin Filter - Coolant Filtration Systems - FacebookOberlin Filter Company can... - Oberlin Filter Company USAOberlin Filter | Eschweiler - Facebook Sep 16, 2026 · Oberlin Filter Company USA, Pewaukee. 252 followers · 4 were here. We buil",
+    "url": "https://www.facebook.com/OberlinFilterUS/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Ltd | Newton Aycliffe - FacebookOberlin Filter Company - FacebookOberlin Filter Co. - FacebookOberlin Filter - Coolant Filtration Systems - FacebookOberlin Filter Company can... - Oberlin Filter Company USAOberlin Filter | Eschweiler - Facebook Oberlin Filter Ltd, Newton Aycliffe. 53 followers · 3 talking about this · 2 were here. Bespoke automatic filtration equipment for water or ",
+    "url": "https://www.facebook.com/oberlinfilteruk/",
+    "pass": 3
+   },
+   {
+    "quote": "Oberlin Filter Company - Facebook Oberlin Filter Company",
+    "url": "https://www.facebook.com/Oberlin-Filter-Company-417585025266776/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.oberlinfilter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/company/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/company/community-involvement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/company/map/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/wp-content/uploads/2023/11/396719594_816079090315733_5152461889769081460_n.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/wp-content/uploads/2023/08/Generations.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/wp-content/uploads/2023/11/2b03d6_070947774b784ddca46c9049527f2250mv2.jpg.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/wp-content/uploads/2023/11/2b03d6_98a0e90e05da4a2fb8059dbbee303439mv2_d_3823_3001_s_4_2.jpg.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.oberlinfilter.com/wp-content/uploads/2023/11/Dedicated-Support.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/oberlin-filter-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.oberlin-filter.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://filteringsystems.com/oberlin-filter-company/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/oberlinfilterus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.oberlin-filter.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.potatopro.com/companies/oberlin-filter-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/oberlinfiltercompany_case-study-success-before-oberlin-filter-activity-7242930257777860608-lSmj",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/oberlin-filter-quickest-roi-unbeatable-performance-dr-kalyan-roy?articleId=6289509007895953408",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/oberlin-filter-company",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/oberlin-filter-company-usa-profile_b5c16d03f42e08f1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Oberlin_Filter_Company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/oberlinfiltercompany",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/oberlinfiltercompany",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/oberlin-filter-company-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/oberlinfiltercompany",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OberlinFilterUS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/oberlinfilteruk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Oberlin-Filter-Company-417585025266776/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/thomas-l-oberlin-7a310216",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Oberlin Filter Company 日本 導入",
+   "results": [
+    "https://www.oberlinfilter.com/",
+    "https://www.oberlinfilter.com/es/",
+    "https://jp.linkedin.com/company/oberlin-filter-ltd",
+    "https://www.oberlin-filter.de/",
+    "https://jp.linkedin.com/company/oberlin-filter-gmbh",
+    "https://oberonjp.co.jp/",
+    "https://chiyoda-trade.co.jp/products_cat/filter/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oberlin Filter Company 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.oberlinfilter.com/find-representative/",
+    "https://www.oberlinfilter.com/",
+    "https://filteringsystems.com/oberlin-filter-company/",
+    "https://www.instagram.com/oberlinfilterus/",
+    "https://www.linkedin.com/company/oberlinfiltercompany",
+    "https://www.facebook.com/OberlinFilterUS/",
+    "https://leadiq.com/c/oberlin-filter-company-usa/5dc377df1b6efee6927a8f93/employee-directory"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oberlin Filter Company Japan",
+   "results": [
+    "https://www.oberlinfilter.com/",
+    "https://www.oberlinfilter.com/company/",
+    "https://www.oberlin-filter.de/",
+    "https://www.potatopro.com/companies/oberlin-filter-company",
+    "https://directory.imts.com/8_0/exhibitor/00003969/Oberlin-Filter-Company/",
+    "https://en.industryarena.com/oberlin-filter",
+    "https://filteringsystems.com/oberlin-filter-company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oberlin Filter Company manufacturing customer case study",
+   "results": [
+    "https://www.oberlinfilter.com/",
+    "https://www.oberlinfilter.com/company/",
+    "https://www.linkedin.com/posts/oberlinfiltercompany_case-study-success-before-oberlin-filter-activity-7242930257777860608-lSmj",
+    "https://www.linkedin.com/pulse/oberlin-filter-quickest-roi-unbeatable-performance-dr-kalyan-roy?articleId=6289509007895953408",
+    "https://www.youtube.com/watch?v=kqqtlbG5p_w",
+    "https://flexicon.com/wp-content/uploads/2026/08/TFC_S-0223_Oberlin-Filter-Case-Study.pdf",
+    "https://aycliffefabrications.co.uk/testimonials.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oberlin Filter Company white label OR reseller OR partner program",
+   "results": [
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.progress.com/partners",
+    "https://www.daniel-one.com/create-reseller-channel-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oberlin Filter Company founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/oberlin-filter-company-revenue",
+    "https://compworth.com/company/oberlin-filter-company",
+    "https://rocketreach.co/oberlin-filter-company-usa-profile_b5c16d03f42e08f1",
+    "https://growjo.com/company/Oberlin_Filter_Company",
+    "https://www.zoominfo.com/c/oberlin-filter-co/49742826",
+    "https://www.crunchbase.com/organization/oberlin-filter-company",
+    "https://www.oberlinfilter.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Oberlin Filter Company",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/MAGI-2",
+    "https://note.com/tag/php2shell",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kentabright",
+    "https://note.com/beelog/n/n5ae20e224565?hl=en",
+    "https://note.com/osirius3150/n/n164c9a6f7cf8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Oberlin Filter Company",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Oberlin Filter Company",
+   "results": [
+    "https://www.linkedin.com/company/oberlinfiltercompany",
+    "https://uk.linkedin.com/company/oberlinfiltercompany",
+    "https://www.linkedin.com/company/oberlin-filter-company-usa",
+    "https://de.linkedin.com/company/oberlinfiltercompany",
+    "https://in.linkedin.com/showcase/oberlinfilter/",
+    "https://uk.linkedin.com/company/oberlin-filter-ltd",
+    "https://mx.linkedin.com/in/jbekris"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Oberlin Filter Company",
+   "results": [
+    "https://www.facebook.com/OberlinFilterUS/",
+    "https://www.facebook.com/oberlinfilteruk/",
+    "https://www.facebook.com/Oberlin-Filter-Company-417585025266776/",
+    "https://www.facebook.com/Oberlin-Filter-Co-219210951571232/",
+    "https://www.facebook.com/OberlinFilterUS/videos/oberlin-filter-coolant-filtration-systems/246190290067268/",
+    "https://www.facebook.com/OberlinFilterUS/posts/oberlin-filter-company-can-design-and-manufacture-equipment-for-all-of-your-flui/794342649156044/",
+    "https://www.facebook.com/OberlinFilterGmbH/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oberlin Filter Company note 社長",
+   "results": [
+    "https://www.oberlinfilter.com/company/",
+    "https://www.oberlinfilter.com/",
+    "https://www.linkedin.com/in/thomas-l-oberlin-7a310216",
+    "https://rocketreach.co/oberlin-filter-company-usa-management_b5c16d03f42e08f1",
+    "https://theorg.com/org/oberlin-filter-company/teams/leadership-team",
+    "https://www.linkedin.com/in/mike-ignatowski-b0892111",
+    "https://leadiq.com/c/oberlin-filter-company-usa/5dc377df1b6efee6927a8f93/employee-directory"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Oberlin Filter Company X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

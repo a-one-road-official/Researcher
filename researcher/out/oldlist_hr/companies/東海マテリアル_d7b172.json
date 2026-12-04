@@ -1,0 +1,653 @@
+{
+ "name": "東海マテリアル",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T00:38:53.167302+00:00",
+ "official_url": "http://www.tokai-material.co.jp/",
+ "identified_by": "search:ddgs:google:東海マテリアル",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2003年6月13日 （創業 1919年8月)",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "101名 (2024年12月現在)",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒276-0047千葉県八千代市吉橋1095-6\n                                Tel:047-450-2831 Fax:047-450-8547 総務・製造部：TEL:047-450-2831／販売部：\n                                Tel:047-450-8511 研究開発部：Tel:047-450-2831／品質保証部：Tel:047-450-2831",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "千葉県 八千代市 吉橋 1095-6 チバケン ヤチヨシ ヨシハシ 1095-6",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "93億6000万円 前年比 ▲34.15%",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "2023/10/1付 東海運輸株式会社 代表取締役社長 増田 浩文（代表取締役社長）",
+    "url": "http://www.tokai-material.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、東海カーボン株式会社摩擦材事業部販売部との営業統合を解消しました",
+    "url": "http://www.tokai-material.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、東海カーボン株式会社摩擦材事業部販売部と営業統合しました",
+    "url": "http://www.tokai-material.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は､エムケーカシヤマ株式会社へ｢四輪補修市場向けブレーキ関連製品の製造･販売に関する事業｣を譲渡する契約を結びました",
+    "url": "http://www.tokai-material.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、日立化成工業株式会社並びに同社の子会社である日本ブレーキ工業株式会社から産業用摩擦材の事業を譲り受ける契約を結びました",
+    "url": "http://www.tokai-material.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は１９１９年に摩擦材製造販売会社として創業し、２００３年より東海カーボングループ傘下の東海マテリアル株式会社として新たに発足",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "住友電気工業株式会社から鉄道・産業用パッド事業を譲受",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "日立化成工業株式会社並びに同社の子会社である日本ブレーキ工業株式会社から産業用摩擦材事業を譲受",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、東海カーボン株式会社摩擦材事業部販売部との営業統合を解消しました",
+    "url": "http://www.map-com.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、東海カーボン株式会社摩擦材事業部販売部と営業統合しました",
+    "url": "http://www.map-com.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は､エムケーカシヤマ株式会社へ｢四輪補修市場向けブレーキ関連製品の製造･販売に関する事業｣を譲渡する契約を結びました",
+    "url": "http://www.map-com.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、日立化成工業株式会社並びに同社の子会社である日本ブレーキ工業株式会社から産業用摩擦材の事業を譲り受ける契約を結びました",
+    "url": "http://www.map-com.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社 is a company headquartered in Chiba, Japan. For FY2025 it reported capital of ¥250 million, total assets of ¥1.22 billion, net assets of ¥728.84 million (equity ratio 59.9%). Net assets fell from ¥1.08 billion in FY2024.",
+    "url": "https://firmnavi.com/en/companies/cn-6040001021028",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社は千葉県八千代市に本社を置く企業です",
+    "url": "https://firmnavi.com/companies/cn-6040001021028",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社の会社情報・決算公告 | 官報決算データベース",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社の会社情報・決算公告",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東海カーボン株式会社(9)",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東海カーボン株式会社の子会社・関連会社一覧",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区北青山一丁目2番3号",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東京都江東区森下五丁目12番7号",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社の商号または名称変更履歴",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社の本店又は主たる事務所の所在地の変更情報",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "当社は、日立化成工業株式会社並びに同社の子会社である日本ブレーキ工業株式会社から産業用摩擦材の事業を譲り受ける契約を結びました",
+    "url": "http://www.tokai-material.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三菱マテリアル㈱の子会社、4社合併にて三菱マテリアル建材㈱に変更",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "日立化成工業株式会社並びに同社の子会社である日本ブレーキ工業株式会社から産業用摩擦材事業を譲受",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、日立化成工業株式会社並びに同社の子会社である日本ブレーキ工業株式会社から産業用摩擦材の事業を譲り受ける契約を結びました",
+    "url": "http://www.map-com.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル: Financials, Revenue & Company Profile | Firmnavi",
+    "url": "https://firmnavi.com/en/companies/cn-6040001021028",
+    "pass": 3
+   },
+   {
+    "quote": "東海カーボン株式会社の子会社・関連会社一覧",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "子会社・関連会社一覧を見る(全9社)",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ホーム｜東海マテリアル — 東海マテリアルはレジン系摩擦材のパイオニアとして100年の歴史の中で培ったノウハウと技術力を基盤に産業界の発展を支えています。 世界の産業に貢献する製品づくりを通じ自分の確かな成長を実感できる職場で 一緒にチャレンジしてみませんか？",
+    "url": "http://www.tokai-material.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜東海マテリアルホーム｜東海マテリアルFC MATERIAL | MK KASHIYAMA導入事例 | ジャパンマテリアル住友重機械マテリアルソリューションズ - Wikipedia株式会社マテリアル東海｜岐阜県下呂市 — 当社は1919年に摩擦材製造販売会社として創業し、2003年より東海カーボングループ傘下の東海マテリアル株式会社として新たに発足。レジン系摩擦材のパイオニアとして、100年にわたる歴史の中で培ってきた材料開発の豊富なノウハウと高い技術力を基盤に、産業用ロボット機械・建設運搬機械 ... 世界の産業に貢献する製品づくりを通じ、 自分の確かな成長を実感できる職場で 一緒にチャレンジしてみませんか？ 東海マテリアルは､レジン系摩擦材のパイオニアとして､100年にわたる歴史の中で培ってきたノウハウと高い技術力を基盤に、産業界の発展を支えています。 これからは ... 東",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ホーム｜東海マテリアル — 世界の産業に貢献する製品づくりを通じ、 自分の確かな成長を実感できる職場で 一緒にチャレンジしてみませんか？ 東海マテリアルは､レジン系摩擦材のパイオニアとして､100年にわたる歴史の中で培ってきたノウハウと高い技術力を基盤に、産業界の発展を支えています。 これからは ...",
+    "url": "http://www.map-com.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "FC MATERIAL | MK KASHIYAMA — 東海マテリアル（株）から事業譲受し2019年よりスタートしたFC Material。三菱マテリアル建材−東海マテリアルと長年に渡り使用されてきた材質を使用。 バスやトラックなど、大型車を中心としたOE実績もある安心の製品です。",
+    "url": "https://www.mk-kashiyama.com/product/fc-material",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜東海マテリアルホーム｜東海マテリアル2026年11月26日～11月27日東京ビッグサイトにて開催 | ケミカルマテリ...東京材料株式会社株式会社マテリアル東海｜岐阜県下呂市東海カーボン株式会社 — 当社は1919年に摩擦材製造販売会社として創業し、2003年より東海カーボングループ傘下の東海マテリアル株式会社として新たに発足。レジン系摩擦材のパイオニアとして、100年にわたる歴史の中で培ってきた材料開発の豊富なノウハウと高い技術力を基盤に、産業用ロボット機械・建設運搬機械 ... 自分の確かな成長を実感できる職場で 一緒にチャレンジしてみませんか？ 東海マテリアルは､レジン系摩擦材のパイオニアとして､100年にわたる歴史の中で培ってきたノウハウと高い技術力を基盤に、産業界の発展を支えています。 ケミカルマテリアルJapanは社会基盤を支える化学の力を発信するユーザーとメーカーを",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ホーム｜東海マテリアル — 自分の確かな成長を実感できる職場で 一緒にチャレンジしてみませんか？ 東海マテリアルは､レジン系摩擦材のパイオニアとして､100年にわたる歴史の中で培ってきたノウハウと高い技術力を基盤に、産業界の発展を支えています。",
+    "url": "http://www.map-com.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜東海マテリアル[3D Laser Measurement Case Study] Manufacturing Industry 東海 ...Lean Manufacturing Case Studies | TXM Lean Solutions — 当社は1919年に摩擦材製造販売会社として創業し、2003年より東海カーボングループ傘下の東海マテリアル株式会社として新たに発足。レジン系摩擦材のパイオニアとして、100年にわたる歴史の中で培ってきた材料開発の豊富なノウハウと高い技術力を基盤に、産業用ロボット機械・建設運搬機械 ... We would like to introduce a case where our \"3D laser measurement\" was utilized for calculating the volume of wood chips. The ",
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル: Financials, Revenue & Company Profile | Firmnavi — 東海マテリアル株式会社 is a company headquartered in Chiba, Japan. For FY2025 it reported total assets of ¥1.22 billion, net assets of ¥728.84 million (equity ratio 59.9%). Net assets fell from ¥1.08 billion in FY2024.",
+    "url": "https://firmnavi.com/en/companies/cn-6040001021028",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアルの決算・売上・資本金｜官報決算公告データ | Firmnavi — 東海マテリアル株式会社は千葉県八千代市に本社を置く企業です。2025年度の資本金は2.5 億円、総資産は12.17 億円、純資産は7.29 億円（自己資本比率59.9%）です。純資産は2024年度の10.77 億円から減っています。",
+    "url": "https://firmnavi.com/companies/cn-6040001021028",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社 | 決算公告（2026年3月16日掲載） | 開示ワイ... — Mar 16, 2026 · 東海マテリアル株式会社 決算公告 2025年12月期 企業ページを見る → 決算末日 2025年12月31日 代表者（公告記載） 取締役社長 真先 隆史 製造業 ・ 千葉県 当期純利益 3.5億円 赤字拡大 利益剰余金 3.3億円 51.4%",
+    "url": "https://kaijiwire.jp/kokoku/01a08c50-70ea-7be9-a781-315fdd3e051c",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社の会社情報・決算公告 | 官報決算データベース — Jul 6, 2026 · 東海マテリアル株式会社の会社情報を掲載しています。最新の2025年12月期決算は純利益 3億4843万6000円、利益剰余金3億2883万7000円、総資産12億1671万円です。社会保険被保険者数は93人です。親会社は東海カーボン株式会社で、グループ内の子会社9社も確認できます。所在地は千葉県八千代市吉橋 ...",
+    "url": "https://catr.jp/companies/89356/88",
+    "pass": 3
+   },
+   {
+    "quote": "東海マテリアル株式会社 2025年度決算公告（2025年12月期）・親会社・... — Dec 31, 2025 · 2026年3月16日に発表された東海マテリアル株式会社の2025年度決算公告は、純利益 3億4843万6000円、利益剰余金3億2883万7000円、総資産12億1671万円。親会社は東海カーボン株式会社で、グループ内の子会社9社も確認できます。所在地は千葉県八千代市吉橋1095番地6で、代表者は真先 隆史さんです。",
+    "url": "https://catr.jp/companies/89356/88/settlements/af4c8/446964",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "東海マテリアル: Financials, Revenue & Company Profile | Firmnavi",
+    "url": "https://firmnavi.com/en/companies/cn-6040001021028",
+    "pass": 3
+   },
+   {
+    "quote": "Automated check based on public data from the Official Gazette and the National Tax Agency. Verify primary sources before making credit or business decisions.",
+    "url": "https://firmnavi.com/en/companies/cn-6040001021028",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "東海マテリアル株式会社 2024年度決算公告 千葉県八千代市 東海カーボ... 官報決算データベース (@kessan_db). 257 views. 東海マテリアル株式会社 2024年度決算公告 千葉県八千代市 東海カーボン (証券コード: 5301) の関連会社 純利益： 2億2,352万2,000円 (赤字転換) 利益剰余金：6億7,727万4,000円 (前期比 40.16%) 総資産：15億1,591万円 (前期比 25.58%)",
+    "url": "https://x.com/kessan_db/status/1903425139695399327",
+    "pass": 3
+   },
+   {
+    "quote": "官報決算データベース on X: \"東海マテリアル株式会社 2025年度決算公... 2026年3月16日に発表された東海マテリアル株式会社の2025年度決算公告は、純利益 3億4843万6000円、利益剰余金3億2883万7000円、総資産12億1671万円。親会社は東海カーボン株式会社で、グループ内の子会社9社も確認できます。所在地は千葉県八千代市吉橋1095番地6で、代表者は真先 隆史さんです。",
+    "url": "https://x.com/kessan_db/status/2034260669516898691",
+    "pass": 3
+   },
+   {
+    "quote": "官報決算データベース on X: \"東海マテリアル株式会社 2025年度決算公... Mar 18, 2026 · 2026年3月16日に発表された東海マテリアル株式会社の2025年度決算公告は、純利益 3億4843万6000円、利益剰余金3億2883万7000円、総資産12億1671万円。親会社は東海カーボン株式会社で、グループ内の子会社9社も確認できます。所在地は千葉県八千代市吉橋1095番地6で、代表者は真先 隆史さんです。",
+    "url": "https://x.com/kessan_db/status/2034260669516898691",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "takashi masaki - 東海マテリアルのCEO | LinkedIn 東海マテリアルのCEO · 職歴: 東海マテリアル · 場所: 1350021。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでtakashi masakiさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/takashi-masaki-368a143b4",
+    "pass": 3
+   },
+   {
+    "quote": "石川 滋 - 東海マテリアル（株） - 営業職 | LinkedIn 東海マテリアル（株） - 営業職 · 職歴: 東海マテリアル（株） · 場所: 茅ヶ崎。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで石川 滋さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/滋-石川-74b46a21a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "MK - 先日発表致しました東海マテリアル様からのアフターマーケット事... Jan 30, 2019 · 先日発表致しました東海マテリアル様からのアフターマーケット事業譲受により、TOKAI MATERIALブランドは4月1日より、FC MAERIALとブランド名を変更し、東海マテリアル様の既存流通にて引き続き販売を行ってまいります。...",
+    "url": "https://www.facebook.com/mk.kashiyama.corp/photos/先日発表致しました東海マテリアル様からのアフターマーケット事業譲受によりtokai-materialブランドは４月１日よりfc-maerialとブランド名を変更/281065715896126/",
+    "pass": 3
+   },
+   {
+    "quote": "マテリアル - material - FacebookFacebook - log in or sign upLog Into Facebook下記の通り、弊社エムケーカシヤマ株式会社は東海... - MK KASHIYAMA ...東海スマート企業グループ（株） - \\東海スマートFacebook中の人が伝...株式会社マテリアル - Facebook Oct 1, 2026 · マテリアル - material. 196 followers. 名古屋の移動型レコードショップです。 Create an account or log into Facebook. Connect with friends, family and other people you know. Share photos and videos, send messages and get updates. Log",
+    "url": "https://www.facebook.com/materialofficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tokai-material.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tokai-material.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%8F%8B%E9%87%8D%E6%A9%9F%E6%A2%B0%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.map-com.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.map-com.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chemmate.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Maglev",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2001577579/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zetexa.com/en/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.huawei.com/eplusmeta/en/web/worldwide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/channelpartners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/en/companies/cn-6040001021028",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/companies/cn-6040001021028",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaijiwire.jp/kokoku/01a08c50-70ea-7be9-a781-315fdd3e051c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/89356/88",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kessan_db/status/1903425139695399327",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2034260669516898691",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/takashi-masaki-368a143b4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/滋-石川-74b46a21a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mk.kashiyama.corp/photos/先日発表致しました東海マテリアル様からのアフターマーケット事業譲受によりtokai-materialブランドは４月１日よりfc-maerialとブランド名を変更/281065715896126/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/materialofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/takashi-masaki-368a143b4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2034260669516898691",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東海マテリアル",
+   "results": [
+    "http://www.tokai-material.co.jp/",
+    "http://www.map-com.jp/works/",
+    "http://www.tokai-material.co.jp/company.html",
+    "https://www.m-tokai.co.jp/company/",
+    "https://compalyze.co.jp/company/6040001021028",
+    "https://www.mk-kashiyama.com/product/fc-material",
+    "http://www.m-tokai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海マテリアル 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/住友重機械マテリアルソリューションズ",
+    "http://www.tokai-material.co.jp/",
+    "http://www.tokai-material.co.jp/company.html",
+    "http://www.map-com.jp/works/",
+    "https://www.mk-kashiyama.com/product/fc-material",
+    "https://jmgs.jp/case",
+    "http://www.m-tokai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海マテリアル 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "東海マテリアル Japan",
+   "results": [
+    "http://www.tokai-material.co.jp/",
+    "http://www.tokai-material.co.jp/company.html",
+    "http://www.map-com.jp/works/",
+    "https://www.chemmate.jp/",
+    "http://www.tokyozairyo.co.jp/",
+    "http://www.m-tokai.co.jp/",
+    "https://www.tokaicarbon.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海マテリアル manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maglev",
+    "http://www.tokai-material.co.jp/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://mono.ipros.com/en/product/detail/2001577579/",
+    "http://www.tokai-material.co.jp/company.html",
+    "https://www.ipros.com/en/product/detail/2001470871/",
+    "https://txm.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海マテリアル white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://zetexa.com/en/reseller",
+    "https://partner.huawei.com/eplusmeta/en/web/worldwide.html",
+    "https://partners.adobe.com/channelpartners/",
+    "https://partners.adobe.com/",
+    "https://www.materialise.com/en/industrial/software/partnerships/reseller",
+    "https://mobimatter.com/reseller-partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海マテリアル founded funding employees revenue",
+   "results": [
+    "https://firmnavi.com/en/companies/cn-6040001021028",
+    "https://firmnavi.com/companies/cn-6040001021028",
+    "https://kaijiwire.jp/kokoku/01a08c50-70ea-7be9-a781-315fdd3e051c",
+    "https://catr.jp/companies/89356/88",
+    "https://catr.jp/companies/89356/88/settlements/af4c8/446964",
+    "https://tracxn.com/d/companies/tae-technologies/__rBhBqa3BmG4RbocqiL1AjryMJRgcUr0vZhk4KSi0kZU",
+    "https://kaijiwire.jp/companies/6040001021028"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 東海マテリアル",
+   "results": [
+    "https://money.note.com/rankings/半導体製造装置/per_desc",
+    "https://money.note.com/rankings/半導体製造装置/dividend_yield_desc",
+    "https://note.com/tisobro/n/n7cc8378b4c7d",
+    "https://note.com/fisco_jp/n/n30d718030786",
+    "https://note.com/fanatic_material/n/nf744e0c8a2b4",
+    "https://note.com/nagoyauniversity/n/n97d772984f79",
+    "https://note.com/umeoil/n/n9e46075c1768"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 東海マテリアル",
+   "results": [
+    "https://x.com/kessan_db/status/1903425139695399327",
+    "https://x.com/kessan_db/status/2034260669516898691",
+    "https://x.com/NihonMaterial",
+    "https://x.com/melt_timer",
+    "https://x.com/TOKAIRIKA",
+    "https://x.com/osakanataro2/status/2054468641798988188",
+    "https://x.com/sino1945"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 東海マテリアル",
+   "results": [
+    "https://jp.linkedin.com/in/takashi-masaki-368a143b4",
+    "https://jp.linkedin.com/in/滋-石川-74b46a21a",
+    "https://www.linkedin.com/company/materialhybridmanufacturing",
+    "https://uk.linkedin.com/jobs/finance-director-jobs-london",
+    "https://au.linkedin.com/company/login-nl",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117",
+    "https://www.linkedin.com/jobs/social-media-manager-jobs-los-angeles-ca"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 東海マテリアル",
+   "results": [
+    "https://www.facebook.com/mk.kashiyama.corp/photos/先日発表致しました東海マテリアル様からのアフターマーケット事業譲受によりtokai-materialブランドは４月１日よりfc-maerialとブランド名を変更/281065715896126/",
+    "https://www.facebook.com/materialofficial/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Tokai.SMART/posts/東海スマートfacebook中の人が伝えるグループ会社紹介シリーズ第3弾株tpマテリアル編こんにちは東海スマート企業グループです6事業28社のグループ会社を持つ/170493089085828/",
+    "https://www.facebook.com/material.jun/",
+    "https://www.facebook.com/mk.kashiyama.corp/posts/下記の通り弊社エムケーカシヤマ株式会社は東海マテリアル株式会社の自動車補修品事業を譲受することとなりました当社は一部海外等oe関連もありますが補修品市場専業メー/265061974163167/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海マテリアル note 社長",
+   "results": [
+    "https://jp.linkedin.com/in/takashi-masaki-368a143b4",
+    "https://compalyze.co.jp/company/6040001021028",
+    "http://www.tokai-material.co.jp/",
+    "http://www.tokai-material.co.jp/company.html",
+    "https://kaijiwire.jp/kokoku/01a08c50-70ea-7be9-a781-315fdd3e051c",
+    "https://www.nikkan.co.jp/articles/view/673955",
+    "https://the-shashi.com/tse/6055/executives/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海マテリアル X 投稿",
+   "results": [
+    "http://www.tokai-material.co.jp/",
+    "http://www.map-com.jp/works/",
+    "http://www.tokai-material.co.jp/company.html",
+    "https://x.com/kessan_db/status/2034260669516898691",
+    "https://x.com/HaiiroMaterial/status/2114697691817279627",
+    "http://www.m-tokai.co.jp/",
+    "https://www.instagram.com/p/DbDTiR9Eo-1/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）"
+ }
+}

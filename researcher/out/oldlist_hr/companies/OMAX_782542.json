@@ -1,0 +1,895 @@
+{
+ "name": "OMAX",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T00:27:07.385618+00:00",
+ "official_url": "https://omaxwatches.com/",
+ "identified_by": "search:ddgs:yahoo:OMAX",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Browse our latest products",
+    "url": "https://omaxwatches.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision You Can Trust—Power Only OEM Delivers",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Guaranteed Quality & Precision",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", the advanced-level software that supports beveled part nesting and offers other enterprise-level optional modules beyond nesting, including quoting, plate inventory management, work order processing, ERP/MRP integration, and much more.",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", which provides best-in-class automatic nesting on a low-cost, subscription basis.",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Compare ProNest and ProNest LT",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Precise, intuitive, quality waterjet cutters - OMAX Waterjet",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PRECISION. POWER. PERFORMANCE. - OMAX WATERJET",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX waterjet systems are the proven choice to help position you and your cutting operation for success. With decades of waterjet industry experience, a focus on innovation, training, and after-sales service, we have your back every step of the way.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX offers free onsite operator training as well as a huge library of operations and maintenance videos.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "All OMAX abrasive waterjet systems use direct-drive pumps. Everything from the largest OMAX to the ProtoMAX effectively uses the same pump technology.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Continuously improving our cutting model based on the latest advancements in research, OMAX leads the world in waterjet control software.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The current 4th Generation Cutting Model builds upon years of real-world data to deliver precise predictability in cutting speeds, taper and jet lag.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "From software installation to cutting methods, our staff is trained to answer any questions you may have. Since OMAX customer support is on-site at our Kent, WA campus, they are trained on the newest technology and the most advanced machining practices pioneered by our engineers.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "組合わせたウォータージェット最小モデルProtoMAX",
+    "url": "https://www.kkjrd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OMAXモデル、MAXIEM モデルと最もコンパクトなProtoMAXのデモ機でウォータージェットの実力を確認できます",
+    "url": "https://www.kkjrd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "More about the OptiMAX product line",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "More about the OMAX product line",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "More about the MAXIEM product line",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "More about the GlobalMAX product line",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "More about the ProtoMAX product line",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Factory Certified Pre-Owned",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX Compatible Program",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Patents & Invention/Improvements",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "ProtoMAX Waterjet FAQs",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "ProtoMAX (4)",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Inside MB Sentinel’s Waterjet Approach to Scaling Secure Package Delivery",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Revolutionizing the Bit and Spur Business with the ProtoMax",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Norsk Titanium Improves Its Manufacturing Process with OMAX Waterjet",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "West Coast Waterjet Maximizes Production with OptiMAX",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Cybersecurity Support",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech built a web-based AI platform using Amazon Bedrock, Claude Opus 4.4, and the Strands Agents SDK, providing a customized dashboard for AI-powered business interactions.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech designed and automated scalable AWS cloud infrastructure for a commission management platform, improving reliability, operational efficiency, and application performance.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Warehouse Management | Scalable AWS Cloud Architecture",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech designed, deployed, and manages a scalable AWS cloud infrastructure for an enterprise warehouse management platform, unifying inventory, order processing, and real-time data.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech modernized Vet Times with scalable architecture, improved UX, DevOps automation, and secure CMS integration for high-performance digital publishing.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Educational Predictive Analytics: Transforming Student Outcomes with EEG and AI",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech used EEG and AI predictive analytics to identify student dropout risks, enabling real-time intervention and transforming educational outcomes.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Low-Code Platform Development and Integration for Enterprise Applications",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Built a scalable low-code enterprise platform using Java EE, Kubernetes, and PostgreSQL, enabling secure integrations and long-term enterprise application support.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Revolutionizing BPMN Processing with AI: ProcessRetina & yFiles Integration",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech built an AI-powered BPMN processing system with ProcessRetina and yFiles integration, converting process images into structured BPMN XML.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech built a digital clinic management app using React, Node.js, and serverless architecture, reducing paperwork by 70% for healthcare providers.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech built an AI-driven lead intelligence system using n8n and LLM automation, reducing manual workload by 98% and improving outbound conversion rates.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech integrated Camunda BPM into a healthcare platform using REST APIs and decision tables, improving workflow visibility and process automation.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Real Products. Real Results.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "We don't just build software, we build things that ship, scale, and move the needle. Here's the proof.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Somax2は、長年にわたってMusic Representationチームで開発された著名なOmaxの多くの子孫の1つであるSomaxから完全に書き直されており、共演即興、作曲、インスタレーションなどのための強力で信頼性のある環境を提供します",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "Somax2は、Ircam - STMSのMusic Representations Teamで誕生したSomaxリアクティブ即興パラダイムの完全に刷新されたバージョンであり、よく知られたOMax即興ソフトウェアの子孫の1つです",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.facebook.com/profile.php?id=61552158505819",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Ref16610LV緑✨NEWデット・最終ランダム品番・日本正規品・保護シール付き＆ブレス未調整・岩手盛岡経由・完品・✨",
+    "url": "https://www.onomax.com/",
+    "pass": 3
+   },
+   {
+    "quote": ")✨・ 小冊子×3冊(・ROLEX OYSUTER・サブマリーナ・日本語説明書等)✨タグ(赤)&",
+    "url": "https://www.onomax.com/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Precision You Can Trust—Power Only OEM Delivers",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OEM parts ensure peak performance, longer machine life, certified quality, and unmatched compatibility for waterjet systems.",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "高級腕時計専門店 ONOMAX – 中野ブロードウェイ3F高級腕時計専門店 ON... — 🗾JAPANな 岩手県盛岡市 から 2010 年製”最終”ランダム な希少ポイント満載 Ref16610LV ・緑みどりサブD 完璧 NEW デット様・ONOMAXに降臨💛💗』 💛💗 新”緑”の🌞夏 💛に💗GO——-—-—💛💗 『NEW・デット・”初代”緑みどりサブちゃん 希少ポ イント 💗2010年当時の日本￥定価タグ＆外箱 BOXに ...",
+    "url": "https://www.onomax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX Water jet parts from OMAX brand waterjets — Discover precision-engineered OEM components for your waterjet system. Maximize performance, reduce downtime, and ensure compatibility with genuine OMAX parts.",
+    "url": "https://marketplace.omax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "authlogin.omax.com — We would like to show you a description here but the site won’t allow us.",
+    "url": "https://authlogin.omax.com/moas/verifyidentity",
+    "pass": 3
+   },
+   {
+    "quote": "The Official Global OMAX Watches Website , Swiss Company — OMAX started out to be one of the \"world's leading watchmakers\" 80 years ago and became Switzerland's most exported watch brand even in the '70s.",
+    "url": "https://omaxwatches.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Precise, intuitive, quality waterjet cutters - OMAX Waterjet — Continuously improving our cutting model based on the latest advancements in research, OMAX leads the world in waterjet control software. The current 4th Generation Cutting Model builds upon years of real-world data to deliver precise predictability in cutting speeds, taper and jet lag.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Omaxウォータージェット | ウォータージェット切断加工機 | 小型ウォ... — OMAXジェットマシニングセンターは、アブレイシブウォータージェット加工機用の最先端のコンピューター制御システムを採用しており、ステンレス鋼からカーボンファイバー、ガラスに至るまで、あらゆるものを高精度、多用途、高速で加工します。",
+    "url": "https://www.kkjrd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX油圧産業 — 30年以上の歴史で培ったOMAXの油圧事業は、高度な制御技術と豊富なラインアップで最適な油圧システムを創造します。",
+    "url": "https://www.omaxhydraulics.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Watches Japan: Premium Timepieces & Trends — Nov 12, 2026 · Discover authentic Omax watches from Japan with premium materials, Japanese Miyota movements, and stylish designs. Find top-rated suppliers, compare features, and click to explore trusted sources for luxury timepieces.",
+    "url": "https://www.accio.com/plp/omax-watches-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Successes | OMAX Waterjet — Featured Customer Success stories from OMAX. See how business owners and managers like yourself have revolutionized their business with waterjet.",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Formation Design Group Case Study: OMAX – OMAX - Customer ... — OMAX partnered with Formation Design Group (Design) to solve key challenges. \"OMAX - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/formation-design-group/case-study/omax-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Omax - Customer Case Study — OMAX partnered with TransMagic (Computer Software) to solve key challenges. \"Omax - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/transmagic/case-study/omax-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Omax Tech — Explore our case studies of successful digital transformations and innovative solutions that have helped businesses grow and thrive.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Waterjet Case Study: The complete package | OMAX Waterjet — Apr 7, 2022 · It has been four years since it purchased the Maxiem 1530 waterjet table by OMAX, an investment Nadine Bolduc, production and facility manager, says was necessary to bring material cutting in-house.",
+    "url": "https://www.omax.com/en/media-center/news-articles/waterjet-case-study-complete-package/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As part of your OMAX purchase, you have total access to OMAX’s superior customer support.",
+    "url": "https://www.omax.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "See how Omax Tech built COMP360, a SaaS sales compensation platform that automates commissions, quotas, and forecasting for scalable revenue ops.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Vortan: Break Language Barriers with Voice-Enabled AI and Real-Time Transcription",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Factory Certified Pre-Owned",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing (26)",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace (2)",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Defense Manufacturing (1)",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "K&W Tool Grows Manufacturing Capabilities with OMAX Waterjet Technology",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Norsk Titanium Improves Its Manufacturing Process with OMAX Waterjet",
+    "url": "https://www.omax.com/en/customer-successes/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Warehouse Management | Scalable AWS Cloud Architecture",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech designed, deployed, and manages a scalable AWS cloud infrastructure for an enterprise warehouse management platform, unifying inventory, order processing, and real-time data.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Global Manufacturing Company | Dynamics 365 Finance & Operations",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Tech implemented Microsoft Dynamics 365 Finance & Operations for a global manufacturer, standardizing multi-entity ERP and accelerating month-end close.",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rx2Go App Case Study: On-Demand Medicine Delivery",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Camunda BPM Integration Case Study",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Caregiving App Development Case Study",
+    "url": "https://omax.tech/case-studies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "SOMAX2ユーザーズガイド｜dsgarage - note（ノート） Jul 29, 2024 · 1. Somax2 for Max 1.1 Somax2の紹介 Somax2は、機械学習、認知メモリー活性化モデル、マルチエージェントアーキテクチャ、エージェントのパッチングと制御のためのフルアプリケーションインターフェース、およびMaxライブラリAPIを使用して、音楽即興演奏および作曲のためのアプリケーションです ...",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "SOMAX2ユーザーズガイド｜dsgarage",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "Somax2は、機械学習、認知メモリー活性化モデル、マルチエージェントアーキテクチャ、エージェントのパッチングと制御のためのフルアプリケーションインターフェース、およびMaxライブラリAPIを使用して、音楽即興演奏および作曲のためのアプリケーションです。これは、内部で選択されたコーパススタイルと展開する外部音楽コンテキストの両方に一貫したリアルタイムの機械即興を提供する生成AIモデルに基づいています。Somax2は、MIDIおよびオーディオ入力、コーパスメモリー、および出力を処理します。このモデルは、少ない設定でエージェントが自律的に音楽家と（お互いに）相互作用することを可能にしますが、その生成プロセスと相互作用戦略の多様な手動制御も許可し、完全に柔軟なスマート楽器として使用することができます。",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "Somax2は、長年にわたってMusic Representationチームで開発された著名なOmaxの多くの子孫の1つであるSomaxから完全に書き直されており、共演即興、作曲、インスタレーションなどのための強力で信頼性のある環境を提供します。MaxとPythonで記述されており、モジュラー型のマルチスレッド実装、複数のワイヤレス相互作用プレイヤー（AIエージェント）、チュートリアルとドキュメントを備えた新しいUIデザイン、および多数の新しい相互作用フレーバーとパラメーターを特徴としています。",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "自己完結型のアプリパッチに加えて、Somax2はMaxライブラリとしても設計されており、多くのソース、プレイヤー、インフルエンサー、レンダラーを必要に応じて含む独自の環境と処理を設計するためのカスタムSomax2パッチをプログラムすることができます。これらの抽象化により、完全なMaxスタイルのプログラミングとワークフローを提供するために実装されており、ユーザーはSomax2アプリケーションと同じ結果を達成できますが、そのモジュラーアーキテクチャのおかげで、カスタムパッチを作成して未見の相互作用と制御の振る舞いを解放することも可能です。",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "このガイドは、Somax2の一般的な哲学とプロセスについて説明し、その後、Somax2のコアオブジェクトを紹介します。Somax2の基本的な使い方をすばやく学ぶために、Somax2フォルダにある「somax2.overview.maxpat」を通して進んでください。",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "詳細な情報、ヘルプ、リソース（デモ、メディア、ディスカッションなど）については、Somax2の研究プロジェクトページ",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "http://repmus.ircam.fr/somax2",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   },
+   {
+    "quote": "macOS 10.13以降 / Windows 10以降",
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Omax Home (@omaxhome) / X Omax Home will be closed Saturday, May 29th and Monday, May 31st, in observance of Memorial Day. We will resume our regular business operations on Tuesday, June 1st. We wish you and your loved ones a happy and healthy Memorial Day weekend!",
+    "url": "https://x.com/omaxhome",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX Watches (@OmaxWatches) / X Montres omax S.A was formed in Geneva, Switzerland, in 1946 with the aim of becoming one of the leading watches companies in the world! #japan #sieko #europe #dubai",
+    "url": "https://x.com/OmaxWatches",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX (@OmaxStaffing) / X Omax Staffing aims to provide professional medical staff to hospitals throughout the United States",
+    "url": "https://x.com/OmaxStaffing",
+    "pass": 3
+   },
+   {
+    "quote": "omax (@aqvamax) / Posts / X Dec 17, 2009 · この投稿をリポストし、その画面を会場内のスタッフに見せるだけ 全5種類の中からお好きなデザインを1枚お選びください。 （※数に限りがある為、無くなり次第終了となります） マンガダイブの詳細およびチケット購⼊は公式サイトにて☞ mangadive.jp",
+    "url": "https://x.com/aqvamax",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "OMAX Technology Brand | LinkedIn OMAX's founders, Dr. John Cheung and Dr. John Olsen, developed and combined new motion control technology and proprietary software to engineer an abrasive waterjet that meets the needs of ...",
+    "url": "https://www.linkedin.com/company/omax-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Autos Ltd. | LinkedIn Omax Autos Ltd. | 23,103 followers on LinkedIn. Passionate about Performance | A name synonymous with performance, Omax Autos Limited is one of the leading manufacturers of Auto components in India. For over four decades, OMAX Autos, with its robust engineering process capabilities, has made a significant presence in the automotive industry Headquartered in Gurgaon, Hary",
+    "url": "https://in.linkedin.com/company/omax-autos-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "OMAX Hydraulics Industrial | LinkedIn OMAX Hydraulics Industrial | 105 followers on LinkedIn. Comprehensive turnkey solutions for hydraulic industrial applications. #HydraulicPress #HydraulicPowerUnit | Welcome to OMAX Hydraulics Industrial, your one-stop shop for high-quality hydraulic systems and custom equipment. With over 35 years of experience in technical engineering, research and developmen",
+    "url": "https://in.linkedin.com/company/omaxhydraulics",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Ferro Alloys Zambia Limited - LinkedIn Omax Ferro Alloys Zambia Limited | 345 followers on LinkedIn. Producing Ferro Alloys from Serenje, Zambia | We are producer of High Grade & Low Phos. Silico Manganese out of Serenje, Zambia",
+    "url": "https://zm.linkedin.com/company/omax-ferro-alloys-zambia-limited",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "OMAX Technology Brand | Kent WA - FacebookOmax Watch Company - FacebookLog Into FacebookFacebook - log in or sign upOmax Watches | Dubai - FacebookOmax Health - FacebookOMAX SHOP - Facebook Nov 13, 2026 · OMAX Technology Brand, Kent. 25,790 followers · 10 talking about this · 536 were here. Established in 1993, OMAX develops and harnesses state-of-the-art technologies to create industry-lea Jul 19",
+    "url": "https://www.facebook.com/OMAXCorporation/",
+    "pass": 3
+   },
+   {
+    "quote": "Omax Watch Company - FacebookLog Into FacebookFacebook - log in or sign upOmax Watches | Dubai - FacebookOmax Health - FacebookOMAX SHOP - Facebook Jul 19, 2017 · Omax Watch Company. 2,754 likes. World's finest men's and women's timepieces for under $160. Log into Facebook to start sharing and connecting with your friends, family, and people you know. Create an account or log into Facebook. Connec",
+    "url": "https://www.facebook.com/omaxwatchcompany/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://omaxwatches.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omaxwatches.com/pages/omax-world",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.onomax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.omax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://authlogin.omax.com/moas/verifyidentity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.omax.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkjrd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omaxhydraulics.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omax.com/en/customer-successes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/formation-design-group/case-study/omax-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/transmagic/case-study/omax-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://omax.tech/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/omaxhome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OmaxWatches",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OmaxStaffing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/omax-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/omax-autos-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/omaxhydraulics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://zm.linkedin.com/company/omax-ferro-alloys-zambia-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OMAXCorporation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/omaxwatchcompany/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aqvamax",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "OMAX",
+   "results": [
+    "https://grokipedia.com/page/Omaxe_Chowk",
+    "https://ja.wikipedia.org/wiki/OMAKE_CHANNEL",
+    "https://www.omax.com/en/",
+    "https://www.omax.com/en/company/",
+    "https://marketplace.omax.com/",
+    "https://omaxwatches.com/",
+    "https://marketplace.omax.com/sso/saml2/login",
+    "https://omaxmicroscope.com/",
+    "https://www.omaxauto.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "OMAX 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "OMAX 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.onomax.com/",
+    "https://marketplace.omax.com/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://authlogin.omax.com/moas/verifyidentity",
+    "https://omega-products.com/international/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OMAX Japan",
+   "results": [
+    "https://omaxwatches.com/",
+    "https://www.omax.com/en/",
+    "https://www.kkjrd.com/",
+    "https://www.omaxhydraulics.com/jp",
+    "https://www.accio.com/plp/omax-watches-japan",
+    "https://www.onomax.com/",
+    "https://www.omax.com/en/products/?ProductLine=OMAX"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OMAX manufacturing customer case study",
+   "results": [
+    "https://www.omax.com/en/customer-successes/",
+    "https://www.casestudies.com/company/formation-design-group/case-study/omax-customer-case-study",
+    "https://www.casestudies.com/company/transmagic/case-study/omax-customer-case-study",
+    "https://omax.tech/case-studies",
+    "https://www.omax.com/en/media-center/news-articles/waterjet-case-study-complete-package/",
+    "https://omax.tech/case-studies/global-manufacturing-company-dynamics-365-finance-operations",
+    "https://www.mit.edu/course/2/2.70/Lecture+Materials/Documents/Week+02/Case+Study+3+OMAX+waterjet.pdf",
+    "https://marketplace.omax.com/customer/account/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "OMAX white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OMAX founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com OMAX",
+   "results": [
+    "https://note.com/dsgarage/n/n7c138a3fbec4",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com OMAX",
+   "results": [
+    "https://x.com/omaxhome",
+    "https://x.com/OmaxWatches",
+    "https://jf.x.com/images/media-preview/2122995272456470824",
+    "https://x.com/OmaxStaffing",
+    "https://x.com/JPAULOMAX/status/2127048845225869422",
+    "https://x.com/JPAULOMAX/status/2128590062010921449",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com OMAX",
+   "results": [
+    "https://www.linkedin.com/company/omax-corporation",
+    "https://in.linkedin.com/company/omax-autos-ltd",
+    "https://in.linkedin.com/company/omaxhydraulics",
+    "https://zm.linkedin.com/company/omax-ferro-alloys-zambia-limited",
+    "https://nl.linkedin.com/company/omax-instruments",
+    "https://www.linkedin.com/company/ommax/",
+    "https://do.linkedin.com/jobs/view/human-resources-generalist-at-o-max-staffing-4488961031"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com OMAX",
+   "results": [
+    "https://www.facebook.com/OMAXCorporation/",
+    "https://www.facebook.com/omaxwatchcompany/",
+    "https://secure.facebook.com/login/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/OmaxLinkTrading/",
+    "https://www.facebook.com/omaxhealth/",
+    "https://www.facebook.com/omaxshop/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OMAX note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.com/maxx_"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "OMAX X 投稿",
+   "results": [
+    "https://www.instagram.com/omax.x/",
+    "https://www.instagram.com/omax.x.__/",
+    "https://www.omax.com/en/",
+    "https://x.com/aqvamax",
+    "https://x.com/omax_xb",
+    "https://authlogin.omax.com/moas/login",
+    "https://www.omax.co.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）"
+ }
+}

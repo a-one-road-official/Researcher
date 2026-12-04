@@ -1,0 +1,905 @@
+{
+ "name": "Reinforce3D S.L.",
+ "aliases": [],
+ "context": "旧営業リスト｜Continuous Fiber Reinforcement / CFIP｜未接触",
+ "researched_at": "2026-12-04T00:10:42.139350+00:00",
+ "official_url": "https://reinforce3d.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "It is a patented post-process that turns parts into true structural composites. By placing continuous fibers along load paths, CFIP bridges the performance gap between plastics and metals — without compromising design freedom or scalability.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial systems purpose-built to deliver the CFIP process with precision, scalability, and full process control — enabling structural reinforcement for additive and molded parts.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An engineering tool that validates if your part design can be reinforced with CFIP. Identify cavities, simulate fiber paths, and ensure manufacturability before production.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time monitoring sensors for process control",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for precision, repeatability, and control, DELTA enables engineers to reinforce additive or molded parts with high-density continuous fibers. Designed to evolve with scalable configurations, it ensures industrial reliability today and tomorrow.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", engineered for nonstop production",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFIP into series production",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DELTA FACTORY is the next step in the DELTA family. A fully automated system built for the pace of a real production plant: a redesigned injection head, an integrated resin system and extended fiber storage in one compact unit. Less intervention. More uptime. Continuous carbon fiber reinforcement, shift after shift.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFIP Technology is a post-process reinforcement technique that inserts continuous fibers directly into the internal tubular cavities of manufactured parts — adding structural integrity exactly where it’s needed most.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structural strength delivered precisely where it’s needed, creating lighter, stronger parts.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part made in-house, on demand. FDM at the first line, MJF in the depot, no molds.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We tested four identical rods (ø 8 mm, L = 300 mm) built with different reinforcement strategies: standard PLA, continuous-fiber 3D printing, aluminium, and CFIP. See the result!",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether your goal is to reduce weight, increase strength, or scale production, CFIP Technology delivers proven reinforcement for the most demanding industries.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones electrónicas.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es necesario para la finalidad legítima de almacenar preferencias no solicitadas por el abonado o usuario.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico que se utiliza exclusivamente con fines estadísticos anónimos. Sin un requerimiento, el cumplimiento voluntario por parte de tu Proveedor de servicios de Internet, o los registros adicionales de un tercero, la información almacenada o recuperada sólo para este propósito no se puede utilizar para identificarte.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es necesario para crear perfiles de usuario para enviar publicidad, o para rastrear al usuario en una web o en varias web con fines de marketing similares.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven results through material science",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering-first approach",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Every system we develop is designed to solve a real-world engineering problem.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Clean interfaces, lean processes, no complexity for the sake of it.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Development of CFIP (Continuous Fiber Injection Process), a patented post-processing method.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Protected innovation,",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our proprietary CFIP technology is protected by international patents, ensuring exclusive access to the most advanced fiber injection system on the market.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether your goal is to reduce weight, increase strength, or scale production, CFIP Technology delivers proven reinforcement for the most demanding industries.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones electrónicas.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es necesario para la finalidad legítima de almacenar preferencias no solicitadas por el abonado o usuario.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico que se utiliza exclusivamente con fines estadísticos anónimos. Sin un requerimiento, el cumplimiento voluntario por parte de tu Proveedor de servicios de Internet, o los registros adicionales de un tercero, la información almacenada o recuperada sólo para este propósito no se puede utilizar para identificarte.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es necesario para crear perfiles de usuario para enviar publicidad, o para rastrear al usuario en una web o en varias web con fines de marketing similares.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Production",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing & Communication",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "CFIP is not just for prototyping — it’s ideal for manufacturing aids, jigs, fixtures and tooling that need to handle load, heat or repeated use. Create durable, cost-effective components in-house.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether your goal is to reduce weight, increase strength, or scale production, CFIP Technology delivers proven reinforcement for the most demanding industries.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones electrónicas.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es necesario para la finalidad legítima de almacenar preferencias no solicitadas por el abonado o usuario.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico que se utiliza exclusivamente con fines estadísticos anónimos. Sin un requerimiento, el cumplimiento voluntario por parte de tu Proveedor de servicios de Internet, o los registros adicionales de un tercero, la información almacenada o recuperada sólo para este propósito no se puede utilizar para identificarte.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es necesario para crear perfiles de usuario para enviar publicidad, o para rastrear al usuario en una web o en varias web con fines de marketing similares.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous fiber reinforcement moves from a single machine to automated, 24/7 production. Reinforce3D is at Formnext 2026 in Frankfurt, presenting the Delta Factory, its new production solution built on CFIP (Continuous Fiber Injection Process). Delta Factory takes our patented technology",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "In 24 hours, Formnext 2026 opens its doors in Frankfurt, and we will be there with something we have been building for a long time. CFIP has already proven that continuous fiber injected inside a printed part delivers composite-level strength",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "We built a factory around CFIP Reinforce3D unveils Delta Factory, the next CFIP evolution: up to 10× faster injections, automated resin handling and integrated fiber storage, built for real production plants. CFIP has already proven that continuous fiber injected inside",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud to announce that Reinforce3D has officially obtained ISO 9001:2015 certification, issued by SGS, one of the world’s leading inspection, verification, testing and certification companies. The certificate was formally handed over by Jesús Abascal Clotas from SGS to",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how engineers across industries are using CFIP to solve structural, weight, and design challenges. Each story shows how fiber-reinforced parts replaced metal, improved performance, or enabled innovation.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part made in-house, on demand. FDM at the first line, MJF in the depot, no molds.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "We tested four identical rods (ø 8 mm, L = 300 mm) built with different reinforcement strategies: standard PLA, continuous-fiber 3D printing, aluminium, and CFIP. See the result!",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "EV BATTERY CRASH PROTECTOR WITH CFIP",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP applied to an extruded aluminium rocker panel increases side-impact crash performance for EV battery protection.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This whitepaper presents the development of a high-performance vertical take-off and landing (VTOL) drone using Continuous Fiber Injection Process (CFIP) technology.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This whitepaper presents the development of a high-performance vertical take-off and landing (VTOL) drone using",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Our engineering team regularly publishes deep dives on fiber path optimization, material compatibility, and CFIP implementation best practices. Perfect for designers, process and application engineers, and innovators.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Let us help you find the exact technical information or inspiration you need. Reach out with your project or topic of interest, and we’ll guide you to the right content.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether your goal is to reduce weight, increase strength, or scale production, CFIP Technology delivers proven reinforcement for the most demanding industries.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones electrónicas.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico es necesario para la finalidad legítima de almacenar preferencias no solicitadas por el abonado o usuario.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "El almacenamiento o acceso técnico que se utiliza exclusivamente con fines estadísticos anónimos. Sin un requerimiento, el cumplimiento voluntario por parte de tu Proveedor de servicios de Internet, o los registros adicionales de un tercero, la información almacenada o recuperada sólo para este propósito no se puede utilizar para identificarte.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "discover delta factory",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial systems purpose-built to deliver the CFIP process with precision, scalability, and full process control — enabling structural reinforcement for additive and molded parts.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A complete portfolio of reinforcement fibers (carbon, glass, aramid, hybrids) and compatible thermoplastics to support high-performance manufacturing with CFIP.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From aerospace to automotive, medical, sports, and industrial manufacturing — discover how CFIP delivers lighter, stronger, and certified parts across real-world verticals.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", engineered for industrial scale",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for precision, repeatability, and control, DELTA enables engineers to reinforce additive or molded parts with high-density continuous fibers. Designed to evolve with scalable configurations, it ensures industrial reliability today and tomorrow.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DELTA FACTORY is the next step in the DELTA family. A fully automated system built for the pace of a real production plant: a redesigned injection head, an integrated resin system and extended fiber storage in one compact unit. Less intervention. More uptime. Continuous carbon fiber reinforcement, shift after shift.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From aerospace to automotive, from sports equipment to industrial tooling — CFIP enables engineers to design parts that replace or outperform traditional composites and metals. The result: scalable reinforcement with unmatched performance and cost-efficiency.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part made in-house, on demand. FDM at the first line, MJF in the depot, no molds.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At Reinforce 3D, we believe innovation isn’t just about new ideas — it’s about making those ideas stronger. With CFIP technology, we’re pushing the boundaries of what industrial parts can do.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to unlock new levels of mechanical performance through advanced reinforcement technologies. We help manufacturers around the world create parts that are lighter, stronger, and better suited for the future.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We envision a manufacturing world where high-performance, fiber-reinforced parts are the norm — not the exception. Our goal is to make continuous fiber injection (CFIP) a trusted solution in every factory where performance matters.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Successful field tests in aerospace and automotive.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Production",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing – Reinforce3D",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "CFIP is not just for prototyping — it’s ideal for manufacturing aids, jigs, fixtures and tooling that need to handle load, heat or repeated use. Create durable, cost-effective components in-house.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re exploring CFIP or scaling its use, this is your hub for advanced manufacturing insights.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Still at Formnext: come and see the Delta Factory",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce3D unveils the Delta Factory at Formnext 2026",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous fiber reinforcement moves from a single machine to automated, 24/7 production. Reinforce3D is at Formnext 2026 in Frankfurt, presenting the Delta Factory, its new production solution built on CFIP (Continuous Fiber Injection Process). Delta Factory takes our patented technology",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "24 hours to go: Delta Factory meets Formnext",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "The wait is over: meet Delta Factory!",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "We built a factory around CFIP Reinforce3D unveils Delta Factory, the next CFIP evolution: up to 10× faster injections, automated resin handling and integrated fiber storage, built for real production plants. CFIP has already proven that continuous fiber injected inside",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce3D at 22 Demo Day: shaping the future of manufacturing",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part made in-house, on demand. FDM at the first line, MJF in the depot, no molds.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP turns a 3D-printed quadcopter frame into a structural part",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP applied to an extruded aluminium rocker panel increases side-impact crash performance for EV battery protection.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shows how CFIP applied to an extruded aluminium rocker panel increases side-impact",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce3D at 22 Demo Day: shaping the future of manufacturing – Reinforce3D",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce3D at 22 Demo Day: shaping the future of manufacturing",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "What stayed with us after the event was the energy in the auditorium. Barcelona’s deep-tech community is full of teams building real solutions for real industrial challenges, and being in the same room reminded us of something important: growing a company is not only about technology and numbers, but also about",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "staying connected to the people shaping what manufacturing looks like next.",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "An ecosystem worth being part of",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Events like this one are where new collaborations start, where feedback arrives unfiltered, and where we get to see how the rest of the ecosystem is evolving.",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "All technologies and solutions presented on this website are protected by international patents owned by Reinforce3D.",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@reinforce3d.com",
+    "url": "https://reinforce3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "info@reinforce3d.com",
+    "url": "https://reinforce3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "info@reinforce3d.com",
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "info@reinforce3d.com",
+    "url": "https://reinforce3d.com/resources/",
+    "pass": 1
+   },
+   {
+    "quote": "info@reinforce3d.com",
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://reinforce3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/industrial-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/resources/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/reinforce3d-at-22-demo-day-shaping-the-future-of-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/reinforce3d%E3%81%A8sicnova%E3%81%8C3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%83%A8%E5%93%81%E3%81%AE%E7%B9%8A%E7%B6%AD%E5%BC%B7%E5%8C%96%E6%8A%80%E8%A1%93%E3%82%92%E8%B2%A9%E5%A3%B2-01166333/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/reinforce3d%E3%80%813d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E9%83%A8%E5%93%81%E3%81%AE%E7%B9%8A%E7%B6%AD%E5%BC%B7%E5%8C%96%E5%90%91%E3%81%91delta-factory%E3%82%92%E7%99%BA%E8%A1%A8-13165525/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Anthropic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/reinforce3d/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bbs.fobshanghai.com/company/d17896e586qgj29.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://weboostam.com/company/reinforce3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=D3R_zQ6if30",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=oc4bFm7nDfk",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.udemy.com/partner-with-udemy/reseller/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/reinforce3d-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/506867-05",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.caplight.com/company/reinforce3d",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Reinforce3D S.L. 日本 導入",
+   "results": [
+    "https://reinforce3d.com/",
+    "https://3druck.com/ja/産業/reinforce3dとsicnovaが3dプリント部品の繊維強化技術を販売-01166333/",
+    "https://3druck.com/ja/産業/reinforce3d、3dプリント部品の繊維強化向けdelta-factoryを発表-13165525/",
+    "https://reinforce3d.com/delta/",
+    "https://www.crunchbase.com/organization/reinforce-3d/technology",
+    "https://jp.linkedin.com/pulse/79-reinforced-from-inside-explaining-continuous-fiber-slusarczyk-xgi1f?tl=ja",
+    "https://www.raise3d.jp/case"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reinforce3D S.L. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://ja.wikipedia.org/wiki/Anthropic",
+    "https://www.msh-systems.com/partners/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.supermicro.com/ja-jp/about",
+    "https://www.mckinsey.com/jp/our-people",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reinforce3D S.L. Japan",
+   "results": [
+    "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "https://www.linkedin.com/company/reinforce3d/",
+    "https://bbs.fobshanghai.com/company/d17896e586qgj29.html",
+    "https://weboostam.com/company/reinforce3d/",
+    "https://reinforce3d.com/",
+    "https://reinforce3d.com/about-us/",
+    "https://www.ventureradar.com/organisation/Reinforce+3D/3390eb53-5f90-4804-884a-6b3a8aac3824"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reinforce3D S.L. manufacturing customer case study",
+   "results": [
+    "https://reinforce3d.com/",
+    "https://reinforce3d.com/business-case-satellite-structures-with-cfip/",
+    "https://www.youtube.com/watch?v=D3R_zQ6if30",
+    "https://www.youtube.com/watch?v=oc4bFm7nDfk",
+    "https://www.linkedin.com/posts/reinforce3d_casestudy-battery-cfip-activity-7480163466712956928-MAA1",
+    "https://www.linkedin.com/posts/reinforce3d_whitepaper-case-study-quadcopter-drone-activity-7524048179017744385-20Wv",
+    "https://cae96452.delivery.rocketcdn.me/wp-content/uploads/2026/11/R3D_WhitepaperQuadcopter_V2.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reinforce3D S.L. white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://whop.com/blog/reseller-programs/",
+    "https://business.udemy.com/partner-with-udemy/reseller/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.paradisosolutions.com/lms-partnership-reseller-program",
+    "https://www.shining3d.com/become-a-reseller",
+    "https://www.autodesk.com/support/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reinforce3D S.L. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/reinforce3d-revenue",
+    "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "https://pitchbook.com/profiles/company/506867-05",
+    "https://www.caplight.com/company/reinforce3d",
+    "https://incfact.com/company/reinforcedearth-reston-va/",
+    "https://www.iberinform.es/empresa/9864220/reinforce3d",
+    "https://www.crunchbase.com/organization/reinforce-3d/financial_details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Reinforce3D S.L.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/kenteinote/n/n7d8f1bc41564?hl=en",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Reinforce3D S.L.",
+   "results": [
+    "https://x.com/Eurecat_news/status/1493971009304772615",
+    "https://x.com/Autoweltmedia/status/2010377663085502765",
+    "https://x.com/BeAbleCapital/status/1765004219575115965",
+    "https://x.com/ebredigitalcat/status/2107355646303842562",
+    "https://x.com/MetalesMaquinas/status/2127659767481127222",
+    "https://x.com/canalte/status/2108107279589404851",
+    "https://x.com/Eurecat_news/status/2108132421732290668"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Reinforce3D S.L.",
+   "results": [
+    "https://www.linkedin.com/company/reinforce3d/",
+    "https://es.linkedin.com/in/blanca-garro-ceballos",
+    "https://pe.linkedin.com/posts/reinforce3d_3dprinting-additivemanufacturing-manufacturing-activity-7252964584251113473-PSLX",
+    "https://es.linkedin.com/in/clementbadon/en",
+    "https://www.linkedin.com/posts/reinforce3d_𝟑𝐃𝐏𝐂𝟐𝟎𝟐𝟒-𝐖𝐢𝐧𝐧𝐞𝐫-𝐌𝐀𝐂𝐇-activity-7197233667708989441-YBd_",
+    "https://www.linkedin.com/posts/reinforce3d_reinforcing-hollow-3d-printed-parts-with-activity-7203304771301036032-wkfo",
+    "https://www.linkedin.com/posts/reinforce3d_iso9001-qualitymanagement-certification-activity-7515713450539479041-e71x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Reinforce3D S.L.",
+   "results": [
+    "https://www.facebook.com/reinforced/",
+    "https://www.facebook.com/smicomposites/posts/spanish-startup-reinforce3ds-continuous-fiber-injection-process-cfip-involves-in/994615919334639/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/3DPioneersChallenge/videos/3dpc2024-winner-machinery/1133581394553217/",
+    "https://www.facebook.com/3printr/posts/reinforce3d-introduces-delta-for-3d-printing-reinforcement/720178393464865/",
+    "https://www.facebook.com/jeccomposites/videos/-at-jec-world-2026-we-spoke-with-blanca-garro-ceballos-ceo-of-reinforce3d-about-/2216250999211848/",
+    "https://www.facebook.com/YesThats3DPrinted/videos/this-spanish-startup-3d-prints-hollow-tubes-and-injects-them-with-continuous-car/924702985412332/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reinforce3D S.L. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://reinforce3d.com/",
+    "https://reinforce3d.com/legal-notice/",
+    "https://es.linkedin.com/in/blanca-garro-ceballos",
+    "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "https://rocketreach.co/reinforce3d-management_b709c489c4c2f71b",
+    "https://www.jeccomposites.com/news/by-jec/engineers-are-rarely-trained-in-business-blanca-garro-ceo-reinforce3d/?news_type=process-manufacturing&end_use_application=aerospace,automotive-road-transportation,defence-security-ballistics,sports-leisure-recreation&exceptionaltags=people-in-composites,women-in-composites"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reinforce3D S.L. X 投稿",
+   "results": [
+    "https://reinforce3d.com/",
+    "https://www.linkedin.com/company/reinforce3d/",
+    "https://www.youtube.com/watch?v=oc4bFm7nDfk",
+    "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "https://www.youtube.com/watch?v=6SBUOUIlbLg",
+    "https://www.crunchbase.com/organization/reinforce-3d",
+    "https://x.com/reinforce0419/status/2121099356287963450"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

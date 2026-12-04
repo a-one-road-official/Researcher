@@ -1,0 +1,318 @@
+{
+ "name": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T00:09:39.916575+00:00",
+ "official_url": "https://www.deltakalip.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "prensip doğrultusunda gerçekleştiriyoruz.",
+    "url": "https://www.deltakalip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/delta-kalip-elemanlari-san-ve-ticas",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DELTA KALIP ELEMANLARI SANAYI VE TICARET ANONIM SIRKETISatış Noktalarımız - DELTA KALIPDelta Kalıp Elemanları San. Tic. A.Ş. — KocaeliDelta Kalip Elemanlari Sanayi Ve Ticaret A.ş. - to Kocaeli ...DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. — Company Profile — Find company research, competitor information, contact details & financial data for DELTA KALIP ELEMANLARI SANAYI VE TICARET ANONIM SIRKETI of K",
+    "url": "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "pass": 3
+   },
+   {
+    "quote": "DELTA KALIP ELEMANLARI SANAYI VE TICARET ANONIM SIRKETIDELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. — Company ProfileDELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. — Firma ProfiliDelta Kalıp Elemanları San. Tic. A.Ş. — Kocaeli — Find company research, competitor information, contact details & financial data for DELTA KALIP ELEMANLARI SANAYI VE TICARET ANONIM SIRKETI of Kocaeli, Kocaeli. Get the latest busines",
+    "url": "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "pass": 3
+   },
+   {
+    "quote": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. — Company Profile — DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/delta-kalip-elemanlari-san-ve-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. - maktekfuari.com — Founded by Remzi Sakaoglu in 1993, Delta Kalip is manufacturer of standard parts for moulds and tools. With realized investments in technology, quality, time and cost benefits provided to customers, Delta has remained a leader in the mouldmaking sector.",
+    "url": "https://www.maktekfuari.com/en/brand/delta-kalip-elemanlari-san-ve-ticas",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Delta Kalıp - Delta Kalıp | LinkedInFİLİBE TAŞLAMA KALIP ELEMANLARI SAN. TİC.A.Ş - LinkedInDELTA KALIP ELEMANLARI SAN.VE TİC.A.Ş. | Volkan CEBE - LinkedInaynur kapar - delta kaılp elemanları san ve tic aş | LinkedInDEFNE KALIP MALZEMELERİ SAN. ve TİC. A.Ş. - LinkedIn Deneyim: Delta Kalıp · Eğitim: Erzurum Palandöken Remzi Sakaoğlu Bilim ve Sanat Merkezi · Konum: Türkiye · 362 bağlantı LinkedIn‘de.",
+    "url": "https://tr.linkedin.com/in/deltakalip",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.deltakalip.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/delta-kalip-elemanlari-san-ve-ticas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.kompass.com/en/c/delta-kal%C4%B1p-elemanlar%C4%B1-sanayi-ve-ticaret-a-s/tr018246/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gr.kompass.com/en/c/delta-kal%C4%B1p-elemanlar%C4%B1-sanayi-ve-ticaret-a-s/tr018246/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.deltapowersolutions.com/en/mcis/partner-program-abp.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/assets",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/deltakalip",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. 日本 導入",
+   "results": [
+    "https://www.deltakalip.com/iletisim",
+    "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "https://www.deltakalip.com/sayfa/satis-noktalarimiz",
+    "https://www.otomotivsanayi.com/tr/firmalar/delta-kalip-elemanlari-san-tic-a-s",
+    "https://in.kompass.com/en/c/delta-kalıp-elemanları-sanayi-ve-ticaret-a-s/tr018246/",
+    "https://kimuretir.com/en/company/delta-kalip-elemanlari-san-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. Japan",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "https://www.deltakalip.com/iletisim",
+    "https://www.deltakalip.com/sayfa/satis-noktalarimiz",
+    "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "https://kimuretir.com/en/company/delta-kalip-elemanlari-san-ve-tic-a-s",
+    "https://kimuretir.com/tr/company/delta-kalip-elemanlari-san-ve-tic-a-s",
+    "https://www.otomotivsanayi.com/tr/firmalar/delta-kalip-elemanlari-san-tic-a-s",
+    "https://www.maktekfuari.com/brand/delta-kalip-elemanlari-san-ve-ticas"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/delta-kalip-elemanlari-san-ve-ticas",
+    "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "https://in.kompass.com/en/c/delta-kalıp-elemanları-sanayi-ve-ticaret-a-s/tr018246/",
+    "https://gr.kompass.com/en/c/delta-kalıp-elemanları-sanayi-ve-ticaret-a-s/tr018246/",
+    "https://online.gefera.ru/eng/info/RM25/catalog/5a2eb0ca-a8a8-9ae7-5f56-c00349dce0ee/",
+    "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "https://www.kompass.com/z/tr/c/delta-kalip-elemanlarÄ±-sanayi-ve-ticaret-a-s/tr018246/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.deltapowersolutions.com/en/mcis/partner-program-abp.php",
+    "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://devicepartner.microsoft.com/en-us/assets",
+    "https://www.ekahau.com/partners/",
+    "https://pdf.wondershare.com/partners/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş.",
+   "results": [
+    "https://note.com/yasutomiyazono",
+    "https://note.com/kakio_ja",
+    "https://note.com/ueri94/n/naee15e6985f3",
+    "https://note.com/papamaruyama/n/n07876629e7dc",
+    "https://note.com/goma1212goma/n/n38b75fd0a4fa",
+    "https://note.com/semi_shigure_60/n/na7017fe2f73a",
+    "https://note.com/elis_ragina/n/n713e615f5550"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş.",
+   "results": [
+    "https://x.com/DeltaDegerleme",
+    "https://x.com/mitakalip",
+    "https://x.com/teoerikeslesme/status/2089260489230479369",
+    "https://x.com/tameriskele",
+    "https://x.com/DenetdeBasin/status/2092677525612769673",
+    "https://x.com/DeltavUzay",
+    "https://x.com/yerlimilli_tr/status/1566872062567784452"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/deltakalip",
+    "https://www.linkedin.com/company/delta-kalıp",
+    "https://tr.linkedin.com/in/deltakalip",
+    "https://www.linkedin.com/company/filibe",
+    "https://tr.linkedin.com/posts/volkan-cebe-88b42521a_delta-kalip-elemanlari-sanve-ti̇caş-i̇stanbul-activity-6901449870394085376-LzG0",
+    "https://tr.linkedin.com/in/aynur-kapar-a40235251",
+    "https://tr.linkedin.com/company/defnekalip"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş.",
+   "results": [
+    "https://www.facebook.com/deltakalip/",
+    "https://www.facebook.com/deltamakara/",
+    "https://www.facebook.com/Delta-Kalip-as-513864145409228/",
+    "https://www.facebook.com/GTH-Kalip-Elemanlari-İmalat-San-Ve-Tic-Ltd-Şti-890180117699303/",
+    "https://www.facebook.com/p/Aktek-Teknik-Hirdavat-San-Tic-Ltd-Şti-100063462552878/",
+    "https://www.facebook.com/reel/223102736796940/",
+    "https://www.facebook.com/oksetkalip/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. note 社長",
+   "results": [
+    "https://www.deltakalip.com/iletisim",
+    "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "https://www.deltakalip.com/sayfa/satis-noktalarimiz",
+    "https://kimuretir.com/tr/company/delta-kalip-elemanlari-san-ve-tic-a-s",
+    "https://in.kompass.com/en/c/delta-kalıp-elemanları-sanayi-ve-ticaret-a-s/tr018246/",
+    "https://tr.linkedin.com/company/deltakalip"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA KALIP ELEMANLARI SAN. VE TİC.A.Ş. X 投稿",
+   "results": [
+    "https://www.deltakalip.com/iletisim",
+    "https://www.emis.com/php/company-profile/TR/Delta_Kalip_Elemanlari_AS_en_3314608.html",
+    "https://www.deltakalip.com/sayfa/satis-noktalarimiz",
+    "https://kimuretir.com/tr/company/delta-kalip-elemanlari-san-ve-tic-a-s",
+    "https://kimuretir.com/en/company/delta-kalip-elemanlari-san-ve-tic-a-s",
+    "https://www.dnb.com/business-directory/company-profiles.delta_kalip_elemanlari_sanayi_ve_ticaret_anonim_sirketi.157b55a50c2556d9a88c32cd1ea8a997.html",
+    "https://www.maktekfuari.com/brand/delta-kalip-elemanlari-san-ve-ticas"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）"
+ }
+}

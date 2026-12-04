@@ -1,0 +1,1415 @@
+{
+ "name": "曙ブレーキ工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T00:28:23.553466+00:00",
+ "official_url": "https://www.akebono-brake.com/",
+ "identified_by": "search:ddgs:google:曙ブレーキ工業",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/product_technology/suppliers/partnership.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/careers/index.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ先：",
+    "value": "曙ブレーキ工業株式会社 人事部 Eメール： saiyo@akebono-brake.com",
+    "url": "https://www.akebono-brake.com/careers/careers/index.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/careers/careers/index.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ先：",
+    "value": "インターンシップについてのお問い合わせは diversity-zzakb@akebono-brake.com までお願いします。",
+    "url": "https://www.akebono-brake.com/careers/internship/index.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/careers/internship/index.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/static/news/2023/10/24/n20231024_01.html",
+    "pass": 1
+   },
+   {
+    "label": "お問い合わせ",
+    "value": "よくいただくご質問 お問い合わせ一覧",
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本店所在地",
+    "value": "東京都中央区日本橋小網町19-5",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "1847億円（連結ベース／2007年度）",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "label": "売上高（収益）",
+    "value": "Net sales （Revenues） 1,409億円",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "曙ブレーキ、ワンボックスカー向け高性能ディスクブレーキパッド「Akebono Premium Comfort Business Edition （APC Business Edition）」を新発売",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、ミニバン向けの高性能ディスクブレーキパッド「Akebono Premium Comfort （APC）」を新発売",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/product_technology/suppliers/partnership.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/careers/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/careers/careers/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/careers/internship/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/static/news/2023/10/24/n20231024_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "ミニバン専用パッド APC（Akebono Premium Comfort）車種適用表",
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報(Company profile)",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "損益計算書 / Profit and loss statement",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.akebono-brake.com/product_technology/",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "曙ブレーキ、西日本地区の生産拠点を完全子会社化",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、世界初の独自機構を持つ「中小型トラック用電動パーキングブレーキのモータギヤユニット開発」で「日本機械学会賞（技術）」を受賞し、4月18日に表彰",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、世界初の独自機構を持つ「中小型トラック用電動パーキングブレーキのモータギヤユニット開発」で「日本機械学会賞（技術）」を受賞",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、JAPAN MOBILITY SHOW 2025に出展",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、JAPAN MOBILITY SHOW 2023に出展",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、第46回東京モーターショー2019に出展",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "akebonoは世界9カ国で事業展開しており、日本・北米・欧州・アジアで、開発から生産・販売までの一貫した体制を持っています",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "パートナーシップ構築宣言｜調達｜製品・技術｜曙ブレーキ工業株式会社",
+    "url": "https://www.akebono-brake.com/product_technology/suppliers/partnership.html",
+    "pass": 1
+   },
+   {
+    "quote": "2020年には日本自動車技術会規格（JASO）によって行われた測定技術の標準化活動を先導しました",
+    "url": "https://www.akebono-brake.com/sp/corporate/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これは、地域の健康課題に即した取り組みや日本健康会議が進める健康増進の取り組みをもとに、特に優良な健康経営を実践している法人を顕彰する制度で、今回は6年連続6回目の認定となります",
+    "url": "https://www.akebono-brake.com/sp/corporate/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本｜グループ企業｜企業情報｜曙ブレーキ工業株式会社",
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒103-8534 東京都中央区日本橋室町1丁目13-7 PMO日本橋室町5F",
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "アクセスマップ (東京方面からお越しの場合）",
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "通年採用（キャリア採用）｜採用情報｜曙ブレーキ工業株式会社",
+    "url": "https://www.akebono-brake.com/careers/careers/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "インターンシップ｜採用情報｜曙ブレーキ工業株式会社",
+    "url": "https://www.akebono-brake.com/careers/internship/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、JAPAN MOBILITY SHOW 2025に出展｜ニュース｜曙ブレーキ工業株式会社",
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、JAPAN MOBILITY SHOW 2025に出展",
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社（代表取締役社長 CEO：長岡宏 本店：東京都中央区 本社：埼玉県羽生市）は、江東区・有明の東京ビッグサイトで開催される、JAPAN MOBILITY SHOW 2025にブースを出展いたします",
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "【JAPAN MOBILITY SHOW 2025 出展概要】",
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "F型ディスクブレーキキャリパー（国産自動車初の日本製ディスクブレーキ）",
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、JAPAN MOBILITY SHOW 2023に出展｜ニュース｜曙ブレーキ工業株式会社",
+    "url": "https://www.akebono-brake.com/static/news/2023/10/24/n20231024_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、JAPAN MOBILITY SHOW 2023に出展",
+    "url": "https://www.akebono-brake.com/static/news/2023/10/24/n20231024_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社（代表取締役社長 CEO：宮地康弘 本店：東京都中央区 本社：埼玉県羽生市）は、江東区・有明の東京ビッグサイトで開催される、JAPAN MOBILITY SHOW 2023にブースを出展いたします",
+    "url": "https://www.akebono-brake.com/static/news/2023/10/24/n20231024_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "【JAPAN MOBILITY SHOW 2023 出展概要】",
+    "url": "https://www.akebono-brake.com/static/news/2023/10/24/n20231024_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "現場を強くできる人財の育成｜社員・家族｜S：社会｜CSR情報｜曙ブレーキ工業株式会社",
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "映ブレーキ、JAPAN MOBILITY SHOW 2025に出展",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_251028_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "映ブレーキ工業株式会社(代表取締役社長 CEO:長岡宏 本店:東京都中央区 本社:埼玉県羽生市)",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_251028_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "は、 江東区・有明の東京ビッグサイトで開催される、JAPAN MOBILITY SHOW 2025 にブースを出展いたしま",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_251028_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "【JAPAN MOBILITY SHOW 2025 出展概要】",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_251028_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・F 型ディスクブレーキキャリパー(国産自動車初の日本製ディスクブレーキ)",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_251028_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "曙ブレーキ、JAPAN MOBILITY SHOW 2023に出展",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_231024_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社（代表取締役社長 CEO ：宮地康弘 本店：東京都中央区 本社：埼玉県羽生",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_231024_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "市）は、江東区・有明の東京ビッグサイトで開催される、JAPAN MOBILITY SHOW 2023 にブースを出展いた",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_231024_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "【JAPAN MOBILITY SHOW 2023 出展概要】",
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_231024_01.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "日本株、国内指数、ETF、REIT等",
+    "url": "https://finance.yahoo.co.jp/quote/7238.T/profile",
+    "pass": 3
+   },
+   {
+    "quote": "また重要度の★印は、当ページを運営する株式会社ミンカブ・ジ・インフォノイドの判断に基づくもので、 特定の通貨やその他の金融商品の購入・売却を勧誘するものでは一切ありません",
+    "url": "https://finance.yahoo.co.jp/quote/7238.T/profile",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社｜Ci*X サイクロスシリーズ - 電通総研",
+    "url": "https://gms.dentsusoken.com/cix/case/342/",
+    "pass": 3
+   },
+   {
+    "quote": "3つめが日本国内で提供される最先端のツールを選ぶこと",
+    "url": "https://gms.dentsusoken.com/cix/case/342/",
+    "pass": 3
+   },
+   {
+    "quote": "石井氏（曙ブレーキ工業株式会社 経理部 資金管理課 課長）",
+    "url": "https://gms.dentsusoken.com/cix/case/342/",
+    "pass": 3
+   },
+   {
+    "quote": "橋本氏（曙ブレーキ工業株式会社 経理部 資金管理課）",
+    "url": "https://gms.dentsusoken.com/cix/case/342/",
+    "pass": 3
+   },
+   {
+    "quote": "小野崎氏（曙ブレーキ工業株式会社 経理部 経理企画課 課長）",
+    "url": "https://gms.dentsusoken.com/cix/case/342/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 | 事例紹介 | 上場企業の皆様へ | TKCグループ",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区日本橋小網町19-5",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 Ci*X Expenseが実現した精算業務の効率化と全社レベルの意識改革 | 事例 | 電通総研",
+    "url": "https://www.dentsusoken.com/case_report/case/2019akebono.html",
+    "pass": 3
+   },
+   {
+    "quote": "写真左より 橋本氏（曙ブレーキ工業株式会社 経理部 資金管理課）、石井氏（同 経理部 資金管理課 課長）、小野崎氏（同 経理部 経理企画課 課長）",
+    "url": "https://www.dentsusoken.com/case_report/case/2019akebono.html",
+    "pass": 3
+   },
+   {
+    "quote": "3つめが日本国内で提供される最先端のツールを選ぶこと",
+    "url": "https://www.dentsusoken.com/case_report/case/2019akebono.html",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社｜活用事例・導入実績｜LearningWare",
+    "url": "https://www.pro-seeds.com/learningware/casestudy/7658/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社様は、主に自動車や自動二輪、鉄道車両などのブレーキ製品を開発、製造し、モノづくりの企業として、世界の安全・安心に貢献しています",
+    "url": "https://www.pro-seeds.com/learningware/casestudy/7658/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 有価証券報告書（2026年3月期）",
+    "url": "https://techstudywork.jp/company/akebono-brake-industry",
+    "pass": 3
+   },
+   {
+    "quote": "本社:: 埼玉（羽生市）、本店:: 東京（中央区日本橋）、製造拠点:: 埼玉（さいたま市）・山形（寒河江市）・福島（伊達郡桑折町）・岡山（総社市） 他 / 国内事業所及び海外拠点",
+    "url": "https://techstudywork.jp/company/akebono-brake-industry",
+    "pass": 3
+   },
+   {
+    "quote": "本店所在地: 中央区日本橋室町1丁目13番7号 PMO日本橋室町5F",
+    "url": "https://techstudywork.jp/company/akebono-brake-industry",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所などの適時開示情報（上場企業など）、官報、WEBサイト上の電子公告などに（未上場企業など）、過去に公開された、財務諸表、計算書類、決算公告などの決算書の数値データを、5つのグラフと表に作成",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "日本方式での会計基準、IFRS国際会計基準、決算公告など、その会計方式により、公開されている項目に違いがあります",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区日本橋小網町19番5号",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "3. 日本・アジア：稼ぎ頭の奮闘",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "一方、足元の日本やアジアは堅調です",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "「北米の赤字を、日本とアジアで埋める」という構図は変わりませんが、その埋め合わせが少しずつ楽になってきている印象です",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、KYBはIFRS、曙ブレーキ工業は日本基準のため、営業利益の定義や一時損益を含む範囲に注意が必要です",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "事業再生中であることから、東京証券取引所より2030年3月末までを適合計画期間とする特例が認められています",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "決算期：3月、日本基準",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "欧州製造子会社Akebono Brake Slovakiaの開所式を開催",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ、西日本地区の生産拠点を完全子会社化",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "akebonoの特例子会社、あけぼの１２３（株）では、「社員に人として自立してもらう」という理念のもと、障がい者が仕事を通じて成長できる職場づくりに取り組んでいます",
+    "url": "https://www.akebono-brake.com/sp/corporate/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "あけぼの１２３（株） （特例子会社）",
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 | 事例紹介 | 上場企業の皆様へ | TKCグループ",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "国内、海外ともディスクブレーキパッドなどを生産する「製造部門」は子会社化しています",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "連結決算対象子会社は国内17社、海外16社の33社で、国内17社のうち14社が連結納税対象の子法人です",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "これは例えば海外子会社から受ける配当などに対しては、外国税と我が国の法人税が二重課税されることになるため、外国税を法人税額から控除するというものです",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "成長企業の内部統制・IPO対応を支援します",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループは、当社、連結子会社18社、非連結子会社１社及び持分法非適用の関連会社２社で構成されております",
+    "url": "https://techstudywork.jp/company/akebono-brake-industry",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所などの適時開示情報（上場企業など）、官報、WEBサイト上の電子公告などに（未上場企業など）、過去に公開された、財務諸表、計算書類、決算公告などの決算書の数値データを、5つのグラフと表に作成",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "関係会社（親会社 子会社など）・類似、競合会社など",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業、中国売上高5％減・営業利益41％減――広州子会社の支配権を移転、米国工場集約で収益改善も財務制限条項に抵触｜CHINA CASE",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業、中国売上高5％減・営業利益41％減――広州子会社の支配権を移転、米国工場集約で収益改善も財務制限条項に抵触",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "2026年9月に取引が完了し、同社は連結子会社から持分法適用会社へ移行することになった",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "中国での販売減少に加え、現地生産子会社の支配権を手放す事業再編が進んでいる",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社であるAkebono Brake Corporation(米国)は、生産終了・閉鎖を予定するAkebono Brake, Elizabethtown Plant(米国ケンタッキー州)の土地及び建物を2025年7月31日に譲渡いたしました",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "両社とも東証プライム上場、3月決算です",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "正式な上場廃止予定は両社とも確認されていません",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "一方、曙ブレーキ工業はプライム市場の流通株式比率35％以上という上場維持基準に未適合です",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "これは直ちに上場廃止を意味しませんが、記事全体を読む前提となる重要事項です",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、無配、流通株式比率の上場維持基準、米国再編、JISファンドとリファイナンス計画など、確認項目はKYBより多く残ります",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "知多鋼業の完全子会社化により、ばねを含む足回り部品の供給範囲が広がりました",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "知多鋼業の完全子会社化では、ショックアブソーバにばねを加え、足回りシステムとして提案できる範囲を広げました",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "JISファンド保有株と流通株式比率の上場維持基準",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業：自己資本比率39.2％まで改善したが、再建と上場基準対応が続く",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "曙ブレーキ工業 - Wikipedia — 自動車用のみならず、 新幹線 のブレーキライニングおよび キャリパー など 鉄道車両 向けのブレーキも生産している。 特に新幹線の非常用ブレーキは1964年開業以来、提供し続けており、非常に高いシェアを持つ。",
+    "url": "https://ja.wikipedia.org/wiki/曙ブレーキ工業",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業（7238）のプロフィール | 会社四季報オンライン曙ブレーキ、AIによる製品検査をブレーキ部品工場に導入 国内外12拠点...曙ブレーキ、AIによる製品検査をブレーキ部品工場に導入 国内外12拠点... — Nov 12, 2026 · ジャパン・インダストリアル・ソリューションズ 曙ブレーキ工業（7238）株に係る大量保有報告書を提出 いすゞ自動車（7202） 曙ブレーキ工業（7238）株に係る変更報告書を提出 Aug 19, 2025 · 曙ブレーキ工業は、ブレーキ部品工場に人工知能（AI）による製品検査システムを導入する。 検査工程における不良品の排除に役立てるもので、最終的に国内外の12拠点に設置する。 今後3年以内に国内4拠点への導入を終えるとともに、海外拠点についても導... Sep 24, 2025 · 総じて、曙ブレーキが進めるAIによる製品検査の導入は、品",
+    "url": "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 — 曙ブレーキ公式ウェブサイト。1929年創業以来、ブレーキおよびブレーキ用摩擦材の開発・生産・販売を行っています。現在は、自動車用から二輪車用、鉄道車両用、産業機械用などのブレーキ事業の他、自動車用を中心としたセンサー事業を展開しています。",
+    "url": "https://www.akebono-brake.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本｜グループ企業｜企業情報｜曙ブレーキ工業株式会社 — 「摩擦と振動、その制御と解析」をakebonoのコア技術と定め、自動車用、二輪車用、鉄道車両用、産業機械用のブレーキおよびブレーキ用摩擦材などの開発・生産・販売を行っています。",
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "EV向け軸に再起動…正念場、曙ブレーキ工業の成長戦略｜ニュースイッチ... — Aug 10, 2024 · 曙ブレーキも電気自動車（EV）向け高性能ブレーキや製造工程の二酸化炭素（CO2）排出量を従来比で半減したブレーキパッドなど、需要増が見込まれ、かつ収益が期待できる事業を見極め、優先的にリソースを投じる。",
+    "url": "https://newswitch.jp/p/42545",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業 - Wikipedia — 概要 1929年 創業 [2]。 主に自動車用 ブレーキ を中心に生産し、 トヨタ 、 日産 や米 GM を中心に各完成車メーカーへの供給を行っている。 2012年現在ブレーキパッドの日本と米国市場のシェアは4割に達する。",
+    "url": "https://ja.wikipedia.org/wiki/曙ブレーキ工業",
+    "pass": 3
+   },
+   {
+    "quote": "Akebono Brake Industry - Wikipedia — Akebono Brake Industry Co., Ltd. (曙ブレーキ工業, Akebono Burēki Kōgyō) is a Japanese manufacturer of brake components for automobiles, motorcycles, trains, and industrial machinery.",
+    "url": "https://en.wikipedia.org/wiki/Akebono_Brake_Industry",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業(株)【7238】：企業情報（決算時期・代表者名・大株主...Akebono Brake Industry - Wikipedia曙ブレーキ工業（7238）のプロフィール | 会社四季報オンライン曙ブレーキ工業 (株) - 自動車産業ポータル マークラインズ — 29 minutes ago · 曙ブレーキ工業(株)【7238】の決算時期や平均年収、代表者名、大株主情報、大量保有報告状況、IR動画などの企業情報をご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。 Akebono Brake Industry Co., Ltd. (曙ブレーキ工業, Akebono Burēki Kōgyō) is a Japanese manufacturer of brake compone",
+    "url": "https://finance.yahoo.co.jp/quote/7238.T/profile",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業（7238）のプロフィール | 会社四季報オンライン — Nov 12, 2026 · ジャパン・インダストリアル・ソリューションズ 曙ブレーキ工業（7238）株に係る大量保有報告書を提出 いすゞ自動車（7202） 曙ブレーキ工業（7238）株に係る変更報告書を提出",
+    "url": "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業 (株) - 自動車産業ポータル マークラインズ — 協調融資で借入金完済へ -曙ブレーキ工業は、14日に開いた取締役会でドイツ銀行東京支店をアレンジャー (調整役)とするシンジケートローン (協調融資)と自己資金により、借入金490億円を今月末に完済することを決議したと発表した。",
+    "url": "https://www.marklines.com/ja/top500/akebono-brake-industry?sitesearchKey=it+TM",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社｜Ci*X サイクロスシリーズ - 電通総研曙ブレーキ工業株式会社 | 事例紹介 | 上場企業の皆様へ | TKCグルー...曙ブレーキ工業株式会社 Ci*X Expenseが実現した精算業務の効率化と全...曙ブレーキ工業株式会社｜活用事例・導入実績｜LearningWare曙ブレーキ品質不正、自動車メーカーが不要な検査をやめない事情 | 日...曙ブレーキ工業株式会社様｜活用事例・導入実績 | eラーニングのプロ... — 自動車部品では国内ブレーキパッド市場で約46%のシェアを獲得すると共に、鉄道事業では1964年の新幹線開業時から一貫してブレーキ関連製品を提供するなど、国内随一のシェアを誇るリーディングカンパニーです。 同社は近年、働き方改革を積極的に推進。 ――御社は自動車用ディスクブレーキとドラムブレーキを主力製品にしていますが、それぞれどういうものなのか",
+    "url": "https://gms.dentsusoken.com/cix/case/342/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 | 事例紹介 | 上場企業の皆様へ | TKCグルー...曙ブレーキ工業株式会社 Ci*X Expenseが実現した精算業務の効率化と全...曙ブレーキ工業株式会社｜活用事例・導入実績｜LearningWare曙ブレーキ品質不正、自動車メーカーが不要な検査をやめない事情 | 日...曙ブレーキ工業株式会社様｜活用事例・導入実績 | eラーニングのプロ... — ――御社は自動車用ディスクブレーキとドラムブレーキを主力製品にしていますが、それぞれどういうものなのかを説明してください。 奥村健常務執行役員 ディスクブレーキというのはディスクローターといって、車輪とともに回転する円盤に「ディスクブレーキパッド」という摩擦材を両方から挟み込み、その摩擦力によって自動車のスピードを下げ、停止させるというものです。ドライバーがブレーキペダルを踏むと「キャリパーピストン」に押され",
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 Ci*X Expenseが実現した精算業務の効率化と全... — Ci*X Expenseの導入でペーパーレスが実現し、業務負担軽減、スピードアップ、意思決定の清流化…等々の効果を得た曙ブレーキ工業では今、新たな可能性も検討していると小野崎氏はいいます。",
+    "url": "https://www.dentsusoken.com/case_report/case/2019akebono.html",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社｜活用事例・導入実績｜LearningWare — eラーニングシステム（LMS）「LearningWare」を導入いただいた曙ブレーキ工業株式会社様の事例を紹介します。 受講管理や教育運用の煩雑さという課題を抱えていましたが、進捗管理や可視化機能により、教育の効率化と学習品質の向上を実現しました。",
+    "url": "https://www.pro-seeds.com/learningware/casestudy/7658/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社様｜活用事例・導入実績 | eラーニングのプロ... — 曙ブレーキ工業様（以下A） 弊社では「会社を成功に導く最も重要なファクターは『人財（社員）』である」という考えのもと、社員一人ひとりが活躍するために必要な知識やスキルを自発的に学べる機会と環境の提供を進めています。",
+    "url": "https://www.pro-seeds.com/result/akebono-brake/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業の年収・従業員数・業績【有価証券報告書2026】 — Oct 30, 2026 · 曙ブレーキ工業の有価証券報告書の数字をまとめました。 従業員数は連結5,096人。 平均年齢46.0歳・平均勤続20.8年。 売上高約1,601億円。 業績の推移も掲載。",
+    "url": "https://techstudywork.jp/company/akebono-brake-industry",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業の売上高1,601億円・推移37カ年 — 曙ブレーキ工業の2026年3月期の売上高は1,601億円（160,109百万円）、前期比 1.0%。 2期連続の減収。 過去10年の年平均成長率は 5.5%。 2006年3月期から2026年3月期までの21期では、2016年3月期の2,813億円が最大となった。",
+    "url": "https://the-shashi.com/tse/7238/financials/sales/",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業 売上/利益/業績推移の決算グラフで経営分析 | グラフ... — Nov 23, 2026 · 数字のみの財務諸表をグラフに変換。 売上、利益、総資産、保有する現金と有利子負債（借金）、内部留保を同じ縮尺で並べて、かんたんに決算を確認できます。 ブレーキ等の製造事業等を展開する、曙ブレーキ工業、業績の推移や財務を紹介。",
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社（72380）の財務分析 | EDINET DB — 各指標について 曙ブレーキ工業株式会社 の値と業種中央値・第1四分位 (P25)・第3四分位 (P75) を併記。 「上位」= P75 以上、「下位」= P25 以下、「中位」= 中間。 集計元: 業種別ベンチマーク。",
+    "url": "https://edinetdb.jp/company/E02161",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "曙ブレーキ工業、中国売上高5％減・営業利益41％減――広州子会社の支配... Nov 13, 2026 · 今回の上期決算は、曙ブレーキ工業が事業規模の縮小と固定費削減によって収益改善を進める一方、中国事業の再編と財務基盤の正常化という課題を抱えていることを示している。",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "【決算詳細分析】名門・曙ブレーキ工業(7238)は「集中治療室」から生... Feb 13, 2026 · マクラーレンF1チームへのブレーキ供給、新幹線の緊急停止ブレーキでの圧倒的シェア。 「止める技術」において世界屈指のブランド力を持ちながら、株式市場では長らく「低位株」として扱われ続けている企業があります。 それが、曙ブレーキ工業です。",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業（7238）株価・今後の見通し・予想｜noteマネー 曙ブレーキ工業（7238）は買い？売り？投資家がnoteで書いた評価、値動きの分析、今後の動向などが集まっています。業績や関連ニュースもあわせて確認できます。",
+    "url": "https://note.com/tag/vm/investment_money/company-7238",
+    "pass": 3
+   },
+   {
+    "quote": "KYB（7242）vs 曙ブレーキ工業（7238）— 事業成長力を徹底比較する Aug 3, 2026 · 両社とも東証プライム上場、3月決算です。 ただし、KYBはIFRS、曙ブレーキ工業は日本基準のため、営業利益の定義や一時損益を含む範囲に注意が必要です。 正式な上場廃止予定は両社とも確認されていません。",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "曙ブレーキ工業、中国売上高5％減・営業利益41％減――広州子会社の支配権を移転、米国工場集約で収益改善も財務制限条項に抵触｜CHINA CASE",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業、中国売上高5％減・営業利益41％減――広州子会社の支配権を移転、米国工場集約で収益改善も財務制限条項に抵触",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "］曙ブレーキ工業は2026年11月12日、2027年3月期上期（2026年4～9月期）決算を発表した。連結売上高は前年同期比4.0％減の757億8,400万円となった一方、営業利益は13.8％増の26億1,400万円、経常利益は157.4％増の19億1,400万円となった。",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "売上高が減少するなかで営業利益を確保した背景には、米国事業の生産拠点再編がある。",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "同社は米国の生産体制を1工場に集約し、生産規模を縮小する一方、労務費などの固定費削減を進めた。この結果、北米事業の営業損失は前年同期の約14億円から約1億円へ縮小した。",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、今回の決算は単純な収益回復とは評価できない。",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "中国事業では、中国系完成車メーカー向け製品の受注減少によって、売上高が前年同期比4.9％減の約56億円、営業利益が41.0％減の約3億円となった。",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "しかも、円安による為替換算の押し上げを除くと、中国事業の売上高は人民元ベースで約16％減少している。",
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "pass": 3
+   },
+   {
+    "quote": "【決算詳細分析】名門・曙ブレーキ工業(7238)は「集中治療室」から生還できるか？事業再生ADRの呪縛と、北米事業撤退戦の行方【2026年3月期中間決算】｜さつま｜エンジニア視点の企業分析",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "【決算詳細分析】名門・曙ブレーキ工業(7238)は「集中治療室」から生還できるか？事業再生ADRの呪縛と、北米事業撤退戦の行方【2026年3月期中間決算】",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "マクラーレンF1チームへのブレーキ供給、新幹線の緊急停止ブレーキでの圧倒的シェア。 「止める技術」において世界屈指のブランド力を持ちながら、株式市場では長らく「低位株」として扱われ続けている企業があります。それが、曙ブレーキ工業です。",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "は、この老舗メーカーが「過去の負債」といかに血みどろの戦いをしているかを如実に物語る内容でした。",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、元経理・エンジニアの視点から、表面的な「営業増益」の数字に騙されず、",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "2019年の「事業再生ADR」から続く苦闘の歴史",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "と、今回の決算で見えた「復活への微かな光と依然として残る深い闇」について、3000文字超で徹底解説します。",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "第1章：曙ブレーキはなぜ「壊れた」のか？ ～ADRという枷～",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業（7238）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-7238",
+    "pass": 3
+   },
+   {
+    "quote": "KYB（7242）vs 曙ブレーキ工業（7238）— 事業成長力を徹底比較する｜kabutabi",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "KYB（7242）vs 曙ブレーキ工業（7238）— 事業成長力を徹底比較する",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "【揺れを制する総合油圧メーカーか、止める技術を再建するブレーキ専業か】",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "記録日：2026年7月21日。株価とバリュエーションは同日の東証終値を使用しています。両社とも東証プライム上場、3月決算です。ただし、KYBはIFRS、曙ブレーキ工業は日本基準のため、営業利益の定義や一時損益を含む範囲に注意が必要です。",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "正式な上場廃止予定は両社とも確認されていません。一方、曙ブレーキ工業はプライム市場の流通株式比率35％以上という上場維持基準に未適合です。事業再生中であることから、東京証券取引所より2030年3月末までを適合計画期間とする特例が認められています。これは直ちに上場廃止を意味しませんが、記事全体を読む前提となる重要事項です。",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "KYBは2026年10月1日を効力発生日として、1株を3株に分割する予定です。本記事の株価、EPS、BPS、配当は2026年7月21日時点の分割前基準で記録します。",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "注目度：KYB ★★★★★ / 曙ブレーキ工業 ★★★☆☆（5段階）",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "しています。自動車用サスペンションだけでなく、建設機械用油圧機器、航空機器、コンクリートミキサ車まで展開し、2026年3月期の売上高は4,815億円、営業利益は349億円、ROEは12.2％でした。PBR0.78倍、予想配当利回り3.77％という指標に加え、世界シェアを持つ複数製品が収益を支えます。",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "連結子会社であるAkebono Brake Corporation(米国)は、生産終了・閉鎖を予定するAkebono Brake, Elizabethtown Plant(米国ケンタッキー州)の土地及び建物を2025年7月31日に譲渡いたしました",
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.databridgemarketresearch.com/jp/reports/global-automotive-braking-systems-market",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "四輪用サスペンション：OEM世界シェア12％、市販世界シェア16％",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "二輪用サスペンション：OEM世界シェア11％",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "KYB：世界数量と生産規模、OEM・市販の両輪が強み",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "四輪OEM12％、四輪市販16％、建機用油圧シリンダ17％、国内ミキサ車87％という既存基盤から、高付加価値化と周辺部品の獲得を狙います",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "規模：四輪用サスペンションでOEM世界12％、市販世界16％",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   },
+   {
+    "quote": "OEM採用、量産品質、世界同時供給、市販品の品番展開を新規企業が短期間で再現するのは困難です",
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "社長辞典。 on X: \"曙ブレーキ工業株式会社 代表取締役社長 CEO 長岡 ... 社長辞典。 on X: \"曙ブレーキ工業株式会社 代表取締役社長 CEO 長岡 宏 Hiroshi Nagaoka #曙ブレーキ工業株式会社 #長岡宏\" / X 曙ブレーキ工業株式会社 代表取締役社長 CEO 長岡 宏 Hiroshi Nagaoka #曙ブレーキ工業株式会社 #長岡宏 01 Nov 2026 12:33:47",
+    "url": "https://x.com/CEO__1234/status/2116871321753694565",
+    "pass": 3
+   },
+   {
+    "quote": "\"#曙ブレーキ工業\" - Results on X | Live Posts & Updates Results for \"#曙ブレーキ工業\" on X (Twitter). Find the latest posts, discussions, and updates about #曙ブレーキ工業. 19 results found.",
+    "url": "https://x.com/hashtag/曙ブレーキ工業",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業株式会社 2026年3月期 決算短信〔日本基準〕 (連結) 証... 曙ブレーキ工業株式会社 2026年3月期 決算短信〔日本基準〕 (連結) 証券コード: 7238 売上高: 1601億900万円 ( 1%) 営業利益: 55億6700万円 (+78.2%) 経常利益: 47億9000万円 (黒字転換) 親会社株主に帰属する当期純利益: 18億4300万円 (+996.3%)",
+    "url": "https://x.com/kessan_db/status/2058094051749233101",
+    "pass": 3
+   },
+   {
+    "quote": "臨時報告書-IRBANK on X: \"7238 曙ブレーキ工業株式会社 財政状態、経... 7238 曙ブレーキ工業株式会社 財政状態、経営成績及びキャッシュ・フローの状況に著しい影響を与える事象（臨時報告書） https://t.co/DM9c1W9yvB",
+    "url": "https://x.com/irbank_ex/status/2028404200544297081",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "曙ブレーキ工業株式会社 | LinkedIn 曙ブレーキ工業株式会社 | LinkedInのフォロワー数850人。 akebonoは、ブレーキの専業メーカー、ブレーキエキスパートとして、自動車 (乗用車や商用車)、自動二輪車、鉄道車両、産業機械など、幅広い分野のブレーキを製造しています。",
+    "url": "https://jp.linkedin.com/company/akebono-brake-industry-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "曙ブレーキ工業（株） | LinkedIn 曙ブレーキ工業（株） 自動車製造業 羽生市、埼玉県 22人のフォロワー",
+    "url": "https://jp.linkedin.com/company/曙ブレーキ工業（株）",
+    "pass": 3
+   },
+   {
+    "quote": "鈴木武彦 - 曙ブレーキ工業（株） - Adviser | LinkedIn 曙ブレーキ工業（株） - Adviser · ประสบการณ์: 曙ブレーキ工業（株） · สถานที่ตั้ง: ประเทศไทย ดูโพรไฟล์ของ 鈴木武彦 บน LinkedIn ชุมชนมืออาชีพที่มีสมาชิก 1 พันล้านคน",
+    "url": "https://th.linkedin.com/in/武彦-鈴木-675610185",
+    "pass": 3
+   },
+   {
+    "quote": "Kenshi Miyamoto - 曙ブレーキ工業㈱ - 担当 | LinkedIn赤木 聡亮 - 曙ブレーキ工業（株） - 法務部長 | LinkedIn田中 潔 - 曙ブレーキ工業株式会社 - 幹部職 | LinkedIn鈴木 いづみ - 曙ブレーキ工業（株） | LinkedIn 曙ブレーキ工業㈱ - 担当 · 職歴: 曙ブレーキ工業㈱ · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでKenshi Miyamotoさんのプロフィールを閲覧しましょう。 曙ブレーキ工業（株） - 法務部長 · 職歴: 曙ブレーキ工業（株） · 学歴: 早稲田大学 WASEDA University · 場所: 東京都 · LinkedInのつながり8人。 曙ブレーキ工業株式会社 - 幹部職 · 職歴: 曙ブレーキ工業",
+    "url": "https://jp.linkedin.com/in/kenshi-miyamoto-644463150",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "曙ブレーキ工業 - Facebook Apr 3, 2010 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/曙ブレーキ工業/110390572321700/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊工業新聞 - 曙ブレーキ工業は2028年度をめどにインド市場に参入す... Aug 28, 2025 · 曙ブレーキ工業は2028年度をめどにインド市場に参入する。 現地企業と合弁会社を設立する形で進出し、4輪・2輪車向けのブレーキ機構製品を供給する予定。 将来は鉄道車両向けの補修品需要も見据える。 かねて市場... #日刊工業新聞",
+    "url": "https://www.facebook.com/nikkan.BusinessLine/posts/曙ブレーキ工業は２０２８年度をめどにインド市場に参入する現地企業と合弁会社を設立する形で進出し４輪２輪車向けのブレーキ機構製品を供給する予定将来は鉄道車両向けの/1342533914543941/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.akebono-brake.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/product_technology/suppliers/partnership.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/careers/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/sp/corporate/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/corporate/network/japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/careers/careers/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/careers/internship/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/static/news/2025/10/28/n20251028_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/static/news/2023/10/24/n20231024_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_251028_01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.akebono-brake.com/static/news/pdf/akb_j_231024_01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/images/fig_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/images/fig_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/images/fig_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.akebono-brake.com/csr_environment/social/employees/manufacturing/images/photo_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%9B%99%E3%83%96%E3%83%AC%E3%83%BC%E3%82%AD%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%9B%99%E3%83%96%E3%83%AC%E3%83%BC%E3%82%AD%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Akebono_Brake_Industry",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.co.jp/quote/7238.T/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gms.dentsusoken.com/cix/case/342/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dentsusoken.com/case_report/case/2019akebono.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pro-seeds.com/learningware/casestudy/7658/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techstudywork.jp/company/akebono-brake-industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://the-shashi.com/tse/7238/financials/sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gurafu.net/jpn/akebono-brake",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/china_case/n/nb16f983b96c1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-7238",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabutabi2000/n/n2e54531376af",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CEO__1234/status/2116871321753694565",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/曙ブレーキ工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2058094051749233101",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/irbank_ex/status/2028404200544297081",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/akebono-brake-industry-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/曙ブレーキ工業（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://th.linkedin.com/in/武彦-鈴木-675610185",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kenshi-miyamoto-644463150",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/曙ブレーキ工業/110390572321700/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nikkan.BusinessLine/posts/曙ブレーキ工業は２０２８年度をめどにインド市場に参入する現地企業と合弁会社を設立する形で進出し４輪２輪車向けのブレーキ機構製品を供給する予定将来は鉄道車両向けの/1342533914543941/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/曙ブレーキ工業",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "曙ブレーキ工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/曙ブレーキ工業",
+    "https://www.akebono-brake.com/",
+    "https://www.akebono-brake.com/corporate/profile/index.html",
+    "https://finance.yahoo.co.jp/quote/7238.T/profile",
+    "https://the-shashi.com/tse/7238/",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=7238",
+    "https://www.nikkei.com/nkd/company/?scode=7238"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙ブレーキ工業 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/曙ブレーキ工業",
+    "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "https://www.akebono-brake.com/",
+    "https://www.akebono-brake.com/corporate/network/japan.html",
+    "https://newswitch.jp/p/42545",
+    "https://www.netdenjd.com/archives/614065",
+    "https://www.youtube.com/watch?v=iAon-ff2rvs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙ブレーキ工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "曙ブレーキ工業 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/曙ブレーキ工業",
+    "https://en.wikipedia.org/wiki/Akebono_Brake_Industry",
+    "https://finance.yahoo.co.jp/quote/7238.T/profile",
+    "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "https://www.marklines.com/ja/top500/akebono-brake-industry?sitesearchKey=it+TM",
+    "https://www.akebono-brake.com/",
+    "https://www.akebono-brake.com/corporate/network/japan.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙ブレーキ工業 manufacturing customer case study",
+   "results": [
+    "https://gms.dentsusoken.com/cix/case/342/",
+    "https://www.tkc.jp/consolidate/case/akebono-brake/",
+    "https://www.dentsusoken.com/case_report/case/2019akebono.html",
+    "https://www.pro-seeds.com/learningware/casestudy/7658/",
+    "https://www.pro-seeds.com/result/akebono-brake/",
+    "https://www.akebono-brake.com/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/01268/00025/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙ブレーキ工業 white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://danielrosslawfirm.com/2025/10/06/white-labeling-for-manufacturers-and-resellers/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.paloaltonetworks.com/partners",
+    "https://www.autodesk.com/partners/overview",
+    "https://maps.google.com/",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://www.autodesk.com/support/partners",
+    "https://www.godaddy.com/become-a-partner"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "曙ブレーキ工業 founded funding employees revenue",
+   "results": [
+    "https://techstudywork.jp/company/akebono-brake-industry",
+    "https://the-shashi.com/tse/7238/financials/sales/",
+    "https://gurafu.net/jpn/akebono-brake",
+    "https://shikiho.toyokeizai.net/stocks/7238/corporate",
+    "https://edinetdb.jp/company/E02161",
+    "https://www.akebono-brake.com/ir/library/brief_note.html",
+    "https://www.akebono-brake.com/ir/library/report.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 曙ブレーキ工業",
+   "results": [
+    "https://note.com/china_case/n/nb16f983b96c1",
+    "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "https://note.com/tag/vm/investment_money/company-7238",
+    "https://note.com/kabutabi2000/n/n2e54531376af",
+    "https://note.com/kabutabi2000/n/n0a0d542f8dd9",
+    "https://note.com/pocoa_420/n/n9b53a7811d8d",
+    "https://note.com/great_bear1694/n/n8418034c4504"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 曙ブレーキ工業",
+   "results": [
+    "https://x.com/CEO__1234/status/2116871321753694565",
+    "https://x.com/hashtag/曙ブレーキ工業",
+    "https://x.com/kessan_db/status/2058094051749233101",
+    "https://x.com/irbank_ex/status/2028404200544297081",
+    "https://x.com/akebonobbt",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/akebonorasi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 曙ブレーキ工業",
+   "results": [
+    "https://jp.linkedin.com/company/akebono-brake-industry-co-ltd",
+    "https://jp.linkedin.com/company/曙ブレーキ工業（株）",
+    "https://th.linkedin.com/in/武彦-鈴木-675610185",
+    "https://jp.linkedin.com/in/kenshi-miyamoto-644463150",
+    "https://jp.linkedin.com/in/toshifusa-akagi-08b95917b",
+    "https://jp.linkedin.com/in/潔-田中-91551aba",
+    "https://jp.linkedin.com/in/いづみ-鈴木-a177b9193"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 曙ブレーキ工業",
+   "results": [
+    "https://www.facebook.com/pages/曙ブレーキ工業/110390572321700/",
+    "https://secure.facebook.com/login/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/nikkan.BusinessLine/posts/曙ブレーキ工業は２０２８年度をめどにインド市場に参入する現地企業と合弁会社を設立する形で進出し４輪２輪車向けのブレーキ機構製品を供給する予定将来は鉄道車両向けの/1342533914543941/",
+    "https://www.facebook.com/p/広暉大島-100008445666347/",
+    "https://www.facebook.com/shuji.nakada/",
+    "https://www.facebook.com/曙ブレーキ株式会社-197575580396394/",
+    "https://www.facebook.com/magurosan.baske/videos/曙ブレーキ工業-0-占部-賢人-選手-174cm北陸高校鹿屋体育大学-卒/1982789245316415/",
+    "https://www.facebook.com/permalink.php/?story_fbid=2588214401259931&id=114513828630013"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "曙ブレーキ工業 note 社長",
+   "results": [
+    "https://kigyo-scope.jp/company/7238/ceo/",
+    "https://shachojp.com/p/akebono-brake-industry",
+    "https://www.akebono-brake.com/corporate/executive/index.html",
+    "https://www.akebono-brake.com/corporate/message/index.html",
+    "https://the-shashi.com/tse/7238/ceo/",
+    "https://the-shashi.com/tse/7238/executives/ceo/長岡宏/",
+    "https://diamond.jp/articles/-/376500"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙ブレーキ工業 X 投稿",
+   "results": [
+    "https://x.com/hashtag/曙ブレーキ工業",
+    "https://finance.yahoo.co.jp/quote/7238.T/forum",
+    "https://finance.yahoo.co.jp/quote/7238.T/post",
+    "https://www.akebono-brake.com/",
+    "https://www.akebono-brake.com/static/news/",
+    "https://x.com/akebonobbt",
+    "https://search.yahoo.co.jp/realtime/search/曙ブレーキ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部33頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部33頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部33頁・検索13回）"
+ }
+}

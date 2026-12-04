@@ -1,0 +1,329 @@
+{
+ "name": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T00:28:52.948815+00:00",
+ "official_url": "https://www.drelektrik.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. — Oct 13, 2026 · DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. - Takım Tezgahları - Karatay, Konya. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma talepl...",
+    "url": "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "pass": 3
+   },
+   {
+    "quote": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. — Makine Mühendislik San.Tic.Ltd.Şti. Mart-2011 de kurulmuş bir Limited şirkettir. Şirketin ana faaliyet konusu Cnc Kontrollü Takım Tezgahlarının satış, teknik servis ve yedek parça temini konularıdır. . Tayvan menşeili CNC kontrollü takım tezgahlarının satışı ile sektör faaliyetlerine başlamışlardır.",
+    "url": "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. — Şirketin ana faaliyet konusu Cnc Kontrollü Takım Tezgahlarının satış, teknik servis ve yedek parça temini konularıdır. . Tayvan menşeili CNC kontrollü takım tezgahlarının satışı ile sektör faaliyetlerine başlamışlardır.",
+    "url": "https://www.maktekfuari.com/en/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. — Makine Mühendislik San.Tic.Ltd.Şti. Mart-2011 de kurulmuş bir Limited şirkettir. Şirketin ana faaliyet konusu Cnc Kontrollü Takım Tezgahlarının satış, teknik servis ve yedek parça temini konularıdır. . Tayvan menşeili CNC kontrollü takım tezgahlarının satışı ile sektör faaliyetlerine başlamışlardır.",
+    "url": "https://www.maktekfuari.com/en/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. — Zira Türk sanayicisi makine markasından ziyade üzerindeki donanımı ve bu işe aracılık eden firmanın teknik destek konusundaki yeterliliğin... DR Elektrik. Makine Mühendislik San.Tic.Ltd.Şti. Mart-2011 de kurulmuş bir Limited şirkettir.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/dr-elektrik-makmuhotominssanve-ticltdsti-145385-3162",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.drelektrik.com.tr/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://drmakine.com/hakkimizda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drkelektrik.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drmuhendislik.com.tr/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://drmakine.com/hakkimizda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eltimelektrik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://drmakine.com/hakkimizda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eltimelektrik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://drmakine.com/hakkimizda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drmuhendislik.com.tr/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "https://www.drmakine.com/page/1477560183/hakkimizda",
+    "https://www.drkelektrik.com.tr/",
+    "https://www.drmuhendislik.com.tr/",
+    "https://www.tendata.com/en/supplier/dr-elektrik-makine-muhen-otomotiv-ins-san-ve-tic-ltd-sti-TURI6c4afc407310a2914ed43e9c823a037d.html",
+    "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "https://drmakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "https://www.drmakine.com/page/1477560183/hakkimizda",
+    "https://eltimelektrik.com/",
+    "https://www.maktekfuari.com/en/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "https://www.elektro-san.com/en/",
+    "https://drmakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "https://www.maktekfuari.com/en/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "https://www.drmakine.com/page/1477560183/hakkimizda",
+    "https://eltimelektrik.com/",
+    "https://www.drmuhendislik.com.tr/",
+    "https://www.elektro-san.com/en/",
+    "https://drmakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "https://www.drmakine.com/page/1477560183/hakkimizda",
+    "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "https://www.drmuhendislik.com.tr/",
+    "https://www.maktekfuari.com/en/katilimci-listesi/dr-elektrik-makmuhotominssanve-ticltdsti-145385-3162",
+    "https://www.emis.com/php/company-profile/TR/Drm_Elektrik_Mekanik_Insaat_San_Ve_Tic_Ltd_Sti_en_3314878.html",
+    "https://drmakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/diparururun",
+    "https://note.com/geoscience16",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/wealthinc_fp/n/n3f7577780a93",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/ElektrikK",
+    "https://x.com/FormElektrik",
+    "https://x.com/hbelektrik",
+    "https://x.com/hamle_muh",
+    "https://x.com/mak_muh16",
+    "https://x.com/ElinTeknoloji",
+    "https://x.com/drelectrick"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/sma-muhendislik",
+    "https://tr.linkedin.com/in/murat-caner-20a05037/tr",
+    "https://www.linkedin.com/in/hamza-kocaman-7a89997b",
+    "https://www.linkedin.com/company/emka-proje-enj-müh-elk-i̇nş-mak-bi̇lg-san-ve-ti̇c-ltd-şti̇",
+    "https://ae.linkedin.com/company/uge-elektrik-&-mühendislik",
+    "https://ar.linkedin.com/company/ottoteknik",
+    "https://be.linkedin.com/company/efor-elektrik-mak-in-tur-d-tic-san-ltd-ti-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/100057628180518/",
+    "https://www.facebook.com/drk.automation.engineering/",
+    "https://secure.facebook.com/login/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/people/GMSEMAKELKOTOMSANVE-TİCLTDŞTİ/100064534546416/",
+    "https://www.facebook.com/people/ÜÇEM-OTOMASYON-ELEKTRİK-MÜH-ve-İNŞ-TİC-LTD-ŞTİ/100063748996249/",
+    "https://www.facebook.com/100054524887499/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "https://www.drmakine.com/page/1477560183/hakkimizda",
+    "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "https://www.drkelektrik.com.tr/",
+    "https://www.drmuhendislik.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Drm_Elektrik_Mekanik_Insaat_San_Ve_Tic_Ltd_Sti_en_3314878.html",
+    "https://drmakine.com/",
+    "https://www.makinaturkiye.com/en/dogusmakin/hakkimizda",
+    "https://sistematikelk.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DR ELEKTRİK MAK.MÜH.OTOM.İNŞ.SAN.VE TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.machineer.com.tr/tr/firmalar/dr-elektrik-mak-muh-otom-ins",
+    "https://www.drmakine.com/page/1477560183/hakkimizda",
+    "https://www.maktekfuari.com/brand/dr-elektrik-makmuhotominssanve-ticltdsti",
+    "https://www.drkelektrik.com.tr/",
+    "https://www.drmuhendislik.com.tr/",
+    "http://www.drkautomation.com/",
+    "https://drmakine.com/",
+    "https://www.maktekfuari.com/en/exhibitor-list/dr-elektrik-makmuhotominssanve-ticltdsti-126926-2991"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

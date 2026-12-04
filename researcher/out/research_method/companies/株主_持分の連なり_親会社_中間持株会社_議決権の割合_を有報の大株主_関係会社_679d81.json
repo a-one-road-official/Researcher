@@ -8,146 +8,8 @@
  ],
  "context": "会社・一次",
  "kind": "market",
- "researched_at": "2026-12-02T02:26:31.388914+00:00",
+ "researched_at": "2026-12-04T00:19:19.307027+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "traces a brand or barcode to its parent, with sources. A public company lists its subsidiaries in its annual report; in the US that is Exhibit 21 of the 10-K on SEC EDGAR. Wikidata’s “owned by” field is a quick cross-check.",
-    "url": "https://maxintel.org/business.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "How to investigate corporations, beneficial ownership, financial relationships, and asset structures using open source tools — from SEC filings to corporate registry searches.",
-    "url": "https://osintbench.com/guides/financial-osint/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ", financial databases, and investigative tools from a single search. Corporate due diligence follows frameworks established by the",
-    "url": "https://maxintel.org/business.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "For UK companies, Bellingcat’s open-source Sugartrail (MIT licence) maps the companies, officers and addresses linked through Companies House. It finds everything within a chosen number of steps, and the chain that links two entities",
-    "url": "https://maxintel.org/business.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Corporate OSINT is the application of open-source intelligence methodology to entities — companies, beneficial owners, counterparties, and supply chains — for the purpose of risk assessment, regulatory compliance, investment due diligence, or investigative journalism. The field sits at the intersection of financial intelligence (",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "), KYC/AML regulatory frameworks, and traditional",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The first step in any corporate OSINT investigation is the formal registry.",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Entity Resolution Methodology",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "legal arrangements outside common-law trust frameworks that produce similar opacity (Liechtenstein, Curaçao, Andorra)",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Network Analysis Methodology",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "6.2 Search Methodology",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "7.1 Methods",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Source Verification Framework",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "OSINT Legal Framework",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Adopt a three-tier confidence framework consistent with intelligence community standards (see",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— confidence-rating methodology",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— general identity disambiguation methodology",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Federal district & appeals cases by party name",
-    "url": "https://maxintel.org/business.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Official federal case index — account, $0.10/page (waived under $30/quarter)",
-    "url": "https://maxintel.org/business.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Commercial PEP databases remain more comprehensive than open alternatives but cost $20K–$100K+ annually. OpenSanctions provides a viable open-source alternative for most use cases and has rapidly closed the coverage gap since 2022.",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "7.2 Case: Uyghur Forced Labor Prevention Act (UFLPA, US 2022)",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "7.3 Case: Russia Sanctions and Component Diversion",
-    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "How to investigate corporations, beneficial ownership, financial relationships, and asset structures using open source tools — from SEC filings to corporate registry searches.",
@@ -287,243 +149,186 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "How to investigate corporations, beneficial ownership, financial relationships, and asset structures using open source tools — from SEC filings to corporate registry searches.",
+    "url": "https://osintbench.com/guides/financial-osint/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ", financial databases, and investigative tools from a single search. Corporate due diligence follows frameworks established by the",
+    "url": "https://maxintel.org/business.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "For UK companies, Bellingcat’s open-source Sugartrail (MIT licence) maps the companies, officers and addresses linked through Companies House. It finds everything within a chosen number of steps, and the chain that links two entities",
+    "url": "https://maxintel.org/business.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Corporate OSINT is the application of open-source intelligence methodology to entities — companies, beneficial owners, counterparties, and supply chains — for the purpose of risk assessment, regulatory compliance, investment due diligence, or investigative journalism. The field sits at the intersection of financial intelligence (",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "), KYC/AML regulatory frameworks, and traditional",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The first step in any corporate OSINT investigation is the formal registry.",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Entity Resolution Methodology",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "legal arrangements outside common-law trust frameworks that produce similar opacity (Liechtenstein, Curaçao, Andorra)",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Network Analysis Methodology",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "6.2 Search Methodology",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "7.1 Methods",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Source Verification Framework",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "OSINT Legal Framework",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Adopt a three-tier confidence framework consistent with intelligence community standards (see",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— confidence-rating methodology",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— general identity disambiguation methodology",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "traces a brand or barcode to its parent, with sources. A public company lists its subsidiaries in its annual report; in the US that is Exhibit 21 of the 10-K on SEC EDGAR. Wikidata’s “owned by” field is a quick cross-check.",
+    "url": "https://maxintel.org/business.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Federal district & appeals cases by party name",
+    "url": "https://maxintel.org/business.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Official federal case index — account, $0.10/page (waived under $30/quarter)",
+    "url": "https://maxintel.org/business.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Commercial PEP databases remain more comprehensive than open alternatives but cost $20K–$100K+ annually. OpenSanctions provides a viable open-source alternative for most use cases and has rapidly closed the coverage gap since 2022.",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "7.2 Case: Uyghur Forced Labor Prevention Act (UFLPA, US 2022)",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "7.3 Case: Russia Sanctions and Component Diversion",
+    "url": "https://intelligencenotes.com/09-Repository/Thematic-Studies/Corporate-OSINT-and-Due-Diligence",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
  "checked": {
-  "pass3": [
-   {
-    "url": "https://www.jpx.co.jp/rules-participants/public-comment/detail/d1/t13vrt000000p40i-att/t13vrt000000p42y.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.his.co.jp/assets/FY2025_4q_securities_report_all.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.moj.go.jp/content/001350641.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fsa.go.jp/frtc/kikou/20180319_keieizaimu.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.ms-ad-hd.com/ja/news/irnews/auto_20190621458637.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.oki.com/global/ja/ir/assets_c/uploads/99.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "http://www.keidanren.or.jp/policy/2026/027_honbun.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.dir.co.jp/report/research/law-research/securities/10040101securities.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.moj.go.jp/content/001460088.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.businesslawyers.jp/articles/274",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jsri.or.jp/publish/record/pdf/070.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/syuh/s217015.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.miyake.gr.jp/notice/2/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nikkei.com/article/DGXZQOUA174JV0X10C26A3000000/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nikkei.com/article/DGXZQOUB21CWI0R20C26A1000000/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yglpc_iguchi/n/n7140a302ecde",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ma-cp.com/about-ma/large-shareholding-report/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005CAB.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://oneasia.legal/14452",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jpx.co.jp/corporate/research-study/research-group/detail/tvdivq00000091h8-att/20101209_19032_2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fincen.gov/boi",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.moodys.com/web/en/us/kyc/solutions/ultimate-beneficial-owners.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://taxjustice.net/2020/07/06/exploring-uk-companies-legal-ownership-chains-to-detect-red-flags-and-verify-beneficial-ownership-information/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kyckr.com/guides-and-reports/beneficial-ownership-verification-us",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.openownership.org/en/principles/verification/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://legal.thomsonreuters.com/blog/beneficial-ownership-information-boi-an-overview/",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
+  "pass3": []
  },
  "search_log": [
   {
    "query": "株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手） site:note.com",
-   "results": [
-    "https://www.jpx.co.jp/rules-participants/public-comment/detail/d1/t13vrt000000p40i-att/t13vrt000000p42y.pdf",
-    "https://www.his.co.jp/assets/FY2025_4q_securities_report_all.pdf",
-    "https://www.moj.go.jp/content/001350641.pdf",
-    "https://www.fsa.go.jp/frtc/kikou/20180319_keieizaimu.pdf",
-    "https://www.ms-ad-hd.com/ja/news/irnews/auto_20190621458637.html",
-    "https://www.oki.com/global/ja/ir/assets_c/uploads/99.pdf",
-    "https://www.dir.co.jp/report/research/capital-mkt/securities/20261106_026180.html",
-    "https://www.businesslawyers.jp/articles/274",
-    "https://governance-digest.jp/tse-affiliate-minority-protection-2026/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手） note",
-   "results": [
-    "https://www.fsa.go.jp/frtc/kikou/20180319_keieizaimu.pdf",
-    "http://www.keidanren.or.jp/policy/2026/027_honbun.pdf",
-    "https://www.dir.co.jp/report/research/law-research/securities/10040101securities.pdf",
-    "https://www.moj.go.jp/content/001460088.pdf",
-    "https://www.businesslawyers.jp/articles/274",
-    "https://www.jsri.or.jp/publish/record/pdf/070.pdf",
-    "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/syuh/s217015.htm",
-    "https://oneasia.legal/14452",
-    "https://www.jpx.co.jp/corporate/research-study/research-group/detail/tvdivq00000091h8-att/20101209_19032_2.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手） やり方",
-   "results": [
-    "https://www.miyake.gr.jp/notice/2/",
-    "https://www.nikkei.com/article/DGXZQOUA174JV0X10C26A3000000/",
-    "https://www.nikkei.com/article/DGXZQOUB21CWI0R20C26A1000000/",
-    "https://note.com/yglpc_iguchi/n/n7140a302ecde",
-    "https://www.ma-cp.com/about-ma/large-shareholding-report/",
-    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1005CAB.pdf",
-    "https://innovationlaw.jp/author/sec/",
-    "https://nhf.iq/prime-minister-mohammed-shia-al-sudani-inaugurates-the-national-health-manufacturing-plant/",
-    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100823C.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手） 事例",
-   "results": [
-    "https://www.fsa.go.jp/frtc/kikou/20180319_keieizaimu.pdf",
-    "http://www.keidanren.or.jp/policy/2026/027_honbun.pdf",
-    "https://www.dir.co.jp/report/research/law-research/securities/10040101securities.pdf",
-    "https://www.moj.go.jp/content/001460088.pdf",
-    "https://www.businesslawyers.jp/articles/274",
-    "https://www.jsri.or.jp/publish/record/pdf/070.pdf",
-    "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/syuh/s217015.htm",
-    "https://oneasia.legal/14452",
-    "https://www.jpx.co.jp/corporate/research-study/research-group/detail/tvdivq00000091h8-att/20101209_19032_2.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "ownership chain verification beneficial ownership filings subsidiaries OSINT",
-   "results": [
-    "https://www.fincen.gov/boi",
-    "https://www.moodys.com/web/en/us/kyc/solutions/ultimate-beneficial-owners.html",
-    "https://taxjustice.net/2020/07/06/exploring-uk-companies-legal-ownership-chains-to-detect-red-flags-and-verify-beneficial-ownership-information/",
-    "https://kyckr.com/guides-and-reports/beneficial-ownership-verification-us",
-    "https://www.openownership.org/en/principles/verification/",
-    "https://legal.thomsonreuters.com/blog/beneficial-ownership-information-boi-an-overview/",
-    "https://www.aliasintelligence.com/blogs/preventing-fraud-beneficial-owner-aml",
-    "https://kyc-chain.com/ubo-discovery-explained/",
-    "https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/03"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:note.com 株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手）",
-   "results": [
-    "https://note.com/dakudhigura/n/n83c3936035fc"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 1
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:x.com 株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手）",
@@ -545,64 +350,27 @@
   },
   {
    "query": "株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手） note 社長",
-   "results": [
-    "https://www.fsa.go.jp/frtc/kikou/20180319_keieizaimu.pdf",
-    "http://www.keidanren.or.jp/policy/2026/027_honbun.pdf",
-    "https://www.dir.co.jp/report/research/law-research/securities/10040101securities.pdf",
-    "https://www.moj.go.jp/content/001460088.pdf",
-    "https://www.businesslawyers.jp/articles/274",
-    "https://www.jsri.or.jp/publish/record/pdf/070.pdf",
-    "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/syuh/s217015.htm",
-    "https://oneasia.legal/14452",
-    "https://www.jpx.co.jp/corporate/research-study/research-group/detail/tvdivq00000091h8-att/20101209_19032_2.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "株主・持分の連なり（親会社・中間持株会社・議決権の割合）を有報の大株主・関係会社の状況や本国の届出で突き合わせる実務（調査報道・OSINT・与信の書き手） X 投稿",
-   "results": [
-    "https://www.fsa.go.jp/frtc/kikou/20180319_keieizaimu.pdf",
-    "http://www.keidanren.or.jp/policy/2026/027_honbun.pdf",
-    "https://www.dir.co.jp/report/research/law-research/securities/10040101securities.pdf",
-    "https://www.moj.go.jp/content/001460088.pdf",
-    "https://www.businesslawyers.jp/articles/274",
-    "https://www.jsri.or.jp/publish/record/pdf/070.pdf",
-    "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/217/syuh/s217015.htm",
-    "https://oneasia.legal/14452",
-    "https://www.jpx.co.jp/corporate/research-study/research-group/detail/tvdivq00000091h8-att/20101209_19032_2.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "ownership chain verification beneficial ownership filings subsidiaries OSINT site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/kartheek-sana-532234111_ubo-ultimate-beneficial-owner-when-onboarding-activity-7428768519367847936-yG9g",
-    "https://www.linkedin.com/pulse/how-find-beneficial-owner-offshore-company-robert-socha-rt5ef",
-    "https://www.linkedin.com/pulse/revolutionizing-aml-forensic-accounting-latest-tools-trends-prabhu-xeuif",
-    "https://www.linkedin.com/pulse/osint-powerful-tool-aml-fraud-investigations-mikael-gustafsson-7mqbc",
-    "https://uk.linkedin.com/company/yc-world",
-    "https://uk.linkedin.com/in/lorenzo-de-benedetto",
-    "https://ae.linkedin.com/in/sandra-sreevalsan-226767170",
-    "https://www.linkedin.com/posts/mostafa-gamal-cams-cgss-52b34422a_understanding-how-l1-l2-l3-work-in-activity-7398071921776431104-4DKa",
-    "https://uk.linkedin.com/in/ethangallant",
-    "https://www.linkedin.com/pulse/intelligence-revolution-how-osint-transforming-aml-ai-bosz-o7wfc"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ26頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ0頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T19:49:24.889079+00:00"
 }

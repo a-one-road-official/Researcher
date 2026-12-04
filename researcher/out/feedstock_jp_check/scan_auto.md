@@ -14,7 +14,7 @@
 - 要確認（文脈不明か年が無い）：93件／93件。この数字は結論に使う前に引用の本文で確かめる
 - 除外の点検（規則ごとに外した数字の件数・4-39）：見出し・題名・検索結果の抜粋（4-5） 50件、金額の階級の境目（4-40） 4件
 - 短すぎる引用（12字未満・メニューや表の切れ端の疑い・4-39）から取った数字：2件。結論に使う前に本文で確かめる
-- 目で確かめる抜き取り（品目ごと・件数に比例・4-50）：Additive Manufacturing Systems（13件）、Shenzhen Yongchanghe Technology（1件）、Shenzhen Esun Industrial（6件）。この品目の引用は全件を本文と照らす
+- 目で確かめる抜き取り（品目ごと・件数に比例・4-50）：Shenzhen Esun Industrial（6件）、Xenia Materials（9件）、REPLO Limited（4件）。この品目の引用は全件を本文と照らす
   - ⚠ 翻訳・要約・又聞きの型の引用から取った数字 1件（例：Additive Manufacturing Systems）：元の一次と見比べるまで採る値・裏付けにしない（4-55）
   - ⚠ 出典がサイトの入口（トップページ）の数字 8件（例：www.japan-yakisugi.com）：数字が載った個別のページで取り直すまで裏付けに数えない（4-72）
   - ⚠ 表を平たくした文の疑い（数字6つ以上・かなほぼ無し）12件（例：Xenia Materials）：列・行の見出しとの対応が崩れている恐れ。表のファイル・原文の表で列を確かめるまで採る値にしない（4-76）
@@ -213,27 +213,27 @@
 （なし）
 
 ## 再調査の条件（取得から7日超・4-25）
-- AITA：最後の取得 2026-11-09（24日前）
-- Additive Manufacturing Systems：最後の取得 2026-11-09（24日前）
-- AmeraLabs：最後の取得 2026-11-09（24日前）
-- CMS：最後の取得 2026-11-09（24日前）
-- EOS：最後の取得 2026-11-09（24日前）
-- NAGA：最後の取得 2026-11-09（24日前）
-- Polyfos (closed) — VoxelMatters：最後の取得 2026-11-09（24日前）
-- REPLO Limited：最後の取得 2026-11-09（24日前）
-- SIOCAST S.L.：最後の取得 2026-11-09（24日前）
-- Shenzhen Esun Industrial：最後の取得 2026-11-09（24日前）
-- Shenzhen Kingroon 3D Technology：最後の取得 2026-11-09（24日前）
-- Shenzhen Yongchanghe Technology：最後の取得 2026-11-09（24日前）
-- Shree Rapid Technologies：最後の取得 2026-11-09（24日前）
-- Siraya Tech：最後の取得 2026-11-09（24日前）
-- Stratasys：最後の取得 2026-11-09（24日前）
-- Synbotron Technology：最後の取得 2026-11-09（24日前）
-- TINMORRY CO. LIMITED：最後の取得 2026-11-09（24日前）
-- VTT：最後の取得 2026-11-09（24日前）
-- Xenia Materials：最後の取得 2026-11-09（24日前）
-- colorFabb b.v.：最後の取得 2026-11-09（24日前）
-- voxelmatters：最後の取得 2026-11-09（24日前）
+- AITA：最後の取得 2026-11-09（25日前）
+- Additive Manufacturing Systems：最後の取得 2026-11-09（25日前）
+- AmeraLabs：最後の取得 2026-11-09（25日前）
+- CMS：最後の取得 2026-11-09（25日前）
+- EOS：最後の取得 2026-11-09（25日前）
+- NAGA：最後の取得 2026-11-09（25日前）
+- Polyfos (closed) — VoxelMatters：最後の取得 2026-11-09（25日前）
+- REPLO Limited：最後の取得 2026-11-09（25日前）
+- SIOCAST S.L.：最後の取得 2026-11-09（25日前）
+- Shenzhen Esun Industrial：最後の取得 2026-11-09（25日前）
+- Shenzhen Kingroon 3D Technology：最後の取得 2026-11-09（25日前）
+- Shenzhen Yongchanghe Technology：最後の取得 2026-11-09（25日前）
+- Shree Rapid Technologies：最後の取得 2026-11-09（25日前）
+- Siraya Tech：最後の取得 2026-11-09（25日前）
+- Stratasys：最後の取得 2026-11-09（25日前）
+- Synbotron Technology：最後の取得 2026-11-09（25日前）
+- TINMORRY CO. LIMITED：最後の取得 2026-11-09（25日前）
+- VTT：最後の取得 2026-11-09（25日前）
+- Xenia Materials：最後の取得 2026-11-09（25日前）
+- colorFabb b.v.：最後の取得 2026-11-09（25日前）
+- voxelmatters：最後の取得 2026-11-09（25日前）
 
 ## 年・符号・試算の点検（4-34）
 - 経済センサス-活動調査の調査年を実績年に1年戻した数字：0件
@@ -273,7 +273,7 @@
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：11件／数字のある品目 21件（52%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - www.indexpro.co.jp と www.3d-printer.jp：品目の重なり 1/1（100%）
   - www.indexpro.co.jp と investors.stratasys.com：品目の重なり 1/1（100%）
-  - www.3d-printer.jp と investors.stratasys.com：品目の重なり 1/1（100%）
+  - investors.stratasys.com と www.3d-printer.jp：品目の重なり 1/1（100%）
   - note.com と www.indexpro.co.jp：品目の重なり 1/7（14%）
   - note.com と www.3d-printer.jp：品目の重なり 1/7（14%）
 

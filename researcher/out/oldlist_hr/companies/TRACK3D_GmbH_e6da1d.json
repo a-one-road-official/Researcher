@@ -1,0 +1,431 @@
+{
+ "name": "TRACK3D GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜3D metrology｜未接触",
+ "researched_at": "2026-12-03T23:52:36.381172+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TRACK3D GmbH - Innovationspreis Berlin Brandenburg — TRACK3D GmbH - Innovationspreis Berlin Brandenburg Innovationspreis Berlin Brandenburg https://www.innovationspreis.de > tra...",
+    "url": "https://www.innovationspreis.de/unternehmen/track3d-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "TRACK3D GmbH - LinkedIn — TRACK3D GmbH - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/track3d-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TRACK3D GmbH - LinkedIn TRACK3D GmbH - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/track3d-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.linkedin.com/company/track3dai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://track3d.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/track3d.ai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://marketplace.procore.com/apps/track3d-formerly-constructn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://track3d.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://track3d.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://contech.jp/track3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innovationspreis.de/unternehmen/track3d-gmbh/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/track3d-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://track3d.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/track3d.ai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/track3dai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies/3d-systems-ai-predictive-customer-service?srsltid=AY6E960cEP0uu8UIibwFUdTRpd78iLJn2Z7v7peJg-JflE-hG2cT5NHy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://track3d.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/track3dai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-saas-platforms-to-resell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dtracking.com/white-label-partner-offering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://track3d.ai/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/analytics-india-magazine_track3d-the-leader-in-reality-intelligence-activity-7376486626484609024-SEuO",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prnewswire.com/in/news-releases/track3d-secures-10-mn-series-a-to-transform-construction-monitoring-from-ironspring-ventures-and-zacua-ventures-302563347.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/501652-54",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/track3d-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TRACK3D GmbH 日本 導入",
+   "results": [
+    "https://www.linkedin.com/company/track3dai",
+    "https://track3d.ai/",
+    "https://www.instagram.com/track3d.ai/",
+    "https://marketplace.procore.com/apps/track3d-formerly-constructn",
+    "https://aidirectory.aecmag.com/entry/track3d/",
+    "https://www.endiya.com/portfolio/track3d",
+    "https://www.g2.com/products/track3d/reviews",
+    "https://builtworlds.com/companies/track3d/",
+    "https://pitchbook.com/profiles/company/501652-54",
+    "https://contech.jp/track3d/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TRACK3D GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://track3d.de/en/",
+    "https://track3d.ai/",
+    "https://contech.jp/track3d/",
+    "https://www.innovationspreis.de/unternehmen/track3d-gmbh/",
+    "https://www.elysium-global.com/ja/about/resellers/",
+    "https://atracsys.com/ja/distributors/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=1000488624640_1777939200243",
+    "https://www.lp-research.com/ja/distributors-lp-research",
+    "https://protect-us.mimecast.com/s/jmkPC5yxgnC0w7Klt6gTsU?domain=rakuten.ne.jp",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TRACK3D GmbH Japan",
+   "results": [
+    "https://www.linkedin.com/company/track3d-gmbh",
+    "https://track3d.ai/",
+    "https://www.instagram.com/track3d.ai/",
+    "https://www.linkedin.com/company/track3dai",
+    "https://marketplace.procore.com/apps/track3d-formerly-constructn",
+    "https://marketplace.autodesk.com/apps/0b3118b2-fe72-4148-b5d5-ccfd84e97ed2",
+    "https://pitchbook.com/profiles/company/501652-54",
+    "https://www.youtube.com/watch?v=G5DJh3WNfoU",
+    "https://aidirectory.aecmag.com/entry/track3d/",
+    "https://track3d.ai/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TRACK3D GmbH manufacturing customer case study",
+   "results": [
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.ptc.com/en/case-studies/3d-systems-ai-predictive-customer-service?srsltid=AY6E960cEP0uu8UIibwFUdTRpd78iLJn2Z7v7peJg-JflE-hG2cT5NHy",
+    "https://www.creat3d.solutions/case-studies",
+    "https://www.guidewheel.com/case-studies",
+    "https://c3.ai/customers",
+    "https://track3d.ai/case-studies/hensel-phelps-uses-track3d-for-smarter-progress-tracking-and-save-342k/",
+    "https://ironspring.com/why-we-invested-track3d/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "TRACK3D GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://track3d.ai/",
+    "https://www.linkedin.com/company/track3dai",
+    "https://trillet.ai/blogs/best-white-label-saas-platforms-to-resell",
+    "https://3dtracking.com/white-label-partner-offering",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://finance.yahoo.com/technology/ai/articles/zero-rfi-track3d-partner-bring-140000831.html",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.cloudoffix.com/white-label-partner",
+    "https://suitedash.com/white-label-business-software/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TRACK3D GmbH founded funding employees revenue",
+   "results": [
+    "https://track3d.ai/about-us/",
+    "https://www.linkedin.com/posts/analytics-india-magazine_track3d-the-leader-in-reality-intelligence-activity-7376486626484609024-SEuO",
+    "https://www.prnewswire.com/in/news-releases/track3d-secures-10-mn-series-a-to-transform-construction-monitoring-from-ironspring-ventures-and-zacua-ventures-302563347.html",
+    "https://pitchbook.com/profiles/company/501652-54",
+    "https://ironspring.com/why-we-invested-track3d/",
+    "https://www.crunchbase.com/organization/constructn-ai",
+    "https://tracxn.com/d/companies/track3d/__dP1WtBLmZVoVj2mpZXpff2-a5n3c1hjHbsBO2C8Th3U",
+    "https://www.youtube.com/watch?v=3L8Kx3Vnokw",
+    "https://www.zoominfo.com/c/track3d/5000048195",
+    "https://compworth.com/company/track3d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com TRACK3D GmbH",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/brave_raven4464",
+    "https://note.com/seigo77",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TRACK3D GmbH",
+   "results": [
+    "https://x.com/track3dai",
+    "https://x.com/Track3DAI/with_replies",
+    "https://x.com/hashtag/Track3D",
+    "https://x.com/",
+    "https://x.com/peterdaou/status/2118707092571750824",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/PunishedLuddite/status/2118301636518977878"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TRACK3D GmbH",
+   "results": [
+    "https://www.linkedin.com/company/track3d-gmbh",
+    "https://www.linkedin.com/company/track3dai",
+    "https://de.linkedin.com/in/preci-track3d-53b308100",
+    "https://www.linkedin.com/company/tectonic-3d",
+    "https://de.linkedin.com/in/ahmad-assaad-695b9015a/en",
+    "https://de.linkedin.com/in/aymen-montasser",
+    "https://de.linkedin.com/in/bent-braden-1a7820229",
+    "https://www.linkedin.com/posts/berlin-partner-gmbh_formnext2026-formnext2026-formnext-activity-7529093079845396480-52cU",
+    "https://nl.linkedin.com/in/patrick-duis-74a49b6",
+    "https://www.linkedin.com/posts/berlin-partner-gmbh_followthebear-formnext2026-formnext-activity-7528455592714067968-hGoW"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com TRACK3D GmbH",
+   "results": [
+    "https://www.facebook.com/quanergy/posts/quanergys-q-track-3d-lidar-boasts-a-full-360-field-of-view-while-some-radar-syst/1322249568990555/",
+    "https://www.facebook.com/TerratecGeophysicalServices/videos/terratec-geophysical-services-gmbh-cokg-is-currently-performing-a-gravity-survey/2371351026619453/",
+    "https://www.facebook.com/100095189557982/videos/farmloop-stage-2-is-out-for-the-snapmaker-u1-we-built-the-whole-ejection-mechani/2167983260599181/",
+    "https://www.facebook.com/quanergy/",
+    "https://www.facebook.com/RollsRoyceGroup/posts/our-latest-mtu-powerpack-contract-strengthens-european-defence-capabilities-by-d/1415686013922300/",
+    "https://www.facebook.com/RosswagEngineering/posts/materialsmonday-quiz-for-the-metalam-community-have-you-ever-seen-such-craters-i/430860745509362/",
+    "https://www.facebook.com/rrpowersystems/posts/we-secured-one-of-the-largest-defence-contracts-in-our-history-around-200-new-mt/1430500332202547/",
+    "https://www.facebook.com/TraxionGG/posts/defunct-italian-track-adria-international-raceway-has-been-teased-for-racerooms/1366920982126226/",
+    "https://www.facebook.com/Aerosoft/posts/devlog-12-leitner-is-coming-to-winter-resort-simulator-3-we-have-some-exciting-n/1469622898532482/",
+    "https://www.facebook.com/geoexplorer.srl/videos/geoexplorer-on-the-field-2025-first-survey-of-the-year-for-elsa-river-monitoring/3931803117135312/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "TRACK3D GmbH note 社長",
+   "results": [
+    "https://www.linkedin.com/company/track3dai",
+    "https://pitchbook.com/profiles/company/501652-54",
+    "https://track3d.ai/privacy-policy/",
+    "https://note.com/trex_ai",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/n99e8b7430004?hl=en",
+    "https://note.com/kensetsu_ceo_ai/all",
+    "https://www.youtube.com/watch?v=8RObn9nucIg",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TRACK3D GmbH X 投稿",
+   "results": [
+    "https://track3d.ai/",
+    "https://www.instagram.com/track3d.ai/",
+    "https://www.instagram.com/reel/DaN_coyAbrx/",
+    "https://www.youtube.com/@Track3D",
+    "https://www.youtube.com/watch?v=3L8Kx3Vnokw",
+    "https://aidirectory.aecmag.com/entry/track3d/",
+    "https://marketplace.procore.com/apps/track3d-formerly-constructn",
+    "https://marketplace.autodesk.com/apps/0b3118b2-fe72-4148-b5d5-ccfd84e97ed2",
+    "https://www.youtube.com/watch?v=G5DJh3WNfoU",
+    "https://x.com/track3dai"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

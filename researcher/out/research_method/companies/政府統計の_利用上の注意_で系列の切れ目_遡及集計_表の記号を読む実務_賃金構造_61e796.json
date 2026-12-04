@@ -8,9 +8,525 @@
  ],
  "context": "",
  "kind": "market",
- "researched_at": "2026-12-02T02:31:46.779603+00:00",
+ "researched_at": "2026-12-03T23:48:31.967564+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "「毎月勤労統計調査の公表方法等の改善に関する対応",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本資料では、第１回ＷＧの資料２としてお示しした「毎月勤労統計調査の公表方法等の改善に関する対応（案）」に",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• 一般・パート別雇用指数について、新たな推計方法でも、パート比率との間には乖離が生じるのではないか",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "（注１）ただし、計算手順の関係から、両者の増減率が数式上、完全に整合的となるわけではない",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "にはこの現況調査の当時の方法の説明があるが、その後もおなじ方法によっているかどうかは不明）",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査対象事業所の選定、調査項目、調査の実施、集計と推計の方法、標本誤差の推定と評価などの詳細な情報は、報告書、公式ウェブサイト、その他の資料から入手できる",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "前年との差分をとっていくと、調査･集計方法の変化が追跡できる",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "をのぞいては、調査方法等の変遷を追跡することができない",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "化した値、前年比、前年同月比などが、定型のフォーマット (",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "は、集計表を作成する前のミクロデータを独自集計する方法を複数用意している",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "〔2006年調査まではちがう方法で合計した値を使っており、「標本誤差率」と呼んでいた",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "抽出間隔をRとすると、この方法でリストをちょうど一周したところで抽出率が1/Rとなる",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "常用労働者29人以下の事業所は、まず地理的な地区を無作為に選定し、その地区を実際に訪問して「現況調査」をおこない、その地区内に存在する事業所をすべてリストアップしたうえでそのリストから対象事業所を抽出する2段階の抽出方法をとっている",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "全国調査では、これを平均賃金などの調査数値にかける比推定の方法により、母集団における平均賃金などを求めている",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2018年から全国調査の集計方法が大きく変わり、東京都の一部の事業所で他の道府県と抽出率が違っていたことについて、それを考慮した「復元」がなされるようになったほか、規模区分の境界を超えて労働者数を増減させた事業所の推計母集団労働者数への反映のさせかたも変化した",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "東京都とそれ以外との抽出率のちがいが継続していた2019年5月分まで、この方法による再集計値が作成・公表されている",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "東京都とそれ以外との抽出率の差は2019年6月をもって解消したが、それまでの数値との継続に配慮して、2019年5月分までと同様の方法で集計した値を参考値として公表している（2021年3月分まで）",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この1950年1月から、無作為に抽出した30人以上規模事業所を調査対象とし、推計母集団労働者数による比推定をおこなう集計方法を採用",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "の比推定をおこなうための補助情報をえる方法を整理し、毎月勤労統計調査からわかる労働者数変化に",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "見込まれるものの、それでも発生するギャップに対応した指数の作成方法については、本統計の意図しているもの",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": " ワーキンググループでは、各種統計調査の接続方法に係る『望ましい方法』として次の通り結論付けた",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "『特性に応じた対応が望ましい方法』として次のとおり取りまとめた",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": " サンプル替えの影響に係る計測方法についても併せて検討したが、短期間では結論を出すことができなかった",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "じめ定められている支給条件、算定方法によって支給される給与のこと",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "• サンプルサイズが小さいことなど、注意が必要",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "⚫ また、継続サンプルの賃金には、一般に、サバイバル・バイアスが存在することから、共通事業所系列は本系",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "入れ替えによる断層（サバイバル・バイアスを含むと考えられる）を補正するものではない",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、前年分の調査についての情報と最新の情報が混在している場合があるので、注意を要する",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "〔2017年12月以前は定義がちがうので注意",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "雇用統計課長の決裁を経た上でおこなわれた企画担当係長名による毎月勤労統計調査に係るシステム担当係長あて事務連絡「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成について」（2003年5月22日付）の添付文書「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成要領」は、「事業所規模500人以上の抽出単位においては、今回から全国調査でなく、東京都の一部の産業で抽出調査を行うため注意すること」としている",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "なお、対象事業所抽出作業にあたって都道府県に通知する事務取扱要領には、2011年までは、東京都の500人以上規模事業所は全数調査ではなく抽出調査にする旨の注意書きがあった",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "しかし2014年、2017年においては、この注意書きを削除している",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2003年5月22日付の企画担当係長名での毎月勤労統計調査に係るシステム担当係長あて事務連絡「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成について」に添付された「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成要領」に「事業所規模500人以上の抽出単位においては、今回から全国調査でなく、東京都の一部の産業で抽出調査を行うため注意すること」との記載があった",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ことがわかっているだけであるが、これはサンプリングをおこなう際の注意事項であり、集計システムの変更を指示するものではない",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "サンプリングを変更したために集計時に注意すべき事柄が生じるのは確かであるが、それは事業所数が減ること、標本誤差が増大すること、集計結果に段差が生じることなど多岐にわたるので、この文が「復元」工程を導入せよというメッセージだと解するのはむずかしい",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ことによって2019年2月に作成されたものであることに注意",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "毎月勤労統計“速報”のクセに注意: 所定内給与は高い頻度で下方修正される傾向",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "政府基幹統計、４割の２２統計に間違い 抽出方法など",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "（※）統計委員会担当室「毎月勤労統計の利用事例等に関する整理」（平成30年9月28日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "また、 [1]の計測結果から平均で 𝜌 = 0.97となる",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• 例えば、令和９年１月においては 、ベンチマーク更新に伴うギャップを、前回のベンチマーク更新時点（図では令",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• このため、就業形態別の雇用指数とパートタイム労働者比率とでは、整合性がとれない結果 となることがある",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "集団労働者数（ウェイト）を設定するが、 就業形態別にはベンチマークが存在しないため、既存の調査結果を用い",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一般・パート別の結果がヘッドラインになるようにプレスリリース・概況の記載ぶりを見直",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "じている要因については更なる分析が必要であり、今後のWGで分析結果をお示しする",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "調査結果データサブセクションを切り替えます",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査・集計に関する技術的資料や結果数値はウェブサイトや報告書に掲載される",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "全体についての点検の結果、6割強に不適切な部分が見つかったとされる",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "おおむね、ある月の状況についての調査を翌月におこない、その集計結果の速報を翌々月初旬に公表、確報をその月末までに公表するというスケジュール",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "毎月勤労統計調査の集計結果は学術研究や政策立案のために分析されるほか、",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ほかが具体的に活用している事例としては、つぎのようなものがある：",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "地方調査については、各都道府県のウェブサイトにおいても結果が報告される",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、年間および年度についての結果もウェブサイトで公開される",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特別調査の結果は、毎年1回発表される",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2018年末から2019年頭にかけて発覚した東京都不正抽出問題に対応するため、その影響を受ける期間についてあらためて計算した結果が公表されている",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "従来の公表値では、東京都の、特に大規模の事業所の抽出率の違いが適切に反映されていなかったために誤った集計結果となっていた",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2004年から2018年までの、再集計がおこなわれるまでに公表されていた集計結果と、それに接続させた推計母集団労働者数によって集計した2018年以降の値（2020年12月分まで）",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "毎月勤労統計調査の結果をほかの統計と組み合わせて算出した指標が公表されている",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この時期の調査結果については、「東日本大震災に関連した特別集計」",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このために過去の統計との比較に問題が生じることを考慮して、新たに「共通事業所」(前年にも調査対象であった事業所のみを抽出して、現在のウエイトに固定して集計した結果) の前年同月比の集計結果を作成・公表することとした",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（１）きまって支給する給与の入替え前後の集計結果の差",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査対象事業所を一定期間固定することは、集計結果の安定化のためには有益である",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "今回は、「平成26年経済センサス-基礎調査」の結果を用いて、平成26年６月末時点の",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そのため、雇用保険事業所データの補正結果との",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": " サンプル入替え前後の賃金の集計結果の差（今回：2,086円）は、「サンプル入替えによ",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（参考）きまって支給する給与の入替え前後の集計結果の差（調査産業計）",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "きまって支給する給与の入替え前後の集計結果の差について",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（平成26年度統計法施行状況に関する審議結果報告書（未諮問基幹統計確認関連分））",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公表値と共通事業所の集計結果の実数の比較について",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "較すると、結果精度に大きな影響を与えて",
+    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "「毎月勤労統計調査の公表方法等の改善に関する対応",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本資料では、第１回ＷＧの資料２としてお示しした「毎月勤労統計調査の公表方法等の改善に関する対応（案）」に",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "◼ ２．長期時系列表の利用状況等／３． e-statにおける DB表示の取り扱い",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• 現在、更新が止まっているe-statのDB機能についても更新を検討すべき",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "4（資料出所）毎月勤労統計の「共通事業所」の賃金の実質化をめぐる論点に係る検討会報告書（令和元年９月６日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "毎月勤労統計調査では、標本交替やウエイト更新時に、新旧指数をそのまま接続しているため、賃金水準やその変化",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この点に関し、統計委員会は 「『労働者全体の賃金の水準は本系列、景気指標としての賃",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "平成28年３月 24日第４回経済財政諮問会議議事要旨（西村統計委員会委員長発言抜粋）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "しているのは、サンプルを継続して調べている継続サンプルによる指標であるので、景気を表わす統計として",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "（※）統計委員会担当室「毎月勤労統計の利用事例等に関する整理」（平成30年9月28日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「毎月勤労統計：賃金データの見方」（平成30年9月）を基に考え方を整理",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[1] 毎月勤労統計の「共通事業所」の賃金の実質化をめぐる論点に係る検討会報告書（令和元年９月６日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[2]肥後雅博『賃金統計の精度向上に向けてー毎月勤労統計調査の再生への取り組みと今後の課題ー』（「フィナンシャル・レビュー」令和７年第１号）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "○ e-Stat上に掲載されている毎月勤労統計調査の長期時系列表について、利用実績 （本年１月以降の月別ダウンロー",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "３．毎月勤労統計調査のDB機能の課題",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "統計不正調査問題サブセクションを切り替えます",
     "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
@@ -192,75 +708,31 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "ただし、前年分の調査についての情報と最新の情報が混在している場合があるので、注意を要する",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "〔2017年12月以前は定義がちがうので注意",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "雇用統計課長の決裁を経た上でおこなわれた企画担当係長名による毎月勤労統計調査に係るシステム担当係長あて事務連絡「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成について」（2003年5月22日付）の添付文書「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成要領」は、「事業所規模500人以上の抽出単位においては、今回から全国調査でなく、東京都の一部の産業で抽出調査を行うため注意すること」としている",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "なお、対象事業所抽出作業にあたって都道府県に通知する事務取扱要領には、2011年までは、東京都の500人以上規模事業所は全数調査ではなく抽出調査にする旨の注意書きがあった",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "しかし2014年、2017年においては、この注意書きを削除している",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2003年5月22日付の企画担当係長名での毎月勤労統計調査に係るシステム担当係長あて事務連絡「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成について」に添付された「毎月勤労統計調査全国調査及び地方調査の第一種事業所に係る調査の抽出替えに関する指定事業所の決定及び指定予定事業所名簿作成要領」に「事業所規模500人以上の抽出単位においては、今回から全国調査でなく、東京都の一部の産業で抽出調査を行うため注意すること」との記載があった",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ことがわかっているだけであるが、これはサンプリングをおこなう際の注意事項であり、集計システムの変更を指示するものではない",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "サンプリングを変更したために集計時に注意すべき事柄が生じるのは確かであるが、それは事業所数が減ること、標本誤差が増大すること、集計結果に段差が生じることなど多岐にわたるので、この文が「復元」工程を導入せよというメッセージだと解するのはむずかしい",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ことによって2019年2月に作成されたものであることに注意",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "毎月勤労統計“速報”のクセに注意: 所定内給与は高い頻度で下方修正される傾向",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "政府基幹統計、４割の２２統計に間違い 抽出方法など",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "• 一般・パート別雇用指数について、新たな推計方法でも、パート比率との間には乖離が生じるのではないか",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "比により、令和９年１月以降の参考系列の推計を継続する",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ベンチマーク更新の影響を反映しない増減差を推計 している",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "推計比率𝑟𝑖𝑁𝑒𝑤,𝑗は集計のためのウェイト",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "この点で、事業所調査から推計される「労働者数」は、通常の意味での労働者の人数ではない",
     "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
@@ -405,377 +877,13 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "にはこの現況調査の当時の方法の説明があるが、その後もおなじ方法によっているかどうかは不明）",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査対象事業所の選定、調査項目、調査の実施、集計と推計の方法、標本誤差の推定と評価などの詳細な情報は、報告書、公式ウェブサイト、その他の資料から入手できる",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "前年との差分をとっていくと、調査･集計方法の変化が追跡できる",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "をのぞいては、調査方法等の変遷を追跡することができない",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "化した値、前年比、前年同月比などが、定型のフォーマット (",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "は、集計表を作成する前のミクロデータを独自集計する方法を複数用意している",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "〔2006年調査まではちがう方法で合計した値を使っており、「標本誤差率」と呼んでいた",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "抽出間隔をRとすると、この方法でリストをちょうど一周したところで抽出率が1/Rとなる",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "常用労働者29人以下の事業所は、まず地理的な地区を無作為に選定し、その地区を実際に訪問して「現況調査」をおこない、その地区内に存在する事業所をすべてリストアップしたうえでそのリストから対象事業所を抽出する2段階の抽出方法をとっている",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "全国調査では、これを平均賃金などの調査数値にかける比推定の方法により、母集団における平均賃金などを求めている",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2018年から全国調査の集計方法が大きく変わり、東京都の一部の事業所で他の道府県と抽出率が違っていたことについて、それを考慮した「復元」がなされるようになったほか、規模区分の境界を超えて労働者数を増減させた事業所の推計母集団労働者数への反映のさせかたも変化した",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "東京都とそれ以外との抽出率のちがいが継続していた2019年5月分まで、この方法による再集計値が作成・公表されている",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "東京都とそれ以外との抽出率の差は2019年6月をもって解消したが、それまでの数値との継続に配慮して、2019年5月分までと同様の方法で集計した値を参考値として公表している（2021年3月分まで）",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この1950年1月から、無作為に抽出した30人以上規模事業所を調査対象とし、推計母集団労働者数による比推定をおこなう集計方法を採用",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "の比推定をおこなうための補助情報をえる方法を整理し、毎月勤労統計調査からわかる労働者数変化に",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "見込まれるものの、それでも発生するギャップに対応した指数の作成方法については、本統計の意図しているもの",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": " ワーキンググループでは、各種統計調査の接続方法に係る『望ましい方法』として次の通り結論付けた",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "『特性に応じた対応が望ましい方法』として次のとおり取りまとめた",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": " サンプル替えの影響に係る計測方法についても併せて検討したが、短期間では結論を出すことができなかった",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "じめ定められている支給条件、算定方法によって支給される給与のこと",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "調査結果データサブセクションを切り替えます",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査・集計に関する技術的資料や結果数値はウェブサイトや報告書に掲載される",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "全体についての点検の結果、6割強に不適切な部分が見つかったとされる",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "おおむね、ある月の状況についての調査を翌月におこない、その集計結果の速報を翌々月初旬に公表、確報をその月末までに公表するというスケジュール",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "毎月勤労統計調査の集計結果は学術研究や政策立案のために分析されるほか、",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ほかが具体的に活用している事例としては、つぎのようなものがある：",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "地方調査については、各都道府県のウェブサイトにおいても結果が報告される",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、年間および年度についての結果もウェブサイトで公開される",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特別調査の結果は、毎年1回発表される",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2018年末から2019年頭にかけて発覚した東京都不正抽出問題に対応するため、その影響を受ける期間についてあらためて計算した結果が公表されている",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "従来の公表値では、東京都の、特に大規模の事業所の抽出率の違いが適切に反映されていなかったために誤った集計結果となっていた",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2004年から2018年までの、再集計がおこなわれるまでに公表されていた集計結果と、それに接続させた推計母集団労働者数によって集計した2018年以降の値（2020年12月分まで）",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "毎月勤労統計調査の結果をほかの統計と組み合わせて算出した指標が公表されている",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この時期の調査結果については、「東日本大震災に関連した特別集計」",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このために過去の統計との比較に問題が生じることを考慮して、新たに「共通事業所」(前年にも調査対象であった事業所のみを抽出して、現在のウエイトに固定して集計した結果) の前年同月比の集計結果を作成・公表することとした",
-    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（１）きまって支給する給与の入替え前後の集計結果の差",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査対象事業所を一定期間固定することは、集計結果の安定化のためには有益である",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "今回は、「平成26年経済センサス-基礎調査」の結果を用いて、平成26年６月末時点の",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そのため、雇用保険事業所データの補正結果との",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": " サンプル入替え前後の賃金の集計結果の差（今回：2,086円）は、「サンプル入替えによ",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（参考）きまって支給する給与の入替え前後の集計結果の差（調査産業計）",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "きまって支給する給与の入替え前後の集計結果の差について",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（平成26年度統計法施行状況に関する審議結果報告書（未諮問基幹統計確認関連分））",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公表値と共通事業所の集計結果の実数の比較について",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "較すると、結果精度に大きな影響を与えて",
-    "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/todobuono/n/n4500b9df68d9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/goinkyo_muratan/n/nd4afc5639aae",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/viking/n/n57a21b5fb742",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tommy_tomo/n/n83e6cf9cb47b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/varukyrie/n/nd0b2ed677638",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/news_easy/n/n2f328817b867",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/doctor_nopopon24/n/ne4f4ba006636",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/kenkyu/jsdb/pdf/24_3-1-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nikkei.com/article/DGXZQOUA205J40Q6A121C2000000/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/toukei/list/30-1.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00450071&tstat=000001011791&cycle=0&tclass1=000001035519&tclass2=000001144287&tclass3val=0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000747252.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.pref.tottori.lg.jp/317021.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.wakayama.lg.jp/prefg/020300/maikin/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.toukei.metro.tokyo.lg.jp/maikin/mk-index.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.fukui.lg.jp/doc/toukei-jouhou/maikin/maikinback25_d/fil/001.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -785,12 +893,47 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.e-stat.go.jp/notice-use-of-statical-data",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/todobuono/n/n74c5a63bfea5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/data/nenkan/index2-1.html",
+    "url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/todobuono/n/n4500b9df68d9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei/list/dl/30-1e.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/kenkyu/jsdb/pdf/24_3-1-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.saitama.lg.jp/a0206/a380/maikin3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/notice-use-of-statical-data",
     "status": "ok",
     "method": "http"
    },
@@ -800,7 +943,32 @@
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/",
+    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei/list/30-1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kagaku7g.g.dgdg.jp/mkt/mkt06sai.htm",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000685671.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huggingface.co/api/resolve-cache/models/local-politics-jp/bert-base-japanese-minutes-scratch/8c6f122a77b3085e44d1d246368500e7824d3f05/vocab.txt?download=true&etag=%2207b3251b6faa02eddb979e396d64fd403b6f257a%22",
     "status": "ok",
     "method": "http"
    },
@@ -810,9 +978,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.boj.or.jp/en/statistics/outline/general_notice/data/gnot260427a.pdf",
+    "url": "https://www.e-stat.go.jp/en",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://www.imes.boj.or.jp/en/historical/hstat/note_all.html",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://ndlsearch.ndl.go.jp/en/rnavi/business/post_102100",
@@ -825,50 +998,35 @@
     "method": "pdf"
    },
    {
-    "url": "https://dashboard.e-stat.go.jp/en/timeSeries",
+    "url": "https://www.nstac.go.jp/en/about/guide/timeline/?doing_wp_cron=1796341783.9256110191345214843750",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/en/esri/workshop/071127/program/pdf/key_Takeuchi.pdf",
-    "status": "ok",
-    "method": "pdf"
    }
   ]
  },
  "search_log": [
   {
    "query": "政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計） site:note.com",
-   "results": [
-    "https://note.com/todobuono/n/n4500b9df68d9",
-    "https://note.com/goinkyo_muratan/n/nd4afc5639aae",
-    "https://note.com/viking/n/n57a21b5fb742",
-    "https://note.com/tommy_tomo/n/n83e6cf9cb47b",
-    "https://note.com/varukyrie/n/nd0b2ed677638",
-    "https://note.com/news_easy/n/n2f328817b867",
-    "https://note.com/yosatonet/n/ne02cbf66600a"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計） note",
    "results": [
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/index.html",
     "https://www.soumu.go.jp/main_content/000576510.pdf",
-    "https://note.com/doctor_nopopon24/n/ne4f4ba006636",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html",
-    "https://www.stat.go.jp/info/kenkyu/jsdb/pdf/24_3-1-1.pdf",
-    "https://www.nikkei.com/article/DGXZQOUA205J40Q6A121C2000000/",
-    "https://www.soumu.go.jp/main_content/000685671.pdf",
+    "https://www.mof.go.jp/pri/publication/financial_review/fr_list8/r159/r159_3.pdf",
+    "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
     "https://note.com/todobuono/n/n74c5a63bfea5",
     "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm",
+    "https://note.com/todobuono/n/n4500b9df68d9",
+    "https://www.nira.or.jp/pdf/0803kawaguchi.pdf",
+    "https://www5.cao.go.jp/j-j/wp/wp-je26/pdf/p040002.pdf",
+    "https://diamond.jp/articles/-/198509",
     "https://www.e-stat.go.jp/notice-use-of-statical-data"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -876,19 +1034,19 @@
   {
    "query": "政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計） やり方",
    "results": [
-    "https://www.mhlw.go.jp/toukei/list/30-1.html",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00450071&tstat=000001011791&cycle=0&tclass1=000001035519&tclass2=000001144287&tclass3val=0",
-    "https://www.soumu.go.jp/main_content/000747252.pdf",
-    "https://www.pref.tottori.lg.jp/317021.htm",
-    "https://www.pref.wakayama.lg.jp/prefg/020300/maikin/index.html",
-    "https://www.toukei.metro.tokyo.lg.jp/maikin/mk-index.htm",
-    "https://www.mof.go.jp/pri/publication/financial_review/fr_list8/r159/r159_3.pdf",
-    "https://www.pref.fukui.lg.jp/doc/toukei-jouhou/maikin/maikinback25_d/fil/001.pdf",
+    "https://www.mhlw.go.jp/toukei/list/dl/30-1e.pdf",
+    "https://www.soumu.go.jp/main_content/000576510.pdf",
+    "https://www.youtube.com/watch?v=khYaqG6AYus",
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm",
+    "https://www.stat.go.jp/info/kenkyu/jsdb/pdf/24_3-1-1.pdf",
+    "https://ja.wikipedia.org/wiki/%E6%AF%8E%E6%9C%88%E5%8B%A4%E5%8A%B4%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB",
+    "https://www.pref.saitama.lg.jp/a0206/a380/maikin3.html",
+    "https://note.com/todobuono/n/n74c5a63bfea5",
     "https://www.e-stat.go.jp/notice-use-of-statical-data",
-    "https://www.stat.go.jp/data/nenkan/index2-1.html"
+    "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -896,16 +1054,16 @@
   {
    "query": "政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計） 事例",
    "results": [
+    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/index.html",
+    "https://www.soumu.go.jp/main_content/000576510.pdf",
     "https://www.mhlw.go.jp/toukei/list/30-1.html",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00450071&tstat=000001011791&cycle=0&tclass1=000001035519&tclass2=000001144287&tclass3val=0",
-    "https://www.toukei.metro.tokyo.lg.jp/maikin/mk-index.htm",
-    "https://www.soumu.go.jp/main_content/000747252.pdf",
-    "https://www.pref.tottori.lg.jp/317021.htm",
-    "https://www.pref.wakayama.lg.jp/prefg/020300/maikin/index.html",
-    "https://www.pref.fukui.lg.jp/doc/toukei-jouhou/maikin/maikinback25_d/fil/001.pdf",
-    "https://www.mof.go.jp/pri/publication/financial_review/fr_list8/r159/r159_3.pdf",
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm",
+    "http://kagaku7g.g.dgdg.jp/mkt/mkt06sai.htm",
+    "https://www.soumu.go.jp/main_content/000685671.pdf",
+    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html",
+    "https://huggingface.co/local-politics-jp/bert-base-japanese-minutes-scratch/resolve/main/vocab.txt?download=true",
     "https://www.e-stat.go.jp/notice-use-of-statical-data",
-    "https://www.stat.go.jp/data/nenkan/index2-1.html"
+    "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
     "ddgs:bing",
@@ -917,33 +1075,35 @@
    "query": "Japanese government statistics notes on use series break retroactive revision symbols",
    "results": [
     "https://www.stat.go.jp/english/",
-    "https://www.boj.or.jp/en/statistics/outline/general_notice/data/gnot260427a.pdf",
+    "https://www.e-stat.go.jp/en",
+    "https://www.imes.boj.or.jp/en/historical/hstat/note_all.html",
     "https://rnavi.ndl.go.jp/en/post-485394.html",
     "https://unstats.un.org/unsd/statcom/statcom_seminar/Japan.pdf",
-    "https://dashboard.e-stat.go.jp/en/timeSeries",
-    "https://www.esri.cao.go.jp/en/esri/workshop/071127/program/pdf/key_Takeuchi.pdf",
-    "https://www.lsu.edu/business/economics/files/workingpapers/pap03_09.pdf",
-    "https://www.chuo-u.ac.jp/english/features/2017/06/60142/",
-    "https://www.researchgate.net/figure/Summary-Statistics-of-Japanese-Time-Series-Data_tbl3_228424204"
+    "https://www.nstac.go.jp/en/about/guide/timeline/",
+    "https://www.meti.go.jp/english/statistics/tyo/kikatu/pdf/2025_notes.pdf",
+    "https://www.esri.cao.go.jp/en/sna/data/kakuhou/files/2021/pdf/notice.pdf",
+    "https://www.nber.org/system/files/working_papers/w15601/w15601.pdf",
+    "https://metaintelligence.org/wp-content/uploads/2026/06/boj-not260525a.pdf"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "site:note.com 政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計）",
    "results": [
-    "https://note.com/goinkyo_muratan/n/nd4afc5639aae",
-    "https://note.com/todobuono/n/n4500b9df68d9",
-    "https://note.com/varukyrie/n/nd0b2ed677638",
+    "https://note.com/s_v_s/n/n9d6328633b83",
+    "https://note.com/azasaz_a/n/nfcf8049b8ebd",
+    "https://note.com/crisp_beetle8875/n/n0b95be0b1d11",
+    "https://note.com/arima_planning/n/n4b49d2baffeb",
     "https://note.com/tommy_tomo/n/n83e6cf9cb47b",
     "https://note.com/stats47/n/n7e4572d23a1b",
-    "https://note.com/yukikura_jazz/n/ned117fa65b1a",
-    "https://note.com/azasaz_a/n/nfcf8049b8ebd"
+    "https://note.com/hrskad/n/n210aa70ea9b3"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -956,16 +1116,16 @@
   {
    "query": "site:linkedin.com 政府統計の「利用上の注意」で系列の切れ目・遡及集計・表の記号を読む実務（賃金構造・毎月勤労統計・工業統計）",
    "results": [
-    "https://px.ads.linkedin.com/collect/?pid=4420737&fmt=gif",
-    "https://jp.linkedin.com/learning/revit-2021-new-features/3539088",
+    "https://jp.linkedin.com/pulse/official-statistics-personal-decision-making-ken-roy-xkh8e?tl=ja",
+    "https://jp.linkedin.com/learning/revit-2024-essential-training-finishing-and-exporting/3366098",
     "https://jp.linkedin.com/posts/hirotakashoneshibata_2025年9月16日厚労省が令和6年2024人口動態統計確定数を公開-activity-7377628947456589824-t-3P",
     "https://jp.linkedin.com/pulse/statistical-characteristics-time-series-comprehensive-fatma-al-ajmi-beigf?tl=ja",
-    "https://jp.linkedin.com/pulse/6-types-non-human-use-official-statistics-some-potential-ken-roy-wwwae?tl=ja",
+    "https://cn.linkedin.com/pulse/品質工程統計製程管制statistical-process-control-spc的架構與使用-jeff-lee-asq-cqe",
     "https://jp.linkedin.com/pulse/anomaly-detection-time-series-part-1-level-shift-dr-anish-utcic?tl=ja",
-    "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3373096"
+    "https://jp.linkedin.com/pulse/6-types-non-human-use-official-statistics-some-potential-ken-roy-wwwae?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -975,9 +1135,9 @@
     "https://www.facebook.com/stat.japan/",
     "https://www.facebook.com/stat.japan/posts/9月29日総務省統計局からお知らせします令和7年国勢調査-人口等基本集計結果-2025年令和7年10月1日現在の我が国の人口は1億2297万3千人2020年に比/1530830449080978/",
     "https://www.facebook.com/stat.japan/posts/8月28日総務省統計局からお知らせします労働力調査基本集計2026年7月分就業者数は6850万人と1年前と同数完全失業者数は169万人と1年前と同数完全失業率季/1501475978683092/",
-    "https://www.facebook.com/kanagawa.tokei.ch/",
     "https://www.facebook.com/stat.japan/photos/統計局からのお知らせ本日13時00分から統計ダッシュボードのアドレスurlが変わりました新httpsdashboarde-statgojp旧urlでアクセスいた/1505660842846741/",
     "https://www.facebook.com/stat.japan/posts/11月11日総務省統計局からお知らせします労働力調査詳細集計2025年79月期平均就業者6841万人のうち-転職者は331万人と1年前に比べ15万人の減少2期連/1261280436035982/",
+    "https://www.facebook.com/groups/620175363034922/posts/1501007241618392/",
     "https://www.facebook.com/fumikoswamp/photos/がーーーーん︎不注意で指を切ってしまった︎パカッと割れた切れ目からドクドクと流れる赤い血痛い痛い痛いとりあえず止血してっとティッシュをぐるぐる巻きにしてテープで/3071853276314591/"
    ],
    "engines": [
@@ -1000,7 +1160,7 @@
     "https://www.e-stat.go.jp/notice-use-of-statical-data"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1016,14 +1176,14 @@
     "https://www.jil.go.jp/institute/zassi/backnumber/2022/04/pdf/022-025.pdf",
     "https://www.pref.kagoshima.jp/ac09/tokei/bunya/chingin/kinrotokei/documents/57970_20170309095347-1.pdf",
     "https://www.youtube.com/watch?v=khYaqG6AYus",
-    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198086.htm",
-    "https://www.e-stat.go.jp/notice-use-of-statical-data"
+    "https://www.e-stat.go.jp/notice-use-of-statical-data",
+    "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "Japanese government statistics notes on use series break retroactive revision symbols site:linkedin.com",
@@ -1032,22 +1192,230 @@
     "https://www.linkedin.com/in/aaronpujanandez",
     "https://www.linkedin.com/in/bendoly",
     "https://www.linkedin.com/posts/walterquattrociocchi_the-real-ai-bottleneck-may-not-be-generation-activity-7514320768403419136-x54R",
+    "https://www.linkedin.com/in/christopherkunney",
     "https://www.linkedin.com/in/helen-smith-9383015a",
     "https://www.linkedin.com/in/aalam-sohal-0158a7194",
-    "https://www.linkedin.com/in/mazensalama",
     "https://www.linkedin.com/in/evan-hernandez0316",
     "https://www.linkedin.com/in/rebeccashyu",
-    "https://www.linkedin.com/in/isaacdebrahasirifi/en"
+    "https://www.linkedin.com/in/mazensalama"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 21,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "「毎月勤労統計調査の公表方法等の改善に関する対応",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本資料では、第１回ＷＧの資料２としてお示しした「毎月勤労統計調査の公表方法等の改善に関する対応（案）」に",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• 一般・パート別雇用指数について、新たな推計方法でも、パート比率との間には乖離が生じるのではないか",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "（注１）ただし、計算手順の関係から、両者の増減率が数式上、完全に整合的となるわけではない",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "• サンプルサイズが小さいことなど、注意が必要",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "⚫ また、継続サンプルの賃金には、一般に、サバイバル・バイアスが存在することから、共通事業所系列は本系",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "入れ替えによる断層（サバイバル・バイアスを含むと考えられる）を補正するものではない",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "（※）統計委員会担当室「毎月勤労統計の利用事例等に関する整理」（平成30年9月28日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "また、 [1]の計測結果から平均で 𝜌 = 0.97となる",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• 例えば、令和９年１月においては 、ベンチマーク更新に伴うギャップを、前回のベンチマーク更新時点（図では令",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• このため、就業形態別の雇用指数とパートタイム労働者比率とでは、整合性がとれない結果 となることがある",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "集団労働者数（ウェイト）を設定するが、 就業形態別にはベンチマークが存在しないため、既存の調査結果を用い",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一般・パート別の結果がヘッドラインになるようにプレスリリース・概況の記載ぶりを見直",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "じている要因については更なる分析が必要であり、今後のWGで分析結果をお示しする",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "「毎月勤労統計調査の公表方法等の改善に関する対応",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本資料では、第１回ＷＧの資料２としてお示しした「毎月勤労統計調査の公表方法等の改善に関する対応（案）」に",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "◼ ２．長期時系列表の利用状況等／３． e-statにおける DB表示の取り扱い",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "• 現在、更新が止まっているe-statのDB機能についても更新を検討すべき",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "4（資料出所）毎月勤労統計の「共通事業所」の賃金の実質化をめぐる論点に係る検討会報告書（令和元年９月６日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "毎月勤労統計調査では、標本交替やウエイト更新時に、新旧指数をそのまま接続しているため、賃金水準やその変化",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この点に関し、統計委員会は 「『労働者全体の賃金の水準は本系列、景気指標としての賃",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "平成28年３月 24日第４回経済財政諮問会議議事要旨（西村統計委員会委員長発言抜粋）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "しているのは、サンプルを継続して調べている継続サンプルによる指標であるので、景気を表わす統計として",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "（※）統計委員会担当室「毎月勤労統計の利用事例等に関する整理」（平成30年9月28日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「毎月勤労統計：賃金データの見方」（平成30年9月）を基に考え方を整理",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[1] 毎月勤労統計の「共通事業所」の賃金の実質化をめぐる論点に係る検討会報告書（令和元年９月６日）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[2]肥後雅博『賃金統計の精度向上に向けてー毎月勤労統計調査の再生への取り組みと今後の課題ー』（「フィナンシャル・レビュー」令和７年第１号）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "○ e-Stat上に掲載されている毎月勤労統計調査の長期時系列表について、利用実績 （本年１月以降の月別ダウンロー",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "３．毎月勤労統計調査のDB機能の課題",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "• 一般・パート別雇用指数について、新たな推計方法でも、パート比率との間には乖離が生じるのではないか",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "比により、令和９年１月以降の参考系列の推計を継続する",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ベンチマーク更新の影響を反映しない増減差を推計 している",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "推計比率𝑟𝑖𝑁𝑒𝑤,𝑗は集計のためのウェイト",
+    "url": "https://www.mhlw.go.jp/content/10700000/001770930.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 22,
  "first_researched_at": "2026-11-05T13:10:10.577209+00:00"
 }

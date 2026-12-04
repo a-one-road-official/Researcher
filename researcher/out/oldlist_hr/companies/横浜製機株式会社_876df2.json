@@ -1,0 +1,459 @@
+{
+ "name": "横浜製機株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T00:36:59.318051+00:00",
+ "official_url": "https://yokosei.co.jp/",
+ "identified_by": "search:ddgs:google:横浜製機",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "横浜製機は、かつてペリー提督が上陸し、その後の日本の発展、国際化の端緒となった横須賀市久里浜の地において鉄道車両用のドア、各種内装品などを製造しているものづくりの会社です",
+    "url": "https://yokosei.co.jp/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "総合車両製作所、日立製作所、日本車輌製造、川崎車両、近畿車輛、三菱重工業、JR東日本、JR西日本テクノス、JR東日本テクノロジー",
+    "url": "https://yokosei.co.jp/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "――横浜製機株式会社 関根宗平 - astavision",
+    "url": "https://astavision.com/interview/6437",
+    "pass": 3
+   },
+   {
+    "quote": "デザインだけでなく、強度が求められる鉄道領域の製造を先頭で引っ張ってきた横浜製機株式会社、関根社長にお話を伺いました",
+    "url": "https://astavision.com/interview/6437",
+    "pass": 3
+   },
+   {
+    "quote": "私たちを含め、日本に数十万社以上ある中小の部品メーカーが良いものをどんどん競争の中で作っていくことが大切です",
+    "url": "https://astavision.com/interview/6437",
+    "pass": 3
+   },
+   {
+    "quote": "㈱ 総合車輌製作所、JR 東日本旅客鉄道 ㈱、",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "㈱ 日立製作所、川崎重工業 ㈱、日本車両製造 ㈱、",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "近畿車輛 ㈱、ＪＲ東日本テクノロジー㈱ 他",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "㈱総合車両製作所、JR\u0007東日本旅客鉄道㈱、",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "㈱日立製作所、川崎車両㈱、日本車輌製造㈱、",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "近畿車輛㈱、JR東日本テクノロジー㈱、",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業㈱、㈱JR西日本テクノス 他",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "SenSprout 宮元直也さん「土壌用センサーを世界中に設置し“農業の見える化”が当たり…",
+    "url": "https://astavision.com/interview/6437",
+    "pass": 3
+   },
+   {
+    "quote": "2015年に発表され、海外のクラウドファンディングや世界中のメディアで大きな反響を得たSenSpro…",
+    "url": "https://astavision.com/interview/6437",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "横浜製機 — 横浜製機でここにしかないものづくりを共に 横浜製機では、在来線や新幹線など国内外の鉄道車両に使用されている様々な車両部品の製造を行っており、国内における各種ドアのシェア率は約50％です。 （当社調べ）",
+    "url": "https://yokosei.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "about us - 横浜製機 — 1957年に現在の横浜市西区において、自動車、船舶用部品の板金、機械加工を主要な業務として創業し、その後時代の流れに合わせてコンテナ、立体駐車場、複写機部品などさまざまなものづくりに関わり、現在は鉄道車両部品専業となっております。",
+    "url": "https://yokosei.co.jp/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "あきらめかけていたユニシス製汎用機からのコンバージョンに成功！ IB...【挑戦する中小企業_横須賀】鉄道車両の安全・安心を支え、移動をもっ...横浜機工株式会社 — IBM Power 導入で「守りのIT」中心から「攻めのIT」へのシフトが実現！ 横浜冷凍株式会社様は、長年使用してきたユニシス製汎用機から IBM Power へのコンバージョンに成功し、IT投資の約80％を占めていた「守りのIT」から「攻めのIT」への転換を実現しました。 Jan 8, 2021 · 横浜製機は元々、横浜駅の近くで創業した会社なのですが、時代の変化と共にメーカー工場の移転先に併せて移転していくことに。 それで横須賀に本社を構える横浜製機ということです。 自動車の国内生産がどんどん減少していきました。 Apr 27, 2026 · 信頼と創造で豊かさを 地球環境への配慮とお客様の品質・コスト・納期の満足にお",
+    "url": "https://www.jbcc.co.jp/casestudy/solution/pfs/legacy_migration/yokorei.html",
+    "pass": 3
+   },
+   {
+    "quote": "【挑戦する中小企業_横須賀】鉄道車両の安全・安心を支え、移動をもっ... — Jan 8, 2021 · 横浜製機は元々、横浜駅の近くで創業した会社なのですが、時代の変化と共にメーカー工場の移転先に併せて移転していくことに。 それで横須賀に本社を構える横浜製機ということです。 自動車の国内生産がどんどん減少していきました。",
+    "url": "https://astavision.com/interview/6437",
+    "pass": 3
+   },
+   {
+    "quote": "横浜製機 — 横浜製機でここにしかないものづくりを共に 横浜製機では、在来線や新幹線など国内外の鉄道車両に使用されている様々な車両部品の製造を行っており、国内における各種ドアのシェア率は約50％です。（当社調べ）",
+    "url": "https://yokosei.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "横浜製機株式会社 横浜製機 株式会社 開発提案型企業 設計製作可能 お... — 鉄道車両用各種部品 国内・海外向け新幹線、特急、通勤、地下鉄車両 1各種ドア(国内シェア-50%以上)",
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "products - 横浜製機 — 普段何気なく利用している鉄道車両そこには多くのヨコセイの製品が使われています Products 製品 車両ドア",
+    "url": "https://yokosei.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "about us - 横浜製機 — About us 横浜製機について 代表あいさつ 企業理念 会社概要 沿革 アクセス Message 代表あい",
+    "url": "https://yokosei.co.jp/about-us/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "俊美 須藤 - 横浜製機株式会社 - 顧問 | LinkedInKazuhiro Imai - 株式会社ケーアイ - 代表取締役社長 | LinkedIn70+ \"須藤\" profiles | LinkedInQD Laser, Inc. | LinkedInDimyon Group | LinkedIn#phantomhighspeed #highspeedcamera #machinevision #ite2026 # ...#biojapan2026 #pharmabio #regenerativemedicine # ... - LinkedIn 横浜製機株式会社 - 顧問 · 職歴: 横浜製機株式会社 · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで俊美 須藤さんのプロフィールを閲覧しましょう",
+    "url": "https://jp.linkedin.com/in/須藤-俊美-59924a84",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yokosei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yokosei.co.jp/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yokosei.co.jp/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jbcc.co.jp/casestudy/solution/pfs/legacy_migration/yokorei.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://astavision.com/interview/6437",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B2%B3%E9%9B%BB%E6%A9%9F",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yodobashi.com/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yokohamakiko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://playshople.com/brands/yamaha",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/xiaomi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/須藤-俊美-59924a84",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "横浜製機",
+   "results": [
+    "https://ja.wikipedia.org/wiki/横浜機関区",
+    "https://yokosei.co.jp/",
+    "https://www.youtube.com/@yokohamaseiki",
+    "https://yokosei.co.jp/about-us/",
+    "https://www.yokohamakiko.com/",
+    "https://www.yokohamakihan.com/",
+    "https://www.yokohamakiko.com/company/",
+    "https://yokohama-jidoki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "横浜製機 日本 導入",
+   "results": [
+    "https://yokosei.co.jp/",
+    "https://yokosei.co.jp/about-us/",
+    "https://www.jbcc.co.jp/casestudy/solution/pfs/legacy_migration/yokorei.html",
+    "https://astavision.com/interview/6437",
+    "https://www.jbcchd.co.jp/news/2025/08/21/110000.html",
+    "https://yokohama-jidoki.co.jp/",
+    "https://www.yokohamakiko.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "横浜製機 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/横河電機",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.yokogawa.co.jp/about/operation/",
+    "https://jpmktg.winbond.com/",
+    "https://www.n-denkei.co.jp/search/results/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "横浜製機 Japan",
+   "results": [
+    "https://yokosei.co.jp/",
+    "https://yokosei.co.jp/about-us/",
+    "https://www.yodobashi.com/",
+    "https://www.yokohamakiko.com/",
+    "https://www.yoshimura-jp.com/",
+    "https://yokohama-jidoki.co.jp/",
+    "https://www.nippi.co.jp/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "横浜製機 manufacturing customer case study",
+   "results": [
+    "https://yokosei.co.jp/",
+    "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.kipc.or.jp/business-support/files/2025/buyers_b20.pdf",
+    "https://yokosei.co.jp/products/",
+    "https://markforged.com/resources/case-studies/",
+    "https://astavision.com/interview/6437"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "横浜製機 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.jabra.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "横浜製機 founded funding employees revenue",
+   "results": [
+    "https://playshople.com/brands/yamaha",
+    "https://corpdigest.com/company/xiaomi",
+    "https://yokosei.co.jp/about-us/",
+    "https://yokosei.co.jp/",
+    "https://www.yamaha.com/en/ir/library/publications/pdf/an-2025e_print.pdf",
+    "https://global.yamaha-motor.com/ir/library/factbook/pdf/2025/2025factbook.pdf",
+    "https://www.ymfg.co.jp/en/ir.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 横浜製機",
+   "results": [
+    "https://note.com/yokohamashoji05/n/nf6f9fa60e7cd",
+    "https://note.com/yokohamashoji05/n/ne42b006b1c81",
+    "https://tales.note.com/note_aoiknight/wmhs6ogt0g0fl",
+    "https://note.com/yokohamashoji05/n/n5d3fba27e12b",
+    "https://note.com/yokohamashoji05/n/ne0bbd93dc493",
+    "https://note.com/yokohamashoji05/n/n0de8961f1489",
+    "https://note.com/yokohamashoji05/n/ndb9e528f3a69"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 横浜製機",
+   "results": [
+    "https://x.com/gekirin_ykhm/status/2128323019206766896",
+    "https://x.com/MachineYok44458",
+    "https://x.com/kessan_db/status/2069661624693354557",
+    "https://x.com/bird_studio2/status/2128299870746554407",
+    "https://x.com/Echigoya_YKHM",
+    "https://x.com/bstbs6/status/2103084592915968187",
+    "https://x.com/for_rugbysups/status/2127640156278780293"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 横浜製機",
+   "results": [
+    "https://jp.linkedin.com/in/須藤-俊美-59924a84",
+    "https://jp.linkedin.com/in/kazuhiro-imai-265083164",
+    "https://www.linkedin.com/pub/dir/須藤/+",
+    "https://www.linkedin.com/company/qdlaser",
+    "https://it.linkedin.com/company/dimyon-capital",
+    "https://www.linkedin.com/feed/update/urn:li:share:7525754815092727808/",
+    "https://jp.linkedin.com/posts/ametekjp_phantomhighspeed-highspeedcamera-machinevision-activity-7534134629315055617-x5r3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 横浜製機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "横浜製機 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://yokosei.co.jp/",
+    "https://yokosei.co.jp/about-us/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://compalyze.co.jp/company/2021001041285",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/yokohama_shoko/n/nae8d4d97c703"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "横浜製機 X 投稿",
+   "results": [
+    "https://yokosei.co.jp/",
+    "https://yokosei.co.jp/news仮/",
+    "https://x.com/livingyokohama/status/2109470483200791016",
+    "https://x.com/Yokohamatetudou",
+    "https://search.yahoo.co.jp/realtime/search/横浜+撮影/",
+    "https://www.yokohamakiko.com/",
+    "https://youravhost.net/tag/投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索13回）"
+ }
+}
