@@ -8,11 +8,47 @@
  ],
  "context": "失敗",
  "kind": "market",
- "researched_at": "2026-12-02T20:50:01.246955+00:00",
+ "researched_at": "2026-12-05T06:06:17.022937+00:00",
  "evidence": {
   "手順・やり方": [
    {
     "quote": "最初から一つの「前回比」にまとめないのがコツです",
+    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "DIから三つの割合を逆算することはできないので、都合のよい構成を補わないでください",
+    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "たとえば自分の仮説を「現状の改善が幅広く、利益にも表れれば、景気への慎重な見方を弱める材料になり得る」と書きます",
+    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "仮説が外れた場合も、統計の転記ミスだったのか、別の材料を見落としたのかを分ければ、次の学習課題が具体的になります",
+    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "記録を見返すときは、予測が当たったかだけでなく、読み取りの間違いがなかったかを先に点検します",
+    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "先行きは企業の見通しなので、その後に確定する結果そのものではありません",
     "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -43,59 +79,28 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "記録を見返すときは、予測が当たったかだけでなく、読み取りの間違いがなかったかを先に点検します",
-    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "先行きは企業の見通しなので、その後に確定する結果そのものではありません",
-    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "DIから三つの割合を逆算することはできないので、都合のよい構成を補わないでください",
-    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たとえば自分の仮説を「現状の改善が幅広く、利益にも表れれば、景気への慎重な見方を弱める材料になり得る」と書きます",
-    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "仮説が外れた場合も、統計の転記ミスだったのか、別の材料を見落としたのかを分ければ、次の学習課題が具体的になります",
-    "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/utaka233/n/n797c1d92ec78",
+    "url": "https://note.com/nanto_econ/n/n938618a3926f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/keisemi/n/n7b36e46fce69",
+    "url": "https://note.com/reading_monkey/m/m081c08fc12be",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keisemi/n/n7b36e46fce69",
     "status": "ok",
     "method": "http"
    },
@@ -110,47 +115,42 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/reading_monkey/n/n88b8dbe91f9b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.boj.or.jp/about/education/oshiete/statistics/h13.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/nanto_econ/n/n938618a3926f",
+    "url": "https://note.com/osaka_educ/n/n48a2cfe2a007",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/nakashimay/presentations/55368062",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.stat.go.jp/",
+    "url": "https://note.com/e_dao/n/na614e7d62d81",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/ransom.html",
+    "url": "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://repun-app.fish.hokudai.ac.jp/pluginfile.php/6536/mod_resource/content/1/%E3%82%BF%E3%82%99%E3%83%A1%E3%81%AA%E7%B5%B1%E8%A8%88%E5%AD%A6.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://resbattle.jp/archives/519",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.exploratory.io/note/exploratory/Difference-in-Differences-tHE3PZT5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://metricgate.com/blogs/ja/percentage-vs-percentage-point-difference/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://presenti.ai/jp/blog/percentages-percentage-points-slides/",
+    "url": "https://www.lifehacker.jp/article/130807statistics/",
     "status": "ok",
     "method": "http"
    },
@@ -160,44 +160,9 @@
     "method": "http"
    },
    {
-    "url": "https://resbattle.jp/archives/519",
-    "status": "ok",
+    "url": "https://webtan.impress.co.jp/e/2018/06/12/29525",
+    "status": "http_403",
     "method": "http"
-   },
-   {
-    "url": "https://mathwords.net/ptp",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ichikawa-marketing.com/percent-point-20250507/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://atmarkit.itmedia.co.jp/ait/subtop/di/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/nakashimay/presentations/55368050",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94236/",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://toukei-lab.com/difference-in-differences",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cdn.who.int/media/docs/default-source/patient-safety/9789241501958_jpnea837d02-3218-48a1-b057-d557764caddc.pdf?sfvrsn=848131c4_1",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://and-tools.net/guides/percent-vs-percentage-point/",
@@ -205,12 +170,47 @@
     "method": "http"
    },
    {
-    "url": "https://www.ijcb.org/journal/v16n4/information-content-and-statistical-properties-diffusion-indexes",
+    "url": "https://techplay.jp/column/426",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://journalistsresource.org/media/margin-error-journalists-surveys-polls/",
+    "url": "https://www.hituzi.co.jp/hituzigusa/2018/04/02/toukei-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rp.kddi-research.jp/article/RA2025015",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sgk.ac.jp/dousoukai/knowledge/point_a2.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/kenkyu/kyouiku/pdf/2siryo10.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/jissen/gakusyu/H21_enkakusyakai/pdf/ch4-3.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/article/mathling/33/3/33_205/_pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ijcb.org/journal/v16n4/information-content-and-statistical-properties-diffusion-indexes",
     "status": "ok",
     "method": "http"
    },
@@ -240,19 +240,19 @@
   {
    "query": "DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方） site:note.com",
    "results": [
-    "https://note.com/utaka233/n/n797c1d92ec78",
-    "https://note.com/keisemi/n/n7b36e46fce69",
+    "https://note.com/nanto_econ/n/n938618a3926f",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
     "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "https://note.com/keisemi/n/n7b36e46fce69",
     "https://note.com/creater102/n/n732fad447d5e",
     "https://note.com/vast_cosmos500/n/n4e83461473c8",
     "https://note.com/reading_monkey/n/n88b8dbe91f9b",
-    "https://note.com/betaitohuman/n/n3c1ec4aa9ad6",
-    "https://note.com/gokaku_inshi0320/n/n2a158ce9b6c0",
     "https://note.com/loyal_condor224/n/nb52b3b195d1b",
-    "https://note.com/moppynote/n/nf5ba6d6b0150"
+    "https://note.com/betaitohuman/n/n3c1ec4aa9ad6",
+    "https://note.com/gokaku_inshi0320/n/n2a158ce9b6c0"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -262,14 +262,34 @@
    "results": [
     "https://note.com/fx_shunya/n/n2c0eeaa5d416",
     "https://www.boj.or.jp/about/education/oshiete/statistics/h13.htm",
-    "https://note.com/nanto_econ/n/n938618a3926f",
-    "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://www.stat.go.jp/",
-    "https://www.npa.go.jp/bureau/cyber/countermeasures/ransom.html",
-    "https://note.com/utaka233/n/n797c1d92ec78",
-    "https://ja.exploratory.io/note/exploratory/Difference-in-Differences-tHE3PZT5",
-    "https://note.com/komuin_help/n/n5813a2d2cf44",
-    "https://note.com/shokumukiso_best/n/nfa55ff922f31"
+    "https://note.com/osaka_educ/n/n48a2cfe2a007",
+    "https://note.com/e_dao/n/na614e7d62d81",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
+    "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://repun-app.fish.hokudai.ac.jp/mod/resource/view.php?id=5313",
+    "https://www.nikkeibp.co.jp/atcl/column/111600818/",
+    "https://note.com/komuin_help/n/n5813a2d2cf44"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方） やり方",
+   "results": [
+    "https://resbattle.jp/archives/519",
+    "https://www.lifehacker.jp/article/130807statistics/",
+    "https://atarimae.biz/archives/16251",
+    "https://webtan.impress.co.jp/e/2018/06/12/29525",
+    "https://and-tools.net/guides/percent-vs-percentage-point/",
+    "https://techplay.jp/column/426",
+    "https://www.youtube.com/watch?v=bDfWhJ-IeOM",
+    "https://yukiyanai.github.io/jp/classes/econometrics2/contents/slides/metrics2_topic06_slides_pub.pdf",
+    "https://blog.truestar.co.jp/exploratory/20210827/47128/",
+    "https://shokaku-lab.com/ct/bunya/data/percent-point-zoukaritsu/"
    ],
    "engines": [
     "ddgs:google",
@@ -278,61 +298,41 @@
    "n_hits": 15
   },
   {
-   "query": "DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方） やり方",
-   "results": [
-    "https://metricgate.com/blogs/ja/percentage-vs-percentage-point-difference/",
-    "https://presenti.ai/jp/blog/percentages-percentage-points-slides/",
-    "https://atarimae.biz/archives/16251",
-    "https://resbattle.jp/archives/519",
-    "https://www.youtube.com/watch?v=FXUEQJjItGI",
-    "https://mathwords.net/ptp",
-    "https://ichikawa-marketing.com/percent-point-20250507/",
-    "https://yukiyanai.github.io/jp/classes/econometrics2/contents/slides/metrics2_topic06_slides_pub.pdf",
-    "https://www.jsac.or.jp/bunseki/pdf/bunseki2010/201004nyumon.pdf",
-    "https://and-tools.net/guides/percent-vs-percentage-point/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方） 事例",
    "results": [
-    "https://atmarkit.itmedia.co.jp/ait/subtop/di/index.html",
-    "https://researchmap.jp/nakashimay/presentations/55368050",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94236",
-    "https://toukei-lab.com/difference-in-differences",
-    "https://cdn.who.int/media/docs/default-source/patient-safety/9789241501958_jpnea837d02-3218-48a1-b057-d557764caddc.pdf?sfvrsn=848131c4_1",
-    "https://and-tools.net/guides/percent-vs-percentage-point/",
-    "https://contents.xj-storage.jp/xcontents/AS00098/1ab5df7c/8ae7/4f69/9d42/45a876c1195e/140120251110594349.pdf",
-    "https://www.cloud-for-all.com/blog/generative-ai-mistakes",
-    "https://www.ipa.go.jp/archive/files/000039240.pdf",
+    "https://www.youtube.com/watch?v=2AOnFeUJ_dk",
+    "https://www.hituzi.co.jp/hituzigusa/2018/04/02/toukei-2/",
+    "https://rp.kddi-research.jp/article/RA2025015",
+    "https://www.sgk.ac.jp/dousoukai/knowledge/point_a2.html",
+    "https://www.stat.go.jp/info/kenkyu/kyouiku/pdf/2siryo10.pdf",
+    "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
+    "https://repun-app.fish.hokudai.ac.jp/mod/resource/view.php?id=5313",
+    "https://www.youtube.com/watch?v=oNj6g5MrVZY",
+    "https://www.nier.go.jp/jissen/gakusyu/H21_enkakusyakai/pdf/ch4-3.pdf",
     "https://www.jstage.jst.go.jp/article/mathling/33/3/33_205/_pdf"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "diffusion index percentage points misread statistics journalism",
    "results": [
+    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "https://www.ijcb.org/journal/v16n4/information-content-and-statistical-properties-diffusion-indexes",
-    "https://journalistsresource.org/media/margin-error-journalists-surveys-polls/",
     "https://gijn.org/stories/4-tips-for-avoiding-math-errors-when-reporting/",
     "https://trustingnews.org/data-points-research-every-journalist-should-know/",
     "https://americanpressinstitute.org/challenges-data-journalism/",
     "https://www.data4sdgs.org/blog/context-matters-conversation-misleading-statistics",
     "https://web.stanford.edu/~gentzkow/research/biasmeas.pdf",
     "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary",
-    "https://www.nber.org/system/files/working_papers/w12707/revisions/w12707.rev0.pdf",
+    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
     "https://www.percentify.org/blog/percentage-in-the-news/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -340,16 +340,16 @@
   {
    "query": "site:note.com DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方）",
    "results": [
-    "https://note.com/utaka233/n/n797c1d92ec78",
-    "https://note.com/keisemi/n/n7b36e46fce69",
+    "https://note.com/nanto_econ/n/n938618a3926f",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
     "https://note.com/fx_shunya/n/n2c0eeaa5d416",
+    "https://note.com/keisemi/n/n7b36e46fce69",
     "https://note.com/creater102/n/n732fad447d5e",
     "https://note.com/vast_cosmos500/n/n4e83461473c8",
     "https://note.com/reading_monkey/n/n88b8dbe91f9b",
-    "https://note.com/betaitohuman/n/n3c1ec4aa9ad6",
-    "https://note.com/gokaku_inshi0320/n/n2a158ce9b6c0",
     "https://note.com/loyal_condor224/n/nb52b3b195d1b",
-    "https://note.com/moppynote/n/nf5ba6d6b0150"
+    "https://note.com/betaitohuman/n/n3c1ec4aa9ad6",
+    "https://note.com/gokaku_inshi0320/n/n2a158ce9b6c0"
    ],
    "engines": [
     "ddgs:google",
@@ -360,45 +360,49 @@
   {
    "query": "site:x.com DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方）",
    "results": [
+    "https://x.com/kurodaschool/status/2096898519496061269",
     "https://x.com/haruru_240/status/2089328419733733677",
     "https://x.com/gab_test11/status/2119308940576252117",
-    "https://x.com/seiuchijuku15/status/2127646122126520700",
+    "https://x.com/spi_web/status/2082420919868473425",
+    "https://x.com/HiroSupportLabo/status/2081333716375548087",
     "https://x.com/tqyedceO5r54138/status/2123145808384254288",
-    "https://x.com/mixingale/status/2100784655687688424",
-    "https://x.com/L5z0V/status/2088841326045626643",
-    "https://x.com/grok/status/2123145969919226078"
+    "https://x.com/L5z0V/status/2088841326045626643"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方）",
    "results": [
+    "https://www.linkedin.com/learning/program-evaluation-for-data-science/interpreting-results-of-difference-in-difference",
+    "https://jp.linkedin.com/learning/business-english-nanotips-for-marketing/18530023",
+    "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3366115",
+    "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3373095",
     "https://px.ads.linkedin.com/collect/?pid=8604953&fmt=gif",
-    "https://business.linkedin.com/hire/hiring-pro",
     "https://jp.linkedin.com/pulse/lying-data-real-life-examples-misinterpretation-arif-maharramov-udayf?tl=ja",
+    "https://eg.linkedin.com/in/reda-elmoukhtar-225490210",
     "https://jp.linkedin.com/pulse/day-2-decoding-data-daily-exploring-statistics-shantanu-singh-chandel-yfmaf?tl=ja",
     "https://www.linkedin.com/pulse/社会調査のための統計学-生きた実例で理解する-現場の統計学-昌幸-増田",
-    "https://www.linkedin.com/posts/lindasheng_yes-space-bunny-is-ours-it-was-an-share-7518005348977364992-dhGQ",
-    "https://jp.linkedin.com/posts/keisuke-okazaki-100aa22a5_マーケティングの事例でよく語られるのが-ハンバーガー店でのインサイトの取り違えです-activity-7423957007654772736-6y9M"
+    "https://www.linkedin.com/posts/ai-souken_おはようございます-本日は機械学習と統計学の違いについてわかりやすく実例を交えたご-activity-7185762188194725888-STmF"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 11
   },
   {
    "query": "site:facebook.com DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方）",
    "results": [
-    "https://www.facebook.com/permalink.php/?id=297145493739489&story_fbid=487619931358710",
-    "https://www.facebook.com/shining.erika/videos/歴史には躓きやすいポイントがいくつかあります年号の取り違え同じ苗字の人物の混同似た名称の用語の混同自分がミスしやすいと思い当たるものはありませんか丸暗記ではなく/1350187763880037/",
+    "https://www.facebook.com/toukei.kentei/posts/科学の道具箱ではトースター博士とスタッツ君がグラフや統計の考え方について実例を交えながら詳しく教えてくれますこのページで統計の基本がわかります４級３級を受ける方/487619931358710/",
+    "https://www.facebook.com/imakarasuugaku/videos/aiにデータを渡して集計を頼んでも全部読まれているとは限りません最初の300件だけで答えていたということが実際にあります防ぎ方は難しくありません読み込んだ件数と/2108971663068936/",
     "https://bs-ba.facebook.com/nikkeidi/posts/薬局での後発品使用が進む中で医科入院外での後発品使用割合は6割程度というデータが提示されました-後発医薬品の使用促進-院内処方-後発医薬品使用体制加算-外来後発/959765894398249/",
     "https://www.facebook.com/naoto.tsuruta.50/videos/テストの直しどこから手をつけていますか-こんにちは受験戦略アドバイザーの鶴田です-間違えの直し方には順番がありますまず読み違い次に知識不足考え方の癖は最後です全/1156207347109497/",
-    "https://www.facebook.com/yoshio.tsuji.75/videos/5年生算数10月のポイント比でつまずく子の共通点5年生になってから急に算数が難しくなったテストで時間切れになったり計算ミスが増えてきたそんなお悩みありませんかこ/1837016747456790/",
     "https://www.facebook.com/koichiro.nishikawa.16/photos/静岡産業大学で岩本武範先生のデータの読み解き方がわかるはじめての統計思考と調査設計を受講しました①なぜ今データなのか②調査とは現実の要約である③実例で学ぶ心の測/25158718173788758/",
-    "https://www.facebook.com/schoo.inc/posts/この授業では読み違いや誤読を減らす文章の書き方を学んでいきますビジネスプライベートでメールやチャットを使っていると伝えた内容がズレている変な誤解を発生させてしま/6292363207524640/"
+    "https://www.facebook.com/shining.erika/videos/歴史には躓きやすいポイントがいくつかあります年号の取り違え同じ苗字の人物の混同似た名称の用語の混同自分がミスしやすいと思い当たるものはありませんか丸暗記ではなく/1350187763880037/",
+    "https://www.facebook.com/vpointworld/posts/企業の景況感を示す業況判断指数ｄｉ良いと回答した企業の割合から悪いと答えた割合を引いた値が大企業製造業でゼロというのは日銀が大規模緩和に踏み切る直前の２０１３年/2443475655864673/"
    ],
    "engines": [
     "ddgs:google"
@@ -409,18 +413,18 @@
    "query": "DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方） note 社長",
    "results": [
     "https://note.com/tnishimaki/n/ndbaaed8d02be",
-    "https://note.com/bynano87/n/n0e61b016763d",
-    "https://note.com/nablas/n/n026b9d4624ec",
-    "https://note.com/hirotakai/n/n089d4caceb95",
-    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
-    "https://johokiko.co.jp/column/column_kenichi_adachi.php",
-    "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
-    "https://note.com/stoneweb_writing/n/n5d0e3a5700d7",
-    "https://repun-app.fish.hokudai.ac.jp/mod/resource/view.php?id=5313",
+    "https://metricgate.com/blogs/ja/percentage-vs-percentage-point-difference/",
+    "https://note.com/tag/%E7%B5%B1%E8%A8%88",
+    "https://note.com/nanto_econ/n/n938618a3926f",
+    "https://researchmap.jp/blogs/blog_entries/view/110725/dde90edf4c96727543d3b2df14f5799c",
+    "https://note.com/sutokei/n/n132a913b997d",
+    "https://www.foresight.jp/blog/fp/archives/8060",
+    "https://ja.exploratory.io/note/exploratory/Difference-in-Differences-tHE3PZT5",
+    "https://ichikawa-marketing.com/percent-point-20250507/",
     "https://note.com/komuin_help/n/n5813a2d2cf44"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -429,18 +433,18 @@
    "query": "DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方） X 投稿",
    "results": [
     "https://media.monex.co.jp/articles/-/2337",
-    "https://www.youtube.com/watch?v=8Pt2tCN_eFE",
     "https://note.com/ishojp/n/n81276490e4d2",
-    "https://www.biometrics.gr.jp/news/all/ASA.pdf",
     "https://brain-lab.net/evidence/for-therapist/ebp-basic/descriptive-vs-inferential-statistics/",
+    "https://www.biometrics.gr.jp/news/all/ASA.pdf",
     "https://rs.usaco.co.jp/column/editage/how-to-20.html",
     "https://johokiko.co.jp/column/column_kenichi_adachi.php",
     "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
+    "https://rp.kddi-research.jp/article/RA2025015",
     "http://www1.tcue.ac.jp/home1/k-gakkai/ronsyuu/ronsyuukeisai/50_3.4/ishiim2.PDF",
-    "https://note.com/komuin_help/n/n5813a2d2cf44"
+    "https://shokaku-lab.com/ct/bunya/data/percent-point-zoukaritsu/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -448,19 +452,19 @@
   {
    "query": "diffusion index percentage points misread statistics journalism site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/marcus-bartley-johns-57a84422_global-ai-diffusion-in-q1-2026-ai-economy-activity-7458302287468212225-xipY",
-    "https://www.linkedin.com/in/kartik-athreya",
-    "https://www.linkedin.com/in/kperna",
-    "https://www.linkedin.com/posts/jason-miller-32110325_the-chart-below-provides-one-piece-of-evidence-activity-7504509443020046336-7jEY",
     "https://www.linkedin.com/posts/karlgauvin_a-widely-circulated-chart-shows-that-the-activity-7507801969567186944-wALw",
-    "https://www.linkedin.com/in/mike-schwarz",
     "https://www.linkedin.com/posts/krstnmllr_%F0%9D%97%AA%F0%9D%97%B5%F0%9D%98%86-%F0%9D%98%84%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B8%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%98%84%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B5-%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%B0%F0%9D%97%BF%F0%9D%97%BC-activity-7513326676307529729-tPkU",
-    "https://www.linkedin.com/in/aaron-terrazas-econ",
-    "https://www.linkedin.com/in/danzeiger",
-    "https://www.linkedin.com/posts/navnoorbawa_how-investment-banks-profit-from-dispersion-activity-7403118219294613504-bGhm"
+    "https://www.linkedin.com/posts/jason-miller-32110325_the-chart-below-provides-one-piece-of-evidence-activity-7504509443020046336-7jEY",
+    "https://www.linkedin.com/posts/zeyu-li-ba069419a_elf-reg-scaling-continuous-diffusion-language-activity-7513419643840090113-PdY7",
+    "https://www.linkedin.com/posts/noa-givon_last-week-the-microsoft-ai-economy-institute-activity-7508127469367930880-87bV",
+    "https://www.linkedin.com/posts/elena-pesavento-b6111429_several-leading-probability-journals-have-activity-7518668922506899457-NPrs",
+    "https://www.linkedin.com/in/kartik-athreya",
+    "https://www.linkedin.com/in/ziqian-henry-hong",
+    "https://www.linkedin.com/in/y-jin",
+    "https://www.linkedin.com/in/mike-schwarz"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -468,6 +472,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 17,
+ "runs": 18,
  "first_researched_at": "2026-11-06T04:24:24.722967+00:00"
 }

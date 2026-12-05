@@ -1,0 +1,359 @@
+{
+ "name": "DELTA S.R.I.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T06:22:17.698523+00:00",
+ "official_url": "https://www.delta-spa.it/it/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "progetta, costruisce e vende in tutto il mondo rettificatrici per superfici piane ad alta tecnologia",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "L'azienda è leader nella produzione di rettificatrici con oltre 70 anni di presenza sul mercato.",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "DELTA è specializzata nella produzione di",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Assistenza pre e post venditasu misura del cliente",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Puntuale e competente assistenza tecnica e ricambi pronti a magazzino, anche per la revisione di macchine datate",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "dalla Dun & Bradstreet ed è",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "è specializzata in progettazione e costruzione di rettificatrici per superfici piane ad alta tecnologia.",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Grazie alla propria software house,",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "dota le sue rettificatrici di un software di controllo progettato e sviluppato internamente in modo da garantire la massima personalizzazione e assistenza.",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "La costante attenzione verso l’innovazione tecnologica e un servizio pre e post vendita di alta qualità consentono a Delta di offrire un’avanzata gamma di macchine in grado di soddisfare la clientela più esigente.",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Questo indirizzo email è protetto dagli spambots. È necessario abilitare JavaScript per vederlo.",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Numerosi riconoscimenti ed importanti referenze in molteplici settori industriali testimoniano la qualità del marchio",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Questo indirizzo email è protetto dagli spambots. È necessario abilitare JavaScript per vederlo.",
+    "url": "https://www.delta-spa.it/it/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.delta-spa.it/it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.zuiko.co.jp/news/acquisition-delta-starting-up/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta-japan.jp/ja-JP/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delta-i.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.texadviser.com/japans-zuiko-corporation-to-acquire-delta-srl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deltamodtech.com/blog/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deltacooling.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deltacontrols.com/wp-content/uploads/Delta-Case-Studies.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://delta70.com/case-study-custom-steel-packaging-for-tier-1-industrial-automation-and-unmatched-durability/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deltapowersolutions.com/en/mcis/partner-program-abp.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.psprint.com/resources/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/delta-funding-source-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/delta-resources-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyring.com/company/delta",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/deltawwcom",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DELTA S.R.I. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DELTA S.R.I. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DELTA S.R.I. Japan",
+   "results": [
+    "https://www.zuiko.co.jp/news/acquisition-delta-starting-up/",
+    "https://www.delta-japan.jp/ja-JP/index",
+    "https://www.delta-i.co.jp/en/",
+    "https://www.texadviser.com/japans-zuiko-corporation-to-acquire-delta-srl/",
+    "http://deltajapan.co.jp/",
+    "http://deltatokyo.com/about-us.html",
+    "https://www.delta-japan.jp/ja-JP/about/aboutGlobal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA S.R.I. manufacturing customer case study",
+   "results": [
+    "https://www.deltamodtech.com/blog/category/case-study/",
+    "https://deltacooling.com/resources/case-studies",
+    "https://deltacontrols.com/wp-content/uploads/Delta-Case-Studies.pdf",
+    "https://delta70.com/case-study-custom-steel-packaging-for-tier-1-industrial-automation-and-unmatched-durability/",
+    "https://www.witricity.com/pdfs/WiTricity_Delta-Electronics-Case-Study-A.pdf",
+    "https://www.nvidia.com/en-us/case-studies/delta-electronics-industrial-innovation/",
+    "https://www.studocu.com/row/document/american-international-university-bangladesh/quality-management/case-qm-tools/87435383"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA S.R.I. white label OR reseller OR partner program",
+   "results": [
+    "https://www.deltapowersolutions.com/en/mcis/partner-program-abp.php",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.deltafaucet.com/sites/delta/files/2025-10/Delta+Brand+Authorized+Reseller+Policy+10.6.2025.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA S.R.I. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/delta-funding-source-revenue",
+    "https://prospeo.io/c/delta-resources-revenue",
+    "https://hyring.com/company/delta",
+    "https://compworth.com/company/deltawwcom",
+    "https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-September-Quarter-2026-Financial-Results/default.aspx",
+    "https://compworth.com/company/delta-resources",
+    "https://www.corpdigest.com/company/delta-air-lines"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DELTA S.R.I.",
+   "results": [
+    "https://note.com/mototravel/n/n3b72b78b9413?hl=en",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/teion_burns/n/nb70618989455",
+    "https://note.com/hariox/n/ne7837983dad6?hl=en",
+    "https://note.com/delta_phy/n/n6bb46ea7916e",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DELTA S.R.I.",
+   "results": [
+    "https://x.com/deltaxbt",
+    "https://x.com/IshrionA/status/2116517922680250664",
+    "https://x.com/Delta",
+    "https://x.com/IshrionA/status/2113651489600131524",
+    "https://x.com/truestormyjoe/status/2120014565375164837",
+    "https://x.com/ElecNotes/status/2128419177908121892",
+    "https://x.com/IshrionA"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DELTA S.R.I.",
+   "results": [
+    "https://www.linkedin.com/company/delta-strumenti",
+    "https://it.linkedin.com/company/delta-occhiali-srl",
+    "https://www.linkedin.com/company/delta-p-s-r-l-/",
+    "https://it.linkedin.com/company/delta-farmaceutici-s-r-l",
+    "https://py.linkedin.com/company/deltaingenieriasrl",
+    "https://ar.linkedin.com/company/aspro-gnc---delta-compresi-n-s.r.l.",
+    "https://ro.linkedin.com/in/mariana-rotaru-44a28330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DELTA S.R.I.",
+   "results": [
+    "https://www.facebook.com/Delta2000Srl/",
+    "https://business.facebook.com/groups/deltateamnetwork/",
+    "https://business.facebook.com/groups/deltawaterfowlmidil/",
+    "https://www.facebook.com/dstinc1913/videos/delta-sigma-theta-sorority-incorporated-is-thrilled-to-launch-delta-perks-our-ne/1609005503292387/",
+    "https://www.facebook.com/deltashoprito/",
+    "https://apps.facebook.com/groups/gippslandhistory/posts/3158947314335274/",
+    "https://www.facebook.com/CoLabStudio.By.RDelta/videos/thank-you-for-spending-your-saturdays-learning-beginners-3d-printing-we-got-frid/2699574120476601/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA S.R.I. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/delta_sevenrich",
+    "https://ja.delta.com/global/ja/about-delta/corporate-information",
+    "https://news.delta.com/delta-names-akinori-yokosawa-as-regional-director-japan-sales-JP",
+    "https://www.delta-japan.jp/ja-JP/about/Leadership",
+    "https://www.delta-souken.co.jp/",
+    "https://pro.delta.com/content/agency/jp/ja/news/news-archive/2024/january-2024/new-year-greeting-from-victor-osumi-2024.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELTA S.R.I. X 投稿",
+   "results": [
+    "https://x.com/De1ta_3/status/2123889239561826540",
+    "https://sjz-tips.com/zh/submit",
+    "https://pro.delta.com/content/agency/us/en/agent-resources/general-information/new-fare-basis-code-structure.html",
+    "https://x.com/DELTA_AI_art_/status/2128013548462760160",
+    "https://evolvingvillage.com/personal-brand-submit/",
+    "https://www.ichijinsha.co.jp/company/contribute/",
+    "https://note.com/miraispark/n/n075e5616fd14"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

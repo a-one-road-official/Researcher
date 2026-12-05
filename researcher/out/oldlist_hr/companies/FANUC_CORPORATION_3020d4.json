@@ -1,0 +1,467 @@
+{
+ "name": "FANUC CORPORATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T06:55:18.854296+00:00",
+ "official_url": "https://www.fanuc.co.jp/",
+ "identified_by": "search:ddgs:yahoo:FANUC CORPORATION",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "ファナック株式会社 (FANUC CORPORATION)",
+    "url": "https://www.fanuc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "IPF Japan 2026（国際プラスチックフェア）",
+    "url": "https://www.fanuc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「IPF Japan 2026（国際プラスチックフェア）」出品のご案内 - 展示会出展予定 - ファナック株式会社",
+    "url": "https://www.fanuc.co.jp/ja/product/show/2026/202612ipf.html",
+    "pass": 1
+   },
+   {
+    "quote": "「IPF Japan 2026（国際プラスチックフェア）」出品のご案内",
+    "url": "https://www.fanuc.co.jp/ja/product/show/2026/202612ipf.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は来る12月1日（火）より12月5日（土）まで、幕張メッセで開催されるIPF Japan 2026に下記のとおり出品いたします",
+    "url": "https://www.fanuc.co.jp/ja/product/show/2026/202612ipf.html",
+    "pass": 1
+   },
+   {
+    "quote": "名称： IPF Japan 2026（国際プラスチックフェア）",
+    "url": "https://www.fanuc.co.jp/ja/product/show/2026/202612ipf.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形に効くAI機能（IPF Japan 2026 出品） - ファナックの広告 - ファナック株式会社",
+    "url": "https://www.fanuc.co.jp/ja/profile/advertise/2026/20261201ipf-japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファナック株式会社 (FANUC CORPORATION)",
+    "url": "https://www.fanuc.co.jp/ja/profile/advertise/2026/20261201ipf-japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形に効くAI機能（IPF Japan 2026 出品）",
+    "url": "https://www.fanuc.co.jp/ja/profile/advertise/2026/20261201ipf-japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "「IPF Japan 2026（国際プラスチックフェア）」出品のご案内",
+    "url": "https://www.fanuc.co.jp/ja/profile/advertise/2026/20261201ipf-japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "FabriQR Contactのご案内 - 国内サービス - サービスのご案内 - ファナック株式会社",
+    "url": "https://www.fanuc.co.jp/ja/service/fabriqr/",
+    "pass": 1
+   },
+   {
+    "quote": "〒191-8509 東京都日野市旭が丘3-5-1",
+    "url": "https://www.fanuc.co.jp/ja/service/fabriqr/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様とともに - 社会 - サステナビリティ - ファナック株式会社",
+    "url": "https://www.fanuc.co.jp/ja/sustainability/social/customers/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ファナック - Wikipedia — ファナック株式会社 （英文社名: FANUC CORPORATION）は、大手 電気機器 メーカー。 工場の自動化 設備に特化したメーカーで、 工作機械 用 CNC 装置で世界首位（国内シェア7割、世界シェア5割）、 産業用ロボット でも世界首位（世界シェア2割）。 安川電機 ・ ABBグループ ・ クーカ とともに 世界4 ...",
+    "url": "https://ja.m.wikipedia.org/wiki/ファナック",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fanuc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanuc.co.jp/ja/product/show/2026/202612ipf.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanuc.co.jp/ja/profile/advertise/2026/20261201ipf-japan.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fanuc.co.jp/ja/service/fabriqr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanuc.co.jp/ja/sustainability/social/customers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Fanuc",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%8A%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fanuc",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%8A%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harknessfurniture.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harknessfurniture.com/furniture/living-room/living-room-furniture?pnf=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harknessfurniture.com/furniture",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harknessfurniture.com/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fanuc",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%8A%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fanuc",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%8A%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FANUC CORPORATION",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FANUC CORPORATION 日本 導入",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FANUC CORPORATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FANUC CORPORATION Japan",
+   "results": [
+    "https://www.harknessfurniture.com/",
+    "https://www.harknessfurniture.com/furniture/living-room/living-room-furniture?pnf=1",
+    "https://www.harknessfurniture.com/furniture",
+    "https://www.harknessfurniture.com/locations",
+    "https://www.harknessfurniture.com/locations/harkness-furniture",
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FANUC CORPORATION manufacturing customer case study",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FANUC CORPORATION white label OR reseller OR partner program",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FANUC CORPORATION founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com FANUC CORPORATION",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com FANUC CORPORATION",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com FANUC CORPORATION",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com FANUC CORPORATION",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FANUC CORPORATION note 社長",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FANUC CORPORATION X 投稿",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Fanuc",
+    "https://ja.m.wikipedia.org/wiki/ファナック",
+    "https://www.fanucamerica.com/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.com/",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/about/index.html",
+    "https://www.fanuc.eu/eu-en",
+    "https://www.fanuc.co.jp/",
+    "https://my.fanuc.eu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索13回）"
+ }
+}

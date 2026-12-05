@@ -8,485 +8,75 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-02T19:03:00.056545+00:00",
+ "researched_at": "2026-12-05T06:24:33.843574+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "– statistical collection procedures and methods",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "statistical methods (broadly defined)",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "process, survey methodology, and statistics",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "use the data and how the methods chosen",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "– Weighting methods may include poststratification, raking,",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• Each method of studying nonresponse",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• Multiple methods are needed",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• Federal Committee on Statistical Methodology",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "measurement, response rate trends, methods to",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "trends. In Section III, we examine methods that the BLS",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "In the 1980’s, BLS developed a framework for",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "BLS-wide framework. Using the response rates",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "This section presents BLS’s framework and definitions,",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "collection methods (Ferguson, et.al, 2003).",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1985) recommended a framework of accountability",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "This proposed framework supports the following",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "could support this framework. Managers supported the",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "surveys modernized and updated their methodologies",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ASA Section on Survey Research Methods",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "response rates based upon the DCTF methodology",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "used by the Economic Directorate’s methodologists,",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Economic Processing System, referred to as StEPS",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "StEPS calculates response measures similar to",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "paper is based on the work of IGEN members who currently are: Stephanie H. Brown, U.S. Bureau of the Census (BOC);",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "data collection methods, whether participation was mandatory or voluntary.)",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "the rates produced by the Standard Economic Processing System (StEPS) for the Census Bureau’s economic surveys and",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "processing system called StEPS, which is being phased in",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "paper is based on the work of IGEN members who currently are: Stephanie H. Brown, U.S. Bureau of the Census (BOC);",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "data collection methods, whether participation was mandatory or voluntary.)",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "the rates produced by the Standard Economic Processing System (StEPS) for the Census Bureau’s economic surveys and",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "processing system called StEPS, which is being phased in",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "– statistical collection procedures and methods",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "statistical methods (broadly defined)",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "process, survey methodology, and statistics",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "use the data and how the methods chosen",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "– Weighting methods may include poststratification, raking,",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Each method of studying nonresponse",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Multiple methods are needed",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Federal Committee on Statistical Methodology",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Federal Committee on Statistical Methodology",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Nonresponse Bias Subcommittee, Federal Committee on Statistical Methodology. June 2023.",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Stephen Blumberg (Co-Chair)",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Guideline 3.1. Describe and justify all nonresponse bias evaluation methods used .................. 21",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Best Practice 7: Discuss recommendations for data collection methods and adjustment strategies",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Framework for Data Quality from the Federal Committee on Statistical Methodology (FCSM).",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the methods, results, and conclusions from those nonresponse bias analyses.",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The literature on how to conduct nonresponse bias analyses is extensive and growing.",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The methods used for any data collection will be a function of the characteristics of that data",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "refers to various methods for conducting, and aspects of, nonresponse bias analyses. But these",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "methods are not fully described. Readers will need to refer to the many existing references for",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "more information on these methods.",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "documentation of the methods and results of nonresponse bias analyses so that readers can",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "can occur when the likelihood of responding to surveys or other data collection methods (or",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "survey methods expertise should be solicited when developing the plan for the nonresponse bias",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Dhanapati Khatiwoda, Sandra Peterson, and Stephen Hardy",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Cross Sector Surveys Statistical Methods Branch (CSSSMB)",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Economic Statistical Methods Division (ESMD)",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "about the survey, look at the survey methodology report available at ABS Methodology.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "requirement to report. The survey letter included instructions on how to access the survey and submit",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the methodology report is about 69%. This falls below the Census Bureau quality standards available at",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The estimated variance of the weighted unit response rate uses a delete-a-group jackknife method with",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "using delete-a-group jackknife method as mentioned in section 2.2 above.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Bureau, US Census. “Annual Business Survey Methodology.” Census.Gov, 24 Oct. 2023, ABS",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "surveys/sbo/methodology/2007/sbo_nonresponse_analysis.pdf. Accessed 12 Aug. 2022.",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "implemented in the U.S. Census Bureau Standard Economic Processing System (StEPS)",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(see Ahmed and Tasky 2000 for more details on StEPS). The release of these metrics was",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1 Ofﬁce of Statistical Methods and Research for Economic Programs, U.S. Census Bureau, Washington, DC",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "methodological issues are those of the authors and not necessarily those of the U.S. Census Bureau.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "rates within the statistical process control framework. Current procedures typically",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "adequate framework for analyzing the response process. Instead, we propose using control",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Directorate, which motivates the proposed control chart framework also introduced in",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "StEPS database. The retrospective analysis examples provided in Section 5.1 are presented",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "retrospective analysis in Section 5.1 for presentation reasons: the ACES methodologists",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "computed using the delete-a-group jackknife method. The ACES uses weight adjustment",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "More details concerning the ACES survey design, methodology, and data limitations are",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "receipts for selected service sectors. Standard errors are computed using the method of",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "than-expected value. Thus, a logical next step is to compute response rates by selected",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Assembling S is more involved. For example, programs can use replication methods or",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Taylor linearization methods to obtain point estimates of the variance and autocovariance",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "were the primary sources of federal statistics.9 The Great Depression made it imperative to have",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "response, from agreeing to participate in a panel to completing the particular survey (see issue-polling-methodology.pdf).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "org/wp-content/uploads/2023/05/Standards-Definitions-10th-edition.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "pdf?v=0321",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ments/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf?v=0126",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "pdf/255531/Decliningresponserates.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "files/docs/spwp31.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "docs/FCSM.20.04_A_Framework_for_Data_Quality.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "C1.3_Fink.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "files/omb/inforeg/statpolicy/standards_stat_surveys.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ings/2022-12-09/Pickering-FESACNonresponse-in-Census-Surveys-12092022.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "refiling survey for a few states and one national survey,",
     "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
@@ -554,543 +144,97 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "実例": [
-   {
-    "quote": "as the ratio of the number of completed cases (or sufficient partials)",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(C) to the number of in-scope sample cases (AAPOR, 2004):",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• C = completed cases or sufficient partials;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• Ci = 1 if the ith case is completed;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• Ri = 1 if the ith case is a refusal;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• NCi = 1 if the ith case is a noncontacted sample unit;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• Ui = 1 if the ith case is a sample units of unknown eligibility;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• = the mean based on all sample cases;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• = the mean based only on respondent cases;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• = the mean based only on the nonrespondent cases;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• n = the number of cases in the sample;",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "• nnr= the number of nonrespondent cases.",
-    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "rates, and provide examples of response rates and",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "cases that provide a response, where an attempted case",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "is a case for which data collection has been attempted.",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "disaggregated levels—for example, disaggregated by",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "in quality to respondent-provided data. In this case, the",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "StEPS maintain tracking information indicating if a case",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "is active, if the case has responded, and if the case has",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "processing. StEPS stores a status code for each case",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "indicating if the case is active or inactive. StEPS also",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "stores a “coverage code” for each case that specifies a",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "reason why StEPS handles the case the way it does",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "coverage codes for active cases, and the third column",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "lists the coverage codes for inactive cases.",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "response code for each case indicating if the case has",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "classification of a case as a “hard refusal,” in which the",
-    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "selected surveys and provide examples of how agencies calculate and present response rates. We also",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "units sampled or targeted in the respective surveys. For example, some rates are calculated with only eligible units, while",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "7. Basic description of survey administration design (Examples of information include: Panel survey,",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "notation were developed to categorize the survey case outcomes that agencies commonly used in rates across the surveys",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "administration which can affect response levels. For example, a longitudinal sample panel would likely suffer greater",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "response rates, making it difficult to detect change in establishment survey response. For example, the National Hospital",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "American Association for Public Opinion Research (1998) Standard Definitions: Final Dispositions for Case Codes and",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "selected surveys and provide examples of how agencies calculate and present response rates. We also",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "units sampled or targeted in the respective surveys. For example, some rates are calculated with only eligible units, while",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "7. Basic description of survey administration design (Examples of information include: Panel survey,",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "notation were developed to categorize the survey case outcomes that agencies commonly used in rates across the surveys",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "administration which can affect response levels. For example, a longitudinal sample panel would likely suffer greater",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "response rates, making it difficult to detect change in establishment survey response. For example, the National Hospital",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "erican Association for Public Opinion Research (1998) Standard Definitions: Final Dispositions for Case Codes and",
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "as the ratio of the number of completed cases (or sufficient partials)",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(C) to the number of in-scope sample cases (AAPOR, 2004):",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• C = completed cases or sufficient partials;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Ci = 1 if the ith case is completed;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Ri = 1 if the ith case is a refusal;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• NCi = 1 if the ith case is a noncontacted sample unit;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• Ui = 1 if the ith case is a sample units of unknown eligibility;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• = the mean based on all sample cases;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• = the mean based only on respondent cases;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• = the mean based only on the nonrespondent cases;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• n = the number of cases in the sample;",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "• nnr= the number of nonrespondent cases.",
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "bias for other data sources. For example, gaps in data resulting from malfunctioning sensors in a",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "additional cases does not necessarily decrease bias (Heerwegh, Abts, & Loosveldt, 2007). Some",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "nonresponse bias. For example, if a survey i ncludes a longitudinal component, it may be useful",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "possible, any bias identified in the nonresponse bias analysis, for example by adjusting survey",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "collection procedures, including comprehensive metadata. As is the case with all guidance",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "survey and the population for which inferences will be made. For example, the target population",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "where each sample unit has a known probability of selection. For example, an address -based",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "telephone number or cell phone number. In some cases, a list of email addresses may provide a",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "students at a university). For example, t he Bureau of Labor Statistics uses unemployment",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "rely on multiple frames in which case information on each frame used and how they are used",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "about the target population” (p. 38) . For example, target household units without landline",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The report should describe the level(s) at which data were collected. For example, the",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "For example, households without tele phones cannot participate in telephone -only surveys",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "tested during data collection to increase response rates and reduce potential bias. Examples of",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "associated with bias, there are some situations where the latter may not lead to bias. For example,",
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "survey. The 2021 ABS, for example, covers the reference year 2020. This nonresponse bias analysis is",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "smaller relative bias and vice versa. For example, the response rate of the industry sector 31 is 70.17%",
-    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "perspective for monitoring them. We illustrate this approach with examples from ongoing",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "that is unusual and in many cases unexpected. Moreover, control charts are useful because",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "they show what a process is capable of – for example, providing evidence that a given",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "target value. In the latter case, some form of modiﬁcation of the process would be required",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Bureau. Section 4 provides background on our two case studies. In Section 5, we discuss",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "estimated totals originating from a small set of cases. Consequently, the majority of",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(1) include “large” cases with certainty; (2) may sample “medium sized” cases with high",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "sampling rates; and (3) sample the remaining cases with very low sampling rates (usually",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "less than 0.01). As a result, sampled cases with large design weights often contribute very",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "To avoid overrepresentation of such small cases in computation, the URR is computed",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the certainty or large noncertainty cases, making URR an inconsistent indicator of data",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "quality. Consider the ﬁctional business survey example presented below in Figures 1 and 2.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "four certainty cases. The URR is approximately 87% (26/30), but the TQRR value is",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "nonresponding cases contribute very little to the total tabulation so that the TQRR value",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "is approximately 93%. These examples demonstrate how the more consistent measures",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "失敗・落とし穴": [
+   {
+    "quote": "risk of bias may increase. The process to produce a published number has become more fragile,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "in terms of variability and potential bias, the unconditional response rate is most relevant—which, for households, equals responding",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "dimensions: (1) variability due to reduced sample size; and (2) bias when survey respondents",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2. Bias. Estimates that derive from surveys with lower response rates may—or may not—be less",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to conduct a nonresponse bias analysis when response rates or other factors suggest potential",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "bias; its guidelines call for such an analysis when the unit response rate falls below 80%. FCSM",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(2020b) conducted a systematic review of 165 bias studies carried out by statistical agencies",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "following the issuance of SPD #2, examining the method of nonresponse bias assessment and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the characteristics of surveys. The report found (p. 6) that “a majority of studies reported bias in",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "some variables prior to weight adjustment but noted that bias was reduced in at least one of the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of nonresponse bias. They concluded (pp. 23–24) that:",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(1) Large nonresponse biases can happen in surveys. High response rates can reduce the risks",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of bias. They do this less when the causes of participation are highly correlated with the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rates have estimates with high relative nonresponse bias.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(2) The search for mechanisms that link nonresponse rates and nonresponse bias should",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "Nonresponse Bias Analysis for",
     "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
@@ -1519,6 +663,96 @@
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "able to produce estimates. But the foundation underneath those estimates is changing. The",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "population groups may need to be reduced and that estimates may become less precise and the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rate does not automatically mean that a survey’s estimates are inaccurate. It increases the risk",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "that estimates do not remain as accurate and representative as they have been in the past.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Declining response rates also increase the costs of producing statistical estimates. With a mod-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the earliest estimates of payroll jobs gains and losses. BLS revises its estimates when information",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "making survey estimates less certain and potentially less representative of the population being measured. It is not easy, however,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Response rates, or completed interviews as a percentage of eligible units in the sample, estimate the extent to which a survey ob-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "e = estimated proportion of U that are eligible.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "households as a percentage of estimated eligible households as above. In surveys with a household screener and a set of person",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "housing units each month to produce annual and five-year estimates that take the place of the long form (Citro, 2016, p. 358).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to represent the population and estimate the variability from sampling. Probability sampling",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimate of national unemployment than an attempt to reach everyone (Duncan and Shelton,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "survey estimates, which—in turn—makes the margin of error wider and the estimates less",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "fewer detailed estimates (see, e.g., Bowen et al., 2025, p. 28).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "• e = estimated proportion of sample units of unknown eligibility",
     "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
@@ -2119,38 +1353,1255 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "modes, and constrained budgets and staffing); to adapt survey methodologies, given the changed",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "resource. The Committee believes steps must be taken to modernize the CPS. [emphasis added]",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Committee on Statistical Methodology (FCSM) and interagency working groups on nonre-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "needs of a survey depend on its subject matter, collection methods, available alternative data, and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methods. It includes a large number of case disposition codes (e.g., partial interview, unknown eligibility), varying by the type of survey (e.g., mail list or",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "response, agencies introduced new probability sample-based methods, which made it possible",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "method as a way to obtain additional data at far lower cost than asking everyone. Subsequent",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Post–World War II, probability sampling took root as the primary data collection method",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ing, and estimation methods, and dissemination mechanisms, including making public-use",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "because statistical agencies have methods to reduce variability from nonresponse. Yet response",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "following the issuance of SPD #2, examining the method of nonresponse bias assessment and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "response, from agreeing to participate in a panel to completing the particular survey (see issue-polling-methodology.pdf).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Statistical agencies regularly assess a variety of indicators of survey quality, often using a framework developed by the FCSM",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methodological changes. For example, EIA changed the Residential Energy Consumption Survey",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "They have made and continue to make important methodological improvements to maintain",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "– statistical collection procedures and methods",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "statistical methods (broadly defined)",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "process, survey methodology, and statistics",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "use the data and how the methods chosen",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "– Weighting methods may include poststratification, raking,",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Each method of studying nonresponse",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Multiple methods are needed",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Federal Committee on Statistical Methodology",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "measurement, response rate trends, methods to",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "trends. In Section III, we examine methods that the BLS",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "In the 1980’s, BLS developed a framework for",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "BLS-wide framework. Using the response rates",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This section presents BLS’s framework and definitions,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "collection methods (Ferguson, et.al, 2003).",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1985) recommended a framework of accountability",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This proposed framework supports the following",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "could support this framework. Managers supported the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "surveys modernized and updated their methodologies",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ASA Section on Survey Research Methods",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "response rates based upon the DCTF methodology",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "used by the Economic Directorate’s methodologists,",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Economic Processing System, referred to as StEPS",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "StEPS calculates response measures similar to",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "paper is based on the work of IGEN members who currently are: Stephanie H. Brown, U.S. Bureau of the Census (BOC);",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "data collection methods, whether participation was mandatory or voluntary.)",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "the rates produced by the Standard Economic Processing System (StEPS) for the Census Bureau’s economic surveys and",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "processing system called StEPS, which is being phased in",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "paper is based on the work of IGEN members who currently are: Stephanie H. Brown, U.S. Bureau of the Census (BOC);",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "data collection methods, whether participation was mandatory or voluntary.)",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "the rates produced by the Standard Economic Processing System (StEPS) for the Census Bureau’s economic surveys and",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "processing system called StEPS, which is being phased in",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "– statistical collection procedures and methods",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "statistical methods (broadly defined)",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "process, survey methodology, and statistics",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "use the data and how the methods chosen",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "– Weighting methods may include poststratification, raking,",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Each method of studying nonresponse",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Multiple methods are needed",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Federal Committee on Statistical Methodology",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Federal Committee on Statistical Methodology",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Nonresponse Bias Subcommittee, Federal Committee on Statistical Methodology. June 2023.",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Stephen Blumberg (Co-Chair)",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Guideline 3.1. Describe and justify all nonresponse bias evaluation methods used .................. 21",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Best Practice 7: Discuss recommendations for data collection methods and adjustment strategies",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Framework for Data Quality from the Federal Committee on Statistical Methodology (FCSM).",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the methods, results, and conclusions from those nonresponse bias analyses.",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The literature on how to conduct nonresponse bias analyses is extensive and growing.",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The methods used for any data collection will be a function of the characteristics of that data",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "refers to various methods for conducting, and aspects of, nonresponse bias analyses. But these",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "methods are not fully described. Readers will need to refer to the many existing references for",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "more information on these methods.",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "documentation of the methods and results of nonresponse bias analyses so that readers can",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "can occur when the likelihood of responding to surveys or other data collection methods (or",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "survey methods expertise should be solicited when developing the plan for the nonresponse bias",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Dhanapati Khatiwoda, Sandra Peterson, and Stephen Hardy",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Cross Sector Surveys Statistical Methods Branch (CSSSMB)",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Economic Statistical Methods Division (ESMD)",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "about the survey, look at the survey methodology report available at ABS Methodology.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "requirement to report. The survey letter included instructions on how to access the survey and submit",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the methodology report is about 69%. This falls below the Census Bureau quality standards available at",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The estimated variance of the weighted unit response rate uses a delete-a-group jackknife method with",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "using delete-a-group jackknife method as mentioned in section 2.2 above.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Bureau, US Census. “Annual Business Survey Methodology.” Census.Gov, 24 Oct. 2023, ABS",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "surveys/sbo/methodology/2007/sbo_nonresponse_analysis.pdf. Accessed 12 Aug. 2022.",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "implemented in the U.S. Census Bureau Standard Economic Processing System (StEPS)",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(see Ahmed and Tasky 2000 for more details on StEPS). The release of these metrics was",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1 Ofﬁce of Statistical Methods and Research for Economic Programs, U.S. Census Bureau, Washington, DC",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "methodological issues are those of the authors and not necessarily those of the U.S. Census Bureau.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "rates within the statistical process control framework. Current procedures typically",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "adequate framework for analyzing the response process. Instead, we propose using control",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Directorate, which motivates the proposed control chart framework also introduced in",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "StEPS database. The retrospective analysis examples provided in Section 5.1 are presented",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "retrospective analysis in Section 5.1 for presentation reasons: the ACES methodologists",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "computed using the delete-a-group jackknife method. The ACES uses weight adjustment",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "More details concerning the ACES survey design, methodology, and data limitations are",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "receipts for selected service sectors. Standard errors are computed using the method of",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "than-expected value. Thus, a logical next step is to compute response rates by selected",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Assembling S is more involved. For example, programs can use replication methods or",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Taylor linearization methods to obtain point estimates of the variance and autocovariance",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Funded by the Annie E. Casey Foundation, Funders for the Future of Public Data, the Robert Wood Johnson Foundation, and the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "We thank the Annie E. Casey Foundation, Funders for the Future of Pub-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "nized that surveys are necessary for some kinds of information—for example, people’s personal",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "what kinds of nonresponding sample cases of unknown eligibility are included in the denominator.8",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "C = number of completed cases (or plus sufficient partial completions),",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "R = number of refusal cases,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rates: for example, the cooperation of adults selected to answer additional questions in participating households. For data quality",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "8 The American Association for Public Opinion Research (AAPOR) has published Standard Definitions: Final Dispositions of Case Codes and Outcome",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methods. It includes a large number of case disposition codes (e.g., partial interview, unknown eligibility), varying by the type of survey (e.g., mail list or",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "sample cases.12 Pollsters and survey practitioners everywhere rely on federal data to weight their own",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "12 As an example, the PEW American Trends Panel Survey reported a 3% unconditional response rate to a survey in June 2021, accounting for cumulative",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "13 As an example, nonresponse in the CPS Annual Social and Economic Supplement (ASEC) since the 2020 survey has been estimated to bias median in-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of cases to cut the se in half. The same relationship holds for estimates of numbers. In published estimates, the se is typically expressed as the estimate +/-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "dents − mean among nonrespondents), where RR is the unit response rate. As an example, say that income in a sample with a 90% response rate has",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "example, coverage of Black men in many household surveys is much lower than that of other groups. Statistical agencies",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "as the ratio of the number of completed cases (or sufficient partials)",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(C) to the number of in-scope sample cases (AAPOR, 2004):",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• C = completed cases or sufficient partials;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ci = 1 if the ith case is completed;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ri = 1 if the ith case is a refusal;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• NCi = 1 if the ith case is a noncontacted sample unit;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• Ui = 1 if the ith case is a sample units of unknown eligibility;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based on all sample cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based only on respondent cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• = the mean based only on the nonrespondent cases;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• n = the number of cases in the sample;",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "• nnr= the number of nonrespondent cases.",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "rates, and provide examples of response rates and",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "cases that provide a response, where an attempted case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "is a case for which data collection has been attempted.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "disaggregated levels—for example, disaggregated by",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "in quality to respondent-provided data. In this case, the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "StEPS maintain tracking information indicating if a case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "is active, if the case has responded, and if the case has",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "processing. StEPS stores a status code for each case",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "indicating if the case is active or inactive. StEPS also",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "stores a “coverage code” for each case that specifies a",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "reason why StEPS handles the case the way it does",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "coverage codes for active cases, and the third column",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "lists the coverage codes for inactive cases.",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "response code for each case indicating if the case has",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "classification of a case as a “hard refusal,” in which the",
+    "url": "http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "selected surveys and provide examples of how agencies calculate and present response rates. We also",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "units sampled or targeted in the respective surveys. For example, some rates are calculated with only eligible units, while",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "7. Basic description of survey administration design (Examples of information include: Panel survey,",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "notation were developed to categorize the survey case outcomes that agencies commonly used in rates across the surveys",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "administration which can affect response levels. For example, a longitudinal sample panel would likely suffer greater",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "response rates, making it difficult to detect change in establishment survey response. For example, the National Hospital",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "American Association for Public Opinion Research (1998) Standard Definitions: Final Dispositions for Case Codes and",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "selected surveys and provide examples of how agencies calculate and present response rates. We also",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "population total. In these cases, the weighted response rate is probably a better indicator of the quality of the estimates.",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "units sampled or targeted in the respective surveys. For example, some rates are calculated with only eligible units, while",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "7. Basic description of survey administration design (Examples of information include: Panel survey,",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "notation were developed to categorize the survey case outcomes that agencies commonly used in rates across the surveys",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "administration which can affect response levels. For example, a longitudinal sample panel would likely suffer greater",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "response rates, making it difficult to detect change in establishment survey response. For example, the National Hospital",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "erican Association for Public Opinion Research (1998) Standard Definitions: Final Dispositions for Case Codes and",
+    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "as the ratio of the number of completed cases (or sufficient partials)",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(C) to the number of in-scope sample cases (AAPOR, 2004):",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• C = completed cases or sufficient partials;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Ci = 1 if the ith case is completed;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Ri = 1 if the ith case is a refusal;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• NCi = 1 if the ith case is a noncontacted sample unit;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• Ui = 1 if the ith case is a sample units of unknown eligibility;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• = the mean based on all sample cases;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• = the mean based only on respondent cases;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• = the mean based only on the nonrespondent cases;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• n = the number of cases in the sample;",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "• nnr= the number of nonrespondent cases.",
+    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "bias for other data sources. For example, gaps in data resulting from malfunctioning sensors in a",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "additional cases does not necessarily decrease bias (Heerwegh, Abts, & Loosveldt, 2007). Some",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "nonresponse bias. For example, if a survey i ncludes a longitudinal component, it may be useful",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "possible, any bias identified in the nonresponse bias analysis, for example by adjusting survey",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "collection procedures, including comprehensive metadata. As is the case with all guidance",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "survey and the population for which inferences will be made. For example, the target population",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "where each sample unit has a known probability of selection. For example, an address -based",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "telephone number or cell phone number. In some cases, a list of email addresses may provide a",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "students at a university). For example, t he Bureau of Labor Statistics uses unemployment",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "rely on multiple frames in which case information on each frame used and how they are used",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "about the target population” (p. 38) . For example, target household units without landline",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The report should describe the level(s) at which data were collected. For example, the",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "For example, households without tele phones cannot participate in telephone -only surveys",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "tested during data collection to increase response rates and reduce potential bias. Examples of",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "associated with bias, there are some situations where the latter may not lead to bias. For example,",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "survey. The 2021 ABS, for example, covers the reference year 2020. This nonresponse bias analysis is",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "smaller relative bias and vice versa. For example, the response rate of the industry sector 31 is 70.17%",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "perspective for monitoring them. We illustrate this approach with examples from ongoing",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "that is unusual and in many cases unexpected. Moreover, control charts are useful because",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "they show what a process is capable of – for example, providing evidence that a given",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "target value. In the latter case, some form of modiﬁcation of the process would be required",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Bureau. Section 4 provides background on our two case studies. In Section 5, we discuss",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "estimated totals originating from a small set of cases. Consequently, the majority of",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(1) include “large” cases with certainty; (2) may sample “medium sized” cases with high",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "sampling rates; and (3) sample the remaining cases with very low sampling rates (usually",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "less than 0.01). As a result, sampled cases with large design weights often contribute very",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "To avoid overrepresentation of such small cases in computation, the URR is computed",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the certainty or large noncertainty cases, making URR an inconsistent indicator of data",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "quality. Consider the ﬁctional business survey example presented below in Figures 1 and 2.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "four certainty cases. The URR is approximately 87% (26/30), but the TQRR value is",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "nonresponding cases contribute very little to the total tabulation so that the TQRR value",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "is approximately 93%. These examples demonstrate how the more consistent measures",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/dynatajp/n/n0f5b20f7fcea",
+    "url": "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200700_001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-NR152-FullJ.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.juas.or.jp/cms/media/2017/02/11swm.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tsr-net.co.jp/service/detail/dun-report.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shijochosa_labo/n/n3485647e8b20",
+    "url": "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://note.com/qiqumo/n/nadbd52e18bdd",
+    "url": "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://note.com/nikkei_r_finsol/n/n5239ecd1ef9c",
+    "url": "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://note.com/macromill/n/nece8dd35b34e",
+    "url": "https://www.chusho.meti.go.jp/zaimu/shoukei/m_and_a_guideline/skills-map.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://note.com/dynatajp/n/n8353c2f7ea6d",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200551",
     "status": "ok",
     "method": "http"
    },
@@ -2158,6 +2609,46 @@
     "url": "https://www.e-stat.go.jp/statistics/00200551",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/kojinke/qa-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000837057.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://jasr.or.jp/wp/asr/asrpdf/asr5/asr05_020.pdf",
+    "status": "network_error:ConnectTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/stf/shingi/2r98520000023zi3-att/2r98520000023zkm.pdf?target=_blank",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/r6_kaitou_kouhyou.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/73-1-117.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
@@ -2170,19 +2661,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200551",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf",
@@ -2190,17 +2671,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
+    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://statspolicy.gov/FCSM/groups/nonresponse-bias/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "url": "https://nces.ed.gov/fcsm/pdf/A_Systematic_Review_of_Nonresponse_Bias_Studies_Federally_Sponsored_SurveysFCSM_20_02_032920.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -2210,14 +2686,19 @@
     "method": "http"
    },
    {
-    "url": "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "url": "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://thoppe.github.io/FCSM.gov/resources/non-response-bias.html",
+    "url": "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -2225,128 +2706,155 @@
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） site:note.com",
    "results": [
-    "https://note.com/dynatajp/n/n0f5b20f7fcea",
-    "https://note.com/shijochosa_labo/n/n3485647e8b20",
-    "https://note.com/qiqumo/n/nadbd52e18bdd",
-    "https://note.com/nikkei_r_finsol/n/n5239ecd1ef9c",
-    "https://note.com/macromill/n/nece8dd35b34e",
-    "https://note.com/dynatajp/n/n8353c2f7ea6d",
-    "https://note.com/qiqumo/n/n8a1dbc0c1e66"
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200700_001.pdf",
+    "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-NR152-FullJ.pdf",
+    "https://www.juas.or.jp/cms/media/2017/02/11swm.pdf",
+    "https://www.tsr-net.co.jp/service/detail/dun-report.html",
+    "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
+    "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
+    "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "https://note.com/dynatajp/n/n0f5b20f7fcea"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） note",
    "results": [
-    "https://www.e-stat.go.jp/statistics/00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
-    "https://www.e-stat.go.jp/stat-search?toukei=00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf"
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200700_001.pdf",
+    "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-NR152-FullJ.pdf",
+    "https://www.juas.or.jp/cms/media/2017/02/11swm.pdf",
+    "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
+    "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
+    "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "https://www.chusho.meti.go.jp/zaimu/shoukei/m_and_a_guideline/skills-map.pdf",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） やり方",
    "results": [
-    "https://www.e-stat.go.jp/statistics/00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
-    "https://www.e-stat.go.jp/stat-search?toukei=00200551",
+    "https://www.stat.go.jp/data/kojinke/qa-2.html",
     "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf"
+    "https://jasr.or.jp/wp/asr/asrpdf/asr5/asr05_020.pdf",
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000023zi3-att/2r98520000023zkm.pdf?target=_blank",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/r6_kaitou_kouhyou.pdf",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/73-1-117.pdf",
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） 事例",
    "results": [
-    "https://www.e-stat.go.jp/statistics/00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
-    "https://www.e-stat.go.jp/stat-search?toukei=00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
+    "https://www.stat.go.jp/data/kojinke/qa-2.html",
     "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf"
+    "https://jasr.or.jp/wp/asr/asrpdf/asr5/asr05_020.pdf",
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000023zi3-att/2r98520000023zkm.pdf?target=_blank",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/r6_kaitou_kouhyou.pdf",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/73-1-117.pdf",
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "weighted response rate establishment survey nonresponse categories FCSM",
    "results": [
-    "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf",
-    "https://statspolicy.gov/FCSM/groups/nonresponse-bias/",
-    "https://nces.ed.gov/FCSM/pdf/IGEN_ices3_final.pdf",
+    "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "https://nces.ed.gov/fcsm/pdf/A_Systematic_Review_of_Nonresponse_Bias_Studies_Federally_Sponsored_SurveysFCSM_20_02_032920.pdf",
     "https://www.bls.gov/osmr/response-rates/",
-    "http://www.dc-aapor.org/documents/Harris-Kojetin2012.pdf",
-    "https://thoppe.github.io/FCSM.gov/resources/non-response-bias.html",
-    "https://nces.ed.gov/FCSM/igen.asp"
+    "http://dc-aapor.org/documents/Harris-Kojetin2012.pdf",
+    "https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf",
+    "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "https://harris.uchicago.edu/files/jsm2015_bgm_unit_non-response_in_cps.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9660198/",
+    "https://statspolicy.gov/assets/fcsm/files/docs/IGEN_ices3_final.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
+    "https://note.com/linesurveys_jp/n/nf61d33f59c30",
+    "https://note.com/super_camel626/n/n86233583bb09",
+    "https://note.com/office_shuen/n/n4be83be3aceb",
+    "https://note.com/rapid_hornet5906/m/m1195b632acfe",
+    "https://note.com/nanimonokamaketa/n/n1c7fabb0cc45",
+    "https://note.com/makememo/n/n6f4efbb5173f",
+    "https://note.com/loyal_ivy9071/n/n9f8ac4bd7d24",
     "https://note.com/dynatajp/n/n0f5b20f7fcea",
     "https://note.com/qiqumo/n/nadbd52e18bdd",
-    "https://note.com/nikkei_r_finsol/n/n5239ecd1ef9c",
-    "https://note.com/shijochosa_labo/n/n3485647e8b20",
-    "https://note.com/macromill/n/nece8dd35b34e",
-    "https://note.com/baas/n/n2969505d7d12",
-    "https://note.com/jcebp_office/n/ncecc59c5998d"
+    "https://note.com/nikkei_r_finsol/n/n5239ecd1ef9c"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:x.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
-    "https://jf.x.com/images/media-preview/2103657567570505815",
     "https://x.com/kawara777/status/2118537911234941361",
-    "https://x.com/meti_chusho/status/2117089317697069093",
+    "https://x.com/mlit_kinki_koho/status/2105484407549353995",
     "https://x.com/meti_chusho/status/2069692007153324352",
+    "https://x.com/meti_chusho/status/2117089317697069093",
     "https://x.com/HoreiGis/status/2069575250153783380",
-    "https://x.com/jijicom/status/2060158317025173765",
-    "https://x.com/meti_chusho/status/1805057314682273853"
+    "https://x.com/meti_chusho/status/1805057314682273853",
+    "https://x.com/toushitsuuyaku/status/2107336572798439563",
+    "https://x.com/meti_chusho/status/2103404215829971276",
+    "https://x.com/jijicom/status/2060158317025173765"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:linkedin.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
-    "https://jp.linkedin.com/posts/hiroyukiarai_新規事業が息絶えるとき競合に負けたというより自ら広げすぎた固定費や組織の重みで-activity-7507156920298975232-DBKX",
     "https://www.linkedin.com/posts/wataru-matsumura-b309b02a6_03の重み-東京商工リサーチの結果では-100年超の企業は4559社で全体-activity-7300865223488352257-llyn",
-    "https://jp.linkedin.com/posts/kohei-ueda-48662483_私の所属する世界銀行エンタープライズサーベイチームは現在日本で企業調査wbes-activity-7338940936468488192-y7Ak",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7508673190529933312/",
     "https://jp.linkedin.com/posts/kpmg-jp_企業報告-統合報告書-activity-7323964541162135552-YYtt",
+    "https://jp.linkedin.com/posts/kohei-ueda-48662483_私の所属する世界銀行エンタープライズサーベイチームは現在日本で企業調査wbes-activity-7338940936468488192-y7Ak",
+    "https://www.linkedin.com/posts/kei-eto-470463146_損保調査すり抜けた情報漏洩重み増す金融庁の監督責任損保ひずむ経営情報漏洩250-activity-7237297960760328192-v7Fm",
     "https://jp.linkedin.com/posts/ipsos-in-japan_イプソス日本は世界銀行企業調査を実施しています調査に関するご連絡がありましたら-activity-7339099694695886848-ll5V",
+    "https://jp.linkedin.com/pulse/financial-modeling-cloud-cost-optimization-using-weighted-gabor-mayer-wxrqf?tl=ja",
     "https://jp.linkedin.com/learning/corporate-financial-statement-analysis-2/2878179"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -2354,12 +2862,12 @@
    "query": "site:facebook.com 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）",
    "results": [
     "https://www.facebook.com/tochokoho/posts/回答はお済みですか令和8年経済センサス活動調査全国すべての事業所企業が対象ですご協力いただいた事業所の皆様ありがとうございました回答がお済みでない事業所は回答を/1344329904547037/",
+    "https://www.facebook.com/foodschannel/posts/企業のもしもに備えたい後編では商品回収の総額や回収終了の目安などに触れています/1816629328605523/",
     "https://www.facebook.com/horei.gis/posts/中小受託事業者との取引に関する調査令和8年度中小受託事業者との取引に関する調査を実施しています-中小企業庁-特設サイト-中小企業庁は取適法の規定に基づき受託取引/1653107256686060/",
     "https://www.facebook.com/nihon.horei/posts/中小受託事業者との取引に関する調査令和8年度中小受託事業者との取引に関する調査を実施しています-中小企業庁-特設サイト-中小企業庁は取適法の規定に基づき受託取引/1585815203548328/",
     "https://www.facebook.com/PRI.MOF.Japan/photos/12月1日-法人企業統計調査-令和7年79月期の結果を公表いたしました下記リンクから調査の結果についてご確認いただけますのでどうぞご覧くださいhttpswwwm/1271725918328971/",
     "https://www.facebook.com/sanroclover/posts/調査回答ご協力のお願い2025年度第49回教育研修費用の実態に関する調査実施中ただいま企業と人材編集部にて2025年度第49回教育研修費用の実態に関する調査を行/1270628055066729/",
-    "https://www.facebook.com/dnpjp.official/posts/100年以上続く長寿企業の経営実態を調査持続的成長の秘訣は守り続けることではなく時代にあわせて変化し続けることdnpは企業の持続的成長について長寿企業に関する経/1459784552835891/",
-    "https://www.facebook.com/tsrnet/posts/tsrデータインサイトしまなみ債権回収再生事業部-インタビュー地域に根差した再生系サービサーによるソーシングと企業支援コロナ禍を経てゼロゼロ融資などの制度融資で/1130275701609198/"
+    "https://www.facebook.com/dnpjp.official/posts/100年以上続く長寿企業の経営実態を調査持続的成長の秘訣は守り続けることではなく時代にあわせて変化し続けることdnpは企業の持続的成長について長寿企業に関する経/1459784552835891/"
    ],
    "engines": [
     "ddgs:google"
@@ -2369,54 +2877,503 @@
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） note 社長",
    "results": [
-    "https://www.e-stat.go.jp/statistics/00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
-    "https://www.e-stat.go.jp/stat-search?toukei=00200551",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf"
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200700_001.pdf",
+    "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-NR152-FullJ.pdf",
+    "https://www.juas.or.jp/cms/media/2017/02/11swm.pdf",
+    "https://www.tsr-net.co.jp/service/detail/dun-report.html",
+    "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
+    "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
+    "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手） X 投稿",
    "results": [
-    "https://www.e-stat.go.jp/statistics/00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/index.html",
-    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
-    "https://www.e-stat.go.jp/stat-search?toukei=00200551",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_kekka.pdf"
+    "https://www.jcer.or.jp/wp-content/uploads/2019/07/smartwork_supplement.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HB200700_001.pdf",
+    "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-NR152-FullJ.pdf",
+    "https://www.juas.or.jp/cms/media/2017/02/11swm.pdf",
+    "https://www.tsr-net.co.jp/service/detail/dun-report.html",
+    "https://www.ungcjn.org/sdgs/files/elements_file_target.pdf",
+    "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
+    "https://www.mhlw.go.jp/content/11600000/001319324.pdf",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200551"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "weighted response rate establishment survey nonresponse categories FCSM site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/tury-research_a-high-response-rate-is-not-a-small-nonresponse-activity-7512958566119526402-Fc_f",
-    "https://www.linkedin.com/advice/1/how-can-you-adjust-your-sample-size-non-response-jp7cf",
-    "https://uk.linkedin.com/posts/european-social-survey_survey-mode-and-nonresponse-bias-a-meta-analysis-activity-7048946164900982785-gAP-",
-    "https://in.linkedin.com/in/sudarsun",
-    "https://et.linkedin.com/in/zelalem-erena-1bba142a",
-    "https://za.linkedin.com/in/drnik",
-    "https://ae.linkedin.com/in/mshezad"
+    "https://www.linkedin.com/top-content/communication/guidelines-for-effective-surveys/response-rate-impact-on-survey-accuracy/",
+    "https://www.linkedin.com/top-content/project-management/research-implementation-challenges/challenges-in-restoring-survey-response-rates/",
+    "https://www.linkedin.com/posts/kristen-olson-42695a15_united-states-department-of-labor-activity-7503106096417394688-Vjxk",
+    "https://www.linkedin.com/pulse/stop-blaming-low-response-rates-start-fixing-survey-fatigue-abdulla-eyhmf",
+    "https://www.linkedin.com/top-content/recruitment-hr/implementing-employee-surveys/how-to-address-low-response-rates-in-surveys/",
+    "https://www.linkedin.com/news/story/jobs-data-hurt-by-low-response-rate-6592356/",
+    "https://www.linkedin.com/in/elise-christopherphd",
+    "https://www.linkedin.com/in/adam-safir-86599a3",
+    "https://www.linkedin.com/in/brett-mcbride-2a33a98",
+    "https://www.linkedin.com/in/rachel-hansen-56b80b83"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 7,
+ "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "were the primary sources of federal statistics.9 The Great Depression made it imperative to have",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "response, from agreeing to participate in a panel to completing the particular survey (see issue-polling-methodology.pdf).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "org/wp-content/uploads/2023/05/Standards-Definitions-10th-edition.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "pdf?v=0321",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ments/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf?v=0126",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "pdf/255531/Decliningresponserates.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "files/docs/spwp31.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "docs/FCSM.20.04_A_Framework_for_Data_Quality.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "C1.3_Fink.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "files/omb/inforeg/statpolicy/standards_stat_surveys.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ings/2022-12-09/Pickering-FESACNonresponse-in-Census-Surveys-12092022.pdf",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "risk of bias may increase. The process to produce a published number has become more fragile,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "in terms of variability and potential bias, the unconditional response rate is most relevant—which, for households, equals responding",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "dimensions: (1) variability due to reduced sample size; and (2) bias when survey respondents",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2. Bias. Estimates that derive from surveys with lower response rates may—or may not—be less",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to conduct a nonresponse bias analysis when response rates or other factors suggest potential",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "bias; its guidelines call for such an analysis when the unit response rate falls below 80%. FCSM",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(2020b) conducted a systematic review of 165 bias studies carried out by statistical agencies",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "following the issuance of SPD #2, examining the method of nonresponse bias assessment and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the characteristics of surveys. The report found (p. 6) that “a majority of studies reported bias in",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "some variables prior to weight adjustment but noted that bias was reduced in at least one of the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of nonresponse bias. They concluded (pp. 23–24) that:",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(1) Large nonresponse biases can happen in surveys. High response rates can reduce the risks",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of bias. They do this less when the causes of participation are highly correlated with the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rates have estimates with high relative nonresponse bias.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(2) The search for mechanisms that link nonresponse rates and nonresponse bias should",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "able to produce estimates. But the foundation underneath those estimates is changing. The",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "population groups may need to be reduced and that estimates may become less precise and the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rate does not automatically mean that a survey’s estimates are inaccurate. It increases the risk",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "that estimates do not remain as accurate and representative as they have been in the past.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Declining response rates also increase the costs of producing statistical estimates. With a mod-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the earliest estimates of payroll jobs gains and losses. BLS revises its estimates when information",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "making survey estimates less certain and potentially less representative of the population being measured. It is not easy, however,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Response rates, or completed interviews as a percentage of eligible units in the sample, estimate the extent to which a survey ob-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "e = estimated proportion of U that are eligible.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "households as a percentage of estimated eligible households as above. In surveys with a household screener and a set of person",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "housing units each month to produce annual and five-year estimates that take the place of the long form (Citro, 2016, p. 358).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to represent the population and estimate the variability from sampling. Probability sampling",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimate of national unemployment than an attempt to reach everyone (Duncan and Shelton,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "survey estimates, which—in turn—makes the margin of error wider and the estimates less",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "fewer detailed estimates (see, e.g., Bowen et al., 2025, p. 28).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "modes, and constrained budgets and staffing); to adapt survey methodologies, given the changed",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "resource. The Committee believes steps must be taken to modernize the CPS. [emphasis added]",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Committee on Statistical Methodology (FCSM) and interagency working groups on nonre-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "needs of a survey depend on its subject matter, collection methods, available alternative data, and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methods. It includes a large number of case disposition codes (e.g., partial interview, unknown eligibility), varying by the type of survey (e.g., mail list or",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "response, agencies introduced new probability sample-based methods, which made it possible",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "method as a way to obtain additional data at far lower cost than asking everyone. Subsequent",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Post–World War II, probability sampling took root as the primary data collection method",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ing, and estimation methods, and dissemination mechanisms, including making public-use",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "because statistical agencies have methods to reduce variability from nonresponse. Yet response",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "following the issuance of SPD #2, examining the method of nonresponse bias assessment and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "response, from agreeing to participate in a panel to completing the particular survey (see issue-polling-methodology.pdf).",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Statistical agencies regularly assess a variety of indicators of survey quality, often using a framework developed by the FCSM",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methodological changes. For example, EIA changed the Residential Energy Consumption Survey",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "They have made and continue to make important methodological improvements to maintain",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Funded by the Annie E. Casey Foundation, Funders for the Future of Public Data, the Robert Wood Johnson Foundation, and the",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "We thank the Annie E. Casey Foundation, Funders for the Future of Pub-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "nized that surveys are necessary for some kinds of information—for example, people’s personal",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "what kinds of nonresponding sample cases of unknown eligibility are included in the denominator.8",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "C = number of completed cases (or plus sufficient partial completions),",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "R = number of refusal cases,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rates: for example, the cooperation of adults selected to answer additional questions in participating households. For data quality",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "8 The American Association for Public Opinion Research (AAPOR) has published Standard Definitions: Final Dispositions of Case Codes and Outcome",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methods. It includes a large number of case disposition codes (e.g., partial interview, unknown eligibility), varying by the type of survey (e.g., mail list or",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "sample cases.12 Pollsters and survey practitioners everywhere rely on federal data to weight their own",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "12 As an example, the PEW American Trends Panel Survey reported a 3% unconditional response rate to a survey in June 2021, accounting for cumulative",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "13 As an example, nonresponse in the CPS Annual Social and Economic Supplement (ASEC) since the 2020 survey has been estimated to bias median in-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of cases to cut the se in half. The same relationship holds for estimates of numbers. In published estimates, the se is typically expressed as the estimate +/-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "dents − mean among nonrespondents), where RR is the unit response rate. As an example, say that income in a sample with a 90% response rate has",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "example, coverage of Black men in many household surveys is much lower than that of other groups. Statistical agencies",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
+ },
+ "runs": 8,
  "first_researched_at": "2026-11-08T05:02:44.872734+00:00"
 }

@@ -1,0 +1,372 @@
+{
+ "name": "TKF Telecom Solutions B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T06:01:55.630016+00:00",
+ "official_url": "https://www.tkf.nl/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Contact - TKF Telecom Solutions B.V. — Contact - TKF Telecom Solutions B.V. TKF Telecom https://www.tkf-telecom.eu > contact",
+    "url": "https://www.tkf-telecom.eu/en/contact",
+    "pass": 3
+   },
+   {
+    "quote": "About TKF - TKF Telecom Solutions B.V. — About TKF - TKF Telecom Solutions B.V. TKF Telecom https://www.tkf-telecom.eu > about-tkf",
+    "url": "https://www.tkf-telecom.eu/en/about-tkf",
+    "pass": 3
+   },
+   {
+    "quote": "Knowledge & Service - TKF Telecom Solutions B.V. — Knowledge & Service - TKF Telecom Solutions B.V. TKF Telecom https://www.tkf-telecom.eu > knowle...",
+    "url": "https://www.tkf-telecom.eu/en/knowledge-and-service",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tkf.nl/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tkf-telecom.eu/en/contact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/en/about-tkf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/en/contact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/en/about-tkf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/tkf-telecom-eu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/en/contact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.epicflow.com/cases/tkf-case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ag5.com/case-studies/tkf/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/files/content/sustainability-journey-tkf-2024-2025-2026.01.06.085212.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.epicflow.com/cases/kpn-case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/en/knowledge-and-service",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://textus.com/blog/white-label-telecom-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.skyetel.com/solutions/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkf-telecom.eu/en/news/news/tkf-celebrates-90-years-of-connecting-february",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fibrecouncil.eu/membership/members-directory/450/tkf-bv-twentsche-kabelfabriek",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nidv.eu/en/industry-guide/twentsche-kabelfabriek-b-v/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TKF Telecom Solutions B.V. 日本 導入",
+   "results": [
+    "https://www.tkf-telecom.eu/en/contact",
+    "https://www.tkf.nl/en/markets/telecom",
+    "https://www.tkf-telecom.eu/en/about-tkf",
+    "https://www.tkf.nl/files/content/tkf-telecom-solutions-b-v-reach-declaration-of-compliance-16-04-2026-2026.04.17.091932.pdf",
+    "https://tkf-global.jp/",
+    "https://www.tkf-telecom.eu/en",
+    "https://tkf-global.jp/event_tokyo2026/",
+    "https://tkf-global.jp/event_tokyo2026-companylist/",
+    "https://www.nikkei.com/article/DGXZQOUC212L90R20C24A8000000/",
+    "https://ssl.tkfnet.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TKF Telecom Solutions B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tkf-telecom.eu/en/contact",
+    "https://www.tkf.nl/en/markets/telecom",
+    "https://www.tkf-telecom.eu/en/about-tkf",
+    "https://www.tkf.nl/en",
+    "https://ssl.tkfnet.jp/agency.html",
+    "https://www.tkf-telecom.eu/en/about-tkf/working-with-us",
+    "https://tkf-global.jp/",
+    "https://tkfproject.com/",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://www.phonak.com/ja-jp/global-locations"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TKF Telecom Solutions B.V. Japan",
+   "results": [
+    "https://www.tkf-telecom.eu/en",
+    "https://nl.linkedin.com/company/tkf-telecom-eu",
+    "https://www.tkf.nl/en/markets/telecom",
+    "https://www.tkf-telecom.eu/en/contact",
+    "https://www.youtube.com/@tkfconnectivitytv8749/videos",
+    "https://www.zoominfo.com/c/tkf/1276475132",
+    "https://www.nidv.eu/en/industry-guide/twentsche-kabelfabriek-b-v/",
+    "https://fibrecouncil.eu/membership/members-directory/450/tkf-bv-twentsche-kabelfabriek",
+    "https://www.nlconnect.org/onze-leden/tkf",
+    "https://www.tkf.nl/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "TKF Telecom Solutions B.V. manufacturing customer case study",
+   "results": [
+    "https://www.epicflow.com/cases/tkf-case/",
+    "https://www.ag5.com/case-studies/tkf/",
+    "https://www.tkf-telecom.eu/files/content/sustainability-journey-tkf-2024-2025-2026.01.06.085212.pdf",
+    "https://www.epicflow.com/cases/kpn-case/",
+    "https://tkfibre.com/docs/TK-Fibre-Case-Studies.pdf",
+    "https://www.tkf3.com/en/casehistory/",
+    "https://storage.tkhgroup.com/cms/assets/TKH_Annual_Report_2024_809fefda9c.pdf",
+    "https://www.tkf.nl/en/markets/telecom",
+    "https://www.epicflow.com/cases/",
+    "https://www.tkf-telecom.eu/en/knowledge-and-service/customer-focus"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TKF Telecom Solutions B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.tkf-telecom.eu/en/knowledge-and-service",
+    "https://textus.com/blog/white-label-telecom-reseller",
+    "https://www.skyetel.com/solutions/resellers",
+    "https://www.tkf.nl/en/markets/telecom",
+    "https://www.intermedia.com/resellers",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://wavetelbusiness.co.uk/latest-news/the-future-of-telecom-why-white-label-reseller-solutions-are-growing/",
+    "https://reinventtelecom.com/services/white-label/",
+    "https://fibrecouncil.eu/membership/members-directory/450/tkf-bv-twentsche-kabelfabriek",
+    "https://blog.intermedia.com/how-to-become-a-telecom-reseller/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TKF Telecom Solutions B.V. founded funding employees revenue",
+   "results": [
+    "https://www.tkf-telecom.eu/en/news/news/tkf-celebrates-90-years-of-connecting-february",
+    "https://fibrecouncil.eu/membership/members-directory/450/tkf-bv-twentsche-kabelfabriek",
+    "https://www.tkf.nl/en/about-tkf",
+    "https://www.nidv.eu/en/industry-guide/twentsche-kabelfabriek-b-v/",
+    "https://nl.linkedin.com/company/tkf-telecom-eu",
+    "https://www.tkhgroup.com/news/innovative-approach-tkf-and-koning-hartman",
+    "https://rocketreach.co/tkf-bv-twentsche-kabelfabriek-profile_b5cdf3d4f42e0b5d",
+    "https://www.epicflow.com/cases/tkf-case/",
+    "https://craft.co/tkf",
+    "https://prospeo.io/c/tkf-bv-twentsche-kabelfabriek-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com TKF Telecom Solutions B.V.",
+   "results": [
+    "https://note.com/tkf_global_eu",
+    "https://note.com/brave_raven4464",
+    "https://note.com/kentabright",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TKF Telecom Solutions B.V.",
+   "results": [
+    "https://x.com/thekinchfarmers",
+    "https://x.com/InvictaTelecom",
+    "https://jf.x.com/images/media-preview/2126845081118445720",
+    "https://x.com/steel_solutions",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/NateAtkins_/status/2121320362768298030"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com TKF Telecom Solutions B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/tkf-telecom-eu",
+    "https://www.linkedin.com/posts/tkf-telecom-eu_onecompany-tkftelecom-together-activity-7502984873935106048-nuJj",
+    "https://nl.linkedin.com/company/tkf-bv-twentsche-kabelfabriek",
+    "https://nl.linkedin.com/in/jurgen-ter-huurne-b36a0927",
+    "https://www.linkedin.com/posts/tkf-telecom-eu_tkftelecom-sustainability-innovation-activity-7343171592807481344-v7kK",
+    "https://pl.linkedin.com/in/julia-broczkowska-6b7297105",
+    "https://uk.linkedin.com/in/rodrigoleitepinto",
+    "https://nl.linkedin.com/in/dolfvanderheijden",
+    "https://www.linkedin.com/posts/kpn-iot_kpn-cfo-at-twentse-kabel-fabriek-activity-7444650588669231104-L7Xd",
+    "https://uk.linkedin.com/company/tkf-telecom-eu"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com TKF Telecom Solutions B.V.",
+   "results": [
+    "https://www.facebook.com/passergroup/posts/passer-as-is-awarded-contract-for-vertical-layup-machine-we-are-proud-to-announc/862881288154649/",
+    "https://www.facebook.com/100022131771612/mentions/",
+    "https://www.facebook.com/61593797309681/photos/122097673035459910/",
+    "https://www.facebook.com/p/TKF-BV-Twentsche-Kabelfabriek-100022131771612/",
+    "https://www.facebook.com/100022131771612/about/",
+    "https://www.facebook.com/OneEnergyGroup/posts/oegs-subsea-team-has-delivered-a-successful-pre-lay-grapnel-run-plgr-campaign-fo/1529684945365590/",
+    "https://www.facebook.com/TKSCable/videos/",
+    "https://www.facebook.com/TKSCable/photos/",
+    "https://www.facebook.com/TKSCable/",
+    "https://www.facebook.com/people/TKF-BV-Twentsche-Kabelfabriek/100022131771612/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TKF Telecom Solutions B.V. note 社長",
+   "results": [
+    "https://www.tkf-telecom.eu/en/knowledge-and-service/documentation",
+    "https://note.com/tkf_global_eu",
+    "https://tkfproject.com/about.html",
+    "https://www.mondoplast.ro/download/5120/TKFLTC-SRP48f_77752.pdf",
+    "https://note.com/istc_kimura",
+    "https://www.tkf-telecom.eu/download/catalog?category=2330&lang=en",
+    "https://note.com/cyber_records_/n/nbb597ebf3191?hl=en",
+    "https://eventory.cc/event/infoshare-2018/speaker/29473",
+    "https://www.tkf-telecom.eu/en/about-tkf",
+    "https://www.tkf-telecom.eu/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TKF Telecom Solutions B.V. X 投稿",
+   "results": [
+    "https://www.tkf-telecom.eu/en/about-tkf/working-with-us",
+    "https://www.tkf.nl/en/markets/telecom",
+    "https://nl.linkedin.com/company/tkf-telecom-eu",
+    "https://www.tkf-telecom.eu/en/knowledge-and-service",
+    "https://www.youtube.com/@tkfconnectivitytv8749",
+    "https://www.tkf.nl/files/content/tkf-telecom-solutions-b-v-reach-declaration-of-compliance-16-04-2026-2026.04.17.091932.pdf",
+    "https://www.nlconnect.org/onze-leden/tkf",
+    "https://www.epicflow.com/cases/tkf-case/",
+    "https://www.youtube.com/watch?v=NVpN2FMV0lE",
+    "https://www.tkf-telecom.eu/en/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

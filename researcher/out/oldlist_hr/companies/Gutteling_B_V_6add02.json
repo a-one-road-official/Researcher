@@ -1,0 +1,376 @@
+{
+ "name": "Gutteling B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T06:10:39.172916+00:00",
+ "official_url": "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Regulatory Press Release,Regulatory press releases only",
+    "url": "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "pass": 1
+   },
+   {
+    "quote": "VAN ROOYEN MACHINERY PRODUCES QUALITY PRODUCTS AND SPECIALISED SAWING MACHINES.",
+    "url": "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "pass": 1
+   },
+   {
+    "quote": "WE NEVER STOP IMPROVING",
+    "url": "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCED METERS OF COMPOSITE HOSES",
+    "url": "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Gutteling 2026 Company Profile: Valuation, Investors ...Gutteling Group - Products, Competitors, Financials ...Gutteling Group Stock Price, Funding, Valuation, Revenue ...Gutteling Composite Hoses - Crunchbase Company Profile & FundingGutteling LNG B.V., Rotterdam, Netherlands, Kamer van ...Gutteling Bv 29035322 - datocapital.nlGutteling B.V. full company profile on Creditsafe — Information on acq",
+    "url": "https://pitchbook.com/profiles/company/462390-04",
+    "pass": 3
+   },
+   {
+    "quote": "Gutteling Composite Hoses - Crunchbase Company Profile & FundingGutteling LNG B.V., Rotterdam, Netherlands, Kamer van ...Gutteling Bv 29035322 - datocapital.nlGutteling B.V. full company profile on Creditsafe — Gutteling Composite Hoses develops and sells composite hoses to the chemical industry and is the market leader in hoses for Liquefied Natural Gas (LNG) ship-to-ship transfer. Average salari",
+    "url": "https://www.crunchbase.com/organization/gutteling-composite-hoses",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Gutteling B.V. - Facebook Gutteling B.V.",
+    "url": "https://www.facebook.com/Gutteling-BV-105288531025664/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tscom.co.jp/service/service-1478/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tscom.co.jp/wtscomp/wp-content/themes/tokyosangyo-temp/_assets/pdf/koukoku/GUTTELING_20140624.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mlit.go.jp/common/001012458.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fortunebusinessinsights.com/jp/%E9%89%B1%E5%B1%B1%E7%94%A8%E3%83%9B%E3%83%BC%E3%82%B9%E5%B8%82%E5%A0%B4-106452",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://shipandshore.com.au/agencies/gutteling-marine-transfer-hoses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nimbus.com/en/news/2021/03/gutteling-sold-to-trellebor/188",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shipandshore.com.au/agencies/gutteling-marine-transfer-hoses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tscom.co.jp/wtscomp/wp-content/uploads/2021/10/Gutteling-Company-folder.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nimbus.com/en/news/2021/03/gutteling-sold-to-trellebor/188",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mnrubber.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/462390-04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/gutteling-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/gutteling-group/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/gutteling-composite-hoses",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Gutteling-BV-105288531025664/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Gutteling B.V. 日本 導入",
+   "results": [
+    "https://www.tscom.co.jp/service/service-1478/",
+    "https://www.tscom.co.jp/wtscomp/wp-content/themes/tokyosangyo-temp/_assets/pdf/koukoku/GUTTELING_20140624.pdf",
+    "https://www.mlit.go.jp/common/001012458.pdf",
+    "https://www.fortunebusinessinsights.com/jp/%E9%89%B1%E5%B1%B1%E7%94%A8%E3%83%9B%E3%83%BC%E3%82%B9%E5%B8%82%E5%A0%B4-106452",
+    "https://www.classnk.or.jp/hp/pdf/research/workshop/document_ri/katsudou201611_F.pdf",
+    "https://www.tscom.co.jp/en/service/service-1478/",
+    "https://www.tsuneishi-g.jp/news/press/2026/03/30000/",
+    "https://www.namura.co.jp/ja/news/news20240827.html",
+    "https://www.lnews.jp/2023/07/p0726301.html",
+    "https://www.trelleborg.com/en/fluidhandling/about-us/trelleborg-acquires-gutteling-group-bv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Gutteling B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "https://www.trelleborg.com/en/fluidhandling/about-us/trelleborg-acquires-gutteling-group-bv",
+    "https://shipandshore.com.au/agencies/gutteling-marine-transfer-hoses",
+    "https://nimbus.com/en/news/2021/03/gutteling-sold-to-trellebor/188",
+    "https://www.tscom.co.jp/wtscomp/wp-content/uploads/2021/10/Gutteling-Company-folder.pdf",
+    "https://www.marinelink.com/news/trelleborg-acquires-composite-hose-485804",
+    "https://www.tscom.co.jp/service/service-1478/",
+    "https://www.trelleborg.com/en/marine-and-infrastructure/products-solutions-and-services/marine/gas-transfer/composite-hoses",
+    "https://www.taiseikogyo.co.jp/overseas/",
+    "https://ja.wikipedia.org/wiki/ベクテル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Gutteling B.V. Japan",
+   "results": [
+    "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "https://shipandshore.com.au/agencies/gutteling-marine-transfer-hoses",
+    "https://www.tscom.co.jp/wtscomp/wp-content/uploads/2021/10/Gutteling-Company-folder.pdf",
+    "https://nimbus.com/en/news/2021/03/gutteling-sold-to-trellebor/188",
+    "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/industrial-hoses/composite-hoses/oil-petroleum-and-fuels-transfer/gutteling-lng-white-sts",
+    "https://hongruntongmarine.en.made-in-china.com/product/mFJfUqhEBGTp/China-Trelleborg-Gutteling-Klaw-Flexible-LNG-LPG-Hose-Loading-Transfer-Composite-Hoses-Reel-Transfer-System.html",
+    "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/industrial-hoses/composite-hoses/chemical-transfer/gutteling-chem-white",
+    "https://rootac.nagase.com/en/",
+    "https://nl.linkedin.com/in/sander-verweij-17353011",
+    "https://www.trelleborg.com/en/fluidhandling/about-us/trelleborg-acquires-gutteling-group-bv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Gutteling B.V. manufacturing customer case study",
+   "results": [
+    "https://www.mnrubber.com/case-studies/",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "https://dugganinc.com/blog/case-study/global-industrial-manufacturer-driving-growth-through-flow/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.savillex.com/en/content/customer-case-studies",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://getconduit.ai/case-studies",
+    "https://www.l-energy.org/liquid_energy/gutteling-b-v/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Gutteling B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.qualys.com/partners",
+    "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.goodbarber.com/reseller/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Gutteling B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/462390-04",
+    "https://www.cbinsights.com/company/gutteling-group",
+    "https://www.cbinsights.com/company/gutteling-group/financials",
+    "https://www.crunchbase.com/organization/gutteling-composite-hoses",
+    "https://www.northdata.com/Gutteling+LNG+B·V·,+Rotterdam/KVK+24465326",
+    "https://www.datocapital.nl/companies/Gutteling-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/gutteling-bv-nl01647661"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Gutteling B.V.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/mounting_p/n/nf67b085fd09c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Gutteling B.V.",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x",
+    "https://business.x.com/en/advertising",
+    "https://x.com/teddyriner/status/2128221860366291403",
+    "https://x.com/SandraKoornneef",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/tokkianami"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Gutteling B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Gutteling B.V.",
+   "results": [
+    "https://www.facebook.com/Gutteling-BV-105288531025664/",
+    "https://www.facebook.com/gutteling-bv-572601509466866/",
+    "https://www.facebook.com/Gutteling-BV-Composite-Hoses-725586317473161/",
+    "https://www.facebook.com/elitehose/",
+    "https://www.facebook.com/bouwe.gutteling/",
+    "https://www.facebook.com/cees.gutteling/",
+    "https://www.facebook.com/frank.gutteling/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gutteling B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.trelleborg.com/en/fluidhandling/about-us/trelleborg-acquires-gutteling-group-bv",
+    "https://www.l-energy.org/liquid_energy/gutteling-b-v/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.linkedin.com/in/rudi-den-dulk-96a34141",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-overige-producten-van-rubber/gutteling-b-v-rotterdam-29035322-000017386497",
+    "https://www.trelleborg.com/en/fluidhandling/products-and-solutions/composite-hoses"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Gutteling B.V. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

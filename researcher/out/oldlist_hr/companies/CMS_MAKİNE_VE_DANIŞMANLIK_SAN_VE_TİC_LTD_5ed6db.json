@@ -1,0 +1,445 @@
+{
+ "name": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T06:08:11.570054+00:00",
+ "official_url": "https://cmsmakine.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Projelerinizin her aşamasında hızlı, güvenilir teknik destek sağlayarak sürdürülebilir iş ortaklığı kuruyoruz.",
+    "url": "https://cmsmakine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gelişmiş makine parkurumuz ve mühendislik gücümüzle üretim süreçlerini baştan sona planlı ve kontrollü şekilde yönetiyoruz. Prototipten seri üretime kadar tüm aşamaları tek merkezde toplayarak teknik analizden nihai kontrole kadar her adımı sistemli biçimde yürütüyoruz.",
+    "url": "https://cmsmakine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hedefimiz yalnızca üretim yapmak değil; projelerinizi güvenle sürdürebileceğiniz, uzun vadeli ve istikrarlı bir üretim altyapısı sunmaktır. Büyük ölçekli işler için güvenilir ve sürdürülebilir bir iş ortağı olarak hizmet veriyoruz.",
+    "url": "https://cmsmakine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Büyük Projeler İçin Güçlü Üretim Ortağı",
+    "url": "https://cmsmakine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "İhtiyacınıza uygun CNC ve mühendislik çözümleri için bizimle iletişime geçin. Teknik ekibimiz projenizi analiz ederek en uygun üretim planını oluşturur.",
+    "url": "https://cmsmakine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Üretim felsefemiz, her projenin teknik DNA’sını anlamakla başlar. İnceleme sürecimizde;",
+    "url": "https://cmsmakine.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Bizim için üretim, sadece bir parçayı şekillendirmek değil; iş ortaklarımızın projelerine değer katmaktır. Kalite kontrol mekanizmalarımız, hammadde girişinden sevkiyat anına kadar her adımda tavizsiz bir şekilde işletilmektedir.",
+    "url": "https://cmsmakine.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Yüksek üretim kapasitemizi, modern yönetim sistemleri ve zamanında teslimat prensibiyle destekliyoruz. Güçlü üretim altyapımız sayesinde, büyük ölçekli ve karmaşık endüstriyel projelerde gereken tüm disiplini ve profesyonelliği sahaya yansıtıyoruz.",
+    "url": "https://cmsmakine.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": ", hassasiyet gerektiren projelerinizde en güçlü üretim paydaşınızdır.",
+    "url": "https://cmsmakine.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Teknolojide meydana gelen hızlı gelişimi takip ederek \\\"ETKİN SERVİS’ ilkesini prensip edinen firmamız, sunduğu çözümlerle bilgi yönetimi konusunda müşterilerimizin vazgeçilmez bir hizmet sağlayıcısı olmayı da başarmıştır.",
+    "url": "https://www.maktekfuari.com/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CMS MAKİNE - CMS MAKİNE VE DANIŞMANLIK SANAYİ şirketinde ...METIN EKİCİ - CMS CNC MAKINE san.tic. ltd.sti şirketinde ...CMS MAKINE SANAYI VE TICARET ANONIM SIRKETICMS MAKINE VE DANISMANLIK SANAYI VE TICARET LIMITED... Turkey ...CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİHakkımızda - cms.biz.trCMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ CMS MAKİNE VE DANIŞMANLIK SANAYİ şirketinde Chief Executive ",
+    "url": "https://tr.linkedin.com/in/cms-makine-910780248",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cmsmakine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cmsmakine.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cmsmachine.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://cmscorp.com/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HfGuVoYJ_Co",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hitachi-solutions.co.jp/digitalmarketing/sp/column/cms_vol01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmsmachine.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.cms.biz.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/cms-glass-machinery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cmsmachine.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://cmscorp.com/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ae.linkedin.com/company/cms-glass-machinery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cms.it/en/glass",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.it/en/advancedmaterials/detailed-study/technological-articles/Innovation-and-efficiency-CMS-Additive-Manufacturing-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmsmachine.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scmgroup.com/cms/catalogues/brand%20profile/glass/Brand_Profile_GLASS_ENG.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmsmachine.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmscetinmakina.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/cms-glass-machinery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cmsmachine.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cms.it/en_US/company/cms-north-america",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/CMS_North_America",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/cms-gmbh/433620979",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/cms-makine-910780248",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ 日本 導入",
+   "results": [
+    "https://www.cmsmachine.com/",
+    "https://cmscorp.com/japan/",
+    "https://www.youtube.com/watch?v=HfGuVoYJ_Co",
+    "https://www.hitachi-solutions.co.jp/digitalmarketing/sp/column/cms_vol01/",
+    "https://www.mitsue.co.jp/service/cms/implementation.html",
+    "https://www.nttd-bb.com/service/cloud-package/cms/advantage.html",
+    "https://cubastion.co.jp/business-solutions/cms/",
+    "https://ict.sonynetwork.co.jp/service/cms.html",
+    "https://businesssolution.konicaminolta.jp/business/solution/digitalmarketing/column/2017/1011-cmscomparison/index.html",
+    "https://www.maktekfuari.com/en/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cmsmachine.com/",
+    "https://www.maktekfuari.com/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti",
+    "http://www.cms.biz.tr/",
+    "https://tr.linkedin.com/company/cms-glass-machinery",
+    "https://cmsmakine.com/",
+    "https://www.cmsmakina.com/",
+    "https://cmscorp.com/japan/",
+    "https://www.bulurum.com/details/bf6h_544dbad1_d42c4266764i123_aj",
+    "https://www.cmsmachine.com/tr/iletisim/",
+    "https://firmalar.co/co/1215712249717094"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ Japan",
+   "results": [
+    "https://www.cmsmachine.com/",
+    "https://cmscorp.com/japan/",
+    "https://ae.linkedin.com/company/cms-glass-machinery",
+    "https://www.cms.it/en/glass",
+    "https://www.instagram.com/cmsglassmachinery/",
+    "https://www.cms-cor.com/en/company-info/",
+    "https://www.cmsmachine.com/tr/",
+    "https://www.tradeindia.com/cms-makine-san-ve-tic-a-s-2710639/",
+    "https://www.turkishexporter.com.tr/en/companies/cms-makine-san-tic-as-80908/",
+    "https://www.tendata.com/en/buyer/cms-makine-ve-danismanlik-san-ve-ticltd-sti-TURI1340ac0bc0b1165d3ccf8988d0210926.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.cms.it/en/advancedmaterials/detailed-study/technological-articles/Innovation-and-efficiency-CMS-Additive-Manufacturing-solutions",
+    "https://www.cmsmachine.com/",
+    "https://www.scmgroup.com/cms/catalogues/brand%20profile/glass/Brand_Profile_GLASS_ENG.pdf",
+    "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "https://completemech.com/case-studies/",
+    "https://www.youtube.com/watch?v=-XjViFoU2-M",
+    "https://user-9y4mjaj.cld.bz/CMS-Case-Study/1026-1027",
+    "https://ae.linkedin.com/company/cms-glass-machinery",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://www.maktekfuari.com/en/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.cmsmachine.com/",
+    "https://www.maktekfuari.com/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti",
+    "https://www.cmscetinmakina.com/",
+    "https://tr.linkedin.com/company/cms-glass-machinery",
+    "http://www.cms.biz.tr/",
+    "https://www.xcdsystem.com/IFPAC/exhibitor/index.cfm?ID=xyXaFYs",
+    "https://www.cms.it/en_US/company/cms-north-america",
+    "https://www.glassmachine.com/cms-glass-machinery-changes-its-brand-identity/",
+    "https://www.cmsdistribution.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.cmsmachine.com/",
+    "https://www.cms.it/en_US/company/cms-north-america",
+    "https://growjo.com/company/CMS_North_America",
+    "https://www.zoominfo.com/c/cms-gmbh/433620979",
+    "https://manufacturing-today.com/news/cms-north-america-inc/",
+    "https://www.glassmachine.com/cms-glass-machinery-changes-its-brand-identity/",
+    "https://www.crunchbase.com/organization/cms-glass-machinery",
+    "https://ae.linkedin.com/company/cms-glass-machinery",
+    "https://www.myglassnews.com/glass-company-directory/cms-glass-machinery1",
+    "https://pitchbook.com/profiles/company/234639-01"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://x.com/cmsglassmachine",
+    "https://x.com/cmscetinmakina",
+    "https://x.com/TeknikCms",
+    "https://jf.x.com/images/media-preview/2127718682742940127",
+    "https://x.com/CMSTEKNIK/status/1326444814502604800",
+    "https://x.com/fetihdanismanlk",
+    "https://x.com/PiyasaOttoman01/status/2074158110776709521",
+    "https://x.com/ODULDANISMANLIK"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/company/cms-glass-machinery",
+    "https://ae.linkedin.com/company/cms-glass-machinery",
+    "https://tr.linkedin.com/company/cms-cnc-maki%CC%87ne-sanayi%CC%87-ve-ti%CC%87caret-ltd-%C5%9Fti%CC%87",
+    "https://tr.linkedin.com/in/berna-%C3%B6zt%C3%BCrk-9b376496",
+    "https://tr.linkedin.com/posts/cms-glass-machinery_doubleglazing-glassprocessing-glass-activity-7357035042423926785-2YXS",
+    "https://www.linkedin.com/company/cms-spa",
+    "https://www.linkedin.com/company/cms-glass-machinery",
+    "https://tr.linkedin.com/posts/cms-glass-machinery_mustafakemalatat%C3%BCrk-atat%C3%BCrk-cumhuriyetbayram%C4%B1-activity-7124752322374606849-XpEG",
+    "https://www.linkedin.com/posts/nkenanh_digitalservitization-machinery-industry40-activity-7067415878744571905-4OfW"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://www.facebook.com/CMSGlassMachinery/posts/cms-makine-taraf%C4%B1ndan-kurulan-ve-t%C3%BCm-makineleri-cms-taraf%C4%B1ndan-%C3%BCretilen-funny-ca/1822350714462706/",
+    "https://www.facebook.com/CMSGlassMachinery/videos/cms-cam-kesme-makineleri-cms-glass-cutting-machines-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%87%D0%BF%D1%83-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D1%81%D0%BA%D1%80%D0%BE%D1%8F/1052161528907797/",
+    "https://www.facebook.com/CMSGlassMachinery/mentions/",
+    "https://www.facebook.com/cmsspastone/",
+    "https://www.facebook.com/sivasvaliligi/posts/i-osbde-faaliyet-g%C3%B6steren-cms-makina-m%C3%BChendislik-in%C5%9Faat-sanayi-ve-ticaret-ltd-%C5%9Ft/2829265757289606/",
+    "https://www.facebook.com/CMSGlassMachinery/videos/yurt-d%C4%B1%C5%9F%C4%B1-sipari%C5%9Flerimizin-sevkiyat-g%C3%B6r%C3%BCnt%C3%BClerishipment-images-of-our-internatio/1476057926752046/",
+    "https://www.facebook.com/CMS.US.CA/",
+    "https://www.facebook.com/CMSGlassMachinery/photos/",
+    "https://www.facebook.com/CMS.US.CA/videos/if-youre-looking-for-one-machine-that-can-keep-up-with-demanding-production-with/2075433259717422/",
+    "https://www.facebook.com/CMSGlassMachinery/videos/tr-cms-cam-i%C5%9Fleme-makine-%C3%A7%C3%B6z%C3%BCmleri-ile-cam-i%C5%9Fleme-fabrikan%C4%B1z%C4%B1-ihtiyac%C4%B1n%C4%B1za-veter/518289737226637/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/cms-makine-910780248",
+    "https://tr.linkedin.com/in/metin-ekici-70b927157",
+    "https://www.dnb.com/business-directory/company-profiles.cms_makine_sanayi_ve_ticaret_anonim_sirketi.d07dd506a30e68d39abe6283bbb1b475.html",
+    "https://www.info-clipper.com/en/company/turkey/cms-makine-ve-danismanlik-sanayi-ve-ticaret-limited-sirketi.trd5vyleg.html",
+    "https://www.maktekfuari.com/en/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti",
+    "http://www.cms.biz.tr/kurumsal.aspx?id=4",
+    "https://www.maktekfuari.com/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CMS MAKİNE VE DANIŞMANLIK SAN VE TİC LTD ŞTİ X 投稿",
+   "results": [
+    "https://x.com/cmsholdings",
+    "https://www.cms.com.tr/en/corporate/group-companies/cms-jant-ve-makina-san-a-s",
+    "https://www.youtube.com/watch?v=SGdFMS4tUBA",
+    "https://tr.linkedin.com/company/cms-group-light-alloy-wheels",
+    "https://www.cmscetinmakina.com/",
+    "https://www.cms-cor.com/en/",
+    "https://www.share-with.info/jp/cloudcms_ma.html",
+    "https://www.cmsmachine.com/?lang=tr",
+    "https://www.maktekfuari.com/brand/cms-makine-ve-danismanlik-san-ve-tic-ltd-sti",
+    "https://www.cmsmachine.com/tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

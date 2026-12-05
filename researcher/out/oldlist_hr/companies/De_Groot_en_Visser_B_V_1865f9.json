@@ -1,0 +1,489 @@
+{
+ "name": "De Groot en Visser B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T06:24:44.885584+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "De Groot en Visser B.V. Company Profile | Gorinchem, Zuid ...de Groot EN Visser BV - Company Profile and NewsOver ons - De Groot en VisserDe Groot & Visser 2026 Company Profile: Valuation, Investors ...De Groot en Visser - Products, Competitors, Financials ... — Find company research, competitor information, contact details & financial data for De Groot en Visser B.V. of Gorinchem, Zuid-Holland. G",
+    "url": "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "pass": 3
+   },
+   {
+    "quote": "de Groot EN Visser BV - Company Profile and News — de Groot En Visser B.V. was founded in 2003. The company's line of business includes manufacturing fabricated structural metal and steel and other metal products for structural purposes.",
+    "url": "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "pass": 3
+   },
+   {
+    "quote": "De Groot en Visser B.V. Company Profile | Gorinchem, Zuid ...de Groot EN Visser BV - Company Profile and NewsDe Groot en Visser BV - LinkedInOver ons - De Groot en VisserDe Groot en Visser B.V. Marconiweg in Gorinchem ...De Groot En Visser B.V. full company profile on Creditsafe — Find company research, competitor information, contact details & financial data for De Groot en Visser B.V. of Gorinch",
+    "url": "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "pass": 3
+   },
+   {
+    "quote": "De Groot en Visser B.V. Marconiweg in Gorinchem ... — De Groot en Visser B.V. op Marconiweg, Gorinchem: Openingstijden, recensies, telefoonnummer en contactgegevens. Actuele openingstijden en routebeschrijving naar De Groot en Visser B.V. in de buurt.",
+    "url": "https://www.openingstijden.nl/de-groot-en-visser-bv/gorinchem/marconiweg/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Handelsbedrijf De Groot \" met visie voor uw terras en ...De Groot Wilsum BV - FacebookHet was een hele klus voor \"onze... - De Groot & Visser BV ...De Groot en Slot B.V. | Broek op Langedijk - Facebook Wie zoeken wij? Ben jij iemand die er elke dag naar uitkijkt om ’s ochtends de machines op te starten en buiten te werken in een mooie omgeving? Dan zoeken wij jou. Nov 11, 2026 · 🚛💥 Vers van de per",
+    "url": "https://www.facebook.com/DeGrootenZonen/",
+    "pass": 3
+   },
+   {
+    "quote": "De Groot Wilsum BV - FacebookHet was een hele klus voor \"onze... - De Groot & Visser BV ...De Groot en Slot B.V. | Broek op Langedijk - Facebook Nov 11, 2026 · 🚛💥 Vers van de pers: onze nieuwste aanwinst! 💥🚛 Bij De Groot Wilsum BV blijven we in beweging. Onze gloednieuwe vrachtwagen staat klaar om de weg op te gaan — krachtig, betrouwbaar en helemaal van deze tijd. May 23, 2018 · Recent posts De G",
+    "url": "https://www.facebook.com/DeGrootWilsumBv/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Peter Thijssen - CEO | De Groot & Visser B.V. | LinkedInDe Groot en Visser B.V. Company Profile | Gorinchem, Zuid ...De Groot en Visser BV - LinkedInNieuws - De Groot en Visser#nieuws #ceo #degrootenvisser #bouwsector #weclad - LinkedIn Bij de project- & werkorganisatie op de projecten heb ik veel aandacht besteedt aan de persoonlijke ontwikkeling van mensen en het aspect veiligheid op en rondom d",
+    "url": "https://nl.linkedin.com/in/thijssenpeter",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://degrootenvisser.nl/over-ons/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/668547-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%BE%A4%E9%AB%98%E6%98%8E",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://db.g-search.or.jp/comp/QTYG.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://degrootenvisser.nl/over-ons/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/de-groot-en-visser/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/668547-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/de-groot-en-visser-bv-management_b7e9002cc2c27b19",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/de-groot-en-visser-bv/372789828",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/DeGrootenZonen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DeGrootWilsumBv/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/thijssenpeter",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "De Groot en Visser B.V.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://www.degrootenslot.nl/",
+    "https://degrootenvisser.nl/",
+    "https://degrootbv.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社De Groot en Visser B.V.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://dureach.com/company/degrootenvisser",
+    "https://prospeo.io/c/de-groot-en-visser-bv",
+    "https://nl.linkedin.com/company/de-groot-en-visser-bv",
+    "https://degrootenvisser.nl/",
+    "https://degrootenvisser.nl/onze-visie/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. 株式会社",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://dureach.com/company/degrootenvisser",
+    "https://www.creditsafe.com/business-index/en-gb/company/de-groot-en-visser-bv-nl01154748",
+    "https://degrootenvisser.nl/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｄｅ　Ｇｒｏｏｔ　ｅｎ　Ｖｉｓｓｅｒ　Ｂ．Ｖ．",
+   "results": [
+    "https://degrootenvisser.nl/",
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://www.degrootenslot.nl/",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://prospeo.io/c/de-groot-en-visser-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DeGrootenVisserB.V.",
+   "results": [
+    "https://degrootenvisser.nl/",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://degrootenvisser.nl/onze-visie/",
+    "https://tracxn.com/d/companies/degrootenvisser/__y1i__CLfJUn_8v1d-9syrDCKmKiKSZPB5kxTr_Ymerw",
+    "https://dureach.com/company/degrootenvisser",
+    "https://dredgers.nl/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://www.openingstijden.nl/de-groot-en-visser-bv/gorinchem/marconiweg/",
+    "https://www.creditsafe.com/business-index/en-gb/company/de-groot-en-visser-bv-nl01154748",
+    "https://degrootenvisser.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. 日本",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://jp.linkedin.com/company/de-groot-en-visser-bv/",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://www.creditsafe.com/business-index/en-gb/company/de-groot-en-visser-bv-nl01154748",
+    "https://degrootenvisser.nl/",
+    "http://nhv.jp/en/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. K.K.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://www.openingstijden.nl/de-groot-en-visser-bv/gorinchem/marconiweg/",
+    "https://pitchbook.com/profiles/company/668547-73",
+    "https://degrootenvisser.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. 日本 導入",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://pitchbook.com/profiles/company/668547-73",
+    "https://www.cbinsights.com/company/de-groot-en-visser",
+    "https://degrootenvisser.nl/",
+    "https://jp.linkedin.com/company/de-groot-en-visser-bv/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/梅澤高明",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://db.g-search.or.jp/comp/QTYG.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.jetro.go.jp/world/reports/2026/03/5e0fc55fa6dcbc00.html",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://degrootenvisser.nl/over-ons/",
+    "https://www.openingstijden.nl/de-groot-en-visser-bv/gorinchem/marconiweg/",
+    "https://www.creditsafe.com/business-index/en-gb/company/de-groot-en-visser-bv-nl01154748",
+    "https://degrootenvisser.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "De Groot en Visser B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.vendasta.com/blog/best-white-label-reseller-programs/",
+    "https://www.gartner.com/reviews/market/software-resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/de-groot-en-visser/financials",
+    "https://pitchbook.com/profiles/company/668547-73",
+    "https://rocketreach.co/de-groot-en-visser-bv-management_b7e9002cc2c27b19",
+    "https://www.zoominfo.com/c/de-groot-en-visser-bv/372789828",
+    "https://www.bouncewatch.com/company/de-groot-en-visser-bv",
+    "https://prospeo.io/c/visser-visser-revenue",
+    "https://pitchbook.com/profiles/company/439232-23"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com De Groot en Visser B.V.",
+   "results": [
+    "https://note.com/tag/11thライブ",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/tag/2026年ドラフト",
+    "https://note.com/dora_e_m/n/n021d6063d284",
+    "https://note.com/mute_hound4720/n/nf97e5cfc28e7",
+    "https://note.com/2ch3ch/n/n3049e2bcab29",
+    "https://note.com/kino9988/n/n14edb54f6162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com De Groot en Visser B.V.",
+   "results": [
+    "https://x.com/DeGrootEnVisser",
+    "https://x.com/KeesdeGroot1",
+    "https://x.com/DeGrootenSlot",
+    "https://x.com/bakkerij_visser",
+    "https://x.com/SjoerdJdegroot",
+    "https://x.com/vptversteeg",
+    "https://x.com/KreuknietBouwBV"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com De Groot en Visser B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com De Groot en Visser B.V.",
+   "results": [
+    "https://www.facebook.com/100050447634538/",
+    "https://www.facebook.com/p/De-Groot-en-Visser-bv-100050447634538/",
+    "https://www.facebook.com/DeGrootenZonen/",
+    "https://www.facebook.com/DeGrootWilsumBv/",
+    "https://www.facebook.com/degrootenvisser/posts/het-was-een-hele-klus-voor-onze-har-but-he-did-it-ruim-100-screens-plaatsen-bij-/1885385791511722/",
+    "https://www.facebook.com/degrootenslot/",
+    "https://www.facebook.com/degrootenvisser/about_overview/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2378830D:NA",
+    "https://nl.linkedin.com/in/thijssenpeter",
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://degrootenvisser.nl/nieuws/",
+    "https://nl.linkedin.com/posts/de-groot-en-visser-bv_nieuws-ceo-degrootenvisser-activity-7330876160332996608-_RBR",
+    "https://degrootenvisser.nl/",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "De Groot en Visser B.V. X 投稿",
+   "results": [
+    "https://x.com/DeGrootEnVisser",
+    "https://degrootenvisser.nl/",
+    "https://www.degrootenslot.nl/",
+    "https://degrootenvisser.nl/contact/",
+    "https://www.dnb.com/business-directory/company-profiles.de_groot_en_visser_bv.8d6d7cfd0c917181d8ee6b47e132e33c.html",
+    "https://www.linkedin.com/company/de-groot-en-visser-bv",
+    "https://www.bloomberg.com/profile/company/2378830D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索20回）"
+ }
+}

@@ -1,0 +1,487 @@
+{
+ "name": "ProsoliQ B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T06:31:28.034339+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ProsoliQ B.V. | Company.info",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "pass": 3
+   },
+   {
+    "quote": "ProsoliQ Groep B.V., Algemeen directeur",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "pass": 3
+   },
+   {
+    "quote": "Handelsregister producten",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "pass": 3
+   },
+   {
+    "quote": "woensdag 22 apr. 2026",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "pass": 3
+   },
+   {
+    "quote": "Voor meer nieuws, start een proefabonnement.",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Standaard jaarrekeningen",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ProsoliQ 2026 Company Profile: Valuation, Funding & Investors ...ProSupply BV Revenue, Funding & ValuationProsolia Energy – Financial Footprint & Growth Factors – 2026Prologis – Competitor List & Expansion Signals – 2026ProsoliQ B.V. | Company.infoProsolia Energy Valuation & Funding History | CaplightProsolia Energy - Products, Competitors, Financials ... — Information on valuation, funding, acqui",
+    "url": "https://pitchbook.com/profiles/company/469626-94",
+    "pass": 3
+   },
+   {
+    "quote": "ProsoliQ B.V. | Company.info — Apr 22, 2026 · Bekijk bedrijfsinformatie over ProsoliQ B.V. (42044136-000065472055) in Dronten, sector 71120 - Activiteiten van ingenieurs en overig technisch ontwerp en advies.",
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://prosoliq.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinbunlab.com/perovskite-supply-chain-1202/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/prosolia-energy-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prologis.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Anthropic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prologis.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prosoliq.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/prosolia-energy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prosoliq.com/over-prosoliq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uoaJSyBxUe4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://catproxies.com/become-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dataimpulse.com/blog/best-proxy-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/469626-94",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/prosupply-bv-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/prosolia",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ProsoliQ B.V.",
+   "results": [
+    "https://prosoliq.com/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://prosoliq.com/over-prosoliq/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/prosoliq-groep-b-v-dronten-42043684-000065467590",
+    "https://www.fme.nl/onze-leden/prosoliq-bv",
+    "https://openkvk.nl/company/hoofdvestiging-prosoliq-bv-42044136-65472055",
+    "https://www.prosolic.nl/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ProsoliQ B.V.",
+   "results": [
+    "https://prosoliq.com/",
+    "https://www.prosolic.nl/",
+    "https://www.bloomberg.com/profile/company/3121522Z:SM",
+    "https://www.prosol.it/",
+    "https://pitchbook.com/profiles/company/469626-94",
+    "https://prosoliq.com/over-prosoliq/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. 株式会社",
+   "results": [
+    "https://prosoliq.com/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://prosoliq.com/over-prosoliq/",
+    "https://pitchbook.com/profiles/company/469626-94",
+    "https://openkvk.nl/company/hoofdvestiging-prosoliq-bv-42044136-65472055",
+    "https://www.prosolic.nl/",
+    "https://pro-liquid.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＰｒｏｓｏｌｉＱ　Ｂ．Ｖ．",
+   "results": [
+    "https://prosoliq.com/",
+    "https://www.prosolic.nl/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/prosoliq-groep-b-v-dronten-42043684-000065467590",
+    "https://openkvk.nl/company/hoofdvestiging-prosoliq-bv-42044136-65472055",
+    "https://www.oozo.nl/bedrijven/dronten/dronten-west/poort-van-dronten/4107819/prosoliq-b-v",
+    "https://www.oozo.nl/bedrijven/dronten/4107819/prosoliq-b-v"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQB.V.",
+   "results": [
+    "https://www.profitsolv.com/",
+    "https://prosolve.com/",
+    "https://prosolitaire.com/",
+    "https://happyv.com/products/probiotics-vaginal-health-supplement",
+    "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/propolis",
+    "https://prosol1.com/",
+    "https://quickbooks.intuit.com/login/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. Japan",
+   "results": [
+    "https://prosoliq.com/",
+    "https://pitchbook.com/profiles/company/469626-94",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://prosoliq.com/over-prosoliq/",
+    "https://www.prosolic.nl/",
+    "https://www.prologis.co.jp/about",
+    "https://prosolia.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. 日本",
+   "results": [
+    "https://prosoliq.com/",
+    "https://prosoliq.com/over-prosoliq/",
+    "https://pitchbook.com/profiles/company/469626-94",
+    "https://www.prologis.co.jp/",
+    "https://www.prosolic.nl/",
+    "https://www.solxyz.co.jp/",
+    "https://prosolia.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. K.K.",
+   "results": [
+    "https://prosoliq.com/",
+    "https://prosoliq.com/contact/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://prosoliq.com/over-prosoliq/",
+    "https://pitchbook.com/profiles/company/469626-94",
+    "https://openkvk.nl/company/hoofdvestiging-prosoliq-bv-42044136-65472055",
+    "https://www.prosolic.nl/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. 日本 導入",
+   "results": [
+    "https://prosoliq.com/",
+    "https://shinbunlab.com/perovskite-supply-chain-1202/",
+    "https://jp.linkedin.com/company/prosolia-energy-group",
+    "https://www.prologis.co.jp/",
+    "https://www.proship.co.jp/cases/",
+    "https://www.prosol.it/",
+    "https://www.jri.co.jp/company/release/2026/1007/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Anthropic",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.prologis.co.jp/",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.concentrix.com/ja/company-profile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ProsoliQ B.V. manufacturing customer case study",
+   "results": [
+    "https://prosoliq.com/",
+    "https://www.casestudies.com/customer/prosolia-energy",
+    "https://prosoliq.com/over-prosoliq/",
+    "https://www.youtube.com/watch?v=uoaJSyBxUe4",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.prositconsult.com/case-studies/case-study-standard-work-and-cellular-manufacturing/",
+    "https://www.gridcog.com/reports/how-prosolia-energy-became-10x-faster-at-modelling-utility-scale-battery-pv-projects-with-gridcog"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://catproxies.com/become-reseller",
+    "https://dataimpulse.com/blog/best-proxy-reseller-programs/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://universallanguageservice.com/reseller-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/469626-94",
+    "https://prospeo.io/c/prosupply-bv-revenue",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://www.caplight.com/company/prosolia",
+    "https://compworth.com/company/prosolia-energy",
+    "https://compworth.com/company/prologis",
+    "https://www.cbinsights.com/company/prosolia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ProsoliQ B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/mounting_p/n/n729c50630c3b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ProsoliQ B.V.",
+   "results": [
+    "https://x.com/",
+    "https://x.com/Prosoniq",
+    "https://x.com/ProsoliaE/status/2031777173875327313",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://x.com/i/status/2116197327430140068",
+    "https://x.com/NateAtkins_/status/2121320362768298030",
+    "https://x.com/TomPelissero/status/2127476573997613101"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ProsoliQ B.V.",
+   "results": [
+    "https://www.linkedin.com/company/prosolic",
+    "https://www.linkedin.com/company/prosolia-energy-group/life",
+    "https://fr.linkedin.com/company/prosolia-energy-group",
+    "https://de.linkedin.com/company/prosolia-energy-group",
+    "https://nl.linkedin.com/company/prosolit",
+    "https://pt.linkedin.com/company/prosolia-energy-group",
+    "https://ch.linkedin.com/in/andyprinz/de"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ProsoliQ B.V.",
+   "results": [
+    "https://www.facebook.com/prosoliaenergy/",
+    "https://www.facebook.com/prosoniq/photos/pb.100064104641479.-2207520000/10150099753431009/",
+    "https://www.facebook.com/ProsoliaEnergyGroup/photos/122182340486930229/",
+    "https://www.facebook.com/ProsoliaEnergyGroup/",
+    "https://www.facebook.com/prosoniq/",
+    "https://www.facebook.com/ProsoliaEnergy/posts/️-prosolia-international-has-successfully-concluded-the-construction-of-a-solar-/262464367530227/",
+    "https://www.facebook.com/ProsoliaEnergyGroup/videos/the-future-of-energy-is-a-matter-of-storage-at-prosolia-we-dont-just-produce-ren/1983197545910301/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://prosoliq.com/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://pitchbook.com/profiles/company/469626-94",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://prosoliq.com/over-prosoliq/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ProsoliQ B.V. X 投稿",
+   "results": [
+    "https://prosoliq.com/",
+    "https://prosoliq.com/solids/zakgoed-handling/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/prosoliq-b-v-dronten-42044136-000065472055",
+    "https://x.com/Physi0910/status/2055617676869837116",
+    "https://www.prosolic.nl/",
+    "https://solliq.com/",
+    "https://x.com/ProsoliaE"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

@@ -3823,6 +3823,11 @@
 ## DEZHOU GUANLU PRECISION MACHINERY CO. LTD.（https://www.guanludrilling.com）
 - 「Our machines has been sold to the following countries: France,Chile,Russia,Serbia,Singapore,Chile,Peru,Agentina,Mexcio,Venezuela,Bolivia,Algeria,Ecuador,South Africa,Egypt,Indonesia,India,Pillippines,Iran,Iraq,Jordan,Spain,Malaysia,Sri Lanka,Bangladesh,Ethiopia,Ukrain,Austrilia,Newsland,Canada, Paki」（https://www.guanludrilling.com/about-us）
 
+## DONGGUAN KURATA HARDWARE MACKINERY CO.,LTD（https://www.kuratatools.com/）
+- 「Equipped with advanced production and inspection systems from Germany, Switzerland, Japan, and Taiwan.」（https://www.kuratatools.com/）
+- 「1.Equipped with advanced production and inspection systems from Germany, Switzerland, Japan, and Taiwan.」（https://www.kuratatools.com/）
+- 「We continuously introduce advanced production and testing equipment from Germany, Switzerland, Japan, and Taiwan, and cultivate experienced R&D and production teams to ensure superior product quality.」（https://www.kuratatools.com/aboutus/）
+
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
 
@@ -4109,6 +4114,12 @@
 - 「いつの日か日本で「ゾポの新製品買った？」なんて声が聞かれる日がくるようになるかもしれません」（https://weekly.ascii.jp/elem/000/001/543/1543560/）
 - 「上海ZOPO智能設備有限公司は、ZOPO智能設備有限公司（1928年設立の上海第七工作機械廠を前身とする）の子会社です」（https://www.shanghaizopo.com/ja/about-us/）
 
+## Corporate Management（https://www.swissmem.ch/en/knowledge/corporate-management.html）
+- 「Intellectual Property Management in Japanese Corporate Governance — Grokipedia」（https://grokipedia.com/page/Intellectual_Property_Management_in_Japanese_Corporate_Governance）
+- 「Intellectual property management in Japanese corporate governance refers to the systematic integration of intellectual property (IP) considerations into corporate decision-making and oversight structures, treating IP as a critical intangible asset essential for sustainable corporate growth and value」（https://grokipedia.com/page/Intellectual_Property_Management_in_Japanese_Corporate_Governance）
+- 「These provisions reflect a strategic shift toward recognizing intangible assets, including intellectual properties, as key drivers of competitiveness in Japanese corporations.」（https://grokipedia.com/page/Intellectual_Property_Management_in_Japanese_Corporate_Governance）
+- 「of Japan (the Code) was first established by the Tokyo Stock Exchange (TSE) in June 2015 as a set of fundamental principles to promote effective corporate governance among listed companies.」（https://grokipedia.com/page/Intellectual_Property_Management_in_Japanese_Corporate_Governance）
+
 ## 佐伯プラント船舶事業協同組合（）
 - 「求職活動を公的にサポートしてくれる窓口として、正社員、アルバイト、派遣社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/9320005005409）
 - 「佐伯プラント船舶事業協同組合 is a cooperative with its head office in Saiki, Oita Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/9320005005409）
@@ -4234,6 +4245,9 @@
 ## ABB Switzerland（）
 - 「: A Japanese manufacturer holding the world's top share in industrial robots and CNC systems. It competes directly with Yaskawa Electric's robotics and motion control businesses. It is also in competition with ABB's robotics division in global markets. It boasts high operating margins and an excepti」（https://note.com/kabutabi2000/n/na6924d582fe0?hl=en）
 - 「: >170 manufacturing sites, 110,000 employees, and proven restructuring (e.g., post-1988 growth, 2010s automation focus), positioning it as a top employer and Dow Jones Sustainability Index leader historically.[1][2][3]」（https://startupintros.com/orgs/abb-switzerland-ltd）
+
+## Marel Poultry B.V.（）
+- 「MAREL POULTRY B.V. Japan Export Data | Customs Records and Trade Data Analysis」（https://www.tradeindata.com/exporter/jp/marel-poultry-b.v./）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

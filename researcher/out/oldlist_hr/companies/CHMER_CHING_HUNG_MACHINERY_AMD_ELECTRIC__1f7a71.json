@@ -1,0 +1,397 @@
+{
+ "name": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T06:04:47.442495+00:00",
+ "official_url": "https://www.chmer.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precision EDM, Milling and Laser Machine Solutions",
+    "url": "https://www.chmer.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Successfully delivered 25,000 products",
+    "url": "https://www.chmer.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "CHMER strengthens its presence in the Netherlands through its partnership with Hoffmann-Metalcare.",
+    "url": "https://www.chmer.com/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CHMER | Wire EDM, Die Sinker EDM & Laser Machine Manufacturer",
+    "url": "https://www.chmer.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing industry since 1975",
+    "url": "https://www.chmer.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "2026 BI-MU Milan / Machine Tool & Manufacturing Exhibition in Milan, Italy",
+    "url": "https://www.chmer.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "2026 IMTS / Chicago International Manufacturing Technology Show",
+    "url": "https://www.chmer.com/en",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chmer.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/gif;base64,R0lGODlhBAADAIAAAAAAAP///yH5BAUKAAAALAAAAAAEAAMAAAIDjI9WADs=",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.chmer.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwanpavilion-twmt.tw/company/97/ching-hung-machinery-and-electric-industrial-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chmer.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DWToZkxCARM/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.chmer.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DWToZkxCARM/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://umati.org/umati-has-new-partner-ching-hung-machinery-electric-industrial-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chmer.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://umati.org/umati-has-new-partner-ching-hung-machinery-electric-industrial-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DWToZkxCARM/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.resellcnc.com/brand/chmer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chmer.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://umati.org/umati-has-new-partner-ching-hung-machinery-electric-industrial-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DWToZkxCARM/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD 日本 導入",
+   "results": [
+    "http://chmer.com/",
+    "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "https://www.chmer.com/en/contact",
+    "https://www.taiwanpavilion-twmt.tw/company/97/ching-hung-machinery-and-electric-industrial-coltd",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "https://www.instagram.com/p/DWToZkxCARM/",
+    "https://www.ezb2b.com/eng/c1147-ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://f.machineryhost.com/4a716f7ba05468f225127f29aa2040c5/254eaf7f1e8b06cfa4fccd8fde837755/MHMP%20Series%20Manual%20EDM%20Sinkers.pdf",
+    "https://www.chmer.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://chmer.com/",
+    "https://www.chmer.com/en/contact",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "https://www.chmer.com/en/company/service",
+    "https://www.chmer.com/en/company/profile"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD Japan",
+   "results": [
+    "https://www.chmer.com/en",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.chmer.com/en/contact",
+    "https://www.instagram.com/p/DWToZkxCARM/",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "https://www.taiwanpavilion-twmt.tw/company/97/ching-hung-machinery-and-electric-industrial-coltd",
+    "https://www.chmer.com/en/csr",
+    "https://www.ezb2b.com/eng/c1147-ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.chmer.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD manufacturing customer case study",
+   "results": [
+    "http://chmer.com/",
+    "https://www.instagram.com/p/DWToZkxCARM/",
+    "https://umati.org/umati-has-new-partner-ching-hung-machinery-electric-industrial-co-ltd/",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.ezb2b.com/eng/c1147-ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.chmer.com/en/news-media/news/chmer-leading-green-smart-manufacturing",
+    "https://www.scribd.com/document/860202113/0e14af",
+    "https://www.taiwanpavilion-twmt.tw/company/97/ching-hung-machinery-and-electric-industrial-coltd",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "https://www.chmer.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD white label OR reseller OR partner program",
+   "results": [
+    "http://chmer.com/",
+    "https://umati.org/umati-has-new-partner-ching-hung-machinery-electric-industrial-co-ltd/",
+    "https://www.instagram.com/p/DWToZkxCARM/",
+    "https://www.resellcnc.com/brand/chmer/",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "https://www.chmer.com/en/csr",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "https://www.ezb2b.com/eng/c1147-ching-hung-machinery-electric-industrial-co-ltd",
+    "https://en.wikipedia.org/wiki/D&H_Distributing"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD founded funding employees revenue",
+   "results": [
+    "http://chmer.com/",
+    "https://umati.org/umati-has-new-partner-ching-hung-machinery-electric-industrial-co-ltd/",
+    "https://www.instagram.com/p/DWToZkxCARM/",
+    "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "https://www.chmer.com/en/csr",
+    "https://www.bloomberg.com/profile/company/6608:TT",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "https://www.ezb2b.com/eng/c1147-ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.chmer.com/en/company/profile"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD",
+   "results": [
+    "https://note.com/mygod911/n/n0022197ca2dd",
+    "https://note.com/canalai/n/nfd9bd63713c6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:x.com CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD",
+   "results": [
+    "https://jf.x.com/images/media-preview/2101640573488918556",
+    "https://x.com/ChinghungWang",
+    "https://x.com/ChingWenHung_",
+    "https://x.com/VincentHung4",
+    "https://x.com/twexcellence_us/status/2127096259605381599",
+    "https://x.com/jukan05/status/2050815047375712603",
+    "https://x.com/dietz_rich/status/2122722919998431579"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD",
+   "results": [
+    "https://www.linkedin.com/posts/slava-gitelmakher-638b89101_chmer-company-profile-videochmer-%E6%85%B6%E9%B4%BB%E6%A9%9F%E9%9B%BB-activity-7277912301846884352-s6R5",
+    "https://www.linkedin.com/posts/mtdcnc_machines-edm-machinery-activity-7445424864984780800-0Al9",
+    "https://tw.linkedin.com/company/ching-hung-machineryand-electric-industrial-co-ltd",
+    "https://www.linkedin.com/posts/sytekor_chmer-high-speed-processing-machine-he-65t-activity-7178293697183117315-n4yD",
+    "https://tw.linkedin.com/in/alex-hu-727b25169",
+    "https://www.linkedin.com/company/cymer",
+    "https://tw.linkedin.com/directory/companies/c-1",
+    "https://tw.linkedin.com/in/cai-zhen-li-4b71b2182"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD",
+   "results": [
+    "https://www.facebook.com/chmer.wang.7/",
+    "https://www.facebook.com/TMTS.Taiwan/videos/2026tmts-on-air-%E7%9B%B4%E6%92%AD%E5%9B%9E%E9%A1%A7-%E6%85%B6%E9%B4%BB%E6%A9%9F%E9%9B%BB%E5%B7%A5%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-ching-hung-machinery-electric-industrial-co-lt/827593193143790/",
+    "https://www.facebook.com/CHMERTAIWAN/",
+    "https://www.facebook.com/UMAXTECH/posts/umax-technology-taiwan-agent-of-samick-in-korea-umax-technology-was-established/2876106502640768/",
+    "https://www.facebook.com/media/set/?set=a.390738774365601.1073741870.131388860300595&type=3",
+    "https://www.facebook.com/CHMER2017/",
+    "https://www.facebook.com/huey.chiou.39/",
+    "https://www.facebook.com/chunggang/",
+    "https://www.facebook.com/dikudiamond/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD note 社長",
+   "results": [
+    "https://www.chmer.com/en/contact",
+    "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3914",
+    "http://chmer.com/",
+    "https://www.ezb2b.com/eng/c1147-ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.chmer.com/en/csr",
+    "https://eventory.cc/event/jdd-2019/speaker/41657",
+    "https://www.gshank.info/jp/ir/corporate",
+    "https://www.chmer.com/en/company/profile"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CHMER-CHING HUNG MACHINERY AMD ELECTRIC INDUSTRIAL CO., LTD X 投稿",
+   "results": [
+    "http://chmer.com/",
+    "https://www.instagram.com/p/DWToZkxCARM/",
+    "https://www.mtb2b.tw/en/exhibitors/1940/about",
+    "https://www.semi.org/en/resources/member-directory/ching-hung-machinery-electric-industrial-co-ltd",
+    "https://www.chmer.com/en/news-media/news/chmer-wire-cutting-machine-superior-design",
+    "https://f.machineryhost.com/4a716f7ba05468f225127f29aa2040c5/254eaf7f1e8b06cfa4fccd8fde837755/MHMP%20Series%20Manual%20EDM%20Sinkers.pdf",
+    "https://www.taiwanpavilion-twmt.tw/company/97/ching-hung-machinery-and-electric-industrial-coltd",
+    "https://www.facebook.com/dixietoolco/videos/chmer-edm-machine/770684137974112/",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_10279.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "name": "Parker Hannifin Manufacturing Netherlands B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AUMS不適合",
+ "researched_at": "2026-12-05T06:07:41.424479+00:00",
+ "official_url": "https://www.parker.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Parker Hannifin Manufacturing Netherlands B.V. - Creditsafe — Parker Hannifin Manufacturing Netherlands B.V. - Creditsafe Creditsafe https://www.creditsafe.com > company",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/parker-hannifin-manufacturing-netherlands-bv-nl02814032",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.parker.nl/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.parker.com/us/en/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/nl/en/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/parker-hannifin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.parker.com/content/dam/Parker-com/Countries-2011/United-States/About-Us/Documents/2021-Code-of-Business-Conduct/PHC_EU%20Public%20CbCR_Filing_FY25_Final.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.parker.com/us/en/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/nl/en/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/nl/en/contact.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.taiyo-ltd.co.jp/company/location/overseas.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/us/en/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/parker-hannifin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://investors.parker.com/sec-filings/all-sec-filings/content/0001193125-11-233381/dex21.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633415000079/ph6302015ex21.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/CS_AGS_Liquid%20and%20Aerosol%20Mfr%20and%20Blending%20102022.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/parker-hannifin-3d-printing-journey/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=66152",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/us/en/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-22-000034/ph6302022ex2110-k.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/parker-hannifin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.parker.com/us/en/careers.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-26-000105/0000076334-26-000105.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/parker-hannifin-corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Parker_Hannifin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globaldata.com/company-profile/parker-hannifin-corp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. 日本 導入",
+   "results": [
+    "https://www.parker.com/us/en/home.html",
+    "https://www.parker.com/nl/en/home.html",
+    "https://www.linkedin.com/company/parker-hannifin",
+    "https://www.parker.com/content/dam/Parker-com/Countries-2011/United-States/About-Us/Documents/2021-Code-of-Business-Conduct/PHC_EU%20Public%20CbCR_Filing_FY25_Final.pdf",
+    "https://www.creditsafe.com/business-index/en-gb/company/parker-hannifin-manufacturing-netherlands-bv-nl02814032",
+    "https://www.sec.gov/Archives/edgar/data/76334/000007633420000099/ph6302020ex21.htm",
+    "https://www.parker.com/nl/en/terms-and-conditions.html",
+    "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-25-000035/ph6302025ex2110-k.htm",
+    "https://www.youtube.com/watch?v=G7yH0j_34Xs",
+    "https://www.parker.com/jp/en/home.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.parker.com/us/en/home.html",
+    "https://www.parker.com/nl/en/home.html",
+    "https://www.parker.com/nl/en/contact.html",
+    "http://www.taiyo-ltd.co.jp/company/location/overseas.html",
+    "https://www.parker.com/gb/en/home.html",
+    "https://pr.mono.ipros.com/taiyo-ltd/information/",
+    "https://ph.parker.com/nl/en/wtb/where-to-buy",
+    "https://metoree.com/companies/7005/distributors/",
+    "https://www.marklines.com/ja/top500/parker-hannifin",
+    "https://www.parker.com/jp/ja/home.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. Japan",
+   "results": [
+    "https://www.parker.com/us/en/home.html",
+    "https://www.linkedin.com/company/parker-hannifin",
+    "https://investors.parker.com/sec-filings/all-sec-filings/content/0001193125-11-233381/dex21.htm",
+    "https://www.sec.gov/Archives/edgar/data/76334/000007633415000079/ph6302015ex21.htm",
+    "https://www.creditsafe.com/business-index/en-gb/company/parker-hannifin-manufacturing-netherlands-bv-nl02814032",
+    "https://www.parker.com/nl/en/terms-and-conditions.html",
+    "https://www.parker.com/jp/en/careers.html",
+    "https://www.bloomberg.com/profile/company/PARKEZ:JP",
+    "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-21-000187/ph6302021ex2110-k.htm",
+    "https://www.parker.com/jp/en/home.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. manufacturing customer case study",
+   "results": [
+    "https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/CS_AGS_Liquid%20and%20Aerosol%20Mfr%20and%20Blending%20102022.pdf",
+    "https://www.stratasys.com/en/resources/case-studies/parker-hannifin-3d-printing-journey/",
+    "https://www.hbs.edu/faculty/Pages/item.aspx?num=66152",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://investors.parker.com/news-events/press-releases/detail/151/parker-opens-new-additive-manufacturing-facility-to",
+    "https://www.servicethread.com/success-stories/parker-hannifin",
+    "https://www.facturee.de/en/parker-hannifin-relies-on-state-of-the-art-online-manufacturing/?srsltid=AY6E962fTO250Uhr2KPTVkH_CccYsIhNeAqqW1k8U_0gwR-iqQdCXq7D",
+    "https://www.ibm.com/case-studies/parker-hannifin-corporation",
+    "https://www.northumbria.ac.uk/business-services/engage-with-us/case-studies-and-partnerships/case-studies/customer-centric-innovation/",
+    "https://discover.parker.com/Case-Studies-CSS-Division"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.parker.com/us/en/home.html",
+    "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-22-000034/ph6302022ex2110-k.htm",
+    "https://www.linkedin.com/company/parker-hannifin",
+    "https://www.parker.com/us/en/careers.html",
+    "https://www.parker.com/nl/en/terms-and-conditions.html",
+    "https://www.filtrationgroup.com/news/filtration-group-to-join-parker-hannifin-corporation/",
+    "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-18-000087/ph6302018ex21.htm",
+    "https://fintel.io/doc/sec-parker-hannifin-corp-76334-ex21-2023-august-24-19593-7830",
+    "https://www.facturee.de/en/parker-hannifin-relies-on-state-of-the-art-online-manufacturing/?srsltid=AY6E962bWT-7GMJl7MkGx4ySyAV4IzeQJ23UJhaL9F7NwUltKo9XeJNa",
+    "https://partners.cloud.google.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. founded funding employees revenue",
+   "results": [
+    "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-26-000105/0000076334-26-000105.pdf",
+    "https://lightsource.ai/m/suppliers/parker-hannifin-corporation",
+    "https://en.wikipedia.org/wiki/Parker_Hannifin",
+    "https://www.globaldata.com/company-profile/parker-hannifin-corp/",
+    "https://www.simplysafedividends.com/world-of-dividends/posts/216-parker-hannifin-corporation-ph",
+    "https://www.ibisworld.com/united-states/supplieriq/parker-hannifin-corporation/408298/",
+    "https://www.crunchbase.com/organization/parker-hannifin",
+    "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3563406",
+    "https://leadiq.com/c/parker-hannifin/5a1d8aac2400002400649c90",
+    "https://tracxn.com/d/companies/parker/__zokPJZ9AJwZTheyJpooZzAx5IqI_uDdiYVVYSohVYkE"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Parker Hannifin Manufacturing Netherlands B.V.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/料理エッセイ",
+    "https://note.com/nakura__/n/n0ad68bc081ee",
+    "https://note.com/aiyoroz/n/n649f83d7d981",
+    "https://note.com/katsuo_stock/n/n1cf15991d7a9",
+    "https://note.com/naikaquest/n/nfa2627be198f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Parker Hannifin Manufacturing Netherlands B.V.",
+   "results": [
+    "https://x.com/ParkerHannifin",
+    "https://x.com/ParkerHannifin/status/1826982984907415826"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:linkedin.com Parker Hannifin Manufacturing Netherlands B.V.",
+   "results": [
+    "https://www.linkedin.com/company/parker-hannifin",
+    "https://www.linkedin.com/company/industrial-machinery-equipment-parker-hannifin",
+    "https://nl.linkedin.com/in/robin-biemans-a1349212",
+    "https://mx.linkedin.com/company/industrial-machinery-equipment-parker-hannifin?trk=ppro_cprof",
+    "https://nl.linkedin.com/company/parker-hannifin/life",
+    "https://nl.linkedin.com/in/luuk-van-der-laan-b21296b8",
+    "https://www.linkedin.com/company/parker-hannifin/life",
+    "https://nl.linkedin.com/in/barbara-bax-1a13601b0",
+    "https://nl.linkedin.com/in/freddy-eggengoor-b6991684",
+    "https://nl.linkedin.com/in/tim-saaltink-38046a30"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Parker Hannifin Manufacturing Netherlands B.V.",
+   "results": [
+    "https://www.facebook.com/ParkerHannifin/photos/",
+    "https://www.facebook.com/ParkerHannifin/",
+    "https://www.facebook.com/ParkerHannifin/videos/the-higher-we-go-the-closer-we-get-to-a-better-tomorrow/3878661678933133/",
+    "https://www.facebook.com/ParkerStores/",
+    "https://www.facebook.com/ParkerHannifin/videos/",
+    "https://www.facebook.com/ParkerHannifin/about/",
+    "https://www.facebook.com/AppliedIndustrialTechnologies/videos/engineering-tomorrows-solutions-today/2043194249446291/",
+    "https://www.facebook.com/ParkerHannifin/albums/551221980383936/",
+    "https://www.facebook.com/ParkerHannifin/videos/1463484311448650/",
+    "https://www.facebook.com/624546267555915"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. note 社長",
+   "results": [
+    "https://www.parker.com/us/en/home.html",
+    "https://www.linkedin.com/company/parker-hannifin",
+    "https://www.parker.com/content/dam/Parker-com/Countries-2011/United-States/About-Us/Documents/2021-Code-of-Business-Conduct/PHC_EU%20Public%20CbCR_Filing_FY25_Final.pdf",
+    "https://www.creditsafe.com/business-index/en-gb/company/parker-hannifin-manufacturing-netherlands-bv-nl02814032",
+    "https://www.bloomberg.com/profile/company/6803389Z:NA",
+    "https://www.parker.com/nl/en/home.html",
+    "https://www.sec.gov/Archives/edgar/data/76334/000007633421000187/ph6302021ex2110-k.htm",
+    "https://x.com/ParkerHannifin",
+    "https://en.wikipedia.org/wiki/Parker_Hannifin",
+    "https://www.parker.com/nl/nl/home.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Parker Hannifin Manufacturing Netherlands B.V. X 投稿",
+   "results": [
+    "https://www.parker.com/us/en/home.html",
+    "https://www.linkedin.com/company/parker-hannifin",
+    "https://www.parker.com/nl/en/terms-and-conditions.html",
+    "https://x.com/ParkerHannifin",
+    "https://www.creditsafe.com/business-index/en-gb/company/parker-hannifin-manufacturing-netherlands-bv-nl02814032",
+    "https://www.bloomberg.com/profile/company/6803389Z:NA",
+    "https://www.parker.com/my/en/about-parker/connect-with-parker-social.html",
+    "https://www.parker.com/gb/en/markets/industrial-manufacturing.html",
+    "https://www.facebook.com/ParkerHannifin/posts/our-manufacturing-pros-are-constantly-refining-traditional-processes-and-technol/881081997397931/",
+    "https://x.com/parkerhannifin"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

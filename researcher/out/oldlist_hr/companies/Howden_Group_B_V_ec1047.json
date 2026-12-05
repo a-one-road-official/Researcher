@@ -1,0 +1,475 @@
+{
+ "name": "Howden Group B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T06:39:04.489550+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Howden, A Chart Industries Company (@GroupHowden) / X We are pleased to say, that Howden will be present at our trusted business partners stand I102, ASV-Services B.V., at Netherlands Aqua Trade Fair from 21-23 March 2023. You will learn more of Howden’s single stage dual point control magnetic bearing compressor, EasyAir Turbo.",
+    "url": "https://x.com/grouphowden",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.howdengroup.com/jp-ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000145692.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howdengroupholdings.com/news/howden-japan-transforms-its-retail-insurance-market-position-with-acquisition-of-majority-stake-in-holos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howdengroupholdings.com/news/howden-announces-its-entry-into-the-japanese-market-with-launch-of-howden-re",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%AD%E3%82%B5%E3%82%B4%E3%83%B3_(%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3%E3%81%AE%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jotun.com/ww-en/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howdengroup.com/jp-ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howdengroup.com/jp-en/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2585386D:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/howden-group",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.howdengroup.com/knowledge-hub/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.business.att.com/learn/customer-stories",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/howden",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.greatpartners.net/reseller-channel/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mailjet.com/about/partners/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howdengroupholdings.com/about-us/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/howden-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howdengroup.com/us-en/about-us/our-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/grouphowden",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Howden Group B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.howdengroupholdings.com/",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.howdengroup.com/us-en/about-us",
+    "https://www.verif.com/en/company/Howden-Group-B-V--68d9c7e2129923033874b93d/",
+    "https://www.chartindustries.com/Businesses-Brands/Howden",
+    "https://www.howdengroup.com/nl-nl"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Howden Group B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.howdengroupholdings.com/",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.verif.com/en/company/Howden-Group-B-V--68d9c7e2129923033874b93d/",
+    "https://www.howdengroup.com/us-en",
+    "https://www.howdengroup.com/us-en/about-us",
+    "https://www.bloomberg.com/profile/company/2375614D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.howdengroup.com/jp-ja",
+    "https://www.howdengroupholdings.com/",
+    "https://www.howdengroup.com/jp-ja/about-us",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.chartindustries.com/Businesses-Brands/Howden",
+    "https://www.verif.com/en/company/Howden-Group-B-V--68d9c7e2129923033874b93d/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｈｏｗｄｅｎ　Ｇｒｏｕｐ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.howdengroupholdings.com/",
+    "https://www.howdengroup.com/us-en",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.howdengroup.com/nl-nl",
+    "https://www.verif.com/en/company/Howden-Group-B-V--68d9c7e2129923033874b93d/",
+    "https://www.creditsafe.com/business-index/en-gb/company/howden-group-bv-nl00315300",
+    "https://www.chartindustries.com/Businesses-Brands/Howden"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HowdenGroupB.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.howdengroup.com/us-en/about-us",
+    "https://www.howdengroup.com/us-en",
+    "https://www.verif.com/en/company/Howden-Group-B-V--68d9c7e2129923033874b93d/",
+    "https://www.howdengroupholdings.com/",
+    "https://www.info-clipper.com/en/company/netherlands/howden-group-bv.nld6r1nz9.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.howdengroup.com/jp-ja",
+    "https://www.howdengroup.com/jp-en/contact",
+    "https://www.bloomberg.com/profile/company/2585386D:JP",
+    "https://www.howdengroupholdings.com/",
+    "https://www.chartindustries.com/Businesses-Brands/Howden",
+    "https://prtimes.jp/main/html/rd/p/000000001.000145692.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. 日本",
+   "results": [
+    "https://www.howdengroup.com/jp-ja",
+    "https://www.howdengroup.com/jp-en/contact",
+    "https://www.howdengroupholdings.com/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000145692.html",
+    "https://www.bloomberg.com/profile/company/2585386D:JP",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.hnseng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.howdengroupholdings.com/",
+    "https://www.howdengroup.com/us-en/about-us",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.chartindustries.com/Businesses-Brands/Howden",
+    "https://www.bloomberg.com/profile/company/2375614D:NA",
+    "https://www.howdengroup.com/us-en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. 日本 導入",
+   "results": [
+    "https://www.howdengroup.com/jp-ja",
+    "https://prtimes.jp/main/html/rd/p/000000001.000145692.html",
+    "https://www.howdengroupholdings.com/news/howden-japan-transforms-its-retail-insurance-market-position-with-acquisition-of-majority-stake-in-holos",
+    "https://www.howdengroupholdings.com/news/howden-announces-its-entry-into-the-japanese-market-with-launch-of-howden-re",
+    "https://www.insurancejournal.com/news/international/2024/07/03/782380.htm",
+    "https://asiainsurancepost.com/archives/55159",
+    "https://www.howdengroup.com/jp-ja/affiliated-companies-list"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ヘキサゴン_(スウェーデンの企業)",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.jotun.com/ww-en/contact-us",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.kuehne-nagel.com/jp/company/local-contacts",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.howdengroup.com/jp-ja",
+    "https://www.howdengroup.com/jp-en/contact",
+    "https://www.bloomberg.com/profile/company/2585386D:JP",
+    "https://www.howdengroupholdings.com/",
+    "https://www.chartindustries.com/Businesses-Brands/Howden",
+    "https://prtimes.jp/main/html/rd/p/000000001.000145692.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/howden-group",
+    "https://www.howdengroup.com/knowledge-hub/resources/case-studies",
+    "https://www.business.att.com/content/dam/attbusiness/customer-stories/howden-customer-story.pdf",
+    "https://www.casestudies.com/customer/howden",
+    "https://www.ptc.com/en/case-studies/howden-improved-customer-support-with-ar",
+    "https://www.howdengroup.com/uk-en/climate-risk-and-resilience/case-studies",
+    "https://experlogix.com/wp-content/uploads/CPQ_Howden_NL-Case-Study_0424.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://www.mailjet.com/about/partners/resellers/",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howden_(insurance_group)",
+    "https://www.howdengroupholdings.com/about-us/financials",
+    "https://compworth.com/company/howden-group",
+    "https://www.howdengroup.com/us-en/about-us/our-story",
+    "https://www.howdengroup.com/br-en/news/howden-announces-2023-full-year-results",
+    "https://www.businessinsurance.com/howden-reports-17-organic-growth-despite-us-wholesale-losses/",
+    "https://pitchbook.com/profiles/company/12095-83"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Howden Group B.V.",
+   "results": [
+    "https://note.com/takumi_right_b/n/n41aedae8ce8a",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/lucid_auklet773/n/n9f0cd58a389c",
+    "https://note.com/keizokuramoto/n/nef2f6f1c855d",
+    "https://note.com/dsm_niigata/n/n8640134d27c2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Howden Group B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Howden Group B.V.",
+   "results": [
+    "https://www.linkedin.com/company/howden",
+    "https://uk.linkedin.com/company/howden-insurance",
+    "https://bv.linkedin.com/company/howden",
+    "https://www.linkedin.com/company/howdencommercialuk/",
+    "https://nl.linkedin.com/company/howden",
+    "https://ca.linkedin.com/company/howden",
+    "https://es.linkedin.com/company/howden"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Howden Group B.V.",
+   "results": [
+    "https://www.facebook.com/howdengroupholdings/",
+    "https://www.facebook.com/grouphowden/about/",
+    "https://www.facebook.com/HowdenMEA/",
+    "https://www.facebook.com/howdeninsurancelocaluk/",
+    "https://www.facebook.com/groups/759290394151909/",
+    "https://www.facebook.com/HowdenEquineInsurance/",
+    "https://www.facebook.com/grouphowden/posts/howden-is-delighted-to-announce-the-opening-of-its-second-office-in-vietnam-base/5150037165044264/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. note 社長",
+   "results": [
+    "https://www.howdengroup.com/in-en/corporate-information",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html",
+    "https://www.howdengroupholdings.com/about-us/key-people",
+    "https://www.howdengroupholdings.com/",
+    "https://www.howdengroup.com/jp-ja",
+    "https://www.chartindustries.com/Businesses-Brands/Howden",
+    "https://www.verif.com/en/company/Howden-Group-B-V--68d9c7e2129923033874b93d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Howden Group B.V. X 投稿",
+   "results": [
+    "https://x.com/grouphowden",
+    "https://www.howdengroupholdings.com/",
+    "https://www.howdengroup.com/us-en",
+    "https://www.chartindustries.com/Businesses-Brands/Howden",
+    "https://www.howdengroup.com/in-en/corporate-information",
+    "https://x.com/Howden_UK",
+    "https://www.dnb.com/business-directory/company-profiles.howden_group_bv.63ddae4be2827636bddf81ec865db3c9.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

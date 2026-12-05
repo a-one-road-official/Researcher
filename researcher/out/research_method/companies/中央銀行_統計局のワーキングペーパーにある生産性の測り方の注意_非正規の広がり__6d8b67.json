@@ -8,7 +8,7 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T20:55:04.497677+00:00",
+ "researched_at": "2026-12-05T06:11:19.861258+00:00",
  "evidence": {
   "手順・やり方": [
    {
@@ -187,262 +187,6 @@
    },
    {
     "quote": "他方で、 上述の対面型サービス業の落ち",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "19世紀の物価下落を「主として良いデフレだった」と結論したBordoらは、物価と産出を動かしたショックを統計的に分解したうえでそう述べています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "物価の動きが主に貨幣供給ショックで説明されるという前半は、著者たち自身が認めているように、かなりの程度まで統計的な識別の仮定から来ています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これに対してHornbeckとRotembergは、郡・産業別の製造業の統計を用い、鉄道網の拡大による市場アクセスの改善が製造業の生産性を大きく押し上げたと推計しています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "当時のアメリカには全国的な公的失業保険はまだありませんでした",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "『米国歴史統計』によれば、管財人または受託者のもとで運行されていた鉄道は、1894年には約4万800マイルに達していました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "銀行の損失は、公的資金にも及びました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "見るべきなのは、資産、債務、企業、銀行、信用供給、そして公的部門の接続です",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計の基準が変われば、これらの数字も動きます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ピークの水準も、デフレ率も、回復の時期も、統計の版によって変わります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その背景として、新卒一括採用の仕組みと雇用の調整方法を論じています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "既存の雇用を維持する調整が、採用抑制や不安定な雇用への依存を伴う場合、その費用は、これから入ってくる人と、企業の外側で働く人へ偏りえます",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "銀行の資本を公的に補う仕組みの整備が、1990年代末になったことです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "分母は、統計の上の選択であるだけでなく、実質金利の効き方を変える経済の条件でもあったのです",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "日本銀行の木村武も1999年の論文で、1997年までのデータでは下方硬直性が確認される一方、1998年のデータを加えると、それが統計的に確認できなくなると報告していました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "企業には、毎月の基本給以外にも、賞与、労働時間、採用、雇用人数、正規・非正規の構成といった複数の調整経路があります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "* 本稿の内容は、 東京大学金融教育研究センター・日本銀行調査統計局第9 回共催コンファレン",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "† 日本銀行調査統計局（tomoyuki.yagi@boj.or.jp）",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "‡ 日本銀行調査統計局（kakuho.furukawa@boj.or.jp）",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "§ 日本銀行調査統計局（jouchi.nakajima@boj.or.jp）",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2 2005 年以降、東京大学金融教育研究センターと日本銀行調査統計局は、計 9 回にわたって共",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "統計を用いて確認するべく、法人企業統計 （四半期別調査）で計算すると、2010",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "なお、 法人企業統計ベースの労働生",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "法人企業統計における臨時従業員数は、 臨時従業員の総労働時間",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ェアや研究開発、労働者の持つ能力や技術等の人的資産、 特許や著作権などの知",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "は統計的に有意にプラスとなっており、無形資産投資は労働生産性の成長率を",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "コノミー）を担う企業の産出量を既存統計（GDP 等）で捕捉できていない可能",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "性や、IT 関連の財やサービスの価格低下を既存統計で正確に計測できていない",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "すなわち、求職者側のスキルと求人側が求めるスキルが十分に符合し",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "と考えられるが、欧米では、 公的に人的資本の蓄積を促す制度が多く存在してお",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この間、感染症拡大防止に向けてデジタル技術の採用が拡がるなかで、 ソフト",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "本稿では、これらを注意書きとして脇に置くのではなく、確かめるべき項目として扱います",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消費者物価指数には、上昇率が高めに出る傾向、いわゆる上方バイアスがあります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし、この結果の読み方には注意が要ります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Krugmanは1998年に、日本が名目金利をそれ以上下げられない「流動性の罠」に陥っていると論じました",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "その中には、指数の上方バイアスのような測定の癖と、輸入物価の上昇による交易条件の悪化という経済の出来事の両方が含まれています",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "倒産件数が増えたという数字だけでは、人と資源が新しい仕事へ移り、失敗した人が再び参加できたかどうかは分かりません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "うまくいかない事業を見直し、新しい企業や地域の試みへ資金と人材が届く道を複数残すほうが、誤りを発見しやすくなります",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "経済全体の生産性が上がっても、失職すれば医療や住まいを失い、ひとたび事業に失敗すると借金や保証によって生活を立て直せない人がいるなら、その人にとって経済は自由に選べる場ではありません",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "誰の生活が守られたか、誰が離れて次へ進めたか、どの資金や技能が別の用途へ移ったか、政策の誤りを誰が指摘して修正できたか",
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし、残された誤りは筆者らに帰する",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "認識や起業能力に対する認識が低いほか、 失敗に対する恐れが高い （図 24）",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新興国等、産業構造の大きく異なる国や地域の比較を行う際には注意が必要で",
     "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -630,6 +374,188 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "19世紀の物価下落を「主として良いデフレだった」と結論したBordoらは、物価と産出を動かしたショックを統計的に分解したうえでそう述べています",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "物価の動きが主に貨幣供給ショックで説明されるという前半は、著者たち自身が認めているように、かなりの程度まで統計的な識別の仮定から来ています",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これに対してHornbeckとRotembergは、郡・産業別の製造業の統計を用い、鉄道網の拡大による市場アクセスの改善が製造業の生産性を大きく押し上げたと推計しています",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "当時のアメリカには全国的な公的失業保険はまだありませんでした",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "『米国歴史統計』によれば、管財人または受託者のもとで運行されていた鉄道は、1894年には約4万800マイルに達していました",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "銀行の損失は、公的資金にも及びました",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "見るべきなのは、資産、債務、企業、銀行、信用供給、そして公的部門の接続です",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計の基準が変われば、これらの数字も動きます",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ピークの水準も、デフレ率も、回復の時期も、統計の版によって変わります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その背景として、新卒一括採用の仕組みと雇用の調整方法を論じています",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "既存の雇用を維持する調整が、採用抑制や不安定な雇用への依存を伴う場合、その費用は、これから入ってくる人と、企業の外側で働く人へ偏りえます",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "銀行の資本を公的に補う仕組みの整備が、1990年代末になったことです",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "分母は、統計の上の選択であるだけでなく、実質金利の効き方を変える経済の条件でもあったのです",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "日本銀行の木村武も1999年の論文で、1997年までのデータでは下方硬直性が確認される一方、1998年のデータを加えると、それが統計的に確認できなくなると報告していました",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "企業には、毎月の基本給以外にも、賞与、労働時間、採用、雇用人数、正規・非正規の構成といった複数の調整経路があります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "* 本稿の内容は、 東京大学金融教育研究センター・日本銀行調査統計局第9 回共催コンファレン",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "† 日本銀行調査統計局（tomoyuki.yagi@boj.or.jp）",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "‡ 日本銀行調査統計局（kakuho.furukawa@boj.or.jp）",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "§ 日本銀行調査統計局（jouchi.nakajima@boj.or.jp）",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2 2005 年以降、東京大学金融教育研究センターと日本銀行調査統計局は、計 9 回にわたって共",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "統計を用いて確認するべく、法人企業統計 （四半期別調査）で計算すると、2010",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "なお、 法人企業統計ベースの労働生",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "法人企業統計における臨時従業員数は、 臨時従業員の総労働時間",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ェアや研究開発、労働者の持つ能力や技術等の人的資産、 特許や著作権などの知",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "は統計的に有意にプラスとなっており、無形資産投資は労働生産性の成長率を",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "コノミー）を担う企業の産出量を既存統計（GDP 等）で捕捉できていない可能",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "性や、IT 関連の財やサービスの価格低下を既存統計で正確に計測できていない",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "すなわち、求職者側のスキルと求人側が求めるスキルが十分に符合し",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "と考えられるが、欧米では、 公的に人的資本の蓄積を促す制度が多く存在してお",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この間、感染症拡大防止に向けてデジタル技術の採用が拡がるなかで、 ソフト",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "BrodaとWeinsteinは、日本の公式の輸入物価指数が1992〜2002年にほぼ9％下落した一方、消費者物価指数と同じ純粋なラスパイレス式で計算し直すと、輸入物価指数はほとんど動かなかったと推計しています",
@@ -811,23 +737,87 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "本稿では、これらを注意書きとして脇に置くのではなく、確かめるべき項目として扱います",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "消費者物価指数には、上昇率が高めに出る傾向、いわゆる上方バイアスがあります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし、この結果の読み方には注意が要ります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Krugmanは1998年に、日本が名目金利をそれ以上下げられない「流動性の罠」に陥っていると論じました",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その中には、指数の上方バイアスのような測定の癖と、輸入物価の上昇による交易条件の悪化という経済の出来事の両方が含まれています",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "倒産件数が増えたという数字だけでは、人と資源が新しい仕事へ移り、失敗した人が再び参加できたかどうかは分かりません",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "うまくいかない事業を見直し、新しい企業や地域の試みへ資金と人材が届く道を複数残すほうが、誤りを発見しやすくなります",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "経済全体の生産性が上がっても、失職すれば医療や住まいを失い、ひとたび事業に失敗すると借金や保証によって生活を立て直せない人がいるなら、その人にとって経済は自由に選べる場ではありません",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "誰の生活が守られたか、誰が離れて次へ進めたか、どの資金や技能が別の用途へ移ったか、政策の誤りを誰が指摘して修正できたか",
+    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし、残された誤りは筆者らに帰する",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "認識や起業能力に対する認識が低いほか、 失敗に対する恐れが高い （図 24）",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新興国等、産業構造の大きく異なる国や地域の比較を行う際には注意が必要で",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/qp2hp7ga_/n/nc76b72ea361c",
+    "url": "https://note.com/lyco_pene/n/n7241631b660c",
     "status": "ok",
     "method": "http"
    },
@@ -837,134 +827,94 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/lyco_pene/n/n7241631b660c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/kanemonfin/n/n769910385371",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.boj.or.jp/research/wps_rev/index.htm",
+    "url": "https://note.com/chic_deer1160/n/n6c90181b6a4f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.publication.law.nihon-u.ac.jp/pdf/property/property_17/each/07.pdf",
+    "url": "https://note.com/ogawa_tech/n/nac3afbb88c71",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/noble_mint9034/n/n70d2176dafda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/research/wps_rev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpc-net.jp/research/rd/db/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esri.cao.go.jp/jp/esri/archive/new_wp/new_wp_menu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hit-u.ac.jp/kenkyu/file/26sedaikan0115/fukao.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://note.com/shennote/n/n58f79a233f49",
+    "url": "https://www.jpc-net.jp/research/rd/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2010/wp10j04.htm",
+    "url": "https://www.stat.go.jp/data/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nistep.go.jp/activities/sti-horizon%E8%AA%8C/vol-04no-04/stih00156/",
+    "url": "https://www.bis.org/publications/working-paper-534-labour-reallocation-and-productivity-dynamics-financial-causes-real-consequences",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/epolicy_actvst/n/n026e47de41e9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.hitachi-solutions.co.jp/wsi/column/c022.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.motivation-cloud.com/hr2048/c202",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://biz.teachme.jp/blog/labor-productivity/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e2r.jp/export/ja/msad2028/images/is_ss_practice.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://officedock.jp/blog/labor-productivity-formula/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://app.harutaka.jp/interview/questions/261217",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.jswa.jp/wp2/wp-content/uploads/pdf/journal/2000-04.pdf",
+    "url": "https://www.nber.org/system/files/working_papers/w28657/w28657.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://researchmap.jp/neishan1961/presentations/985321",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/about/Highlight_54/Highlight_54.pdf",
+    "url": "https://documents1.worldbank.org/curated/en/490901630527256426/pdf/Sectoral-Decomposition-of-Convergence-in-Labor-Productivity-A-Re-examination-from-a-New-Dataset.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://nira.or.jp/paper/article/",
+    "url": "https://www.ecb.europa.eu/press/research-publications/working-papers/html/index.en.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.chuo-u.ac.jp/research/institutes/business/publication/working/",
+    "url": "https://www.dallasfed.org/research/papers",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jftc.go.jp/cprc/reports/index_files/cr-0411.pdf",
+    "url": "https://academic.oup.com/wber/article/36/3/646/6552724",
     "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nber.org/system/files/working_papers/w28657/revisions/w28657.rev0.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://openknowledge.worldbank.org/entities/publication/a0e758f1-9c2f-5658-9c3d-0e7e5dd7989f",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.ijcb.org/sites/default/files/journal/v19n5/ijcb-v19n5-credit-booms-labor-reallocation-and-productivity-growth.pdf",
-    "status": "network_error:ReadTimeout",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/research-1/Decomposing-the-Labor-Productivity-Gap-between-Upper-Middle-Income-and-High-Income-Countries.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.chicagofed.org/publications/economic-perspectives/2025/1",
-    "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "status": "ok",
-    "method": "pdf"
    }
   ]
  },
@@ -972,123 +922,108 @@
   {
    "query": "中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方） site:note.com",
    "results": [
-    "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
-    "https://note.com/qp2hp7ga_/n/nc76b72ea361c",
-    "https://note.com/kens_reading1/n/n17626df2cb9d",
     "https://note.com/lyco_pene/n/n7241631b660c",
+    "https://note.com/kens_reading1/n/n17626df2cb9d",
     "https://note.com/kanemonfin/n/n769910385371",
     "https://note.com/chic_deer1160/n/n6c90181b6a4f",
-    "https://note.com/serene_chives592/n/n1d7d276f777e",
+    "https://note.com/ogawa_tech/n/nac3afbb88c71",
     "https://note.com/noble_mint9034/n/n70d2176dafda",
-    "https://note.com/ogawa_tech/n/nac3afbb88c71"
+    "https://note.com/serene_chives592/n/n1d7d276f777e"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方） note",
    "results": [
-    "https://www.boj.or.jp/research/wps_rev/index.htm",
-    "https://www.publication.law.nihon-u.ac.jp/pdf/property/property_17/each/07.pdf",
-    "https://note.com/shennote/n/n58f79a233f49",
-    "https://www.boj.or.jp/research/wps_rev/wps_2010/wp10j04.htm",
-    "https://www.nistep.go.jp/activities/sti-horizon%E8%AA%8C/vol-04no-04/stih00156/",
-    "https://note.com/epolicy_actvst/n/n026e47de41e9",
-    "https://www.imf.org/external/japanese/pubs/ft/fandd/2011/09/pdf/berg.pdf",
-    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "https://note.com/pokemimi/n/n6801955d1345",
-    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm"
+    "https://www.boj.or.jp/research/wps_rev/",
+    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm",
+    "https://www.jpc-net.jp/research/rd/db/",
+    "https://www.esri.cao.go.jp/jp/esri/archive/new_wp/new_wp_menu.html",
+    "https://www.stat.go.jp/",
+    "https://www.hit-u.ac.jp/kenkyu/file/26sedaikan0115/fukao.pdf",
+    "https://www.jpc-net.jp/research/rd/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方） やり方",
    "results": [
-    "https://www.hitachi-solutions.co.jp/wsi/column/c022.html",
-    "https://www.motivation-cloud.com/hr2048/c202",
-    "https://biz.teachme.jp/blog/labor-productivity/",
-    "https://www.e2r.jp/export/ja/msad2028/images/is_ss_practice.pdf",
-    "https://officedock.jp/blog/labor-productivity-formula/",
-    "https://app.harutaka.jp/interview/questions/261217",
-    "https://bowgl.com/workstyle-innovation/labor-productivity/",
-    "https://m.nomura-ir.co.jp/seminars/view/5642",
-    "https://www.naganokenshin.jp/img/solution/pdf_solution_08.pdf",
-    "https://www.boj.or.jp/research/wps_rev/index.htm"
+    "https://www.boj.or.jp/research/wps_rev/",
+    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm",
+    "https://www.esri.cao.go.jp/jp/esri/archive/new_wp/new_wp_menu.html",
+    "https://www.jpc-net.jp/research/rd/db/",
+    "https://www.stat.go.jp/",
+    "https://www.hit-u.ac.jp/kenkyu/file/26sedaikan0115/fukao.pdf",
+    "https://www.jpc-net.jp/research/rd/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方） 事例",
    "results": [
-    "https://www.boj.or.jp/research/wps_rev/wps_2010/wp10j04.htm",
-    "https://www.publication.law.nihon-u.ac.jp/pdf/property/property_17/each/07.pdf",
-    "https://www.boj.or.jp/research/wps_rev/index.htm",
-    "https://www.jswa.jp/wp2/wp-content/uploads/pdf/journal/2000-04.pdf",
-    "https://researchmap.jp/neishan1961/presentations/985321",
-    "https://www.rieti.go.jp/jp/about/Highlight_54/Highlight_54.pdf",
-    "https://nira.or.jp/paper/article/",
-    "https://www.chuo-u.ac.jp/research/institutes/business/publication/working/",
-    "https://www.jftc.go.jp/cprc/reports/index_files/cr-0411.pdf",
-    "https://www.boj.or.jp/research/wps_rev/"
+    "https://www.boj.or.jp/research/wps_rev/",
+    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm",
+    "https://www.esri.cao.go.jp/jp/esri/archive/new_wp/new_wp_menu.html",
+    "https://www.jpc-net.jp/research/rd/db/",
+    "https://www.stat.go.jp/",
+    "https://www.hit-u.ac.jp/kenkyu/file/26sedaikan0115/fukao.pdf",
+    "https://www.stat.go.jp/data/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "central bank working paper labor productivity measurement part-time mergers reallocation decomposition",
    "results": [
-    "https://www.nber.org/system/files/working_papers/w28657/revisions/w28657.rev0.pdf",
-    "https://openknowledge.worldbank.org/entities/publication/a0e758f1-9c2f-5658-9c3d-0e7e5dd7989f",
-    "https://www.ijcb.org/sites/default/files/journal/v19n5/ijcb-v19n5-credit-booms-labor-reallocation-and-productivity-growth.pdf",
-    "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/research-1/Decomposing-the-Labor-Productivity-Gap-between-Upper-Middle-Income-and-High-Income-Countries.pdf",
-    "https://www.chicagofed.org/publications/economic-perspectives/2025/1",
-    "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "https://econweb.umd.edu/~haltiwan/Comments_on_Hsieh_Klenow_Aug_22_2017.pdf",
-    "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2947~339ed63d7b.en.pdf",
-    "https://www.bis.org/publications/working-paper-534-labour-reallocation-and-productivity-dynamics-financial-causes-real-consequences.pdf",
-    "https://www.nber.org/papers"
+    "https://www.bis.org/publications/working-paper-534-labour-reallocation-and-productivity-dynamics-financial-causes-real-consequences",
+    "https://www.nber.org/system/files/working_papers/w28657/w28657.pdf",
+    "https://documents1.worldbank.org/curated/en/490901630527256426/pdf/Sectoral-Decomposition-of-Convergence-in-Labor-Productivity-A-Re-examination-from-a-New-Dataset.pdf",
+    "https://www.ecb.europa.eu/press/research-publications/working-papers/html/index.en.html",
+    "https://www.dallasfed.org/research/papers",
+    "https://academic.oup.com/wber/article/36/3/646/6552724",
+    "https://thedocs.worldbank.org/en/doc/ca24d55f8afc0550523b6921216a883e-0350012023/related/Slides-Fernandes.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方）",
    "results": [
-    "https://note.com/m_y_edo/n/nb62a7c2fd919",
-    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3"
+    "https://note.com/kens_reading1/n/n17626df2cb9d",
+    "https://note.com/lyco_pene/n/n7241631b660c",
+    "https://note.com/chic_deer1160/n/n6c90181b6a4f",
+    "https://note.com/ogawa_tech/n/nac3afbb88c71",
+    "https://note.com/kanemonfin/n/n769910385371",
+    "https://note.com/serene_chives592/n/n1d7d276f777e",
+    "https://note.com/noble_mint9034/n/n70d2176dafda"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 2
+   "n_hits": 7
   },
   {
    "query": "site:x.com 中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方）",
    "results": [
-    "https://jf.x.com/images/media-preview/2124449069321929067",
-    "https://jf.x.com/images/media-preview/2100041983087583285",
+    "https://jf.x.com/images/media-preview/2124142541297897750",
+    "https://jf.x.com/images/media-preview/2102787224022466849",
+    "https://x.com/fedboj/status/2071925040459989033",
     "https://x.com/Masa_Aug2020/status/2020292637891477991",
     "https://x.com/gpiftweets/status/2097814809274446208",
     "https://x.com/7gdeNp3zw3LjiBJ/status/2112174287381798993",
-    "https://x.com/gaajdmuhd/status/2105857701465162112",
     "https://x.com/aoi_kujaku/status/2076258405665366182"
    ],
    "engines": [
@@ -1098,90 +1033,87 @@
   },
   {
    "query": "site:linkedin.com 中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/in/nshiraki",
+    "https://ph.linkedin.com/in/matec-villanueva-8b41a012",
+    "https://www.linkedin.com/posts/nayif-al-jaber-685b0993_icao-a42-technicalcommission-activity-7377935709522980864-cpE9",
+    "https://www.linkedin.com/posts/spencergreenberg_study-who-attracts-you-clearerthinkingorg-activity-7488638060419555328-x2OC",
+    "https://jp.linkedin.com/pulse/技術者こそ企業経営トップを目指せ-ー-第2章-生産性向上への考え方ビット生産性bと量子ビット生産性q-mitsunobu-koshiba",
+    "https://in.linkedin.com/posts/otamakoto_デジタルスイスフランに関するホワイトペーパーデポジットトークンseymour-activity-7065837612963414016-yMuL",
+    "https://jp.linkedin.com/pulse/economic-impact-regulation-ai-key-takeaways-from-imf-alex-chandra-trhjf?tl=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方）",
    "results": [
-    "https://www.facebook.com/VUC2021/",
+    "https://www.facebook.com/japan.marketing.academy/posts/ワーキングペーパーvol13-no2紹介劉沛然日系小売チェーンの進出先市場における受容の経時的変化と標準化適応化行動の動態性-ユニクロと無印良品の中国市場進出と/1543740914448016/",
+    "https://www.facebook.com/japan.marketing.academy/posts/ワーキングペーパーvol12-no5紹介兼松大樹手間はなぜ価値になるのか-効率化時代における消費者関与と体験価値の探索的研究-本研究はaiやデジタル技術の進展に/1417842350371207/",
     "https://www.facebook.com/japan.marketing.academy/photos/ワーキングペーパー-vol2シリーズが始まりました-カンファレンス開催日よりワーキングペーパーのvol2シリーズがはじまりましたすでに2本の論文がアップされてい/1261954867153331/",
     "https://www.facebook.com/workstyletech/posts/1718816675075683/",
-    "https://www.facebook.com/japan.marketing.academy/posts/ワーキングペーパーvol13-no2紹介劉沛然日系小売チェーンの進出先市場における受容の経時的変化と標準化適応化行動の動態性-ユニクロと無印良品の中国市場進出と/1543740914448016/",
-    "https://www.facebook.com/story.php/?story_fbid=1076417011180411&id=100064363672337",
     "https://www.facebook.com/japan.marketing.academy/posts/ワーキングペーパーvol9-no14紹介黒岩祥太佐多宏太志賀孝広菊地悠人カーボンニュートラルに対する生活者意識の共同研究-関心の喚起と持続のためのアイディア創出/633836078771842/",
-    "https://www.facebook.com/japan.marketing.academy/photos/ワーキングペーパーvol12-no4紹介大平進network-based-relationship-value-creation-and-its-effects/1416076347214474/",
-    "https://www.facebook.com/japan.marketing.academy/posts/ワーキングペーパーvol11-no10紹介久保広賢ai投資とイテレーションのバランスがマーケティング成果に与える影響-国内sme領域におけるai導入の最適化-本/1080655204089925/"
+    "https://www.facebook.com/scirex.center/photos/scirexセンターワーキングペーパー-の新規原稿を公開しましたhttpsscirexgripsacjpresourcesarchive240410_3055h/890391213098517/",
+    "https://www.facebook.com/story.php/?story_fbid=1076417011180411&id=100064363672337"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 7
   },
   {
    "query": "中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方） note 社長",
    "results": [
-    "https://www.boj.or.jp/research/wps_rev/wps_2022/wp22j03.htm",
-    "https://www.publication.law.nihon-u.ac.jp/pdf/property/property_17/each/07.pdf",
-    "https://www.nira.or.jp/paper/research-report/2012/1206.html",
-    "https://www.boj.or.jp/research/wps_rev/index.htm",
-    "https://www.dlri.co.jp/report/dlri/448941.html",
-    "https://www.rieti.go.jp/jp/events/bbl/23052601_momma.pdf",
-    "https://note.com/shennote/n/n58f79a233f49",
-    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39383",
-    "https://dl.ndl.go.jp/view/download/digidepo_11488859_po_083203.pdf?contentNo=1",
-    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm"
+    "https://www.boj.or.jp/research/wps_rev/",
+    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm",
+    "https://www.esri.cao.go.jp/jp/esri/archive/new_wp/new_wp_menu.html",
+    "https://www.jpc-net.jp/research/rd/db/",
+    "https://www.stat.go.jp/",
+    "https://www.jpc-net.jp/research/rd/",
+    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2024/chusho/b1_3_3.html"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "中央銀行・統計局のワーキングペーパーにある生産性の測り方の注意（非正規の広がり・合併の再配分・分母の選び方） X 投稿",
    "results": [
-    "https://www.boj.or.jp/research/wps_rev/index.htm",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "https://researchmap.jp/blogs/blog_entries/view/446415/3225e7b582aa475d005e104dcbae8a9c?page_id=834263&lang=ja",
-    "https://www.tisi.jp/documents/jp/news/2020/tis_news/20210125_1.pdf",
-    "https://www.jpm.jp/wp-content/uploads/2020/09/071339.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/66-1-all.pdf",
-    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/h28/pdf/28honpen.pdf",
-    "https://www.nri-social.co.jp/haken/faq/index.php?sid=391218&lang=ja&action=show&cat=8",
-    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm"
+    "https://www.boj.or.jp/research/wps_rev/",
+    "https://www.boj.or.jp/research/wps_rev/wps_all/index.htm",
+    "https://www.esri.cao.go.jp/jp/esri/archive/new_wp/new_wp_menu.html",
+    "https://www.jpc-net.jp/research/rd/db/",
+    "https://www.stat.go.jp/",
+    "https://www.hit-u.ac.jp/kenkyu/file/26sedaikan0115/fukao.pdf",
+    "https://www.imes.boj.or.jp/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "central bank working paper labor productivity measurement part-time mergers reallocation decomposition site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/diverging-paths-europe-six-country-analysis-fausto-gernone",
-    "https://de.linkedin.com/in/emrenalli01",
-    "https://www.linkedin.com/in/jeffbloem",
-    "https://uk.linkedin.com/in/carlos-carrillo-tudela-b6421a29b",
-    "https://www.linkedin.com/pulse/advanced-ai-investment-banking-transformative-risk-anand-ramachandran-31xee",
-    "https://no.linkedin.com/in/elizaveta-sizova-38394b17a",
-    "https://www.linkedin.com/in/agrawalminal24",
-    "https://www.linkedin.com/in/apoorvalal",
-    "https://ch.linkedin.com/in/sergio-ronchel-salas-b85b81223/es",
-    "https://it.linkedin.com/in/raffaele-giammetti-9549bb123"
+    "https://www.linkedin.com/posts/inclusive-productivity-network_super-interesting-europe-falling-behind-activity-7430704661692817409-G78-",
+    "https://pe.linkedin.com/posts/european-central-bank_mergers-are-a-useful-tool-for-banks-to-refocus-activity-7022595342932058113-t4NF",
+    "https://pr.linkedin.com/posts/jonathan-hambur-733a02106_abstract-for-rdp-2023-02-did-labour-market-activity-7036971155471167488-sX6z",
+    "https://economicgraph.linkedin.com/workforce-data",
+    "https://uk.linkedin.com/posts/bank-of-lithuania_productivity-enhancing-reallocation-during-activity-6960543532814065664-H-CN",
+    "https://www.linkedin.com/posts/inclusive-productivity-network_super-interesting-multinational-firms-activity-7356420193528467458-hLoz",
+    "https://jp.linkedin.com/pulse/beyond-bubbles-proof-life-jp-morgan-chase-when-worlds-kevin-p-wren-kixze?tl=ja"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 20,
+ "runs": 21,
  "first_researched_at": "2026-11-05T17:51:10.008965+00:00"
 }

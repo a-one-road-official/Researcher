@@ -1,0 +1,474 @@
+{
+ "name": "福岡造船福岡協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T06:11:07.888980+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "〃 岸 本 武 司 新日本海重工業協力事業協同組合 副理事長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 石 森 将 志 旭洋造船株式会社協力会 会長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 木 下 康 彦 福岡造船株式会社長崎協力会 会長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 増 尾 初 則 南日本造船協力事業協同組合 理事長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.fukuzo.co.jp/companyprofile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/fukuokazosen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HlsJCi--w_Y",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fukuzo.co.jp/companyprofile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp77432/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/fukuokazosen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vdhU8TBnWWc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fukuzo.co.jp/companyprofile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1xGOEtmjr8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://uminohi.jp/eventreport/fukuoka_shinsuishiki_0911/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkan.co.jp/articles/view/469224",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gbalb.com/industry/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/read0162740/published_papers/22863149/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "http://library.jsce.or.jp/jsce/open/00039/201605_no53/pdf/38-06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fukuzo.co.jp/companyprofile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NFTG-FeSRsw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.classnk.or.jp/hp/ja/hp_pressrelease.aspx?id=9582&layout=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/fukuokazosen/reels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fukuoka-fg.com/en/files/items/11798/File/ffg_201610.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://financialcity.fukuoka.jp/en/companies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HlsJCi--w_Y",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fukuzo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "福岡造船福岡協力会",
+   "results": [
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "https://www.instagram.com/fukuokazosen/",
+    "https://www.dens.co.jp/works/office/202008193252/",
+    "https://blog.canpan.info/nichizoukyou/archive/1059",
+    "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "https://job.mynavi.jp/27/pc/search/corp77432/outline.html",
+    "https://www.youtube.com/watch?v=x1xGOEtmjr8",
+    "https://blog.canpan.info/nichizoukyou/archive/1001",
+    "https://www.fukuzo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社福岡造船福岡協力会",
+   "results": [
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "https://www.dens.co.jp/works/office/202008193252/",
+    "https://www.instagram.com/fukuokazosen/",
+    "https://blog.canpan.info/nichizoukyou/archive/1059",
+    "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "https://job.mynavi.jp/27/pc/search/corp77432/outline.html",
+    "https://baike.baidu.com/ja/item/%E7%A6%8F%E5%B2%A1%E9%80%A0%E8%88%B9/6265399",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__00009936279/-oc__04L/",
+    "https://www.fukuzo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "福岡造船福岡協力会 株式会社",
+   "results": [
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "https://www.fukuzo.co.jp/",
+    "https://www.instagram.com/fukuokazosen/",
+    "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E9%80%A0%E8%88%B9",
+    "https://job.mynavi.jp/27/pc/search/corp77432/outline.html",
+    "https://www.dens.co.jp/works/office/202008193252/",
+    "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "https://www.agsc.co.jp/ags-media/21311/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__00009936279/-oc__04L/",
+    "https://ja.wikipedia.org/wiki/ふくおか渡辺造船所"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "福岡造船福岡協力会 日本 導入",
+   "results": [
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "https://www.instagram.com/fukuokazosen/",
+    "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "https://www.youtube.com/watch?v=HlsJCi--w_Y",
+    "https://www.instagram.com/reel/DNfQOb6SOws/?hl=ja",
+    "https://www.mlit.go.jp/report/press/kaiji05_hh_000337.html",
+    "https://www.lnews.jp/2023/04/p0407303.html",
+    "https://www.kaijipress.com/news/old/2019/03/126655/",
+    "https://blog.canpan.info/nichizoukyou/archive/1059",
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "福岡造船福岡協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "https://job.mynavi.jp/27/pc/search/corp77432/outline.html",
+    "https://www.instagram.com/fukuokazosen/",
+    "https://www.youtube.com/watch?v=vdhU8TBnWWc",
+    "https://www.classnk.or.jp/hp/ja/hp_pressrelease.aspx?id=9582&layout=1",
+    "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "https://baike.baidu.com/ja/item/%E7%A6%8F%E5%B2%A1%E9%80%A0%E8%88%B9/6265399",
+    "https://www.fukuzo.co.jp/",
+    "https://www.agsc.co.jp/ags-media/21311/",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "福岡造船福岡協力会 Japan",
+   "results": [
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "https://www.youtube.com/watch?v=x1xGOEtmjr8",
+    "https://uminohi.jp/eventreport/fukuoka_shinsuishiki_0911/",
+    "https://www.instagram.com/fukuokazosen/",
+    "https://www.classnk.or.jp/hp/ja/hp_pressrelease.aspx?id=9582&layout=1",
+    "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "https://www.dens.co.jp/works/office/202008193252/",
+    "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E9%80%A0%E8%88%B9",
+    "https://ja.wikipedia.org/wiki/ふくおか渡辺造船所"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "福岡造船福岡協力会 manufacturing customer case study",
+   "results": [
+    "https://www.nikkan.co.jp/articles/view/469224",
+    "https://gbalb.com/industry/manufacturing/",
+    "https://researchmap.jp/read0162740/published_papers/22863149/attachment_file.pdf",
+    "http://library.jsce.or.jp/jsce/open/00039/201605_no53/pdf/38-06.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/20j003.pdf",
+    "https://www.khi.co.jp/history/pdf/100history_03.pdf",
+    "https://kobe-ipc.or.jp/wp-content/uploads/2022/09/pdf-jtech-made-in-kobe-part-5.pdf",
+    "https://www.nedo.go.jp/content/800026061.pdf",
+    "https://www.slideshare.net/slideshow/entrepreneurship-textbook-vol1/7559948",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "福岡造船福岡協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "https://www.youtube.com/watch?v=NFTG-FeSRsw",
+    "https://www.classnk.or.jp/hp/ja/hp_pressrelease.aspx?id=9582&layout=1",
+    "https://www.instagram.com/fukuokazosen/reels/",
+    "https://gcfukuoka.com/searchsupportprograminfukuoka",
+    "https://www.youtube.com/watch?v=zxu66NKFVZ4",
+    "https://www.jcr.co.jp/download/e471bbf2f22d2e42b1ea5bfb7e7c720c2c2bc4b2bafb15cc5a/22d1637.pdf",
+    "https://www.city.fukuoka.lg.jp/keizai/kyoryoku/shisei/kokusaikoukenbijinesutenkaipurattofo-mu.html",
+    "https://www.fukuzo.co.jp/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "福岡造船福岡協力会 founded funding employees revenue",
+   "results": [
+    "https://www.fukuoka-fg.com/en/files/items/11798/File/ffg_201610.pdf",
+    "https://financialcity.fukuoka.jp/en/companies.html",
+    "https://www.youtube.com/watch?v=HlsJCi--w_Y",
+    "https://www.fukuzo.co.jp/",
+    "https://www.kraftia.co.jp/en/profile/img/brochure_2023.pdf",
+    "https://www.classnk.or.jp/hp/en/hp_pressrelease.aspx?id=9582&layout=1",
+    "https://www.mlit.go.jp/en/report/press/content/002012307.pdf",
+    "https://www.fsa.go.jp/internationalfinancialcenter/sz/en/fukuoka.html",
+    "https://www.youtube.com/watch?v=NFTG-FeSRsw",
+    "https://www.linkedin.com/jobs/大西造船関連工業協同組合-founded-funding-employees-revenue-jobs"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:note.com 福岡造船福岡協力会",
+   "results": [
+    "https://note.com/cajs_official/n/n2893f1e9314a",
+    "https://note.com/cajs_official/n/n51f741a34afc",
+    "https://note.com/duhduhduhdadada/n/nb34e6691cbd9",
+    "https://note.com/staff_manzoku/n/nd9e7a341d95f",
+    "https://note.com/osugisugihara/n/naf5befa4bb78",
+    "https://note.com/saga_iju_kigyo/n/n191969309538",
+    "https://note.com/tebaichiro/n/n55be01ad901b",
+    "https://note.com/trave_japan/n/ne42acd21708a",
+    "https://note.com/yoshikawa_k/n/n524a006cdb83",
+    "https://blog.canpan.info/nichizoukyou/archive/1001"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:x.com 福岡造船福岡協力会",
+   "results": [
+    "https://x.com/TwitFukuoka/status/2089130785873989697",
+    "https://x.com/kanoda/status/2119086848358420752",
+    "https://x.com/kanoda/status/2089140685916262853",
+    "https://x.com/NamsKyudai",
+    "https://x.com/inokuchi_fs",
+    "https://x.com/kaijipr",
+    "https://x.com/USConsFukuoka",
+    "https://x.com/Naikakukanbo",
+    "https://x.com/ZWSOFT_JAPAN",
+    "https://blog.canpan.info/nichizoukyou/archive/1001"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com 福岡造船福岡協力会",
+   "results": [
+    "https://www.linkedin.com/company/23483/",
+    "https://jp.linkedin.com/in/yugo-wakabayashi-6b5687316",
+    "https://jp.linkedin.com/jobs/view/planning-success-partner-at-straumann-group-4495425270",
+    "https://au.linkedin.com/in/jumon-jumon-7623a1117",
+    "https://fj.linkedin.com/in/rigamoto-fotfiri-a83b44151",
+    "https://jp.linkedin.com/in/hiroki-k-84b57b249",
+    "https://jp.linkedin.com/in/fuminori-yanagimoto-63b975145",
+    "https://jp.linkedin.com/in/suzuki-takahiro-3b523a99",
+    "https://jp.linkedin.com/in/%E6%B3%B0%E6%9C%8B-%E6%B2%B3%E6%9D%91-565b8627b",
+    "https://jp.linkedin.com/in/tatsuhito-matsukusa"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com 福岡造船福岡協力会",
+   "results": [
+    "https://www.facebook.com/729443170574815",
+    "https://www.facebook.com/179002102219481",
+    "https://www.facebook.com/kinkikaiji/posts/%E6%97%A5%E6%9C%AC%E6%B5%B7%E4%BA%8B%E6%96%B0%E8%81%9E-%E9%9B%BB%E5%AD%90%E7%89%88-2026%E5%B9%B407%E6%9C%8823%E6%97%A5-%E3%83%87%E3%82%A4%E3%83%AA%E3%83%BC%E7%89%885%E9%9D%A2-%E3%82%88%E3%82%8A-2026%E5%B9%B4%E6%B5%B7%E3%81%AE%E6%97%A5%E6%B5%B7%E4%BA%8B%E9%96%A2%E4%BF%82%E5%8A%9F%E5%8A%B4%E8%80%85%E5%9B%BD%E5%9C%9F%E4%BA%A4%E9%80%9A%E5%A4%A7%E8%87%A3%E8%A1%A8%E5%BD%B0%E5%8F%97%E8%B3%9E%E8%80%85%E6%95%AC%E7%A7%B0%E7%95%A5-%E6%B5%B7%E9%81%8B%E9%96%A2%E4%BF%82-%E6%96%B0%E6%BD%9F%E5%86%85%E8%88%AA%E6%B5%B7%E9%81%8B%E7%B5%84%E5%90%88%E7%90%86%E4%BA%8B%E6%9D%BE/1479735027525049/",
+    "https://www.facebook.com/soichiro.miyagawa/posts/r7211%E3%81%BE%E3%81%A7%E3%81%AE%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A-2%E6%9C%884%E6%97%A5%E3%81%8B%E3%82%892%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%81%8C%E9%96%8B%E4%BC%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AA%E3%81%8B%E3%81%AA%E3%81%8B%E6%8A%95%E7%A8%BF%E3%81%A7%E3%81%8D%E3%81%9A%E3%81%AB%E7%94%B3%E3%81%97%E8%A8%B3%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93-2%E6%9C%887%E6%97%A5%E3%81%AF%E7%A6%8F%E5%B2%A1%E7%9C%8C%E9%98%B2%E8%A1%9B%E8%AD%B0%E5%93%A1%E9%80%A3%E7%9B%9F%E4%B8%BB%E5%82%AC%E3%81%AE%E9%98%B2%E8%A1%9B%E9%96%A2%E4%BF%82%E5%9B%A3%E4%BD%93%E5%90%8D%E5%88%BA%E4%BA%A4%E6%8F%9B%E6%87%87%E8%AB%87/9109653479117170/",
+    "https://www.facebook.com/fumi.iwasaki.77/",
+    "https://www.facebook.com/100064532988608/videos/%E6%9C%AC%E8%88%B9%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%81%AB%E3%82%88%E3%82%8Bma%E7%B1%B3%E6%B0%B4%E5%88%87%E3%82%8A%E4%BD%9C%E6%A5%AD/302916311376068/",
+    "https://www.facebook.com/shinsuisuishin2016/posts/%E6%94%AF%E9%8B%BC%E5%88%87%E6%96%AD%E3%81%A7%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%91%E3%83%B3%E3%81%8C%E5%89%B2%E3%82%8C%E3%81%A6%E9%80%B2%E6%B0%B4-%E4%BD%90%E4%BC%AF%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%AE%E8%88%B9%E3%82%88%E3%81%8C%E3%82%93%E3%81%B0%E3%82%8C20261110-%E9%80%B2%E6%B0%B4%E5%BC%8F-%E9%80%A0%E8%88%B9-%E4%BD%90%E4%BC%AF%E5%B8%82-%E7%94%A3%E6%A5%AD%E8%A6%B3%E5%85%89/1546535044167075/",
+    "https://www.facebook.com/usufuku/videos/%E7%AC%AC%E4%B8%83%E6%98%AD%E7%A6%8F%E4%B8%B8%E5%AE%AE%E5%9F%8E%E7%9C%8C%E9%80%A0%E8%88%B9%E9%89%84%E5%B7%A5%E3%82%88%E3%82%8A%E3%82%B9%E3%83%A0%E3%83%BC%E3%82%BA%E3%81%AB%E4%B8%8B%E6%9E%B6%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%94%E5%8D%94%E5%8A%9B%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E7%9A%86%E6%A7%98%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E3%82%BF%E3%82%B1%E3%83%A4%E3%83%9E/1228170422142555/",
+    "https://blog.canpan.info/nichizoukyou/archive/1001",
+    "https://www.fukuzo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "福岡造船福岡協力会 note 社長",
+   "results": [
+    "https://note.com/cajs_official/n/n2893f1e9314a",
+    "https://www.fukuzo.co.jp/companyprofile/",
+    "https://www.instagram.com/p/Cp_rdyEu29j/",
+    "https://www.instagram.com/reel/DIBRLQRSfYH/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_202306.pdf",
+    "https://www.youtube.com/watch?v=NFTG-FeSRsw",
+    "https://note.com/cajs_official/m/ma789c97c22ae/hashtag/%E9%80%A0%E8%88%B9%E6%89%80",
+    "https://www.fukuoka-fg.com/files/items/11236/File/200911_all.pdf",
+    "https://www.agsc.co.jp/ags-media/21311/",
+    "https://www.fukuzo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "福岡造船福岡協力会 X 投稿",
+   "results": [
+    "https://www.instagram.com/reel/DfgjUD1kV0F/",
+    "https://www.youtube.com/watch?v=COgMG5yXrvc",
+    "https://x.com/kaijipr/status/2128311340167221310",
+    "https://www.fukuzo.co.jp/category/topics/page/4/",
+    "https://www.youtube.com/channel/UCH-oBbdMw1dt9_AW69hR1-g",
+    "https://www.instagram.com/fukuokazosen/",
+    "https://twitter.com/take_all_a/status/1724411872613666971",
+    "https://www.instagram.com/reel/DGXlx-2TYE8/",
+    "https://www.youtube.com/watch?v=bxqB3chHvPE",
+    "https://x.com/hashtag/福岡造船"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

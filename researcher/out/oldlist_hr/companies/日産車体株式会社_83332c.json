@@ -1,0 +1,857 @@
+{
+ "name": "日産車体株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T07:06:07.074245+00:00",
+ "official_url": "https://nissan-shatai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社 所在地",
+    "value": "日本 〒 254-8610 神奈川県 平塚市 堤町 2番1号 （湘南工場第2地区） 北緯35度20分17.3秒 東経139度21分33.5秒 ﻿ / ﻿ 北緯35.338139度 東経139.359306度 ﻿ / 35.338139; 139.359306 座標 : 北緯35度20分17.3秒 東経139度21分33.5秒 ﻿ / ﻿ 北緯35.338139度 東経139.359306度 ﻿ / 35.338139; 139.359306",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1949年 4月1日",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "連結: 2153億5900万円 単独: 2072億3300万円 （2022年3月期） [ 1 ]",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "連結: 4016人 単独: 1730人 （2022年3月31日現在） [ 1 ]",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "主要 株主",
+    "value": "日産自動車 50.00% エムエルアイ フォークライアントジェネラル オムニノンコラテラルノントリーティーピービー 15.57% ゴールドマンサックスインターナショナル 5.88% イーシーエム エムエフ 5.30% 日産車体取引先持株会 2.03% （2019年3月31日現在） [ 1 ]",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "「エルグランド」が2026-2027「日本カー・オブ・ザ・イヤー」を受賞",
+    "url": "https://www.nissan-shatai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「エルグランド」が2026-2027日本自動車殿堂において「カーオブザイヤー」を受賞",
+    "url": "https://www.nissan-shatai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「Japan Mobility Show Bizweek 2026」出展概要を発表",
+    "url": "https://www.nissan-shatai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "12年） - 「日本航空工業」設立",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "により、「日本國際航空工業」が誕生",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "2月 - 日本國際航空工業を「日國工業」へ改称",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "7月 - 日本初の超",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和46年）6月 - 「日産車体株式会社」に商号変更",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "日産自動車株式会社『2022年3月期決算（2021年4月1日 - 2022年3月31日）有価証券報告書』（レポート）2022年6月23日",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "Financial data sourced from official Japanese regulatory disclosures",
+    "url": "https://hachiquant.com/companies/7222/financials",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所などの適時開示情報（上場企業など）、官報、WEBサイト上の電子公告などに（未上場企業など）、過去に公開された、財務諸表、計算書類、決算公告などの決算書の数値データを、5つのグラフと表に作成",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "日本方式での会計基準、IFRS国際会計基準、決算公告など、その会計方式により、公開されている項目に違いがあります",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "●日産東京販売ホールディングスの売上高と業績推移と決算（コチラをクリック）",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "日産東京販売ホールディングス 売上と財務、決算の業績推移をグラフで分析 2026",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度（2027年3月期）第2四半期の決算概況〔日本基準〕",
+    "url": "https://www.nissan-shatai.co.jp/IR/ACHIEVEMENT/OUTLOOK/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "このような環境において、当社が日産自動車株式会社から受注しております自動車の売上台数は、主に今年４月に生産を開始した「新型エルグランド」の増加等により、前年同期と比べ9.2％増加の80,101台となりました",
+    "url": "https://www.nissan-shatai.co.jp/IR/ACHIEVEMENT/OUTLOOK/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）（PDF：",
+    "url": "https://www.nissan-shatai.co.jp/IR/ACHIEVEMENT/OUTLOOK/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体(7222) に潜むマグマ｜エフェッシモの保有と親会社の苦境が交差する「親子上場解消」Xデーの行方｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではあまり馴染みがありませんが、中東地域においてパトロールは「砂漠の王」として絶対的なブランド力を誇ります",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "特に日本国内では、Eコマースの拡大に伴い、こうした小型商用車の重要性は増しています",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "旧村上ファンドの出身者が設立した、日本を代表するアクティビストファンドです",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日本政府は、PBR1倍割れ企業や親子上場の解消に対して強い是正圧力をかけています",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "これは**「親子上場という日本の株式市場の構造的歪み」",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体は、そんな投資家にふさわしい、日本市場に残された数少ないディープバリュー株の一つと言えるでしょう",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体株式会社（7222） ★3.2 新型車で利益回復、親会社依存と工場転換をどう見るか｜AIによる個別株情報分析室",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体株式会社（7222） ★3.2 新型車で利益回復、親会社依存と工場転換をどう見るか",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日産車体｜企業情報｜企業情報トップ — 日産車体は、1949年、鉄道車両および自動車の車体製作メーカーとしてスタートし、1951年より日産グループの一員として日産ブランドのクルマづくりを担い続けてきました。現在では、日産ブランドのLCV・MPVを核として、開発から生産まで、全社一体となってグローバルのお客さまに高品質な ...",
+    "url": "https://www.nissan-shatai.co.jp/COMPANY/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体ホームページ — 神奈川県平塚市。日産車体は、開発から生産までを担う完成車メーカーとして、キャラバンやエルグランド、NV200のほか、救急車などの特装車両の架装、多種多様な商品を国内外にお届けしております。",
+    "url": "https://www.nissan-shatai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体 - Wikipedia — 日産車体株式会社 （にっさんしゃたい、 英: NISSAN SHATAI CO., LTD.）は、 神奈川県 平塚市 に本社を置く、 日産自動車 グループの完成車メーカー [2]。 春光グループ の春光会の会員企業である [3]。プラントコードは「X」。 前身は 1937年 創立の 日本航空工業 （1941年 には合併により 日本国際航空 ...",
+    "url": "https://ja.wikipedia.org/wiki/日産車体",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体｜企業情報｜会社概要 - nissan-shatai.co.jp — 会社概要 日産車体は、1949年、鉄道車両および自動車の車体製作メーカーとしてスタートし、1951年より日産グループの一員として日産ブランドのクルマづくりを担い続けてきました。現在では、日産ブランドのLCV・MPVを核として、開発から生産まで、全社一体となってグローバルのお客さまに ...",
+    "url": "https://www.nissan-shatai.co.jp/COMPANY/COMPANY/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体コンピュータサービス株式会社 — 私たちは、日産グループのグローバルなクルマづくりをIT技術で支える企業です。 自動車生産の基盤となる生産管理システムの 開発・保守/運用の事業を通じて、 お客様の実現したいことを、想像力とIT技術をもって高い次元で提供していきます。",
+    "url": "https://www.ncs-net.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "NISSAN SHATAI (7222) 日産車体 — Income statement, balance sheet .... — Jun 23, 2026 · NISSAN SHATAI (7222) 日産車体: FY2025 revenue ¥403.8B (+15.2% YoY), net income to owners ¥6.9B (J-GAAP). From official Japanese filings.",
+    "url": "https://hachiquant.com/companies/7222/financials",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体 売上/利益/業績推移の決算グラフで経営分析 | グラフで決算 — Sep 18, 2026 · 数字のみの財務諸表をグラフに変換。売上、利益、総資産、保有する現金と有利子負債（借金）、内部留保を同じ縮尺で並べて、かんたんに決算を確認できます。日産自動車の関連会社である、日産車体、2018年3月までの通期本決算の、業績の推移や財務を紹介。",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体｜業績・財務情報｜直近の決算概況 — Nov 11, 2026 · 直近の決算概況 2026年11月11日 更新 2026年度（2027年3月期）第2四半期の決算概況〔日本基準〕 当中間連結会計期間における我が国経済は、雇用情勢や所得環境の改善から個人消費が持ち直し傾向にあり、景気は緩やかに回復しました。当社グループを取り巻く環境は、主に中東情勢不安を始めと ...",
+    "url": "https://www.nissan-shatai.co.jp/IR/ACHIEVEMENT/OUTLOOK/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体｜投資家の皆様へ｜決算関連資料 — Nov 11, 2026 · ≪訂正資料≫ 2004年3月期 第1四半期業績の概況 (連結)の一部訂正（PDF： 31KB） PDF ファイルをご覧頂くにはADOBE®READER™が必要です。",
+    "url": "https://www.nissan-shatai.co.jp/IR/LIBRARY/FINANCIAL/index.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "1961年10月2日上場",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和36年） - 新日国工業が東証・大証一部上場",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "閉鎖後、子会社の",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "1961年上場の企業",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所などの適時開示情報（上場企業など）、官報、WEBサイト上の電子公告などに（未上場企業など）、過去に公開された、財務諸表、計算書類、決算公告などの決算書の数値データを、5つのグラフと表に作成",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "関係会社（親会社 子会社など）・類似、競合会社など",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体(7222) に潜むマグマ｜エフェッシモの保有と親会社の苦境が交差する「親子上場解消」Xデーの行方｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体(7222) に潜むマグマ｜エフェッシモの保有と親会社の苦境が交差する「親子上場解消」Xデーの行方",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "多くの投資家は、日産車体を単なる「日産の子会社」「下請け工場」程度にしか認識していません",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "キャッシュが欲しい親会社、価値向上を求めるアクティビスト、そして解消圧力が強まる親子上場",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体は、神奈川県平塚市に本社を置く日産自動車の連結子会社です",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "この「親会社の弱体化」は、通常であれば子会社にとってネガティブ材料です",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "のようなポジションだが、トヨタグループほど完全な親子一体化（完全子会社化）が進んでいない",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "この「上場子会社」という中途半端なポジションが、東証や経産省が進めるコーポレートガバナンス改革の標的となっています",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "シナリオA：日産自動車による完全子会社化（TOB）",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": ": 株式交換による完全子会社化、あるいは日産車体の持つ現金を配当として吸い上げた後での安価なTOB",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "可能性は低いですが、日産自動車が資産のスリム化のために、日産車体の株式の一部を商社や他のファンドに売却する、あるいは日産車体九州の工場設備だけを日産本体が買い取り、上場企業としての日産車体は「抜け殻」にして清算する（一種のスクイーズアウト）パターンです",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "2. 上場廃止基準と流動性",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "東証のプライム市場維持基準（流通株式比率）に抵触するリスクがあり、これが強制的な上場廃止や市場区分変更につながる可能性があります",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "もっとも、これが親子上場解消のトリガーになるため、一概にネガティブとは言えません",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日本政府は、PBR1倍割れ企業や親子上場の解消に対して強い是正圧力をかけています",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": ": Not meaningful: the base period is a loss or zero, or the figure swung from a profit to a loss.",
+    "url": "https://hachiquant.com/companies/7222/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Other Comprehensive Income",
+    "url": "https://hachiquant.com/companies/7222/financials",
+    "pass": 3
+   },
+   {
+    "quote": "YoY Change compares each period with the same period a year earlier. A full year's change uses the prior year as that year's own report restates it (cells marked R), so it can differ from the change between the two columns as filed.",
+    "url": "https://hachiquant.com/companies/7222/financials",
+    "pass": 3
+   },
+   {
+    "quote": "FY2025 (Mar 2026) runs Apr 1, 2025 – Mar 31, 2026.",
+    "url": "https://hachiquant.com/companies/7222/financials",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報(Company profile)",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   },
+   {
+    "quote": "損益計算書 / Profit and loss statement",
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "日産車体 (7222) に潜むマグマ｜エフェッシモの保有と親会社の苦境が... Jan 3, 2026 · 日産車体（7222）です。 多くの投資家は、日産車体を単なる「日産の子会社」「下請け工場」程度にしか認識していません。 しかし、財務諸表と株主構成を深く読み解くと、そこには驚くべき**「歪み」**が存在していることに気づきます。",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体株式会社（7222） ★3.2 新型車で利益回復、親会社依存と工場... Oct 8, 2026 · 日産車体株式会社（7222） ★3.2 新型車で利益回復、親会社依存と工場転換をどう見るか AIによる個別株情報分析室 2026年10月8日 00:53 ¥150/月〜",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "日産車体(7222) に潜むマグマ｜エフェッシモの保有と親会社の苦境が交差する「親子上場解消」Xデーの行方｜日本個別株デューデリジェンスセンター",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体(7222) に潜むマグマ｜エフェッシモの保有と親会社の苦境が交差する「親子上場解消」Xデーの行方",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "市場が日産自動車（7201）の業績下方修正と構造改革のニュースに揺れる中、その足元で不気味なほどの静寂を保っている銘柄があります。日産車体（7222）です。",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "多くの投資家は、日産車体を単なる「日産の子会社」「下請け工場」程度にしか認識していません。しかし、財務諸表と株主構成を深く読み解くと、そこには驚くべき**「歪み」**が存在していることに気づきます。",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "親会社である日産自動車が、北米市場での苦戦や中国市場での販売減により、9000人の人員削減を含む緊急のコスト削減策を迫られている今、日産車体という存在は、日産グループにとって「最後の聖域」であり、同時に「最も扱いづらい火種」となりつつあります。",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "なぜなら、日産車体は時価総額を上回るほどの",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "膨大なネットキャッシュ（実質無借金）を抱え込んでいるにもかかわらず、PBR（株価純資産倍率）は1倍を大きく割り込み、そしてその大株主には、あの「物言う株主」として知られるエフェッシモ・キャピタル・マネージメント",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "親会社の苦境は、これまで膠着していた事態を動かす最大のトリガーになり得ます。キャッシュが欲しい親会社、価値向上を求めるアクティビスト、そして解消圧力が強まる親子上場。これら全ての要素が交差する「Xデー」は近づいています。",
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体株式会社（7222） ★3.2 新型車で利益回復、親会社依存と工場転換をどう見るか｜AIによる個別株情報分析室",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体株式会社（7222） ★3.2 新型車で利益回復、親会社依存と工場転換をどう見るか",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   },
+   {
+    "quote": "本稿は 有償の生成AIを活用して作成したレポートです。掲載データは企業 IR 資料などをもとにまとめました。必ず元データもご確認ください。10年以上の長期投資を前提に評価するよう、2026年6月に評価基準を見直しております。",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   },
+   {
+    "quote": "本ページをご覧いただき、ありがとうございます。実験的に始めた記事作成です…",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   },
+   {
+    "quote": "本プロジェクトをご支援いただける方用のプランです。",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   },
+   {
+    "quote": "限定コンテンツを閲覧いただけます。過去掲載記事が増えてきたため、過去の全記事について、一覧表示と絞り込みができるページもご利用いただけます（掲示板をご覧ください）",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   },
+   {
+    "quote": "サポーターズプランの全機能に加え、本プランでは米国株およびJ-REITの分析記事も提供。Note掲載前の未公開記事も閲覧可。二重課金を防ぐため、すでにサポーターズプランに参加いただいている方は、既存プランを解約した上でご参加ください。どうぞよろしくお願いいたします。",
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "日産車体（株） - LinkedIn 日産車体（株） | 31 followers on LinkedIn. 日産車体（株） Motor Vehicle Manufacturing 平塚市堤町, 神奈川県 31 followers",
+    "url": "https://www.linkedin.com/company/日産車体（株）",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体コンピュータサービス（株） | LinkedIn 日産車体コンピュータサービス（株） 情報サービス 平塚市、神奈川県 2人のフォロワー",
+    "url": "https://jp.linkedin.com/company/日産車体コンピュータサービス（株）",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤 友樹 - 日産車体（株） | LinkedIn 日産車体（株） · 職歴: 日産車体（株） · 場所: 神奈川県。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで佐藤 友樹さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/友樹-佐藤-a39210192",
+    "pass": 3
+   },
+   {
+    "quote": "川田 大 - 日産車体 - 開発担当者 | LinkedIn神田 一 - 日産車体株式会社 - 部長 | LinkedIn新原 徹 - 日産車体（株） - プロジェクトエンジニア | LinkedIn日産は、経営再建計画Re:Nissanの一環として、日本国内における車両生... 日産車体 - 開発担当者 · 職歴: 自動車開発 · 学歴: 日本大学 · 場所: 神奈川区 · LinkedInのつながり5人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで川田 大さんのプロフィールを閲覧しましょう。 日産車体株式会社 - 部長 · 職歴: 日産車体株式会社 · 学歴: 法政大学 · 場所: 神奈川県 · LinkedInのつながり199人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで神田 一さんのプロフィールを閲覧しましょ",
+    "url": "https://jp.linkedin.com/in/大-川田-61a446163",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FacebookFairlady Z32 Proshop Zone(ｾﾞｯﾄﾜﾝ) | Sagamihara-shi Kanagawa日産車体生産ライン・レタスの水耕栽培を視察... - 連合神奈川（日本...カナロコ by 神奈川新聞 - 日産車体、湘南工場「売却しない」 部品生...平塚が大好き | 日産は子会社「日産車体」の湘南工場（同県平塚市）を...日産車体株式会社（本社：神奈川県平塚市堤町、社長：吉村... - レス...Nissan - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. 4 days ago · 本日午前中、日産車体",
+    "url": "https://www.facebook.com/NissanShataiJP/",
+    "pass": 3
+   },
+   {
+    "quote": "日産車体生産ライン・レタスの水耕栽培を視察... - 連合神奈川（日本... Nov 23, 2025 · 日産車体生産ライン・レタスの水耕栽培を視察 11月18日（火）に日産車体湘南工場の生産ライン と障がい者の雇用促進として取組んでいるレタスの水 耕栽培を見学させていただきました。",
+    "url": "https://www.facebook.com/rengo.kanagawa/posts/日産車体生産ラインレタスの水耕栽培を視察１１月１８日火に日産車体湘南工場の生産ラインと障がい者の雇用促進として取組んでいるレタスの水耕栽培を見学させていただきま/1351804466742453/",
+    "pass": 3
+   },
+   {
+    "quote": "カナロコ by 神奈川新聞 - 日産車体、湘南工場「売却しない」 部品生... 日産車体、湘南工場「売却しない」 部品生産で存続 図る、併設機能も維持へ https://www.kanaloco.jp/news/economy/article- 1219782.html 日産自動車の子会社である日産車体が、2026年度末で 車両生産を打ち切る湘南工場（平塚市）について「売 却しない」と社内外に説明 ...",
+    "url": "https://www.facebook.com/KanagawaShimbun/posts/日産車体湘南工場売却しない-部品生産で存続図る併設機能も維持へhttpswwwkanalocojpnewseconomyarticle-1219782html日/1432914722174022/",
+    "pass": 3
+   },
+   {
+    "quote": "平塚が大好き | 日産は子会社「日産車体」の湘南工場（同県平塚市）を... May 16, 2025 · 日産は子会社「日産車体」の湘南工場（同県平塚市） を閉鎖する方向で調整！ とのニュース平塚市の経済悪化するじゃん？ 平野佐智子 and 112 others 113",
+    "url": "https://www.facebook.com/groups/hiratsuka.love/posts/3161452087340123/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#日産車体 - Search / X See posts about #日産車体 on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/日産車体",
+    "pass": 3
+   },
+   {
+    "quote": "日産神奈川 on X: \"【#日産車フェア in 湘南】 日産車体 本社・湘南工... Nov 24, 2026 · 【#日産車フェア in 湘南】 日産車体 本社・湘南工場 で日産のお祭りを開催！ 豊富な展示車・試乗車をご用意！会場では商談会を開催します。 #新型エルグランド 全色展示！ #新型キックス をはじめとする魅力的な日産車が勢ぞろい！ #パトロールnismo などここでしか見られない特別車両を展示 ...",
+    "url": "https://x.com/nissankanagawa/status/2125061863062860232",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nissan-shatai.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nissan-shatai.co.jp/COMPANY/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissan-shatai.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%A3%E8%BB%8A%E4%BD%93",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissan-shatai.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nissan-shatai.co.jp/COMPANY/COMPANY/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ncs-net.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.publicissapient.com/content/dam/ps-rebrand/work/nissan/Case_Study_Nissan_Transfo.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/siemens-plm/case-study/nissan-motor-company-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.publicissapient.com/?utm_source=ps-knowledge",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forrester.com/report/Case-Study-Nissan-Trans-forms-CX-And-EX--Through-Seven-Customer-Journeys/RES161918",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nebius.com/nebius-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://corpdigest.com/company/nissan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hachiquant.com/companies/7222/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gurafu.net/jpn/nissan-shatai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissan-shatai.co.jp/IR/ACHIEVEMENT/OUTLOOK/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/日産車体（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/日産車体コンピュータサービス（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/友樹-佐藤-a39210192",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/大-川田-61a446163",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NissanShataiJP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rengo.kanagawa/posts/日産車体生産ラインレタスの水耕栽培を視察１１月１８日火に日産車体湘南工場の生産ラインと障がい者の雇用促進として取組んでいるレタスの水耕栽培を見学させていただきま/1351804466742453/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KanagawaShimbun/posts/日産車体湘南工場売却しない-部品生産で存続図る併設機能も維持へhttpswwwkanalocojpnewseconomyarticle-1219782html日/1432914722174022/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/hiratsuka.love/posts/3161452087340123/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/日産車体",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nissankanagawa/status/2125061863062860232",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日産車体 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "日産車体 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nissan-shatai.co.jp/COMPANY/index.html",
+    "https://www.nissan-shatai.co.jp/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日産車体 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日産車体",
+    "https://www.nissan-shatai.co.jp/",
+    "https://www.nissan-shatai.co.jp/COMPANY/COMPANY/index.html",
+    "https://www.ncs-net.co.jp/",
+    "https://www.nissan.co.jp/",
+    "https://www.nissan-global.com/JP/",
+    "https://www.nissan.co.jp/CARLINEUP/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日産車体 manufacturing customer case study",
+   "results": [
+    "https://www.publicissapient.com/content/dam/ps-rebrand/work/nissan/Case_Study_Nissan_Transfo.pdf",
+    "https://www.casestudies.com/company/siemens-plm/case-study/nissan-motor-company-customer-case-study",
+    "https://knowledge.publicissapient.com/06/Case_Study_Nissan_Transfo-pdf.html",
+    "https://www.forrester.com/report/Case-Study-Nissan-Trans-forms-CX-And-EX-+Through-Seven-Customer-Journeys/RES161918",
+    "https://www.scribd.com/document/733816760/Case-Study-Nissan-Transforms-CX-and-EX-Through-Seven-Customer-Journeys",
+    "https://business.adobe.com/customer-success-stories/nissan-case-study.html",
+    "https://mitsloan.mit.edu/teaching-resources-library/nissan-motor-company-ltd-building-operational-resiliency"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日産車体 white label OR reseller OR partner program",
+   "results": [
+    "https://nebius.com/nebius-partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.ninjaone.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日産車体 founded funding employees revenue",
+   "results": [
+    "https://corpdigest.com/company/nissan",
+    "https://hachiquant.com/companies/7222/financials",
+    "https://gurafu.net/jpn/nissan-shatai",
+    "https://www.nissan-shatai.co.jp/IR/ACHIEVEMENT/OUTLOOK/index.html",
+    "https://www.nissan-shatai.co.jp/IR/LIBRARY/FINANCIAL/index.html",
+    "https://www.nissan-global.com/EN/COMPANY/OVERVIEW/",
+    "https://jp-filings.com/en/companies/7222"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日産車体",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/n2684ed9782b4",
+    "https://note.com/pocoa_420/n/n2b5d8648a5ab",
+    "https://money.note.com/rankings/自動車部品/market_cap_desc",
+    "https://money.note.com/rankings/自動車/market_cap_desc",
+    "https://note.com/ibanker/n/n35064ec7199b",
+    "https://note.com/arto_note/n/na2dda86ede52",
+    "https://note.com/misa_matsuzawa/n/n996c97c5ed9a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日産車体",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 日産車体",
+   "results": [
+    "https://www.linkedin.com/company/日産車体（株）",
+    "https://jp.linkedin.com/company/日産車体コンピュータサービス（株）",
+    "https://jp.linkedin.com/in/友樹-佐藤-a39210192",
+    "https://jp.linkedin.com/in/大-川田-61a446163",
+    "https://jp.linkedin.com/in/一-神田-b1285198",
+    "https://jp.linkedin.com/in/徹-新原-27250221a",
+    "https://jp.linkedin.com/posts/nissan-motor-corporation_日産は経営再建計画renissanの一環として日本国内における車両生産体制の-activity-7350804625911894020-xrDb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 日産車体",
+   "results": [
+    "https://www.facebook.com/NissanShataiJP/",
+    "https://www.facebook.com/rengo.kanagawa/posts/日産車体生産ラインレタスの水耕栽培を視察１１月１８日火に日産車体湘南工場の生産ラインと障がい者の雇用促進として取組んでいるレタスの水耕栽培を見学させていただきま/1351804466742453/",
+    "https://www.facebook.com/KanagawaShimbun/posts/日産車体湘南工場売却しない-部品生産で存続図る併設機能も維持へhttpswwwkanalocojpnewseconomyarticle-1219782html日/1432914722174022/",
+    "https://www.facebook.com/groups/hiratsuka.love/posts/3161452087340123/",
+    "https://www.facebook.com/Response.since1999/posts/日産車体株式会社本社神奈川県平塚市堤町社長吉村-東彦は2026年4月以降の役員体制について下記の通り発表しました/1380870967405264/",
+    "https://www.facebook.com/NissanJP/",
+    "https://www.facebook.com/people/Fairlady-Z32-Proshop-Zoneｾﾞｯﾄﾜﾝ/100057537546345/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日産車体 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "日産車体 X 投稿",
+   "results": [
+    "https://x.com/hashtag/日産車体",
+    "https://search.yahoo.co.jp/realtime/search/日産車体/",
+    "https://x.com/nissankanagawa/status/2125061863062860232",
+    "https://x.com/NissanJP",
+    "https://x.com/keigoMITSUBISHI/status/2128868622777090417",
+    "https://x.com/NissanGlobal",
+    "https://jp.nissanbrandceg.com/social-media-playbook/x"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

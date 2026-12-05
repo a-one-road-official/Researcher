@@ -8,9 +8,141 @@
  ],
  "context": "点検",
  "kind": "market",
- "researched_at": "2026-12-02T19:03:35.530155+00:00",
+ "researched_at": "2026-12-05T06:00:09.131568+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "手順・やり方": [
+   {
+    "quote": "Methods are described for the appropriate use of data obtained and analysed in real",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ated with the gap measures. The methods are applied to data for the US 1965q4-2004q4",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "and the improvements over standard methods are illustrated.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "although the methods described for conveying the ex tent of the uncertainty on the gap could be extended",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The remainder of the paper is organised as follows. In Section 2, the proposed method",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "To describe our proposed method of measuring the output gap, we need to introduce",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of methods employed in the literature to obt ain measures of the output trend at time t.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "denote the measure of trend output at time t − j that is calculated using method k on",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "t =1 , ..., T − 1, and the ‘ o’ superscript denotes the HP ﬁlter method used by OvN. OvN",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "end-of-sample eﬀect. OvN’s chosen method of calculating the HP ﬁlter does not do this so",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "appropriate modelling framework for accomm odating all information is described in the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "expressed in this framework. In particula r, this holds true for all possible ARIMA( p, 1,q )",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "intervals). But the methods are relatively straightforward to implement and are described",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The methods described above are applied to the vintages of US output data provided by",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Table 1 also describes the e ﬀect of employing the forecast-augmentation method of",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "警察官職務執行法の一部を改正する法律案において、匿名流動型犯罪グループによる犯罪被害を未然に防止するための「被害防止電子計算機調査」の導入が議論された",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "私は警察庁で開催されました匿名流動型犯罪グループによる犯罪被害対策のための技術的措置に関する有識者検討会に委員として参加いたしました",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "まず前者の点ですが、これまで様々な対策がなされてきたにもかかわらず、匿名流動型犯罪グループいわゆるトクリュウによる犯罪被害が深刻化しているのは周知の事実です",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし匿名流動型犯罪グループは様々な犯罪を行っており、今後現在行っていない犯罪にも手を出す可能性が十分にあります",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "さらに他の方法によっては被害防止のための情報を速やかに収集することが著しく困難であるといういわゆる補充性も必要とされていまして、こうした厳格な要件を課すことにより通信の秘密やプライバシーの制約の程度は必要最小限度になるようにとどめられています",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "⑨防止調査にあたり侵入方法が様々でありこれまで判例で積み重ねられてきた法的規律がツールごとに異なると思われるところ、事後的に監査する際にどのようなツールが用いられたのか不明であればどのように適正性を診察するかも判断できないと思われます",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "すでに川出参考人から詳細な説明がございましたけれども今回の法案では電子計算機調査を実施するために被害の拡大または発生を防ぐ緊急の必要があること、他の方法では必要な情報を速やかに収集することが著しく困難であることなどの要件が設定されております",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "それは今お二人からご指摘がありましたように、まず要件は非常に厳しいということもありますし、それから当初は対象となる在所もかなり限定されていて、また方法としても通信事業者のところに行ってリアルタイムで通信を傍受しないとダメだということもあってなかなか物理的にも難しかったということがありますので、そういう意味であまり使われなかったと",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
@@ -18,439 +150,433 @@
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "改正人の時もそうだったんですが、一つはやはり罪種があまりに限定されすぎていたということがありましたし、それから実際問題で大きかったのは先ほど申し上げましたが傍受する際に通信事業者のところに捜査官の方が行ってそれでリアルタイムでずっと聞かないとダメだということだと、それは現実問題では例えば24時間体制でやるようなことはできませんし、そういう点にやはり問題があったんだろうというふうに思います",
+    "quote": "まず遠隔解析のやり方としてはおそらく一番忠実なやり方としてはつないでそしてスマホならスマホの中のデータを見てそのうちで関連する被害防止のために必要なデータというのを見つけてそれを複写してくるということだと思うんですね",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ただ今のような必要な時間でないとダメだということなのであえてそれを伸ばすとかそういうことはできないということだろうと思います",
+    "quote": "それが一つのやり方でそれからもう一つはそういうことをやっているとすごく時間がかかってバレてしまったりすることがあるのでそういうことじゃなくても一括してとりあえずデータを取ってくるというやり方もあり得ると思うんですがその場合もおっしゃる通りでデータを転送している時間というのはどうしてもかかりますのでその間にまたデータが入ってくるとそれもできるだろうと",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "同時にですねこの映画ではその予測の誤りによって無実の人が疑われることやそのシステムが権力によって乱用される危険も同時にこれ描いている優れた映画だと思うんですよね",
+    "quote": "そうなると先ほど緑先生からもこの調査官の資質であるとかそういう方法が重要であるしどうやって職務を執行したかということが非常に重要だという話もいただきました",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "刑事訴訟法では特段その思想心情についての注意規定などは設けていないと承知しています",
+    "quote": "もちろんこれは非常に機微が高いものですから公表するなんてことはできないんだろう、氏名や内容を具体的に公表するなんてことはできないんでしょうけれども、できる範囲でどういう方法を取ればこの調査官が何人物か指名されそして適正に仕事をしたのかということが担保できるのか",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "そうするとこの法案固有にその思想信条についての注意的な規定を設けるというような必要性はないのではないのかなと、それをやるんだったら刑事訴訟法も同じだし他の法令でも同じだしということになってくるので現行法の均衡を考えるのであれば今回先生ご提案のような注意規定は設ける必要性までははないのではないかというふうに考えた次第です",
+    "quote": "そこが抜けちゃうと実際の正しい調査ができない、あるいはそれがさらに発展して捜査をするときにはそこの越境の部分が支障になるんじゃないかというふうに私も感じたんですけれsentenceけれども、先生もいろいろと論文の中ではいろんな方法があるんじゃないかと条約という丸種協定というのもあるというのはお話だったんですけれども具体的にここが非常に大きな犯罪を防止するためには非常に重要な点だと思うんですけれども、どういう方法でこの海外の部分について対応すべきなのかご意見いただければ幸いでございます",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "これに対してやっぱり高市総理も大変な思いを持って大臣に指示をしたと思いますので、私はやはりここは正直に、素直に冤罪事件はあってはならないと、言うならば、その冤罪の定義を云々なんていうその言葉を使うよりも、私は国民に向けても、わかりやすく正直に、冤罪であることは間違いないわけでありますから、同時に国民は報道等からも、冤罪と決めているというか、表現して、知らしめているわけでありますから、それに対して法務省は反発はしていないわけでありますから、報道等について、ならばこの国会でもですよ、私たちは冤罪について明確に、袴田事件は冤罪であった、あるいは福井事件は冤罪であったと、認めるのが推定でないかと思いますけれども、いかがでしょうか",
+    "quote": "緑先生にお伺いをいたしますけれどもこの自己チェックの方法として公安委員会への報告というのがこの法案では決められております",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "→ 【回答】あの一般ここはちょっと私も検事上がりではなくて私弁護士でございますのでところではあるんですがここにおいてはこの冤罪という言葉の意味が対義的であることはこれは一つ間違いのないところであります総理から御指示をいただいているのは冤罪被害の救済を徹底するということでございましてやはり私が念頭においているのは冤罪とは何ぞやということ以前に無効を罰するということが決してあってはならないということでございますそのためこの再審法をしっかりと適用していくということはこれは厳正にやらなければならないしその最新に至る前の段階でこの最新最初の通常審の段階で、やはり積極証拠、消極証拠、そういったものを挙進単解に見てですね、被告人の言い分にもしっかりと耳を傾けるということをしっかりやってもらいたいということをですね、検察会堂などでも直接大臣として、検事に対してしっかりと伝えているところでございます",
+    "quote": "そういう方法で十分対応できるとお考えかそれともやっぱり別のもうちょっと高度な機関が必要だというふうにお考えなのかその辺の理由も含めてちょっとご教示いただければと思います",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "物流全体の効率が高まれば、さらに当然ですけれども、計り知れない経済波及効果が期待できることは間違いないと思うんですね",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "その中で貿易手続に関してのコストを削減することであったり我が国の国際競争力の維持向上に向けてはこの貿易手続きのデジタル化が海外との取引においても必須の対応であるということは間違いがないということは言えるんだと思うんですけれども実際に札荷証券の電子化を進めることで貿易手続きにどのような影響を与えることができるのかということについてお伺いをしたいと思います",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "その上で実務会といたしましては基本的にこの分野が海運の実務に大きな影響力を持つ英国をはじめとする国際的な動向を注意すべきであると、そのような考えが主流であったというふうに認識をしております",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "使用書を読むとわざわざ政策広報展開にあたり、過度に不安を煽るような演出を行わないと注意事項あるんですよ",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "このですね海外情報に精通した国内の有識者から集めた情報の報告書などはこれ行政文書であるその報告書などは行政文書である間違いじゃないですね",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "規模に制約があるのはいずれにしても間違いないわけでありますけれどもその中で大臣として一体何人を優先づけてより予算の手当てをしてある意味もし後回しするのであればどういうことをしなければいけないのか先日議論させていただいたような自衛官の処遇と人的基盤の整備あるいは弾薬や部品など経営戦能力あるいはこの基地の高端化こういう必要なもののことを指しているのかなというのを大臣のインタビューの中からは想像はいたしますが改めてここについて御答弁いただければと思います",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "日本の外交が失敗したんでとうとうここまで来ちゃったんですよ",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "自己注意が計算しているものを、最小の構成で確かめる",
+    "quote": "通史として第1章から順に読む使い方と、関心のある時代や論点の章から読む使い方の両方を想定しています",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "誤りが混じるという性質は解消されたと言えない",
+    "quote": "ゲームを題材にした探索の原型：シャノンのチェス論文と初期のプログラム",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "パターン2 冬は技術の失敗ではなく検証の結果として始まる",
+    "quote": "この時期の手法に共通する型と、経営の観点で取り出せること",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "二度に共通しているのは、技術そのものが失敗したというより、達成できる範囲を超えて約束がなされ、それが外部の評価や運用の現実によって検証されたときに、期待が失望に変わったという順序です",
+    "quote": "この章の範囲と、「冬」という語の使い方",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ここで注意が要るのは、繰り返されるのは出来事ではなく、人の判断の形だという点です",
+    "quote": "組合せ爆発とフレーム問題は、同じ時期に理論として整理された",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "この区分で注意が要るのは、「AIの冬」の期間の区切りです",
+    "quote": "フレームワークと計算資源が普及の速度を決めた",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "資料によって区切りが数年単位で動くのは、資料の誤りではありません",
+    "quote": "道具を使い、手順を踏むという形",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "第五世代計画を失敗の一語で片付けるのは正確ではない",
+    "quote": "評価が割れる理由と、大型投資の測り方",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ILSVRC 2012でSuperVision（AlexNet）がtop-5誤り率15.3%を記録する",
+    "quote": "、すなわち機械が出した答えと正解との誤差を出力側から入力側へ逆向きにたどり、その誤差が小さくなるように内部の数値を少しずつ修正していく訓練の手続きは、1986年にNature誌に発表された論文で示されていた方法です",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ここで注意しておきたい限定が2つあります",
+    "quote": "基盤が揃ったことは事後に確認できますが、揃う時点を事前に知る方法を、歴史は与えてくれないと考えています",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "1951年初めに国立物理学研究所で書き始め、1951年7月30日にPilot ACEで最初に試しましたが、誤りと記憶容量の不足で動きませんでした",
+    "quote": "こちらは期待の上がり下がりではなく、技術の型の移り変わりで時代を区切る数え方です",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ここで注意したいのは、この一文が定義ではなく",
+    "quote": "答えを返す形から、手順を踏んで動く形へ向かっている",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "入力を数値のベクトル \\( \\mathbf{x} \\) とし、重み \\( \\mathbf{w} \\) との内積にバイアス \\( b \\) を足した符号で出力を決めます",
+    "quote": "70年で繰り返された型を、投資・人材・ベンダー選定の判断に落とす",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "誤りの向きによって失うものが違うということです",
+    "quote": "ルネ・デカルトは1637年にライデンで刊行した『方法序説』の第5部で、人の体に似せて作られ、人の動作をできるかぎり真似る機械があったとしても、それが本物の人間ではないと見分ける確かな手段が2つある、と書きました",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "学習の途中で現れた重みとバイアスの組は27通りしかなく、5エポック目にはすでに一度出た組が再び現れています",
+    "quote": "AIの出力を評価するときも、考えているように見えるかどうかではなく、その出力が何によって作られているのか、得意な範囲の外でどう振る舞うのかを確かめる手順を先に決めておくことが、見かけに引きずられないための前提になると考えています",
     "url": "https://anagraft.com/column/articleID=2029/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "where α2 = 0 if there is no bias in the measurement error.",
-    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "measures are unbiased (in the sense that measurement errors have no systematic content)",
-    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "19世紀以降のハイパーインフレは戦争、革命、クーデターで起きていることは間違いない",
+    "quote": "こうした動きを理論的にどのように捉えるかが学問上のフロンティアであるが、現在のところ数理モデルで表現する方法はないため、まず実際の動きをよく観察して、それから適切なモデルを考えるということになろう",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "超長期に物価をみるのは一概に無駄とは言えず、個別価格についていえば十分に注意していけば利用する価値のあるデータだと思う",
+    "quote": "近年は、複雑系の研究が進んでおり、現実のデータの動きからその裏にある非線形の運動方程式を考えるというのも一つの方法であろう",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "利上げをしなかったのは誤りである」というものである",
+    "quote": "まず、潜在ＧＤＰの推計方法を整理すると、時系列モデルに基づく手法とマクロ生産関数に基づく手法に大別できる",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "その結果は必ずしも明確ではないが、全体としては生産性の変化に注意すべきことが主張されている",
+    "quote": "そこで、本論文では、マクロ生産関数に基づいて推計された「従来型ＧＤＰギャップ」、「修正型ＧＤＰギャップ」を、分析の対象とする（定式化や推計の詳細は、『金融研究』2001年４月号の鎌田・増田論文を参照）",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "本論文の評価すべき点としては、潜在ＧＤＰの推計に関する最近の研究を利用している点や、実際の金融政策運営を行う立場から、リアルタイムの計測に注意が払われている点が挙げられる",
+    "quote": "本論文では、こうした方法で推計されたＧＤＰギャップを「従来型ＧＤＰギャップ」と呼ぶ",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "ＧＤＰギャップからみて経済が過熱していたという推計結果が正しいとしても、80年代後半に利上げが遅れたのが間違いであったかについては、はっきりとした答えが出せないのではないか",
+    "quote": "この方法を用いる場合には、ソロー残差にどのようなトレンドを当てはめるかという点が重要になる",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "それでも、80年代後半の金融政策が間違いであったとの議論をするためには、バブルの生成・崩壊が金融システムの安定性、その後の実体経済の混乱に影響を及ぼしたことを議論する必要があろう",
+    "quote": "一方、鎌田・増田［2001］は、電力原単位（使用電力量／契約電力量）や設備判断ＢＳＩを用いて非製造業の資本稼働率を推計し、それを利用して計算したソロー残差をＴＦＰとみなすことで、潜在ＧＤＰを計算する方法を提唱した",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "成長率のトレンドが上方屈折したと想定すれば、当時の資産価格の上昇はバブルではなく、ファンダメンタルズを反映したものということになる",
+    "quote": "この方法により推計されたＧＤＰギャップを「修正型ＧＤＰギャップ」（正確には「非製造業稼働率修正型ＧＤＰギャップ」）と呼ぶ",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "なお、ＧＤＰデフレーターについては、輸入品を控除項目としているため、原油価格が急騰・急落した場合、ＧＤＰデフレーターが短期的に石油価格と逆方向に振れることがある点には、注意しなければならない",
+    "quote": "因みに、鎌田・増田や筆者の別の分析では、両者をインフレ率との関係の安定性やインフレ予測のパフォーマンスの観点から比較した結果、「修正型」の方が優位であるとの結論を得ている",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "ただし、資産価格から実体経済に波及する影響には、すぐに生じるものとラグを伴うものがあり、分析をする際には注意が必要であろう",
+    "quote": "まず、1988年第１四半期に利用可能であった1987年第４四半期までのデータを用いてＧＤＰギャップを推計すると、「従来型」、「修正型」ともに、サンプル期間を通じたＧＤＰギャップの平均値を約１％上回っている",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "そうした場合には、ショックの識別の困難さや不確実性を前提としたうえで、大きな誤りだけは最大限回避するという「頑健」な金融政策運営を心がけておくことが重要である",
+    "quote": "次に、「従来型」における屈折トレンドと固定トレンドの違いを考える",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "そうした状況で大きな誤りを回避する一つの考え方は、ＧＤＰギャップという経済活動の水準ではなく、経済成長率という変化率に注目することであると思われる",
+    "quote": "しかしながら、当時、特に1988年後半以降のソロー残差の急上昇の中に、過度に行き過ぎた成長期待があったとすれば、「修正型」や屈折トレンドを用いた「従来型」の推計では、生産性の上昇が過大に評価されていた可能性もある",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "このほか、価格の粘着性に関する議論に関しては、粘着性の度合いが時間を通して一定であるとは限らないことに注意が必要である",
+    "quote": "将来のインフレ率を予測するためには、ＧＤＰギャップを推計し、それをフィリップス曲線に当てはめるというオーソドックスな方法と、特定の理論に依拠しない方法がある",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "また、目標インフレ率はゼロが望ましいという議論に関しては、物価指数のバイアスやゼロ金利制約を考えた場合に、どの程度プラスの糊代を考えたらよいのか示して欲しい",
+    "quote": "そう考えると、「従来型」については、固定トレンドで議論を進めた方が良いような気がする",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "こうした考えは誤りであって、ショックの経済に及ぼす影響と正しい政策対応のあり方について、より認識を深めていくことが重要であると思う",
+    "quote": "ソロー残差のトレンドが屈折したとみられる時点から２、３年分のデータを追加しただけで、屈折トレンドを引くのは難しいのではないかとのご指摘があったが、こうした場合でも、もし実際に生産性の上昇が正当化できるときには、ソロー残差にトレンドを当てはめない「修正型ＧＤＰギャップ」を判断材料として用いることが、一つの方法なのでないかと考えている",
     "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "# numerically comparable and the baseline trend is unbiased.",
-    "url": "https://cran.r-project.org/web//packages//MacroFilters/vignettes/real_time_revisions.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "# numerically comparable and the baseline trend is unbiased.",
-    "url": "https://rdrr.io/cran/MacroFilters/f/vignettes/real_time_revisions.Rmd",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "過去の採用バイアス（性別・学歴等）の再生産、同意なきデータ利用（2019年リクナビ問題）ハルシネーション、プロンプト依存による出力の画一化（「優等生的で個性がないES」）求職者AIと企業AIの「AI対AI」化、Web面接でのリアルタイムAIカンニング・ディープフェイクなりすまし、サイレント辞退",
+    "quote": "生成AIの高度化・自律型AIエージェントの台頭に伴う採用選考の変容分析",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": ": 面接中にAIアシスタント（Claude Code / Copilot等）の使用を公式に許可し、「AIを使っていかに高度な設計を行い、AIの誤りをどう検証・修正できるか」という実務協働能力を直接評価する",
+    "quote": "2022年末の対話型生成AI（ChatGPT）の登場以降、2024年頃からの",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": ": 自動雇用決定ツール（AEDT）に対する年1回の独立第三者バイアス監査・結果公表・10営業日前の事前通知を義務化（ただし2025年12月のNY州会計監査官報告で行政側の執行体制の不備も指摘され、実効性強化が議論されている）",
+    "quote": "「単発プロンプト支援」から「自律型AIエージェント（AI対AI）」への移行",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "<br>・代わりにAI面接・対人面接での**「なぜそう判断したか」「失敗時にどう動いたか」という多段階の深掘り質問と設問間の一貫性チェック**へ移行",
+    "quote": "2023年〜2024年前半のAI活用は人間が都度指示を出す「アシスタント型」であったが、2024年後半〜2026年にかけて、応募検知からレジュメ構造化解析、マッチ度判定、24時間対話型AI面接でのリアルタイム深掘り質問、評価レポート原案生成までを連続実行する",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Metaが2025年10月から導入した「AI-enabled coding interview」のように、選考中にGPTやClaude等の利用を公式に認めたうえで、「AIに何を任せ、AIが出した誤りや浅い出力にどう気づいて修正し、最終品質を担保できるか」という",
+    "quote": "一次選考に24時間受験可能な対話型AI面接を導入した企業の",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "は例年約2万件のエントリーと職種別12コース化に伴う面接官バイアスを解消するため、一次面接をAI面接に完全移行（工数97%削減、選考対象者最大20%拡大） [SRC-076]",
+    "quote": ": 「ガクチカ（学生時代に力を入れたこと）」の形骸化に伴い、①初期対面対話への転換（ロート製薬「Entry Meet」等 [SRC-022]）、②ES廃止・緩和×対話型AI面接による全員面接化（ローソン、イトーヨーカ堂、シミックHD等 [SRC-008, SRC-042, SRC-043]）、③課題解決プレゼン選考（日立製作所等 [SRC-014]）へ分岐",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "）で「失敗を恐れず挑戦（34.3%）」「丁寧な指導（50.1%）」が過去最高、「厳しい指導を求める（24.0%）」も3年連続上昇する一方、",
+    "quote": "また定型事務のAI代替を見据えた一部大手の採用厳選化（三菱電機、ENEOS、クボタ等 [SRC-045]）が始まっている",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "自ら転職市場をくぐり抜け、他社比較の視点を持つ外部人材をマネジメント層に注入することで、生え抜き組織の認知バイアスを打破しようとしているのである",
+    "quote": "採用領域におけるAI技術は、2023年以前から2026年現在にかけて「識別系機械学習」→「対話型生成AI」→「自律型AIエージェント」へと質的な飛躍を遂げた",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "「AIよりも精度が低くバイアスだらけの昭和・平成初期面接」と「早期離職（入社半年で転職意向6割）」**を再生産してしまう",
+    "quote": "比較軸【第1世代】〜2022年頃<br>識別系AI・機械学習（NLP/画像解析）【第2世代】2023年〜2024年前半<br>初期・プロンプト応答型生成AI【第3世代】2024年後半〜2026年<br>マルチモーダル生成AI＋自律型AIエージェント中核技術",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "「AI書類の罠」の回避と構造化深掘り面接対策",
+    "quote": "（1）2023年以前：過去データ学習型AIによる省力化とガバナンスの教訓",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": ": AIで整えた職務経歴書・ESは面接官（およびAI面接官）から「なぜその行動をとったのか」「失敗したときどう修正したか」と徹底的に深掘りされるため、借り物の言葉を排し、自分の言葉と一次エピソードに落とし込む対話訓練",
+    "quote": "（2）2024年〜2026年：自律型スクリーニングエージェントの普及と「ES均質化」の逆説",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "エージェントが長い手順を維持し、ツールを使い、誤りから復帰する改善は、採用業務の連結に技術的な背景を与える",
+    "quote": "2024年後半以降、LLMとATS（採用管理システム）を連携させた採用特化型AIエージェントが相次いで実用化された",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "改訂値の注意：13% → 16% → 19%を一本の連続系列にしない",
+    "quote": "2020年の新型コロナウイルス感染拡大を機にZoom等によるオンライン面接が急速に定着し、初期選考では候補者がスマートフォンで設問への回答動画を撮影・提出する「非同期型（録画型）動画選考」が広がった（2020年5月のソフトバンク×エクサウィザーズ共同開発AIシステム導入で動画選考作業を約70%削減 [SRC-003]、JCBのHireVue導入で約900時間の現場社員面接工数を削減 [SRC-030]）",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "従って2025年の一時的な逆転を「転職の賃金メリットが永久に消滅した」と読むのは誤りである",
+    "quote": "また、国内対話型AI面接のパイオニアであるタレントアンドアセスメントの『SHaiN』（2017年10月提供開始）も、提供開始から約7年間は「AIが行うのは質問と音声認識までで、文字起こしデータを読んで採点・評価するのは人間の専門スタッフ」という体制であった",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "当時のアルゴリズムが神経多様な候補者等に対するバイアスを持つことが批判された事例であり、欧州ではその後の規制設計（AI Act第5条の感情認識禁止）の教訓となった [src-008][src-009][src-010]",
+    "quote": "（2）2024年〜2026年：対話型AI面接官の急拡大と「ハイブリッド判定」の確立",
     "url": "https://note.com/jack4manastalk/n/n880406135053",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Table 5 Median Unbiased versus Maximum Likelihood",
+    "quote": "Orphanides and van Norden (2002), the relatively new de-trending methods from Mueller and Watson (2017)",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "a large macroeconomic dataset. Importantly, their methodology allows them to inspect the contribution of",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Garratt et al. (2008) (GLMS). The GLMS methodology aims to reduce the end-point problem by applying",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "framework. The ﬁrst is the univariate model above, ﬁrst studied in Clark (1987). We then gradually enlarge",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "estimates, we require a method for setting model priors in a systematic, data-driven manner. We take the",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the real-time properties of the newer detrending methods—see also Quast and Wolters (2019) and Berge",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(2020)—and ﬁnd that while Hamilton’s (2018) method is relatively stable, the MW decomposition is less",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "models fail to achieve real-time stability. The ﬁnding suggests that methods aimed at reducing the impact of",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "using standard methods. Here we outline the estimation procedure.",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We estimate the model using Bayesian methods and using a Gibbs sampler. The intuition of the sampler",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Each step of the sampler is standard; see, e.g., Kim and Nelson (1999). Our priors are conjugate so that",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "all the posteriors are known in closed form. The algorithm consists the following ﬁve steps:",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "generated with various methods. 1 Bomfim (2001) estimates the equilibrium real rate",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "estimates of gλ we obtained by applying the median unbiased estimation approach of",
+    "quote": "recent studies use state-space (or Kalman filter) methods to estimate the equilibrium real",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "them with the median unbiased approach of Stock and Watson. With those coefficients",
+    "quote": "filtering. Laubach and Williams (200 3) present estimates based on so me of these methods. As another",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Based on this comparison of MLE and medi an unbiased estimates of the variance",
+    "quote": "For simplicity, we apply the method of Stock and Watson (1998) to estimate zλ",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "median unbiased variance estimator to obtain estimates of the variance of shocks to",
+    "quote": "taken into account. Laubach and Williams use Monte Carlo methods to document the",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Watson median-unbiased estimat es. With larger point estimates obtained using",
+    "quote": "Another issue that arose during real- time application of the methodology was",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "maximum likelihood than using median-unbiased estimation techniques, the downward-",
+    "quote": "understatement of the merits of the projection methodology.",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "bias motivation for using the latter techniques is questionable.",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Table 5: Median Unbiased versus Maximum Likelihood Estimates of ησ and rσ ,",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1. The results reported in the Median Unbiased columns are based on the model estimates reported in the paper",
+    "quote": "(1998) method. Estimates of zλ are not comparable in the two IS/CBO models. In IS/CBO-1, zλ governs",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -462,19 +588,115 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Stock, J. and M. Watson 1998. Median Unbiased Estimation Of Coefficient Variance In",
+    "quote": "Congressional Budget Office, U.S. C ongress 2001. CBO’s Method for Estimating",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "June 2003 Bidder Behavior in Repo Auctions Tobias Linzert",
+    "quote": "Watson, M. 1986. Univariate Detrendi ng Methods With Stochastic Trends. Journal of",
     "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "米国の統計なら、当時の公表値を記録したデータベースを使う方法もあります",
+    "url": "https://note.com/todd547/n/nf06d432f2d9b",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "same order of magnitude as the estimated ga pi t s e l f . M u c ho ft h eunreliability arises",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The model can be estimated recursively, taking into account successive vintages of data.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "producing point estimates of the output gap that are measured relatively precisely, the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the unreliability of the output gap measu res, the estimated values of the gap at di ﬀerent",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "also consider a ‘quasi-real’ estimate, xqot = T yt − eyot |YT,t ,i nw h i c ht h et i m e -T measure",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimate obtained for time t in this way is clearly more comparable to OvN’s ﬁnal measure than the trend",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Estimates of the bivariate or multivariate models derived above can be used to generate",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to provide an unbiased estimate of the quantity xt at the endpoints of a ﬁnite series, the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimates are ine ﬃcient. They illustrate the extent of the ine ﬃciency by comparing the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimated HP trend measures with the actual trends present in a variety of simulated series",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the application of the HP ﬁlter to the augmented series provides an estimate of the end-",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the comparison of their ‘quasi real’ and ‘ ﬁnal’ trend estimates. MKN con ﬁrm through their simulations",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of the estimated output gap measure, rather than its point forecast, or at least an explicit",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "would use the estimated model of (2.2) to generate R replications of the future vintages of",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of the simulations in which bxfm (r)T > 0 provides an estimate of the forecast probability",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "個人のスマートフォンへの遠隔操作によるデータ取得が通信の秘密やプライバシーを侵害する恐れがあるとして、令状主義の担保、調査官による不要データの消去の適正性、公安委員会による監督のあり方、及び第三者による検証機関や国会報告義務の必要性が主要な論点となった",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
@@ -1280,7 +1502,579 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "measures are unbiased, we would have tyt−2 =t−1 yt−2 + ξt so that, in (2.3), the second",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to provide an unbiased estimate of the quantity xt at the endpoints of a ﬁnite series, the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "13The exception is when the real time measures are unbiased as discussed in the earlier footnote.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "それは今お二人からご指摘がありましたように、まず要件は非常に厳しいということもありますし、それから当初は対象となる在所もかなり限定されていて、また方法としても通信事業者のところに行ってリアルタイムで通信を傍受しないとダメだということもあってなかなか物理的にも難しかったということがありますので、そういう意味であまり使われなかったと",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "改正人の時もそうだったんですが、一つはやはり罪種があまりに限定されすぎていたということがありましたし、それから実際問題で大きかったのは先ほど申し上げましたが傍受する際に通信事業者のところに捜査官の方が行ってそれでリアルタイムでずっと聞かないとダメだということだと、それは現実問題では例えば24時間体制でやるようなことはできませんし、そういう点にやはり問題があったんだろうというふうに思います",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただ今のような必要な時間でないとダメだということなのであえてそれを伸ばすとかそういうことはできないということだろうと思います",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同時にですねこの映画ではその予測の誤りによって無実の人が疑われることやそのシステムが権力によって乱用される危険も同時にこれ描いている優れた映画だと思うんですよね",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "刑事訴訟法では特段その思想心情についての注意規定などは設けていないと承知しています",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そうするとこの法案固有にその思想信条についての注意的な規定を設けるというような必要性はないのではないのかなと、それをやるんだったら刑事訴訟法も同じだし他の法令でも同じだしということになってくるので現行法の均衡を考えるのであれば今回先生ご提案のような注意規定は設ける必要性までははないのではないかというふうに考えた次第です",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これに対してやっぱり高市総理も大変な思いを持って大臣に指示をしたと思いますので、私はやはりここは正直に、素直に冤罪事件はあってはならないと、言うならば、その冤罪の定義を云々なんていうその言葉を使うよりも、私は国民に向けても、わかりやすく正直に、冤罪であることは間違いないわけでありますから、同時に国民は報道等からも、冤罪と決めているというか、表現して、知らしめているわけでありますから、それに対して法務省は反発はしていないわけでありますから、報道等について、ならばこの国会でもですよ、私たちは冤罪について明確に、袴田事件は冤罪であった、あるいは福井事件は冤罪であったと、認めるのが推定でないかと思いますけれども、いかがでしょうか",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "→ 【回答】あの一般ここはちょっと私も検事上がりではなくて私弁護士でございますのでところではあるんですがここにおいてはこの冤罪という言葉の意味が対義的であることはこれは一つ間違いのないところであります総理から御指示をいただいているのは冤罪被害の救済を徹底するということでございましてやはり私が念頭においているのは冤罪とは何ぞやということ以前に無効を罰するということが決してあってはならないということでございますそのためこの再審法をしっかりと適用していくということはこれは厳正にやらなければならないしその最新に至る前の段階でこの最新最初の通常審の段階で、やはり積極証拠、消極証拠、そういったものを挙進単解に見てですね、被告人の言い分にもしっかりと耳を傾けるということをしっかりやってもらいたいということをですね、検察会堂などでも直接大臣として、検事に対してしっかりと伝えているところでございます",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "物流全体の効率が高まれば、さらに当然ですけれども、計り知れない経済波及効果が期待できることは間違いないと思うんですね",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その中で貿易手続に関してのコストを削減することであったり我が国の国際競争力の維持向上に向けてはこの貿易手続きのデジタル化が海外との取引においても必須の対応であるということは間違いがないということは言えるんだと思うんですけれども実際に札荷証券の電子化を進めることで貿易手続きにどのような影響を与えることができるのかということについてお伺いをしたいと思います",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その上で実務会といたしましては基本的にこの分野が海運の実務に大きな影響力を持つ英国をはじめとする国際的な動向を注意すべきであると、そのような考えが主流であったというふうに認識をしております",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "使用書を読むとわざわざ政策広報展開にあたり、過度に不安を煽るような演出を行わないと注意事項あるんですよ",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "このですね海外情報に精通した国内の有識者から集めた情報の報告書などはこれ行政文書であるその報告書などは行政文書である間違いじゃないですね",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "規模に制約があるのはいずれにしても間違いないわけでありますけれどもその中で大臣として一体何人を優先づけてより予算の手当てをしてある意味もし後回しするのであればどういうことをしなければいけないのか先日議論させていただいたような自衛官の処遇と人的基盤の整備あるいは弾薬や部品など経営戦能力あるいはこの基地の高端化こういう必要なもののことを指しているのかなというのを大臣のインタビューの中からは想像はいたしますが改めてここについて御答弁いただければと思います",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "日本の外交が失敗したんでとうとうここまで来ちゃったんですよ",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "自己注意が計算しているものを、最小の構成で確かめる",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りが混じるという性質は解消されたと言えない",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "パターン2 冬は技術の失敗ではなく検証の結果として始まる",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "二度に共通しているのは、技術そのものが失敗したというより、達成できる範囲を超えて約束がなされ、それが外部の評価や運用の現実によって検証されたときに、期待が失望に変わったという順序です",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで注意が要るのは、繰り返されるのは出来事ではなく、人の判断の形だという点です",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この区分で注意が要るのは、「AIの冬」の期間の区切りです",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "資料によって区切りが数年単位で動くのは、資料の誤りではありません",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第五世代計画を失敗の一語で片付けるのは正確ではない",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ILSVRC 2012でSuperVision（AlexNet）がtop-5誤り率15.3%を記録する",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで注意しておきたい限定が2つあります",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1951年初めに国立物理学研究所で書き始め、1951年7月30日にPilot ACEで最初に試しましたが、誤りと記憶容量の不足で動きませんでした",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで注意したいのは、この一文が定義ではなく",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入力を数値のベクトル \\( \\mathbf{x} \\) とし、重み \\( \\mathbf{w} \\) との内積にバイアス \\( b \\) を足した符号で出力を決めます",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りの向きによって失うものが違うということです",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "学習の途中で現れた重みとバイアスの組は27通りしかなく、5エポック目にはすでに一度出た組が再び現れています",
+    "url": "https://anagraft.com/column/articleID=2029/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "where α2 = 0 if there is no bias in the measurement error.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "measures are unbiased (in the sense that measurement errors have no systematic content)",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "19世紀以降のハイパーインフレは戦争、革命、クーデターで起きていることは間違いない",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "超長期に物価をみるのは一概に無駄とは言えず、個別価格についていえば十分に注意していけば利用する価値のあるデータだと思う",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "利上げをしなかったのは誤りである」というものである",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "その結果は必ずしも明確ではないが、全体としては生産性の変化に注意すべきことが主張されている",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本論文の評価すべき点としては、潜在ＧＤＰの推計に関する最近の研究を利用している点や、実際の金融政策運営を行う立場から、リアルタイムの計測に注意が払われている点が挙げられる",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ＧＤＰギャップからみて経済が過熱していたという推計結果が正しいとしても、80年代後半に利上げが遅れたのが間違いであったかについては、はっきりとした答えが出せないのではないか",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "それでも、80年代後半の金融政策が間違いであったとの議論をするためには、バブルの生成・崩壊が金融システムの安定性、その後の実体経済の混乱に影響を及ぼしたことを議論する必要があろう",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "成長率のトレンドが上方屈折したと想定すれば、当時の資産価格の上昇はバブルではなく、ファンダメンタルズを反映したものということになる",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "なお、ＧＤＰデフレーターについては、輸入品を控除項目としているため、原油価格が急騰・急落した場合、ＧＤＰデフレーターが短期的に石油価格と逆方向に振れることがある点には、注意しなければならない",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし、資産価格から実体経済に波及する影響には、すぐに生じるものとラグを伴うものがあり、分析をする際には注意が必要であろう",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "そうした場合には、ショックの識別の困難さや不確実性を前提としたうえで、大きな誤りだけは最大限回避するという「頑健」な金融政策運営を心がけておくことが重要である",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "そうした状況で大きな誤りを回避する一つの考え方は、ＧＤＰギャップという経済活動の水準ではなく、経済成長率という変化率に注目することであると思われる",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "このほか、価格の粘着性に関する議論に関しては、粘着性の度合いが時間を通して一定であるとは限らないことに注意が必要である",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、目標インフレ率はゼロが望ましいという議論に関しては、物価指数のバイアスやゼロ金利制約を考えた場合に、どの程度プラスの糊代を考えたらよいのか示して欲しい",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "こうした考えは誤りであって、ショックの経済に及ぼす影響と正しい政策対応のあり方について、より認識を深めていくことが重要であると思う",
+    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "# numerically comparable and the baseline trend is unbiased.",
+    "url": "https://cran.r-project.org/web//packages//MacroFilters/vignettes/real_time_revisions.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "# numerically comparable and the baseline trend is unbiased.",
+    "url": "https://rdrr.io/cran/MacroFilters/f/vignettes/real_time_revisions.Rmd",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "過去の採用バイアス（性別・学歴等）の再生産、同意なきデータ利用（2019年リクナビ問題）ハルシネーション、プロンプト依存による出力の画一化（「優等生的で個性がないES」）求職者AIと企業AIの「AI対AI」化、Web面接でのリアルタイムAIカンニング・ディープフェイクなりすまし、サイレント辞退",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ": 面接中にAIアシスタント（Claude Code / Copilot等）の使用を公式に許可し、「AIを使っていかに高度な設計を行い、AIの誤りをどう検証・修正できるか」という実務協働能力を直接評価する",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ": 自動雇用決定ツール（AEDT）に対する年1回の独立第三者バイアス監査・結果公表・10営業日前の事前通知を義務化（ただし2025年12月のNY州会計監査官報告で行政側の執行体制の不備も指摘され、実効性強化が議論されている）",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "<br>・代わりにAI面接・対人面接での**「なぜそう判断したか」「失敗時にどう動いたか」という多段階の深掘り質問と設問間の一貫性チェック**へ移行",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Metaが2025年10月から導入した「AI-enabled coding interview」のように、選考中にGPTやClaude等の利用を公式に認めたうえで、「AIに何を任せ、AIが出した誤りや浅い出力にどう気づいて修正し、最終品質を担保できるか」という",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "は例年約2万件のエントリーと職種別12コース化に伴う面接官バイアスを解消するため、一次面接をAI面接に完全移行（工数97%削減、選考対象者最大20%拡大） [SRC-076]",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "）で「失敗を恐れず挑戦（34.3%）」「丁寧な指導（50.1%）」が過去最高、「厳しい指導を求める（24.0%）」も3年連続上昇する一方、",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "自ら転職市場をくぐり抜け、他社比較の視点を持つ外部人材をマネジメント層に注入することで、生え抜き組織の認知バイアスを打破しようとしているのである",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「AIよりも精度が低くバイアスだらけの昭和・平成初期面接」と「早期離職（入社半年で転職意向6割）」**を再生産してしまう",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「AI書類の罠」の回避と構造化深掘り面接対策",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ": AIで整えた職務経歴書・ESは面接官（およびAI面接官）から「なぜその行動をとったのか」「失敗したときどう修正したか」と徹底的に深掘りされるため、借り物の言葉を排し、自分の言葉と一次エピソードに落とし込む対話訓練",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "エージェントが長い手順を維持し、ツールを使い、誤りから復帰する改善は、採用業務の連結に技術的な背景を与える",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "改訂値の注意：13% → 16% → 19%を一本の連続系列にしない",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "従って2025年の一時的な逆転を「転職の賃金メリットが永久に消滅した」と読むのは誤りである",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "当時のアルゴリズムが神経多様な候補者等に対するバイアスを持つことが批判された事例であり、欧州ではその後の規制設計（AI Act第5条の感情認識禁止）の教訓となった [src-008][src-009][src-010]",
+    "url": "https://note.com/jack4manastalk/n/n880406135053",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Table 5 Median Unbiased versus Maximum Likelihood",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "estimates of gλ we obtained by applying the median unbiased estimation approach of",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "them with the median unbiased approach of Stock and Watson. With those coefficients",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Based on this comparison of MLE and medi an unbiased estimates of the variance",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "median unbiased variance estimator to obtain estimates of the variance of shocks to",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Watson median-unbiased estimat es. With larger point estimates obtained using",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "maximum likelihood than using median-unbiased estimation techniques, the downward-",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "bias motivation for using the latter techniques is questionable.",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Table 5: Median Unbiased versus Maximum Likelihood Estimates of ησ and rσ ,",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "1. The results reported in the Median Unbiased columns are based on the model estimates reported in the paper",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the Stock-Watson median unbiased method and the remaining parameters by maximum likelihood.",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Stock, J. and M. Watson 1998. Median Unbiased Estimation Of Coefficient Variance In",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "June 2003 Bidder Behavior in Repo Auctions Tobias Linzert",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "実例": [
+   {
+    "quote": "the measures considered in real-time decision-making. 1 For example, Orphanides and van",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "example, there might be systematic patterns in the data revisions that can be used, in",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to those obtained on the basis of ex post revised da ta (see, for example, Rotemberg and Woodford (1999),",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "4In the US, for example, the ﬁrst release of output data provides an indication of output levels in the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "potentially misleading. For example, MKN show that the HP ﬁlter has very poor prop-",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "B1L + .. + Bp−1Lp−1,w h e r eB0= I2 without loss of generality. In this case, (2.1) can be",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "8See, for example, Murray and Nelson (2000) and Pappell and Prodan (2004).",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "9For example, output growth measured by the change in the ‘ ﬁrst-release’ output level, ( tyt−1−",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "process extends beyond just one period. Hence, for example, if quarterly data continues to",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "or business cycle analysis. This is clearly not the case for the trend obtained from the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the end-of-sample period (and possibly into the future). In some cases, attention focuses",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "simply on whether the gap is positive or negative, but in any case it is the time- T (and",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "measure. So, using the information set ΩT at time T for example, there will be uncertainty",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "frequently the case that interest focuses not on the size of the output gap but rather on its",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "in Garratt et al. (2003). For example, abstracting fro m parameter uncertainty for the time",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "大門実紀史（日本共産党）は、ドイツやイギリスの事例と比較して法案の不備を問うた",
     "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
@@ -2207,544 +3001,123 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "警察官職務執行法の一部を改正する法律案において、匿名流動型犯罪グループによる犯罪被害を未然に防止するための「被害防止電子計算機調査」の導入が議論された",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "私は警察庁で開催されました匿名流動型犯罪グループによる犯罪被害対策のための技術的措置に関する有識者検討会に委員として参加いたしました",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "まず前者の点ですが、これまで様々な対策がなされてきたにもかかわらず、匿名流動型犯罪グループいわゆるトクリュウによる犯罪被害が深刻化しているのは周知の事実です",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "しかし匿名流動型犯罪グループは様々な犯罪を行っており、今後現在行っていない犯罪にも手を出す可能性が十分にあります",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "さらに他の方法によっては被害防止のための情報を速やかに収集することが著しく困難であるといういわゆる補充性も必要とされていまして、こうした厳格な要件を課すことにより通信の秘密やプライバシーの制約の程度は必要最小限度になるようにとどめられています",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "⑨防止調査にあたり侵入方法が様々でありこれまで判例で積み重ねられてきた法的規律がツールごとに異なると思われるところ、事後的に監査する際にどのようなツールが用いられたのか不明であればどのように適正性を診察するかも判断できないと思われます",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "すでに川出参考人から詳細な説明がございましたけれども今回の法案では電子計算機調査を実施するために被害の拡大または発生を防ぐ緊急の必要があること、他の方法では必要な情報を速やかに収集することが著しく困難であることなどの要件が設定されております",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "それは今お二人からご指摘がありましたように、まず要件は非常に厳しいということもありますし、それから当初は対象となる在所もかなり限定されていて、また方法としても通信事業者のところに行ってリアルタイムで通信を傍受しないとダメだということもあってなかなか物理的にも難しかったということがありますので、そういう意味であまり使われなかったと",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "まず遠隔解析のやり方としてはおそらく一番忠実なやり方としてはつないでそしてスマホならスマホの中のデータを見てそのうちで関連する被害防止のために必要なデータというのを見つけてそれを複写してくるということだと思うんですね",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "それが一つのやり方でそれからもう一つはそういうことをやっているとすごく時間がかかってバレてしまったりすることがあるのでそういうことじゃなくても一括してとりあえずデータを取ってくるというやり方もあり得ると思うんですがその場合もおっしゃる通りでデータを転送している時間というのはどうしてもかかりますのでその間にまたデータが入ってくるとそれもできるだろうと",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そうなると先ほど緑先生からもこの調査官の資質であるとかそういう方法が重要であるしどうやって職務を執行したかということが非常に重要だという話もいただきました",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "もちろんこれは非常に機微が高いものですから公表するなんてことはできないんだろう、氏名や内容を具体的に公表するなんてことはできないんでしょうけれども、できる範囲でどういう方法を取ればこの調査官が何人物か指名されそして適正に仕事をしたのかということが担保できるのか",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そこが抜けちゃうと実際の正しい調査ができない、あるいはそれがさらに発展して捜査をするときにはそこの越境の部分が支障になるんじゃないかというふうに私も感じたんですけれsentenceけれども、先生もいろいろと論文の中ではいろんな方法があるんじゃないかと条約という丸種協定というのもあるというのはお話だったんですけれども具体的にここが非常に大きな犯罪を防止するためには非常に重要な点だと思うんですけれども、どういう方法でこの海外の部分について対応すべきなのかご意見いただければ幸いでございます",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "緑先生にお伺いをいたしますけれどもこの自己チェックの方法として公安委員会への報告というのがこの法案では決められております",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そういう方法で十分対応できるとお考えかそれともやっぱり別のもうちょっと高度な機関が必要だというふうにお考えなのかその辺の理由も含めてちょっとご教示いただければと思います",
-    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "通史として第1章から順に読む使い方と、関心のある時代や論点の章から読む使い方の両方を想定しています",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ゲームを題材にした探索の原型：シャノンのチェス論文と初期のプログラム",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この時期の手法に共通する型と、経営の観点で取り出せること",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この章の範囲と、「冬」という語の使い方",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "組合せ爆発とフレーム問題は、同じ時期に理論として整理された",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "フレームワークと計算資源が普及の速度を決めた",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "道具を使い、手順を踏むという形",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "評価が割れる理由と、大型投資の測り方",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "、すなわち機械が出した答えと正解との誤差を出力側から入力側へ逆向きにたどり、その誤差が小さくなるように内部の数値を少しずつ修正していく訓練の手続きは、1986年にNature誌に発表された論文で示されていた方法です",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "基盤が揃ったことは事後に確認できますが、揃う時点を事前に知る方法を、歴史は与えてくれないと考えています",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "こちらは期待の上がり下がりではなく、技術の型の移り変わりで時代を区切る数え方です",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "答えを返す形から、手順を踏んで動く形へ向かっている",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "70年で繰り返された型を、投資・人材・ベンダー選定の判断に落とす",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ルネ・デカルトは1637年にライデンで刊行した『方法序説』の第5部で、人の体に似せて作られ、人の動作をできるかぎり真似る機械があったとしても、それが本物の人間ではないと見分ける確かな手段が2つある、と書きました",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "AIの出力を評価するときも、考えているように見えるかどうかではなく、その出力が何によって作られているのか、得意な範囲の外でどう振る舞うのかを確かめる手順を先に決めておくことが、見かけに引きずられないための前提になると考えています",
-    "url": "https://anagraft.com/column/articleID=2029/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "こうした動きを理論的にどのように捉えるかが学問上のフロンティアであるが、現在のところ数理モデルで表現する方法はないため、まず実際の動きをよく観察して、それから適切なモデルを考えるということになろう",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "近年は、複雑系の研究が進んでおり、現実のデータの動きからその裏にある非線形の運動方程式を考えるというのも一つの方法であろう",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "まず、潜在ＧＤＰの推計方法を整理すると、時系列モデルに基づく手法とマクロ生産関数に基づく手法に大別できる",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そこで、本論文では、マクロ生産関数に基づいて推計された「従来型ＧＤＰギャップ」、「修正型ＧＤＰギャップ」を、分析の対象とする（定式化や推計の詳細は、『金融研究』2001年４月号の鎌田・増田論文を参照）",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "本論文では、こうした方法で推計されたＧＤＰギャップを「従来型ＧＤＰギャップ」と呼ぶ",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この方法を用いる場合には、ソロー残差にどのようなトレンドを当てはめるかという点が重要になる",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一方、鎌田・増田［2001］は、電力原単位（使用電力量／契約電力量）や設備判断ＢＳＩを用いて非製造業の資本稼働率を推計し、それを利用して計算したソロー残差をＴＦＰとみなすことで、潜在ＧＤＰを計算する方法を提唱した",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この方法により推計されたＧＤＰギャップを「修正型ＧＤＰギャップ」（正確には「非製造業稼働率修正型ＧＤＰギャップ」）と呼ぶ",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "因みに、鎌田・増田や筆者の別の分析では、両者をインフレ率との関係の安定性やインフレ予測のパフォーマンスの観点から比較した結果、「修正型」の方が優位であるとの結論を得ている",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "まず、1988年第１四半期に利用可能であった1987年第４四半期までのデータを用いてＧＤＰギャップを推計すると、「従来型」、「修正型」ともに、サンプル期間を通じたＧＤＰギャップの平均値を約１％上回っている",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "次に、「従来型」における屈折トレンドと固定トレンドの違いを考える",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "しかしながら、当時、特に1988年後半以降のソロー残差の急上昇の中に、過度に行き過ぎた成長期待があったとすれば、「修正型」や屈折トレンドを用いた「従来型」の推計では、生産性の上昇が過大に評価されていた可能性もある",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "将来のインフレ率を予測するためには、ＧＤＰギャップを推計し、それをフィリップス曲線に当てはめるというオーソドックスな方法と、特定の理論に依拠しない方法がある",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そう考えると、「従来型」については、固定トレンドで議論を進めた方が良いような気がする",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ソロー残差のトレンドが屈折したとみられる時点から２、３年分のデータを追加しただけで、屈折トレンドを引くのは難しいのではないかとのご指摘があったが、こうした場合でも、もし実際に生産性の上昇が正当化できるときには、ソロー残差にトレンドを当てはめない「修正型ＧＤＰギャップ」を判断材料として用いることが、一つの方法なのでないかと考えている",
-    "url": "https://www.boj.or.jp/mopo/mpmdeci/transparency/spri02c.htm",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "生成AIの高度化・自律型AIエージェントの台頭に伴う採用選考の変容分析",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2022年末の対話型生成AI（ChatGPT）の登場以降、2024年頃からの",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「単発プロンプト支援」から「自律型AIエージェント（AI対AI）」への移行",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2023年〜2024年前半のAI活用は人間が都度指示を出す「アシスタント型」であったが、2024年後半〜2026年にかけて、応募検知からレジュメ構造化解析、マッチ度判定、24時間対話型AI面接でのリアルタイム深掘り質問、評価レポート原案生成までを連続実行する",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一次選考に24時間受験可能な対話型AI面接を導入した企業の",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ": 「ガクチカ（学生時代に力を入れたこと）」の形骸化に伴い、①初期対面対話への転換（ロート製薬「Entry Meet」等 [SRC-022]）、②ES廃止・緩和×対話型AI面接による全員面接化（ローソン、イトーヨーカ堂、シミックHD等 [SRC-008, SRC-042, SRC-043]）、③課題解決プレゼン選考（日立製作所等 [SRC-014]）へ分岐",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また定型事務のAI代替を見据えた一部大手の採用厳選化（三菱電機、ENEOS、クボタ等 [SRC-045]）が始まっている",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "採用領域におけるAI技術は、2023年以前から2026年現在にかけて「識別系機械学習」→「対話型生成AI」→「自律型AIエージェント」へと質的な飛躍を遂げた",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "比較軸【第1世代】〜2022年頃<br>識別系AI・機械学習（NLP/画像解析）【第2世代】2023年〜2024年前半<br>初期・プロンプト応答型生成AI【第3世代】2024年後半〜2026年<br>マルチモーダル生成AI＋自律型AIエージェント中核技術",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（1）2023年以前：過去データ学習型AIによる省力化とガバナンスの教訓",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（2）2024年〜2026年：自律型スクリーニングエージェントの普及と「ES均質化」の逆説",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2024年後半以降、LLMとATS（採用管理システム）を連携させた採用特化型AIエージェントが相次いで実用化された",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2020年の新型コロナウイルス感染拡大を機にZoom等によるオンライン面接が急速に定着し、初期選考では候補者がスマートフォンで設問への回答動画を撮影・提出する「非同期型（録画型）動画選考」が広がった（2020年5月のソフトバンク×エクサウィザーズ共同開発AIシステム導入で動画選考作業を約70%削減 [SRC-003]、JCBのHireVue導入で約900時間の現場社員面接工数を削減 [SRC-030]）",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、国内対話型AI面接のパイオニアであるタレントアンドアセスメントの『SHaiN』（2017年10月提供開始）も、提供開始から約7年間は「AIが行うのは質問と音声認識までで、文字起こしデータを読んで採点・評価するのは人間の専門スタッフ」という体制であった",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（2）2024年〜2026年：対話型AI面接官の急拡大と「ハイブリッド判定」の確立",
-    "url": "https://note.com/jack4manastalk/n/n880406135053",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Orphanides and van Norden (2002), the relatively new de-trending methods from Mueller and Watson (2017)",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "a large macroeconomic dataset. Importantly, their methodology allows them to inspect the contribution of",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Garratt et al. (2008) (GLMS). The GLMS methodology aims to reduce the end-point problem by applying",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "framework. The ﬁrst is the univariate model above, ﬁrst studied in Clark (1987). We then gradually enlarge",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "estimates, we require a method for setting model priors in a systematic, data-driven manner. We take the",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the real-time properties of the newer detrending methods—see also Quast and Wolters (2019) and Berge",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(2020)—and ﬁnd that while Hamilton’s (2018) method is relatively stable, the MW decomposition is less",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "models fail to achieve real-time stability. The ﬁnding suggests that methods aimed at reducing the impact of",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "using standard methods. Here we outline the estimation procedure.",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "We estimate the model using Bayesian methods and using a Gibbs sampler. The intuition of the sampler",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Each step of the sampler is standard; see, e.g., Kim and Nelson (1999). Our priors are conjugate so that",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "all the posteriors are known in closed form. The algorithm consists the following ﬁve steps:",
-    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "generated with various methods. 1 Bomfim (2001) estimates the equilibrium real rate",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "recent studies use state-space (or Kalman filter) methods to estimate the equilibrium real",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "filtering. Laubach and Williams (200 3) present estimates based on so me of these methods. As another",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For simplicity, we apply the method of Stock and Watson (1998) to estimate zλ",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "taken into account. Laubach and Williams use Monte Carlo methods to document the",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Another issue that arose during real- time application of the methodology was",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "understatement of the merits of the projection methodology.",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(1998) method. Estimates of zλ are not comparable in the two IS/CBO models. In IS/CBO-1, zλ governs",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the Stock-Watson median unbiased method and the remaining parameters by maximum likelihood.",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Congressional Budget Office, U.S. C ongress 2001. CBO’s Method for Estimating",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Watson, M. 1986. Univariate Detrendi ng Methods With Stochastic Trends. Journal of",
-    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "米国の統計なら、当時の公表値を記録したデータベースを使う方法もあります",
-    "url": "https://note.com/todd547/n/nf06d432f2d9b",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/good_poppy696/n/n5a548ce40e91",
+    "url": "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_soubashi_gin/n/n097532021b7a",
+    "url": "https://note.com/ichi_twnovel/n/n882ed4255064",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/todobuono/n/n5a514ba6467a",
+    "url": "https://note.com/bearcapital/n/n4f3d135558b3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/good_poppy696/n/n51c7e41d15ce",
+    "url": "https://note.com/kijicast/n/nffac5c0c28fd",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/zz08/n/n572465a74dfa",
+    "url": "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/prof_nemuro/n/n9c417a7dc358",
+    "url": "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nablas/n/n026b9d4624ec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/e_dao/n/nd3bb9cb099b7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/seita21/n/n8a7c8b680ecf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/reading_monkey/m/m081c08fc12be",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://art-science.co.jp/news-insights/statistics/8-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.med.hirosaki-u.ac.jp/~uro/research/Statistical_Analysis_v3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fmu.ac.jp/gendeqsp/data/file/manual_statistics_03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://katosei.jsbba.or.jp/view_html.php?aid=1183",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://epirhandbook.com/jp/new_pages/time_series.jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.issoh.co.jp/column/details/6071/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/paguinu/n/n34acd7b3865e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.2018.43.3.e33",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sb8001at-oss.github.io/Rnyuumon.io/chapter33",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://logics-of-blue.com/python-time-series-analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stat-agent.com/blog/11.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emuyn.net/stats/lecture/landing",
     "status": "ok",
     "method": "http"
    },
@@ -2754,62 +3127,32 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
+    "url": "https://www.dallasfed.org/~/media/documents/research/papers/2005/wp0501.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://jp-reports.com/ja/articles/01KYZ2CT4REVMYEAZV1ANJ3P88/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp-reports.com/ja/articles/01M0XBJXY8E67MEVQKF69ACS6E/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0003376209",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Trend_analysis",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Estimation_statistics",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.medrxiv.org/content/medrxiv/early/2025/05/12/2025.05.12.25327058.full.pdf",
+    "url": "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://onlinelibrary.wiley.com/doi/10.1111/obes.12677",
-    "status": "http_403",
-    "method": "http"
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://direct.mit.edu/rest/article/84/4/569/57350/The-Unreliability-of-Output-Gap-Estimates-in-Real",
+    "url": "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rbnz.govt.nz/-/media/5ef1b88f235945cc8003f180548916aa.ashx?sc_lang=en",
     "status": "http_403",
     "method": "http"
    }
@@ -2819,105 +3162,151 @@
   {
    "query": "統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方 site:note.com",
    "results": [
-    "https://note.com/good_poppy696/n/n5a548ce40e91",
-    "https://note.com/ai_soubashi_gin/n/n097532021b7a",
-    "https://note.com/todobuono/n/n5a514ba6467a",
-    "https://note.com/good_poppy696/n/n51c7e41d15ce",
-    "https://note.com/zz08/n/n572465a74dfa",
-    "https://note.com/prof_nemuro/n/n9c417a7dc358",
-    "https://note.com/paoyou/n/n2a61b08f351c"
+    "https://note.com/loyal_ivy9071/n/n65e7a4ebe616",
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/bearcapital/n/n4f3d135558b3",
+    "https://note.com/kijicast/n/nffac5c0c28fd",
+    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
+    "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
+    "https://note.com/scramblecity2020/n/n08c3b44e1065",
+    "https://note.com/4444_happy/n/n80173ebed63a",
+    "https://note.com/kabu_memo_1114/n/ne936fe5a7fd3",
+    "https://note.com/ocaml/n/n2c7a883e981e"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方 note",
    "results": [
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html",
-    "https://note.com/ai_soubashi_gin/n/n097532021b7a",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://jp-reports.com/ja/articles/01KYZ2CT4REVMYEAZV1ANJ3P88/",
-    "https://jp-reports.com/ja/articles/01M0XBJXY8E67MEVQKF69ACS6E/",
-    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/"
+    "https://note.com/nablas/n/n026b9d4624ec",
+    "https://note.com/e_dao/n/nd3bb9cb099b7",
+    "https://note.com/seita21/n/n8a7c8b680ecf",
+    "https://doi.org/10.15017/7183617",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
+    "https://art-science.co.jp/news-insights/statistics/8-1/",
+    "https://logics-of-blue.com/stats-calc-note/",
+    "https://ymfj.jp/stats-pre1-notes-advanced/",
+    "https://note.com/paguinu/n/n34acd7b3865e",
+    "https://www.soumu.go.jp/main_content/000808714.pdf"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方 やり方",
    "results": [
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://jp-reports.com/ja/articles/01KYZ2CT4REVMYEAZV1ANJ3P88/",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html",
-    "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0003376209",
-    "https://jp-reports.com/ja/articles/01M0XBJXY8E67MEVQKF69ACS6E/",
-    "https://note.com/ai_soubashi_gin/n/n097532021b7a"
+    "https://www.med.hirosaki-u.ac.jp/~uro/research/Statistical_Analysis_v3.pdf",
+    "https://www.fmu.ac.jp/gendeqsp/data/file/manual_statistics_03.pdf",
+    "https://katosei.jsbba.or.jp/view_html.php?aid=1183",
+    "https://epirhandbook.com/jp/new_pages/time_series.jp.html",
+    "https://www.issoh.co.jp/column/details/6071/",
+    "https://note.com/paguinu/n/n34acd7b3865e",
+    "https://logics-of-blue.com/python-time-series-analysis/",
+    "https://corvus-window.com/whats_tsa/",
+    "https://bellcurve.jp/statistics/course/12935.html",
+    "https://jp-reports.com/ja/articles/01KYZ2CT4REVMYEAZV1ANJ3P88/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://epirhandbook.com/jp/new_pages/time_series.jp.html",
+    "https://katosei.jsbba.or.jp/view_html.php?aid=1183",
+    "https://rde.ac/DOIx.php?id=10.5395/rde.2018.43.3.e33",
+    "https://sb8001at-oss.github.io/Rnyuumon.io/chapter33",
+    "https://logics-of-blue.com/python-time-series-analysis/",
+    "https://stat-agent.com/blog/11.html",
+    "https://www.emuyn.net/stats/lecture/landing",
+    "https://note.com/paguinu/n/n34acd7b3865e",
+    "https://art-science.co.jp/news-insights/statistics/8-1/",
+    "https://www.soumu.go.jp/main_content/000808714.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "real-time data revision end-point problem trend estimate statistics",
    "results": [
-    "https://en.wikipedia.org/wiki/Trend_analysis",
-    "https://en.wikipedia.org/wiki/Estimation_statistics",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/",
-    "https://www.medrxiv.org/content/medrxiv/early/2025/05/12/2025.05.12.25327058.full.pdf",
-    "https://onlinelibrary.wiley.com/doi/10.1111/obes.12677",
-    "https://direct.mit.edu/rest/article/84/4/569/57350/The-Unreliability-of-Output-Gap-Estimates-in-Real",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13005074/"
+    "https://www.dallasfed.org/~/media/documents/research/papers/2005/wp0501.pdf",
+    "https://www.federalreserve.gov/econres/feds/files/2020102pap.pdf",
+    "https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf",
+    "https://www.bundesbank.de/resource/blob/703212/d37c372354c6274a0d783e36dcec0dd7/mL/2004-11-03-dkp-32-data.pdf",
+    "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "https://www.rbnz.govt.nz/-/media/5ef1b88f235945cc8003f180548916aa.ashx?sc_lang=en",
+    "https://onlinelibrary.wiley.com/doi/full/10.1002/jae.3003",
+    "https://en.wikipedia.org/wiki/Time_series",
+    "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方",
    "results": [
-    "https://note.com/good_poppy696/n/n5a548ce40e91",
+    "https://note.com/momoen_de/n/ne019657158f7",
+    "https://note.com/takayukimatsuura/n/na2bb9e7e202d",
+    "https://note.com/kachikata_lab/n/n60bec5c6790e",
+    "https://note.com/yanagi_shoin/n/n75e1a8b2851f",
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
     "https://note.com/ai_soubashi_gin/n/n097532021b7a",
-    "https://note.com/zz08/n/n572465a74dfa",
+    "https://note.com/good_poppy696/n/n5a548ce40e91",
     "https://note.com/todobuono/n/n5a514ba6467a",
-    "https://note.com/paoyou/n/n2a61b08f351c",
-    "https://note.com/good_poppy696/n/n51c7e41d15ce",
-    "https://note.com/akiyoshitakumori/n/n5ad8b42d74d4"
+    "https://note.com/zz08/n/n572465a74dfa",
+    "https://note.com/paoyou/n/n2a61b08f351c"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 12
   },
   {
    "query": "site:x.com 統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/SocialDog_JP/status/1917353215663956134",
+    "https://x.com/Bank_of_Japan_j/status/1938384382907339127",
+    "https://x.com/MOF_Japan/status/2108047577719718147",
+    "https://x.com/tsurezure_lab/status/2053956904372806106",
+    "https://x.com/MOF_Japan/status/2100082202742767890",
+    "https://x.com/Yoshihiko_ICKW/status/2024167988946227460",
+    "https://x.com/MOF_Japan/status/2054423460231913492",
+    "https://x.com/Twit1020taro/status/2053459645784818170"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
   },
   {
    "query": "site:linkedin.com 統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方",
    "results": [
-    "https://www.linkedin.com/in/diego-sarabia-654409353",
-    "https://www.linkedin.com/in/jimmy-segodnia-554b549",
-    "https://jp.linkedin.com/",
+    "https://www.linkedin.com/in/evadanesh",
+    "https://www.linkedin.com/jobs/tdecu-jobs",
     "https://pl.linkedin.com/in/andrzej-bułczyński-8b39b22b8",
+    "https://jp.linkedin.com/posts/健司-沢味-5b7111302_ssbj基準と改訂版esrsの同時対応を見据えたghg排出量の報告境界の設定-activity-7440345080655388672-WJVq",
     "https://jp.linkedin.com/pulse/statistical-characteristics-time-series-comprehensive-fatma-al-ajmi-beigf?tl=ja",
     "https://jp.linkedin.com/pulse/mastering-time-series-analysis-from-scratch-data-anello-marcucci-z8pbf?tl=ja",
-    "https://jp.linkedin.com/posts/健司-沢味-5b7111302_ssbj基準と改訂版esrsの同時対応を見据えたghg排出量の報告境界の設定-activity-7440345080655388672-WJVq"
+    "https://jp.linkedin.com/pulse/コロナワクチン接種以降がんが増えたのか統計的ラビリンス-michio-okazaki-uytfc"
    ],
    "engines": [
     "ddgs:google"
@@ -2927,60 +3316,381 @@
   {
    "query": "site:facebook.com 統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方",
    "results": [
+    "https://ja-jp.facebook.com/business/help/1329822420714248",
     "https://www.facebook.com/stat.japan/",
-    "https://www.facebook.com/jaia.official/posts/統計情報2025年度-輸入車新規登録台数速報当組合は本日2025年度の輸入車新規登録台数速報を発表致しました概況は以下の通りです外国メーカー車は前年度比34増の/1721801775832728/",
+    "https://www.facebook.com/nikkei/posts/大阪府人口30年ぶり880万人割れ-25年国勢調査速報値/1524769365661127/",
     "https://www.facebook.com/office.oshima/posts/人口動態統計速報令和７年７月分-速報全体版を見たい場合は印刷用資料のpdfファイルをご覧ください-httpswwwmhlwgojptoukeisaikinhwj/1209752114526797/",
-    "https://www.facebook.com/kanagawa.tokei.ch/",
+    "https://www.facebook.com/jaia.official/posts/統計情報2025年度-輸入車新規登録台数速報当組合は本日2025年度の輸入車新規登録台数速報を発表致しました概況は以下の通りです外国メーカー車は前年度比34増の/1721801775832728/",
     "https://www.facebook.com/kanagawa.tokei.ch/posts/令和７年度神奈川県学校基本統計速報の概要学校基本調査の結果速報-学校基本調査は学校数在学者数及び教員数等の学校に関する基本的な事項を明らかにするため毎年５月１日/1157864949709096/",
-    "https://www.facebook.com/mcplus.kaitei/posts/1093074967377165/",
-    "https://www.facebook.com/ibaraki.tokei/posts/茨城県四半期別県内総生産ｇｄｐ速報令和7年13月期令和7年13月期の茨城県の実質経済成長率は前期比09と2期ぶりのマイナスとなりました項目別では主に財貨サービス/1188522993320391/"
+    "https://www.facebook.com/ibaraki.tokei/posts/茨城県四半期別県内総生産ｇｄｐ速報令和7年13月期令和7年13月期の茨城県の実質経済成長率は前期比09と2期ぶりのマイナスとなりました項目別では主に財貨サービス/1188522993320391/",
+    "https://www.facebook.com/kanagawa.tokei.ch/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方 note 社長",
    "results": [
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://jp-reports.com/ja/articles/01KYZ2CT4REVMYEAZV1ANJ3P88/",
-    "https://note.com/ai_soubashi_gin/n/n097532021b7a",
-    "https://jp-reports.com/ja/articles/01M0XBJXY8E67MEVQKF69ACS6E/",
-    "https://www.bizstats-dashboard.com/glossary/preliminary-final-estimates/"
+    "https://note.com/tnishimaki/n/ndbaaed8d02be",
+    "https://note.com/nablas/n/n026b9d4624ec",
+    "https://doi.org/10.15017/7183617",
+    "https://note.com/tnishimaki/n/nafcd956884d7",
+    "https://www.ism.ac.jp/akaikememorial/pdf/SokendaiJurnalNo.12_reprinted_article.pdf",
+    "https://ymfj.jp/stats-pre1-notes-advanced/",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
+    "https://logics-of-blue.com/stats-calc-note/",
+    "https://yumenavi.info/vue/lecture.html?gnkcd=g010625",
+    "https://www.soumu.go.jp/main_content/000808714.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方 X 投稿",
    "results": [
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa10.html",
-    "https://jp-reports.com/ja/articles/01KYZ2CT4REVMYEAZV1ANJ3P88/",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/gaiyou/pdf/note_j.pdf",
-    "https://jp-reports.com/ja/articles/01M0XBJXY8E67MEVQKF69ACS6E/",
-    "https://note.com/ai_soubashi_gin/n/n097532021b7a",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf"
+    "https://anagraft.com/column/articleID=2029/",
+    "https://www.mext.go.jp/content/20260829-mxt_jishin02-100000127_07.pdf",
+    "https://x.com/Ag_smith/status/2118008875605696557",
+    "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/71523/Gensei_Ishimura.pdf",
+    "https://www.iimc.kyoto-u.ac.jp/sites/default/files/2025-02/iimc-accms_nenpou2010.pdf",
+    "https://www.ipss.go.jp/syoushika/bunken/data/pdf/sha10.pdf",
+    "https://www.fdma.go.jp/mission/develop/items/H22-H23_seika_jirei.pdf",
+    "https://www.stat.go.jp/dstart/case/pdf/r6/r6_case.pdf",
+    "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0003376209",
+    "https://www.soumu.go.jp/main_content/000808714.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "real-time data revision end-point problem trend estimate statistics site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/posts/rebecca-killick-0427b615a_trendlsw-trend-and-spectral-estimation-of-activity-7421290891245404161-dRkL",
+    "https://www.linkedin.com/top-content/technology/data-analysis-and-decision-making/connecting-statistics-to-real-work-applications/",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-for-real-time-data-processing/analyzing-real-time-endpoint-data-with-ai/",
+    "https://www.linkedin.com/pulse/basics-time-series-analysis-its-application-forecasting-javier-sada",
+    "https://www.linkedin.com/posts/prateek964_statistics-hypothesistesting-confidenceintervals-activity-7486412202007232513-7LVo",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-for-real-time-data-processing/real-time-data-accuracy-challenges/",
+    "https://www.linkedin.com/posts/damienbenveniste_how-do-machine-learning-feature-stores-feed-activity-7507131164348792832-9rkQ",
+    "https://www.linkedin.com/pulse/systematic-solutions-time-series-forecasting-real-business-zhang",
+    "https://www.linkedin.com/in/xingmei-lou",
+    "https://www.linkedin.com/top-content/supply-chain-management/mastering-statistical-analysis/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 21,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "Methods are described for the appropriate use of data obtained and analysed in real",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ated with the gap measures. The methods are applied to data for the US 1965q4-2004q4",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "and the improvements over standard methods are illustrated.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "although the methods described for conveying the ex tent of the uncertainty on the gap could be extended",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The remainder of the paper is organised as follows. In Section 2, the proposed method",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "To describe our proposed method of measuring the output gap, we need to introduce",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of methods employed in the literature to obt ain measures of the output trend at time t.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "denote the measure of trend output at time t − j that is calculated using method k on",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "t =1 , ..., T − 1, and the ‘ o’ superscript denotes the HP ﬁlter method used by OvN. OvN",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "end-of-sample eﬀect. OvN’s chosen method of calculating the HP ﬁlter does not do this so",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "appropriate modelling framework for accomm odating all information is described in the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "expressed in this framework. In particula r, this holds true for all possible ARIMA( p, 1,q )",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "intervals). But the methods are relatively straightforward to implement and are described",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The methods described above are applied to the vintages of US output data provided by",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Table 1 also describes the e ﬀect of employing the forecast-augmentation method of",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "same order of magnitude as the estimated ga pi t s e l f . M u c ho ft h eunreliability arises",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The model can be estimated recursively, taking into account successive vintages of data.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "producing point estimates of the output gap that are measured relatively precisely, the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the unreliability of the output gap measu res, the estimated values of the gap at di ﬀerent",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "also consider a ‘quasi-real’ estimate, xqot = T yt − eyot |YT,t ,i nw h i c ht h et i m e -T measure",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimate obtained for time t in this way is clearly more comparable to OvN’s ﬁnal measure than the trend",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Estimates of the bivariate or multivariate models derived above can be used to generate",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to provide an unbiased estimate of the quantity xt at the endpoints of a ﬁnite series, the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimates are ine ﬃcient. They illustrate the extent of the ine ﬃciency by comparing the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "estimated HP trend measures with the actual trends present in a variety of simulated series",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the application of the HP ﬁlter to the augmented series provides an estimate of the end-",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the comparison of their ‘quasi real’ and ‘ ﬁnal’ trend estimates. MKN con ﬁrm through their simulations",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of the estimated output gap measure, rather than its point forecast, or at least an explicit",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "would use the estimated model of (2.2) to generate R replications of the future vintages of",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "of the simulations in which bxfm (r)T > 0 provides an estimate of the forecast probability",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "measures are unbiased, we would have tyt−2 =t−1 yt−2 + ξt so that, in (2.3), the second",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to provide an unbiased estimate of the quantity xt at the endpoints of a ﬁnite series, the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "13The exception is when the real time measures are unbiased as discussed in the earlier footnote.",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "the measures considered in real-time decision-making. 1 For example, Orphanides and van",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "example, there might be systematic patterns in the data revisions that can be used, in",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to those obtained on the basis of ex post revised da ta (see, for example, Rotemberg and Woodford (1999),",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "4In the US, for example, the ﬁrst release of output data provides an indication of output levels in the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "potentially misleading. For example, MKN show that the HP ﬁlter has very poor prop-",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "B1L + .. + Bp−1Lp−1,w h e r eB0= I2 without loss of generality. In this case, (2.1) can be",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "8See, for example, Murray and Nelson (2000) and Pappell and Prodan (2004).",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "9For example, output growth measured by the change in the ‘ ﬁrst-release’ output level, ( tyt−1−",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "process extends beyond just one period. Hence, for example, if quarterly data continues to",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "or business cycle analysis. This is clearly not the case for the trend obtained from the",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the end-of-sample period (and possibly into the future). In some cases, attention focuses",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "simply on whether the gap is positive or negative, but in any case it is the time- T (and",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "measure. So, using the information set ΩT at time T for example, there will be uncertainty",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "frequently the case that interest focuses not on the size of the output gap but rather on its",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "in Garratt et al. (2003). For example, abstracting fro m parameter uncertainty for the time",
+    "url": "http://fmwww.bc.edu/repec/mmfc05/paper26.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
+ },
+ "runs": 22,
  "first_researched_at": "2026-11-05T15:57:31.673303+00:00"
 }

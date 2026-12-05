@@ -449,8 +449,8 @@
   - www.perspective.co と www.robofy.ai：品目の重なり 1/3（33%）
   - stammer.ai と www.robofy.ai：品目の重なり 1/3（33%）
   - stammer.ai と www.perspective.co：品目の重なり 1/3（33%）
+  - stammer.ai と autocalls.ai：品目の重なり 1/3（33%）
   - autocalls.ai と www.robofy.ai：品目の重なり 1/3（33%）
-  - autocalls.ai と www.perspective.co：品目の重なり 1/3（33%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - AI採用アシスタント（応募対応・面接日程）｜売上［売上・決算］

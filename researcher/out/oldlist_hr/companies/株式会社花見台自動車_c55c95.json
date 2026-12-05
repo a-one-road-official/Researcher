@@ -1,0 +1,765 @@
+{
+ "name": "株式会社花見台自動車",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T07:11:38.765731+00:00",
+ "official_url": "https://hanamidai-auto.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "のシャーシにスライド式荷台を架装した日本初のスライドボディ式車載専用車「セフテーローダ」を開発・製品化した",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%8F%B0%E8%87%AA%E5%8B%95%E8%BB%8A",
+    "pass": 3
+   },
+   {
+    "quote": "4月 - 『株式会社花見台自動車』と組織改革する",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%8F%B0%E8%87%AA%E5%8B%95%E8%BB%8A",
+    "pass": 3
+   },
+   {
+    "quote": "1965年設立の日本企業",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%8F%B0%E8%87%AA%E5%8B%95%E8%BB%8A",
+    "pass": 3
+   },
+   {
+    "quote": "「Japan Mobility Show 2025」出展致します",
+    "url": "http://www.hanamidai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "安全で操作性に優れ、車輌・重機輸送を合理化するセフテーローダは、多くのユーザーから高い評価を戴いており、日本一のスライドボディー生産実績を達成するまでになっています",
+    "url": "http://www.hanamidai.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "「Japan Mobility Show 2025」出展致します",
+    "url": "https://www.hanamidai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo/／Automobiles and Transportation Equipment",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "花見台自動車 - Wikipedia — 1965年 4月 - 横浜市 保土ケ谷区 花見台の地に『有限会社花見台自動車』を設立。 1974年 4月 - 横浜市 旭区 矢指町に工場を建設。 1977年 4月 - 『株式会社花見台自動車』と組織改革する。 1983年 1月 - 横浜市 金沢工業団地 へ移転。 1989年 9月 - 福島県いわき市 好間工業団地 に主力工場を移転。 1990年 ...",
+    "url": "https://ja.wikipedia.org/wiki/花見台自動車",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車公式WEBサイト — 花見台自動車は、「日本のトラック輸送を創造する」という観点に基づき、日本のトラック輸送を豊かにするために、お客様の様々な期待に応える革新的・安全かつ卓越した高品質な製品を開発しサービスをご提供致します。",
+    "url": "http://www.hanamidai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜株式会社花見台自動車花見台自動車 - Wikipedia珍しい「コンクリートミキサートレーラ」も登場！ ジャパントラックシ...花見台自動車｜公式カタログ・諸元表一覧（トラック）|カチシルこれが1台積み車両運搬車の新定番!? 花見台自動車の「セフテーローダ ...花見台自動車 いわき市の本社工場内に新工場を建設...ザ・トラック201... — セフテーローダは、安全積降とコストダウンをテーマに、花見台自動車が世界に先駆けて開発して34年。 安全で操作性に優れ、車輌・重機輸送を合理化するセフテーローダは、多くのユーザーから高い評価を戴いており、日本一のスライドボディー生産実績を達成するまでになっています ... 1965年 4月 - 横浜市 保土ケ谷区 花見台の地に『有限会社花見台自動車』を設立。 1974年 4月 - 横浜市 旭区 矢指町に工場を建設。 1977年 4月 - 『",
+    "url": "http://www.hanamidai.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車｜公式カタログ・諸元表一覧（トラック）|カチシル — Nov 15, 2026 · 車両運搬車(キャリアカー)専業の老舗(福島県いわき市)。セフテーローダ等の積載装置を展開する。 花見台自動車が現行で提供している製品カタログ（製品紹介ページ・PDF仕様書・諸元表）を、各公式サイトへのリンク集として網羅しています。",
+    "url": "https://kachishiru.jp/ja/makers/truck/hanamidai",
+    "pass": 3
+   },
+   {
+    "quote": "これが1台積み車両運搬車の新定番!? 花見台自動車の「セフテーローダ ... — Apr 6, 2023 · 花見台自動車が「ジャパントラックショー2022」に出品した「セフテーローダ グライド4 プロトタイプ」は、リアオーバーハングが短い一般型の1台積み車両運搬車で荷台傾斜角2度の超低スロープを実現しているのが特徴。 一体どんな狙いで開発されたのか？",
+    "url": "https://fullload.bestcarweb.jp/reports/368876",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車公式WEBサイト — 2025.09.17 「Japan Mobility Show 2025」出展致します。 2025.01.08 2025いわき市合同企業説明会に出展致します。 2024.11.26 お問い合わせフォーム をリニューアルしました。 2024.03.01 あなたの未来をふくしまでさがす本（小中学生向け企業ガイドブック）に掲載戴きました。 2024.02.09 第9回ふくしま経済・産業 ...",
+    "url": "http://www.hanamidai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜株式会社花見台自動車花見台自動車 | Company information | IPROS花見台自動車 - Wikipedia花見台自動車 | Company information | IPROS GMS花見台自動車｜公式カタログ・諸元表一覧（トラック）|カチシル花見台自動車 | List of Catalogs | IPROS — セフテーローダは、安全積降とコストダウンをテーマに、花見台自動車が世界に先駆けて開発して34年。 安全で操作性に優れ、車輌・重機輸送を合理化するセフテーローダは、多くのユーザーから高い評価を戴いており、日本一のスライドボディー生産実績を達成するまでになっています ... Sep 6, 2019 · Introducing 花見台自動車's corporate information, products and services, and rela",
+    "url": "http://www.hanamidai.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車 | Company information | IPROS — Sep 6, 2019 · Introducing 花見台自動車's corporate information, products and services, and related catalogs. We propose environmentally friendly transportation. IPROS offers a wealth of B2B information for others.",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車 | Company information | IPROS GMS — Sep 6, 2019 · Introducing 花見台自動車's corporate information, products and services, and related catalogs. We propose environmentally friendly transportation. IPROS GMS features extensive information for the manufacturing industry, including Automobiles and Transportation Equipment.",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車公式WEBサイト — 花見台自動車は、「日本のトラック輸送を創造する」という観点に基づき、日本のトラック輸送を豊かにするために、お客様の様々な期待に応える革新的・安全かつ卓越した高品質な製品を開発しサービスをご提供致します。",
+    "url": "https://www.hanamidai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜株式会社花見台自動車Mazda: Revenue, HQ, Founded, and More | ShopleHonda: Founded 1948, ~$146B Revenue (FY2026)Investor Relations｜MABUCHI MOTOR CO., LTD.Hanami Automobile Co., Ltd. Business Introduction 花見台自動車 | ... — セフテーローダは、安全積降とコストダウンをテーマに、花見台自動車が世界に先駆けて開発して34年。 安全で操作性に優れ、車輌・重機輸送を合理化するセフテーローダは、多くのユーザーから高い評価を戴いており、日本一のスライドボディー生産実績を達成するまでになっています ... How big is Mazda? Revenue, employee count, headquart",
+    "url": "http://www.hanamidai.co.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "花見台自動車 | Company information | IPROS",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services(4)",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車 Company Profile",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "We propose environmentally friendly transportation.",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services (4)",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Safety Road Dump Crossover Prototype",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to product/service list",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Safety Loader Comprehensive Catalog",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Hanami Automobile Co., Ltd. Company Profile",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS | Search site for the B2B industry",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS AI | B2B Exhibition",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車 | Company information | IPROS GMS",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and production support",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass and clay products",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Petroleum and coal products",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services(4)",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "We propose environmentally friendly transportation.",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services (4)",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Safety Road Dump Crossover Prototype",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to product/service list",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Safety Loader Comprehensive Catalog",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Hanami Automobile Co., Ltd. Company Profile",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS | Search site for the B2B industry",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS AI | B2B Exhibition",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Building materials, supplies and fixtures manufacturers",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Housing manufacturers and construction companies",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Fukushima/Iwaki-shi/23-1 Koji Industrial Park",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "■Manufacturing and sales of safety loaders and trailers, used vehicle sales",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Fukushima/ Iwaki-shi/ 23-1 Koji Industrial Park",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Fukushima/Iwaki-shi/23-1 Koji Industrial Park",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "■Manufacturing and sales of safety loaders and trailers, used vehicle sales",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "Fukushima/ Iwaki-shi/ 23-1 Koji Industrial Park",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "フルロード【公式】 on X: \"花見台自動車がジャパントラックショー202... 花見台自動車がジャパントラックショー2026に出品した2台の特装車を徹底レポート！ 毎回ユニークな展示で話題となる同社ですが今回も「さすが花見台だね」という魅力的な内容でございました。",
+    "url": "https://x.com/fullloadmag/status/2064150488916824151",
+    "pass": 3
+   },
+   {
+    "quote": "いがどん on X: \"花見台自動車のクルマってタカラトミーにあるんか！... 花見台自動車のクルマってタカラトミーにあるんか！本社が割と近くにある。 https://t.co/nbdJ4mvHUD 01 Oct 2026 23:43:29",
+    "url": "https://x.com/IGADON2/status/2105805832843915741",
+    "pass": 3
+   },
+   {
+    "quote": "いすゞ エルフ 花見台自動車 セフテーローダ ビッグワイド TLV_Nのい... いすゞ エルフ 花見台自動車 セフテーローダ ビッグワイド TLV_Nのいすゞ エルフ セフテーローダビッグワイド。 稼働式の荷台で2台積みが可能なところが話題になりましたね。 なかなか遊び心があって楽しめますね #ミニカー #トミカリミテッドヴィンテージネオ #TLV_N #花見台自動車",
+    "url": "https://x.com/WsVXbXqnmV8137/status/2051250100836700532",
+    "pass": 3
+   },
+   {
+    "quote": "B1G-BLUE on X: \"プラモメーカーさん見てますか！！ 花見台自動車はき... 整備歴26年。大阪→岐阜→千葉。ユーロ屋だけどアメ車もローライダーも旧車もトラッキンも有鉛もJTCCもCカーもペースカーも竹ヤリデッパもパトカーも救急車も霊柩車もデコトラも好き ...",
+    "url": "https://x.com/i/status/2085024642453176487",
+    "pass": 3
+   },
+   {
+    "quote": "フルロード【公式】 on X: \"花見台自動車がジャパントラックショー202... Jun 8, 2026 · 花見台自動車がジャパントラックショー2026に出品した2台の特装車を徹底レポート！ 毎回ユニークな展示で話題となる同社ですが今回も「さすが花見台だね」という魅力的な内容でございました。",
+    "url": "https://x.com/fullloadmag/status/2064150488916824151",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "花見台自動車 | Iwaki-shi Fukushima - Facebook株式会社花見台自動車 | Iwaki-shi Fukushima - Facebook株式会社花見台自動車 | Iwaki-shi Fukushima - Facebook花見台自動車 - C340系3代目日産キャブオールの最終型です。 現代のワ...セフテーローダクロスオーバー 荷台傾斜角度が約9° 最大積載量が約7t...花見台自動車 - セフテーローダトレーラHST250です。以前にもご紹介さ...花見台自動車 - 花見台自動車は、「Japan Mobility Show... | Faceboo... Oct 29, 2025 · 花見台自動車, Iwaki-shi. 2,157 followers · 60 were here. 株式会社花見台自動車の公式Facebookページです。 花見台自動車は環境",
+    "url": "https://www.facebook.com/hanamidai/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社花見台自動車 | Iwaki-shi Fukushima - Facebook 株式会社花見台自動車, Iwaki-shi. 2 likes. Local business",
+    "url": "https://www.facebook.com/株式会社花見台自動車-1539380646298502/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社花見台自動車 | Iwaki-shi Fukushima - Facebook 株式会社花見台自動車, Iwaki, Fukushima. 1 like. Local business",
+    "url": "https://www.facebook.com/people/株式会社花見台自動車/100063812170551/",
+    "pass": 3
+   },
+   {
+    "quote": "花見台自動車 - C340系3代目日産キャブオールの最終型です。 現代のワ...セフテーローダクロスオーバー 荷台傾斜角度が約9° 最大積載量が約7t...花見台自動車 - セフテーローダトレーラHST250です。以前にもご紹介さ...花見台自動車 - 花見台自動車は、「Japan Mobility Show... | Faceboo... Oct 27, 2015 · 花見台自動車は、「Japan Mobility Show 2025（ジャパンモビリティショー）」（一般公開日： 10月31日～11月9日）に、「セフテーローダ グライ ドⅣ」を出展致します。 単独の屋外出展になります。 皆さまとお会い出来る事を楽しみにしております。 May 31, 2019 · セフテーローダクロスオーバー 荷台傾斜角度が約9° 最大積載量が約7tです。 May 8, 2018 · 花見台自動車 花見台自",
+    "url": "https://www.facebook.com/hanamidai/photos/a.282905508553609/517085658468925/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hanamidai-auto.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%8F%B0%E8%87%AA%E5%8B%95%E8%BB%8A",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hanamidai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hanamidai.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kachishiru.jp/ja/makers/truck/hanamidai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%8F%B0%E8%87%AA%E5%8B%95%E8%BB%8A",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%8F%B0%E8%87%AA%E5%8B%95%E8%BB%8A",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hanamidai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hanamidai.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanamidai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/378291359_Case_Study_Analysis_of_Toyota_Company_and_make_time_to_market",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/363659699_Case_Study_Critical_Analysis_for_Toyota_Motor_Corporate_Strategy",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ipros.com/en/company/detail/2050431/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2050431/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hanamidai.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://playshople.com/brands/mazda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/fullloadmag/status/2064150488916824151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IGADON2/status/2105805832843915741",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/WsVXbXqnmV8137/status/2051250100836700532",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/status/2085024642453176487",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hanamidai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社花見台自動車-1539380646298502/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社花見台自動車/100063812170551/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hanamidai/photos/a.282905508553609/517085658468925/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fullloadmag/status/2064150488916824151",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "花見台自動車 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/花見台自動車",
+    "http://www.hanamidai.co.jp/",
+    "http://www.hanamidai.co.jp/company.html",
+    "https://kachishiru.jp/ja/makers/truck/hanamidai",
+    "https://fullload.bestcarweb.jp/reports/368876",
+    "https://www.kaitoriou.net/page/wp-content/uploads/2020/07/8114a785f55c1327e5104e3bc5039d97.pdf",
+    "https://fullload.bestcarweb.jp/reports/392580"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "花見台自動車 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/花見台自動車",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.cmc-motor.com/",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "花見台自動車 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/花見台自動車",
+    "http://www.hanamidai.co.jp/",
+    "http://www.hanamidai.co.jp/company.html",
+    "https://www.ipros.com/en/company/detail/2050431/",
+    "https://mono.ipros.com/en/company/detail/2050431/",
+    "https://kachishiru.jp/ja/makers/truck/hanamidai",
+    "https://www.ipros.com/en/company/detail/2050431/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "花見台自動車 manufacturing customer case study",
+   "results": [
+    "https://www.hanamidai.co.jp/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.researchgate.net/publication/378291359_Case_Study_Analysis_of_Toyota_Company_and_make_time_to_market",
+    "https://www.researchgate.net/publication/363659699_Case_Study_Critical_Analysis_for_Toyota_Motor_Corporate_Strategy",
+    "https://www.jobaaj.com/blog/toyota-s-lean-manufacturing-model-a-case-study-of-efficiency-and-innovation",
+    "https://www.linkedin.com/pulse/toyotas-road-success-case-study-lean-manufacturing-excellence-s-a-revuc",
+    "https://www.scribd.com/document/238734636/Toyota-Motor-Manufacturing-Case-Study"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "花見台自動車 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.ninjaone.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.connectwise.com/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "花見台自動車 founded funding employees revenue",
+   "results": [
+    "https://www.ipros.com/en/company/detail/2050431/",
+    "https://mono.ipros.com/en/company/detail/2050431/",
+    "http://www.hanamidai.co.jp/company.html",
+    "https://playshople.com/brands/mazda",
+    "https://corpdigest.com/company/honda-motor-co-ltd",
+    "https://www.ipros.com/en/product/detail/2000243110/",
+    "https://www.mabuchi-motor.com/investor/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 花見台自動車",
+   "results": [
+    "https://note.com/fact_think_hope",
+    "https://note.com/clipcorporation/n/nc4fea1f5c18c",
+    "https://note.com/truck_rc/n/n1950d2a966a5",
+    "https://tales.note.com/rapid_flax9174/wegawdw1jtx8i",
+    "https://tales.note.com/ideal_falcon687",
+    "https://note.com/ldf_poppin0714/n/n4c6651a3dc25",
+    "https://note.com/daodao980/n/n9c78eabb965c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 花見台自動車",
+   "results": [
+    "https://x.com/fullloadmag/status/2064150488916824151",
+    "https://x.com/IGADON2/status/2105805832843915741",
+    "https://x.com/WsVXbXqnmV8137/status/2051250100836700532",
+    "https://x.com/i/status/2085024642453176487",
+    "https://x.com/TomicaPlarail80/status/2125768601634492891",
+    "https://x.com/gear_sg0507",
+    "https://x.com/B1G_BLUE/status/907090508110897153"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 花見台自動車",
+   "results": [
+    "https://jp.linkedin.com/in/秀人-花見-24ba5916a",
+    "https://www.linkedin.com/in/ericakolari",
+    "https://www.linkedin.com/posts/francesca-alegado_activity-7501881592588546048-2U21",
+    "https://jp.linkedin.com/in/hoso-tiger",
+    "https://fr.linkedin.com/in/kristine-bagdasarian-237266100",
+    "https://cn.linkedin.com/posts/taiwan-warehouse-solution-corp_一次20台先偷開箱一台-服務車新裝上陣-搶先看-activity-7533943308797145088-S3Hn",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 花見台自動車",
+   "results": [
+    "https://www.facebook.com/hanamidai/",
+    "https://www.facebook.com/株式会社花見台自動車-1539380646298502/",
+    "https://www.facebook.com/people/株式会社花見台自動車/100063812170551/",
+    "https://www.facebook.com/hanamidai/photos/a.282905508553609/517085658468925/",
+    "https://www.facebook.com/hanamidai/videos/セフテーローダクロスオーバー荷台傾斜角度が約9-最大積載量が約7tです/2685214621491929/",
+    "https://www.facebook.com/hanamidai/posts/セフテーローダトレーラhst250です以前にもご紹介させて頂きましたお客様のお車です今回の搭載機械はキャタピラーのd6nブルドーザですダイナミックです/955953777915442/",
+    "https://www.facebook.com/hanamidai/posts/花見台自動車はjapan-mobility-show-2025ジャパンモビリティショー一般公開日10月31日-11月9日にセフテーローダ-グライドivを出展致し/1247479414090848/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "花見台自動車 note 社長",
+   "results": [
+    "https://www.netdenjd.com/archives/240276",
+    "https://www.netdenjd.com/archives/409981",
+    "http://www.hanamidai.co.jp/",
+    "https://www.hanamidai.co.jp/company.html",
+    "https://compalyze.co.jp/company/3380001013646",
+    "https://puertoricolegalblog.com/〈インタヒュー〉花見台自動車-能條健二社長紙面/",
+    "https://www.yoshino-motor.co.jp/keyman/04/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "花見台自動車 X 投稿",
+   "results": [
+    "https://x.com/fullloadmag/status/2064150488916824151",
+    "http://www.hanamidai.co.jp/",
+    "https://www.instagram.com/hanamidai/",
+    "https://www.instagram.com/p/C1X6MsDBwht/",
+    "http://www.hanamidai.co.jp/company.html",
+    "https://x.com/i/status/2085024642453176487",
+    "https://www.youtube.com/watch?v=OloLgflsjWE"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

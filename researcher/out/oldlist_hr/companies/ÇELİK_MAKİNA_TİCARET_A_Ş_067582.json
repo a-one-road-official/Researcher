@@ -1,0 +1,371 @@
+{
+ "name": "ÇELİK MAKİNA TİCARET A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T06:50:55.533646+00:00",
+ "official_url": "https://www.celikmakina.com/",
+ "identified_by": "search:ddgs:google:ÇELİK MAKİNA TİCARET A.Ş.",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Köprü Tip Dik İşleme Merkezleri",
+    "url": "https://www.celikmakina.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1956, Çelik Makina Ticaret A.Ş. has been serving Turkish industry for 70 years in the field of CNC machine tools and manufacturing technologies. Based in Ataşehir, Istanbul, the company provides comprehensive services including sales, import, installation, commissioning and technical service.",
+    "url": "https://www.maktekfuari.com/en/brand/celik-makina-ticaret-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/celik-makina-ticaret-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Çelik Makina – ÇELİK MAKİNA TİCARET A.Ş. — 1956 yılında kurulmuş Çelik Makina Ticaret A.Ş., hem ithalatçı hem yabancı firmaların mümessili olarak, metal işleyen sanayi kolunda tezgah ile donanımının pazarlanmasında ve servisinde 58 yılı aşkın bir tecrübeye sahiptir!",
+    "url": "https://www.celikmakina.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ÇELİK MAKİNA TİCARET A.Ş. — ÇELİK MAKİNA TİCARET A.Ş. & OTURN MACHINERY Founded in 1956, Çelik Makina Ticaret A.Ş. has been serving Turkish industry for 70 years in the field of CNC machine tools and manufacturing technologies. Based in Ataşehir, Istanbul, the company provides comprehensive services including sales, import, installation, commissioning and technical service. OTURN MACHINERY OTURN g",
+    "url": "https://www.maktekfuari.com/en/brand/celik-makina-ticaret-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Founded in 1956, Çelik Makina Ticaret A.Ş. has been serving Turkish industry for 70 years in the field of CNC machine tools and manufacturing technologies. Based in Ataşehir, Istanbul, the company provides comprehensive services including sales, import, installation, commissioning and technical service.",
+    "url": "https://www.maktekfuari.com/en/brand/celik-makina-ticaret-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.celikmakina.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cemtas.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.celikmakine.com/tr/anasayfa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.celikmak.net/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sabic.com/en/locations/5967-japan-tokyo-sabic-japan-llc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cemtas.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cemtas.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.celikel.eu/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cemtas.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cemtas.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.celkonsan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.centurylink.com/wholesale/clecs/reseller_index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/celik-makina-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/celik-makina-ticas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/çelik-makina-ti̇c-a-ş",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş.",
+   "results": [
+    "https://www.celikmakina.com/",
+    "https://www.cemtas.com.tr/en",
+    "http://celmak.com.tr/",
+    "https://www.cemtas.com.tr/",
+    "http://www.celikmak.net/",
+    "https://www.celikmakine.com/tr/anasayfa.html",
+    "https://celmak.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. 日本 導入",
+   "results": [
+    "https://www.celikmakina.com/",
+    "https://www.cemtas.com.tr/en",
+    "https://www.celikmakine.com/tr/anasayfa.html",
+    "http://www.celikmak.net/",
+    "https://www.celikel.eu/en",
+    "https://celmak.com.tr/en",
+    "https://cemaks.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.sabic.com/en/locations/5967-japan-tokyo-sabic-japan-llc",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://jp.brinks.com/local-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. Japan",
+   "results": [
+    "https://www.celikmakina.com/",
+    "https://www.cemtas.com.tr/en",
+    "https://www.cemtas.com.tr/",
+    "https://www.celikel.eu/en",
+    "http://www.celikmak.net/",
+    "https://celmak.com.tr/en",
+    "https://www.ozcelik.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.celikmakina.com/",
+    "https://www.cemtas.com.tr/",
+    "https://www.cemtas.com.tr/en",
+    "https://www.celkonsan.com/",
+    "https://www.celikel.eu/",
+    "https://www.maktekfuari.com/en/exhibitor-list/celik-makina-ticaret-as-145485-3162",
+    "https://celmak.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.centurylink.com/wholesale/clecs/reseller_index.html",
+    "https://www.google.com/",
+    "https://open.spotify.com/",
+    "https://play.google.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.celikmakina.com/",
+    "https://www.maktekfuari.com/en/brand/celik-makina-ticaret-as",
+    "https://www.cbinsights.com/company/celik-makina-ticas",
+    "https://tr.linkedin.com/company/çelik-makina-ti̇c-a-ş",
+    "https://www.crunchbase.com/organization/çelik-makina-aeea",
+    "https://www.emis.com/php/company-profile/TR/Celmak_Celik_Makina_Ticaret_Ve_AS_en_3358661.html",
+    "https://www.emis.com/php/company-profile/TR/Cemtas_AS_en_1550192.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ÇELİK MAKİNA TİCARET A.Ş.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/aaa_pita/n/n400fc4f4e38e",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/fond_clam2634/n/na0ab2419c100"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ÇELİK MAKİNA TİCARET A.Ş.",
+   "results": [
+    "https://x.com/demirtakas/status/2056123861280723071",
+    "https://x.com/ascelik_dokum",
+    "https://x.com/mertcelikmetal",
+    "https://x.com/OlgunCelik_",
+    "https://x.com/ilkay_makina",
+    "https://x.com/sacelik",
+    "https://x.com/CelikBaskan06"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ÇELİK MAKİNA TİCARET A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ÇELİK MAKİNA TİCARET A.Ş.",
+   "results": [
+    "https://www.facebook.com/celikmakinacnc/",
+    "https://www.facebook.com/celikmakine.net/",
+    "https://www.facebook.com/ozcelikmakine/",
+    "https://www.facebook.com/arikazanas/",
+    "https://www.facebook.com/celik1993/",
+    "https://www.facebook.com/CelikbilekGrup/",
+    "https://www.facebook.com/p/ÇELİK-MAKİNA-100076127918701/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. note 社長",
+   "results": [
+    "https://www.celikmakina.com/",
+    "http://www.celikmak.net/",
+    "https://www.cemtas.com.tr/en",
+    "https://www.celikel.eu/",
+    "https://www.celikmakine.com/tr/anasayfa.html",
+    "http://celmak.com.tr/",
+    "https://celmak.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÇELİK MAKİNA TİCARET A.Ş. X 投稿",
+   "results": [
+    "https://www.celikmakina.com/",
+    "http://celmak.com.tr/",
+    "https://www.celikmakine.com/tr/anasayfa.html",
+    "http://www.celikmak.net/",
+    "https://setmakina.com/",
+    "https://www.celikel.eu/",
+    "https://celikel.com/tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）"
+ }
+}

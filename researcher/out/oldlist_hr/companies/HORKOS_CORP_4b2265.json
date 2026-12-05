@@ -1,0 +1,1245 @@
+{
+ "name": "HORKOS CORP",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T06:17:45.650713+00:00",
+ "official_url": "https://www.horkos.co.jp/",
+ "identified_by": "search:ddgs:google:HORKOS CORP",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業年月日",
+    "value": "創業年月日：昭和15年4月1日",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "773名（令和8年10月1日現在）",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "245億円（令和7年9月末日現在）",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "3-12-20 kusado-cho, Fukuyama City,Hiroshima Prefecture 720-8650",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "東京ビッグサイトで開催されるJIMTOF2026にマシニングセンタ等を出展いたします",
+    "url": "https://www.horkos.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都立産業貿易センターで開催される\"第58回管工機材・設備総合展\"にグリーストラップや密閉式膨張タンクを出展いたします（期間：2026年10月21日～23日）",
+    "url": "https://www.horkos.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "このホームページに含まれている全てのデータはホーコス株式会社に帰属しています",
+    "url": "https://www.horkos.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パートナーシップ構築宣言｜ホーコス株式会社",
+    "url": "https://www.horkos.co.jp/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス株式会社は「未来を拓くパートナーシップ構築推進会議」の趣旨に賛同し、宣言を公表しました",
+    "url": "https://www.horkos.co.jp/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス株式会社「パートナーシップ構築宣言」はこちら",
+    "url": "https://www.horkos.co.jp/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "このホームページに含まれている全てのデータはホーコス株式会社に帰属しています",
+    "url": "https://www.horkos.co.jp/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "広島県福山市に本社を置くホーコス株式会社【製造業】会社情報",
+    "url": "https://www.horkos.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "広島県福山市に本社を置くホーコス株式会社の会社概要、沿革、工場営業所をご紹介します",
+    "url": "https://www.horkos.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "広島県福山市に本社を置くホーコス株式会社の会社概要、事業内容、関連会社をご紹介します",
+    "url": "https://www.horkos.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス株式会社の創業から現在までの沿革をご紹介いたします",
+    "url": "https://www.horkos.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "このホームページに含まれている全てのデータはホーコス株式会社に帰属しています",
+    "url": "https://www.horkos.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "広島県福山市に本社を置くホーコス株式会社の会社概要をご紹介します",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス・マニュファクチャリング・タイランド株式会社",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス・テクニカルセンター・オブ・アメリカ株式会社",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 1
+   },
+   {
+    "quote": "このホームページに含まれている全てのデータはホーコス株式会社に帰属しています",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 1
+   },
+   {
+    "quote": "広島県福山市に本社を置くホーコス株式会社の会社沿革をご紹介します",
+    "url": "https://www.horkos.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "福山市草戸町1008番地に移転し商号を報國農機株式会社に変更",
+    "url": "https://www.horkos.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "バンコク駐在員事務所を現地法人化、ホーコス・タイランド株式会社設立",
+    "url": "https://www.horkos.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス・テクニカルセンター・オブ・アメリカ株式会社設立",
+    "url": "https://www.horkos.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "ホーコス・テクニカルセンター・オブ・アメリカ株式会社",
+    "url": "https://www.horkos.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "このホームページに含まれている全てのデータはホーコス株式会社に帰属しています",
+    "url": "https://www.horkos.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "広島県福山市に本社を置くホーコス株式会社の本社事務所をご案内します",
+    "url": "https://www.horkos.co.jp/company/head.php",
+    "pass": 1
+   },
+   {
+    "quote": "このホームページに含まれている全てのデータはホーコス株式会社に帰属しています",
+    "url": "https://www.horkos.co.jp/company/head.php",
+    "pass": 1
+   },
+   {
+    "quote": "HORKOS CORP. (Japan) Import & Export Data, Suppliers & Buyers | Topease",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Export control violation by Japanese machine tool manufacturer | King's College London",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Export control violation by Japanese machine tool manufacturer",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Because of these potential uses, machine tools are controlled at a number of levels. In Japan, they are listed under category 2-(12) of the Export Trade Control Order (Appendix 1).",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "This means that a company seeking to export them in Japan must apply to the licensing authority, Ministry of Economy, Trade and Industry (METI), for an export license. In the UK, they are listed on the Consolidated Control List in the Dual-use section under Category 2 ‘Materials Processing’.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "On July 31 2008 the offices of Horkos in nine locations were raided by the Japanese police. Some sources also allege that the house of the Chairman of the company was also raided. In March 2009, three employees of Harkos, and one ex-employee, were arrested.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "The three employees and one former employee of the firm found to be liable under Japanese law held the following positions within the company:",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "The four were charged with exporting controlled goods without a license and falsifying the export documents to facilitate this. When questioned by Japanese police, the Horkos employees are reported to have said “It takes a long time to obtain the approval” for an export license.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "METI, the Japanese national export authority, also suspended Horkos’ right to export. On August 14 it was announced that Horkos would be unable to export any products to any location for 5 months from 21 August 2009 to 21 January 2010.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "‘Japan’s Struggle to Limit Illegal Dual-Use Exports, Bulletin of the Atomic Scientists, 5 September 2008.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "‘Japan Raid over ‘Nuclear Exports’, BBC News, 31 July 2008.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "‘Japanese Company Accused of Exporting Nuclear Enrichment Parts’, Bloomberg, 3 March 2009.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "‘Japanese Toolmaker Accused of Illegal Exports’, World Nuclear News, 4 March 2009.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Some sources allege more; 650 is the figure given by METI, the Japanese national authority, see http://www.meti.go.jp/english/press/data/20090817_01.html.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Economic Newswire, 4 March 2009.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "We use our accumulated technical skills, and respond to the needs of the times, to develop and manufacture machine tools, environmental improvement equipment, and construction equipment, and sell them both in Japan and around the world.",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   },
+   {
+    "quote": "Meltioの技術が支える、ホーコスの新ハイブリッド製造ソリューション「NX70 DUO」が日本で登場｜meltio",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "Meltioの技術が支える、ホーコスの新ハイブリッド製造ソリューション「NX70 DUO」が日本で登場",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "広島（日本）／リナレス（スペイン）、2026年10月21日：ホーコス株式会社（HORKOS CORP）と、ワイヤレーザー金属積層技術を開発するスペインのMeltioは本日、金属アディティブ・マニュファクチャリング（AM）と高精度切削を1台の機械に統合したツインヘッドのノンベッド型マシニングセンタ「NX70 DUO version AM」の発売を発表した",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "https://meltio3d.com/meltio-technology-powers-horkoss-new-nx70-duo-hybrid-manufacturing-solution-in-japan/",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "「Meltioの画期的なワイヤDED技術と、ホーコス独自の精密エンジニアリング、そして環境に配慮した水溶性iMQL®システムをシームレスに融合したNX70 DUO version AMを発売できることを大変うれしく思います」と、ホーコス株式会社 研究開発部門ディレクターのKunihiro Ikeda氏は述べた",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "「このソリューションにより、Meltioは、異なる材料を用いて金属部品を製造・補修するために金属AMをハイブリッドシステムへ組み込む必要がある日本の産業パートナーや顧客にとって、信頼できるパートナーとしての役割をさらに強化していきます",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "日本で事業を拡大していくなか、当社のDED技術に信頼を寄せていただいたホーコス株式会社に感謝します",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "ホーコスのNX70 DUO version AMへのMeltio技術の統合は、Meltioの日本における公式パートナーであるMadeHereが支援している",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "「Meltioの日本における公式総代理店として、ホーコスとの強固なパートナーシップを通じてNX70 DUO version AMの発売を迎えられたことを大変うれしく思います",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "また、CNC Meltioの主要パートナーである株式会社テクトレージ（Techtrage Co., Ltd.）の多大なご支援に深く感謝申し上げます",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業では、高精度加工と金属3Dプリンティングの組み合わせによる生産性向上や工程統合への期待が高まっています",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "MadeHereは、現場で培ったアディティブ・マニュファクチャリングの知見を生かし、導入から運用まで日本のお客様を力強く支援し、日本の金属AMと製造業全体の発展を推進していきます」と、MadeHere CEOのデヴォア・アレキサンダー氏は述べた",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "NX70 DUO version AMは、2026年10月26日から31日まで東京・東京ビッグサイトで開催される第33回日本国際工作機械見本市「JIMTOF 2026」のブースE2001に出展される",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "ホーコス株式会社（HORKOS CORP）について",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社MadeHereは、多様な金属・樹脂AM技術を用いた幅広い3Dプリンターを取り扱っている",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "To maintain the security of our products containing digital elements and to protect our customers from cyber threats, we sincerely receive vulnerability reports from external security researchers and users.",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "* For a prompt response, we ask that you include the following information as much as possible.",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Target Product Information",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Product name, model number, software/firmware version",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Detailed Description and Reproduction Steps",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Specific steps to reproduce the vulnerability, Proof of Concept (PoC) code, screenshots, etc.",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Post-Reporting Process",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Creation and provision of a fix patch as necessary",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Information Protection and Requests",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the full HORKOS CORP. trade profile, including verified import and export shipments, key buyers and suppliers, and supply chain insights. Use this trade data to analyze trade patterns and make informed sourcing and market decisions.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "exports products to verified importers across global markets.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Representative importers include:",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "These export insights help users understand the HORKOS CORP. distribution footprint, product specialization, and shipment scale. Through Topease's deep trade data and trade intelligence capabilities鈥攕uch as trade flow analysis and market benchmarking鈥攊mporters and exporters can evaluate downstream demand and identify potential importer relationships.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "sources products from verified exporters across multiple regions.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Explore HORKOS CORP.'s import activity, including trade volumes, top suppliers, source countries and regions, and key product categories. These insights allow exporters and potential suppliers to understand its global supply chains, track procurement trends, and identify new business opportunities.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Gain insights into HORKOS CORP.'s export activities, including shipment volumes, key buyers, destination markets, and product categories. Understand global demand patterns, track sales reach, and spot opportunities to connect with potential buyers.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "鈥?Explore HORKOS CORP.'s trading network to uncover connections with international buyers and suppliers. With Topease's Supply Chain Solution, you can track product flows and identify patterns that reveal new sourcing and partnership opportunities.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Access HORKOS CORP.'s key professional contacts for B2B outreach purposes. View verified phone numbers, emails, and LinkedIn profiles to facilitate efficient business communication.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Topease helps you evaluate real trade activity, sourcing behavior, and global market presence in minutes鈥攏ot months.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "See HORKOS CORP.'s shipment history, HS-code product mix, sourcing regions, and trading partners based on verified global customs data.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Procurement Signals",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Price & Volume Insights",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Access product-level import and export values to benchmark pricing, assess demand, and understand purchasing patterns.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Access Price & Volume Data",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Reach verified procurement and supply-chain contacts with direct email, phone, and LinkedIn profiles to accelerate your outreach.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Compare HORKOS CORP. with its competitors to evaluate its position in the market. Through Topease's competitor analysis, users can assess how closely other companies align in product focus, market reach, and trade-network behavior鈥攔evealing competitive pressure, strategic gaps, and potential areas for growth.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "DHL EXPRESS SINGAPOREA PTE LTD",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Browse More Company Trade Profiles",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Data is compiled from public and third-party sources and may not be complete or fully accurate. This information is provided for business intelligence purposes only and should not be used for legal, financial, or compliance decisions.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "14 April 2015",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos is a Hiroshima-based machine tool manufacturer which produces a variety of different types of machine tools. At the time the violation was uncovered it was noted that Horkos employed around 665 people with an annual revenue of ¥20.3 billion. Between 2000 and 2008, Horkos is believed to have exported around 650 ‘Machining Centres’ and other machine tools without an export license.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "This means that a company seeking to export them in Japan must apply to the licensing authority, Ministry of Economy, Trade and Industry (METI), for an export license. In the UK, they are listed on the Consolidated Control List in the Dual-use section under Category 2 ‘Materials Processing’.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "It has been reported that Horkos exported controlled products without licenses to 16 different countries during the eight year period outlined. These countries are where the company believed the machines would be installed and used by an end-user. Press reports list a few of these locations:",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "It is apparent from media reports at the time that the initial discovery may have involved a shipment of six Machining Centres to an auto-manufacturer in South Korea in 2004, and a shipment of 10 of the same products to a Chinese auto-manufacturer in 2006. Both of these exports occurred without licenses.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Deputy Chief of Overseas Marketing (former employee)",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Sub-section Chief Assistant, Overseas Marketing",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "The four were charged with exporting controlled goods without a license and falsifying the export documents to facilitate this. When questioned by Japanese police, the Horkos employees are reported to have said “It takes a long time to obtain the approval” for an export license.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "They were essentially citing the burdens of the licensing process as a reason for their systemic violation of the export legislation.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Following their arrest in March 2009, the four were prosecuted and found guilty of the charges in July. Horkos was fined ¥47,000,000 (approximately £350,000). The four arrested and charged were given prison sentences of between 1 and 2 years.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "METI, the Japanese national export authority, also suspended Horkos’ right to export. On August 14 it was announced that Horkos would be unable to export any products to any location for 5 months from 21 August 2009 to 21 January 2010.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Some sources allege more; 650 is the figure given by METI, the Japanese national authority, see http://www.meti.go.jp/english/press/data/20090817_01.html.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "We use our accumulated technical skills, and respond to the needs of the times, to develop and manufacture machine tools, environmental improvement equipment, and construction equipment, and sell them both in Japan and around the world.",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   },
+   {
+    "quote": "Unique, Best-Selling Products and Services",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   },
+   {
+    "quote": "We manufacture products with consideration for the Earth. We strive to deliver products and passion to people all over the world, based on the concepts of quality, technology, safety, and environmentally friendly.",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   },
+   {
+    "quote": "3-12-20 kusado-cho, Fukuyama City,Hiroshima Prefecture",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   },
+   {
+    "quote": "We currently have 1 foreign employee, willing to hire more.",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "This contact point functions as a \"single point of contact to communicate directly and rapidly with the manufacturer\" under Article 13(17) of the CRA (European Cyber Resilience Act).",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Export control violation by Japanese machine tool manufacturer | King's College London",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Export control violation by Japanese machine tool manufacturer",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos is a Hiroshima-based machine tool manufacturer which produces a variety of different types of machine tools. At the time the violation was uncovered it was noted that Horkos employed around 665 people with an annual revenue of ¥20.3 billion. Between 2000 and 2008, Horkos is believed to have exported around 650 ‘Machining Centres’ and other machine tools without an export license.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "It has been reported that Horkos exported controlled products without licenses to 16 different countries during the eight year period outlined. These countries are where the company believed the machines would be installed and used by an end-user. Press reports list a few of these locations:",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "It is apparent from media reports at the time that the initial discovery may have involved a shipment of six Machining Centres to an auto-manufacturer in South Korea in 2004, and a shipment of 10 of the same products to a Chinese auto-manufacturer in 2006. Both of these exports occurred without licenses.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Imanishi Manufacturing Co., Ltd.",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   },
+   {
+    "quote": "https://meltio3d.com/meltio-technology-powers-horkoss-new-nx70-duo-hybrid-manufacturing-solution-in-japan/",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please contact us at the following email address with the required information.",
+    "url": "https://www.horkos.co.jp/psirt/",
+    "pass": 1
+   },
+   {
+    "quote": "Access HORKOS CORP.'s key professional contacts for B2B outreach purposes. View verified phone numbers, emails, and LinkedIn profiles to facilitate efficient business communication.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Reach verified procurement and supply-chain contacts with direct email, phone, and LinkedIn profiles to accelerate your outreach.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HORKOS CORP Fukuyama,Hiroshima,Japan — HORKOS provides products that serve global benefits. ... Our lineup of high-performance machines delivers a fast, flexible response to next-generation demands for production of diverse products.",
+    "url": "https://www.horkos.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "Company profile : Corporate Fact : HORKOS CORPCorporate Fact : HORKOS CORPHistory : Corporate Fact : HORKOS CORPHORKOSホーコス - WikipediaMeltioの技術が支える、ホーコスの新ハイブリッド製造ソリューション... — Mar 12, 2020 · HORKOS Corporation provides innovative products for global benefits, focusing on machine tools, building equipment, industrial machinery, and environmental improvement devices. Mar 30, 2008 · Home ... Company p",
+    "url": "https://www.horkos.co.jp/english/company/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Fact : HORKOS CORP — Mar 30, 2008 · Home ... Company profile, Line of business, Affiliate company of HORKOS CORP History of HORKOS CORP since the institution's formation Head office, Head plant Fukuyamakita north plant Overseas",
+    "url": "https://www.horkos.co.jp/english/company/",
+    "pass": 3
+   },
+   {
+    "quote": "History : Corporate Fact : HORKOS CORP — Home Corporate Fact History",
+    "url": "https://www.horkos.co.jp/english/company/history.php",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜会社情報｜ホーコス株式会社 - HORKOSHORKOS CORP, FUKUYAMA, (Japan), VerifHorkos Corp. - LinkedInハルツォク・ジャパン株式会社堀商店 - 堀商店 - horishoten.co.jpホクコンマテリアル株式会社 | TOP — ホーム ｜ 製品情報 ｜ 会社情報 ｜ 採用情報 ｜ 調達 ｜ お問い合わせ ｜ ご意見・ご要望 ご利用に際して 個人情報の取扱い Cookie設定 Vulnerability Reporting Contact このホームページに含まれている全てのデータはホーコス株式会社に帰属しています。無断での複製・変換・リンクは固くお断り ... Mar 12, 2020 · Verif, the worldwide business directory, synthesizes all the bto",
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "pass": 3
+   },
+   {
+    "quote": "HORKOS CORP, FUKUYAMA, (Japan), Verif — Mar 12, 2020 · Verif, the worldwide business directory, synthesizes all the btob information: VAT number, duns numbers, SIC code, leaders, shareholders, company balance sheet, legal notice, solvency, failure. Find company information about HORKOS CORP in Japan.",
+    "url": "https://www.verif.com/en/company/HORKOS-CORP--68d9d6e5129923033895fcda/",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos Corp. - LinkedIn — Horkos Corp. | 153 followers on LinkedIn. Go Green | 工作機械、環境改善機器、建築設備機器の製造販売",
+    "url": "https://www.linkedin.com/company/ホーコス株式会社",
+    "pass": 3
+   },
+   {
+    "quote": "HORKOS CORP Fukuyama,Hiroshima,Japan — Our lineup of high-performance machines delivers a fast, flexible response to next-generation demands for production of diverse products.",
+    "url": "https://www.horkos.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "HORKOS CORP. Company Profile | YOKOHAMA, KANAGAWA, Japan ... — Find company research, competitor information, contact details & financial data for HORKOS CORP. of YOKOHAMA, KANAGAWA. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.horkos_corp.89e3ac75a4cdb46c1859c4e967d13136.html",
+    "pass": 3
+   },
+   {
+    "quote": "HORKOS CORP. (Japan) Import & Export Data, Suppliers & Buyers ... — Explore the full HORKOS CORP. trade profile, including verified import and export shipments, key buyers and suppliers, and supply chain insights. Use this trade data to analyze trade patterns and make informed sourcing and market decisions.",
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos Corp - Company Profile and News - Bloomberg Markets — Feb 24, 2020 · Company profile page for Horkos Corp including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/HORKOZ:JP",
+    "pass": 3
+   },
+   {
+    "quote": "HORKOS CORP. Company Profile | SAKAI, OSAKA, Japan ... — Find company research, competitor information, contact details & financial data for HORKOS CORP. of SAKAI, OSAKA. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.horkos_corp.224fb63b655ec0936beb1943980cf795.html",
+    "pass": 3
+   },
+   {
+    "quote": "Home - HORKOS CORP — Horkos Corporation manufactures and distributes machine tools, machining units and related peripherals. The company manufactures environmentally friendly equipment, environmentally friendly equipment and powder handling equipment. Horkos also offers construction and building equipment.",
+    "url": "https://en.industryarena.com/horkos",
+    "pass": 3
+   },
+   {
+    "quote": "Export control violation by Japanese machine tool manufacturerOur Work — Horkos Studio | Selected Design Projects & Case ...Horkos Corp | Outstanding Corporations in the Chugoku RegionHorkos Technical Center of America, Inc. - LinkedInHORKOS and Meltio Launch Hybrid Manufacturing Machine for ... — Apr 14, 2015 · This case study considers the export control violations by Japanese machine tool manuf",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos Corp | Outstanding Corporations in the Chugoku RegionHorkos Technical Center of America, Inc. - LinkedInHORKOS and Meltio Launch Hybrid Manufacturing Machine for ... — We use our accumulated technical skills, and respond to the needs of the times, to develop and manufacture machine tools, environmental improvement equipment, and construction equipment, and sell them both in Japan and around",
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos Technical Center of America, Inc. - LinkedIn — Horkos Corp. and Meltio, with the support of 株式会社MadeHere, are bringing metal additive manufacturing and high precision machining together in the new NX70 DUO version AM, integrating both...",
+    "url": "https://www.linkedin.com/company/horkos-technical-center-of-america-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Company profile : Corporate Fact : HORKOS CORPHistory : Corporate Fact : HORKOS CORPHorkos - Crunchbase Company Profile & FundingHorkos Corp — Commercial services in Sharonville, Michigan | FactPrivy Company Profile - Office Locations, Competitors ... - CraftPrivy - Crunchbase Company Profile & Funding — Mar 12, 2020 · HORKOS KOREA CO., LTD. HOKOKU ZOKI（HOKOKU Machinery）of the antecedent company w",
+    "url": "https://www.horkos.co.jp/english/company/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "History : Corporate Fact : HORKOS CORP — HOKOKU ZOKI（HOKOKU Machinery）of the antecedent company was founded at the address of 840-1, Meiji-cho, Fukuyama-City, it started to produce small bench machine tools. With the intensifying war, the company was engaged in the production of aircraft parts. The company was re-organized into a corporate body.",
+    "url": "https://www.horkos.co.jp/english/company/history.php",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos Corp — Commercial services in Sharonville, Michigan | Fact — Horkos Corp is listed as a company operating in Office service, employing 847 people, reporting $47M in annual revenue, classified under Food Services and Drinking Places and based in Sharonville, Michigan, United States.",
+    "url": "https://data.facturmfg.com/company/horkos-corp-659d5b46032dba42c17a44cf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Horkos is a Hiroshima-based machine tool manufacturer which produces a variety of different types of machine tools. At the time the violation was uncovered it was noted that Horkos employed around 665 people with an annual revenue of ¥20.3 billion. Between 2000 and 2008, Horkos is believed to have exported around 650 ‘Machining Centres’ and other machine tools without an export license.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Because of these potential uses, machine tools are controlled at a number of levels. In Japan, they are listed under category 2-(12) of the Export Trade Control Order (Appendix 1).",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "This means that a company seeking to export them in Japan must apply to the licensing authority, Ministry of Economy, Trade and Industry (METI), for an export license. In the UK, they are listed on the Consolidated Control List in the Dual-use section under Category 2 ‘Materials Processing’.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Because the UK legislation is taken from EU Regulation 428/2009, this is also where it can be found listed in EU legislation.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "On July 31 2008 the offices of Horkos in nine locations were raided by the Japanese police. Some sources also allege that the house of the Chairman of the company was also raided. In March 2009, three employees of Harkos, and one ex-employee, were arrested.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "The three employees and one former employee of the firm found to be liable under Japanese law held the following positions within the company:",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "The four were charged with exporting controlled goods without a license and falsifying the export documents to facilitate this. When questioned by Japanese police, the Horkos employees are reported to have said “It takes a long time to obtain the approval” for an export license.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   },
+   {
+    "quote": "Following their arrest in March 2009, the four were prosecuted and found guilty of the charges in July. Horkos was fined ¥47,000,000 (approximately £350,000). The four arrested and charged were given prison sentences of between 1 and 2 years.",
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Meltioの技術が支える、ホーコスの新ハイブリッド製造ソリューション... 対象企業について ホーコス株式会社（HORKOS CORP）について ホーコスは、高剛性マシニングセンタとフルターンキーの自動化生産システムを専門とする革新的な工作機械メーカーである。",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Meltioの技術が支える、ホーコスの新ハイブリッド製造ソリューション「NX70 DUO」が日本で登場｜meltio",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "Meltioの技術が支える、ホーコスの新ハイブリッド製造ソリューション「NX70 DUO」が日本で登場",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "広島（日本）／リナレス（スペイン）、2026年10月21日：ホーコス株式会社（HORKOS CORP）と、ワイヤレーザー金属積層技術を開発するスペインのMeltioは本日、金属アディティブ・マニュファクチャリング（AM）と高精度切削を1台の機械に統合したツインヘッドのノンベッド型マシニングセンタ「NX70 DUO version AM」の発売を発表した。",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "https://meltio3d.com/meltio-technology-powers-horkoss-new-nx70-duo-hybrid-manufacturing-solution-in-japan/",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "ホーコスのマシニングセンタ「NX70 1510B」をベースとする本ソリューションは、付加製造と除去加工の両機能を備え、同一の機械・同一の段取りのまま、材料の積層と精密加工を交互に行うことを可能にする。NX70 DUO version AMはすでに、大規模な国際事業を展開する主要な産業顧客1社に販売されており、ハイブリッド製造に対するこうした統合型アプローチへの商業的な関心の高さを示している。",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "Meltioの技術は、溶接ワイヤを金属原料とし、レーザーエネルギーによって必要な箇所に正確に材料を積層する。これにより、複雑形状部品の製造、補修、再製造、試作などの用途で、付加プロセスと除去プロセスを組み合わせることができる。",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "「Meltioの画期的なワイヤDED技術と、ホーコス独自の精密エンジニアリング、そして環境に配慮した水溶性iMQL®システムをシームレスに融合したNX70 DUO version AMを発売できることを大変うれしく思います」と、ホーコス株式会社 研究開発部門ディレクターのKunihiro Ikeda氏は述べた。「この専用設計のハイブリッド機は、妥協のない高度に自動化されたソリューションを提供することで、深刻な人手不足、設置スペースの制約、環境負荷といった、現代のものづくりが直面する最も差し迫った課題に直接応えるものです。JIMTOF 2026で、その独自の性能を世界の産業界にご覧いただけることを楽しみにしています」",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   },
+   {
+    "quote": "MeltioのAPAC営業マネージャーであるAdam Hourigan氏は、今回の発表を受けて次のように述べた。「このソリューションにより、Meltioは、異なる材料を用いて金属部品を製造・補修するために金属AMをハイブリッドシステムへ組み込む必要がある日本の産業パートナーや顧客にとって、信頼できるパートナーとしての役割をさらに強化していきます。日本で事業を拡大していくなか、当社のDED技術に信頼を寄せていただいたホーコス株式会社に感謝します。この新技術が当社の産業顧客やパートナーにもたらす可能性に、大きな期待を寄せています」",
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ホーコス株式会社 (@HORKOSCORP) / X 工作機械･建築設備機器･産業機械･環境改善機器の4つの部門を持つホーコス。 地球益を考えた製品を世の中に送り出しています。 お問い合わせ ⇒ horkos.co.jp/inquiry 採用 ⇒ horkos.co.jp/recruit YouTube ⇒ youtube.com/@HORKOSCORP",
+    "url": "https://x.com/horkoscorp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Horkos Technical Center of America, Inc. - LinkedIn Headquartered in Hiroshima, Japan since 1940, Horkos Corp currently employs over 700 people within 3 divisions: Machine Tool; Environmental; and Construction Equipment.",
+    "url": "https://www.linkedin.com/company/horkos-technical-center-of-america-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Horkos Corp. - LinkedIn Horkos Corp. Machinery Manufacturing 福山市草戸町, 広島県 153 followers Go Green About us 工作機械、環境改善機器、建築設備機器の製造販売 Website http://www.horkos.co.jp",
+    "url": "https://www.linkedin.com/company/ホーコス株式会社",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsuhiro Hirosue - HORKOS CORP - Manager | LinkedInRyo Mishima - ホーコス（株） - 機械設計 | LinkedInMachinery & Manufacturing | LinkedIn4,000+Horkos+corp. +cyber+attack Jobs in India - LinkedIn IndiaRamyaa Murugan - Software Engineer | AI/ML | Data Science ... HORKOS CORP - Manager · 職歴: HORKOS CORP · 学歴: 関西大学 / Kansai University · 場所: 岡山 · LinkedInのつながり49人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでMitsuhir",
+    "url": "https://jp.linkedin.com/in/mitsuhiro-hirosue-1a398165",
+    "pass": 3
+   },
+   {
+    "quote": "Ryo Mishima - ホーコス（株） - 機械設計 | LinkedInMachinery & Manufacturing | LinkedIn4,000+Horkos+corp. +cyber+attack Jobs in India - LinkedIn IndiaRamyaa Murugan - Software Engineer | AI/ML | Data Science ... ホーコス（株） - 機械設計 · 職歴: Horkos Corp. · 場所: 福山市 · LinkedInのつながり3人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでRyo Mishimaさんのプロフィールを閲覧しましょう。 Machinery & Manufacturing : Highlighting Machine Tool & Manufacturi",
+    "url": "https://jp.linkedin.com/in/ryo-mishima-469a07214",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Horkos Corporation - Facebook Horkos Corporation",
+    "url": "https://www.facebook.com/Horkos-Corporation-106367087902591/",
+    "pass": 3
+   },
+   {
+    "quote": "ホーコス株式会社 - FacebookFacebook - log in or sign upHORKOS MANUFACTURING THAILAND - FacebookHORKOS MANUFACTURING THAILAND - FacebookHorkos Industries - FacebookHorkos Manufacturing - Thailand Co., - Facebook Oct 4, 2021 · 完成が楽しみです。 #ホーコス株式会社 #新本社ビル #安全祈願祭 #創業80周年 #ホーコス #HORKOS ホーコス総務部では月に一度、地域の美化活動を行っ ております。 今月も3つのグループに分かれて12時45分から活動ス タート。 Create an account or log into Facebook. Connect with friends, f",
+    "url": "https://www.facebook.com/HORKOSCORP/",
+    "pass": 3
+   },
+   {
+    "quote": "HORKOS MANUFACTURING THAILAND - Facebook May 10, 2024 · HORKOS MANUFACTURING THAILAND https://youtu.be/6zcbgXYSL5s Introduction movie of the Machine Tool Division of HORKOS CORP",
+    "url": "https://www.facebook.com/p/HORKOS-MANUFACTURING-THAILAND-100048874437058/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.horkos.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horkos.co.jp/partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horkos.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horkos.co.jp/company/outline.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horkos.co.jp/company/history.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horkos.co.jp/company/head.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horkos.co.jp/psirt/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.horkos.co.jp/partnership/img/h2_partnership.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horkos.co.jp/partnership/img/partnership.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.horkos.co.jp/partnership/img/banner_partnership.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BC%E3%82%B3%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verif.com/en/company/HORKOS-CORP--68d9d6e5129923033895fcda/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ホーコス株式会社",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.horkos_corp.89e3ac75a4cdb46c1859c4e967d13136.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/HORKOZ:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.horkos_corp.224fb63b655ec0936beb1943980cf795.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horkosstudio.com/work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/horkos-corp/371651491",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/horkos",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/horkoscorp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/horkos-technical-center-of-america-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ホーコス株式会社",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/mitsuhiro-hirosue-1a398165",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/ryo-mishima-469a07214",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Horkos-Corporation-106367087902591/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HORKOSCORP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/HORKOS-MANUFACTURING-THAILAND-100048874437058/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HORKOS CORP",
+   "results": [
+    "https://ja.wikipedia.org/wiki/HOROSCOPE",
+    "https://www.bloomberg.com/profile/company/HORKOZ:JP",
+    "https://en.industryarena.com/horkos",
+    "https://www.linkedin.com/company/ホーコス株式会社",
+    "https://www.dnb.com/business-directory/company-profiles.horkos_corp.89e3ac75a4cdb46c1859c4e967d13136.html",
+    "https://www.dnb.com/business-directory/company-profiles.horkos_corp.224fb63b655ec0936beb1943980cf795.html",
+    "https://www.horkos.co.jp/english/",
+    "https://www.horkos.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "HORKOS CORP 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ホーコス",
+    "https://www.horkos.co.jp/english/",
+    "https://www.horkos.co.jp/english/company/profile.php",
+    "https://www.horkos.co.jp/english/company/",
+    "https://www.horkos.co.jp/english/company/history.php",
+    "https://www.horkos.co.jp/",
+    "https://aminsightasia.com/ja/news-ja/meltio-horkos-nx70-duo-version-am-ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HORKOS CORP 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.horkos.co.jp/company/outline.php",
+    "https://www.verif.com/en/company/HORKOS-CORP--68d9d6e5129923033895fcda/",
+    "https://www.linkedin.com/company/ホーコス株式会社",
+    "https://www.horkos.co.jp/english/",
+    "https://www.herzog.co.jp/",
+    "https://www.horishoten.co.jp/official/",
+    "https://kisokui.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HORKOS CORP Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.horkos_corp.89e3ac75a4cdb46c1859c4e967d13136.html",
+    "https://www.topease.net/en/company/horkos-corp-142867784.html",
+    "https://www.bloomberg.com/profile/company/HORKOZ:JP",
+    "https://www.dnb.com/business-directory/company-profiles.horkos_corp.224fb63b655ec0936beb1943980cf795.html",
+    "https://en.industryarena.com/horkos",
+    "https://www.horkos.co.jp/english/",
+    "https://www.horkos.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HORKOS CORP manufacturing customer case study",
+   "results": [
+    "https://www.horkos.co.jp/english/company/",
+    "https://www.kcl.ac.uk/news/export-control-violation-by-japanese-machine-tool-manufacturer",
+    "https://www.horkosstudio.com/work",
+    "https://chugokukeiren.jp/info-en/2019/01/mfg/629/",
+    "https://www.linkedin.com/company/horkos-technical-center-of-america-inc-",
+    "https://themachinemaker.com/news/horkos-and-meltio-launch-hybrid-manufacturing-machine-for-japanese-industry/",
+    "https://www.horkos.co.jp/english/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HORKOS CORP white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HORKOS CORP founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/horkos-corp/371651491",
+    "https://www.horkos.co.jp/english/company/profile.php",
+    "https://www.horkos.co.jp/english/company/history.php",
+    "https://www.crunchbase.com/organization/horkos",
+    "https://data.facturmfg.com/company/horkos-corp-659d5b46032dba42c17a44cf",
+    "https://www.crunchbase.com/organization/privy-4265",
+    "https://craft.co/privy-io"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HORKOS CORP",
+   "results": [
+    "https://note.com/magic_sable5134/n/n29564e5a4cb8?hl=en",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/magic_sable5134/n/n29564e5a4cb8",
+    "https://note.com/tomoko_merieges/n/n2f85dec642fa?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HORKOS CORP",
+   "results": [
+    "https://x.com/_Horkos",
+    "https://x.com/HorkosLock",
+    "https://x.com/horkoscorp",
+    "https://x.com/HorkosPad",
+    "https://x.com/Horkenchoos",
+    "https://x.com/horkosFI/articles",
+    "https://x.com/horkosFI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HORKOS CORP",
+   "results": [
+    "https://www.linkedin.com/company/horkos-technical-center-of-america-inc-",
+    "https://www.linkedin.com/company/ホーコス株式会社",
+    "https://jp.linkedin.com/in/mitsuhiro-hirosue-1a398165",
+    "https://jp.linkedin.com/in/ryo-mishima-469a07214",
+    "https://in.linkedin.com/jobs/horkos+corp.-+cyber+attack-jobs",
+    "https://hk.linkedin.com/company/machinery-manufacturing-mag",
+    "https://uk.linkedin.com/in/ramyaa-murugan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HORKOS CORP",
+   "results": [
+    "https://www.facebook.com/Horkos-Corporation-106367087902591/",
+    "https://www.facebook.com/HORKOSCORP/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/p/HORKOS-MANUFACTURING-THAILAND-100048874437058/",
+    "https://www.facebook.com/profile.php/?id=100048874437058",
+    "https://www.facebook.com/originalblakclothing/",
+    "https://www.facebook.com/pages/Horkos+Manufacturing+-+Thailand+Co.,/512174855581794/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HORKOS CORP note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ホーコス",
+    "https://www.horkos.co.jp/english/company/profile.php",
+    "https://www.horkos.co.jp/company/outline.php",
+    "https://www.bloomberg.com/profile/person/17948777",
+    "https://www.dnb.com/business-directory/company-profiles.horkos_corp.89e3ac75a4cdb46c1859c4e967d13136.html",
+    "https://www.linkedin.com/company/ホーコス株式会社",
+    "https://jp.linkedin.com/in/mitsuhiro-hirosue-1a398165"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HORKOS CORP X 投稿",
+   "results": [
+    "https://x.com/_Horkos",
+    "https://x.com/horkosFI/articles",
+    "https://x.com/HorkosPad",
+    "https://www.horkos.co.jp/english/",
+    "https://x.com/horkoscorp",
+    "https://x.com/horkosFI",
+    "https://x.com/greatkingscorp1/status/2128119586273075414"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部25頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部25頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像3件／外部25頁・検索13回）"
+ }
+}

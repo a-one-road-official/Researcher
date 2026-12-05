@@ -1,0 +1,417 @@
+{
+ "name": "IHIエアロスペース",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T06:25:18.862962+00:00",
+ "official_url": "https://www.jadi.or.jp/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "IHI AEROSPACE ENGINEERING Co., Ltd.",
+    "url": "https://www.ihi.co.jp/ise/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社IHIエアロスペース・エンジニアリング",
+    "url": "https://www.ihi.co.jp/ise/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHIエアロスペース様 | ブレインズテクノロジー株式会社",
+    "url": "https://www.brains-tech.co.jp/case/ihi/",
+    "pass": 3
+   },
+   {
+    "quote": "固体ロケット「イプシロン」をはじめ、日本の主力ロケット「H-ⅡA」の固体ロケットブースタ、小惑星探査機「はやぶさ」の帰還カプセルなど、日本のロケット開発並びに宇宙開発の分野でその一翼を担っているIHIエアロスペース",
+    "url": "https://www.brains-tech.co.jp/case/ihi/",
+    "pass": 3
+   },
+   {
+    "quote": "＜ 企業内全文検索エンジン「Neuron ES」導入事例に戻る",
+    "url": "https://www.brains-tech.co.jp/case/ihi/",
+    "pass": 3
+   },
+   {
+    "quote": "スペースワン株式会社 カイロスロケット4号機打上げについて",
+    "url": "https://www.ihi.co.jp/ia/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHIエアロスペースに対する競争参加資格停止処分について",
+    "url": "https://www.ihi.co.jp/ia/",
+    "pass": 3
+   },
+   {
+    "quote": "スペースワン株式会社 カイロスロケット3号機打上げについて",
+    "url": "https://www.ihi.co.jp/ia/",
+    "pass": 3
+   },
+   {
+    "quote": "「きぼう」日本実験棟が航空宇宙技術遺産に認定",
+    "url": "https://www.ihi.co.jp/ia/",
+    "pass": 3
+   },
+   {
+    "quote": "小型月着陸実証機「SLIM」が、第54回日本産業技術大賞の「文部科学大臣賞」を受賞",
+    "url": "https://www.ihi.co.jp/ia/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "IHIエアロスペース - Wikipedia — しかし、日産自動車が ルノー の資本参入を受けたことにより、同社の宇宙航空部門は分離、 2000年 7月1日 に 石川島播磨重工業（現・IHI）傘下に入り、アイ･エイチ・アイ・エアロスペースに移行した。",
+    "url": "https://ja.wikipedia.org/wiki/IHIエアロスペース",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHIエアロスペース・エンジニアリング — 人と技術と宇宙で、美しい未来を創り出そう。 株式会社IHIエアロスペース・エンジニアリングは確かな技術力と探求心で、未来の宇宙を支えるエンジニアリングソリューションを提供しています。",
+    "url": "https://www.ihi.co.jp/ise/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHIエアロスペース様 | ブレインズテクノロジー株式会社 — 固体ロケット「イプシロン」をはじめ、日本の主力ロケット「H-ⅡA」の固体ロケットブースタ、小惑星探査機「はやぶさ」の帰還カプセルなど、日本のロケット開発並びに宇宙開発の分野でその一翼を担っているIHIエアロスペース。",
+    "url": "https://www.brains-tech.co.jp/case/ihi/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHIエアロスペース — 小型月着陸実証機「SLIM」が、第54回日本産業技術大賞の「文部科学大臣賞」を受賞 2025年02月04日 H3ロケット5号機打上げ成功 2025年01月07日 2025年秋以降、上信電鉄で当社オリジナルデザインのラッピング電車を運行します 宇宙開発 防衛装備品 航空機エンジン部品",
+    "url": "https://www.ihi.co.jp/ia/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社IHIエアロスペース 旅客や貨物を輸送する「将来宇宙輸送シス... — NASAも活用しているMADe。 ISIDは、日本で唯一のMADeの総代理店です。 「本当ならできるだけ多くのセンサをつけたいところですが、それでは費用が膨れ上がってしまいますし、センサの重さで機体のバランスが崩れてしまいます。",
+    "url": "https://www.dentsusoken.com/case_report/case/2021IHIaerospace.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.jadi.or.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/IHI%E3%82%A8%E3%82%A2%E3%83%AD%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.co.jp/ise/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brains-tech.co.jp/case/ihi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.co.jp/ia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.org/learn/courses/open-school",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ihi-americas.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ihi.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.org/learn/courses/open-school",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.org/learn/courses/open-school",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ihi-americas.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ihi.org/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IHIエアロスペース 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/IHIエアロスペース",
+    "https://www.ihi.co.jp/ise/",
+    "https://www.brains-tech.co.jp/case/ihi/",
+    "https://www.ihi.co.jp/ia/",
+    "https://www.dentsusoken.com/case_report/case/2021IHIaerospace.html",
+    "https://www.fujifilm.com/jp/ja/business/inspection/non-destructive/case-studies/ihi-aerospace",
+    "https://space-connect.jp/ihi-space/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IHIエアロスペース 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://www.ihi.org/",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://my.ihi.org/",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.co.jp/",
+    "http://ihi-americas.com/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "IHIエアロスペース Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "http://ihi-americas.com/",
+    "https://www.ihi.org/",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://my.ihi.org/",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.co.jp/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "IHIエアロスペース manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://www.ihi.co.jp/en/",
+    "https://www.ihi.org/",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://my.ihi.org/",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.co.jp/",
+    "http://ihi-americas.com/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "IHIエアロスペース white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "http://ihi-americas.com/",
+    "https://www.ihi.org/",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.co.jp/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "IHIエアロスペース founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com IHIエアロスペース",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://www.ihi.org/",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://my.ihi.org/",
+    "https://www.ihi.co.jp/",
+    "http://ihi-americas.com/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com IHIエアロスペース",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com IHIエアロスペース",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://www.ihi.org/",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://my.ihi.org/",
+    "https://www.ihi.co.jp/",
+    "http://ihi-americas.com/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com IHIエアロスペース",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://www.ihi.org/",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://my.ihi.org/",
+    "https://www.ihi.co.jp/",
+    "http://ihi-americas.com/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "IHIエアロスペース note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://www.ihi.org/",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://my.ihi.org/",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.co.jp/",
+    "http://ihi-americas.com/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "IHIエアロスペース X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/IHI_Corporation",
+    "https://www.ihi.org/",
+    "https://www.ihi.org/learn/courses/open-school",
+    "https://www.ihi.co.jp/en/",
+    "https://my.ihi.org/portal/topclass/lmsportal.aspx",
+    "https://my.ihi.org/",
+    "https://events.ihi.org/forum",
+    "https://www.ihi.co.jp/",
+    "http://ihi-americas.com/",
+    "https://finance.yahoo.com/quote/IHI/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

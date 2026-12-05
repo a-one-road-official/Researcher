@@ -191,21 +191,21 @@
 ## 企業分析のやり方（非上場・中小企業）（how to analyze private small companies）
 - 文脈：企業
 - 手順・やり方：
+  - 「自分に合った非上場企業を見極める方法は3つ」（https://www.theport.jp/portcareer/article/132957/）
+  - 「就活の前に確認しておきたい！ 自分に合う非上場企業を見極める方法」（https://www.theport.jp/portcareer/article/132957/）
+  - 「後半では自分に合った非上場企業を見極める方法についても紹介します」（https://www.theport.jp/portcareer/article/132957/）
+  - 「マニュアルの有無をうまく聞く方法はありますか」（https://www.theport.jp/portcareer/article/132957/）
+  - 「それでも気になる場合は、「入社した後、新しい業務を学ぶ際に通常どのような手順で進めていますか？」と尋ねるのが良いでしょう」（https://www.theport.jp/portcareer/article/132957/）
+  - 「または、面接官がどのように新しい業務を学んでいるかを質問したり、「業務の進め方について、参考にできる資料はありますか？」と聞いたりするのも有効だと思います」（https://www.theport.jp/portcareer/article/132957/）
+  - 「このほかには、「業務手順や情報を共有するためのシステムやツールはありますか？」とたずねるのも良いかもしれません」（https://www.theport.jp/portcareer/article/132957/）
+  - 「企業の実態を確かめるのに最も効果的な方法は、「自分の目で見て確かめる」ことです」（https://www.theport.jp/portcareer/article/132957/）
+  - 「また、OB・OG訪問があれば実際に働く社員の声を直接聞けるので、こちらもおすすめの方法です」（https://www.theport.jp/portcareer/article/132957/）
+  - 「職場見学の質問はコツを押さえれば一気に魅力的になるので、記事ではキャリアコンサルタントとともに職場見学でどんな質問をするべきなのか、実際に使える50の質問例を用いてくわしく紹介します」（https://www.theport.jp/portcareer/article/132957/）
   - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ｜ザイマニ｜財務分析マニュアル」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「本シリーズでは、誰でも確認できる情報を使って、非上場企業の財務状況をスピーディーに分析する方法を解説します」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「その方法としてよく使われるのが官報、つまり国が発行する公的な機関紙であり、毎日のように発刊されています」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「Q3・Q4をより体系的に整理し、志望動機に直結させるより具体的な分析手順は、有料記事で公開しています」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「有料note「SE-MAP」では、応募先を1社選び、これまでの経験や求人票の情報をExcelワークシートで整理しながら、志望動機と自己PRを作る手順を解説しています」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「なお、リサーチ方法については次章にて解説します」（https://campus.doda.jp/career/job/000292.html）
-  - 「企業分析の情報取集方法3選【おすすめの企業分析を226社の企業に調査！】」（https://campus.doda.jp/career/job/000292.html）
-  - 「地方新聞では地域密着型の中小企業の情報も収集可能」（https://campus.doda.jp/career/job/000292.html）
-  - 「また、採用サイトでは、エントリー方法や選考フローも確認できます」（https://campus.doda.jp/career/job/000292.html）
-  - 「最後に、企業分析の進め方に関して就活生が疑問に感じやすい内容に回答します」（https://campus.doda.jp/career/job/000292.html）
-  - 「業界研究のやり方と活かし方が一目でわかる！業界研究ノートテンプレ付きガイド」（https://campus.doda.jp/career/job/000292.html）
-  - 「自己分析のやり方10選！就活生239人に調査したおすすめの方法を徹底解説」（https://campus.doda.jp/career/job/000292.html）
-  - 「【11選】企業研究の情報収集方法」（https://www.onecareer.jp/articles/3345）
-  - 「企業分析のやり方・目的を徹底解説【分析テンプレート付き】 | 新卒のスカウト型・オファー型就活ならdodaキャンパス」（https://campus.doda.jp/career/job/000292.html）
 - 突き合わせ・推定：
   - 「面接での長所と短所の答え方｜矛盾しない組み合わせ方と例文10選」（https://hr.ababa.co.jp/article/preparation/how-to-analyze-companies/）
   - 「「なぜこの企業はこのような理念を掲げているのか」「この事業の強みはどこにあるのか」「3年後、5年後、この企業はどうなっているだろうか」といった問いを立て、自分なりの仮説や考えを構築していく知的作業」（https://crexgroup.com/ja/marketing/career-learning/company-analysis-how-to-guide/）
@@ -223,6 +223,11 @@
   - 「自己分析で出てきた「自分が求めていること」と、Q4で調べた内容を照合する」（https://note.com/restart_notes25/n/nf64264f912f9）
   - 「IT系職種21選｜「目指したい自分像」からの逆算が適職発見のカギ」（https://careerpark-agent.jp/column/67587）
 - 一次情報の探し方：
+  - 「応募書類や採用面接の対策支援をする他、自己分析の考え方セミナーを実施」（https://www.theport.jp/portcareer/article/132957/）
+  - 「「○○にチャレンジしたい」という打診をして、それが短期的な利益にならなかったとしても、将来性を考えて案が採用されることもあるでしょう」（https://www.theport.jp/portcareer/article/132957/）
+  - 「たとえば、好きなキャラクターや人物の記念日に休暇を取得できる「推しメン休暇」、自社のキッチンや食材を自由に使って「まかない」が作れる制度など、特徴的な福利厚生を採用する企業は後を絶ちません」（https://www.theport.jp/portcareer/article/132957/）
+  - 「ユニークな福利厚生は上場企業だと株主の理解を得られず、なかなか採用しづらいという現実があります」（https://www.theport.jp/portcareer/article/132957/）
+  - 「この企業は成長著しいITスタートアップであり、Aさんは初期メンバーとして採用されました」（https://www.theport.jp/portcareer/article/132957/）
   - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ｜ザイマニ｜財務分析マニュアル」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「第91話 非上場企業の決算分析❶有報がない会社を読み解く3ステップ」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「上場企業の決算は決算短信や有価証券報告書を見れば確認できます」（https://note.com/zaimani_com/n/n55c23417fd36）
@@ -233,12 +238,12 @@
   - 「内閣府 官報 令和8年7月16日号外P.73」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「内閣府 官報 令和8年6月1日号外P.81」（https://note.com/zaimani_com/n/n55c23417fd36）
   - 「決算情報が手に入ったら、ザイマニでは」（https://note.com/zaimani_com/n/n55c23417fd36）
-  - 「一方、余計な情報を入れずにBS・PL全体を図にすると、資産や負債の構成、利益の残り方など、その会社ならではの決算書の「形」が見えてくるのが面白いポイントです」（https://note.com/zaimani_com/n/n55c23417fd36）
-  - 「もちろん、お気に入りの指標など、自分なりの基準で比較するのも非常に重要ですが、分析結果を誰かに説明して納得してもらいたい場合は統計を活用するのが有効です」（https://note.com/zaimani_com/n/n55c23417fd36）
-  - 「公的な統計にはいろいろな種類がありますが、ザイマニがおすすめするのは」（https://note.com/zaimani_com/n/n55c23417fd36）
-  - 「決算書が「もっとわかる」、図解で「もっと伝えられる」」（https://note.com/zaimani_com/n/n55c23417fd36）
-  - 「決算書を自分なりの評価軸で読み解き、図解でわ…」（https://note.com/zaimani_com/n/n55c23417fd36）
 - 失敗・落とし穴：
+  - 「上場企業で働く魅力と注意点、見極め方」（https://www.theport.jp/portcareer/article/132957/）
+  - 「※AIの特性上、間違いが含まれている場合があります」（https://www.theport.jp/portcareer/article/132957/）
+  - 「こんな点には注意！上場企業で働くデメリット」（https://www.theport.jp/portcareer/article/132957/）
+  - 「39点以下は要注意！あなたの面接力を今のうちに診断しましょう」（https://www.theport.jp/portcareer/article/132957/）
+  - 「ここで注意したいのが、「口コミを過信しない」ということです」（https://www.theport.jp/portcareer/article/132957/）
   - 「企業分析をする際に注意するべきポイントについて解説します」（https://careerticket.jp/media/article/1210/）
   - 「また、「独立系企業」「系列系企業」「外資系企業」などの違いは、人事制度や福利厚生、給与形態に影響が出てきますので、注意が必要です」（https://careerticket.jp/media/article/1210/）
   - 「4. 企業分析におけるよくある失敗と対処法」（https://cheercareer.jp/ip_blogs/552）
@@ -249,27 +254,22 @@
   - 「特にファンダメンタル分析は、企業の経営状況の把握や、今後の業績の見通しを予測できるため、中長期投資の銘柄選びに役立ちます」（https://note.com/billye/n/n1b91b3c986af）
   - 「ただし、チェックするべき指標や分析の方法を理解していないと、業績が悪化する可能性がある企業に投資をして大損してしまうことにもなりかねないので注意しましょう」（https://note.com/billye/n/n1b91b3c986af）
   - 「そこで本記事では、ファンダメンタル分析のやり方や、分析に役立つツールを紹介します」（https://note.com/billye/n/n1b91b3c986af）
-  - 「ファンダメンタル分析を使った企業分析のやり方」（https://note.com/billye/n/n1b91b3c986af）
-  - 「株のファンダメンタル分析とは、企業の財務状況や業績状況のデータをもとに、分析を行う方法です」（https://note.com/billye/n/n1b91b3c986af）
-  - 「ファンダメンタル分析が行えるようになると、この企業の経営は安定しているか、業績は伸びているのかなど、企業の経営状況を正確に把握できるようになります」（https://note.com/billye/n/n1b91b3c986af）
-  - 「では、ファンダメンタル分析を行う場合に必要な次の3つの項目を具体的に確認していきましょう」（https://note.com/billye/n/n1b91b3c986af）
-  - 「企業の「決算書」は、ファンダメンタル分析を行う場合に最初にチェックすべきものです」（https://note.com/billye/n/n1b91b3c986af）
 - 実例：
+  - 「上場企業にはないユニークな福利厚生が準備されているケースがあり、自分に合った働き方を見つける」（https://www.theport.jp/portcareer/article/132957/）
+  - 「③上場企業にはない福利厚生が準備されているケースがある」（https://www.theport.jp/portcareer/article/132957/）
+  - 「しかし、必ずしもメリットばかりという訳ではなく、株主へ向けて短期的な利益や結果を出し続けないといけなかったり、敵対的買収の危険性、経営陣の自由度が下がったりといったデメリットもあります」（https://www.theport.jp/portcareer/article/132957/）
+  - 「上場企業にはない福利厚生が準備されているケースがある」（https://www.theport.jp/portcareer/article/132957/）
+  - 「また、成果や結果を感じるサイクルも早くなるでしょう」（https://www.theport.jp/portcareer/article/132957/）
+  - 「むしろ、上場企業にはないユニークな福利厚生が準備されているケースもあります」（https://www.theport.jp/portcareer/article/132957/）
+  - 「結果として不満を持った社員や優秀な社員が次々に辞めていき、残るのは経営陣にとって都合の良い人材ばかり、といった企業は残念ながら一定数あります」（https://www.theport.jp/portcareer/article/132957/）
+  - 「コメントの内容と自己分析の結果を照らし合わせて、自分に適性があるか確認してみましょう」（https://www.theport.jp/portcareer/article/132957/）
+  - 「また上場企業は株主の権限が大きく、株主は短期的な利益を追求するので、限られた期間で結果を出せなければ厳しい評価を下される可能性もあります」（https://www.theport.jp/portcareer/article/132957/）
+  - 「簡単な例として、外部分析の結果から自動車市場でEV開発が進んでいるにも関わらず、企業内で利益が上がっていることを理由にガソリンエンジンの開発を続けることで市場全体とミスマッチした開発を行うことがあります」（https://www.arts-crafts.co.jp/post-7256/）
+  - 「調達、製造、販売、流通、サービスと分けて企業を整理するが一般的ですが、業界によってはより大枠での分析或いはより詳細に分析するが必要となるケースもあるしょう」（https://www.arts-crafts.co.jp/post-7256/）
+  - 「また、次回は他の業界の調べ方を別のアプローチで分析する事例も紹介していきます」（https://www.arts-crafts.co.jp/post-7256/）
   - 「Academic research and case studies」（https://about.crunchbase.com/blog/private-company-data）
   - 「is a renowned management magazine that publishes articles, case studies and research on leadership, strategy, innovation and organizational behavior. HBR’s articles and research – particularly its case studies section – provide valuable perspectives on industry trends that private companies can leverage for decision-making and performance improvement.」（https://about.crunchbase.com/blog/private-company-data）
   - 「For example, if you’re」（https://mergersandinquisitions.com/private-company-valuation/）
-  - 「It’s an interesting idea that we cover in the Kakao / Daum case study,」（https://mergersandinquisitions.com/private-company-valuation/）
-  - 「In most cases, you can use the median capital structure of the public comps to re-lever Beta, and then you can calculate Cost of Equity the normal way and calculate WACC based on this median capital structure as well (」（https://mergersandinquisitions.com/private-company-valuation/）
-  - 「例えば、先ほど登場した株式会社ポケモンのBSとPLをサンキー図にしたものがこちらです▼」（https://note.com/zaimani_com/n/n55c23417fd36）
-  - 「もちろん、お気に入りの指標など、自分なりの基準で比較するのも非常に重要ですが、分析結果を誰かに説明して納得してもらいたい場合は統計を活用するのが有効です」（https://note.com/zaimani_com/n/n55c23417fd36）
-  - 「2.自己分析の結果と照らし合わせる」（https://careerticket.jp/media/article/1210/）
-  - 「例えば、同じ食品を取り扱う事業であっても、飲食店と一般消費者のどちらを顧客にするかによって、商品の種類や価格、販売方法などが異なる点には注意が必要です」（https://p-chan-agent.jp/agent-column/company-analysis/）
-  - 「例えば、売上高や利益率からは、企業の活動がどれだけ市場から評価されているかがわかります」（https://p-chan-agent.jp/agent-column/company-analysis/）
-  - 「短所で「周りの目を気にする」を伝える例文｜26卒内定者の実例」（https://careerpark-agent.jp/column/67587）
-  - 「例えば、安定志向の企業もあれば、リスクを覚悟で新しいビジネスに着手する企業もあり、事業に対する向き合い方は、同業界の企業で合っても大きく異なります」（https://cheercareer.jp/ip_blogs/552）
-  - 「例えば入社当初からスピード感を持って自分のスキルアップがしたいと考えている方が、安定志向の企業に入ってしまうと目的が叶えられません」（https://cheercareer.jp/ip_blogs/552）
-  - 「と対応させた場合、例えば、4つの要素はこうなります」（https://note.com/restart_notes25/n/nf64264f912f9）
-  - 「結果として、」（https://cheercareer.jp/ip_blogs/552）
 - 検索結果の抜粋：
   - 「企業分析のやり方【就活版】——投資家の5ステップを、同業3社で実際に... — Aug 11, 2026 · はじめに 「企業分析をしなさい」と言われて、採用サイトを読み込み、説明会に出て、口コミサイトを見る。 これは 情報収集 であって分析ではない。会社が見せたい姿と、他人の主観を集めているだけだからだ。 投資家は違うやり方をする。 自分の金を投じる相手を、公開データから自力で ...」（https://note.com/irshukatsu/n/n208897213bd4）
   - 「企業分析のやり方｜就活のプロが見るべきポイントや注意点を解説 | PO... — Nov 16, 2026 · 企業分析のやり方2ステップ ①企業の情報を集める ②企業ごとの特徴を比較・分析する 企業分析で見るべき10項目と調べ方 ①会社概要 ②事業内容 ③ビジネスモデル ④商品・サービス ⑤取引先やターゲット顧客 ⑥業績 ⑦採用情報 ⑧環境・制度 ⑨経営者の考え ⑩今後の事業方針 企業分析に ...」（https://www.theport.jp/portcareer/article/64126/）
@@ -4512,37 +4512,37 @@
 ## 統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方（real-time data revision end-point problem trend estimate statistics）
 - 文脈：点検
 - 手順・やり方：
-  - 「警察官職務執行法の一部を改正する法律案において、匿名流動型犯罪グループによる犯罪被害を未然に防止するための「被害防止電子計算機調査」の導入が議論された」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「私は警察庁で開催されました匿名流動型犯罪グループによる犯罪被害対策のための技術的措置に関する有識者検討会に委員として参加いたしました」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「まず前者の点ですが、これまで様々な対策がなされてきたにもかかわらず、匿名流動型犯罪グループいわゆるトクリュウによる犯罪被害が深刻化しているのは周知の事実です」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「しかし匿名流動型犯罪グループは様々な犯罪を行っており、今後現在行っていない犯罪にも手を出す可能性が十分にあります」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「さらに他の方法によっては被害防止のための情報を速やかに収集することが著しく困難であるといういわゆる補充性も必要とされていまして、こうした厳格な要件を課すことにより通信の秘密やプライバシーの制約の程度は必要最小限度になるようにとどめられています」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「⑨防止調査にあたり侵入方法が様々でありこれまで判例で積み重ねられてきた法的規律がツールごとに異なると思われるところ、事後的に監査する際にどのようなツールが用いられたのか不明であればどのように適正性を診察するかも判断できないと思われます」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「すでに川出参考人から詳細な説明がございましたけれども今回の法案では電子計算機調査を実施するために被害の拡大または発生を防ぐ緊急の必要があること、他の方法では必要な情報を速やかに収集することが著しく困難であることなどの要件が設定されております」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「それは今お二人からご指摘がありましたように、まず要件は非常に厳しいということもありますし、それから当初は対象となる在所もかなり限定されていて、また方法としても通信事業者のところに行ってリアルタイムで通信を傍受しないとダメだということもあってなかなか物理的にも難しかったということがありますので、そういう意味であまり使われなかったと」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「まず遠隔解析のやり方としてはおそらく一番忠実なやり方としてはつないでそしてスマホならスマホの中のデータを見てそのうちで関連する被害防止のために必要なデータというのを見つけてそれを複写してくるということだと思うんですね」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「それが一つのやり方でそれからもう一つはそういうことをやっているとすごく時間がかかってバレてしまったりすることがあるのでそういうことじゃなくても一括してとりあえずデータを取ってくるというやり方もあり得ると思うんですがその場合もおっしゃる通りでデータを転送している時間というのはどうしてもかかりますのでその間にまたデータが入ってくるとそれもできるだろうと」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「そうなると先ほど緑先生からもこの調査官の資質であるとかそういう方法が重要であるしどうやって職務を執行したかということが非常に重要だという話もいただきました」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「もちろんこれは非常に機微が高いものですから公表するなんてことはできないんだろう、氏名や内容を具体的に公表するなんてことはできないんでしょうけれども、できる範囲でどういう方法を取ればこの調査官が何人物か指名されそして適正に仕事をしたのかということが担保できるのか」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「そこが抜けちゃうと実際の正しい調査ができない、あるいはそれがさらに発展して捜査をするときにはそこの越境の部分が支障になるんじゃないかというふうに私も感じたんですけれsentenceけれども、先生もいろいろと論文の中ではいろんな方法があるんじゃないかと条約という丸種協定というのもあるというのはお話だったんですけれども具体的にここが非常に大きな犯罪を防止するためには非常に重要な点だと思うんですけれども、どういう方法でこの海外の部分について対応すべきなのかご意見いただければ幸いでございます」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「緑先生にお伺いをいたしますけれどもこの自己チェックの方法として公安委員会への報告というのがこの法案では決められております」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「そういう方法で十分対応できるとお考えかそれともやっぱり別のもうちょっと高度な機関が必要だというふうにお考えなのかその辺の理由も含めてちょっとご教示いただければと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
+  - 「Methods are described for the appropriate use of data obtained and analysed in real」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「ated with the gap measures. The methods are applied to data for the US 1965q4-2004q4」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「and the improvements over standard methods are illustrated.」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「although the methods described for conveying the ex tent of the uncertainty on the gap could be extended」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「The remainder of the paper is organised as follows. In Section 2, the proposed method」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「To describe our proposed method of measuring the output gap, we need to introduce」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「of methods employed in the literature to obt ain measures of the output trend at time t.」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「denote the measure of trend output at time t − j that is calculated using method k on」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「t =1 , ..., T − 1, and the ‘ o’ superscript denotes the HP ﬁlter method used by OvN. OvN」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「end-of-sample eﬀect. OvN’s chosen method of calculating the HP ﬁlter does not do this so」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「appropriate modelling framework for accomm odating all information is described in the」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「expressed in this framework. In particula r, this holds true for all possible ARIMA( p, 1,q )」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「intervals). But the methods are relatively straightforward to implement and are described」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「The methods described above are applied to the vintages of US output data provided by」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「Table 1 also describes the e ﬀect of employing the forecast-augmentation method of」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
 - 突き合わせ・推定：
-  - 「個人のスマートフォンへの遠隔操作によるデータ取得が通信の秘密やプライバシーを侵害する恐れがあるとして、令状主義の担保、調査官による不要データの消去の適正性、公安委員会による監督のあり方、及び第三者による検証機関や国会報告義務の必要性が主要な論点となった」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「また、岸真紀子（立憲民主・無所属）は、第三者による検証や本人通知の仕組みを法律上に明確に設けるべきかと問うた」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「他方でこの調査官が調査に無関係な情報か否かを適切に判別することができるか否かは運用実態を検証する必要性が高いと私は考えております」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「したがってこの調査官の職務執行の状況を検証するための手段を十分に講じておく必要があると考えるところです」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「実施件数公安委員会による勧告の内容等が何らかの形で公表ないし集約された上で個別事件の被害者でその保護のために生じ得る支障を回避しつつ検証するシステムが必要であり、それが法文において担保されるべきだと考えます」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「以上のとおり実体要件が機能しているか否か、被害者保護と無関係な情報が適切に削除されているか否かは最終的には検証手段が担保されているか否かに左右されると考えております」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「警察によるこの遠隔解析について警察組織から独立した第三者が事後的に検証し必要に応じて本人に通知し救済につなげる仕組みというところにも触れていただいたと思うんですが、こういったものを法律上明確に設けるべきというお考えでよろしいか再度お伺いします」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「個々の調査官の判断に依存するのではなく取得する情報を技術的に限定する仕組みや、不要な情報が確実に削除されたことを客観的に検証できる仕組みなど警察による職権乱用を防ぐためにはどのような制度的技術的な歯止めが必要とお考えでしょうか」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「なぜならばどのような技術的措置を取るのかということが法文に具体的に書き込まれてしまうとそれはトクリュウの組織側にも把握できるということになるので、むしろ私はやはり事後的な監査の仕組みをしっかりと構築することによって適切な範囲に限定できているかを検証できる仕組みを作る方が仕組みとしては実効性とともに機能するだろうというふうに理解しているところです」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「今のご指摘にも関連をするところではありますが、今回の制度を実際に運用するにあたっては先ほど言った調査官の技術力や倫理観だけではなく組織として適正な運用を担保していく、そしてそれを継続的に検証していく仕組みが重要とのことです」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「私はこうした新たな警察権限を認める以上その運用状況について国会が継続的に把握をし検証できる仕組みが不可欠だと考えますが、緑参考人の御見解先ほども述べられたかもしれませんが再度お伺いします」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「制度設計としては現状私はこの要件についてはあり得る制度設計だとは理解しているんですけれどもその執行が果たしてどのようになされるのかというところについてはなお懸念を有するところであり、だからこそ事後的な検証のシステムを担保することとセットで導入することが適切だろうと考える次第です」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「ギガバイトやテラバイト単位だと長時間かかってしまうときにその必要性との均衡はなお検討する必要がありその適切さは検証する必要があると思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「ただこれは氏名公表すると非常に問題になる、逆に危険の発生も捜査の支障も生じますので、とするとこれは内部的な質保証というのを組み込まざるを得ないと思いますのでこれを公安委員会でなさるのかあるいは国会でこれを承認するとするのか秘密手続きとはなりますけれどもきちんとした検証の仕組みが必要だろうと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「先ほども上田委員の方からもありました第三者検証についてということになります」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
+  - 「same order of magnitude as the estimated ga pi t s e l f . M u c ho ft h eunreliability arises」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「The model can be estimated recursively, taking into account successive vintages of data.」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「producing point estimates of the output gap that are measured relatively precisely, the」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「the unreliability of the output gap measu res, the estimated values of the gap at di ﬀerent」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「also consider a ‘quasi-real’ estimate, xqot = T yt − eyot |YT,t ,i nw h i c ht h et i m e -T measure」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「estimate obtained for time t in this way is clearly more comparable to OvN’s ﬁnal measure than the trend」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「Estimates of the bivariate or multivariate models derived above can be used to generate」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「to provide an unbiased estimate of the quantity xt at the endpoints of a ﬁnite series, the」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「estimates are ine ﬃcient. They illustrate the extent of the ine ﬃciency by comparing the」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「estimated HP trend measures with the actual trends present in a variety of simulated series」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「the application of the HP ﬁlter to the augmented series provides an estimate of the end-」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「the comparison of their ‘quasi real’ and ‘ ﬁnal’ trend estimates. MKN con ﬁrm through their simulations」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「of the estimated output gap measure, rather than its point forecast, or at least an explicit」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「would use the estimated model of (2.2) to generate R replications of the future vintages of」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「of the simulations in which bxfm (r)T > 0 provides an estimate of the forecast probability」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
 - 一次情報の探し方：
   - 「これは2016年私どもの研究室で全ての各都道府県の公安委員の職業属性を調査してこれを統計化したものです」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
   - 「それからさらに言うと、まさに今回の遠隔解析の導入の一つの理由でもあるんですが、この通信傍受法によっての傍受ではもう対応できないような形での通信の手段というのが採用されるようになってきてですね、そういう意味であまり効果的には使われていないというのが私の評価です」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
@@ -4560,6 +4560,9 @@
   - 「御質問のキャリア採用幹部と技術層の制度でございますが、これは自衛隊の部内での効率的な要請が困難な専門的技術に関しまして国家資格ですとか免許等の保有者あるいは専門的な技能知見などを有するものを採用するための制度となってございます」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
   - 「このうちキャリア採用幹部の方につきましては大学において特定の専門部や例えば情報通信やコンピュータ工学航空宇宙ですとか看護学などの専門分野を専攻した大卒者等を対象といたしまして自衛隊におきます情報通信業務衛生業務などに従事する幹部自衛官として採用する制度となっています」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
 - 失敗・落とし穴：
+  - 「measures are unbiased, we would have tyt−2 =t−1 yt−2 + ξt so that, in (2.3), the second」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「to provide an unbiased estimate of the quantity xt at the endpoints of a ﬁnite series, the」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「13The exception is when the real time measures are unbiased as discussed in the earlier footnote.」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
   - 「それは今お二人からご指摘がありましたように、まず要件は非常に厳しいということもありますし、それから当初は対象となる在所もかなり限定されていて、また方法としても通信事業者のところに行ってリアルタイムで通信を傍受しないとダメだということもあってなかなか物理的にも難しかったということがありますので、そういう意味であまり使われなかったと」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
   - 「改正人の時もそうだったんですが、一つはやはり罪種があまりに限定されすぎていたということがありましたし、それから実際問題で大きかったのは先ほど申し上げましたが傍受する際に通信事業者のところに捜査官の方が行ってそれでリアルタイムでずっと聞かないとダメだということだと、それは現実問題では例えば24時間体制でやるようなことはできませんし、そういう点にやはり問題があったんだろうというふうに思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
   - 「ただ今のような必要な時間でないとダメだということなのであえてそれを伸ばすとかそういうことはできないということだろうと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
@@ -4572,25 +4575,22 @@
   - 「その中で貿易手続に関してのコストを削減することであったり我が国の国際競争力の維持向上に向けてはこの貿易手続きのデジタル化が海外との取引においても必須の対応であるということは間違いがないということは言えるんだと思うんですけれども実際に札荷証券の電子化を進めることで貿易手続きにどのような影響を与えることができるのかということについてお伺いをしたいと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
   - 「その上で実務会といたしましては基本的にこの分野が海運の実務に大きな影響力を持つ英国をはじめとする国際的な動向を注意すべきであると、そのような考えが主流であったというふうに認識をしております」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
   - 「使用書を読むとわざわざ政策広報展開にあたり、過度に不安を煽るような演出を行わないと注意事項あるんですよ」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「このですね海外情報に精通した国内の有識者から集めた情報の報告書などはこれ行政文書であるその報告書などは行政文書である間違いじゃないですね」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「規模に制約があるのはいずれにしても間違いないわけでありますけれどもその中で大臣として一体何人を優先づけてより予算の手当てをしてある意味もし後回しするのであればどういうことをしなければいけないのか先日議論させていただいたような自衛官の処遇と人的基盤の整備あるいは弾薬や部品など経営戦能力あるいはこの基地の高端化こういう必要なもののことを指しているのかなというのを大臣のインタビューの中からは想像はいたしますが改めてここについて御答弁いただければと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「日本の外交が失敗したんでとうとうここまで来ちゃったんですよ」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
 - 実例：
-  - 「大門実紀史（日本共産党）は、ドイツやイギリスの事例と比較して法案の不備を問うた」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「これは第1項目から第4項目まで4点評価で16点満点で私が重み付けをしたものですが見ていただいたら分かりますように遠隔解析は16分の3と評価しておりますが、これは令状のない操作であれば例えばDNAデータベースの利用あるいは長期監視撮影の利用と同等であろうと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「第3につきましては資料3の各都道府県公安委員会委員の職業等の属性調査結果からわかります」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「このように内外の具体的事例に鑑みて提案されている処分を十分に統制できるのか吟味していただきたいと考えます」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「なおすでに施行されております電子的記録提供命令においても被疑事実に関連するデータを特定して取得することが期待されておりますところ、すでにスマホに記録されたデータすべての提供を命じた事例も生じていると認識しております」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「改正人の時もそうだったんですが、一つはやはり罪種があまりに限定されすぎていたということがありましたし、それから実際問題で大きかったのは先ほど申し上げましたが傍受する際に通信事業者のところに捜査官の方が行ってそれでリアルタイムでずっと聞かないとダメだということだと、それは現実問題では例えば24時間体制でやるようなことはできませんし、そういう点にやはり問題があったんだろうというふうに思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「今ご指摘いただいた方策というのは例えばアルゴリズムを適切に設定することによって調査対象となる事実に限定するというお話だったかと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「具体的にでは法的な手続きの場面ですけれども大臣答弁の中では例えば捜査関係事項照会などが考えられるということでしたが、捜査関係事項照会というのはご承知のように任意処分でどれだけの量をリクエストしても構わないということで司法審査も行われていません」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「ですから通信傍受は非常に特殊な事例でして、そういう点からすると今回の遠隔解析先ほども申し上げましたように刑事手続きで言えば差し押さえと同等のことができるような手続きですので、そうだとすればですねあえて国会への報告を義務付けるというのは規定を設ける必要はないだろうというのが検討会での意見でした」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「この国会での公表の場でそのようなログについて議論をするということは当選望ましくないというふうには考えておりますけれども、そのログを判断した結果についての報告をすることは可能だろうと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「ただ最近のこのトクリュウの犯罪を見ていると国境は全然関係ないので、例えばこの一部が先日の大きな事件でもミャンマーにあったとかというのがありました」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「しかしですね海外の事例等を見ますと調査のために端末にプログラムを入れる方法が取られていることがありそのプログラムが端末に残ると事実上継続的な監視が可能になってしまうのではないかというような懸念もあります」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「このログの記録が例えば改ざんされる可能性もありますしそれをどのようなことをすればじゃあそれが正確なログだということを保証するそういった技術的な面に関しましての見解をお尋ねしたいと思います」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「公安委員会は警察活動全般に関して市民の目を届かせるという設立趣旨でございますので交番の勤務から市民と接するところから幅広い刑事捜査犯罪捜査だけでなく様々な点についてご意見を伺わなければならないところ本件は非常に専門的なものですのでやはり今回の遠隔解析のみならず例えば先ほど出てまいりましたけれども捜査関係事項照会で多量の個人情報が警察には収集されていると承知していますがこれらを事後的に審査する仕組みは現状日本には存在しておりません」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
-  - 「例えばドイツは私生活の核心領域に関係するデータは対象としてはならないとかイギリスでは秘匿性の高い情報例えば弁護人とのコミュニケーションであるとかそういうものを対象としてはならないという定めがあります」（https://note.com/loyal_ivy9071/n/n65e7a4ebe616）
+  - 「the measures considered in real-time decision-making. 1 For example, Orphanides and van」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「example, there might be systematic patterns in the data revisions that can be used, in」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「to those obtained on the basis of ex post revised da ta (see, for example, Rotemberg and Woodford (1999),」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「4In the US, for example, the ﬁrst release of output data provides an indication of output levels in the」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「potentially misleading. For example, MKN show that the HP ﬁlter has very poor prop-」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「B1L + .. + Bp−1Lp−1,w h e r eB0= I2 without loss of generality. In this case, (2.1) can be」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「8See, for example, Murray and Nelson (2000) and Pappell and Prodan (2004).」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「9For example, output growth measured by the change in the ‘ ﬁrst-release’ output level, ( tyt−1−」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「process extends beyond just one period. Hence, for example, if quarterly data continues to」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「or business cycle analysis. This is clearly not the case for the trend obtained from the」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「the end-of-sample period (and possibly into the future). In some cases, attention focuses」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「simply on whether the gap is positive or negative, but in any case it is the time- T (and」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「measure. So, using the information set ΩT at time T for example, there will be uncertainty」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「frequently the case that interest focuses not on the size of the output gap but rather on its」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
+  - 「in Garratt et al. (2003). For example, abstracting fro m parameter uncertainty for the time」（http://fmwww.bc.edu/repec/mmfc05/paper26.pdf）
 
 ## 議会図書館・統計機関のファクトチェックの手引き（要約でなく表を引く・比べる相手・確かめられない主張の扱い）（House of Commons Library how to check facts statistics primary source data tables）
 - 文脈：検証
@@ -5056,21 +5056,21 @@
   - 「Conceptualization, Methodology」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「], while the residual density method was applied to estimate the distribution of revised updates in weekly ILI data [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
 - 突き合わせ・推定：
+  - 「the reasons for Statistical Agencies (SAs) to revise their estimates. In order to be timely and reliable,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「SAs have an explicit interest in not revising their initial GDP estimates too much, while they are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. However,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「those estimates are regularly revised and forecasts for GDP growth are done on the basis of ever-changing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「According to our hypothesis, statisticians consider that the initial GDP growth estimates are accurate」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. They are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「as it comes from structural annual sources. Therefore, the quarterly data need to be partially estimated.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「collection fosters SAs to revise the contribution of GDP expenditure components, while GDP estimates」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「be noted that we explicitly omit the GDP ﬂash releases, i.e. the very ﬁrst GDP estimates as they are not」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「As a result, our series of “ﬁrst releases (y tt+3)” coincides with the Eurostat’s estimate for GDP, which is」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「why SAs are frequently updating their GDP estimates and making some assumptions for the missing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Nowadays the preliminary GDP ﬂash estimate for many countries is published about 30 days after the end」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP estimates released about 45 days and 65 days after the end of the reference quarter t. The t + 65」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「was estimated. The real-time dataset is constructed as follows.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is the preliminary estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「Correlation between revision and earlier estimate (test if revisions are "noise").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
 - 一次情報の探し方：
   - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
@@ -13297,38 +13297,43 @@
 ## 指標ごとに基準の出どころを1つ決めて突き合わせる実務（データの照合・許容の幅を指標の種類で変える・食い違いの記録）（data reconciliation single source of truth per metric tolerance thresholds discrepancy log）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「ラベルの定義と実際の付与方法を照らし合わせ、境界となる事例を確認しておくと評価のぶれを減らせます」（https://genee.jp/contents/ai-bias/）
+  - 「例えば一部の枠で新商品にも表示機会を設け、その効果をほかの枠と比較する方法があります」（https://genee.jp/contents/ai-bias/）
+  - 「対象条件や申請手順の説明に継続して差が出るか」（https://genee.jp/contents/ai-bias/）
+  - 「以下は、社内開発と既製のAIサービスの選定に共通する進め方です」（https://genee.jp/contents/ai-bias/）
+  - 「問い合わせ対応を例にすると、AIが回答文のたたき台を作る使い方と、問い合わせを分類して対応順を自動で変える使い方では、誤りがもたらす影響が異なります」（https://genee.jp/contents/ai-bias/）
+  - 「例えば、緊急度を判定する用途なら、担当者が緊急度を変更できるか、分類が不明な問い合わせをどこへ送るか、どの条件で従来の手順に戻すかを業務部門と決めます」（https://genee.jp/contents/ai-bias/）
+  - 「新規事業開発の仮説検証で使えるフレームワーク｜PoC・MVPを回す実践ガイド」（https://genee.jp/contents/ai-bias/）
+  - 「問題を見つけてから対応方法を考える時間を減らし、判定を受けた人が必要な支援を受けられるようにするためです」（https://genee.jp/contents/ai-bias/）
+  - 「【2026年最新】チャット型AI徹底比較｜種類別おすすめ18選を一覧で紹介」（https://genee.jp/contents/ai-bias/）
   - 「Step 3: Transform and Standardize」（https://performalytic.com/blog/data-reconciliation-guide/）
   - 「Step 4: Compare and Match」（https://performalytic.com/blog/data-reconciliation-guide/）
   - 「Step 5: Categorize Exceptions」（https://performalytic.com/blog/data-reconciliation-guide/）
   - 「Step 6: Resolve and Remediate」（https://performalytic.com/blog/data-reconciliation-guide/）
   - 「Step 7: Report and Audit」（https://performalytic.com/blog/data-reconciliation-guide/）
   - 「Key Techniques and Methods」（https://performalytic.com/blog/data-reconciliation-guide/）
-  - 「Single Source of Truth in Finance — What It Actually Means and How to Build It | Onetribe」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「in Finance — What It Actually Means and How to Build It:」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「Step 1: Identify the Five Numbers」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「Step 2: Define Each Number」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「Step 3: Reconcile Across Sources」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「Step 4: Eliminate Competing Truths」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「Step 5: Establish Ongoing Reconciliation」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「Single Source of Truth in Finance — What It Actually Means and How to Build It」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「How to build a single source of truth in」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
 - 突き合わせ・推定：
-  - 「似た言葉の照合は、基準になる1つに照らして一致するかを確かめることを指し、突合は出どころの違う資料どうしを突き合わせて、差がどこに、いくらあるかまで追うときに使われます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「経理での代表例が、発注書・納品書・請求書の3帳票を突き合わせる三点突合です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「出どころの違う2件以上の資料を突き合わせ、食い違いの有無と場所を確かめる作業です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「照合は基準1件に照らした一致の確認を指します」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「三点突合（さんてんとつごう）とは、発注書・納品書・請求書の3つの帳票を照合し、発注内容どおりの品物が届き、正しい金額で請求されているかを確認する経理業務です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「突合の読み方は「とつごう」、意味は「突き合わせて確かめる」」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「「突き合わせる」を漢語の名詞にした言葉で、別々に作られた資料を並べ、合わない所を探す作業を指します」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「動詞にすると「突合する」、話し言葉では「突き合わせ」とも言い、合わずに残った状態は「不突合（ふとつごう）」と呼びます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「突合と照合の違い——なぜ三点突合は単なる「照合」ではないのか」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「経理現場では「突合」と「照合」が同じ意味で使われがちですが、作業の中身で分けると説明がつきます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「照合は、基準になる1件（原本、台帳、登録済みのデータ）に照らして、手元の1件が一致するか、存在するかを確かめる作業です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「突合は、出どころの違う資料どうしを突き合わせ、食い違いの場所と中身まで追う作業です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「Gartner estimates that poor data quality costs organizations an average of $12.9 million per year (Gartner, 2024). Data reconciliation is one of the most effective controls for catching discrepancies before they cascade into larger business problems. Platforms like」（https://performalytic.com/blog/data-reconciliation-guide/）
-  - 「そうなる前に気づくための仕組みが、データの突合（照合）です」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「なお、リリース前の検証手順は」（https://www.asteria.com/jp/warp/blog/166270.html）
+  - 「AIの検証・開発はGeNEEにご相談ください」（https://genee.jp/contents/ai-bias/）
+  - 「出力にどちらの問題も含まれる場合があるため、検証する問いを分けておくと対応しやすくなります」（https://genee.jp/contents/ai-bias/）
+  - 「検証では、必須スキルや経験年数をそろえた架空の履歴書を複数作り、職務上の必要性が低いと判断した項目を一つずつ変えて比較します」（https://genee.jp/contents/ai-bias/）
+  - 「NISTは複数の顔認証アルゴリズムを対象に、1対1の照合で、同じ人物を別人と扱う誤りと、別人を同じ人物と扱う誤りを調べています」（https://genee.jp/contents/ai-bias/）
+  - 「年齢層や性別などによって誤り率に差が生じることがあり、同じ人物を照合できない誤りには撮影品質も影響します」（https://genee.jp/contents/ai-bias/）
+  - 「検証結果を読むときは、どのアルゴリズムをどの条件で試し、どちらの誤りを測ったかを確認します」（https://genee.jp/contents/ai-bias/）
+  - 「対象者に起き得る不利益をはっきりさせると、事前検証で測る指標や、導入後に人へ引き継ぐ条件を選べます」（https://genee.jp/contents/ai-bias/）
+  - 「後者では、必要な対応が遅れる人が出るシナリオを検証する必要があります」（https://genee.jp/contents/ai-bias/）
+  - 「公平性の検証に属性データを用いる場合は、目的、必要な項目、閲覧できる担当者、保管期間を事前に整理します」（https://genee.jp/contents/ai-bias/）
+  - 「実運用での性能差は、本番の入力条件を反映した検証で改めて評価します」（https://genee.jp/contents/ai-bias/）
+  - 「新規事業開発の仮説検証で使えるフレームワーク｜PoC・MVPを回す実践ガイド」（https://genee.jp/contents/ai-bias/）
+  - 「検証時に把握できた限界は、利用範囲や再確認の条件に反映します」（https://genee.jp/contents/ai-bias/）
+  - 「検証に使う属性データと、本番の判断に使う入力項目を整理すると、必要な評価と適切な情報管理を設計しやすくなります」（https://genee.jp/contents/ai-bias/）
+  - 「重要な判断では、担当者が元資料を先に評価したり、AIとの判断の食い違いを記録したりすると、確認が有効に働いているかも点検できます」（https://genee.jp/contents/ai-bias/）
+  - 「既製サービスと個別開発を比較する場合も、モデルの性能、データの準備、導入後の確認に必要な工数を合わせて考えると、検証の範囲を絞りやすくなります」（https://genee.jp/contents/ai-bias/）
 - 一次情報の探し方：
+  - 「この記事では、AIバイアスの意味、発生する原因と種類を、採用や顔認証、生成AIの例から解説します」（https://genee.jp/contents/ai-bias/）
+  - 「NISTはAIに関わるバイアスを、社会の仕組みや慣行に由来するもの、統計・計算に由来するもの、人の認知や行動に由来するものに大別しています」（https://genee.jp/contents/ai-bias/）
+  - 「評価の目的に照らして、どの項目を採用するかを検討する材料になります」（https://genee.jp/contents/ai-bias/）
+  - 「バイアスの影響は、採用なら応募者の機会、顔認証なら本人確認の可否、推薦なら利用者が目にする選択肢に表れます」（https://genee.jp/contents/ai-bias/）
+  - 「広報原稿や求人票に使う場合は、実際に使う指示や資料で出力の傾向を点検します」（https://genee.jp/contents/ai-bias/）
   - 「Before running checks, profile both data sets and understand their volumes, distributions, and known quirks. Reconciling unquestioningly generates noise. Profiling first makes your checks meaningful and your results actionable.」（https://www.tricentis.com/learn/data-reconciliation）
   - 「The profiling step above makes this stage a lot easier. Compare row counts between source and target for given time windows or business keys. Mismatches here typically mean ingestion or filtering failures: something didn’t make it through right.」（https://www.tricentis.com/learn/data-reconciliation）
   - 「Think anti-money laundering filings, capital adequacy reports, HIPAA, or GDPR audits.」（https://www.tricentis.com/learn/data-reconciliation）
@@ -13339,43 +13344,38 @@
   - 「本章の法制度に関する記述は、総務省・法務省などの公的資料を優先し、最新情報を確認してください」（https://note.com/enogu_llc/n/ncd8acbdc4199）
   - 「本稿では、筆者自身の実務経験に加えて、以下の書籍、論文、公的資料、業界各社の公開情報を参考にしました」（https://note.com/enogu_llc/n/ncd8acbdc4199）
   - 「COVER株式会社 採用情報「Talent Management」」（https://note.com/enogu_llc/n/ncd8acbdc4199）
-  - 「- 効果は、おおまかには「AIを使える範囲 × 推奨が採用される割合 × 採用された推奨が判定基準に合う割合 × 一件あたりの改善幅」」（https://note.com/harunakamura41/n/n7cfa7307c806）
-  - 「- AIの推奨が採用される割合は、高いほど良いとは限りません」（https://note.com/harunakamura41/n/n7cfa7307c806）
-  - 「たとえば、一件あたりの改善幅が4ポイントで、すべての案件にAIを使えるなら、「推奨が採用される割合 × 採用された推奨が判定基準に合う割合」が約65%以上必要になる（2.6ポイント÷4ポイント）」（https://note.com/harunakamura41/n/n7cfa7307c806）
-  - 「推奨が採用されなければ効果はないが、採用率だけを上げても、一件あたりの改善幅が小さければ目標に届かない」（https://note.com/harunakamura41/n/n7cfa7307c806）
-  - 「AIの推奨の採用率を、高いほど良いものとして目標にしてしまう：上限の目安を置き、採用率と一件あたりの改善幅を合わせて見る」（https://note.com/harunakamura41/n/n7cfa7307c806）
 - 失敗・落とし穴：
-  - 「運用が続くほど、相手システムの仕様変更や例外的なデータ、処理の一部失敗によって、ずれは静かに忍び込みます」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「相手システムがバージョンアップして項目が増える、これまで来なかった値が来る、夜間の処理が一部だけ失敗する——こうした変化は日常的に起こります」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「この「静かな失敗」を検出できるのは、結果の数字を突き合わせる作業だけです」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「ただし合計値だけを見ていると、プラスとマイナスの誤りが打ち消し合って一致してしまうことがあります」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「処理の失敗による取りこぼしのように、原因が明確なものは自動での再実行を組み込めます」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「相手システムの仕様変更や想定外の値、処理の一部失敗はテストでは想定できません」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「A. 処理の失敗による取りこぼしのように原因が明確なものは、自動での再実行を組み込めます」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「連携をリリースした後も、相手システムの変更や例外データ、処理の失敗によって数字は少しずつずれます」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「エラー監視だけでは「静かな失敗」を検出できないため、運用中の突合が必要です」（https://www.asteria.com/jp/warp/blog/166270.html）
-  - 「But there’s an uncomfortable truth: an AI model fed unreconciled data doesn’t provide insights; it provides confident mistakes at scale. If your data lake hasn’t been reconciled, you’re automating the production of mistakes and calling it intelligence.」（https://www.tricentis.com/learn/data-reconciliation）
-  - 「AI and machine learning pipelines are only as reliable as the data feeding them. Unreconciled source data introduces hidden bias, incorrect labels, and silently wrong feature values, which produce outputs that are confidently wrong.」（https://www.tricentis.com/learn/data-reconciliation）
-  - 「注意をしただけで「評価」をしたつもりになる」（https://note.com/enogu_llc/n/ncd8acbdc4199）
-  - 「注意することを、育成だと思っている」（https://note.com/enogu_llc/n/ncd8acbdc4199）
-  - 「うまくいったこと、失敗したことが事務所に蓄積され、ノウハウを共有できます」（https://note.com/enogu_llc/n/ncd8acbdc4199）
-  - 「判断に必要な情報を開示し、失敗しても戻れる範囲を決めたうえで、決定をタレントに委ねる」（https://note.com/enogu_llc/n/ncd8acbdc4199）
+  - 「AIバイアスとは？原因・種類と生成AIの事例、企業でできる対策を解説 | 株式会社GeNEE（ジーン）」（https://genee.jp/contents/ai-bias/）
+  - 「AIバイアスとは？原因・種類と生成AIの事例、企業でできる対策を解説」（https://genee.jp/contents/ai-bias/）
+  - 「この記事では、AIバイアスの意味、発生する原因と種類を、採用や顔認証、生成AIの例から解説します」（https://genee.jp/contents/ai-bias/）
+  - 「まずはAIバイアスの意味と、よく混同されるハルシネーションとの違いを整理します」（https://genee.jp/contents/ai-bias/）
+  - 「AIバイアスとは、AIの判断や出力に現れる系統的な偏り」（https://genee.jp/contents/ai-bias/）
+  - 「影響の大きさは、間違いが起きた後に別の手段を使えるかによっても変わります」（https://genee.jp/contents/ai-bias/）
+  - 「一方、特定の地域や言語の情報が繰り返し回答から抜け落ちるときは、バイアスの観点からも点検します」（https://genee.jp/contents/ai-bias/）
+  - 「NISTはAIに関わるバイアスを、社会の仕組みや慣行に由来するもの、統計・計算に由来するもの、人の認知や行動に由来するものに大別しています」（https://genee.jp/contents/ai-bias/）
+  - 「対象とする利用者の特徴が標本に十分に含まれない状態は、サンプリングバイアスの一例です」（https://genee.jp/contents/ai-bias/）
+  - 「利用者や入力条件を分けた場合の誤り率と、その計算に使った件数」（https://genee.jp/contents/ai-bias/）
+  - 「バイアスの影響は、採用なら応募者の機会、顔認証なら本人確認の可否、推薦なら利用者が目にする選択肢に表れます」（https://genee.jp/contents/ai-bias/）
+  - 「NISTは複数の顔認証アルゴリズムを対象に、1対1の照合で、同じ人物を別人と扱う誤りと、別人を同じ人物と扱う誤りを調べています」（https://genee.jp/contents/ai-bias/）
+  - 「年齢層や性別などによって誤り率に差が生じることがあり、同じ人物を照合できない誤りには撮影品質も影響します」（https://genee.jp/contents/ai-bias/）
+  - 「検証結果を読むときは、どのアルゴリズムをどの条件で試し、どちらの誤りを測ったかを確認します」（https://genee.jp/contents/ai-bias/）
+  - 「問い合わせ対応を例にすると、AIが回答文のたたき台を作る使い方と、問い合わせを分類して対応順を自動で変える使い方では、誤りがもたらす影響が異なります」（https://genee.jp/contents/ai-bias/）
 - 実例：
-  - 「在庫表と実地棚卸の結果を突合し、差異のあった2件を調べる」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「段階3の結果が一致107件、不一致6件、紐づけ不可5件に分かれたなら、人が開くのは11件です」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「実際の割合は、動かし始めた1か月目の結果を数えて確かめます」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「GASから生成AIのAPIを呼び出し、名寄せ、突合、結果の出力までを続けて動かします」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「注意点1：AIの判定結果を鵜呑みにしない」（https://boostx-inc.com/blog/ai-invoice-matching-method/）
-  - 「Define business rules that specify how records should match. For example: "Match if Transaction ID equals AND Amount is within 0.01 AND Date is the same day." Rules can be weighted, prioritized, and chained for complex matching scenarios.」（https://performalytic.com/blog/data-reconciliation-guide/）
-  - 「Unlike general-purpose data quality tools (Great Expectations, dbt) that require significant custom scripting, 4DAlert ships with reconciliation as its core use case — not an add-on.」（https://performalytic.com/blog/data-reconciliation-guide/）
-  - 「— the foundational case for governance」（https://www.onetribeadvisory.com/knowledge-hub/single-source-of-truth-finance/）
-  - 「Other use cases include」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「feed into a single target: for example, validating that a consolidated data warehouse matches both a staging environment and an operational database.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「on each source dataset, allowing you to reconcile only a subset of records that match certain criteria (for example, only transactions from the current month, or only rows belonging to a specific business unit).」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「. This tolerance can be set depending on the business context. Some use cases may allow small discrepancies (e.g., rounding differences), while others require exact equality.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「that is applied on top of any existing dataset filters. This allows you to reconcile only a targeted segment of data within the context of the specific check—for example, testing only a single business unit, product family, or date range.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「A single filter expression only works when the same SQL is valid against both datasets. That is often not the case: a legacy source and its migrated copy routinely differ in column names, status encodings, or partitioning conventions.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
-  - 「on both sides makes a code that differs only in case or padding count as the same code, rather than as one value missing on each side. There are no key columns there, so the caution above does not apply.」（https://docs.soda.io/soda-documentation/find/data-testing/data-reconciliation）
+  - 「AIバイアスとは？原因・種類と生成AIの事例、企業でできる対策を解説 | 株式会社GeNEE（ジーン）」（https://genee.jp/contents/ai-bias/）
+  - 「AIバイアスとは？原因・種類と生成AIの事例、企業でできる対策を解説」（https://genee.jp/contents/ai-bias/）
+  - 「AIの結果に違和感があったときは、同じ条件で試した場合に、どのような偏りが繰り返されるかを確かめると原因を考えやすくなります」（https://genee.jp/contents/ai-bias/）
+  - 「例えば、ある音声認識システムが特定の話し方を繰り返し誤認識するなら、その話し方の利用者は同じ作業に余分な手間がかかります」（https://genee.jp/contents/ai-bias/）
+  - 「結果に差があれば、対象者の条件、入力の品質、評価件数といった背景を確認します」（https://genee.jp/contents/ai-bias/）
+  - 「例えば、問い合わせの分類結果が地域によって違う場合、地域ごとに問い合わせ内容が違うのか、同じ内容でも表現の違いで誤分類されるのかで、取るべき対応は変わります」（https://genee.jp/contents/ai-bias/）
+  - 「原因を見つけるには、データの出どころに加え、何を正解にしたか、結果を誰がどう使うかもたどります」（https://genee.jp/contents/ai-bias/）
+  - 「過去の評価や承認結果を学習に使う場合は、数値や判定結果がどのような制度から生まれたかを確認します」（https://genee.jp/contents/ai-bias/）
+  - 「例えば、管理職候補に必要な能力を測るなら、過去の昇進実績のほか、調整や育成を担った具体的な行動が記録されているかも調べられます」（https://genee.jp/contents/ai-bias/）
+  - 「例えば問い合わせに「解決済み」と付ける基準が部署ごとに異なり、一方は事業者から回答した時点、もう一方は顧客が納得した時点で記録していたとします」（https://genee.jp/contents/ai-bias/）
+  - 「ラベルの定義と実際の付与方法を照らし合わせ、境界となる事例を確認しておくと評価のぶれを減らせます」（https://genee.jp/contents/ai-bias/）
+  - 「全体の正解率を指標にすると、件数が多い利用者や入力条件の結果が値に強く反映されます」（https://genee.jp/contents/ai-bias/）
+  - 「例えば、問い合わせに「優先度が低い」と表示された結果、担当者が原文の緊急性を示す情報を見落とすケースです」（https://genee.jp/contents/ai-bias/）
+  - 「担当者どうしで判断が大きく割れた事例は、評価基準を見直す材料にもなります」（https://genee.jp/contents/ai-bias/）
+  - 「例えば、担当業務や成果の記述をそろえたまま、同じ学習内容を異なる学校名で記載し、推薦順位の変化を観察します」（https://genee.jp/contents/ai-bias/）
 
 ## 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）（business survey unit response rate vs quantity response rate imputation share large units）
 - 文脈：失敗・落とし穴
@@ -14331,81 +14331,85 @@
 ## 事業所・企業の調査の重み付きの回収率（総額のうち答えた先が占める割合）と非回答の内訳（連絡不能・データ無し・承諾後に未提出）を報告する実務（統計局・FCSM・調査会社の書き手）（weighted response rate establishment survey nonresponse categories FCSM）
 - 文脈：検証
 - 手順・やり方：
-  - 「– statistical collection procedures and methods」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「statistical methods (broadly defined)」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「process, survey methodology, and statistics」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「use the data and how the methods chosen」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「– Weighting methods may include poststratification, raking,」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Each method of studying nonresponse」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Multiple methods are needed」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Federal Committee on Statistical Methodology」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「measurement, response rate trends, methods to」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
-  - 「trends. In Section III, we examine methods that the BLS」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
-  - 「In the 1980’s, BLS developed a framework for」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
-  - 「BLS-wide framework. Using the response rates」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
-  - 「This section presents BLS’s framework and definitions,」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
-  - 「collection methods (Ferguson, et.al, 2003).」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
-  - 「1985) recommended a framework of accountability」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「modes, and constrained budgets and staffing); to adapt survey methodologies, given the changed」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「resource. The Committee believes steps must be taken to modernize the CPS. [emphasis added]」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「Committee on Statistical Methodology (FCSM) and interagency working groups on nonre-」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「needs of a survey depend on its subject matter, collection methods, available alternative data, and」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「methods. It includes a large number of case disposition codes (e.g., partial interview, unknown eligibility), varying by the type of survey (e.g., mail list or」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「response, agencies introduced new probability sample-based methods, which made it possible」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「method as a way to obtain additional data at far lower cost than asking everyone. Subsequent」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「Post–World War II, probability sampling took root as the primary data collection method」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「ing, and estimation methods, and dissemination mechanisms, including making public-use」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「because statistical agencies have methods to reduce variability from nonresponse. Yet response」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「following the issuance of SPD #2, examining the method of nonresponse bias assessment and」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「response, from agreeing to participate in a panel to completing the particular survey (see issue-polling-methodology.pdf).」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「Statistical agencies regularly assess a variety of indicators of survey quality, often using a framework developed by the FCSM」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「methodological changes. For example, EIA changed the Residential Energy Consumption Survey」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「They have made and continue to make important methodological improvements to maintain」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
 - 突き合わせ・推定：
-  - 「• e = estimated proportion of sample units of unknown eligibility」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• e = estimated proportion of sample units of unknown eligibility that」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• wi = the proportion of the key estimate for the ith sample unit.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• For a sample mean, an estimate of the bias of the」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「– Use information to estimate characteristics of」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「1. Comparison to other estimates」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「2. Nonresponse bias for estimates based on」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「Estimates -- Benchmarking」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Data or estimates from another source that are」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「closely related to respondent estimates used to」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「may contain estimates of variables similar to those」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Difference between estimates from survey and」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Characteristics are estimated for respondents by」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「estimate characteristics of nonrespondents」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「weights are correlated with the estimate.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「able to produce estimates. But the foundation underneath those estimates is changing. The」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「population groups may need to be reduced and that estimates may become less precise and the」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「rate does not automatically mean that a survey’s estimates are inaccurate. It increases the risk」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「that estimates do not remain as accurate and representative as they have been in the past.」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「Declining response rates also increase the costs of producing statistical estimates. With a mod-」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「the earliest estimates of payroll jobs gains and losses. BLS revises its estimates when information」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「making survey estimates less certain and potentially less representative of the population being measured. It is not easy, however,」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「Response rates, or completed interviews as a percentage of eligible units in the sample, estimate the extent to which a survey ob-」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「e = estimated proportion of U that are eligible.」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「households as a percentage of estimated eligible households as above. In surveys with a household screener and a set of person」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「housing units each month to produce annual and five-year estimates that take the place of the long form (Citro, 2016, p. 358).」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「to represent the population and estimate the variability from sampling. Probability sampling」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「estimate of national unemployment than an attempt to reach everyone (Duncan and Shelton,」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「survey estimates, which—in turn—makes the margin of error wider and the estimates less」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「fewer detailed estimates (see, e.g., Bowen et al., 2025, p. 28).」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
 - 一次情報の探し方：
+  - 「were the primary sources of federal statistics.9 The Great Depression made it imperative to have」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「response, from agreeing to participate in a panel to completing the particular survey (see issue-polling-methodology.pdf).」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「org/wp-content/uploads/2023/05/Standards-Definitions-10th-edition.pdf」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「pdf?v=0321」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「ments/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf?v=0126」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「pdf/255531/Decliningresponserates.pdf」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「files/docs/spwp31.pdf」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「docs/FCSM.20.04_A_Framework_for_Data_Quality.pdf」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「C1.3_Fink.pdf」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「files/omb/inforeg/statpolicy/standards_stat_surveys.pdf」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「ings/2022-12-09/Pickering-FESACNonresponse-in-Census-Surveys-12092022.pdf」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
   - 「refiling survey for a few states and one national survey,」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
   - 「https://aapor.org/wp-content/uploads/2023/05/Standards -Definitions-10th-edition.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
   - 「https://www.bls.gov/osmr/research -papers/2016/pdf/st160020.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
   - 「https://www.fcsm.gov/assets/files/docs/FCSM.20.04_A_Framework_for_Data_Quality.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
-  - 「https://www.fcsm.gov/assets/files/docs/DataQualityAssessmentTool.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
-  - 「https://www.whitehouse.gov/wp-content/uploads/2021/04/standards_stat_surveys.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
-  - 「https://www.fcsm.gov/assets/files/docs/Transparent_Reporting_FCSM_19_01_092719.pdf」（https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf）
-  - 「surveys/sbo/methodology/2007/sbo_nonresponse_analysis.pdf. Accessed 12 Aug. 2022.」（https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf）
-  - 「act/standards_and_guidelines_for_statistical_surveys_-_omb_-_sept_2006.pdf. Accessed」（https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf）
-  - 「standards-apr2022.pdf. Accessed 17 Sept. 2024.」（https://www2.census.gov/programs-surveys/abs/technical-documentation/methodology/2021/abs_nonresponse_analysis.pdf）
-  - 「gov/indicator/qss/qsstecdoc.pdf.」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
 - 失敗・落とし穴：
-  - 「Nonresponse Bias Analysis for」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Nonresponse rates and Nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「risk of nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「decisions. Nonresponse bias analyses must be」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「suggest the potential for bias to occur.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Guideline 1.3.4: Plan for a nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Guideline 1.3.5: Plan for a nonresponse bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「nonresponse bias with an assessment of」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• For a sample mean, an estimate of the bias of the」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Nonresponse bias analyses can include:」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「Overview of Nonresponse Bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「2. Nonresponse bias for estimates based on」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「evaluate bias due to nonresponse in the survey」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「other data source is an indicator of bias (both」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「indication of the bias」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
+  - 「risk of bias may increase. The process to produce a published number has become more fragile,」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「in terms of variability and potential bias, the unconditional response rate is most relevant—which, for households, equals responding」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「dimensions: (1) variability due to reduced sample size; and (2) bias when survey respondents」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「2. Bias. Estimates that derive from surveys with lower response rates may—or may not—be less」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「to conduct a nonresponse bias analysis when response rates or other factors suggest potential」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「bias; its guidelines call for such an analysis when the unit response rate falls below 80%. FCSM」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「(2020b) conducted a systematic review of 165 bias studies carried out by statistical agencies」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「following the issuance of SPD #2, examining the method of nonresponse bias assessment and」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「the characteristics of surveys. The report found (p. 6) that “a majority of studies reported bias in」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「some variables prior to weight adjustment but noted that bias was reduced in at least one of the」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「of nonresponse bias. They concluded (pp. 23–24) that:」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「(1) Large nonresponse biases can happen in surveys. High response rates can reduce the risks」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「of bias. They do this less when the causes of participation are highly correlated with the」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「rates have estimates with high relative nonresponse bias.」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「(2) The search for mechanisms that link nonresponse rates and nonresponse bias should」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
 - 実例：
-  - 「as the ratio of the number of completed cases (or sufficient partials)」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「(C) to the number of in-scope sample cases (AAPOR, 2004):」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• C = completed cases or sufficient partials;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Ci = 1 if the ith case is completed;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Ri = 1 if the ith case is a refusal;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• NCi = 1 if the ith case is a noncontacted sample unit;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Oi = 1 if the ith case is a nonrespondent for reasons other than refusal;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• Ui = 1 if the ith case is a sample units of unknown eligibility;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• = the mean based on all sample cases;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• = the mean based only on respondent cases;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• = the mean based only on the nonrespondent cases;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• n = the number of cases in the sample;」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「• nnr= the number of nonrespondent cases.」（http://dc-aapor.org/documents/Harris-Kojetin2012.pdf）
-  - 「rates, and provide examples of response rates and」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
-  - 「cases that provide a response, where an attempted case」（http://www.asasrms.org/Proceedings/y2004/files/Jsm2004-000405.pdf）
+  - 「Funded by the Annie E. Casey Foundation, Funders for the Future of Public Data, the Robert Wood Johnson Foundation, and the」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「We thank the Annie E. Casey Foundation, Funders for the Future of Pub-」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「nized that surveys are necessary for some kinds of information—for example, people’s personal」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「what kinds of nonresponding sample cases of unknown eligibility are included in the denominator.8」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「C = number of completed cases (or plus sufficient partial completions),」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「R = number of refusal cases,」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「rates: for example, the cooperation of adults selected to answer additional questions in participating households. For data quality」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「8 The American Association for Public Opinion Research (AAPOR) has published Standard Definitions: Final Dispositions of Case Codes and Outcome」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「methods. It includes a large number of case disposition codes (e.g., partial interview, unknown eligibility), varying by the type of survey (e.g., mail list or」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「sample cases.12 Pollsters and survey practitioners everywhere rely on federal data to weight their own」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「12 As an example, the PEW American Trends Panel Survey reported a 3% unconditional response rate to a survey in June 2021, accounting for cumulative」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「13 As an example, nonresponse in the CPS Annual Social and Economic Supplement (ASEC) since the 2020 survey has been estimated to bias median in-」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「of cases to cut the se in half. The same relationship holds for estimates of numbers. In published estimates, the se is typically expressed as the estimate +/-」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「dents − mean among nonrespondents), where RR is the unit response rate. As an example, say that income in a sample with a 90% response rate has」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
+  - 「example, coverage of Black men in many household surveys is much lower than that of other groups. Statistical agencies」（https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf）
 
 ## ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）（stock vs flow estimation market sizing demand side supply side sanity check）
 - 文脈：推定
@@ -15197,11 +15201,11 @@
 
 ## 市場調査が「追認」になっていないかの点検（決める問いを先に1つに絞る・熱の数字でなく払う側の採算・コンサル・業界アナリストの随筆）（market research confirmation bias rubber stamp strategy operator economics consultant essay）
 - 文脈：手法・推定
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ19頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
+- 実例：記載なし（読んだ19頁・検索12回）
 
 ## 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）（private company research source matrix confidence levels conflicting sources adoption judgment）
 - 文脈：手法・企業調査
@@ -18188,11 +18192,54 @@
 
 ## 非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記）（private company revenue reported vs estimated discrepancy group-wide headcount observation date benchmark industry）
 - 文脈：推定
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：
+  - 「Finding a Private Company's Revenue: Methods Compared | Veridion」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Here’s how to find a company’s revenue and assess how much you can rely on it.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「But check the ranking’s methodology.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「How to estimate revenue」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Before accepting revenue into your dataset, compare at least two methods if you can. Even a strong source can describe the wrong entity, or a metric that only resembles annual sales.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「The methods compare as follows:」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Revenue is available through company enrichment; the reviewed documentation doesn’t specify the filing-versus-modeling methodology」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「How to Build a Strong Market Intelligence Strategy」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Learn how to build a strong market intelligence strategy that helps you track trends, understand competitors, and make smarter decisions.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+- 突き合わせ・推定：
+  - 「At scale, keep reported figures and estimates clearly labeled, with their sources and dates.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「You can look in official filings, check what the company discloses itself, or estimate it, but these sources aren't equally reliable.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Providers like Veridion supply revenue at scale and label each figure as reported or estimated.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「And Forbes lists can contain estimates, so a ranking entry isn’t automatically an official company-reported figure.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Plus, manual searching becomes pretty expensive across thousands of companies. Where disclosures stop, you’ll need estimates, and a clear record of their assumptions.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「3. Estimate Revenue From Proxies」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「When you can’t find a disclosed figure, operational data can help you estimate a private company's revenue. The aim here is to establish a plausible range, with assumptions you can explain.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「How to estimate revenue」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Multiply locations by comparable annual sales per site, or estimated output sold by average selling price.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Multiply estimated paying customers by average annual spending.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Your estimate becomes:」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Estimates can be way off when a company works differently from others in its industry. A software company, for example, might earn a lot from subscriptions with only a small team.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Where a company publishes revenue, Veridion extracts the disclosed figure. Where it doesn’t, Veridion supplies an estimate generated by proprietary machine-learning models.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Keep the reported-or-estimated label with each figure.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「5. Cross-Check and Label Every Figure」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+- 一次情報の探し方：
+  - 「You can look in official filings, check what the company discloses itself, or estimate it, but these sources aren't equally reliable.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「1. Check Official Registry Filings First」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「These accounts follow statutory reporting requirements and may include an independent audit. But don’t assume every filing is audited: smaller companies can qualify for exemptions, as shown below:」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Companies House filing history」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Relevant regulatory filings, where available」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Private companies generally don’t publish financial statements through a universal public filing requirement.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Then check the reporting period against your intended use. Annual reporting and filing delays mean the latest available figure could potentially describe activity from one to two years ago.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Official registry filings」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Depends on jurisdiction, company size, and filing exemptions」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Annual; reporting and filing delays apply」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Revenue is available through company enrichment; the reviewed documentation doesn’t specify the filing-versus-modeling methodology」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Focuses extensively on private companies; financial depth varies with filing obligations」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Filings-oriented services fit workflows that need historical financial statements. Providers who combine disclosed and modeled revenue can support segmentation if disclosures are sparse.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Start with registry filings where revenue is available. For all other sources, see if you have a company-reported figure or an estimate, and keep its source, date, and reporting period next to it.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+- 実例：
+  - 「For example, the」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Estimates can be way off when a company works differently from others in its industry. A software company, for example, might earn a lot from subscriptions with only a small team.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+  - 「Say filed accounts show $12 million, and a headcount-based estimate suggests $25 million. Check if the estimate uses group-wide employees, a newer observation date, or a benchmark from a different industry. Only then decide which figure fits your use case.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+- 検索結果の抜粋：
+  - 「Finding a Private Company's Revenue: Methods Compared | Veridion — Say filed accounts show $12 million, and a headcount-based estimate suggests $25 million. Check if the estimate uses group-wide employees, a newer observation date, or a benchmark from a different industry.」（https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
 
 ## 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務（entity resolution survivorship rules golden record blocking practical guide）
 - 文脈：手順・やり方

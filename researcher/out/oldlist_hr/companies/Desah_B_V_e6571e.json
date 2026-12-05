@@ -1,0 +1,533 @@
+{
+ "name": "Desah B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T06:56:42.081768+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Reference material and practical tools for newcomers.",
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Listed in the latest IND Work register processed",
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Professional & Business Services (Flux Forward derived category)",
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Being listed in the IND register does not mean the company is currently hiring or will sponsor a specific application.",
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Listed in the latest IND Work register processed",
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Being listed in the IND register does not mean the company is currently hiring or will sponsor a specific application.",
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Pick what it is. Your own email app opens with this page's details already filled in, so you do not have to explain which page you mean. Nothing is sent until you send it.",
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Desah B.V. - IND Recognized Sponsor | Flux Forward — About the company DeSaH B.V. is a pioneer in decentralized wastewater treatment, established in 2005.",
+    "url": "https://fluxforward.world/sponsors/desah-b-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Desah BV - run4life-project.eu — DeSaH B.V. Sustainable and innovative (C2C) Sanitation Track record with New Sanitation projects Close cooperation with knowledge institutes (Wetsus, WUR, UGENT) Partner in multiple innovation projects (regional, national, EU)",
+    "url": "https://run4life-project.eu/wp-content/uploads/2021/07/EcoSTP-Desah.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Desah B.V. - Facebook Desah B.V.",
+    "url": "https://www.facebook.com/Desah-BV-179714375822160/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://desah.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://desah.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noardling.nl/en/brands/desah/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/desah_bv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://seihosangyo.co.jp/business/foreignf-operation.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dksh.com/jp-en/home/dksh-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doshisha.co.jp/global.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://desah.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://desah.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://howtoin.nl/recognised-sponsors/desah-b-v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noardling.nl/en/brands/desah/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://desah.nl/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://desah.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://run4life-project.eu/wp-content/uploads/2021/07/EcoSTP-Desah.pdf",
+    "status": "network_error:ConnectionError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/best-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/desah/__rb5wSAje9DzS8LLFlvJX4sz1Is-W-OFT4iaQvrjhX6A",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/desa-construction-bv-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dasha-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://desah.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Desah-BV-179714375822160/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Desah B.V.",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://noardling.nl/en/brands/desah/",
+    "https://www.creditsafe.com/business-index/en-gb/company/desah-bv-nl00042180",
+    "https://x.com/desah_bv",
+    "https://www.watercampus.nl/desah/",
+    "https://noardling.nl/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Desah B.V.",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://noardling.nl/en/brands/desah/",
+    "https://www.creditsafe.com/business-index/en-gb/company/desah-bv-nl00042180",
+    "https://noardling.nl/en/",
+    "https://www.linkedin.com/company/desah",
+    "https://www.watercampus.nl/desah/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. 株式会社",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://www.creditsafe.com/business-index/en-gb/company/desah-bv-nl00042180",
+    "https://noardling.nl/en/brands/desah/",
+    "https://x.com/desah_bv",
+    "https://run4life-project.eu/wp-content/uploads/2021/07/EcoSTP-Desah.pdf",
+    "https://www.linkedin.com/company/desah"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｄｅｓａｈ　Ｂ．Ｖ．",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://noardling.nl/en/",
+    "https://x.com/desah_bv",
+    "https://www.facebook.com/desahbv/",
+    "https://www.creditsafe.com/business-index/en-gb/company/desah-bv-nl00042180",
+    "https://fluxforward.world/sponsors/desah-b-v/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DesahB.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Desh_TV",
+    "https://www.instagram.com/desahb/",
+    "https://www.desh.tv/",
+    "https://www.desh.tv/live",
+    "https://www.youtube.com/@Deshtvnews",
+    "https://www.youtube.com/@livedeshtv/live",
+    "https://www.facebook.com/deshtelevisionpage/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. Japan",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://fluxforward.world/sponsors/desah-b-v/",
+    "https://noardling.nl/en/brands/desah/",
+    "https://desah.nl/en/products/containerised-wastewater-treatment/",
+    "https://desah.nl/en/product-overview/",
+    "https://desah.nl/en/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. 日本",
+   "results": [
+    "https://desah.nl/",
+    "https://desah.nl/en/",
+    "https://noardling.nl/en/brands/desah/",
+    "https://x.com/desah_bv",
+    "https://www.creditsafe.com/business-index/en-gb/company/desah-bv-nl00042180",
+    "https://landustrie.nl/en/hubert-desah-and-landustrie-join-forces/",
+    "https://noardling.nl/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. K.K.",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://www.creditsafe.com/business-index/en-gb/company/desah-bv-nl00042180",
+    "https://noardling.nl/en/brands/desah/",
+    "https://www.linkedin.com/company/desah",
+    "https://x.com/desah_bv",
+    "https://noardling.nl/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. 日本 導入",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://noardling.nl/en/brands/desah/",
+    "https://x.com/desah_bv",
+    "https://www.bureauveritas.jp/industry/newsroom/20261201",
+    "http://dare-jp.com/",
+    "https://www.1nterlink.co.jp/partner-companies-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://seihosangyo.co.jp/business/foreignf-operation.html",
+    "https://www.dksh.com/jp-en/home/dksh-group",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.doshisha.co.jp/global.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.dsm-firmenich.com/ja-jp/home.html",
+    "https://www.deel.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. Japan",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://fluxforward.world/sponsors/desah-b-v/",
+    "https://noardling.nl/en/brands/desah/",
+    "https://desah.nl/en/products/containerised-wastewater-treatment/",
+    "https://desah.nl/en/product-overview/",
+    "https://desah.nl/en/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. manufacturing customer case study",
+   "results": [
+    "https://desah.nl/en/",
+    "https://desah.nl/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://run4life-project.eu/wp-content/uploads/2021/07/EcoSTP-Desah.pdf",
+    "https://noardling.nl/en/brands/desah/",
+    "https://landustrie.nl/wp-content/uploads/sites/2/2024/12/N.Desah-Brochure-Local-Wastewatertreatment-28102024.pdf",
+    "https://www.watercampus.nl/desah/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "https://botpenguin.com/blogs/best-saas-reseller-programs",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://suitedash.com/reseller-program/",
+    "https://reply.io/blog/best-saas-reseller-programs/",
+    "https://www.personizely.net/blog/white-label-saas"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/desah/__rb5wSAje9DzS8LLFlvJX4sz1Is-W-OFT4iaQvrjhX6A",
+    "https://prospeo.io/c/desa-construction-bv-revenue",
+    "https://prospeo.io/c/dasha-revenue",
+    "https://desah.nl/",
+    "https://www.datocapital.nl/companies/Desah-Bv.html",
+    "https://desah.nl/en/",
+    "https://tracxn.com/d/companies/desah/__rb5wSAje9DzS8LLFlvJX4sz1Is-W-OFT4iaQvrjhX6A/funding-and-investors"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Desah B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mounting_p/n/nf67b085fd09c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Desah B.V.",
+   "results": [
+    "https://x.com/desah_bv",
+    "https://x.com/asmr_desah",
+    "https://x.com/asmrdesahan",
+    "https://x.com/desahancewe1",
+    "https://x.com/asmr_desah/status/1827032881379864681",
+    "https://x.com/AbgDesah",
+    "https://x.com:8443/Watercampus"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Desah B.V.",
+   "results": [
+    "https://www.linkedin.com/company/desah",
+    "https://nl.linkedin.com/in/jlangius",
+    "https://id.linkedin.com/in/desah-refianda-0b1366129",
+    "https://nl.linkedin.com/in/sybrand-metz-3aa0bb12",
+    "https://www.linkedin.com/in/desah-lambert-966a966b",
+    "https://www.linkedin.com/in/desah-blair-716547367",
+    "https://www.linkedin.com/posts/desah_joiningforces-lookingback-water-activity-7142826421965488128-TheU"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Desah B.V.",
+   "results": [
+    "https://www.facebook.com/desahbv/",
+    "https://www.facebook.com/Desah-BV-179714375822160/",
+    "https://www.facebook.com/desahbv/posts/succes-stories-of-watercampus-also-featuring-some-of-desahs-remarkable-projects-/1472561119614905/",
+    "https://www.facebook.com/desahbv/posts/second-day-in-futurebuild-for-desah-connecting-with-professionals-from-the-build/1200396803498006/",
+    "https://www.facebook.com/desahbv/posts/important-results-on-the-sound-level-of-vacuum-toilets-sound-levels-of-soft-soun/1325528044318214/",
+    "https://www.facebook.com/desahbv/photos/interested-in-circular-urban-water-management-solutions-there-will-be-a-session-/587091116445983/",
+    "https://www.facebook.com/desahbv/posts/are-you-a-student-and-looking-for-an-internship-check-our-project-thermophilic-a/1069874203216934/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://desah.nl/",
+    "https://desah.nl/en/",
+    "https://x.com/desah_bv",
+    "https://www.datocapital.nl/companies/Desah-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/desah-bv-nl00042180"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Desah B.V. X 投稿",
+   "results": [
+    "https://x.com/desah_bv",
+    "https://desah.nl/",
+    "https://desah.nl/en/",
+    "https://x.com/desahancewe1",
+    "https://x.com/Desahancewek_"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 5
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

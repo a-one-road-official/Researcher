@@ -1,0 +1,1180 @@
+{
+ "name": "DTR",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T06:45:03.507158+00:00",
+ "official_url": "https://www.dragon.co.kr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "その中でBIPROGY製のDTRはユニークな立ち位置にあります",
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "pass": 3
+   },
+   {
+    "quote": "メインフレームベンダーの日本法人であった日本ユニシス（現：BIPROGY）も1989年1月にオープンシステム対応のUNIXシステムU5000を販売開始し、オープン化への対応を加速させました",
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "pass": 3
+   },
+   {
+    "quote": "EAI: Enterprise Application Integration：企業内外の異なるアプリケーションやシステム間でデータやプロセスを統合し、連携を実現する仕組み",
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "pass": 3
+   },
+   {
+    "quote": "ESB: Enterprise Service Bus：様々なアプリケーションやサービス間のデータを連携する仕組み",
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "pass": 3
+   },
+   {
+    "quote": "データ変換DTR®｜BIPROGY株式会社",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "Red HatR Enterprise Linux 7,8,9,10",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "＊DTR、JobStarは、BIPROGY株式会社の登録商標です",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "・DTR/Linux 5R22V（Red Hat Enterprise Linux, Amazon Linux用）",
+    "url": "https://qiita.com/rhaya/items/53c1d85b79580f86ea79",
+    "pass": 3
+   },
+   {
+    "quote": "「BIPROGY データ変換プログラム」以下が実行結果（dtrmsg）の内容です",
+    "url": "https://qiita.com/rhaya/items/53c1d85b79580f86ea79",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.biprogy.com/solution/service/dtr.html",
+    "url": "https://qiita.com/rhaya/items/53c1d85b79580f86ea79",
+    "pass": 3
+   },
+   {
+    "quote": "DTR Corp. (formerly Dragon Precision Tools)",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "DTR offers a complete line of coarse pitch to fine pitch hobs including involute, worm, chain sprocket, timing pulley, serration, parallel spline or special tooth shape, shaper cutters and milling cutters for auto, aerospace, wind, mining, construction and other industrial gear cutting applications.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1976, under the name Dragon Precision Tools, and renamed DTR in2008, we export to the US, Europe, Japan, China, India and other East Asian countries. We have three factories and headquarters located in Incheon, Korea.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "DTR has 8 sales representatives located in key regions across the US.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Our product line includes:",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Program | Databricks",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Databricks partnering principles",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "We make data and AI accessible so teams can solve the world’s toughest challenges. Together with our partners, we provide customers with a vibrant ecosystem to assemble best-of-breed solutions addressing their specific needs.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Customers have the freedom to choose the tools that work best for your team through our open ecosystem. Every partner integration is seamless, providing the insights needed to build industry-leading solutions with Databricks and our partners.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Open source is the foundation of our platform. Partners can innovate, collaborate and grow through shared development, seamless integrations and joint go-to-market programs backed by Databricks technical and marketing support.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Security, privacy and trust",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Trust is the cornerstone of every partnership. We safeguard partner data, ensure objective solution evaluations, and uphold ethical, transparent marketing. We use partner data solely to strengthen our ecosystem and drive shared customer success.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Win deals faster and grow your pipeline with priority co-selling access, joint GTM funding, and connections with Databricks sales teams. Leverage new customer incentives and selling support to drive customer success.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Establish your brand as a trusted data and AI partner through joint marketing campaigns, partner success stories, and flagship industry events. Earn recognized certifications and gain public visibility to showcase your expertise and differentiate in the market.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Programs built for how you build",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you consult, integrate, provide data, build applications or partner through cloud platforms, we have a program that fits your model.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Power your customer facing, B2B products with the Databricks Data + AI Platform to drive competitive differentiation, accelerate your time to value and future proof your business",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Progress through the tiers to unlock additional benefits, from enhanced support to executive engagement and early access to product innovation",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Entry point for new partners with signed agreements, providing foundational resources like portal access, training, demo credits and branding assets to begin their Databricks engagement journey",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "First-earned tier for partners showing initial commitment and success through baseline performance, revenue generation, certified team building and unlocking core financial incentive program eligibility",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Reserved for partners with proven practices, certified professionals, customer success stories, substantial revenue influence, at least one Brickbuilder specialization, published solutions and assigned partner managers",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Review the four partner programs and select the one that aligns with your business model and capabilities",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Access the portal and complete the training, then build your practice with sandbox access, technical resources, and GTM support",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Access the Databricks Partner Well Architected Framework — a collection of best practices, guiding principles and reference architectures to help you build your product, integration or data share on top of the Data + AI Platform.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Program news is communicated via newsletters, webinars and direct emails. For questions, contact the Databricks Partner team at",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Which partner program should I apply for?",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "partner program comparison chart",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "above for a detailed comparison of our partner programs.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Because many partners provide offerings that align with multiple programs, they may be eligible to apply for and participate in more than one.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Partners progress through tiers by improving their partner value score (PVS) — our methodology designed to comprehensively capture partner achievements across three pillars: growth, customer success and innovation.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Summary of IDSA questions 4.1–4.9, organized by infection site and practical perspective",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Decreased expression of outer membrane porins (such as OprD)",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Increased production or mutation of PDC (so-called Pseudomonas AmpC)",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Upregulation of efflux pumps (e.g., MexAB-OprM)",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3. Most important points in practice: How to order and interpret AST",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this case, the IDSA recommends an approach of",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "using conventional drugs with 'high-dose, prolonged (extended/continuous) infusion'",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "prioritize conventional beta-lactams over carbapenems",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "High-dose, prolonged-infusion conventional beta-lactams (e.g., cefepime 2 g q8h infused over at least 3 hours)",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Colistin may be considered as an alternative due to its urinary properties, but risk assessment for nephrotoxicity, etc., is necessary.",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Direct comparisons between new agents are scarce, and decisions are primarily based on observational studies and extrapolation from clinical trials. Therefore, selection should be centered on",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Question 4.6: How should MBL-producing DTR Pseudomonas aeruginosa be treated?",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Note: While there is discussion regarding CAZ/AVI + AZT, its clinical certainty for MBL-producing Pseudomonas is considered limited. MBL stands for",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", but in clinical practice, it is common for the bacteria to also carry other β-lactamases (such as ESBLs/AmpC), making them resistant to AZT as well.",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Representative genes/enzymes",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "排出ポンプ（MexAB-OprMなど）のアップレギュレーション",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "メインフレームベンダーの日本法人であった日本ユニシス（現：BIPROGY）も1989年1月にオープンシステム対応のUNIXシステムU5000を販売開始し、オープン化への対応を加速させました",
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "pass": 3
+   },
+   {
+    "quote": "日本ユニシス株式会社『五十年の歩み』2008年、243頁",
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "pass": 3
+   },
+   {
+    "quote": "データ変換DTR®｜BIPROGY株式会社",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "DTR説明資料（日本語） [PDF] (1,069KB)",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "＊DTR、JobStarは、BIPROGY株式会社の登録商標です",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "＊JP1は、株式会社日立製作所の登録商標です",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1976, under the name Dragon Precision Tools, and renamed DTR in2008, we export to the US, Europe, Japan, China, India and other East Asian countries. We have three factories and headquarters located in Incheon, Korea.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to the US sales office located in Des Plaines, IL we have offices in Nagoya and Osaka, Japan.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": ", etc. (In Japan, the IMP type is frequently discussed).",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "など（日本ではIMP型がしばしば話題になります）",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "セフトロザン・タゾバクタムは日本でも使用可能ですが，カルバペネム以上に温存しておきたい抗菌薬です",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DTR - Wikipedia — DTR 医学 深部腱反射 （Deep Tendon Reflex） 電機･コンピュータ デスクトップリプレイスメント（DeskTop Replacement） HDD などの記録密度向上技術、ディスクリート・トラック・レコーディング（Discrete Track Recording） データ端末レディ（Data Terminal Ready） （RS-232 など） Double Transfer Rate 芸能 日本の ロック ...",
+    "url": "https://ja.wikipedia.org/wiki/DTR",
+    "pass": 3
+   },
+   {
+    "quote": "DTRとデータ変換の歴史 #ETL - Qiita — Jul 7, 2026 · データ変換は伝統的にEAIやETLと呼ばれるジャンルのパッケージソフトウェアによって担われてきました。その中でBIPROGY製のDTRはユニークな立ち位置にあります。このDTRを通してデータ変換の歴史を振り返ります。 目次 1980年代：オープン化への転換 1990年代...",
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "pass": 3
+   },
+   {
+    "quote": "データ変換DTR®｜BIPROGY株式会社 — データ変換DTR® プラットフォームやシステムによって異なるデータ形式を相互変換することが可能な高機能データ変換ソフトウェアです。 様々な漢字コードを相互変換し、ユーザ定義の文字マッピングが可能であり、プラットフォームに依存せずに同じ文字に変換することができます。",
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "pass": 3
+   },
+   {
+    "quote": "データ変換ツールDTR 5R22Vの新機能 - Qiita — Jul 6, 2026 · はじめに データ変換ツールDTRの最新バージョン5R22Vが2026年3月23日にリリースされました。DTRは、文字コード（UTF-8／Shift-JIS等）やファイル形式・レイアウト差異（CSV／固定長／可変長／DB）を吸収し、システム間データ連携を安定・効率的に実現す...",
+    "url": "https://qiita.com/rhaya/items/53c1d85b79580f86ea79",
+    "pass": 3
+   },
+   {
+    "quote": "データ変換プログラム DTR ご紹介 - biprogy.com — トラノル・ハンはぼてんでふ 純・公共団体・製造・流通・電力など、900システム以上で 検討することを目指し、 いつも数 ...",
+    "url": "https://www.biprogy.com/solution/uploads/dtr_DTR_j.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "DTR JAPAN CO., LTD. Company Profile | NAGOYA, AICHI ...DRT inc. | All or NothingDTR JAPAN 株式会社の詳細情報と求人一覧 | トラストジョブwww.dtrtool.comDTR Corp. (formerly Dragon Precision Tools) - Gear Technologyマイページ | JIMTOFDtr Japan Company, Limited. (+81-527350353) | 日本 企業データベー... — Find company research, competitor information, contact details & financial data for DTR JAPAN CO., LTD. of NAGOYA, AICHI. Get the late",
+    "url": "https://www.dnb.com/business-directory/company-profiles.dtr_japan_co_ltd.20ed078c7615205e33e323fc6e84ab80.html",
+    "pass": 3
+   },
+   {
+    "quote": "www.dtrtool.com — www.dtrtool.com",
+    "url": "http://www.dtrtool.com/html/catalogue/ja/jan_ca.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "DTR Corp. (formerly Dragon Precision Tools) - Gear Technology — Founded in 1976, under the name Dragon Precision Tools, and renamed DTR in2008, we export to the US, Europe, Japan, China, India and other East Asian countries.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Dtr Japan Company, Limited. (+81-527350353) | 日本 企業データベー... — プロフィール: Dtr Japan Company, Limited. is located in NAGOYA, AICHI, Japan and is part of the Electronic Component Wholesalers Industry. Dtr Japan Company, Limited. has 5 employees at this location and generates 0.45 million in sales (USD).",
+    "url": "https://jpn.bizdirlib.com/ja/node/686779",
+    "pass": 3
+   },
+   {
+    "quote": "DTR Modern - Customer Case Study — DTR Modern partnered with UPQODE (Information Technology and Services) to solve key challenges. \"DTR Modern - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/upqode/case-study/dtr-modern-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring DTR Surveyors as the Customer — Explore case studies featuring DTR Surveyors as the customer — learn how vendors and partners helped DTR Surveyors solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/dtr-surveyors",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "DTR offers a complete line of coarse pitch to fine pitch hobs including involute, worm, chain sprocket, timing pulley, serration, parallel spline or special tooth shape, shaper cutters and milling cutters for auto, aerospace, wind, mining, construction and other industrial gear cutting applications.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1976, under the name Dragon Precision Tools, and renamed DTR in2008, we export to the US, Europe, Japan, China, India and other East Asian countries. We have three factories and headquarters located in Incheon, Korea.",
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Join a best-in-class ecosystem of partners delivering transformative data and AI solutions, trusted by 60% of the Fortune 500",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Question 4.3: What about simple cystitis caused by DTR?",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Question 4.4: What about pyelonephritis / cUTI caused by DTR?",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Question 4.5: What about non-urinary tract infections (pneumonia, bacteremia, etc.) caused by DTR?",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner Program | Databricks",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Establish your brand as a trusted data and AI partner through joint marketing campaigns, partner success stories, and flagship industry events. Earn recognized certifications and gain public visibility to showcase your expertise and differentiate in the market.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Ready to become a partner?",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Review the four partner programs and select the one that aligns with your business model and capabilities",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Which partner program should I apply for?",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "partner program comparison chart",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "above for a detailed comparison of our partner programs.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Join a best-in-class ecosystem of partners delivering transformative data and AI solutions, trusted by 60% of the Fortune 500",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "First-earned tier for partners showing initial commitment and success through baseline performance, revenue generation, certified team building and unlocking core financial incentive program eligibility",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Reserved for partners with proven practices, certified professionals, customer success stories, substantial revenue influence, at least one Brickbuilder specialization, published solutions and assigned partner managers",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Submitting use cases, recording joint customers and tracking sourced revenue through the Partner Portal",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Build, innovate and win alongside the data intelligence leader that the Fortune 500 trust",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Also, since additional resistance can be acquired during treatment,",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", but in clinical practice, it is common for the bacteria to also carry other β-lactamases (such as ESBLs/AmpC), making them resistant to AZT as well.",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Program news is communicated via newsletters, webinars and direct emails. For questions, contact the Databricks Partner team at",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "partners@databricks.com",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Registering consultants for certifications using company email",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "For additional support, email",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "DTR Pseudomonas aeruginosa—Definitions, Considerations, and ... Jan 4, 2026 · DTR is treated using the clear definition of 'non-susceptible to all 8 agents'. MDR/DTR Pseudomonas aeruginosa evolves through multiple mechanisms, and development of resistance during treatment is a major clinical issue.",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DTR緑膿菌（DTR Pseudomonas aeruginosa）—定義・注意点・IDSA Guidan... Jan 4, 2026 · この記事で扱うこと 「耐性緑膿菌」とは何か（MDR / DTRの整理） なぜDTRが治療を難しくするのか（耐性機序と臨床上の注意点） IDSAの質問4.1〜4.9を、感染部位別・実務目線でまとめ 1. まず定義：MDRとDTR MDR P. aeruginosa（多剤耐性） 一般に緑膿菌が感受性を示し得る複数クラスのうち、少なくとも3 ...",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "＜論文＞薬剤耐性グラム陰性菌の治療：DTR-P（IDSAガイダンス） Sep 25, 2020 · 難治耐性緑膿菌（DTR-P.aeruginosa） 多剤耐性とは、緑膿菌の感受性が期待されるペニシリン系、セファロスポリン系、フルオロキノロン系、アミノグリコシド系、カルバペネム系の少なくとも3つのクラスに対して、少なくとも1つの抗菌薬が耐性と定義される。",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "DTR / RTS 変化って何？シリアルの“見えないスイッチ”をやっと理解で... Dec 2, 2025 · 2. DTR / RTS を一つずつ分解する 2-1. DTR (Data Terminal Ready) DTR = 端末側（PCなど）が“準備できている”ことを知らせる信号。 元々のRS-232の世界では、 DTE (Data Terminal Equipment)：PCや端末側 DCE (Data Circuit-terminating Equipment)：モデムや通信機器側 という役割分担があった。 DTRは、 DTE → DCE 方向の信号で ...",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "DTR Pseudomonas aeruginosa—Definitions, Considerations, and Summary of IDSA Guidance Q&A｜薬剤師の新薬・感染・救急ノート",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DTR Pseudomonas aeruginosa—Definitions, Considerations, and Summary of IDSA Guidance Q&A",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What this article covers",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is \"drug-resistant Pseudomonas aeruginosa\"? (Clarifying MDR / DTR)",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why DTR makes treatment difficult (Resistance mechanisms and clinical considerations)",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Summary of IDSA questions 4.1–4.9, organized by infection site and practical perspective",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. First, the definitions: MDR and DTR",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "MDR P. aeruginosa (Multidrug-resistant)",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DTR緑膿菌（DTR Pseudomonas aeruginosa）—定義・注意点・IDSA GuidanceのQ&A整理｜薬剤師の新薬・感染・救急ノート",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "DTR緑膿菌（DTR Pseudomonas aeruginosa）—定義・注意点・IDSA GuidanceのQ&A整理",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "「耐性緑膿菌」とは何か（MDR / DTRの整理）",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "なぜDTRが治療を難しくするのか（耐性機序と臨床上の注意点）",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "IDSAの質問4.1〜4.9を、感染部位別・実務目線でまとめ",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "MDR P. aeruginosa（多剤耐性）",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "一般に緑膿菌が感受性を示し得る複数クラスのうち、少なくとも3クラスを想定したときに、",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "DTR P. aeruginosa（治療困難な耐性）",
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "pass": 3
+   },
+   {
+    "quote": "＜論文＞薬剤耐性グラム陰性菌の治療：DTR-P（IDSAガイダンス）｜S.S.",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "＜論文＞薬剤耐性グラム陰性菌の治療：DTR-P（IDSAガイダンス）",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "Infectious Diseases Society of America Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "Published by IDSA, 9/8/2020",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "難治耐性緑膿菌（DTR-P.aeruginosa）",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "多剤耐性とは、緑膿菌の感受性が期待されるペニシリン系、セファロスポリン系、フルオロキノロン系、アミノグリコシド系、カルバペネム系の少なくとも3つのクラスに対して、少なくとも1つの抗菌薬が耐性と定義される。2018年に難治耐性（\"difficult-to-treat\" resistance：DTR）という概念が提唱された。DTRとは、ピペラシリン・タゾバクタム、セフタジジム、セフェピム、アズトレオナム、メロペネム、イミペネム・シラスタチン、シプロフロキサシン、レボフロキサシンのすべてに対して非感受性を示す緑膿菌と定義される。",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "質問1：DTR-Pによる単純性膀胱炎治療の推奨抗菌薬は何か？",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "推奨：DTR-Pによる単純性膀胱炎の治療には、セフトロザン・タゾバクタム、Ceftazidime-avibactam、Imipenem-cilastatin-relebactam、Cefiderocol、アミノグリコシドの単回投与が望ましい。",
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "pass": 3
+   },
+   {
+    "quote": "DTR / RTS 変化って何？シリアルの“見えないスイッチ”をやっと理解できた話｜TTT",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   },
+   {
+    "quote": "DTR / RTS 変化って何？シリアルの“見えないスイッチ”をやっと理解できた話",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   },
+   {
+    "quote": "USBモデムや CDC-ACM、シリアル通信を触っていると、",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   },
+   {
+    "quote": "DTR (Data Terminal Ready)",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   },
+   {
+    "quote": "RTS (Request To Send)",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   },
+   {
+    "quote": "「TX/RXでデータ送れてるし、DTR/RTS とかいらなくない？」",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   },
+   {
+    "quote": "「なんか“ハードウェアフロー制御”って書いてあるけど実感がない」",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   },
+   {
+    "quote": "ところが、モデムや本格的なシリアル機器を扱い始めると、",
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "LUNA (@DTR_ART) / X 🔞 COMMS CLOSED 270 USD (TG: @/TORUSUS, or DM) 🇲🇽/🇫🇷/🇬🇧 no RP :c he/him",
+    "url": "https://x.com/DTR_ART",
+    "pass": 3
+   },
+   {
+    "quote": "Dateline Resources Limited (@Dateline_DTR) / X Dateline Resources Limited (ASX: DTR, OTCQB: DTREF, FSE: YE1) is focused on #gold & #REE mining and exploration in California, USA.",
+    "url": "https://x.com/Dateline_DTR",
+    "pass": 3
+   },
+   {
+    "quote": "DTR (@DisTechResearch) / Posts / X At DTR, we’re simplifying global payments by connecting national payment systems with blockchain innovation. Our mission is to create a seamless, secure, and accessible financial ecosystem for businesses worldwide. 📣 Today, we’re excited to launch AmalgamOS™, our cutting-edge platform for faster, more efficient cross-border payments.",
+    "url": "https://x.com/DisTechResearch",
+    "pass": 3
+   },
+   {
+    "quote": "DTR Champions (@DTRChampions) / X 2 4 DTR Champions @DTRChampions Mar 2, 2019 Destiny 2 Tourney: Cayde's Revenge @ Luminosity48 @ Solid_gg @ Advanced_GG 🔴 [LIVE] twitch.tv/luminosity",
+    "url": "https://x.com/DTRChampions",
+    "pass": 3
+   },
+   {
+    "quote": "舞 (@dottore_dtr) / X 成人済。 原神の博士(ドットーレ)への愛を語るアカウントです。 An account dedicated to expressing all my love for Dottore from Genshin Impact.",
+    "url": "https://x.com/dottore_dtr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DTR - LinkedIn DTR | 560 followers on LinkedIn. World Class Gear Cutting Tools | Total Solutions _since 1976 | [ Gear Cutting Tools ] DTR, World Leader in Gear Hobs and Milling Cutters Supplier of the finest ...",
+    "url": "https://www.linkedin.com/company/dtrusa",
+    "pass": 3
+   },
+   {
+    "quote": "ECS/DTR - LinkedIn ECS/DTR Architecture and Planning Roseville, California 1,125 followers Now part of ECS Group of Companies—expanding our legacy of innovative design and consulting across the West Coast.",
+    "url": "https://www.linkedin.com/company/dtr-consulting-services-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "DTR VMS Ltd. | LinkedIn DTR VMS Limited is a full service supplier, designing and manufacturing advanced technical products to address noise, vibration and harshness (NVH) and improve vehicle comfort. As a division of Dongah Tire & Rubber Co. Ltd. and with development centres in Asia, North America and Europe combined with manufacturing in South Korea, China, UK, Poland, Italy, Brazil and Mexico, ",
+    "url": "https://is.linkedin.com/company/dtr-vms-ltd.",
+    "pass": 3
+   },
+   {
+    "quote": "DTR INGENIERIA ELECTROMECANICA, MAQUINADOS Y AIRE ... DTR INGENIERIA ELECTROMECANICA, MAQUINADOS Y AIRE ACONDICIONADO | 39 seguidores en LinkedIn. “Si no existe, nosotros lo desarrollamos bajo sus propias necesidades” | Especialistas en ingeniería electromecánica, maquinados y aire acondicionado. Amplia experiencia, probada en grandes proyectos, con sentido de urgencia y calidad certificada. Exper",
+    "url": "https://mx.linkedin.com/company/dtringenieria",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DirtSim Racing Community - FacebookDTR Modern Galleries - FacebookBig Sky-50 Years DTR - FacebookDetermined To Rise Animal Foundation - FacebookDTR Consulting Services, Building Science Guys | Roseville CADTR GROUP | Petaling Jaya - FacebookDutch Truck Racing - DTR - Facebook 15 hours ago · DirtSim Racing Community. 18,680 followers · 5,197 talking about this. building something new and better for",
+    "url": "https://www.facebook.com/dtr2racing/",
+    "pass": 3
+   },
+   {
+    "quote": "DTR Modern Galleries - FacebookBig Sky-50 Years DTR - FacebookDetermined To Rise Animal Foundation - FacebookDTR Consulting Services, Building Science Guys | Roseville CADTR GROUP | Petaling Jaya - FacebookDutch Truck Racing - DTR - Facebook Oct 15, 2026 · DTR Modern Galleries. 2,379 followers · 4 talking about this · 324 were here. Modern and Contemporary Art Gallery with four brick and mortar lo",
+    "url": "https://www.facebook.com/dtrmodern/",
+    "pass": 3
+   },
+   {
+    "quote": "Determined To Rise Animal Foundation - FacebookDTR Consulting Services, Building Science Guys | Roseville CADTR GROUP | Petaling Jaya - FacebookDutch Truck Racing - DTR - Facebook Nov 18, 2026 · Determined To Rise Animal Foundation. 11,370 followers · 379 talking about this. A female founded 501(c)3 animal nonprofit that focuses on the rescue & rehabilitation of animals. May 5, 2026 · DTR Consulti",
+    "url": "https://www.facebook.com/DTRAFoundation/",
+    "pass": 3
+   },
+   {
+    "quote": "DTR Consulting Services, Building Science Guys | Roseville CADTR GROUP | Petaling Jaya - FacebookDutch Truck Racing - DTR - Facebook May 5, 2026 · DTR Consulting Services, Building Science Guys, Roseville. 216 followers · 7 were here. We’ve joined the ECS Group of Companies! Same trusted team, now with even more resources to serve you better. Aug 30, 2026 · DTR GROUP, Petaling Jaya. 1,177 follower",
+    "url": "https://www.facebook.com/dtrconsulting/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dragon.co.kr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/DTR",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biprogy.com/solution/service/dtr.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/rhaya/items/53c1d85b79580f86ea79",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/DTC_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.dtr_japan_co_ltd.20ed078c7615205e33e323fc6e84ab80.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.dtrtool.com/html/catalogue/ja/jan_ca.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/upqode/case-study/dtr-modern-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/dtr-surveyors",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://energyelectronicsllc.com/wp-content/uploads/2022/11/DTR_Case_Study_Murray_Equipment.pdf",
+    "status": "network_error:ConnectionError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.syspro.com/customer-success/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kusurinote/n/n9affacd83e4c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/idfm/n/nd8ce6ba553ce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DTR_ART",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Dateline_DTR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DisTechResearch",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DTRChampions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dtrusa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dtr-consulting-services-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://is.linkedin.com/company/dtr-vms-ltd.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/dtringenieria",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dtr2racing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dtrmodern/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DTRAFoundation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dtrconsulting/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dottore_dtr",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DTR 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/DTR",
+    "https://qiita.com/rhaya/items/6ac6496a0178c99fcc94",
+    "https://www.biprogy.com/solution/service/dtr.html",
+    "https://qiita.com/rhaya/items/53c1d85b79580f86ea79",
+    "https://www.biprogy.com/solution/uploads/dtr_DTR_j.pdf",
+    "https://rtmaddon-search.com/iyoda/",
+    "https://www.jimtof.org/2016/search/jp/ExhibitorDetails?b=W4077"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DTR 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DTR Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/DTC_Japan",
+    "https://www.dnb.com/business-directory/company-profiles.dtr_japan_co_ltd.20ed078c7615205e33e323fc6e84ab80.html",
+    "http://www.dtrtool.com/html/catalogue/ja/jan_ca.pdf",
+    "https://www.geartechnology.com/companies/dtr-corp-formerly-dragon-precision-tools",
+    "https://jpn.bizdirlib.com/ja/node/686779",
+    "https://trust-jobs.com/company/2301-621770-9",
+    "https://www.divisionrebeltackles.com/",
+    "https://www.jimtof.org/2016/search/jp/ExhibitorDetails?b=W4077"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "DTR manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/upqode/case-study/dtr-modern-customer-case-study",
+    "https://www.casestudies.com/customer/dtr-surveyors",
+    "https://energyelectronicsllc.com/wp-content/uploads/2022/11/DTR_Case_Study_Murray_Equipment.pdf",
+    "https://www.syspro.com/customer-success/",
+    "https://datron.com/resources/case-studies/",
+    "https://dtr.ma/en/projets",
+    "https://dtresearch.com/Industry/industry/CaseStudy/case_study/DTR_Case_Study_Pallet_One.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DTR white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.druva.com/partners/value-added-resellers/partner-program",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DTR founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com DTR",
+   "results": [
+    "https://note.com/kusurinote/n/n9affacd83e4c?hl=en",
+    "https://note.com/kusurinote/n/n9affacd83e4c",
+    "https://note.com/idfm/n/nd8ce6ba553ce",
+    "https://note.com/tk_solution_arch/n/nc16706b1d907",
+    "https://note.com/akita11/n/n0ef8b362c8fc",
+    "https://note.com/arcana_tech/n/ndbb482fb06a6",
+    "https://note.com/roastia_coffee/n/nbb84e605ad86"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DTR",
+   "results": [
+    "https://x.com/DTR_ART",
+    "https://x.com/Dateline_DTR",
+    "https://x.com/DisTechResearch",
+    "https://x.com/DTRChampions",
+    "https://x.com/DTR_Vector",
+    "https://x.com/dtr_trading",
+    "https://x.com/daytradingrauf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DTR",
+   "results": [
+    "https://www.linkedin.com/company/dtrusa",
+    "https://www.linkedin.com/company/dtr-consulting-services-inc.",
+    "https://is.linkedin.com/company/dtr-vms-ltd.",
+    "https://mx.linkedin.com/company/dtringenieria",
+    "https://uk.linkedin.com/company/format-dtr",
+    "https://br.linkedin.com/company/dtr-advogados",
+    "https://uk.linkedin.com/company/direct-to-retail-licensing"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DTR",
+   "results": [
+    "https://www.facebook.com/dtr2racing/",
+    "https://www.facebook.com/dtrmodern/",
+    "https://www.facebook.com/DTRAFoundation/",
+    "https://www.facebook.com/dtrconsulting/",
+    "https://www.facebook.com/dtrgroupworld/",
+    "https://www.facebook.com/dutchtruckracing/",
+    "https://business.facebook.com/groups/BigSky40YearsDTR/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DTR note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.nikkei.com/nkd/disclosure/tdnr/20260121536475/",
+    "https://note.com/novel_cobra5771/n/n449d014bbf0d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DTR X 投稿",
+   "results": [
+    "https://www.dtrx.bisubilar.org/",
+    "https://www.instagram.com/dtr.x/",
+    "https://space.bilibili.com/349909062",
+    "https://x.com/dottore_dtr",
+    "https://x.com/DTR_ART/status/2039557080231621001",
+    "https://search.yahoo.co.jp/realtime/search/投稿/",
+    "https://www.xvideos.com/?k=寝取られ+投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}
