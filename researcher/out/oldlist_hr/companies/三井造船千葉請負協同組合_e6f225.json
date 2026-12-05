@@ -1,0 +1,398 @@
+{
+ "name": "三井造船千葉請負協同組合",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T04:01:58.821866+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "三井造船千葉請負協同組合 日本 導入 - 千葉県の求人情報 （142,382件） — 三井造船千葉請負協同組合 日本 導入 - 千葉県の求人情報 （142,382件） スタンバイ",
+    "url": "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88+%E6%97%A5%E6%9C%AC+%E5%B0%8E%E5%85%A5&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   },
+   {
+    "quote": "三井造船千葉請負協同組合 Japan - 千葉県の求人情報 （3,712件） — 三井造船千葉請負協同組合 Japan - 千葉県の求人情報 （3,712件） スタンバイ",
+    "url": "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88+japan&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88+%E6%97%A5%E6%9C%AC+%E5%B0%8E%E5%85%A5&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mes.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/48107/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mes.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/news/p1341/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88+japan&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mes.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui.com/jp/en/ir/library/online2026/case_study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcep.co.jp/en/business-overview-en/case-studies-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nttglobal.net/case-studies/mitsui-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shibuya.co.jp/en/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui.com/jp/ja/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsumonoai.jp/ja/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcep.co.jp/en/business-overview-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yo-best.com.cn/en/partner.aspx?BaseInfoCateId=87&CateId=87",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三井造船千葉請負協同組合",
+   "results": [
+    "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "https://www.mes.co.jp/",
+    "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "https://www.hatalike.jp/viewjob/bc76a4757896cf37/",
+    "https://www.kimotokinzoku.co.jp/%E4%B8%89%E4%BA%95es%E5%8D%83%E8%91%89%E4%BA%8B%E6%A5%AD%E5%A0%B4%E5%86%85%E3%83%89%E3%83%83%E3%82%AF%E5%8F%96%E5%BE%97/",
+    "http://zousen-shiryoukan.jasnaoe.or.jp/wp/wp-content/uploads/item/kouseki-23.pdf",
+    "https://xn--pckua2a7gp15o89zb.com/%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9%E3%81%AE%E4%BB%95%E4%BA%8B",
+    "https://www.jmd.co.jp/article.php?no=314115",
+    "https://jp.indeed.com/q-%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-l-%E5%8D%83%E8%91%89%E7%9C%8C-%E6%B1%82%E4%BA%BA.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "株式会社三井造船千葉請負協同組合",
+   "results": [
+    "https://www.mes.co.jp/",
+    "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "https://www.mitsuicoop.jp/service/",
+    "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "https://www.hatalike.jp/viewjob/bc76a4757896cf37/",
+    "https://www.tsuneishi.co.jp/news/p850/",
+    "https://kitaishihon.com/company/7003/story",
+    "https://www.msr.co.jp/company/outline.html",
+    "https://xn--pckua2a7gp15o89zb.com/%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9%E3%81%AE%E4%BB%95%E4%BA%8B",
+    "https://ja.wikipedia.org/wiki/三井造船千葉機工エンジニアリング"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三井造船千葉請負協同組合 株式会社",
+   "results": [
+    "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88+%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "https://www.mes.co.jp/company/network/",
+    "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "https://www.kensetumap.com/company/10113/",
+    "https://www.kimotokinzoku.co.jp/%E4%B8%89%E4%BA%95es%E5%8D%83%E8%91%89%E4%BA%8B%E6%A5%AD%E5%A0%B4%E5%86%85%E3%83%89%E3%83%83%E3%82%AF%E5%8F%96%E5%BE%97/",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9%E5%8D%83%E8%91%89%E6%A9%9F%E5%B7%A5%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0",
+    "https://cmw.or.jp/",
+    "https://www.mes.co.jp/assets/uploads/integrated-report-2018.pdf",
+    "https://www.mhlw.go.jp/content/001725374.pdf",
+    "https://www.nisso-sangyo.co.jp/company/outline"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "三井造船千葉請負協同組合 日本 導入",
+   "results": [
+    "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88+%E6%97%A5%E6%9C%AC+%E5%B0%8E%E5%85%A5&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "https://www.mes.co.jp/",
+    "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "https://www.tsuneishi.co.jp/tokyobay/company/history/",
+    "https://www.jmd.co.jp/article.php?no=314115",
+    "http://zousen-shiryoukan.jasnaoe.or.jp/wp/wp-content/uploads/item/kouseki-23.pdf",
+    "https://www.kimotokinzoku.co.jp/%E4%B8%89%E4%BA%95es%E5%8D%83%E8%91%89%E4%BA%8B%E6%A5%AD%E5%A0%B4%E5%86%85%E3%83%89%E3%83%83%E3%82%AF%E5%8F%96%E5%BE%97/",
+    "https://www.kaijipress.com/news/old/2018/06/122041/",
+    "http://www.nichizou.or.jp/pdf/2020_jigyo.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三井造船千葉請負協同組合 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/48107/distributors/",
+    "https://www.mes.co.jp/",
+    "https://www.tsuneishi.co.jp/news/p1341/",
+    "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "https://www.mesps.co.jp/company/history.html",
+    "https://www.kaijipress.com/news/old/2018/06/122041/",
+    "https://singaporeshimbun.com/archives/3966",
+    "http://zousen-shiryoukan.jasnaoe.or.jp/wp/wp-content/uploads/item/kouseki-23.pdf",
+    "https://www.ships-net.co.jp/%E2%97%8F%E4%B8%89%E4%BA%95es%E9%80%A0%E8%88%B9-%E5%8D%83%E8%91%89%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%AE%E6%96%B0%E9%80%A0%E5%95%86%E8%88%B9%E5%BB%BA%E9%80%A0%E3%82%92%E7%B5%82%E4%BA%86%E3%81%B8/",
+    "https://ja.wikipedia.org/wiki/船舶代理店"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 22
+  },
+  {
+   "query": "三井造船千葉請負協同組合 Japan",
+   "results": [
+    "https://jp.stanby.com/search?l=%E5%8D%83%E8%91%89%E7%9C%8C&q=%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9+%E8%AB%8B%E8%B2%A0%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88+japan&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "https://www.mes.co.jp/",
+    "https://www.nikkei.com/article/DGXZQOCC0166G0R00C26A5000000/",
+    "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "https://www.tsuneishi.co.jp/tokyobay/company/history/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_h26_02.pdf",
+    "https://www.mitsuicoop.jp/service/",
+    "https://www.jmd.co.jp/article.php?no=287741",
+    "https://www.hatalike.jp/viewjob/bc76a4757896cf37/",
+    "https://jp.indeed.com/q-%E4%B8%89%E4%BA%95%E9%80%A0%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-l-%E5%8D%83%E8%91%89%E7%9C%8C-%E6%B1%82%E4%BA%BA.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三井造船千葉請負協同組合 manufacturing customer case study",
+   "results": [
+    "https://www.mitsui.com/jp/en/ir/library/online2026/case_study/",
+    "https://www.mcep.co.jp/en/business-overview-en/case-studies-en/",
+    "https://www.nttglobal.net/case-studies/mitsui-co-ltd/",
+    "https://www.shibuya.co.jp/en/case-studies/",
+    "https://www.ibm.com/case-studies/mitsui-and-co",
+    "https://www.meti.go.jp/policy/investment/5references/pdf/jireishuenglish.pdf",
+    "https://hamahub.jp/en/cases/",
+    "https://www.lemans.co.jp/en/casestudy/index.html",
+    "https://www.mitsuifudosan.co.jp/english/esg_csr/society/07.html",
+    "https://www.customermfg.com/wpfiles/csbpi.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三井造船千葉請負協同組合 white label OR reseller OR partner program",
+   "results": [
+    "https://www.mitsui.com/",
+    "https://mitsumonoai.jp/partners",
+    "https://www.mcep.co.jp/en/business-overview-en/",
+    "https://www.yo-best.com.cn/en/partner.aspx?BaseInfoCateId=87&CateId=87",
+    "https://www.chinaplasonline.com/eMarketplace/exhibitorinfo/eng?compid=1025488&fromAd=idxSponsorLogo",
+    "https://www.weiyun001.com/hkgjhy",
+    "https://www.yolo-japan.com/zh/work/company/3912",
+    "https://www.vyung.com/overseas",
+    "https://ssn365.app.swapcard.com/widget/event/supplyside-network-365/exhibitor/RXhoaWJpdG9yXzU1NDM1Ng==",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三井造船千葉請負協同組合 founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 三井造船千葉請負協同組合",
+   "results": [
+    "https://note.com/mes_es",
+    "https://note.com/k85_292/n/n3a05e1d129c3",
+    "https://note.com/theruleofoceans/n/na8b90bafe68e",
+    "https://note.com/gifted_mango8323/n/n93f8511a67df",
+    "https://note.com/zosen_ojisan/n/nf6a942e66184",
+    "https://note.com/stockpicker_lab/n/nc16e59a86bf1",
+    "https://note.com/masimaro_blog/n/nc848c811567f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三井造船千葉請負協同組合",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 三井造船千葉請負協同組合",
+   "results": [
+    "https://jp.linkedin.com/in/広志-岡-69a28648",
+    "https://jp.linkedin.com/in/yamamoto-hironobu-49aa8a9a",
+    "https://www.linkedin.com/company/lind-ai",
+    "https://fr.linkedin.com/company/三井造船プラントエンジニアリング（株）",
+    "https://be.linkedin.com/in/annuyttens/en",
+    "https://business.linkedin.com/advertise/sign-in",
+    "https://www.linkedin.com/posts/maritime-bridge-japan_kimoto-kinzoku-acquires-mitsui-es-chiba-activity-7448703282434301952-mTfJ"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三井造船千葉請負協同組合",
+   "results": [
+    "https://www.facebook.com/pages/三井造船千葉/278616302515273/",
+    "https://www.facebook.com/三井造船-千葉-316572655652498/",
+    "https://www.facebook.com/三井造船千葉工場-103355064552690/",
+    "https://www.facebook.com/千葉-三井造船-2301116393478623/",
+    "https://www.facebook.com/三井造船株式会社千葉事業所-210634825781199/",
+    "https://www.facebook.com/三井造船千葉事業所-151621648209466/",
+    "https://www.facebook.com/pages/三井造船千葉辰巳台グランド/240329879664447/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三井造船千葉請負協同組合 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三井造船千葉機工エンジニアリング",
+    "https://www.hotfrog.jp/company/1131610184790016",
+    "https://www.mitsuicoop.jp/",
+    "https://www.mes.co.jp/company/directors/",
+    "https://diamond.jp/articles/-/181422",
+    "https://toyokeizai.net/articles/-/19252?display=b",
+    "https://the-shashi.com/tse/7003/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三井造船千葉請負協同組合 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三井造船千葉機工エンジニアリング",
+    "https://www.hotfrog.jp/company/1131610184790016",
+    "https://x.com/mcoop321",
+    "https://x.com/im9I1DoRLLxFXcc/status/2040923040020828617",
+    "https://www.mitsuicoop.jp/",
+    "https://www.nikkei.com/article/DGXMZO56112370X20C20A2TJ2000/",
+    "https://www.mes.co.jp/company/network/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）"
+ }
+}

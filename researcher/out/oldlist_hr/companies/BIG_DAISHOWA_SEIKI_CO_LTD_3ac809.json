@@ -1,0 +1,767 @@
+{
+ "name": "BIG DAISHOWA SEIKI CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T04:39:35.680526+00:00",
+ "official_url": "https://www.big-daishowa.com/",
+ "identified_by": "search:ddgs:yahoo:BIG DAISHOWA SEIKI CO., LTD.",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Nishi-Ishikiri-cho 3-3-39, Higashi-Osaka City, Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "Head Office Nishi-Ishikiri-cho 3-3-39, Higashi-Osaka City, Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "Tokyo Head Office BIG DAISHOWA Building, Komagome 3-23-1, Toshimaku, Tokyo 170-0003 Osaka Head Office Nishi-Ishikiri-cho 3-6-20, Higashi-Osaka City, Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "Head Office Nishi-Ishikiri-cho 3-6-20, Higashi-Osaka City, Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "Tokyo Head Office BIG DAISHOWA Building, Komagome 3-23-1, Toshimaku, Tokyo 170-0003 Osaka Head Office Nishi-Ishikiri-cho 3-6-20, Higashi-Osaka City, Osaka 579-8013 Logistics Center Aiharanakamura 555, Goshiki-cho, Sumoto City, Hyogo 656-1321",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "BIG DAISHOWA Japan Co., Ltd.",
+    "url": "https://www.big-daishowa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BIG DAISHOWA Japan CO., LTD.",
+    "url": "https://www.big-daishowa.com/company/big_daishowa_japan.php",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo, Osaka Head Office",
+    "url": "https://www.big-daishowa.com/company/big_daishowa_japan.php",
+    "pass": 1
+   },
+   {
+    "quote": "Toshimaku, Tokyo 170-0003",
+    "url": "https://www.big-daishowa.com/company/big_daishowa_japan.php",
+    "pass": 1
+   },
+   {
+    "quote": "Nishi-Ishikiri-cho 3-6-20, Higashi-Osaka City,",
+    "url": "https://www.big-daishowa.com/company/big_daishowa_japan.php",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/big_daishowa_japan.php",
+    "pass": 1
+   },
+   {
+    "quote": "Nishi-Ishikiri-cho 3-3-39, Higashi-Osaka City, Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "quote": "BIG DAISHOWA Building, Komagome 3-23-1, Toshimaku, Tokyo 170-0003",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "quote": "Nishi-Ishikiri-cho 3-6-20, Higashi-Osaka City, Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "quote": "BIG DAISHOWA Japan CO., LTD.",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "quote": "Nishi-Ishikiri-cho 3-3-39, Higashi-Osaka City,",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Takaramachi 5-2, Higashi-Osaka City, Osaka",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "BIG DAISHOWA Japan Co., Ltd.",
+    "url": "https://www.big-daishowa.com/company/big_daishowa.php",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo, Osaka Head Office",
+    "url": "https://www.big-daishowa.com/company/big_daishowa.php",
+    "pass": 1
+   },
+   {
+    "quote": "Toshimaku, Tokyo 170-0003",
+    "url": "https://www.big-daishowa.com/company/big_daishowa.php",
+    "pass": 1
+   },
+   {
+    "quote": "Nishi-Ishikiri-cho 3-6-20, Higashi-Osaka City,",
+    "url": "https://www.big-daishowa.com/company/big_daishowa.php",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka 579-8013",
+    "url": "https://www.big-daishowa.com/company/big_daishowa.php",
+    "pass": 1
+   },
+   {
+    "quote": "Nishi-Ishikiri-cho 3-6-20, Higashi-Osaka City, Osaka 579-8013 JAPAN",
+    "url": "https://www.big-daishowa.com/company/big_daishowa_international.php",
+    "pass": 1
+   },
+   {
+    "quote": "– Earlier this year BIG DAISHOWA Seiki Co., Ltd. (Osaka, Japan) opened its ninth production plant at its Awaji, Japan, manufacturing facility. The 49,500-square-meter plant is designed to meet today’s production needs and accommodate future growth.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Delivering high-quality products truly delight customers.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering the high precision product, based on the experience and",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "added product and support the Manufacturing World.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "For customer of the high precision is required, by the use our original developed production control system, both the high precision and the productivity are achieved.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Finished product are severely inspection by the high precision measuring device.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Only the quality guaranteed products are marking and packing to deliver to customers.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The leading company of Tooling manufacturing has many experiences and know-how and, addition to fully using the unique analyzing system, we are development to innovational product.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "You can touch and feel the performance and quality of our product in exhibitions as we are actively joining them around the world.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Development, Production and Sales of Precision Tool Holders, FA System, Software, and Measuring Accessories.",
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Electronic Assembly",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Bangkok Representative Office",
+    "url": "https://www.big-daishowa.com/company/big_daishowa_international.php",
+    "pass": 1
+   },
+   {
+    "quote": "Angle Heads & Speed Increasers",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Price and Stock Check",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Presetter Selection Guide",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Tool Presetter Cost Payback Calculator",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Tool Presetter Quote Request",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA Introduces EWR Digital Fine Boring Heads with External Display",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA Promotes Shawn Harty to Regional Sales Manager, East",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA Supports Future of Manufacturing with Tools for Schools Program",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Edgar Argueta Promoted to Regional Sales Manager, West",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "– Earlier this year BIG DAISHOWA Seiki Co., Ltd. (Osaka, Japan) opened its ninth production plant at its Awaji, Japan, manufacturing facility. The 49,500-square-meter plant is designed to meet today’s production needs and accommodate future growth.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "The facility, which began operations in January 2024, is equipped with 21 multitasking machines and 23 automatic lathes. The initial production target is 20,000 tools per month, with potential to double this output. Production will focus on BBT and BT tool holders in taper sizes 30-50.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Automation plays a key role in the plant’s operations. Robots and Automated Guided Forklifts streamline material handling, increasing efficiency and ensuring consistent quality. Automation also improves productivity and process reliability.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Environmental sustainability is a priority at the new facility. A central filtration system recycles coolant at several places throughout the facility. Advanced air purification systems capture and treat oil mist in the machines to maintain a clean factory environment and minimize emissions.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "with the state of art equipment are installed newest factories",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "added product and support the Manufacturing World.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The leading company of Tooling manufacturing has many experiences and know-how and, addition to fully using the unique analyzing system, we are development to innovational product.",
+    "url": "https://www.big-daishowa.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.1",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.2/",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.3",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.4",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.5",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.6",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.7",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.8",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "Awaji Factory No.9 / MEGA V.I.P CENTER",
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "pass": 1
+   },
+   {
+    "quote": "BIG DAISHOWA Opens State-of-the-Art Facility to Increase Manufacturing Capacity",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA Supports Future of Manufacturing with Tools for Schools Program",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "– Earlier this year BIG DAISHOWA Seiki Co., Ltd. (Osaka, Japan) opened its ninth production plant at its Awaji, Japan, manufacturing facility. The 49,500-square-meter plant is designed to meet today’s production needs and accommodate future growth.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Automation plays a key role in the plant’s operations. Robots and Automated Guided Forklifts streamline material handling, increasing efficiency and ensuring consistent quality. Automation also improves productivity and process reliability.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "Environmental sustainability is a priority at the new facility. A central filtration system recycles coolant at several places throughout the facility. Advanced air purification systems capture and treat oil mist in the machines to maintain a clean factory environment and minimize emissions.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BIG DAISHOWA Japan - Locations - About us | BIG DAISHOWABIG DAISHOWA — JapanBIG DAISHOWA Opens State-of-the-Art Facility to Increase ...BIG DAISHOWABIG DAISHOWA SEIKI CO., LTD.大昭和精機株式会社 - BIG DAISHOWA大昭和精机株式会社 - BIG DAISHOWA — BIG DAISHOWA Seiki is a leading Japanese manufacturer of high-precision tooling systems for CNC machining. With more than 800 employees, the company combines expertise in th",
+    "url": "https://www.bigdaishowa.eu/en/about-us/locations/big-daishowa-japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA Opens State-of-the-Art Facility to Increase ... — Hoffman Estates, IL – Earlier this year BIG DAISHOWA Seiki Co., Ltd. (Osaka, Japan) opened its ninth production plant at its Awaji, Japan, manufacturing facility.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA SEIKI CO., LTD. — BIG DAISHOWA SEIKI CO., LTD.、BIG DAISHOWA CO., LTD. - Development,Production and Sales of Precision Tool Holders,FA System,Software,and Measuring Accessories.",
+    "url": "https://www.big-daishowa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA SEIKI CO., LTD. — BIG DAISHOWA SEIKI CO., LTD.、BIG DAISHOWA CO., LTD. - Development,Production and Sales of Precision Tool Holders,FA System,Software,and Measuring Accessories.",
+    "url": "https://www.big-daishowa.com/company/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA Japan - Locations - About us | BIG DAISHOWA大昭和精機株式会社 - BIG DAISHOWADaishowa Seiki Co., Ltd.BIG DAISHOWA Opens State-of-the-Art Facility to Increase ... — BIG DAISHOWA Seiki is a leading Japanese manufacturer of high-precision tooling systems for CNC machining. With more than 800 employees, the company combines expertise in the development, production and sales of tool holders, precisi",
+    "url": "https://www.bigdaishowa.eu/en/about-us/locations/big-daishowa-japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA SEIKI CO., LTD. — For customer of the high precision is required, by the use our original developed production control system, both the high precision and the productivity are achieved.",
+    "url": "https://www.big-daishowa.com/company/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA Opens State-of-the-Art Facility to Increase ... — Hoffman Estates, IL – Earlier this year BIG DAISHOWA Seiki Co., Ltd. (Osaka, Japan) opened its ninth production plant at its Awaji, Japan, manufacturing facility. The 49,500-square-meter plant is designed to meet today’s production needs and accommodate future growth.",
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "pass": 3
+   },
+   {
+    "quote": "BIG DAISHOWA SEIKI CO., LTD. — BIG DAISHOWA SEIKI CO., LTD. Delivering high-quality products truly delight customers. This is our continuing philosophy since BIG DAISHOWA was founded in 1967. added product and support the Manufacturing World.",
+    "url": "https://www.big-daishowa.com/company/index.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hee Jee Kai - Big Daishowa Seiki Co Ltd | LinkedInBIG DAISHOWA-Europe - LinkedInma liping - BIG daishowa seiki co ltd | 领英 - 领英 (中国)BIG DAISHOWA-Europe | LinkedInBIG DAISHOWA Italy | LinkedInNaoya Takaichi - Domestic sales at BIG DAISHOWA Co.,Ltd ... · Pengalaman: Big Daishowa Seiki Co Ltd · Pendidikan: INTI International University & Colleges · Lokasi: Ulu Tiram · 44 kenalan di LinkedIn. Lihat pr",
+    "url": "https://my.linkedin.com/in/hee-jee-kai-688206165",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.big-daishowa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.com/company/big_daishowa_japan.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.com/company/group.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.com/company/daishowa_seiki.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.com/company/big_daishowa.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.com/company/big_daishowa_international.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.big-daishowa.com/company/images/main_index_copy_en.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.bigdaishowa.eu/en/about-us/locations/big-daishowa-japan.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.com/en/who-we-are/locations/big-daishowa-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.com/en/who-we-are/locations/big-daishowa-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.com/en/who-we-are/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.com/en/who-we-are/locations/big-daishowa-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-daishowa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.eu/en/about-us/locations/big-daishowa-japan.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.topfloortech.com/case-study/big-daishowa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.eu/en/catalog/category/view/s/storia-della-ditta/id/59/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigdaishowa.eu/en/catalog/category/view/s/storia-della-ditta/id/59/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/big-daishowa-e8d5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/big-daishowa",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://my.linkedin.com/in/hee-jee-kai-688206165",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD.",
+   "results": [
+    "https://www.big-daishowa.com/",
+    "https://www.big-daishowa.com/webcatalog/big_general_catalog/book/index.html",
+    "https://www.bigdaishowa.eu/en",
+    "https://www.bigdaishowa.com/en/who-we-are/locations/big-daishowa-japan",
+    "https://www.big-daishowa.co.jp/",
+    "https://www.m-osaka.com/en/exhibitors/053/",
+    "https://www.bigdaishowa.com/en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. 日本 導入",
+   "results": [
+    "https://www.bigdaishowa.eu/en/about-us/locations/big-daishowa-japan.html",
+    "https://www.bigdaishowa.com/en/who-we-are/locations/big-daishowa-japan",
+    "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "https://www.big-daishowa.co.jp/",
+    "https://www.big-daishowa.com/",
+    "https://www.big-daishowa.co.jp/company/group.php",
+    "https://www.big-daishowa.cn/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.big-daishowa.com/",
+    "https://www.bigdaishowa.com/en/who-we-are/locations/big-daishowa-japan",
+    "https://www.bigdaishowa.com/en/who-we-are/locations",
+    "https://www.big-daishowa.co.jp/",
+    "https://www.big-daishowa.co.jp/global/",
+    "https://www.jmtba.or.jp/english/memberlists/big-daishowa-seiki-co-ltd/",
+    "https://www.m-osaka.com/en/exhibitors/053/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. Japan",
+   "results": [
+    "https://www.bigdaishowa.com/en/who-we-are/locations/big-daishowa-japan",
+    "https://www.big-daishowa.co.jp/",
+    "https://www.big-daishowa.com/company/index.php",
+    "https://www.bigdaishowa.eu/en/about-us/locations/big-daishowa-japan.html",
+    "https://www.m-osaka.com/en/exhibitors/053/",
+    "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "https://www.big-daishowa.co.jp/company/daishowa_seiki.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.topfloortech.com/case-study/big-daishowa/",
+    "https://www.big-daishowa.com/company/index.php",
+    "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "https://www.bigdaishowa.eu/en/catalog/category/view/s/storia-della-ditta/id/59/",
+    "https://www.m-osaka.com/en/exhibitors/053/",
+    "https://www.bigdaishowa.com/en",
+    "https://www.bigdaishowa.eu/en/news/detail/index/?news_id=13938"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.fortinet.com/partners/partner-program/become-a-fortinet-partner",
+    "https://www.bigdaishowa.com/en/customer-service"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.bigdaishowa.eu/en/catalog/category/view/s/storia-della-ditta/id/59/",
+    "https://www.big-daishowa.com/company/index.php",
+    "https://www.crunchbase.com/organization/big-daishowa-e8d5",
+    "https://www.crunchbase.com/organization/big-daishowa",
+    "https://sgpgrid.com/company/big-daishowa-seiki-co-ltd-ID0000",
+    "https://www.factorymore.com/companies/big-daishowa-seiki-co",
+    "https://grokipedia.com/page/Honda"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BIG DAISHOWA SEIKI CO., LTD.",
+   "results": [
+    "https://note.com/masp2025/n/n82d69c34e220?hl=en",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/urumaicizhi",
+    "https://note.com/kentabright",
+    "https://note.com/tag/我々は宇宙人",
+    "https://note.com/shoji_orihara/n/n2f7acac93a55",
+    "https://note.com/goku1up/n/n664f4cfd41e1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BIG DAISHOWA SEIKI CO., LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com BIG DAISHOWA SEIKI CO., LTD.",
+   "results": [
+    "https://www.linkedin.com/company/big-daishowa-seiki-co-ltd",
+    "https://my.linkedin.com/in/hee-jee-kai-688206165",
+    "https://www.linkedin.com/company/bigdaishowaeurope",
+    "https://cn.linkedin.com/in/ma-liping-6373605",
+    "https://na.linkedin.com/company/bigdaishowaeurope",
+    "https://jp.linkedin.com/company/bigdaishowaitaly",
+    "https://jp.linkedin.com/in/naoya-takaichi-84928388"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BIG DAISHOWA SEIKI CO., LTD.",
+   "results": [
+    "https://www.facebook.com/bigdaishowaamericas/",
+    "https://www.facebook.com/bigdaishowaeurope/",
+    "https://www.facebook.com/bigdaishowa/",
+    "https://www.facebook.com/bigdaishowaeurope/posts/meet-big-daishowa-at-amb-2026-in-stuttgartfrom-1519-september-2026-amb-will-brin/1642770954521004/",
+    "https://www.facebook.com/DaishinDesignStudio/",
+    "https://www.facebook.com/bigdaishowaeurope/videos/big-daishowa-angle-heads-multi-axis-precision-in-one-setupin-a-single-setup-big-/1313308517210703/",
+    "https://www.facebook.com/bigdaishowaeurope/posts/siams-2026-meet-big-daishowa-europe-in-moutierjoin-big-daishowa-europe-at-siams-/1527132552751512/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. note 社長",
+   "results": [
+    "https://www.big-daishowa.com/company/index.php",
+    "https://www.m-osaka.com/en/exhibitors/053/",
+    "https://seizougenba.com/node/13711",
+    "https://www.nikkan.co.jp/articles/view/706866",
+    "https://www.bigdaishowa.com/en",
+    "https://nihonsanki-shimbun.com/big_daishowa_20260820/",
+    "https://nihonsanki-shimbun.com/daishowa_topinterview25/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BIG DAISHOWA SEIKI CO., LTD. X 投稿",
+   "results": [
+    "https://x.com/BIG_DAISHOWA",
+    "https://www.big-daishowa.com/",
+    "https://www.bigdaishowa.com/en",
+    "https://www.big-daishowa.cn/company/big_daishowa.php",
+    "https://www.m-osaka.com/en/exhibitors/053/",
+    "https://www.bigdaishowa.com/en/news/big-daishowa-opens-state-art-facility-increase-manufacturing-capacity",
+    "https://www.big-daishowa.cn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部21頁・検索13回）"
+ }
+}

@@ -9,425 +9,317 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-12-02T18:10:50.164093+00:00",
+ "researched_at": "2026-12-05T03:35:07.490544+00:00",
  "evidence": {
-  "実例": [
+  "失敗・落とし穴": [
    {
-    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "今回の見直しで大きな成果となったクレジットカードデータの活用は、今後の統計作成における一つのモデルケースになると予想される",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "画通り調査は行われているが、調査結果は思わしくない",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "した 1 次 QE の結果をみると、従来の 1 次 QE に比べて 2 次 QE に近かったのはわずか 2 四半",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "期だけで、残りの 6 四半期は従来の推計手法の方が精度が高いという結果である（財務省",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "2 次 QE の代わりに第一次年次推計や第二次年次推計と比べても同様の結果だ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "8. Testing GDP revisions for bias",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "企業のうち 30％から 40％の企業は従来調査の結果と速報値とで数値が一致せず、その多くが速",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "There is no statistically significant bias to the UK GDP revisions at 1 year, 2 years or 3 years after the initial estimates at the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "この結果からみると、法人企業統計の速報値の利用は難しそうだ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "Our article showed that GDP revisions remain small and unbiased over the initial Blue Book revisions periods, and noted the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "内閣府（2020）「2015 年（平成 27 年）基準改定における統合比率の再推計結果：国内家計最終",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "test the GDP revisions for the UK and of all these countries for bias",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "内閣府（2021） 「法人企業統計調査附帯調査の結果を踏まえた検討」第29 回国民経済計算体系",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "show the sign of revisions, it does not give an indication of any possible directional bias.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "quote": "While the magnitude and direction of revisions is important, it is also important to identify if there is a bias within a country’s",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Japan, Norway, Spain and Switzerland. Countries with some bias in some of their estimates at the 5% or 10% significance",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "level include Canada, Denmark, France, New Zealand and Portugal. The countries with the highest levels of bias, often at the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "after the first GDP estimates is at least as good as most other countries, and better than many, and shows no systematic bias.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Netherlands who only benchmark periodically may not be showing true “bias” in their quarterly GDP growth estimates.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "came to the size of gross domestic product GDP revisions. The UK GDP revisions show no signs of statistically significant bias",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "indication of potential bias in these countries’ early estimates. However, based on the detailed data, it would appear that",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "supported by the finding that there is no statistically significant bias to the UK GDP revisions at 1 year, 2 years or 3 years after",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
     "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
     "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
     "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "その結果、企業物価指数",
+    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "指数を上回るバイアス（ 「ドリフト」と呼ぶ）が生じるデメリットが存在することか",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "例えば技術進歩が著しく指数の下落テンポが大きい財に",
+    "quote": "指数を用いて『貿易統計』の名目額を実質化する際には、注意が必要である（⇒ウエ",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "例えば、類別「情報通信機器」の輸入物価指数の品目「録",
+    "quote": "の担当者でチェックを行い、入力ミスがないように細心の注意を払っている",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "14 例えば、『工業統計』6桁分類において、「その他の～」や「他に分類されない～」等の多種多",
+    "quote": "い補完価格が最もバイアスを与えないと考えられるためである",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "もっとも、 その結果、 価格データを代用している非採用商品のシェ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ぼす属性条件を、影響度合が大きい順に2 つ選択し（例えば、商品の種類、用途） 、そ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "シェア（例えば、詳細な商品種類別・用途別・販売先別の企業シェア）に関するデー",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "生するが、取引内容（条件）の違いによる価格差が大きいケースがある",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "め、 商品グループ内の品質の違いが平均値引率や利益率・原価率に影響を及ぼす結果、",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "査」を行っているケースがある（類別「生産用機器」の品目「金型」）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "例えば、輸入物価指数では、類別「石油・石炭・天然ガ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "なる、③取引ごとに品質や価格が異なるオーダーメード商品である、 の各ケースでは、",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "（多品種少量生産により品目内に多数の商品が存在するケース：医薬品）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この結果、多数の価格を指数に取り込むことがで",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "（地域ごとに商品の価格動向が異なるケース：建設資材関連品目）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Having France as an example the automated program produces the following output:",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Numerous graphs are generated by the package, for example:",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "situation and how their policies are working (or not). As an example some have suggested that more ‘flash",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2－6．その他の調整方法： 「純粋な価格変動分」を利用可能なケース ........... 72",
+    "quote": "一方、労働生産性が安定していなければ、物価指数にバイアスをもたらすと",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "例えば、輸入貨物の輸",
+    "quote": "・労働生産性が変化した場合、次のように指数にバイアスが発生するため、 「労働時間当",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "例えば、ある卸売業者が、衣服と飲食料品など複数の種類の商品を扱って",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、金融・",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この結果、『産業連関表』の企業間取引額には広告料収入が二重計上されているため、「新",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "これは、例えば、2015～2019 年の「総平均」の接続指数は、2015年",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "以下のようなケースにおいては、品目指数を非公表としている41",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "上記①のケースでは、当該品目の価格データが存在しないため、品目指数の算出自",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "②のケースでは、非公表とする品目についても指数は計算可能であり、当該品目の",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "※例えば、月次指数の 7月速報公表時は、4月から 6月までが訂正の対象",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "43 例えば、類別 「不動産賃貸」 では、 不動産を借りる側の企業から賃料を調査するケースがある",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、属性条件として 「サービス種類 （3種類） 」",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "にサービスの品質が大きく異なる）ケースでは、 「銘柄指定調査」や「平均価格調査」",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、労働生産性（労働投入1 単位当たりのアウトプット）が上",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "値決めが労働時間当たり単価をベースに行われる事例が多い「建物サービス・警備」",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "や結果が異なることから、ともすれば論者が自分の主張にあう都合のよいデータを使",
+    "quote": "価ではない自己評価形式となっており、評価にバイアスがかかりやすくなること、ま",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "より投入された資源とその結果得られる政策の成果との因果関係について厳密に分析",
+    "quote": "で、時系列的に連続させるには注意が必要である",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "我々が実施したアンケート調査結果でも、グローバル化の進展に伴い、",
+    "quote": "これら低回収率がもたらすバイアスならびにその補正については",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "調査結果に影響を及ぼし、厳密にいうと前回の調査との比較は困難となっているはず",
+    "quote": "correcting for unit nonresponse bias in surveys,\" Journal of Econometrics, vol. 136(1), pages",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "一次統計は、一般に、統計調査の結果から直接得られる統計で、調査の企",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "は、入札の結果委託先が変更されることによる統計の継続性、質の確保という観点か",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "＜参考＞ESPフォーキャスター＊3に対するアンケート調査結果（詳細は資料編を参照）",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "アンケートの結果から日本の統計の問題点が浮き彫りになった",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "図表 1 景気動向指標としての統計調査の評価結果",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "図表 2 構造把握指標としての統計調査の評価結果",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば米国商務省の Bureau of Labor Statisticsでは、労働生",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただこうした研究でも、企業行動が市場構造に影響されるケース",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "複数の異業種をかかえる事例が増える可能性がある",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "社のアンケート結果に基づくロジット・モデル分析」内閣府経済社会総合研究所『経済分析』",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "な経済変動、景気動向を把握するための統計指標」という観点から3段階評価した結果＊２",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "between them was small. However, typically this is not the case; the range",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "are not available in a timely fashion; for example, some taxation data are",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "preferred measure (although this is not the case for initial estimates of",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "points may not be fully apparent in real time. For example, during a downturn",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "For example, the household saving ratio – which is the residual of household",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "to GDP growth. For example, an upward revision to imports in a quarter may",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "in coming years. For example, the impact of the sharp increase in the terms",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "GDP is defined as the latest published vintage. For an example of the use",
+    "quote": "or understate ‘final’ estimates, that is, whether they are biased.",
     "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "9. Removing the UK RPI to CPI methodological change",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "13. Next steps",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "with most other countries if the UK’s unique deflator methodological improvement is removed.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methods used to compile the quarterly path, the differences between the quarters are no larger than for many other countries.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "after the reference period, or to publish a first estimate and then ignore any subsequent new data and any methodological",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "assess the impact on UK revisions from removing the major UK methodological change of deflating using the Consumer",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "draw conclusions and recommend next steps",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "publication each year. Larger scale revisions to methodology and concepts vary by country, with some countries opening up",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the back history as and when required, while other countries had a more rigid policy of large scale methodological changes",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Major benchmarks and longer-term methods improvements become even more relevant if we expand the analysis to include",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "caused by more fundamental methodological improvements and changes to the national accounts framework, which tend to",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "However, once the UK’s unique deflator methodological improvement is removed the revisions again become much more in",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2010 methodological changes likely to be leading to stronger growth than previously estimated in 2012 and 2013.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "basis to bring in new data, annual benchmarks and improved methodology. Each of these improvements have been included",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "performance. The T + 59 months will bring more of the longer-term methods changes into the analysis as seen in",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている",
     "url": "https://note.com/y44901726/n/n5825ef745b88",
@@ -861,7 +753,483 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "実例": [
+   {
+    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "higher growth rates in the volume estimates of the statistic that is being deflated – in this case consumption, and hence the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Canada is another example of the economic downturn becoming weaker through subsequent revisions. Initially their 4 quarter",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "their revisions policy that the GDP numbers produced at the preliminary stage (45 days after the period in this case) and",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rather than a genuine improvement in revisions performance in most cases. Denmark, Finland, France, Italy, Portugal,",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の見直しで大きな成果となったクレジットカードデータの活用は、今後の統計作成における一つのモデルケースになると予想される",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "画通り調査は行われているが、調査結果は思わしくない",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "した 1 次 QE の結果をみると、従来の 1 次 QE に比べて 2 次 QE に近かったのはわずか 2 四半",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "期だけで、残りの 6 四半期は従来の推計手法の方が精度が高いという結果である（財務省",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2 次 QE の代わりに第一次年次推計や第二次年次推計と比べても同様の結果だ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "企業のうち 30％から 40％の企業は従来調査の結果と速報値とで数値が一致せず、その多くが速",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この結果からみると、法人企業統計の速報値の利用は難しそうだ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "内閣府（2020）「2015 年（平成 27 年）基準改定における統合比率の再推計結果：国内家計最終",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "内閣府（2021） 「法人企業統計調査附帯調査の結果を踏まえた検討」第29 回国民経済計算体系",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その結果、企業物価指数",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "例えば技術進歩が著しく指数の下落テンポが大きい財に",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "例えば、類別「情報通信機器」の輸入物価指数の品目「録",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "14 例えば、『工業統計』6桁分類において、「その他の～」や「他に分類されない～」等の多種多",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "もっとも、 その結果、 価格データを代用している非採用商品のシェ",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ぼす属性条件を、影響度合が大きい順に2 つ選択し（例えば、商品の種類、用途） 、そ",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "シェア（例えば、詳細な商品種類別・用途別・販売先別の企業シェア）に関するデー",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "生するが、取引内容（条件）の違いによる価格差が大きいケースがある",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "め、 商品グループ内の品質の違いが平均値引率や利益率・原価率に影響を及ぼす結果、",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "査」を行っているケースがある（類別「生産用機器」の品目「金型」）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "例えば、輸入物価指数では、類別「石油・石炭・天然ガ",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "なる、③取引ごとに品質や価格が異なるオーダーメード商品である、 の各ケースでは、",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "（多品種少量生産により品目内に多数の商品が存在するケース：医薬品）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この結果、多数の価格を指数に取り込むことがで",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "（地域ごとに商品の価格動向が異なるケース：建設資材関連品目）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Having France as an example the automated program produces the following output:",
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Numerous graphs are generated by the package, for example:",
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "situation and how their policies are working (or not). As an example some have suggested that more ‘flash",
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2－6．その他の調整方法： 「純粋な価格変動分」を利用可能なケース ........... 72",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、輸入貨物の輸",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、ある卸売業者が、衣服と飲食料品など複数の種類の商品を扱って",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、金融・",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この結果、『産業連関表』の企業間取引額には広告料収入が二重計上されているため、「新",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "これは、例えば、2015～2019 年の「総平均」の接続指数は、2015年",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "以下のようなケースにおいては、品目指数を非公表としている41",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "上記①のケースでは、当該品目の価格データが存在しないため、品目指数の算出自",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "②のケースでは、非公表とする品目についても指数は計算可能であり、当該品目の",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "※例えば、月次指数の 7月速報公表時は、4月から 6月までが訂正の対象",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "43 例えば、類別 「不動産賃貸」 では、 不動産を借りる側の企業から賃料を調査するケースがある",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、属性条件として 「サービス種類 （3種類） 」",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "にサービスの品質が大きく異なる）ケースでは、 「銘柄指定調査」や「平均価格調査」",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、労働生産性（労働投入1 単位当たりのアウトプット）が上",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "値決めが労働時間当たり単価をベースに行われる事例が多い「建物サービス・警備」",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "や結果が異なることから、ともすれば論者が自分の主張にあう都合のよいデータを使",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "より投入された資源とその結果得られる政策の成果との因果関係について厳密に分析",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "我々が実施したアンケート調査結果でも、グローバル化の進展に伴い、",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "調査結果に影響を及ぼし、厳密にいうと前回の調査との比較は困難となっているはず",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "一次統計は、一般に、統計調査の結果から直接得られる統計で、調査の企",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "は、入札の結果委託先が変更されることによる統計の継続性、質の確保という観点か",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "＜参考＞ESPフォーキャスター＊3に対するアンケート調査結果（詳細は資料編を参照）",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "アンケートの結果から日本の統計の問題点が浮き彫りになった",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "図表 1 景気動向指標としての統計調査の評価結果",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "図表 2 構造把握指標としての統計調査の評価結果",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば米国商務省の Bureau of Labor Statisticsでは、労働生",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただこうした研究でも、企業行動が市場構造に影響されるケース",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "複数の異業種をかかえる事例が増える可能性がある",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "社のアンケート結果に基づくロジット・モデル分析」内閣府経済社会総合研究所『経済分析』",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "な経済変動、景気動向を把握するための統計指標」という観点から3段階評価した結果＊２",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "between them was small. However, typically this is not the case; the range",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "are not available in a timely fashion; for example, some taxation data are",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "preferred measure (although this is not the case for initial estimates of",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "points may not be fully apparent in real time. For example, during a downturn",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "For example, the household saving ratio – which is the residual of household",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "to GDP growth. For example, an upward revision to imports in a quarter may",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "in coming years. For example, the impact of the sharp increase in the terms",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "GDP is defined as the latest published vintage. For an example of the use",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し｜Yoshi_eco",
     "url": "https://note.com/y44901726/n/n5825ef745b88",
@@ -1386,6 +1754,96 @@
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "is a a preliminary (or earlier) estimate and",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "was estimated. The real-time dataset is constructed as follows.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ", from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "is the preliminary estimate of the indicator relative to time",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Correlation between revision and earlier estimate (test if revisions are \"noise\").",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as \"noise\".",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Correlation between revision and earlier estimate (test if revisions are \"news\").",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "are the standard deviations of the latest and preliminary estimates, respectively, and",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された",
     "url": "https://note.com/y44901726/n/n5825ef745b88",
@@ -2028,213 +2486,160 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "指数を上回るバイアス（ 「ドリフト」と呼ぶ）が生じるデメリットが存在することか",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "指数を用いて『貿易統計』の名目額を実質化する際には、注意が必要である（⇒ウエ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "の担当者でチェックを行い、入力ミスがないように細心の注意を払っている",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "い補完価格が最もバイアスを与えないと考えられるためである",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "一方、労働生産性が安定していなければ、物価指数にバイアスをもたらすと",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "・労働生産性が変化した場合、次のように指数にバイアスが発生するため、 「労働時間当",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "価ではない自己評価形式となっており、評価にバイアスがかかりやすくなること、ま",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "で、時系列的に連続させるには注意が必要である",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "これら低回収率がもたらすバイアスならびにその補正については",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "correcting for unit nonresponse bias in surveys,\" Journal of Econometrics, vol. 136(1), pages",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "or understate ‘final’ estimates, that is, whether they are biased.",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/good_poppy696/n/n5a548ce40e91",
+    "url": "https://note.com/reading_monkey/n/nd296c3a4db64",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kamokita/n/nb7ff0731ba46",
+    "url": "https://note.com/kagawatomo/n/n5cbaf70a8af2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/good_poppy696/n/n4f00eca6d7e1",
+    "url": "https://note.com/consuloji_ch/n/n514f790f36c2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
+    "url": "https://note.com/taituna/n/n44d52e324ffd",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "url": "https://note.com/loyal_ivy9071/n/nb844975aa283",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fatinayami/n/nfe3fbf11e355",
+    "url": "https://note.com/lucid_lotus6287/n/n94547300a6d4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E7%A2%BA%E5%BA%A6%E3%81%A8%E7%B2%BE%E5%BA%A6",
-    "status": "http_429",
+    "url": "https://data-viz-lab.com/time-series-data-analysis",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E7%B2%BE%E5%BA%A6_(%E7%AE%97%E8%A1%93)",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000451214.pdf",
+    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/66-1-all.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-91984.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.wikipedia.org/wiki/%E5%9F%BA%E6%BA%96%E6%94%B9%E5%AE%9A",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja",
+    "url": "https://www.meti.go.jp/policy/it_policy/jinzai/Results_of_Collaborations_with_Companies_2025.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://metricgate.com/blogs/ja/accuracy-vs-precision-in-statistics/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://docs.ropensci.org/reviser/articles/revision-analysis.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.researchgate.net/profile/Michela-Gamba/publication/265235059_Interpreting_the_results_of_Revision_Analyses_Recommended_Summary_Statistics/links/5d7661f04585151ee4a99a44/Interpreting-the-results-of-Revision-Analyses-Recommended-Summary-Statistics.pdf",
+    "url": "https://www.j-lis.go.jp/file.jsp?/file/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e5%b8%82%e7%94%ba%e6%9d%91%e7%a0%94%e7%a9%b6%e4%bc%9a%e5%a0%b1%e5%91%8a%e6%9b%b8.pdf",
     "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://cran.r-project.org/web/packages/reviser/vignettes/understanding-revisions.html",
+    "url": "https://www.jsmi.gr.jp/wp/wp-content/uploads/2026/06/cssd_guidelin2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.researchgate.net/publication/329714604_Chapter_20_Revisions_Handbook_on_Seasonal_Adjustment_editors_Mazzi_Ladiray_Rieser",
-    "status": "http_403",
+    "url": "https://www.world-economic-review.jp/impact/article4135.html",
+    "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198106.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/todobuono/n/nd3a52dd79974",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/reference1/siryou/siryou_top.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGKKZO89653480X20C25A6KE8000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/guide/public/cpi/pdf/250730_4.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/12400000/001252076.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.msci.com/documents/1296102/34424357/MSCI+ESG+Ratings+Methodology_JP.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nli-research.co.jp/report/detail/id=36729?site=nli",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -2242,829 +2647,572 @@
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） site:note.com",
    "results": [
-    "https://note.com/good_poppy696/n/n5a548ce40e91",
-    "https://note.com/kamokita/n/nb7ff0731ba46",
-    "https://note.com/good_poppy696/n/n4f00eca6d7e1",
-    "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
-    "https://note.com/y44901726/n/n5825ef745b88",
-    "https://note.com/fatinayami/n/nfe3fbf11e355",
-    "https://note.com/kampachi8888/n/n0b011f610401"
+    "https://note.com/reading_monkey/n/nd296c3a4db64",
+    "https://note.com/kagawatomo/n/n5cbaf70a8af2",
+    "https://note.com/consuloji_ch/n/n514f790f36c2",
+    "https://note.com/taituna/n/n44d52e324ffd",
+    "https://note.com/loyal_ivy9071/n/nb844975aa283",
+    "https://note.com/lucid_lotus6287/n/n94547300a6d4",
+    "https://note.com/horizon_it00/n/nfb770f8be88a",
+    "https://note.com/jack4manastalk/n/n55be22f4a1c3",
+    "https://note.com/hatankokka/n/ne30fff7cfedc",
+    "https://note.com/zenkok/n/n866418d067c8"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） note",
    "results": [
-    "https://ja.wikipedia.org/wiki/正確度と精度",
-    "https://ja.wikipedia.org/wiki/精度_(算術)",
-    "https://www.soumu.go.jp/main_content/000451214.pdf",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://note.com/fatinayami/n/nfe3fbf11e355",
-    "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
-    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html"
+    "https://data-viz-lab.com/time-series-data-analysis",
+    "https://note.com/reading_monkey/n/nd296c3a4db64",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/66-1-all.pdf",
+    "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-91984.pdf",
+    "https://www.meti.go.jp/policy/it_policy/jinzai/Results_of_Collaborations_with_Companies_2025.pdf",
+    "https://www.j-lis.go.jp/file/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E5%B8%82%E7%94%BA%E6%9D%91%E7%A0%94%E7%A9%B6%E4%BC%9A%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "https://note.com/kagawatomo/n/n5cbaf70a8af2",
+    "https://www.jsmi.gr.jp/wp/wp-content/uploads/2026/06/cssd_guidelin2026.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/260"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） やり方",
    "results": [
-    "https://ja.wikipedia.org/wiki/正確度と精度",
-    "https://ja.wikipedia.org/wiki/基準改定",
-    "https://www.soumu.go.jp/main_content/000451214.pdf",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja",
-    "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/",
-    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html"
+    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "https://www.world-economic-review.jp/impact/article4135.html",
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198106.htm",
+    "https://note.com/todobuono/n/nd3a52dd79974",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/siryou/siryou_top.html",
+    "https://www.nikkei.com/article/DGKKZO89653480X20C25A6KE8000/",
+    "https://www.pmda.go.jp/files/000245627.pdf",
+    "https://www.j-circ.or.jp/cms/wp-content/uploads/2020/04/JCS2020_Izumi_Eishi.pdf",
+    "https://nira.or.jp/paper/report0810.pdf"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） 事例",
    "results": [
-    "https://ja.wikipedia.org/wiki/正確度と精度",
-    "https://ja.wikipedia.org/wiki/精度_(算術)",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.soumu.go.jp/main_content/000451214.pdf",
-    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
-    "https://metricgate.com/blogs/ja/accuracy-vs-precision-in-statistics/",
-    "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/"
+    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198106.htm",
+    "https://www.stat.go.jp/info/guide/public/cpi/pdf/250730_4.pdf",
+    "https://www.mhlw.go.jp/content/12400000/001252076.pdf",
+    "https://www.msci.com/documents/1296102/34424357/MSCI+ESG+Ratings+Methodology_JP.pdf",
+    "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "https://www.nli-research.co.jp/report/detail/id=36729?site=nli",
+    "https://nira.or.jp/paper/report0810.pdf",
+    "https://www.pmda.go.jp/files/000245627.pdf"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "statistical revisions analysis mean revision mean absolute revision revision policy methodological change exclusion",
    "results": [
-    "https://docs.ropensci.org/reviser/articles/revision-analysis.html",
-    "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf",
-    "https://www.researchgate.net/profile/Michela-Gamba/publication/265235059_Interpreting_the_results_of_Revision_Analyses_Recommended_Summary_Statistics/links/5d7661f04585151ee4a99a44/Interpreting-the-results-of-Revision-Analyses-Recommended-Summary-Statistics.pdf",
-    "https://cran.r-project.org/web/packages/reviser/vignettes/understanding-revisions.html",
-    "https://www.researchgate.net/publication/329714604_Chapter_20_Revisions_Handbook_on_Seasonal_Adjustment_editors_Mazzi_Ladiray_Rieser",
-    "https://ropensci.org/blog/2026/04/13/reviser/"
+    "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
+    "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "https://www.dallasfed.org/~/media/documents/research/papers/2005/wp0501.pdf",
+    "https://docs.ropensci.org/reviser/articles/understanding-revisions.html",
+    "https://www.bea.gov/sites/default/files/papers/WP2003-1.pdf"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:note.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
    "results": [
-    "https://note.com/kamokita/n/nb7ff0731ba46",
-    "https://note.com/good_poppy696/n/n5a548ce40e91",
-    "https://note.com/good_poppy696/n/n4f00eca6d7e1",
-    "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
-    "https://note.com/y44901726/n/n5825ef745b88",
-    "https://note.com/threeplussix/n/nfdf2ea6e4a9d",
-    "https://note.com/koelab/n/n64df2afcaf36"
+    "https://note.com/reading_monkey/n/nd296c3a4db64",
+    "https://note.com/kagawatomo/n/n5cbaf70a8af2",
+    "https://note.com/consuloji_ch/n/n514f790f36c2",
+    "https://note.com/hatankokka/n/ne30fff7cfedc",
+    "https://note.com/loyal_ivy9071/n/n3318a2c62e33",
+    "https://note.com/zenkok/n/n866418d067c8",
+    "https://note.com/loyal_ivy9071/n/n9551f4daa9a3",
+    "https://note.com/jack4manastalk/n/n55be22f4a1c3",
+    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
+    "https://note.com/xoperation/n/n93109494872d"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:x.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
-   "results": [
-    "https://x.com/morihiroaki/article/2089490968110325766",
-    "https://x.com/smo_yutohisano/status/2074054537707663494",
-    "https://x.com/sug100foroba/status/2034941120170672461",
-    "https://x.com/genkuroki/status/2106291089032548421",
-    "https://x.com/energy_manage11/status/2103092170039410985",
-    "https://x.com/genkuroki/status/2059420520643547145",
-    "https://x.com/grok/status/2119351180312650031"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
    "results": [],
    "engines": [],
    "n_hits": 0
   },
   {
-   "query": "site:facebook.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
+   "query": "site:linkedin.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
    "results": [
-    "https://www.facebook.com/takao.komine/posts/私の読書日記46西村清彦肥後雅博gdp統計年末に大幅改定-it投資大幅に上振れも日本経済新聞経済教室2025年6月30日この論文によると年末にはgdp統計の見直/24004518159235919/",
-    "https://www.facebook.com/masashi.hagihara/posts/日経朝刊国勢調査に行政情報の活用がようやく動き始める現在住民基本台帳で調査自体を代替することはできないとあるが都市部の多くの自治体が未回収でも聞き取りぜず住民基/10243997374491051/",
-    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/文部科学省統計業務の質の向上に向けた専門家会議副主査に就任信頼される統計の確立を目指して3月27日文部科学省において統計業務の質の向上に向けた専門家会議の第1回/1398200245654199/",
-    "https://www.facebook.com/mdv.medicaldatavision/photos/2026年度診療報酬改定webセミナーを12月16日火開催-2040年に向けた診療報酬が動き出すvol1-メディカルデータビジョン株式会社東京都千代田区代表取締/1372228588023438/",
-    "https://www.facebook.com/100048889824064/posts/youtubeとか見ていてaiのナレーションが方を-ほうと読むのが大嫌いで気になってしょうがないのでchatgptきいてみたとても良いご指摘です方という漢字は文/1231068861866096/",
-    "https://www.facebook.com/YamanakaClinic/photos/診療報酬改定2026について2026年6月1日月診療報酬が改定され窓口でのお支払いいただく診療料金が一部変更されます公費適応の場合を除く何卒ご理解のほどよろしく/1536130261538464/",
-    "https://www.facebook.com/reel/1745923492701033/"
+    "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3366115",
+    "https://jp.linkedin.com/learning/statistics-foundations-the-basics-15564773/4363621",
+    "https://jp.linkedin.com/posts/yuki0920_%E7%B5%B1%E8%A8%88%E6%A4%9C%E5%AE%9A%E6%BA%96%EF%BC%91%E7%B4%9A-activity-7361232102312374273-6qM2",
+    "https://jp.linkedin.com/learning/g-certificate-cert-prep-machine-learning-fundamentals/21990011",
+    "https://www.linkedin.com/posts/%E8%A3%95%E6%80%9D-%E6%A8%8B%E5%8F%A3-554384191_httpslnkdingrjpvxue-activity-7162205156174913536-nVFh"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 5
+  },
+  {
+   "query": "site:facebook.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
+   "results": [
+    "https://ja-jp.facebook.com/business/help/1329822420714248",
+    "https://www.facebook.com/yoshiaki.hayashi.754/posts/39713939158253396/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） note 社長",
    "results": [
-    "https://ja.wikipedia.org/wiki/正確度と精度",
-    "https://ja.wikipedia.org/wiki/基準改定",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.soumu.go.jp/main_content/000451214.pdf",
-    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
-    "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/",
-    "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja"
+    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "https://note.com/todobuono/n/nd3a52dd79974",
+    "https://www.world-economic-review.jp/impact/article4135.html",
+    "https://www.nikkei.com/article/DGXZQOUA2320A0T21C25A0000000/",
+    "https://note.com/kamokita/n/nfd77d26195f9",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/siryou/siryou_top.html",
+    "https://www.stat.go.jp/info/guide/public/cpi/pdf/250730_4.pdf",
+    "https://www.nier.go.jp/06_jigyou/symposium/i_sympo24/pdf/report_03_discussion.pdf",
+    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） X 投稿",
    "results": [
-    "https://ja.wikipedia.org/wiki/正確度と精度",
-    "https://ja.wikipedia.org/wiki/精度_(算術)",
-    "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "https://www.soumu.go.jp/main_content/000451214.pdf",
-    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
-    "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html"
+    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "https://www.world-economic-review.jp/impact/article4135.html",
+    "https://www.maxmouse.co.jp/tips/2026/0819_1/",
+    "https://www.boj.or.jp/research/brp/ron_2026/ron260430a.htm",
+    "https://www.nikkei.com/article/DGXZQOCD167AL0W5A610C2000000/",
+    "https://note.com/todobuono/n/nd3a52dd79974",
+    "https://www.reuters.com/article/opinion/198600-idUSKCN11L0UL/",
+    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198106.htm"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "statistical revisions analysis mean revision mean absolute revision revision policy methodological change exclusion site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/advice/1/how-can-you-effectively-manage-feedback-revisions",
-    "https://www.linkedin.com/advice/3/your-statistical-methodology-faces-major-revision-demands-xorrc",
-    "https://fr.linkedin.com/pulse/complete-guide-reporting-publishing-medical-research-kanik-phd-piovc?tl=fr",
-    "https://www.linkedin.com/pulse/understanding-baseline-change-percentage-clinical-data-baghai-6hmue",
-    "https://www.linkedin.com/advice/0/how-do-you-incorporate-feedback-revisions-your-statistical",
-    "https://www.linkedin.com/advice/0/your-statistical-methodologies-need-revision-mid-project-fytae",
-    "https://www.linkedin.com/pulse/understanding-change-from-baseline-outcome-clinical-research-oh"
+    "https://www.linkedin.com/company/menalaborg",
+    "https://www.linkedin.com/top-content/science/science-based-policy-implementation/policy-analysis-techniques/",
+    "https://www.linkedin.com/learning/11-useful-tips-for-regression-analysis/standardized-estimates",
+    "https://www.linkedin.com/posts/jonas-ludvigsson-28a9a04_and-things-to-consider-when-activity-7510613180176384000-bgzy",
+    "https://www.linkedin.com/in/kelseyoflaherty",
+    "https://www.linkedin.com/posts/susan-jobando-a03677a8_statisticsthursday-statisticsthursday-activity-7341376569329750018-YQ20",
+    "https://www.linkedin.com/pulse/economics-everyone-gauging-new-gdp-guruprasad-muthuseshan",
+    "https://www.linkedin.com/posts/bruceratner_demystifying-the-difference-in-differences-activity-7359144589590470656-wLsC",
+    "https://www.linkedin.com/posts/prof-miguel-brand%C3%A3o_on-the-use-of-national-level-luluc-data-in-activity-7381665560855482368-L4o5",
+    "https://www.linkedin.com/in/james-jean"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {
-  "実例": [
+  "失敗・落とし穴": [
    {
-    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "今回の見直しで大きな成果となったクレジットカードデータの活用は、今後の統計作成における一つのモデルケースになると予想される",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "画通り調査は行われているが、調査結果は思わしくない",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "した 1 次 QE の結果をみると、従来の 1 次 QE に比べて 2 次 QE に近かったのはわずか 2 四半",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "期だけで、残りの 6 四半期は従来の推計手法の方が精度が高いという結果である（財務省",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "2 次 QE の代わりに第一次年次推計や第二次年次推計と比べても同様の結果だ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "8. Testing GDP revisions for bias",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "企業のうち 30％から 40％の企業は従来調査の結果と速報値とで数値が一致せず、その多くが速",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "There is no statistically significant bias to the UK GDP revisions at 1 year, 2 years or 3 years after the initial estimates at the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "この結果からみると、法人企業統計の速報値の利用は難しそうだ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "Our article showed that GDP revisions remain small and unbiased over the initial Blue Book revisions periods, and noted the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "内閣府（2020）「2015 年（平成 27 年）基準改定における統合比率の再推計結果：国内家計最終",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "test the GDP revisions for the UK and of all these countries for bias",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "内閣府（2021） 「法人企業統計調査附帯調査の結果を踏まえた検討」第29 回国民経済計算体系",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "quote": "show the sign of revisions, it does not give an indication of any possible directional bias.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "(for example, a given month or quarter) a revision can be defined as",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "quote": "While the magnitude and direction of revisions is important, it is also important to identify if there is a bias within a country’s",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "quote": "Japan, Norway, Spain and Switzerland. Countries with some bias in some of their estimates at the 5% or 10% significance",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "quote": "level include Canada, Denmark, France, New Zealand and Portugal. The countries with the highest levels of bias, often at the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "after the first GDP estimates is at least as good as most other countries, and better than many, and shows no systematic bias.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Netherlands who only benchmark periodically may not be showing true “bias” in their quarterly GDP growth estimates.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "came to the size of gross domestic product GDP revisions. The UK GDP revisions show no signs of statistically significant bias",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "indication of potential bias in these countries’ early estimates. However, based on the detailed data, it would appear that",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "supported by the finding that there is no statistically significant bias to the UK GDP revisions at 1 year, 2 years or 3 years after",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "quote": "iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "感染症の拡大は、飲食や宿泊といった対面型サービス消費に大幅な落ち込みと業種内のばらつきをもたらした",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "指数の信頼性を高めるため、長期的な消費トレンドの把握方法も改善された",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "法人企業統計の速報化はあきらめて、推計方法を変えないというのが既定路線かもしれない",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1 次 QE と 2 次 QE の改定幅を小さくする方法の一つとして、 「1次 QE と同様 2 次 QE にも",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "2 つ目の案は、法人企業統計の速報値を加工する方法だ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この方法が１次QE の精度を落としている可能性があ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "新型コロナウイルスのような大きなショックが起こった時この仮置き値を使って設備投資を推",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "報値を加工して２次 QE に近づける方法を模索するなど、今後も速報値改善への努力は続ける",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Topic 4 Revisions Analysis | Time Series Methods for Official Statistics",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Time Series Methods for Official Statistics",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "9. Removing the UK RPI to CPI methodological change",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "13. Next steps",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "with most other countries if the UK’s unique deflator methodological improvement is removed.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "methods used to compile the quarterly path, the differences between the quarters are no larger than for many other countries.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "after the reference period, or to publish a first estimate and then ignore any subsequent new data and any methodological",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "assess the impact on UK revisions from removing the major UK methodological change of deflating using the Consumer",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "draw conclusions and recommend next steps",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "publication each year. Larger scale revisions to methodology and concepts vary by country, with some countries opening up",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the back history as and when required, while other countries had a more rigid policy of large scale methodological changes",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Major benchmarks and longer-term methods improvements become even more relevant if we expand the analysis to include",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "caused by more fundamental methodological improvements and changes to the national accounts framework, which tend to",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "However, once the UK’s unique deflator methodological improvement is removed the revisions again become much more in",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2010 methodological changes likely to be leading to stronger growth than previously estimated in 2012 and 2013.",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "basis to bring in new data, annual benchmarks and improved methodology. Each of these improvements have been included",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "performance. The T + 59 months will bring more of the longer-term methods changes into the analysis as seen in",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "higher growth rates in the volume estimates of the statistic that is being deflated – in this case consumption, and hence the",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Canada is another example of the economic downturn becoming weaker through subsequent revisions. Initially their 4 quarter",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "their revisions policy that the GDP numbers produced at the preliminary stage (45 days after the period in this case) and",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "rather than a genuine improvement in revisions performance in most cases. Denmark, Finland, France, Italy, Portugal,",
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "一次情報の探し方": [
    {
-    "quote": "【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し｜Yoshi_eco",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "GDP統計2020年基準改定への準拠",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "日本銀行が公表する消費活動指数は、内閣府の国民経済計算（GDP統計）との整合性を保つため、定期的かつ大幅な見直しを行っている",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "今回の刷新の最大の柱は、2025年12月に内閣府が実施したGDP統計の「2020年（令和2年）基準改定」への対応である",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "具体的には、従来の需要側統計に加えて、後述するクレジットカード決済データなどのオルタナティブデータを活用することで、消費の実勢をよりきめ細かく反映する仕組みが導入された",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "消費活動指数は「速報性」と「包括性」を両立する指標として期待されているが、確定値であるGDP統計との連動性を強化することで、景気判断の材料としての確実性が一段と高まったと言える",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これにより、従来の商業動態統計では十分に捕捉できなかった「無店舗小売業（EC専門事業者）」による販売額を、家電、飲食料品、衣料品、医薬品・化粧品などの品目ごとに取り込むことが可能となった",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "感染症の影響を大きく受けた「外食」や「宿泊」については、基礎統計を「サービス産業動向調査」へと切り替えることで、業種内のばらつきをより正確に把握できるようになった",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "GDP 速報、年次推計との改定幅は改善－法人企業統計の速報化",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "政府が抜本的な統計改革に着手してから約 5 年が経過した",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「公的統計の整備に関する基本的な計画（第Ⅲ期基本計画） 」が策定されたのは2017 年で、計",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これを機に国内総生産（GDP）統計の改革、特に景気指標として",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "国全体の経済活動を表すＧＤＰ統計は、さまざまな統計をモザイクのように組み合わせた加",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "統計改革の成果として GDP 統計の改定幅が改善したのかどうかを確かめてみよう",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "QE と第一次年次推計の改定幅縮小の主因は、需要側統計のウエート低下である（図表２）",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "間最終消費の需要側統計のウエートは、2016 年 12 月以前は全体の 30％程度だった",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "側統計のウエートも 50％から 30％に低下した",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "民間最終消費支出と民間企業設備投資の QE を推計する際、需要側統計と供給側統計を加重平",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "民間最終消費支出の場合、需要側統計は家計調査、供給",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "民間企業設備投資の場合、需要側統計は法人企業",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "統計、供給側統計は鉱工業指数などである",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "消費に関してはサービス産業動向調査の利用などで、第一次年次推計と同じ統計がQE 推",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "図表 2 低下する需要側統計のウエート",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
     "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    }
   ],
   "突き合わせ・推定": [
    {
-    "quote": "GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "2. 【推計手法の進化】デジタル化とサービス消費の捕捉",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "新たな推計では、オルタナティブデータである「JCB消費NOW」のクレジットカード決済情報を活用している",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている",
-    "url": "https://note.com/y44901726/n/n5825ef745b88",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "GDP 速報、年次推計との改定幅は改善－法人企業統計の速報化",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "検証には、東京財団政策研究所のリアルタ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "毎年 12 月には第一次年次推計が発表され、前年度とその四半期ＱＥが改定",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "され、さらにその 1 年後には第二次年次推計が発表され、改定される",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "QE、2 次ＱＥと第一次年次推計、1 次ＱＥと第一次年次推計の改定幅について分析している",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "図表１ QE から年次推計への改定幅は縮小",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "2 次 QE と第一次年次推計、1 次 QE と第一次年次推計との間の改定幅は縮小した",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "6 月期から 2015 年 1－3 月期の MAE は、2 次速報から年次推計では 0.380％だったが、2015 年",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "年次推計の改定は 0.461％ポイントから 0.271％ポイントに縮小した",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "QE と第一次年次推計の改定幅縮小の主因は、需要側統計のウエート低下である（図表２）",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "民間最終消費支出と民間企業設備投資の QE を推計する際、需要側統計と供給側統計を加重平",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "側を統合する際の比率は年次推計への当てはまりに応じて決めており、データが更新されるた",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "２つ目の理由は、需要側・供給側に分けずに推計される共通推計品目が増えていることであ",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "消費に関してはサービス産業動向調査の利用などで、第一次年次推計と同じ統計がQE 推",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「書籍」 、 「文化サービス」など16 品目が共通推計項目に追加され、共通推計項目は全体の60％",
-    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
     "quote": "Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "is a a preliminary (or earlier) estimate and",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "was estimated. The real-time dataset is constructed as follows.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": ", from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "is the preliminary estimate of the indicator relative to time",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Correlation between revision and earlier estimate (test if revisions are “noise”).",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "quote": "Correlation between revision and earlier estimate (test if revisions are \"noise\").",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as “noise”.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "quote": "is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as \"noise\".",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Correlation between revision and earlier estimate (test if revisions are “news”).",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "quote": "Correlation between revision and earlier estimate (test if revisions are \"news\").",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "are the standard deviations of the latest and preliminary estimates, respectively, and",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
     "quote": "is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T14:04:02.809872+00:00"
 }

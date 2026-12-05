@@ -1,0 +1,787 @@
+{
+ "name": "NSK富山株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T04:30:01.673289+00:00",
+ "official_url": "https://www.nsk-toyama.co.jp/",
+ "identified_by": "search:ddgs:google:NSK富山",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "（高岡工場）富山県高岡市戸出徳市188-2 （八尾工場）富山県富山市八尾町福島上野1017",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "富山県高岡市戸出徳市188-2",
+    "url": "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1966年11月",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "283名（2025年7月現在）",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Production Technology",
+    "url": "https://www.nsk-toyama.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NSK富山: Financials, Revenue & Company Profile | Firmnavi",
+    "url": "https://firmnavi.com/en/companies/g163-302",
+    "pass": 3
+   },
+   {
+    "quote": "Automated check based on public data from the Official Gazette and the National Tax Agency. Verify primary sources before making credit or business decisions.",
+    "url": "https://firmnavi.com/en/companies/g163-302",
+    "pass": 3
+   },
+   {
+    "quote": "2nd Shift Manufacturing Technician or Technical Specialist(Maintenance/Production Support)",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "2nd Shift General Associate - Forklift Experience Preferred",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "3rd shift General Associate - forklift experience preferred",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Project Engineer (Metal Fabrication / Welding)",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "The Purpose Of This Position Is To Provide Transportation Support Of Pre-processed Parts And Finished Goods To And From The Manufacturing Operations. There Is An Opening For This Position On",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Pay Scale: $20.00-$23.75/hr based on experience (this includes shift premium of $2.00/hr. for 2nd & 3rd shift)",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "We are always looking for ambitious team players who have the desire to work their way up the ladder, succeed, and make improvements to our products, but also to our community, the environment and themselves.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Ensures accurate recording of part and lot numbers and proper labels are used for product identification.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Moves product within the material handling guidelines to ensure that product is not damaged.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Practices safe work habits and follows all safety procedures.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Receives trucks and unloads shipments.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Stocks production lines with components and packaging.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Labels and packages product.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Maintains records of all activities and processes pertaining to warehouse activities.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "At least 1 year of forklift experience preferred. Must obtain certification through NSK.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "当社は1966年に創業し、2008年に日本精工(株)の子会社となり、2013年社名をNSK富山に変更しました",
+    "url": "https://www.nsk-toyama.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NSK富山について | NSK富山株式会社",
+    "url": "https://www.nsk-toyama.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "親会社である日本精工株式会社（以下、NSK）は、創業1916年から約110年に渡り、 一貫して軸受(ベアリング)を製造しています",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本精工(株)、トピー工業(株)、日本高周波鋼業(株) 他",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本精工(株)（以下、NSK）との取引開始",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "NSK富山 新棟竣工のお知らせ | 日本精工 (NSK)",
+    "url": "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "pass": 3
+   },
+   {
+    "quote": "日本精工株式会社(以下、NSK)のグループ会社、NSK富山株式会社(本社：富山県高岡市、代表者：山本和正、以下、NSK富山)の高岡工場の新棟が9月1日に竣工しました",
+    "url": "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "pass": 3
+   },
+   {
+    "quote": "NSKは、1916年に日本で最初の軸受(ベアリング)を生産して以来、100年にわたり軸受や自動車部品、精機製品などのさまざまな革新的な製品・技術を生み出し、世界の産業の発展を支えてきました",
+    "url": "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "pass": 3
+   },
+   {
+    "quote": "富山に新工場竣工 | 日本精工 (NSK)",
+    "url": "https://www.nsk.com/jp-ja/company/news/2020/nsk-inaugurates-new-facility-at-nsk-toyama-plant/",
+    "pass": 3
+   },
+   {
+    "quote": "日本精工株式会社(以下、NSK)は、藤沢工場(神奈川県藤沢市鵠沼)から熱処理工程の一部をグループ会社、NSK富山株式会社(本社:富山県高岡市、代表者:山本和正、以下、NSK富山)に移管します",
+    "url": "https://www.nsk.com/jp-ja/company/news/2020/nsk-inaugurates-new-facility-at-nsk-toyama-plant/",
+    "pass": 3
+   },
+   {
+    "quote": "NSKは、1916年に日本で最初の軸受(ベアリング)を生産して以来、100年にわたり軸受や自動車部品、精機製品などのさまざまな革新的な製品・技術を生み出し、世界の産業の発展を支えてきました",
+    "url": "https://www.nsk.com/jp-ja/company/news/2020/nsk-inaugurates-new-facility-at-nsk-toyama-plant/",
+    "pass": 3
+   },
+   {
+    "quote": "NSK富山株式会社 is a company headquartered in Toyama, Japan. For FY2026 it reported capital of ¥250 million, total assets of ¥12.62 billion, net assets of ¥1.07 billion (equity ratio 8.5%). Net assets rose from ¥795.1 million in FY2025.",
+    "url": "https://firmnavi.com/en/companies/g163-302",
+    "pass": 3
+   },
+   {
+    "quote": "1916年に日本初の軸受メーカーとして創業",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "当社は1966年に創業し、2008年に日本精工(株)の子会社となり、2013年社名をNSK富山に変更しました",
+    "url": "https://www.nsk-toyama.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NSKの100％出資による完全子会社",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "NSK富山: Financials, Revenue & Company Profile | Firmnavi",
+    "url": "https://firmnavi.com/en/companies/g163-302",
+    "pass": 3
+   },
+   {
+    "quote": "Established in 1916, NSK is a leading global supplier of bearings, linear motion and automotive components. NSK is dedicated to furthering the development of our industry, as well as our employees all over the world.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NSK富山 新棟竣工のお知らせ | 日本精工 (NSK) — Sep 1, 2022 · NSK富山では、この新棟を活かして需要増に対応するとともに、今回導入された最新設備によってより一層高品質な製品を生産し、世界中のお客様の期待にお応えします。 NSK富山は、NSKグループの一員として、円滑で安全な社会にこれからも貢献していきます。",
+    "url": "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "pass": 3
+   },
+   {
+    "quote": "NSK富山株式会社 — 時代のニーズに応える確かな品質｢MADE IN TOYAMA｣の軸受を世界へ。 NSK富山では、大経軸受の製造を中心に、クラフトマンシップが息づく製品を世界中に供給しています。",
+    "url": "https://www.nsk-toyama.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | NSK富山株式会社 — 時代のニーズに応える確かな品質｢MADE IN TOYAMA｣の軸受を世界へ。 NSK富山では、大経軸受の製造を中心に、クラフトマンシップが息づく製品を世界中に供給しています。",
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "富山に新工場竣工 | 日本精工 (NSK)日本精工、富山県高岡市の高岡工場の新棟が竣工 軸受用加工品を製造熱処理工程の移管で新工場を増設、災害リスク回避や大形軸受の生産を...日本精工、富山に熱処理の新工場を竣工 | bmt — Jul 27, 2020 · 本工場では、既存の鍛造や旋削工程の設備を整流化し活用・拡充しつつ最新の熱処理加工技術を導入し、環境に優しく、品質の向上を実現します。 また、既存の鍛造や旋削工程を整流化し、搬送自動化することによって高効率で安全な工場を目指します。 3 days ago · 日本精工（NSK）のグループ会社で、風力発電、鉄道車両、建設機械などのインフラ産業に使われる軸受用部品を製造しているNSK富山は、高岡工場の新棟（富山県高岡市戸出徳市188-2）を竣工した。 Aug 25, 2020 · 日本精工は、NSK富山への熱処理工程の一部移管に伴い、高岡工",
+    "url": "https://www.nsk.com/jp-ja/company/news/2020/nsk-inaugurates-new-facility-at-nsk-toyama-plant/",
+    "pass": 3
+   },
+   {
+    "quote": "日本精工、富山県高岡市の高岡工場の新棟が竣工 軸受用加工品を製造 — 3 days ago · 日本精工（NSK）のグループ会社で、風力発電、鉄道車両、建設機械などのインフラ産業に使われる軸受用部品を製造しているNSK富山は、高岡工場の新棟（富山県高岡市戸出徳市188-2）を竣工した。",
+    "url": "https://www.automation-news.jp/2022/10/66199/",
+    "pass": 3
+   },
+   {
+    "quote": "NSK富山について | NSK富山株式会社 — 時代のニーズに応える確かな品質｢MADE IN TOYAMA｣の軸受を世界へ。 NSK富山では、大経軸受の製造を中心に、クラフトマンシップが息づく製品を世界中に供給しています。",
+    "url": "https://www.nsk-toyama.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "NSK富山株式会社 — 世界を支える NSK富山の強みは、創業以来培ってきた高い技術力です。 私たちが製造する軸受は、世界中で使用され、お客様から高い信頼を得ています。 このたび、自社一貫生産体制が整い、高品質な製品がよりスピーディーに生産できるようになりました。",
+    "url": "https://www.nsk-toyama.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "NSK富山: Financials, Revenue & Company Profile | Firmnavi — NSK富山株式会社 is a company headquartered in Toyama, Japan. For FY2026 it reported capital of ¥250 million, total assets of ¥12.62 billion, net assets of ¥1.07 billion (equity ratio 8.5%).",
+    "url": "https://firmnavi.com/en/companies/g163-302",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "NSKとサクラパックス、大形軸受用の新梱包箱を共同開発 Jul 7, 2025 · 現場からも木箱の解体に手間がかかるとの声が寄せられていたことを受け、同じ富山県内に拠点を置くサクラパックスと共同で改良に取り組んだ。 今回の新梱包箱はまずNSK富山の製品に導入され、今後はグループ他工場への展開も計画されている。",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "NSKとサクラパックス、大形軸受用の新梱包箱を共同開発｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   },
+   {
+    "quote": "NSKとサクラパックス、大形軸受用の新梱包箱を共同開発",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   },
+   {
+    "quote": "・強化段ボール採用でCO₂排出量46％削減、軽量化と取り扱い性も向上",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   },
+   {
+    "quote": "（NSK）のグループ会社であるNSK富山（富山県高岡市）は、段ボール製品大手のサクラパックス（富山県富山市）と共同で、大形軸受向けの新たな梱包箱を開発した。木材に代えてリサイクル可能な強化段ボールを側面部に用いた構造とし、従来比で約46％のCO₂排出量削減を実現。今後、NSK富山の主力製品の出荷に順次適用し、他工場への展開も進める。",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   },
+   {
+    "quote": "新梱包箱の側面には、サクラパックスが手がける強化段ボール「TRI-WALL PAKⓇ」を採用。従来の木箱と同等の強度を確保しつつ、軽量化を図った。これにより開梱や解体、廃棄の手間が大幅に軽減され、産業廃棄物の削減や廃却コストの低減にもつながる。NSKとサクラパックスの共同調査によると、ライフサイクル全体でのCO₂排出量は従来の木箱比で46％削減されるという。",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   },
+   {
+    "quote": "NSKではカーボンニュートラル社会の実現に向け、製品製造のみならず物流分野でも環境負荷低減を図っており、今回の新梱包箱の開発もその一環。特に大形軸受では高い耐久性が求められることから長年木箱が使われてきたが、再利用やリサイクルの困難さ、重量の課題があった。現場からも木箱の解体に手間がかかるとの声が寄せられていたことを受け、同じ富山県内に拠点を置くサクラパックスと共同で改良に取り組んだ。",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   },
+   {
+    "quote": "今回の新梱包箱はまずNSK富山の製品に導入され、今後はグループ他工場への展開も計画されている。",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   },
+   {
+    "quote": "1947年創業の段ボール総合メーカー。富山県を拠点に、企画から製造・物流までを一貫して手がけ、400種以上の包装資材を展開。グッドデザイン賞などの受賞歴も豊富で、地域貢献やSDGsにも積極的に取り組む。",
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ネジの外れた常識のない作曲者 on X: \"北日本放送（KNB）のNSK富山のC... 北日本放送（KNB）のNSK富山のCMで、高岡商業高校が演奏したマーチ「ブルー・スプリング」が使われたことがあって、今も放送されていると聞いたんですが、本当ですか！ 😮",
+    "url": "https://x.com/march6luespring/status/2083913486003052563",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "1,000+ Nsk富山 採用 Jobs in United States - LinkedIn Today's top 1,000+ Nsk富山 採用 jobs in United States. Leverage your professional network, and get hired. New Nsk富山 採用 jobs added daily.",
+    "url": "https://linkedin.com/jobs/nsk富山-採用-jobs",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "2nd Shift Manufacturing Technician or Technical Specialist(Maintenance/Production Support)",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Maintenance Mechanic – Level 3 & Level 4",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Application Engineer C - Automotive Business Unit",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Engineer",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Mfg Assembly Technician - Automotive",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Maintenance Journeyman Electrician",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse Operations Manager",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "2nd Shift-Advanced CNC Operator- SRC Automotive",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "MSC Industrial Supply Co.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Project Engineer (Metal Fabrication / Welding)",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "PLANT SUPPLIER QA ENG",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "NSK is seeking a Warehouse Associate at our HUB Plant in Franklin, IN.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "The Purpose Of This Position Is To Provide Transportation Support Of Pre-processed Parts And Finished Goods To And From The Manufacturing Operations. There Is An Opening For This Position On",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Established in 1916, NSK is a leading global supplier of bearings, linear motion and automotive components. NSK is dedicated to furthering the development of our industry, as well as our employees all over the world.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Stocks production lines with components and packaging.",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・本文）": [
+   {
+    "quote": "アメリカ合衆国でのNsk富山 採用の求人 (募集中のポジション9,000+件)件 | LinkedIn",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "現在すべてのフィルターの復旧に向けて取り組んでいますが、それまでの間は、検索に直接入力して結果を絞り込んでください。",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカ合衆国 インディアナ Franklin",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "2nd Shift Manufacturing Technician or Technical Specialist(Maintenance/Production Support)",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカ合衆国 インディアナ Liberty",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "NSK - CNC TEAM MEMBER LIBERTY 3rd Shift Opening",
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日本精工株式会社 - NSK富山が富山一級水系水質汚濁対策連絡協議会か... Jul 9, 2020 · 工場の横を流れる庄川は、清流として有名で、鮎釣り が盛んで、上流にはヤマメやイワナも生息しています 。 NSK富山は、1966年に創業して以来、50年以上にわ たり軸受部品の製造などを通じて様々な産業の発展に 貢献しています。",
+    "url": "https://www.facebook.com/NSK.co.jp/posts/ｎｓｋ富山が富山一級水系水質汚濁対策連絡協議会から優良団体として表彰-httpswwwnskcomjpcompanynews20200701ahtmlｎｓｋ富山/3165343356885135/",
+    "pass": 3
+   },
+   {
+    "quote": "NSK富山 - Facebook NSK富山 - Facebook ... NSK富山",
+    "url": "https://www.facebook.com/ＮＳＫ富山-355109917945360/",
+    "pass": 3
+   },
+   {
+    "quote": "日本精工株式会社 - NSK富山株式会社の高岡工場にて新棟竣工式が催さ... Oct 24, 2022 · NSK富山では、主に風力発電、鉄道車両、建設機械な どのインフラ産業に使われる軸受用部品を生産してい ます。 これらは、今後も世界規模で需要の拡大が見込 まれており、NSK富山では、今回竣工した新棟にて需 要増へ対応していきます。",
+    "url": "https://www.facebook.com/NSK.co.jp/posts/nsk富山株式会社の高岡工場にて新棟竣工式が催されました-9月1日に竣工したnsk富山株式会社以下nsk富山の高岡工場にて10月15日に新棟竣工式が催されました/5632341546851958/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nsk-toyama.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsk-toyama.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsk-toyama.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsk.com/jp-ja/company/news/2020/nsk-inaugurates-new-facility-at-nsk-toyama-plant/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nskmetals.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsksystem.com/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nskind.com/case_studies.php",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snowflake.com/en/why-snowflake/partners/resale-partners/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wondershare.com/business/resellers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/en/companies/g163-302",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nsk/__BKPxOM8_zUGy_OwV7sAq5aw8LKMda_avqNB_Pj1ec2E",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.investing.com/pro/DB:NSK/explorer/total_rev",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/nsk/ovvzivz5ce5mnhclb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/march6luespring/status/2083913486003052563",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://linkedin.com/jobs/nsk%E5%AF%8C%E5%B1%B1-%E6%8E%A1%E7%94%A8-jobs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/NSK.co.jp/posts/ｎｓｋ富山が富山一級水系水質汚濁対策連絡協議会から優良団体として表彰-httpswwwnskcomjpcompanynews20200701ahtmlｎｓｋ富山/3165343356885135/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ＮＳＫ富山-355109917945360/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NSK.co.jp/posts/nsk富山株式会社の高岡工場にて新棟竣工式が催されました-9月1日に竣工したnsk富山株式会社以下nsk富山の高岡工場にて10月15日に新棟竣工式が催されました/5632341546851958/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NSK富山",
+   "results": [
+    "https://www.nsk-toyama.co.jp/",
+    "https://www.nsk-toyama.co.jp/company/",
+    "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "https://compalyze.co.jp/company/4230001011275",
+    "https://toyamakenseimitsu.or.jp/company/nsk-toyama/",
+    "https://baseconnect.in/companies/5ecff47f-e8ab-4b7f-a066-bd81bdb11ba6",
+    "https://www.nsk.com/locations/",
+    "https://ja.wikipedia.org/wiki/NHK富山放送局"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NSK富山 日本 導入",
+   "results": [
+    "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "https://www.nsk-toyama.co.jp/",
+    "https://www.nsk-toyama.co.jp/company/",
+    "https://www.nsk.com/jp-ja/company/news/2020/nsk-inaugurates-new-facility-at-nsk-toyama-plant/",
+    "https://www.automation-news.jp/2022/10/66199/",
+    "https://monoist.itmedia.co.jp/mn/articles/2008/25/news042.html",
+    "https://bearingmotion.mechanical-tech.co.jp/node/9733"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSK富山 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NSK富山 Japan",
+   "results": [
+    "https://www.nsk-toyama.co.jp/",
+    "https://www.nsk-toyama.co.jp/company/",
+    "https://www.nsk-toyama.co.jp/about/",
+    "https://www.nsk.com/jp-ja/company/news/2022/nsk-expands-operation-at-toyama/",
+    "https://www.nsk.com/locations/",
+    "https://www.nsk.com/jp-ja/",
+    "https://www.nsk.com/jp-ja/locations/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSK富山 manufacturing customer case study",
+   "results": [
+    "https://nskmetals.com/resources/case-studies/",
+    "https://nsksystem.com/case-study/",
+    "https://www.nskind.com/case_studies.php",
+    "https://www.nsk-toyama.co.jp/",
+    "https://www.microsoft.com/en/customers/story/24702-nsk-ltd-microsoft-entra-external-id",
+    "https://nskmetals.com/documents/case-studies/NSK-Case-Study-Cold-Rolling-Mill.pdf",
+    "https://www.nsk.com/eu-en/company/news/success-stories/",
+    "https://www.nsk.com/company/news/2020/nsk-inaugurates-new-facility-at-nsk-toyama-plant/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NSK富山 white label OR reseller OR partner program",
+   "results": [
+    "https://www.snowflake.com/en/why-snowflake/partners/resale-partners/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.wondershare.com/business/resellers.html",
+    "https://partners.cloud.google.com/",
+    "https://maps.google.com/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSK富山 founded funding employees revenue",
+   "results": [
+    "https://firmnavi.com/en/companies/g163-302",
+    "https://tracxn.com/d/companies/nsk/__BKPxOM8_zUGy_OwV7sAq5aw8LKMda_avqNB_Pj1ec2E",
+    "https://www.investing.com/pro/DB:NSK/explorer/total_rev",
+    "https://www.thecompanycheck.com/company/b/nsk/ovvzivz5ce5mnhclb",
+    "https://stockanalysis.com/quote/tyo/6471/financials/",
+    "https://www.nsk.com/company/investors/ir-reports/",
+    "https://www.nsk.com/company/investors/consolidated-financial-statements/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NSK富山",
+   "results": [
+    "https://note.com/",
+    "https://note.com/sankituushin/n/n39fd1fbedcdb",
+    "https://note.com/factoryscientist/n/nf2d2848592c8",
+    "https://note.com/fasmcckd/n/n6e377c994af6",
+    "https://note.com/taisuke_invest/n/nd37b29a7d001",
+    "https://note.com/news_knowledge/n/nf4298e88ca8c",
+    "https://note.com/genkaitoushi/n/na9edb7e1f802"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NSK富山",
+   "results": [
+    "https://x.com/march6luespring/status/2083913486003052563",
+    "https://x.com/NSK_PR_JP",
+    "https://x.com/TSKcorporation",
+    "https://x.com/nsk_ad_jp",
+    "https://x.com/mugu_dayo",
+    "https://x.com/Murcott44",
+    "https://x.com/timecaptales/status/2127906199655903318"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NSK富山",
+   "results": [
+    "https://www.linkedin.com/company/nskamericas",
+    "https://linkedin.com/jobs/nsk富山-採用-jobs",
+    "https://ca.linkedin.com/company/nskgrouprota",
+    "https://ca.linkedin.com/company/nsk-canada-inc",
+    "https://sg.linkedin.com/jobs/view/fx-sales-director-at-ebury-4490903481",
+    "https://jp.linkedin.com/company/nsk-global",
+    "https://jp.linkedin.com/company/nskdental-global"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NSK富山",
+   "results": [
+    "https://www.facebook.com/NSK.co.jp/posts/ｎｓｋ富山が富山一級水系水質汚濁対策連絡協議会から優良団体として表彰-httpswwwnskcomjpcompanynews20200701ahtmlｎｓｋ富山/3165343356885135/",
+    "https://www.facebook.com/ＮＳＫ富山-355109917945360/",
+    "https://www.facebook.com/NSK.co.jp/posts/nsk富山株式会社の高岡工場にて新棟竣工式が催されました-9月1日に竣工したnsk富山株式会社以下nsk富山の高岡工場にて10月15日に新棟竣工式が催されました/5632341546851958/",
+    "https://www.facebook.com/NSK.co.jp/posts/富山に新工場竣工目指すは環境に優しい工場httpswwwnskcomjpcompanynews20200727ahtmlグループ会社のｎｓｋ富山株式会社に新しく/3222566874496116/",
+    "https://www.facebook.com/NSKcadcam/videos/富山内覧会カッティングマシン-kongsberg展示業界の最前線がここに集結nskソリューションが一堂に会する印刷紙器業界段ボール業界印刷業界サイン業界向けのソ/1095045745892862/",
+    "https://www.facebook.com/NSKcadcam/videos/富山内覧会開催決定業界の最前線がここに集結nskソリューションが一堂に会する印刷紙器業界段ボール業界印刷業界サイン業界向けのソリューションを幅広く展示デモいたし/1491411558690978/",
+    "https://www.facebook.com/NSKcadcam/videos/ns-xシリーズ展示-富山内覧会開催業界の最前線がここに集結-nskソリューションが一堂に会するコンパクトなのにハイスペック-ns-xシリーズns-xシリーズは/1535527771188414/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSK富山 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.nsk-toyama.co.jp/company/",
+    "https://www.nsk-toyama.co.jp/",
+    "https://compalyze.co.jp/company/4230001011275",
+    "https://knowledge.c-mss.org/nsk富山-マイナヒ-nsk富山株式会社-社長-nsk富山-日本精工/",
+    "https://www.nsk.com/jp-ja/company/about-us/management/",
+    "https://www.nsk.com/jp-ja/company/news/2025/personal-notice-0131/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSK富山 X 投稿",
+   "results": [
+    "https://www.nsk-toyama.co.jp/",
+    "https://www.nsk-toyama.co.jp/company/",
+    "https://bakusai.com/sch_all/acode=6/word=NSK富山/",
+    "https://bakusai.com/thr_repo00/acode=6/ctgid=104/bid=456/tid=5927423/",
+    "https://x.com/nsk36776/status/2124531155026469193",
+    "https://x.com/NSK_PR_JP",
+    "https://search.yahoo.co.jp/realtime/search/富山市/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部20頁・検索13回）"
+ }
+}

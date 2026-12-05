@@ -4109,6 +4109,14 @@
 - 「いつの日か日本で「ゾポの新製品買った？」なんて声が聞かれる日がくるようになるかもしれません」（https://weekly.ascii.jp/elem/000/001/543/1543560/）
 - 「上海ZOPO智能設備有限公司は、ZOPO智能設備有限公司（1928年設立の上海第七工作機械廠を前身とする）の子会社です」（https://www.shanghaizopo.com/ja/about-us/）
 
+## 佐伯プラント船舶事業協同組合（）
+- 「求職活動を公的にサポートしてくれる窓口として、正社員、アルバイト、派遣社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/9320005005409）
+- 「佐伯プラント船舶事業協同組合 is a cooperative with its head office in Saiki, Oita Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/9320005005409）
+
+## 協同組合新笠戸ドック協力会（）
+- 「求職活動を公的にサポートしてくれる窓口として、正社員、契約社員、パート募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/2250005005067）
+- 「協同組合新笠戸ドック協力会 is a cooperative with its head office in Kudamatsu, Yamaguchi Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/2250005005067）
+
 ## 長崎県金属工業協同組合（）
 - 「求職活動を公的にサポートしてくれる窓口として、正規雇用、パート、契約社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/4310005004291）
 - 「長崎県金属工業協同組合 is a cooperative with its head office in Isahaya, Nagasaki Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/4310005004291）
@@ -4117,6 +4125,11 @@
 - 「長年にわたり培った独自のソフトウェア開発技術と、日本の多くのお客様から学んだCAD/CAM利用技術のノウハウを十分に生かし、高精度・高品質な量産モノづくりを強力にサポートいたします」（https://monoque.jp/kaisya-guide/kaisya-detail/?id=11837）
 - 「「JIMTOF2026／第33回 日本国際工作機械見本市」に出展します」（https://www.cgsys.co.jp/jp/products/）
 - 「（株）Ｃ＆Ｇシステムズ｜企業ガイドカテゴリ一覧｜日本物流新聞オンライン」（https://www.nb-shinbun.co.jp/kaisya-guide/cad/4e3d8452019e54457695a3c837eb67d1844e2fa6/）
+
+## EGURO LTD.（）
+- 「8-14 Okura-Machi, Okaya City, Nagano Pref., 394-0043 Japan」（https://www.eguro.co.jp/english/company/outline/）
+- 「4964 Higashi-Minowa, Minowa-machi, Kamiina-gun, Nagano Pref., 399-4602 Japan」（https://www.eguro.co.jp/english/company/outline/）
+- 「Address: 3-4-20 Kawagishi-kami, Okaya City, Nagano Pref., 394-0048 Japan」（https://www.eguro.co.jp/english/company/outline/）
 
 ## IWASHITA INDUSTRIAL CO., LTD.（）
 - 「IWASHITA INDUSTRIAL CO., LTD. | Japan Machine Tool Builders' Association」（https://www.jmtba.or.jp/english/memberlists/iwashita-industrial-co-ltd/）

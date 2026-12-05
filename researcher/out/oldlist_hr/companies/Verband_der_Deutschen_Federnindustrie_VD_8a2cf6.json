@@ -1,0 +1,415 @@
+{
+ "name": "Verband der Deutschen Federnindustrie - VDFI",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Industrial Components｜未接触",
+ "researched_at": "2026-12-05T03:43:42.527043+00:00",
+ "official_url": "https://www.federnverband.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "https://www.federnverband.de/wp-content/uploads/WFF.jpg",
+    "url": "https://www.federnverband.de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.federnverband.de/wp-content/uploads/vdfo_logo.svg",
+    "url": "https://www.federnverband.de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.federnverband.de/wp-content/uploads/2026_jhv_hamburg.png",
+    "url": "https://www.federnverband.de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.federnverband.de/wp-content/uploads/FRED-Homepage.png",
+    "url": "https://www.federnverband.de/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@federnverband.de",
+    "url": "https://www.federnverband.de/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Verband der Deutschen Federnindustrie e. V. ( VDFI ) - LinkedIn Verband der Deutschen Federnindustrie e. V. ( VDFI ) - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "pass": 3
+   },
+   {
+    "quote": "Verband der Deutschen Federnindustrie e. V. ( VDFI ) - LinkedIn Verband der Deutschen Federnindustrie e. V. ( VDFI ) - LinkedIn LinkedIn https://de.linkedin.com > posts > verb...",
+    "url": "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-federnindustrie-ki-activity-7467515430853763075-LwNC",
+    "pass": 3
+   },
+   {
+    "quote": "Verband der Deutschen Federnindustrie e. V. ( VDFI ) - LinkedIn Verband der Deutschen Federnindustrie e. V. ( VDFI ) - LinkedIn LinkedIn https://de.linkedin.com > posts > verb...",
+    "url": "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-reiber-elearning-activity-6998992121214951424-iyqP",
+    "pass": 3
+   },
+   {
+    "quote": "Verband der Deutschen Federnindustrie e. V. ( VDFI ) Verband der Deutschen Federnindustrie e. V. ( VDFI ) LinkedIn https://de.linkedin.com > posts > verb...",
+    "url": "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-eibach-tdt-activity-7033343261607895040-eyp4",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.federnverband.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.vde.com/tic-jp/about-us/the-vde-institute-at-a-glance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusanren.or.jp/vda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.verbaende.com/verband/vdfi-verband-der-deutschen-federnindustrie-e-v-3138/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/federnverband/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.lobbyregister.bundestag.de/suche/R003985",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fsv-hagen.de/projekte/verband-der-deutschen-federnindustrie-e-v-vdfi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baumann-group.com/news/baumann-joined-the-vdfi-for-a-plant-visit-to-salzgitter-flachstahl-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kdimfg.com/projects/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epo.org/en/boards-of-appeal/decisions/t191346eu1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lobbyregister.bundestag.de/suche/R003985",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/fabian-biermann-194365175",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://issuu.com/biocom/docs/medtech_guide_2023",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itvp-denkendorf.de/files/itvp-denkendorf/daten/Bilder/Aktuelles/medtech_guide_gesamt_2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hobe-tools.de/wp-content/uploads/2024/08/Medtech-Guide-2024-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-federnindustrie-ki-activity-7467515430853763075-LwNC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-reiber-elearning-activity-6998992121214951424-iyqP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-eibach-tdt-activity-7033343261607895040-eyp4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI 日本 導入",
+   "results": [
+    "https://www.vde.com/tic-jp/about-us/the-vde-institute-at-a-glance",
+    "https://www.chusanren.or.jp/vda/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.federnverband.de/home/",
+    "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "https://www.verbaende.com/verband/vdfi-verband-der-deutschen-federnindustrie-e-v-3138/",
+    "https://www.instagram.com/federnverband/",
+    "https://www.vddi.de/en/",
+    "https://www.federnverband.de/verband/verbandsportraet/",
+    "https://vdfe.de/",
+    "https://www.vdma.eu/de/office-japan",
+    "https://www.fbdi.de/",
+    "https://ja.wikipedia.org/wiki/船舶代理店"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI Japan",
+   "results": [
+    "https://www.federnverband.de/home/",
+    "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "https://www.lobbyregister.bundestag.de/suche/R003985",
+    "https://www.fsv-hagen.de/projekte/verband-der-deutschen-federnindustrie-e-v-vdfi/",
+    "https://www.instagram.com/federnverband/",
+    "https://www.verbaende.com/verband/vdfi-verband-der-deutschen-federnindustrie-e-v-3138/",
+    "https://www.vdma.eu/en/office-japan",
+    "https://www.federnverband.de/verband/netzwerk/",
+    "https://www.mofa.go.jp/erp/erp_2/de/pageite_000001_01410.html",
+    "https://www.federnverband.de/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI manufacturing customer case study",
+   "results": [
+    "https://www.baumann-group.com/news/baumann-joined-the-vdfi-for-a-plant-visit-to-salzgitter-flachstahl-gmbh",
+    "https://www.kdimfg.com/projects/case-studies/",
+    "https://www.epo.org/en/boards-of-appeal/decisions/t191346eu1",
+    "https://www.federnverband.de/home/",
+    "https://goto.webcasts.com/starthere.jsp?ei=1771883&tp_key=fba0110da7",
+    "https://www.mdpi.com/2079-9292/13/13/2483",
+    "https://www.visualcomponents.com/case-studies/toolcraft-case-study-the-first-production-line-for-batch-size-1-in-the-furniture-industry/",
+    "https://digitate.com/case-study-fe-1-4/",
+    "https://www.intechopen.com/chapters/87328",
+    "https://www.federnverband.de/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI white label OR reseller OR partner program",
+   "results": [
+    "https://www.federnverband.de/home/",
+    "https://www.lobbyregister.bundestag.de/suche/R003985",
+    "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "https://webinone.com/reseller-program",
+    "https://www.fsv-hagen.de/projekte/verband-der-deutschen-federnindustrie-e-v-vdfi/",
+    "https://www.verbaende.com/verband/vdfi-verband-der-deutschen-federnindustrie-e-v-3138/",
+    "https://www.instagram.com/federnverband/",
+    "https://umformtechnik.net/draht/Inhalte/Aus-der-Branche/Generationswechsel-Zukunftsthemen-und-starke-Signale",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI founded funding employees revenue",
+   "results": [
+    "https://de.linkedin.com/in/fabian-biermann-194365175",
+    "https://issuu.com/biocom/docs/medtech_guide_2023",
+    "https://www.itvp-denkendorf.de/files/itvp-denkendorf/daten/Bilder/Aktuelles/medtech_guide_gesamt_2026.pdf",
+    "https://www.hobe-tools.de/wp-content/uploads/2024/08/Medtech-Guide-2024-1.pdf",
+    "https://de.linkedin.com/in/markus-matschuck-a90b01146",
+    "https://ism.de/images/downloads/ISM-Forschungsbericht-2016.pdf",
+    "https://issuu.com/biocom/docs/guide_medtech_2025",
+    "https://it.linkedin.com/in/dariomenini",
+    "https://de.linkedin.com/in/andreas-schmidt-a7a353210",
+    "https://www.federnverband.de/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Verband der Deutschen Federnindustrie - VDFI",
+   "results": [
+    "https://note.com/urumaicizhi",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/akiko_saito/n/n73d3b110538d",
+    "https://note.com/behindesk/n/nbc7cb0758d36"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Verband der Deutschen Federnindustrie - VDFI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Verband der Deutschen Federnindustrie - VDFI",
+   "results": [
+    "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-federnindustrie-ki-activity-7467515430853763075-LwNC",
+    "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-reiber-elearning-activity-6998992121214951424-iyqP",
+    "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-eibach-tdt-activity-7033343261607895040-eyp4",
+    "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_am-250625-folgte-der-gesch%C3%A4ftsf%C3%BChrer-des-activity-7343976365316030464-6DBv",
+    "https://de.linkedin.com/company/vdf-federn-gruppe",
+    "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-blanketech-itengineering-activity-7192145239376023552-poOC",
+    "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-ecg-brandkg-activity-7344293153945911298-BGye",
+    "https://de.linkedin.com/posts/verband-der-deutschen-federnindustrie-e.-v.-vdfi-_vdfi-fbtec-activity-7119618959670157313-aHlq",
+    "https://www.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Verband der Deutschen Federnindustrie - VDFI",
+   "results": [
+    "https://www.facebook.com/DerBDI/",
+    "https://www.facebook.com/isma.spring.world/",
+    "https://www.facebook.com/federnfabriksubtil/?locale=de_DE",
+    "https://www.facebook.com/stresstechrennerod/?locale=de_DE",
+    "https://www.facebook.com/WilhelmHesseGmbH/",
+    "https://www.facebook.com/VereinDeutscherIngenieure/",
+    "https://www.facebook.com/VDFFedern/albums/532312692228923/",
+    "https://www.facebook.com/engelhardtfedernfabrik/",
+    "https://www.facebook.com/VDFFedern/",
+    "https://www.facebook.com/WilhelmHesseGmbH/posts/am-22052025-trafen-wir-uns-in-diesem-jahr-in-heidelberg-zur-jahreshauptversammlu/1308952891238278/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI note 社長",
+   "results": [
+    "https://www.epo.org/en/boards-of-appeal/decisions/t191346eu1",
+    "https://www.federnverband.de/home/",
+    "https://www.lobbyregister.bundestag.de/suche/R003985",
+    "https://de.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "https://pieron.international/news/vorstandsmitglied-beim-verband-der-deutschen-federnindustrie-vdfi/",
+    "https://www.schnorr-group.com/en/company/memberships",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0142112306000818",
+    "https://www.instagram.com/federnverband/",
+    "https://en.wikipedia.org/wiki/Federation_of_German_Industries"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Verband der Deutschen Federnindustrie - VDFI X 投稿",
+   "results": [
+    "https://www.jst.go.jp/crds/kaigaikiji/20250210-2.html",
+    "https://www.nikkei.com/article/DGXZQOCB111J70R10C25A1000000/",
+    "https://news.tv-asahi.co.jp/news_international/articles/000396970.html",
+    "https://www.federnverband.de/",
+    "https://www.federnverband.de/kontakt/",
+    "https://pieron.international/news/vorstandsmitglied-beim-verband-der-deutschen-federnindustrie-vdfi/",
+    "https://www.linkedin.com/company/verband-der-deutschen-federnindustrie-e.-v.-vdfi-",
+    "https://www.instagram.com/federnverband/",
+    "https://www.fgw.de/vdfi-mitgliederversammlung/",
+    "https://www.mainz.de/en/verzeichnisse/vereinsverzeichnis/Verband_der_Deutschen_Daunen-_und_Federnindustrie_e.V"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

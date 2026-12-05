@@ -1,0 +1,1130 @@
+{
+ "name": "大日本塗料株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T04:40:15.515547+00:00",
+ "official_url": "https://www.dnt.co.jp/",
+ "identified_by": "search:ddgs:yahoo:大日本塗料",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1929（昭和4）年7月25日",
+    "url": "https://www.dnt.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "710名（連結：2,522名） （2026年3月31日現在）",
+    "url": "https://www.dnt.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "お問い合わせ",
+    "value": "各種お問い合わせページ お問い合わせフォーム",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "label": "各種お問い合わせページ",
+    "value": "お問い合わせフォーム",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "label": "サービスに関するお問い合わせ",
+    "value": "お電話 0800-600-9810 携帯電話 050-5816-9805",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "DNTの強み｜会社情報｜大日本塗料株式会社",
+    "url": "https://www.dnt.co.jp/company/advantage/",
+    "pass": 1
+   },
+   {
+    "quote": "日本電池(株)（現 (株)ジーエス・ユアサ コーポレーション）より分離独立し、鉛粉塗料株式会社として発足",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "横浜の旭ラッカー製造所を吸収合併し、横浜工場開設、社名を大日本塗料株式会社に改称",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京、大阪、京都各証券取引所に株式を上場",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "調色会社 大阪ＤＮＴサービス(株)、東京ディ・エヌ・ティサービス(株)、横浜デイ・エヌ・テイ・サービス(株)及び中部ディ・エヌ・ティ・サービス(株)をＤＮＴサービス(株)に吸収合併",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "販売会社 大日本塗料販売(株)、東京ケミカル(株)、大阪ケミカル(株)及び九州ケミカル(株)を吸収合併",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券所の市場区分の見直しにより、東京証券取引所の市場第一部からプライム市場に移行",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "〒144-0052 東京都大田区蒲田5-13-23 TOKYU REIT蒲田ビル8F",
+    "url": "https://www.dnt.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "〒144-0052 東京都大田区蒲田5-13-23 TOKYU REIT 蒲田ビル8F",
+    "url": "https://www.dnt.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "グループ企業｜会社情報｜大日本塗料株式会社",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "〒101-0054 東京都千代田区神田錦町2-9 コンフォール安田ビル5階",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "〒105-0014 東京都港区芝1-6-10 芝SIAビル6F",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "〒169-0051 東京都新宿区西早稲田3丁目17番20号 animo nishiwaseda II 4階",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "大日本塗料株式会社（導入：TIS株式会社）_2025導入事例 | JSUG -Japan SAP Users’ Group",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料、創業100周年に向けて基幹システムを刷新",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社（以下、大日本塗料）は、1929年の創業以来、塗料やインクの製造・販売を通じて日本社会を支えてきた",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "特に、過酷な環境下で金属をサビ（腐食）から守る「重防食」技術を強みとし、東京ゲートブリッジや本州四国連絡橋などの建造物にも同社の重防食塗料が採用されている",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、大日本塗料が最終的に選択したのが、TISが提案したSAP S/4HANAへの移行だった",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "TISの提案は、大日本塗料との長年の関係が反映された“一歩踏み込んだ”内容だったと佐々木氏は振り返る",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料は、2029年に創業100周年という大きな節目を迎える",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社｜導入事例｜デジタルアーツ株式会社",
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "pass": 3
+   },
+   {
+    "quote": "昭和4年創業の大日本塗料株式会社は、重防食や建材用など、さまざまな分野で活用される塗料の開発・製造を行う総合塗料メーカーです",
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "pass": 3
+   },
+   {
+    "quote": "直近では、東京スカイツリー®や東京ゲートブリッジなどの建造物にも同社の塗料が採用されており、長年の経験で培った確かな技術が活かされています",
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料が「i-FILTER」を採用したのは、2002年でした",
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "pass": 3
+   },
+   {
+    "quote": "「環境を守り、健康で快適な暮らしを創る」をテーマに塗料の開発から製造、販売までを一貫して行なう大日本塗料",
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "pass": 3
+   },
+   {
+    "quote": "他社に先駆けて開発した最も耐候性に優れたふっ素樹脂塗料で、耐久性の向上やVOC抑制・低減効果が高い「VフロンHB」は、東京スカイツリー®に採用されています",
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "pass": 3
+   },
+   {
+    "quote": "TIS、大日本塗料の基幹システム刷新を「SAP S/4HANA Cloud Private Edition」導入によって支援 | ニュースリリース | 2025年度 | ニュース | TISI株式会社",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "TIS、大日本塗料の基幹システム刷新を「SAP S/4HANA Cloud Private Edition」導入によって支援",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "TISインテックグループのTIS株式会社（本社：東京都新宿区、代表取締役社長：岡本 安史、以下：TIS）は、大日本塗料株式会社（本社：大阪府大阪市、代表取締役社長：里 隆幸、以下：大日本塗料）の基幹システム刷新を「SAP S/4HANA Cloud Private Edition",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料は1929年の創業以来、日本の産業や社会インフラを支える塗料メーカーとして発展してきました",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "特に重防食技術を強みとし、東京ゲートブリッジなど大型建造物にも重防食塗料が採用されています",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料は2008年からオンプレミス型のSAP ERP（ECC6.0）を基幹システムとして運用し、業界特有の商習慣に合わせた数多くのアドオン開発を積み重ねてきました",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料が開発・利用してきたERP資産を棚卸しし、「資産の有効活用と最適化」を両立する提案により、過去の投資を無駄にせず、将来の事業成長に対応できる基盤を実現できる点",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料とTISが密接に連携し、より効率的な業務フローの再設計を進めました",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社 取締役 常務執行役員 管理本部長 兼 財務部長",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社 管理本部 システム部 部長 理事",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社 管理本部 システム部 次長",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社 管理本部 システム部 専任部長",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業経営のコアとなるERPシステムを中心に、データドリブン経営、サプライチェーンマネジメント、ビジネスAIの高度利用など幅広い領域で日本のものづくり強化を支えています",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料グループは、「色と光で環境を彩る」をテーマに塗料事業、照明機器事業、蛍光色材事業を手掛けています",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "50年以上にわたり培ってきた業界知識やIT構築力で、日本・ASEAN地域の社会・お客さまと共創するITサービスを提供し、豊かな社会の実現を目指しています",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "TIS株式会社 企画本部 コーポレートコミュニケーション部 髙島/三輪",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "TIS株式会社 エンタープライズコンサルティング事業本部",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "#DNT - 大日本塗料株式会社 DNT-大日本塗料 DNTの塗料や塗装に関する技術を中心に、お役立ち情報をお届けします",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「トヨタミライドンプロジェクト」により、2024年３月15日東京ミッドタウン日比谷でお披露目された「TOYOTA Engineering Society MIRAIDON」（以下、「トヨタミライドン」と表記）のボディに、…",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "千葉県が主催する令和５年第１回公募「ちば千産技術・新技術」に大日本塗料の超低臭型室内用水性塗料「COZY PACK(コージーパック)」が選定されました",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県田原市に所在する鋼橋（歩道橋）改修工事に、大日本塗料の塩害環境向け高遮断塗装システム「タイエンダーシステム」の下塗塗料が採用されました",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "海に囲まれ四季を有する日本では多くの地域で塩害を被るにもかかわらず、橋梁をは…",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪市西区に所在する多目的ドーム球場「京セラドーム大阪」の観客席・手摺部の塗り替え工事に、大日本塗料の皮脂軟化対策水性塗料「アクアマリンタックレス」が採用されました",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大阪シティドームが運営する京セラドーム大阪は…",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本初の防食技術専門の研究施設「防食技術センター」がグッド・ペインティング・カラーで優秀賞を受賞",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "その後新井証券株式会社が買取り新井ビルとなる",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料（4611）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-4611",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料（4611）vs 東亞合成（4045）— 事業成長力を徹底比較する｜kabutabi",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料（4611）vs 東亞合成（4045）— 事業成長力を徹底比較する",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料は3月期決算",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料の「2026年3月期」は2025年4月〜2026年3月、東亞合成の「2025年12月期」は2025年1月〜12月を指します",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料の2026年3月期は、",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "両社とも東証プライム上場、日本基準・連結、東証33業種では「化学」に分類されます",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "（大日本塗料＝塗料メーカー、東亞合成＝化学品・高機能材料メーカー）",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "東京、大阪、京都各証券取引所に株式を上場",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ニッポ電機(株)がＪＡＳＤＡＱに株式を上場",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "照明機器の製造販売会社 ダイア蛍光(株)の株式を取得し、連結子会社化",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ニッポ電機(株)を株式交換により100％子会社化（ＪＡＳＤＡＱ上場廃止）",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "関西ペイント(株)の連結子会社である久保孝ペイント(株)との合弁会社ジャパンパウダー塗料製造(株)を設立",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ジャパンパウダー塗料製造(株)の株式を取得し100％子会社化",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "の株式50.10％を取得し連結子会社化",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "の全株式を取得し、連結子会社化",
+    "url": "https://www.dnt.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "両社とも東証プライム上場、日本基準・連結、東証33業種では「化学」に分類されます",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "グループは同社、子会社28社および関連会社6社で構成され、塗料、照明機器および蛍光色材等の製造・販売を主な事業としています",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Prolongacion Av. Juarez Sur 801-3 Colonia La Trinidad San Francisco. de Los Romo, Ags. Mexico c. p. 20300",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "オンプレミスとクラウドの両方を検討し、最終的に、インフラからSAP S/4HANAアプリケーションまでを一体で提供するSAPのクラウドサービス「SAP S/4HANA Cloud Private Edition」を利用することを決定した",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "TIS、大日本塗料の基幹システム刷新を「SAP S/4HANA Cloud Private Edition」導入によって支援 | ニュースリリース | 2025年度 | ニュース | TISI株式会社",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "TIS、大日本塗料の基幹システム刷新を「SAP S/4HANA Cloud Private Edition」導入によって支援",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "TISインテックグループのTIS株式会社（本社：東京都新宿区、代表取締役社長：岡本 安史、以下：TIS）は、大日本塗料株式会社（本社：大阪府大阪市、代表取締役社長：里 隆幸、以下：大日本塗料）の基幹システム刷新を「SAP S/4HANA Cloud Private Edition",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドサービスである「SAP S/4HANA Cloud Private Edition」の導入により、インフラ管理やバージョンアップ作業の負担軽減を実現するのと同時に、TISとSAP社とのコネクションとノウハウを活かすことで、従来と同等のサービスを実現できること",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "「SAP S/4HANA Cloud Private Edition」の導入プロセス",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "「SAP S/4HANA Cloud Private Edition」導入効果",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "本プロジェクトにおける「SAP S/4HANA Cloud Private Edition」の導入による効果は以下の通りです",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "SAP ERP（ECC6.0）の時代から、将来のデータ利活用を見据えて追加していたデータ項目が、「SAP S/4HANA Cloud Private Edition」移行により、良質なデータとして取り出しやすくなり、経営状況の可視化など全社的なDX推進が加速",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "38/25 Moo 5 Laem Chabang Industrial Estate, Sukhumvit Road, Tambol Tungsukla, Amphur Sriracha, Chonburi 20230 Thailand",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "PT. Shinto Paint Manufacturing Indonesia",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   },
+   {
+    "quote": "Kawasan Greenland International Industrial Center(GIIC) Blok CC No. 08 Deltamas Cikarang Pusat Bekasi, Indonesia",
+    "url": "https://www.dnt.co.jp/company/group/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "bsc_sales@ml.tis.co.jp",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "大日本塗料株式会社（導入：TIS株式会社）_2025導入事例 | JSUG -Japa... — その結果、大日本塗料が最終的に選択したのが、TISが提案したSAP S/4HANAへの移行だった。 「完成度が高く、使い勝手のよいアドオンの資産を有効活用しながら、発展性のあるものに切り替える提案をもらい、SAP S/4HANAを選択することとしました」（藤井氏）。",
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社｜導入事例｜デジタルアーツ株式会社TIS、大日本塗料の基幹システム刷新を「SAP S/4HANA Cloud Private Ed...大日本塗料、17年間稼働のSAP ERPを「S/4HANA Cloud」で刷新、業務を...大日本塗料株式会社投資家情報 | 大日本塗料株式会社 — 昭和4年創業の大日本塗料株式会社は、重防食や建材用など、さまざまな分野で活用される塗料の開発・製造を行う総合塗料メーカーです。直近では、東京スカイツリー®や東京ゲートブリッジなどの建造物にも同社の塗料が採用されており、長年の経験で培った確かな技術が活かされています。 大日本塗料が「i-FILTER」を採用したのは、2002年でした。管理本部システム部次長の藤井氏は、「受注などの業務を、まだFAX中心で行っていた頃の話です。当時すでにITが導入されており、色昧などの確認のため、サイズの大きい画",
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "pass": 3
+   },
+   {
+    "quote": "TIS、大日本塗料の基幹システム刷新を「SAP S/4HANA Cloud Private Ed... — Sep 30, 2025 · TISインテックグループのTIS株式会社（本社：東京都新宿区、代表取締役社長：岡本 安史、以下：TIS）は、大日本塗料株式会社（本社：大阪府大阪市、代表取締役社長：里 隆幸、以下：大日本塗料）の基幹システム刷新を「SAP S/4HANA Cloud Private Edition ※1」への ...",
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社 — 大日本塗料のオフィシャルサイトです。 構造物・重防食用塗料や建材用塗料を中心とした総合塗料メーカー。 企業情報、IR情報、商品情報、採用情報などを掲載しており、商品検索やセミナー予約を行うことが出来ます。",
+    "url": "https://www.dnt.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "投資家情報 | 大日本塗料株式会社 — Nov 17, 2026 · 大日本塗料の「投資家情報」のページです。経営情報、コーポレート・ガバナンス、業績・財務情報、株式情報、IRライブラリなどを掲載しています。大日本塗料は、構造物・重防食用塗料や建材用塗料を中心とした総合塗料メーカーです。",
+    "url": "https://www.dnt.co.jp/ir/",
+    "pass": 3
+   },
+   {
+    "quote": "「大日本塗料」の代理店16社 注目ランキング【2026年】| Metoree — 代理店注目ランキング導出方法について 代理店注目ランキングは、2026年12月時点での大日本塗料の代理店ページ内でのクリックシェアを基に算出しています。クリックシェアは、対象期間内の全企業の総クリック数を各企業のクリック数で割った値を指します。",
+    "url": "https://metoree.com/companies/18542/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "事業所一覧｜会社情報｜大日本塗料株式会社 — 事業所一覧のご案内。大日本塗料のオフィシャルサイトです。大日本塗料は塗料を通じて地球環境や資源を護り、皆様の豊かな暮らしの実現に貢献していきます。",
+    "url": "https://www.dnt.co.jp/company/office/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料 - Wikipedia — 大日本塗料 ... 大日本塗料株式会社 （だいにっぽんとりょう、 英: Dai Nippon Toryo Company,Limited[2]）は、 大阪府 大阪市 中央区 に本社を置く 日本 の総合塗料メーカー。 関西ペイント ・ 日本ペイント に次ぐ国内第3位。 重防食・ 建材 用 塗料 の最大手。",
+    "url": "https://ja.wikipedia.org/wiki/大日本塗料",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料 - 維基百科，自由的百科全書 — 現時為 三菱集團 旗下一分子塗料事業，而總部位於 大阪府 大阪市 此花區 西九條六丁目1番124號，而股份則在1949年5月於 東證 上市。 董事長和總裁為岩淺壽二郎。",
+    "url": "https://zh.wikipedia.org/zh-tw/大日本塗料",
+    "pass": 3
+   },
+   {
+    "quote": "#DNT - 大日本塗料株式会社 DNT-大日本塗料 DNTの塗料や塗装に関する... — May 27, 2019 · 橋梁向けに開発された防食塗料が、いま車輌分野でも活用されています。 一見すると異なる分野のように見えますが、両者に共通するのは“塩害”という厳しい腐食環境。 実は塩害は、橋梁や建築物だけでなく、車輌にも影響を及ぼしています…",
+    "url": "http://www.e-dnt.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Dai Nippon Toryo 大日本塗料 (4611): results, shareholders, filing... — Domestic paint coatings 78%, Lighting 11%, Oversea paint coatings 9% and Fluorescence pigment 1% of revenue segments, FY Mar 2026 Chemicals · FY ends March · Prime · 2,522 employees · dnt.co.jp",
+    "url": "https://japanfinsight.com/company/4611-dai-nippon-toryo",
+    "pass": 3
+   },
+   {
+    "quote": "業績・財務情報 | 大日本塗料株式会社 — 大日本塗料の「業績・財務情報」のページです。経営情報、コーポレート・ガバナンス、業績・財務情報、株式情報、IRライブラリなどを掲載しています。大日本塗料は、構造物・重防食用塗料や建材用塗料を中心とした総合塗料メーカーです。",
+    "url": "https://www.dnt.co.jp/ir/financial/",
+    "pass": 3
+   },
+   {
+    "quote": "業績ハイライト | 大日本塗料株式会社 — 大日本塗料の「業績ハイライト」のページです。経営情報、コーポレート・ガバナンス、業績・財務情報、株式情報、IRライブラリなどを掲載しています。大日本塗料は、構造物・重防食用塗料や建材用塗料を中心とした総合塗料メーカーです。",
+    "url": "https://www.dnt.co.jp/ir/financial/highlight/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料（4611）の会社業績 | IRBANK — Nov 9, 2026 · 大日本塗料（4611）の業績推移。売上高、営業利益、経常利益、純利益の推移をグラフと表で掲載。",
+    "url": "https://irbank.net/E00891/pl",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料 売上/利益/業績推移の決算グラフで経営分析 | グラフで決... — Aug 15, 2026 · 構造物・重防食用塗料や、建材用塗料を中心とした総合塗料メーカー、大日本塗料、2026年3月期までの通期本決算の、業績の推移や財務を紹介します。 東京証券取引所などの適時開示情報（上場企業など）、官報、WEBサイト上の電子公告などに（未上場企業など）、過去に公開された、財務諸表 ...",
+    "url": "https://gurafu.net/jpn/dai-nippon-toryo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "大日本塗料（4611）株価・今後の見通し・予想｜noteマネー 大日本塗料（4611）は買い？売り？投資家がnoteで書いた評価、値動きの分析、今後の動向などが集まっています。業績や関連ニュースもあわせて確認できます。",
+    "url": "https://note.com/tag/vm/investment_money/company-4611",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料（4611）vs 東亞合成（4045）— 事業成長力を徹底比較する Jul 31, 2026 · ただし収益性の指標では大日本塗料が上回ります。 実績ROE15.15%に対しPBR0.55倍という組み合わせは、指標だけを見れば非常に目を引きます。 「安定」なら東亞合成、「指標の歪み」なら大日本塗料 という構図です。",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "株主優待でクオカードをもらえる塗料メーカーの「大日本塗料」。利回... Jul 5, 2026 · 株主優待が届きました。 表紙の写真のクオカードです。 今回紹介する会社は大日本塗料株式会社（東証プライム：4611）です。 大日本塗料は構造物・重防食用塗料や建材用塗料を中心とした国内4位の塗料メーカーです。 塗料販売は国内が90%、海外が10%です。",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "【徹底解説】 ️ 橋やビルを守る！大日本塗料 (株)ってどんな会社？ 投... Mar 30, 2025 · 今日は、私たちの生活の様々な場所で活躍している「大日本塗料 (株)」について、詳しく解説していくよ！ 橋やビル、電車、それにみんなのお家にも、もしかしたら大日本塗料の技術が使われているかもしれないんだって！ ワクワクするね！",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "大日本塗料（4611）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-4611",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料（4611）vs 東亞合成（4045）— 事業成長力を徹底比較する｜kabutabi",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料（4611）vs 東亞合成（4045）— 事業成長力を徹底比較する",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "【橋を守る塗料と、半導体を支える化学品 ― 同じ「化学」に分類される2社の中身を分解する】",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "決算期が異なるため、両社の業績数値の直接比較は参考値としてお読みください。",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料の「2026年3月期」は2025年4月〜2026年3月、東亞合成の「2025年12月期」は2025年1月〜12月を指します。同じ市況を映した数字ではありません。",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "により売上高が前期比29.3%増となっています。これは事業そのものの伸びではなく、",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "を多く含みます。前期比の数字を読む際は必ずこの点を踏まえてください。",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "両社とも東証プライム上場、日本基準・連結、東証33業種では「化学」に分類されます。ただし",
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "pass": 3
+   },
+   {
+    "quote": "株主優待でクオカードをもらえる塗料メーカーの「大日本塗料」。利回りは悪くなくて割安です。中東情勢のマイナスを中国事業の売却のプラスで相殺してほしいですね｜公認会計士 山下章太",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "株主優待でクオカードをもらえる塗料メーカーの「大日本塗料」。利回りは悪くなくて割安です。中東情勢のマイナスを中国事業の売却のプラスで相殺してほしいですね",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "株主優待が届きました。表紙の写真のクオカードです。",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "今回紹介する会社は大日本塗料株式会社（東証プライム：4611）です。",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料は構造物・重防食用塗料や建材用塗料を中心とした国内４位の塗料メーカーです。塗料販売は国内が90%、海外が10%です。",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "この銘柄はクオカードが欲しかったので、株主優待目的で買いました。",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "さて、私の株主優待目的での投資スタンスは次のとおりです。",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "・少額投資なので株価の値上がりは期待しない",
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "pass": 3
+   },
+   {
+    "quote": "【徹底解説】🏗️ 橋やビルを守る！大日本塗料(株)ってどんな会社？💰 投資分析＆株価情報も！【2025年最新情報】｜gogocha",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   },
+   {
+    "quote": "【徹底解説】🏗️ 橋やビルを守る！大日本塗料(株)ってどんな会社？💰 投資分析＆株価情報も！【2025年最新情報】",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   },
+   {
+    "quote": "🎨 大日本塗料(株)ってどんな会社？徹底分析！🏢✨",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   },
+   {
+    "quote": "皆さん、こんにちは！今日は、私たちの生活の様々な場所で活躍している「大日本塗料(株)」について、詳しく解説していくよ！橋やビル、電車、それにみんなのお家にも、もしかしたら大日本塗料の技術が使われているかもしれないんだって！ワクワクするね！😊",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料(株)は、なんと1929年に「鉛粉塗料株式会社」としてスタートしたんだって！そして、1936年に今の「大日本塗料」という名前になったんだって。90年以上も続いている会社って、なんだかすごくない？😮 長い歴史の中で、色々なことがあったと思うけど、ずっと成長を続けているって、本当にすごいよね！",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料(株)は、みんなの生活に関わる様々な塗料を作っているんだ。",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   },
+   {
+    "quote": ": これは、橋とか鉄塔みたいな、社会のインフラを守るための特別な塗料だよ。「重防食のDNT」って呼ばれるくらい、この分野ではトップクラスなんだって！🏗️🗼",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   },
+   {
+    "quote": ": みんなが住んでいる家や、学校、オフィスビルなんかに使われる塗料だね。🏠🏫🏢",
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DNT 大日本塗料株式会社 on X: \"さきほど、社長あいさつが終わり、各... さきほど、社長あいさつが終わり、各々ご家族でステージをみたり社内見学中です！ 今回がご家族の方が職場の様子をみることができるはじめての機会です #御堂筋ランウェイ #大日本塗料",
+    "url": "https://x.com/dainippon_toryo/status/2124732497015853552",
+    "pass": 3
+   },
+   {
+    "quote": "DNT 大日本塗料株式会社 on X: \"今日もひえひえ〜 本社ひえティが4月... 今日もひえひえ〜 本社ひえティが4月デザインに変わりました！ 今週の水曜日は入社式です グループも含め、多くの新卒を迎える予定でさらに賑やかになりそうで楽しみです！ #大日本塗料",
+    "url": "https://x.com/dainippon_toryo/status/2038547530019967342",
+    "pass": 3
+   },
+   {
+    "quote": "DNT 大日本塗料株式会社 (@dainippon_toryo) / X 今日もひえひえ～ 本社およびNS滋賀サービスセンターで行われた取材の様子が、びわ湖放送「滋賀経済NOW」で放送されました📹 DNTの塗料事業を中心とした事業展開や、今年稼働したNS滋賀サービスセンター、そして創立100周年に向けた展望についてご紹介いただいています。",
+    "url": "https://x.com/dainippon_toryo",
+    "pass": 3
+   },
+   {
+    "quote": "DNT 大日本塗料株式会社 on X: \"今日もひえひえ～ 展示会出展のお知ら... 今日もひえひえ～ 展示会出展のお知らせです！ 当社は、9月30日（水）から10月2日（金）まで幕張メッセで開催される「第9回 塗料・塗装設備展」に出展します。",
+    "url": "https://x.com/dainippon_toryo/status/2104769385567265211",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料株式会社 代表取締役社長：里隆幸 新しい価値の創造を通じ... 【会長・社長】みんなのまとめ (@ceo_P_resident). 12 views. 大日本塗料株式会社 代表取締役社長：里隆幸 新しい価値の創造を通じて地球環境や資源を護り、社会の繁栄と豊かな暮らしの実現に貢献する総合塗料メーカーです。 #大日本塗料 #里隆幸",
+    "url": "https://x.com/ceo_P_resident/status/2074335901782610419",
+    "pass": 3
+   },
+   {
+    "quote": "DNT 大日本塗料株式会社 (@dainippon_toryo) / X 今日もひえひえ～ 本社およびNS滋賀サービスセンターで行われた取材の様子が、びわ湖放送「滋賀経済NOW」で放送されました📹 DNTの塗料事業を中心とした事業展開や、今年稼働したNS滋賀サービスセンター、そして創立100周年に向けた展望についてご紹介 ...",
+    "url": "https://x.com/dainippon_toryo",
+    "pass": 3
+   },
+   {
+    "quote": "DNT 大日本塗料株式会社 on X: \"社外取締役の八代様に投稿の引用いた... Nov 26, 2026 · 私が社外取締役を務めるDNT本社は、今年9月に引越しをして、各部署がワンフロアに集結しました。 とても開放的な空間で、まさに色がブレンドするように、コミュニケーションが活発になっているようです😊",
+    "url": "https://x.com/dainippon_toryo/status/2125852590978343331",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DNT 大日本塗料株式会社 | Osaka Osaka - FacebookDNT 大日本塗料株式会社 - こんにちは！ 大日本塗料の公式アカウント...DNT 大日本塗料株式会社 - . DNTは塗料だけじゃない！... | Facebook大日本塗料㈱ - FacebookDNT 大日本塗料株式会社 - . ／ 当社オリジナル色見本帳 公式キャラク...DNT 大日本塗料株式会社 - DNTでは年に4回、社内報を発行しています。...DNT 大日本塗料株式会社 - ／ コンピューターカラーマッチングシステ... どうしてもサッカーをするひえティを投稿したかった 私 私は塗料メーカーで働く広報デザイナー。 #皆さはワ ールドカップを見てますか？ ⚽️🏆 弊社公式キャラクターひえティ®にサッカーをさせて みました！ Apr 7, 2022 · こんにちは！ 大日本塗料の公式アカウントが開設",
+    "url": "https://www.facebook.com/dainippon.toryo.official/",
+    "pass": 3
+   },
+   {
+    "quote": "DNT 大日本塗料株式会社 - こんにちは！ 大日本塗料の公式アカウント... Apr 7, 2022 · こんにちは！ 大日本塗料の公式アカウントが開設されました。 塗装しているのは、弊社キャラクター『ひえティ』です！ DNTのロゴには「技術革新」を意味する『innovation』の『i』が含まれています。 コーポレートカラーは緑です。 DNTをぜひ覚えて下さい！ ...",
+    "url": "https://www.facebook.com/dainippon.toryo.official/posts/こんにちは大日本塗料の公式アカウントが開設されました塗装しているのは弊社キャラクターひえティですdntのロゴには技術革新を意味するinnovationのiが含ま/114467607878847/",
+    "pass": 3
+   },
+   {
+    "quote": "大日本塗料㈱ - Facebook 大日本塗料㈱",
+    "url": "https://www.facebook.com/pages/大日本塗料㈱/1526850687443443/",
+    "pass": 3
+   },
+   {
+    "quote": "DNT 大日本塗料株式会社 - DNTでは年に4回、社内報を発行しています。... Sep 17, 2025 · DNTでは年に4回、社内報を発行しています。 部書や制度の紹介を通して、DNTグループで働く人や仕事の魅力をたっぷり紹介。 社員にはもちろん、内定者にもお配りしています。 #DNT #大日本塗料 #ひえティ #塗料 #塗装 #社内報 #インナーブランディング",
+    "url": "https://www.facebook.com/dainippon.toryo.official/posts/dntでは年に4回社内報を発行しています部書や制度の紹介を通してdntグループで働く人や仕事の魅力をたっぷり紹介社員にはもちろん内定者にもお配りしていますdnt/766444619479565/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dnt.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnt.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnt.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnt.co.jp/company/advantage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnt.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnt.co.jp/company/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnt.co.jp/company/idea/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnt.co.jp/company/group/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jsug.org/2025casestudy/tis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daj.jp/bs/case/case29/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/18542/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%A1%97%E6%96%99",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%A1%97%E6%96%99",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-dnt.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanfinsight.com/company/4611-dai-nippon-toryo",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://irbank.net/E00891/pl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-4611",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/white_whale2025/n/n96b1f2256775",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dainippon_toryo/status/2124732497015853552",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dainippon_toryo/status/2038547530019967342",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dainippon_toryo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dainippon_toryo/status/2104769385567265211",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dainippon.toryo.official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dainippon.toryo.official/posts/こんにちは大日本塗料の公式アカウントが開設されました塗装しているのは弊社キャラクターひえティですdntのロゴには技術革新を意味するinnovationのiが含ま/114467607878847/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/大日本塗料㈱/1526850687443443/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dainippon.toryo.official/posts/dntでは年に4回社内報を発行しています部書や制度の紹介を通してdntグループで働く人や仕事の魅力をたっぷり紹介社員にはもちろん内定者にもお配りしていますdnt/766444619479565/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ceo_P_resident/status/2074335901782610419",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dainippon_toryo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dainippon_toryo/status/2125852590978343331",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大日本塗料",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大日本塗料",
+    "https://zh.wikipedia.org/wiki/大日本塗料",
+    "https://www.dnt.co.jp/",
+    "https://finance.yahoo.co.jp/quote/4611.T",
+    "https://www.wikiwand.com/ja/大日本塗料",
+    "https://www.dnt.co.jp/products/index.html",
+    "https://www.e-dnt.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大日本塗料 日本 導入",
+   "results": [
+    "https://www.jsug.org/2025casestudy/tis",
+    "https://www.daj.jp/bs/case/case29/",
+    "https://www.tisi.jp/news/2025/tis_news/20250930_1.html",
+    "https://www.dnt.co.jp/",
+    "https://www.dnt.co.jp/ir/",
+    "https://www.tisi.jp/casestudy/casestudy_179.html",
+    "https://it.impress.co.jp/articles/-/28435"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大日本塗料 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本ペイント",
+    "https://metoree.com/companies/18542/distributors/",
+    "https://www.dnt.co.jp/company/office/index.html",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dic-global.com/ja/",
+    "https://www.nipponpaint-holdings.com/company/group/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "大日本塗料 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大日本塗料",
+    "https://zh.wikipedia.org/zh-tw/大日本塗料",
+    "https://www.dnt.co.jp/",
+    "http://www.e-dnt.jp/",
+    "https://www.dnt.co.jp/english/",
+    "https://www.hnt-net.co.jp/",
+    "https://dainikka.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大日本塗料 manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "大日本塗料 white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "大日本塗料 founded funding employees revenue",
+   "results": [
+    "https://japanfinsight.com/company/4611-dai-nippon-toryo",
+    "https://www.dnt.co.jp/ir/financial/",
+    "https://www.dnt.co.jp/ir/financial/highlight/index.html",
+    "https://irbank.net/E00891/pl",
+    "https://gurafu.net/jpn/dai-nippon-toryo",
+    "https://edinetdb.jp/company/E00891/text",
+    "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大日本塗料",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-4611",
+    "https://note.com/kabutabi2000/n/n24726956bc7a",
+    "https://note.com/kkkkk3333/n/n83d2f8aaf66d",
+    "https://note.com/white_whale2025/n/n96b1f2256775",
+    "https://note.com/aikessanlab/n/nf883e748997a",
+    "https://note.com/unizou1127/n/n5a61027f55d1",
+    "https://note.com/cool_crane8627/n/n5414e54a4674"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大日本塗料",
+   "results": [
+    "https://x.com/dainippon_toryo/status/2124732497015853552",
+    "https://x.com/dainippon_toryo/status/2038547530019967342",
+    "https://x.com/dainippon_toryo",
+    "https://x.com/dainippon_toryo/status/2104769385567265211",
+    "https://x.com/dainippon_toryo/status/2105849452368134385",
+    "https://x.com/dainippon_toryo/status/2125852590978343331",
+    "https://x.com/dainippon_toryo/status/2107970516829286473"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大日本塗料",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大日本塗料",
+   "results": [
+    "https://www.facebook.com/dainippon.toryo.official/",
+    "https://www.facebook.com/dainippon.toryo.official/posts/こんにちは大日本塗料の公式アカウントが開設されました塗装しているのは弊社キャラクターひえティですdntのロゴには技術革新を意味するinnovationのiが含ま/114467607878847/",
+    "https://www.facebook.com/pages/大日本塗料㈱/1526850687443443/",
+    "https://www.facebook.com/dainippon.toryo.official/posts/dntでは年に4回社内報を発行しています部書や制度の紹介を通してdntグループで働く人や仕事の魅力をたっぷり紹介社員にはもちろん内定者にもお配りしていますdnt/766444619479565/",
+    "https://www.facebook.com/dainippon.toryo.official/posts/dntは塗料だけじゃない塗装メインクジェット印刷から生まれたdntデジタルコーティングシステムインクジェット印刷と塗装からなる複合塗膜により工業製品へ高意匠かつ/712714381519256/",
+    "https://www.facebook.com/dainippon.toryo.official/posts/当社オリジナル色見本帳公式キャラクターデザイン一社日本塗料工業会が発行する色見本帳2024年p版-塗料用標準色ポケット版のdntカラーチャートでは当社公式キャラ/908627985261227/",
+    "https://www.facebook.com/dainippon.toryo.official/posts/コンピューターカラーマッチングシステムdntuner調色時間の短編配合データの管理人材育成がこれ1台で何を入れるか悩む時代から機械を利用して悩まない時代へ熟練者/894215216702504/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大日本塗料 note 社長",
+   "results": [
+    "https://www.dnt.co.jp/ir/management/message/",
+    "https://kigyo-scope.jp/company/4611/ceo/",
+    "https://shachojp.com/p/dai-nippon-toryo",
+    "https://x.com/ceo_P_resident/status/2074335901782610419",
+    "https://the-shashi.com/tse/4611/ceo/",
+    "https://the-shashi.com/tse/4611/executives/",
+    "https://www.coatingmedia.com/online/a/post-459.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大日本塗料 X 投稿",
+   "results": [
+    "https://wolf-fun.secret.jp/?cmd=stock_detail&code=4611",
+    "https://www.dnt.co.jp/",
+    "https://x.com/dainippon_toryo",
+    "https://x.com/dainippon_toryo/status/2125852590978343331",
+    "https://www.instagram.com/p/DRTiTptk58x/",
+    "https://www.facebook.com/dainippon.toryo.official/posts/公式xアカウント再始動キャンペーン弊社公式xdnt-大日本料株式会社dainippon_toryoで再始動キャンペーンを行っておりますxは皆様とコミュニケーショ/820765854047441/",
+    "https://www.instagram.com/reel/DaCfnGryAVg/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部26頁・検索13回）"
+ }
+}

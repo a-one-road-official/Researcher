@@ -8,16 +8,8 @@
  ],
  "context": "手法・業種",
  "kind": "market",
- "researched_at": "2026-12-02T18:54:52.366210+00:00",
+ "researched_at": "2026-12-05T03:52:41.637492+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "Older contracts, filings, internal databases and CRM exports often carry a four-digit SIC field that nobody ever migrated.",
-    "url": "https://bizminer.com/naics-vs-sic/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "The one-to-many pattern is where mistakes creep in. If you convert 1,000 records by taking the first listed match, you will misclassify some of them, and any benchmark built on that list will be a blend of the wrong peers.",
@@ -32,15 +24,37 @@
     "first_seen": "2026-12-02"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Describe your ideal prospects. Our team will identify the right NAICS/SIC scope, estimate available counts, and help keep your business or email list precisely targeted.",
-    "url": "https://siccode.com/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "実例": [
+   {
+    "quote": "For example, under SIC, a company that builds software and another that just resells software licenses might get lumped together. But with NAICS, they are correctly separated because their production processes, writing code versus managing distribution channels, are worlds apart.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ", for example, will likely face higher insurance premiums or stricter loan terms than a dental office under",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "is an example output object, not JSON Schema; read",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Here's an example in TypeScript using the Context.dev SDK:",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "But for internal use, like segmenting customers for a marketing campaign or doing deep-dive analytics, assigning secondary NAICS codes for other revenue streams gives you a much clearer picture. For example, a software company that also does consulting work would have its primary code for software development and a secondary one for consulting.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "A practical example: two companies that make similar goods but sell to different customers could sit apart in SIC and sit together in NAICS, because NAICS looks at how they produce rather than whom they serve. For benchmarking, that is usually what you want. You are comparing cost structures and margins, and those follow the production process.",
     "url": "https://bizminer.com/naics-vs-sic/",
@@ -96,7 +110,87 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Describe your ideal prospects. Our team will identify the right NAICS/SIC scope, estimate available counts, and help keep your business or email list precisely targeted.",
+    "url": "https://siccode.com/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "Franchise Territory Analysis Data: What to Gather and How to Check It",
+    "url": "https://bizminer.com/naics-vs-sic/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Market Data Quality: How to Judge It Before You Rely on It",
+    "url": "https://bizminer.com/naics-vs-sic/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "SIC was a product of its time, a framework designed for a manufacturing-centric economy. But as service and tech companies exploded onto the scene, its limitations became glaringly obvious. The system just couldn't keep up.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A Modern Framework for a Modern Economy",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "This fundamental shift groups businesses with similar operational processes together, giving us a much sharper and more logical view of the economy. It’s a flexible framework that can actually accommodate new industries without needing a total rewrite every few years. The official changeover happened in",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ", marking a huge step forward for economic analysis.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ", a big step up from SIC's roughly",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "still pop up in commercial databases, their foundations are worlds apart. NAICS offers a more logical, detailed, and relevant framework for making sense of today’s interconnected economy, making it the clear winner for almost any modern application.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". This simple step cuts through the noise, eliminates irrelevant leads, and saves a massive amount of time and resources. Your campaign ROI shoots up because you're having direct conversations with qualified buyers, not shouting into a crowd.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Find and Validate Industry Codes",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "But the real world is messy. Countless commercial databases, financial platforms, and legacy internal systems are still built on the SIC framework. So while NAICS is the right move for the future, you often can't just flip a switch. You'll likely need to speak both languages to keep things running smoothly.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "strategy. You start by identifying a company's correct NAICS code and then find its closest SIC equivalent. A perfect one-to-one translation isn't always possible given the deep structural differences, but this method lets you operate in a NAICS-first world while still feeding legacy systems the data they need.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "NAICS vs. SIC Codes: Differences and How to Convert",
     "url": "https://bizminer.com/naics-vs-sic/",
@@ -169,13 +263,69 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "These codes are working behind the scenes whether you're applying for a loan, filing taxes, or building a B2B marketing list. They apply to all kinds of business structures, from massive corporations down to a single sole proprietorship.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The switch from the Standard Industrial Classification (SIC) system to the North American Industry Classification System (NAICS) wasn't just a minor update. It was a complete overhaul, driven by the simple fact that the economy had outgrown its old filing cabinet. By the early 1990s, the SIC system, last touched up in",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Ask Answers for publicly documented codes, prefer authoritative filings, and return empty arrays when evidence is unavailable. Verify the cited classification and business entity before storing it.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "'Find publicly documented NAICS and SIC codes for Stripe (stripe.com). Prefer official filings. Return empty arrays if no code is supported by a source; do not guess.'",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "\"Prefer official filings. Return empty arrays if no code is supported \"",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "can feel like choosing between a rotary phone and a smartphone. For any new project, government filing, or modern data analysis, the choice is clear:",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "You’ll see them pop up all the time in the private sector. Think older commercial databases, financial reporting tools, and legacy marketing lists that never got around to a full migration. Many companies hang onto their SIC codes just to stay compatible with these systems. For any new project, government filing, or modern data analysis, however, NAICS is the only way to go.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ", which should represent its largest source of revenue. This is the one that matters for things like government contracts and tax filings.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Older contracts, filings, internal databases and CRM exports often carry a four-digit SIC field that nobody ever migrated.",
+    "url": "https://bizminer.com/naics-vs-sic/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/tsunobuchi/n/nfb7c63168311",
+    "url": "https://note.com/wish11_11/n/nf03892fd8560",
     "status": "ok",
     "method": "http"
    },
@@ -185,67 +335,27 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kokonoe_cluture/n/n879e1d346125",
+    "url": "https://note.com/agile_skink5303/n/n2990375cda25",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/wish11_11/n/nf03892fd8560",
+    "url": "https://note.com/jigyouka_ryuto/n/n6faff1555e94",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/misaki_ai_work/n/n35e0f5daefad",
+    "url": "https://note.com/gtminami/n/nff5efed7b37f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tsunobuchi/n/nfb921e361805",
+    "url": "https://note.com/gtminami/n/n480ceb92fa69",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sier_recruit/n/n8cfa456d7da8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/taipa_shukatsu/n/nb36462ac3fa6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://campus.doda.jp/career/company/000024.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/brainy_alpaca591/n/n916614404db8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/gmf_plus/n/n8dfdd8b98c25",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/taipa_shukatsu/n/n2b87d568a0e9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/classifications/terms/10",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://usonar.co.jp/blog/6255.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://stripe.com/jp/guides/merchant-category-codes",
+    "url": "https://note.com/tsunobuchi/n/ne332b05845bb",
     "status": "ok",
     "method": "http"
    },
@@ -255,7 +365,37 @@
     "method": "http"
    },
    {
+    "url": "https://www.help-note.com/hc/ja/articles/40819201911577-%E8%87%AA%E5%88%86%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%8C%E3%81%A9%E3%81%AE%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E3%81%AB%E5%88%86%E9%A1%9E%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%84-%E5%88%86%E9%A1%9E%E3%81%95%E3%82%8C%E3%82%8B%E5%9F%BA%E6%BA%96%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tsr-net.co.jp/service/detail/grs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://stella-sr.jp/joseikintopics/%E3%82%A6%E3%83%81%E3%81%AF%E4%BD%95%E6%A5%AD%EF%BC%81%EF%BC%9F%E7%94%A3%E6%A5%AD%E5%88%86%E9%A1%9E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://stripe.com/jp/guides/merchant-category-codes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usonar.co.jp/blog/6255.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zelojapan.com/lawsquare/64916",
     "status": "ok",
     "method": "http"
    },
@@ -265,19 +405,34 @@
     "method": "http"
    },
    {
-    "url": "https://stgy-souzoku.com/industry-classification/",
+    "url": "https://kokusaibiz.org/column/%E8%BC%B8%E5%87%BAhs%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E8%AA%BF%E3%81%B9%E6%96%B9%EF%BD%9C%E5%93%81%E7%9B%AE%E5%88%86%E9%A1%9E%E3%81%AE%E6%89%8B%E9%A0%86%E3%81%A8%E6%B3%A8%E6%84%8F%E7%82%B9%E3%80%90/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.tdb.co.jp/lineup/pdf/tic.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/ISIC_Rev_4_publication_Japanese.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://stgy-souzoku.com/industry-classification/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ec-rider.net/b2bec/manufacturing-btob-ec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/classifications/terms/10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/R05koumokusetsumei.html",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://tax.prime-partners.co.jp/%E6%97%A5%E6%9C%AC%E7%94%A3%E6%A5%AD%E5%88%86%E9%A1%9E%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%AB%EF%BC%9F%E8%AA%BF%E3%81%B9%E6%96%B9%E3%82%84%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E3%81%AE%E6%B4%BB%E7%94%A8/",
@@ -286,11 +441,6 @@
    },
    {
     "url": "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/R05index.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.hellowork.mhlw.go.jp/info/industry_list01.html",
     "status": "ok",
     "method": "http"
    },
@@ -305,23 +455,23 @@
     "method": "http"
    },
    {
-    "url": "https://www.naics.com/what-is-a-naics-code/",
+    "url": "https://www.naics.com/everything-sic/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://dor.wa.gov/about/statistics-reports/sic-and-naics-codes",
+    "url": "https://libguides.babson.edu/industries/naics",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://libguides.astate.edu/industrycodes",
+    "url": "https://siccode.com/industry-intelligence-center/business-lists-marketing-intelligence/top-10-industries-using-sic-naics-codes-for-market-research",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.investopedia.com/articles/investing/111214/sic-vs-naic-introduction-industry-classification-codes.asp",
-    "status": "http_403",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -330,16 +480,16 @@
   {
    "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） site:note.com",
    "results": [
-    "https://note.com/tsunobuchi/n/nfb7c63168311",
-    "https://note.com/tsunobuchi/n/n7346415104f8",
-    "https://note.com/kokonoe_cluture/n/n879e1d346125",
     "https://note.com/wish11_11/n/nf03892fd8560",
-    "https://note.com/misaki_ai_work/n/n35e0f5daefad",
-    "https://note.com/tsunobuchi/n/nfb921e361805",
-    "https://note.com/tsunobuchi/n/n45e497364610",
-    "https://note.com/kagawatomo/n/ne75c384346f7",
-    "https://note.com/tsunobuchi/n/n72afd8ef5601",
-    "https://note.com/tsunobuchi/n/n037e5cd3ee54"
+    "https://note.com/tsunobuchi/n/n7346415104f8",
+    "https://note.com/agile_skink5303/n/n2990375cda25",
+    "https://note.com/jigyouka_ryuto/n/n6faff1555e94",
+    "https://note.com/gtminami/n/nff5efed7b37f",
+    "https://note.com/gtminami/n/n480ceb92fa69",
+    "https://note.com/s_line/n/nc5888290ad39",
+    "https://note.com/tsunobuchi/n/n037e5cd3ee54",
+    "https://note.com/tsunobuchi/n/ne332b05845bb",
+    "https://note.com/kenji_tocho/n/n4d13a249425f"
    ],
    "engines": [
     "ddgs:google",
@@ -350,174 +500,56 @@
   {
    "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） note",
    "results": [
-    "https://note.com/sier_recruit/n/n8cfa456d7da8",
     "https://note.com/wish11_11/n/nf03892fd8560",
-    "https://note.com/taipa_shukatsu/n/nb36462ac3fa6",
-    "https://campus.doda.jp/career/company/000024.html",
-    "https://note.com/brainy_alpaca591/n/n916614404db8",
-    "https://note.com/gmf_plus/n/n8dfdd8b98c25",
-    "https://note.com/taipa_shukatsu/n/n2b87d568a0e9",
+    "https://note.com/gtminami/n/n480ceb92fa69",
+    "https://note.com/tsunobuchi/n/ne332b05845bb",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/contact.htm",
+    "https://www.help-note.com/hc/ja/articles/40819201911577-%E8%87%AA%E5%88%86%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%8C%E3%81%A9%E3%81%AE%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E3%81%AB%E5%88%86%E9%A1%9E%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%84-%E5%88%86%E9%A1%9E%E3%81%95%E3%82%8C%E3%82%8B%E5%9F%BA%E6%BA%96%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://www.tsr-net.co.jp/service/detail/grs.html",
+    "https://stella-sr.jp/joseikintopics/%E3%82%A6%E3%83%81%E3%81%AF%E4%BD%95%E6%A5%AD%EF%BC%81%EF%BC%9F%E7%94%A3%E6%A5%AD%E5%88%86%E9%A1%9E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
     "https://www.buffett-code.com/",
-    "https://note.com/tag/%E5%93%81%E7%9B%AE%E5%88%86%E9%A1%9E"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） やり方",
-   "results": [
-    "https://www.e-stat.go.jp/classifications/terms/10",
-    "https://usonar.co.jp/blog/6255.html",
-    "https://stripe.com/jp/guides/merchant-category-codes",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/contact.htm",
-    "https://stella-sr.jp/joseikintopics/%E3%82%A6%E3%83%81%E3%81%AF%E4%BD%95%E6%A5%AD%EF%BC%81%EF%BC%9F%E7%94%A3%E6%A5%AD%E5%88%86%E9%A1%9E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
-    "http://soei-tax.jp/15917711212011",
-    "https://www.mhlw.go.jp/file/06-Seisakujouhou-11300000-Roudoukijunkyokuanzeneiseibu/0000190326.pdf",
-    "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/ISIC_Rev_4_publication_Japanese.pdf",
-    "https://stgy-souzoku.com/industry-classification/",
-    "https://tax.prime-partners.co.jp/日本産業分類ってなに？調べ方や補助金での活用/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） 事例",
-   "results": [
-    "https://www.e-stat.go.jp/classifications/terms/10",
-    "https://usonar.co.jp/blog/6255.html",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/contact.htm",
-    "http://soei-tax.jp/15917711212011",
-    "https://stgy-souzoku.com/industry-classification/",
-    "https://stella-sr.jp/joseikintopics/%E3%82%A6%E3%83%81%E3%81%AF%E4%BD%95%E6%A5%AD%EF%BC%81%EF%BC%9F%E7%94%A3%E6%A5%AD%E5%88%86%E9%A1%9E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
-    "https://www.tdb.co.jp/lineup/pdf/tic.pdf",
-    "https://stripe.com/jp/guides/merchant-category-codes",
-    "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/ISIC_Rev_4_publication_Japanese.pdf",
-    "https://tax.prime-partners.co.jp/日本産業分類ってなに？調べ方や補助金での活用/"
+    "https://note.com/fc_databank/n/n3a275144b250",
+    "https://note.com/tsujike/n/nc349561cc3ae"
    ],
    "engines": [
     "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "industry research define scope classification codes NAICS SIC methodology",
-   "results": [
-    "https://libguides.bentley.edu/industryresearch/SIC-NAICS",
-    "https://bizminer.com/naics-vs-sic/",
-    "https://www.naics.com/what-is-a-naics-code/",
-    "https://dor.wa.gov/about/statistics-reports/sic-and-naics-codes",
-    "https://libguides.astate.edu/industrycodes",
-    "https://www.investopedia.com/articles/investing/111214/sic-vs-naic-introduction-industry-classification-codes.asp",
-    "https://docs.lusha.com/user-guide/shared/filters/sic-and-naics-filters",
-    "https://siccode.com/page/naics-classification-methodology",
-    "https://guides.loc.gov/industry-research/classification-naics",
-    "https://siccode.com/industry-intelligence-center/data-accuracy-ai-alignment/our-classification-methodology-siccode-com"
-   ],
-   "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
   },
   {
-   "query": "site:note.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
+   "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） やり方",
    "results": [
-    "https://note.com/wish11_11/n/nf03892fd8560",
-    "https://note.com/tsunobuchi/n/n7346415104f8",
-    "https://note.com/agile_skink5303/n/n2990375cda25",
-    "https://note.com/jigyouka_ryuto/n/nd4c49d7e8c38",
-    "https://note.com/gtminami/n/nff5efed7b37f",
-    "https://note.com/gtminami/n/n480ceb92fa69",
-    "https://note.com/tsunobuchi/n/n037e5cd3ee54",
-    "https://note.com/ano_insight/n/nb39fac38286f",
-    "https://note.com/s_line/n/nc5888290ad39",
-    "https://note.com/kenji_tocho/n/n4d13a249425f"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
-   "results": [
-    "https://x.com/gagarot200/article/2087778152630382789",
-    "https://x.com/__SatoshiSsSs__/article/2112485303923737004",
-    "https://x.com/shota7180/status/2088098521430073500",
-    "https://x.com/faxdmya",
-    "https://x.com/shota7180/status/2123260403493081341",
-    "https://x.com/MakeAI_CEO/article/2080166594915742012",
-    "https://x.com/deskrex",
-    "https://x.com/okikusan_public/status/2124073392253153507",
-    "https://x.com/harisuke_ai/article/2094702616685273158",
-    "https://x.com/aitech_komoriya/status/2084180081564684356"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:linkedin.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
-   "results": [
-    "https://www.linkedin.com/pulse/ai%E3%81%AF%E8%A8%80%E8%91%89%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B%E3%81%A7%E3%81%AF%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AF%E3%81%AA%E3%81%9C%E5%8B%95%E3%81%91%E3%81%AA%E3%81%84vla%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF%E3%82%92rt-1fast%CF%800%E3%81%A7%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F-%E5%A8%9C%E4%BB%81-naren-%E5%8C%85-bao-gsg2c",
-    "https://www.linkedin.com/company/hrait-inc",
-    "https://jp.linkedin.com/in/soichiro-ishida-a6866b359/ja",
-    "https://jp.linkedin.com/pulse/metrics-director-qa-testrigor-igqkf?tl=ja",
-    "https://jp.linkedin.com/pulse/we-turned-300-hours-sales-calls-brain-does-10-work-30-jacob-dietle-ere7e?tl=ja",
-    "https://jp.linkedin.com/in/masayoshi-kawamura-a0151733",
-    "https://jp.linkedin.com/in/anhuioss/zh-cn",
-    "https://jp.linkedin.com/pulse/from-data-action-how-ai-changing-pharma-dimitrije-jankovic-gardner-q42be?tl=ja",
-    "https://ca.linkedin.com/in/yushinjo/en",
-    "https://jp.linkedin.com/pulse/how-run-ai-models-agents-locally-without-losing-control-lundblad-ihrye?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:facebook.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
-   "results": [
-    "https://www.facebook.com/100036867204344/?locale=gl_ES",
-    "https://www.facebook.com/groups/1052659918147632/posts/28983199424666973/",
-    "https://www.facebook.com/groups/aiacademy.jp/",
-    "https://www.facebook.com/VUC2021/",
-    "https://www.facebook.com/PROCLASSpage/",
-    "https://www.facebook.com/100064847044994/posts/日経テレコンneeds業種分類は企業の商品製品サービスなど現在の産業構造にマッチさせた日経needs独自の業種分類です約550種の業種をもとに企業の発掘や企業分/1538549616500955/",
-    "https://www.facebook.com/excel.sozoku/posts/令和7年分の取引相場のない株式の価額を類似業種比準方式で評価する場合の業種目分類が６月16日に国税庁から公表されましたそれによりますといくつかの業種目に削除と追/1184603956805949/",
-    "https://www.facebook.com/100088886342216/posts/舞台技術サービス事業日本標準産業分類承認の件第14回日本標準産業分類改正令和6年4月1日施行において舞台技術スタッフを指す産業分類番号として大分類n-生活関連サ/224951593811051/",
-    "https://www.facebook.com/yiruei.factorydoctor/photos/erp-品號編碼的分類秘訣讓你不再為庫存混亂而痛苦很多人導入-erp-時最頭痛的其實不是軟體操作而是最一開始的品號到底要怎麼編如果還在用毫無意義的流水號那後期的/1504048545079401/",
-    "https://www.facebook.com/taxgym/posts/除雪作業は消費税簡易区分は第何種か凄い雪ですね山形ですと冬は除雪業というサービスがありますロード店の広大な駐車場や店前の除雪や町内会の除雪等を行いますさて除雪作/673776865998722/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 11
-  },
-  {
-   "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） note 社長",
-   "results": [
-    "https://note.com/s_line/n/nec1d67dac47d",
-    "https://note.com/taxcom/n/nfd5fbf9b981b",
-    "https://note.com/comix_ceo162230/n/nc33624e41cfd",
-    "https://note.com/s_line/n/n48579f1aed94",
-    "https://note.com/s_line/n/nc5888290ad39",
-    "https://www.riskmonster.co.jp/study/sinsa-note/",
-    "https://note.com/toshizo2024ip/n/nd7e716b2a72f",
-    "https://www.buffett-code.com/",
+    "https://stripe.com/jp/guides/merchant-category-codes",
+    "https://usonar.co.jp/blog/6255.html",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/contact.htm",
+    "https://zelojapan.com/lawsquare/64916",
+    "https://stella-sr.jp/joseikintopics/%E3%82%A6%E3%83%81%E3%81%AF%E4%BD%95%E6%A5%AD%EF%BC%81%EF%BC%9F%E7%94%A3%E6%A5%AD%E5%88%86%E9%A1%9E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
     "http://soei-tax.jp/15917711212011",
-    "https://note.com/tsujike/n/nc349561cc3ae"
+    "https://kokusaibiz.org/column/%E8%BC%B8%E5%87%BAhs%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E8%AA%BF%E3%81%B9%E6%96%B9%EF%BD%9C%E5%93%81%E7%9B%AE%E5%88%86%E9%A1%9E%E3%81%AE%E6%89%8B%E9%A0%86%E3%81%A8%E6%B3%A8%E6%84%8F%E7%82%B9%E3%80%90/",
+    "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/ISIC_Rev_4_publication_Japanese.pdf",
+    "https://rakurip.com/ec/rakuten-kataban-jan/",
+    "https://www.e-stat.go.jp/classifications/terms/10"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） 事例",
+   "results": [
+    "https://usonar.co.jp/blog/6255.html",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/contact.htm",
+    "https://stgy-souzoku.com/industry-classification/",
+    "http://soei-tax.jp/15917711212011",
+    "https://stella-sr.jp/joseikintopics/%E3%82%A6%E3%83%81%E3%81%AF%E4%BD%95%E6%A5%AD%EF%BC%81%EF%BC%9F%E7%94%A3%E6%A5%AD%E5%88%86%E9%A1%9E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "https://stripe.com/jp/guides/merchant-category-codes",
+    "https://ec-rider.net/b2bec/manufacturing-btob-ec/",
+    "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/ISIC_Rev_4_publication_Japanese.pdf",
+    "https://zelojapan.com/lawsquare/64916",
+    "https://www.e-stat.go.jp/classifications/terms/10"
    ],
    "engines": [
     "ddgs:google",
@@ -526,10 +558,128 @@
    "n_hits": 16
   },
   {
+   "query": "industry research define scope classification codes NAICS SIC methodology",
+   "results": [
+    "https://libguides.bentley.edu/industryresearch/SIC-NAICS",
+    "https://bizminer.com/naics-vs-sic/",
+    "https://www.naics.com/everything-sic/",
+    "https://libguides.babson.edu/industries/naics",
+    "https://siccode.com/industry-intelligence-center/business-lists-marketing-intelligence/top-10-industries-using-sic-naics-codes-for-market-research",
+    "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "https://www.investopedia.com/articles/investing/111214/sic-vs-naic-introduction-industry-classification-codes.asp",
+    "https://guides.loc.gov/industry-research/classification-sic",
+    "https://csulb.libguides.com/blogs/mgmt/business-research/how-to-use-naics-codes-for-industry-research"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
+   "results": [
+    "https://note.com/wish11_11/n/nf03892fd8560",
+    "https://note.com/tsunobuchi/n/n7346415104f8",
+    "https://note.com/agile_skink5303/n/n2990375cda25",
+    "https://note.com/gtminami/n/nff5efed7b37f",
+    "https://note.com/gtminami/n/n480ceb92fa69",
+    "https://note.com/s_line/n/nc5888290ad39",
+    "https://note.com/tsunobuchi/n/n037e5cd3ee54",
+    "https://note.com/kenji_tocho/n/n4d13a249425f",
+    "https://note.com/comix_ceo162230/n/n4e3b9da8d25c",
+    "https://note.com/jigyouka_ryuto/n/nd4c49d7e8c38"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
+   "results": [
+    "https://x.com/faxdmya",
+    "https://x.com/gagarot200/article/2087778152630382789",
+    "https://x.com/__SatoshiSsSs__/article/2112485303923737004",
+    "https://x.com/daifukujinji/article/2099417747637866710",
+    "https://x.com/shota7180/status/2088098521430073500",
+    "https://x.com/ai_ai_ailover/status/2119419881594749435",
+    "https://x.com/shota7180/status/2123260403493081341",
+    "https://x.com/SE_bizzine",
+    "https://x.com/MakeAI_CEO/article/2078387411843711148",
+    "https://x.com/okikusan_public/status/2124073392253153507"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
+   "results": [
+    "https://www.linkedin.com/help/recruiter/answer/a1421501/recruiter-talent-insights-?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a770133?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a186117/talent-insights-?lang=ja",
+    "https://www.linkedin.com/help/recruiter/answer/a411179?lang=ja-JP",
+    "https://www.linkedin.com/help/recruiter/answer/a417339?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a595160?lang=ja",
+    "https://www.linkedin.com/help/recruiter/answer/a524335?lang=ja-JP",
+    "https://www.linkedin.com/company/hrait-inc",
+    "https://www.linkedin.com/help/linkedin/answer/a720019",
+    "https://www.linkedin.com/help/linkedin/answer/a545636?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）",
+   "results": [
+    "https://ja-jp.facebook.com/business/help/726389026372510",
+    "https://ja-jp.facebook.com/business/help/lookalikes",
+    "https://ja-jp.facebook.com/business/help/windows/483483305064791",
+    "https://ja-jp.facebook.com/business/help/539680519386145",
+    "https://www.facebook.com/groups/280993058608704/",
+    "https://ja-jp.facebook.com/business/help/628699626139328",
+    "https://www.facebook.com/100089902342003/posts/claude11%E6%9C%88%E3%81%AB10%E5%80%8B%E3%82%82%E6%A9%9F%E8%83%BD%E3%81%8C%E5%A2%97%E3%81%88%E3%81%A6%E3%81%BE%E3%81%97%E3%81%9F-%E8%B3%AA%E5%95%8F%E3%81%AB%E7%AD%94%E3%81%88%E3%81%A6%E3%82%82%E3%82%89%E3%81%86%E3%81%A0%E3%81%91%E3%81%AE%E9%81%93%E5%85%B7%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%82%8911%E6%9C%88%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%A7%E4%BB%95%E4%BA%8B%E3%81%AE%E9%81%93%E5%85%B7%E3%81%8C%E4%B8%80%E6%B0%97%E3%81%AB10%E5%80%8B%E5%A2%97%E3%81%88%E3%81%BE%E3%81%97%E3%81%9F%E5%A4%A7%E4%BA%8B%E3%81%AA%E3%81%AE%E3%81%AF%E5%85%A8%E9%83%A8%E3%82%92%E8%A6%9A%E3%81%88%E3%82%8B/1149264004747000/",
+    "https://www.facebook.com/groups/1052659918147632/posts/28983199424666973/",
+    "https://www.facebook.com/100089902342003/posts/%E7%B7%8A%E6%80%A5%E4%BA%8B%E6%85%8B%E3%81%A7%E3%81%99%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%AE%E7%AC%AC%E4%BA%8C%E6%B3%A2%E3%81%9D%E3%81%AE%E6%BA%96%E5%82%99%E7%B5%82%E3%82%8F%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B-%E6%95%B0%E5%AD%97%E3%81%AE%E6%84%8F%E5%91%B3%E3%81%AF%E3%81%93%E3%81%86%E3%81%A7%E3%81%99%E6%8E%A2%E3%81%99%E5%81%B4%E3%81%AF%E9%80%9F%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%A7%E3%82%82%E7%9B%B4%E3%81%99%E5%81%B4%E3%81%AF%E8%BF%BD%E3%81%84%E3%81%A4%E3%81%84%E3%81%A6%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93-%E3%81%9D%E3%81%97%E3%81%A6%E7%AC%AC%E4%BA%8C%E6%B3%A2%E3%81%AF%E6%BC%8F%E6%B4%A9%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE/1149395251400542/",
+    "https://www.facebook.com/VUC2021/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） note 社長",
+   "results": [
+    "https://note.com/hitoriclaude/n/na85faab9762b",
+    "https://note.com/s_line/n/nec1d67dac47d",
+    "https://note.com/comix_ceo162230/n/nb324fc4acd5f",
+    "https://note.com/comix_ceo162230/n/ne58224588fcb",
+    "https://note.com/comix_ceo162230/n/n7ab5479bf3a1",
+    "https://note.com/kurolab_works/n/nb6c76e9ab640",
+    "https://note.com/shun8989/n/n559cdce0253c",
+    "https://mco-ai.com/insights/matsumoto-ai-workflow",
+    "https://www.e-stat.go.jp/classifications/terms/10",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/contact.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
    "query": "業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131） X 投稿",
    "results": [
     "https://coeteco.jp/articles/13597",
-    "https://help.x.com/ja/using-x/x-advanced-search",
+    "https://x.com/satotin_yusuke/article/2105295469178155517",
     "https://www.navicus.jp/column/xcommand_241213/",
     "https://www.ajsa.or.jp/kentei/sns/x/x-get-recommended.html",
     "https://www.kwm.co.jp/blog/twitter-search-command/",
@@ -549,18 +699,18 @@
    "query": "industry research define scope classification codes NAICS SIC methodology site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/industry-classification-naics-codes-building-business-latoya-wzbpc",
-    "https://www.linkedin.com/posts/joelcollindemers_your-category-strategies-are-only-as-good-activity-7407783156415635457-d54Z",
-    "https://www.linkedin.com/in/chandrikakaul",
-    "https://www.linkedin.com/in/robgiglio",
-    "https://www.linkedin.com/in/kkalyanam",
-    "https://www.linkedin.com/in/santygaunder",
-    "https://www.linkedin.com/in/giuseppe-calafiore-784a8a53",
-    "https://www.linkedin.com/in/vladimir-baranek-15a6a54",
-    "https://www.linkedin.com/posts/hari-radhakrishnan_once-in-a-while-i-use-chat-gpt-to-search-activity-7404436061583769600-lGbc",
-    "https://www.linkedin.com/posts/rajboopathy_logistics-supplychain-3pl-activity-7445155439585128450-9lmA"
+    "https://www.linkedin.com/learning/credit-secrets-for-entrepreneurs/industry-classification",
+    "https://www.linkedin.com/posts/stiletto-make-a-point_data-that-makes-a-point-naics-activity-7513604756691640320-aHjU",
+    "https://www.linkedin.com/posts/acceleratejacksoncounty_economicdevelopment-businessdata-industryanalysis-activity-7498378939808112640-0aI_",
+    "https://www.linkedin.com/posts/kimberlycitizen_naics-industryclassification-businesscategorization-activity-7190741672173993984-Pm2q",
+    "https://www.linkedin.com/pulse/overview-how-choose-correct-naics-code-governmentcontractinc-eczqc",
+    "https://www.linkedin.com/posts/importyeti_yeti-love-update-136-new-naics-code-search-activity-7506009333571231744-Cpq2",
+    "https://www.linkedin.com/posts/the-data-city_sic-codes-might-be-an-outdated-system-but-activity-7315393503637757952-__rf",
+    "https://www.linkedin.com/help/lms/answer/a720019",
+    "https://www.linkedin.com/posts/joelcollindemers_your-category-strategies-are-only-as-good-activity-7407783156415635457-d54Z"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -568,105 +718,163 @@
  ],
  "missing": {},
  "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "Older contracts, filings, internal databases and CRM exports often carry a four-digit SIC field that nobody ever migrated.",
-    "url": "https://bizminer.com/naics-vs-sic/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "The one-to-many pattern is where mistakes creep in. If you convert 1,000 records by taking the first listed match, you will misclassify some of them, and any benchmark built on that list will be a blend of the wrong peers.",
-    "url": "https://bizminer.com/naics-vs-sic/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Most of the classification mistakes we see are not about choosing NAICS over SIC. Everyone agrees NAICS is the standard. The mistakes happen after that: a SIC code converted by taking the first match, a four-digit code used where six digits were available, or a benchmark pulled without saying which edition it uses.",
-    "url": "https://bizminer.com/naics-vs-sic/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "実例": [
    {
-    "quote": "A practical example: two companies that make similar goods but sell to different customers could sit apart in SIC and sit together in NAICS, because NAICS looks at how they produce rather than whom they serve. For benchmarking, that is usually what you want. You are comparing cost structures and margins, and those follow the production process.",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": "For example, under SIC, a company that builds software and another that just resells software licenses might get lumped together. But with NAICS, they are correctly separated because their production processes, writing code versus managing distribution channels, are worlds apart.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "(for example 2022) and the date you converted.",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": ", for example, will likely face higher insurance premiums or stricter loan terms than a dental office under",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "A quick worked example",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": "is an example output object, not JSON Schema; read",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "You can start automatically with the Census concordance, but you should not stop there. Because a SIC code can map to several NAICS codes, the final choice should rest on what the business actually does. Review the multi-match cases by hand, and record the NAICS edition you used.",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": "Here's an example in TypeScript using the Context.dev SDK:",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "But for internal use, like segmenting customers for a marketing campaign or doing deep-dive analytics, assigning secondary NAICS codes for other revenue streams gives you a much clearer picture. For example, a software company that also does consulting work would have its primary code for software development and a secondary one for consulting.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "NAICS vs. SIC Codes: Differences and How to Convert",
+    "quote": "Franchise Territory Analysis Data: What to Gather and How to Check It",
     "url": "https://bizminer.com/naics-vs-sic/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "This guide explains what separates the two systems, why SIC still appears in legacy records, and how to move from a SIC code to a NAICS code without corrupting your benchmark or your market sizing.",
+    "quote": "Market Data Quality: How to Judge It Before You Rely on It",
     "url": "https://bizminer.com/naics-vs-sic/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "How to convert a SIC code to a NAICS code",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": "SIC was a product of its time, a framework designed for a manufacturing-centric economy. But as service and tech companies exploded onto the scene, its limitations became glaringly obvious. The system just couldn't keep up.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "The economy changed faster than the manual did. Software, information services, health care delivery and e-commerce barely existed in the framework. The Office of Management and Budget adopted NAICS in 1997 to replace the SIC. The 2022 NAICS manual says it was",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": "A Modern Framework for a Modern Economy",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "If you are building anything new, such as a market sizing model, a loan portfolio view or a prospect list, use NAICS as the primary key and treat SIC as a lookup attribute. If you are inheriting old data, convert it once, document the method and keep the original SIC code in a separate column for audit purposes.",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": "This fundamental shift groups businesses with similar operational processes together, giving us a much sharper and more logical view of the economy. It’s a flexible framework that can actually accommodate new industries without needing a total rewrite every few years. The official changeover happened in",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "A line in the work paper about method and date saves hours in a review.",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": ", marking a huge step forward for economic analysis.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Prospect List Filters: How to Build a List That Fits",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": ", a big step up from SIC's roughly",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Local Industry Opportunity Assessment: How to Run One",
-    "url": "https://bizminer.com/naics-vs-sic/",
+    "quote": "still pop up in commercial databases, their foundations are worlds apart. NAICS offers a more logical, detailed, and relevant framework for making sense of today’s interconnected economy, making it the clear winner for almost any modern application.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". This simple step cuts through the noise, eliminates irrelevant leads, and saves a massive amount of time and resources. Your campaign ROI shoots up because you're having direct conversations with qualified buyers, not shouting into a crowd.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Find and Validate Industry Codes",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "But the real world is messy. Countless commercial databases, financial platforms, and legacy internal systems are still built on the SIC framework. So while NAICS is the right move for the future, you often can't just flip a switch. You'll likely need to speak both languages to keep things running smoothly.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "strategy. You start by identifying a company's correct NAICS code and then find its closest SIC equivalent. A perfect one-to-one translation isn't always possible given the deep structural differences, but this method lets you operate in a NAICS-first world while still feeding legacy systems the data they need.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "These codes are working behind the scenes whether you're applying for a loan, filing taxes, or building a B2B marketing list. They apply to all kinds of business structures, from massive corporations down to a single sole proprietorship.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The switch from the Standard Industrial Classification (SIC) system to the North American Industry Classification System (NAICS) wasn't just a minor update. It was a complete overhaul, driven by the simple fact that the economy had outgrown its old filing cabinet. By the early 1990s, the SIC system, last touched up in",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Ask Answers for publicly documented codes, prefer authoritative filings, and return empty arrays when evidence is unavailable. Verify the cited classification and business entity before storing it.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "'Find publicly documented NAICS and SIC codes for Stripe (stripe.com). Prefer official filings. Return empty arrays if no code is supported by a source; do not guess.'",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "\"Prefer official filings. Return empty arrays if no code is supported \"",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "can feel like choosing between a rotary phone and a smartphone. For any new project, government filing, or modern data analysis, the choice is clear:",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "You’ll see them pop up all the time in the private sector. Think older commercial databases, financial reporting tools, and legacy marketing lists that never got around to a full migration. Many companies hang onto their SIC codes just to stay compatible with these systems. For any new project, government filing, or modern data analysis, however, NAICS is the only way to go.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ", which should represent its largest source of revenue. This is the one that matters for things like government contracts and tax filings.",
+    "url": "https://www.context.dev/blog/sic-codes-and-naics-codes",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T17:58:47.892350+00:00"
 }

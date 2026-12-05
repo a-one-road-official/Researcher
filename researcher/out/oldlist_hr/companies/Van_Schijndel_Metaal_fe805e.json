@@ -1,0 +1,799 @@
+{
+ "name": "Van Schijndel Metaal",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T04:27:57.411002+00:00",
+ "official_url": "https://vanschijndelmetaal.nl/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1932",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Dongen, NL | view all locations",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Metaalbewerkingen in dun plaatwerk voor seriematige productie",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Met Van Schijndel Metaal beschikt u over uw eigen plaatwerkafdeling op afstand. We denken mee vanaf de eerste tekening, kijken naar maakbaarheid en serieproductie en zorgen dat afspraken over kwaliteit en levertijd worden waargemaakt. Zo bouwen we aan langdurige relaties met onze klanten.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Ons team combineert vakmanschap met een moderne werkvoorbereiding en een goed uitgerust machinepark. Daardoor blijven processen voorspelbaar en blijft de kwaliteit van uw plaatwerksamenstellingen consistent – ook bij repeterende series. U houdt overzicht, wij zorgen voor een stabiele stroom van onderdelen waarop u kunt vertrouwen.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Van Schijndel Metaal is uw eigen plaatwerkafdeling op afstand: gericht op dun plaatwerk, seriematige productie en betrouwbare samenwerking met professionele opdrachtgevers.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "– Repeterende producten efficiënt en stabiel ingericht voor serieproductie.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "– Afspraak is afspraak, met voorspelbare levertijden en grip op de planning.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "– Korte lijnen en langdurige relaties, wij leren uw product en processen kennen.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "– Vastgelegde processen en controles voor consistente kwaliteit.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Van Schijndel Metaal levert plaatwerkoplossingen voor diverse sectoren, waaronder betaalsystemen, defensie, infrastructuur, kiosk, laboratorium, medisch, speciaal meubilair, system suppliers en vending. Voor deze branches produceren wij dunne plaatwerksamenstellingen in staal, RVS en aluminium, zoals behuizingen, panelen, kasten en frames.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "We stappen bij voorkeur al vroeg in, zodra er een tekening of 3D-model ligt. Onze werkvoorbereiding kijkt dan naar maakbaarheid, materiaaldiktes en seriegroottes. Zo voorkomen we verrassingen en zorgen we dat uw product vanaf het begin geschikt is voor stabiele serieproductie.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Slim ingerichte serieproductie",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Onze processen zijn ingericht volgens ISO 9001, met duidelijke werkinstructies en controles op kritische punten. Van lasersnijden tot poedercoaten: we bewaken de kwaliteit stap voor stap. U kunt vertrouwen op een constante afwerking en maatvoering van uw plaatwerksamenstellingen.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Planning en uitvoering houden we strak op elkaar afgestemd. U hebt één aanspreekpunt dat weet wat er met uw orders gebeurt. Zo sluiten leveringen aan op uw eigen productieplanning en blijft uw stroom aan onderdelen op niveau – zonder onnodige ad-hoc acties.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Ontdek alle producten",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "In goede handen bij professionele opdrachtgevers",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Van Schijndel Metaal werkt voor OEM’ers, system suppliers en andere professionele partijen die hun plaatwerk bewust uitbesteden. Vaak gaat het om langdurige samenwerkingen, met repeterende series en duidelijke afspraken over kwaliteit en levertijd.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Onze plaatwerksamenstellingen vindt u terug in onder meer betaalsystemen, selfservice-oplossingen, laboratorium- en medische apparatuur, defensietoepassingen en speciaal meubilair. Steeds met dezelfde insteek: voorspelbare serieproductie en zorgvuldige afwerking.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Heeft u een nieuw plaatwerkproduct of een bestaande serie die u wilt uitbesteden? Stuur ons uw tekening of 3D-model, aantallen en gewenste levertijd en wij maken een passende offerte. We denken graag met u mee over maakbaarheid en seriematige productie, zodat u kunt rekenen op stabiele kwaliteit en betrouwbare levering.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Uw eigen plaatwerkafdeling voor dun plaatwerk in staal, RVS en aluminium. Gespecialiseerd in seriematige productie voor professionele opdrachtgevers.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "De technische opslag of toegang die uitsluitend wordt gebruikt voor anonieme statistische doeleinden. Zonder dagvaarding, vrijwillige naleving door je Internet Service Provider, of aanvullende gegevens van een derde partij, kan informatie die alleen voor dit doel wordt opgeslagen of opgehaald gewoonlijk niet worden gebruikt om je te identificeren.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "De technische opslag of toegang is nodig om gebruikersprofielen op te stellen voor het verzenden van reclame, of om de gebruiker op een site of over verschillende sites te volgen voor soortgelijke marketingdoeleinden.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Van Schijndel Metaal — the Netherlands manufacturing profile | Benelux Manufacturing",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Skip to company profile",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Specialist in series production of thin sheet metal components in steel, stainless steel, and aluminum, offering laser cutting, punching, bending, welding, and powder coating.",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Processes, materials and manufacturing capabilities recorded for Van Schijndel Metaal.",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Confirm specifications and project requirements directly with the company.",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Put your project in motion",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "RFQ preparation opens on the matching page.",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Represent this company? Claim profile ↗",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Voor Van Schijndel Metaal hebben wij de verlichting in de productiehal in zijn geheel mogen vervangen door nieuwe ledverlichting. De verlichting van de hal kost nu minder geld, maar nog belangrijker is dat de medewerkers een beter verlichte werkomgeving hebben. Werken bij goed en aangenaam licht is goed voor de productiviteit en de algehele gesteldheid van het personeel.",
+    "url": "https://www.schakelonsin.nl/klantcases/van-schijndel-metaal-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "Klaar voor een productievere werkomgeving?",
+    "url": "https://www.schakelonsin.nl/klantcases/van-schijndel-metaal-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "Ontdek hoe wij in úw productiehal, kantoor of zorglocatie voor meer productiviteit en een aangename sfeer kunnen zorgen. Bel, app of mail ons, of kom langs op ons (prettig verlichte!)kantoor in Oosterhout.",
+    "url": "https://www.schakelonsin.nl/klantcases/van-schijndel-metaal-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal in Dongen processes thin plate made of steel, stainless steel and aluminium. If required, they can also powder coat it. A smooth surface finish is therefore crucial. They work with the",
+    "url": "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "pass": 3
+   },
+   {
+    "quote": ", but can be used in other areas of the process.",
+    "url": "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "pass": 3
+   },
+   {
+    "quote": "“We are a supplier of thin sheet metal, both in steel, stainless steel and aluminium,” says De Jong. “We are a total supplier of thin sheet metal and we are unique because we can deliver coated thin sheet metal. Our customers have products such as coffee machines, traffic systems, information pillars and all kinds of electronics formwork. We focus mainly on the Dutch market.”",
+    "url": "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "pass": 3
+   },
+   {
+    "quote": "The 32 RB series is the compact dry working machine for deburring, edge rounding, finishing and/or laser oxide removal. It is a compact rotary brush machine. The available tooling offers a wide range of machining options and the four brushes have a total of 12 m² of abrasive material. In addition, the 32 RB series has a vacuum table and possibly a magnetic track for processing small products.",
+    "url": "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal is a company that develops, manufactures, and supplies metal products. It offers cover plates, housings, stainless steel cleaning baskets, soldering clamps, back panels, etc. The company provides engineering, laser cutting, CNC punching, machining, welding, and other services. Van Schijndel Metaal caters to the defense, medical, electronics, and food machinery sectors.",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Share price data provided by IEX",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Van Schijndel Metaal werkt voor OEM’ers, system suppliers en andere professionele partijen die hun plaatwerk bewust uitbesteden. Vaak gaat het om langdurige samenwerkingen, met repeterende series en duidelijke afspraken over kwaliteit en levertijd.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@vanschijndelmetaal.nl",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "info@vanschijndelmetaal.nl",
+    "url": "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Factory of the Future",
+    "url": "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal — the Netherlands manufacturing profile | Benelux Manufacturing",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Processes, materials and manufacturing capabilities recorded for Van Schijndel Metaal.",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial equipment & machinery",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home - Van Schijndel Metaal — Van Schijndel Metaal is gespecialiseerd in de seriematige productie van dunne plaatdelen en samenstellingen van staal, RVS en aluminium, van ontwerp tot stabiele levering. Met een modern machinepark voor lasersnijden, ponsen, kanten, lassen, poedercoaten en montage verzorgen wij veel bewerkingen binnen één organisatie. Onze werkvoorbereiding ondersteunt klanten bij ma",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 3
+   },
+   {
+    "quote": "The Netherlands Jessica van Schijndel Director / Owner Van ... — Van Schijndel Metaal B.V. Your one-stop shop for powder-coated sheet metal Van Schijndel Metaal specialises in precision thin-sheet metalwork and powder-coated sheet metal assemblies for innovative OEM companies in sectors including high-tech, measurement and control technology, and electronics. From our modern production facility in",
+    "url": "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal - Crunchbase Company Profile & FundingAfvaltransportvoertuigen & Hydrauliek - Van SchijndelVan Schijndel Metaal — the Netherlands manufacturing profile ...Online Parts Catalogus \\ Onderdelen \\ Van Schijndelドイツの鉄道メーカーが「日本に工場」をつくる理由 独自規格、商習慣... — Van Schijndel Metaal specializes in sheet metal processing, handling metal sheets ranging from 0.5 mm to several millimeters in thickn",
+    "url": "https://www.crunchbase.com/organization/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal — the Netherlands manufacturing profile ... — Sep 7, 2026 · Van Schijndel Metaal. Specialist in series production of thin sheet metal components in steel, stainless steel, and aluminum, offering laser cutting, punching, bending, welding, and powder coating.",
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal - Overview, News & Similar companies ... — View Van Schijndel Metaal (www.vanschijndelmetaal.nl) location in North Brabant, Netherlands , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/van-schijndel-metaal/430438094",
+    "pass": 3
+   },
+   {
+    "quote": "Over Ons - Van Schijndel Metaal — Van Schijndel Metaal BV is een dynamische onderneming met meer dan 30 medewerkers, 3.500 m2 vloeroppervlakte en een hightech machinepark. Vanuit ons moderne familiebedrijf in Rijen ontwikkelen, produceren en bewerken wij een breed assortiment producten van staal, RVS en aluminium. Al onze medewerkers zijn vakbekwame, gediplomeerde metaalbewerkers die over ruime er",
+    "url": "https://vanschijndelmetaal.nl/over-ons/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal Company Profile - Office Locations ... — Van Schijndel Metaal is a company that develops, manufactures, and supplies metal products. It offers cover plates, housings, stainless steel cleaning baskets, soldering clamps, back panels, etc.",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal BV | Klantcases | R&O B.V. — Voor Van Schijndel Metaal hebben wij de verlichting in de productiehal in zijn geheel mogen vervangen door nieuwe ledverlichting. De verlichting van de hal kost nu minder geld, maar nog belangrijker is dat de medewerkers een beter verlichte werkomgeving hebben. Werken bij goed en aangenaam licht is goed voor de productiviteit en de algehele gesteld",
+    "url": "https://www.schakelonsin.nl/klantcases/van-schijndel-metaal-bv/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Van Schijndel Metaal — Van Schijndel Metaal levert plaatwerkoplossingen voor diverse sectoren, waaronder betaalsystemen, defensie, infrastructuur, kiosk, laboratorium, medisch, speciaal meubilair, system suppliers en vending. Voor deze branches produceren wij dunne plaatwerksamenstellingen in staal, RVS en aluminium, zoals behuizingen, panelen, kasten en frames.",
+    "url": "https://vanschijndelmetaal.nl/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal about deburring with the 32 RB series ... — At Van Schijndel Metaal, they have designed the process on the basis of the lean manufacturing principle. This means that they want to achieve the maximum value for a customer, with as little waste as possible.",
+    "url": "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal - Crunchbase Company Profile & FundingVan Schijndel Metaal - Overview, News & Similar companies ...Van Schijndel - Crunchbase Company Profile & FundingVan Schijndel Metaal Company Profile - Office Locations ...Home - Van Schijndel MetaalVan Schijndel Metaalindustrie (BV) - Rijen (5121 DV) - 18123833Van Schijndel Metaalindustrie B.V., Rijen, Netherlands — Van Schijndel Metaal s",
+    "url": "https://www.crunchbase.com/organization/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel - Crunchbase Company Profile & FundingVan Schijndel Metaal Company Profile - Office Locations ...Home - Van Schijndel MetaalVan Schijndel Metaalindustrie (BV) - Rijen (5121 DV) - 18123833Van Schijndel Metaalindustrie B.V., Rijen, Netherlands — Van Schijndel Maasbracht B.V. specializes in the manufacturing of industrial machinery, particularly focusing on waste collection systems. The",
+    "url": "https://www.crunchbase.com/organization/van-schijndel",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal Company Profile - Office Locations ... — Van Schijndel Metaal has 5 employees at their 1 location. See insights on Van Schijndel Metaal including office locations, competitors, revenue, financials, executives, subsidiaries and more at Craft.",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Van Schijndel Metaal Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/van-schijndel-metaal",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "J. van Schijndel (@zincordongen) / X Ondernemer/werkgever in de metaal. J. van Schijndel @zincordongen Nov 26, 2012 #nieuwsuur: kwaliteitslijsten van ziekenhuizen per specialisme op internet zetten, en dan selecteren wij burgers zelf en niet de verzekeraar J. van Schijndel @zincordongen Oct 20, 2012",
+    "url": "https://x.com/zincordongen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Van Schijndel Metaal - LinkedIn Van Schijndel Metaal | 557 volgers op LinkedIn. Plaatwerk en plaatbewerkingen op maat | Vanuit ons moderne familiebedrijf in Dongen ontwikkelen, produceren en bewerken wij een breed assortiment halffabrikaten van staal, RVS en aluminium. Wij zijn perfect ingericht op het produceren van kleine series tot 500 stuks met veel of weinig bewerkingen. Hierbij zijn alle var",
+    "url": "https://nl.linkedin.com/company/van-schijndel-metaal",
+    "pass": 3
+   },
+   {
+    "quote": "Jessica Van Schijndel - Make your product shine ... - LinkedInBouwgroep van Schijndel - Gemert | LinkedInWij zijn verhuisd! Met trots laten we weten dat Van Schijndel ...4 \"Stan Van Schijndel\" profiles | LinkedInAluminium Plaatwerk bij Van Schijndel Metaal | Jessica Van ...van schijndel installatie techniek - LinkedIn Make your product shine with Stunning Sheet Metal · Al meer dan negentig jaar is",
+    "url": "https://nl.linkedin.com/in/jessica-van-schijndel-14908b6",
+    "pass": 3
+   },
+   {
+    "quote": "Wij zijn verhuisd! Met trots laten we weten dat Van Schijndel ... Wij zijn verhuisd! Met trots laten we weten dat Van Schijndel Metaal per 9 september 2025 gevestigd is aan: 📍 Langstraatbaan 1 5121 DV Rijen Na vele jaren in Dongen kijken we ernaar uit om ...",
+    "url": "https://www.linkedin.com/posts/activity-7371856528783462400-IS9J",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Van Schijndel Metaal | Rijen - FacebookVan Schijndel Metaal - FacebookVan Schijndel Metaal B.V. - FacebookVan Schijndel Metaal - FacebookVan Schijndel Metaal Dongen - FacebookVan Schijndel Metaal updated their... - Van Schijndel Metaal ...Van - We zijn verhuisd! Vanaf 9 september 2025 vind je Van ... Jul 21, 2026 · Van Schijndel Metaal, Rijen. 421 likes · 2 talking about this · 39 were here. Toele",
+    "url": "https://www.facebook.com/vanschijndelmetaal/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal - Facebook Bij Van Schijndel Metaal werk je met moderne technieken en zorg jij ervoor dat onze metalen producten een perfecte afwerking krijgen. Als poedercoater ben je verantwoordelijk voor het aanbrengen van poedercoatcoating, het op-/afhalen van producten en de juiste volgorde in producten, zodat elk product duurzaam en mooi de deur uitgaat richting onze klanten. 🎨 Ervaring",
+    "url": "https://www.facebook.com/pages/Van-Schijndel-Metaal/282436345201957/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal B.V. - Facebook Van Schijndel Metaal B.V.",
+    "url": "https://www.facebook.com/Van-Schijndel-Metaal-BV-678875308831397/",
+    "pass": 3
+   },
+   {
+    "quote": "Van Schijndel Metaal - Facebook Van Schijndel Metaal",
+    "url": "https://www.facebook.com/pages/Van-Schijndel-Metaal/107219855977488/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://vanschijndelmetaal.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/Naamloos-18-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/Van_Schijndel_Metaal_15vierkant-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/20250119-20250119-_DSC6342-bewerkt-1-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/20250119-_DSC6299-bewerkt-vierkant-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/20250119-_DSC6316-bewerkt-vierkant-1-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/Naamloos-19-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/20250119-_DSC6346-bewerkt-vierkant-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://vanschijndelmetaal.nl/wp-content/uploads/2025/10/Naamloos-10-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/van-schijndel-metaal",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanschijndel.eu/nl/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/van-schijndel-metaal/430438094",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schakelonsin.nl/klantcases/van-schijndel-metaal-bv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/mfASoocezg8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/van-schijndel-metaal",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/van-schijndel-metaal/430438094",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/van-schijndel",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/van-schijndel-metaal",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/zincordongen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/van-schijndel-metaal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/jessica-van-schijndel-14908b6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/activity-7371856528783462400-IS9J",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vanschijndelmetaal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Van-Schijndel-Metaal/282436345201957/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Van-Schijndel-Metaal-BV-678875308831397/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Van-Schijndel-Metaal/107219855977488/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zincordongen",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Van Schijndel Metaal 日本 導入",
+   "results": [
+    "https://vanschijndelmetaal.nl/",
+    "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "https://www.crunchbase.com/organization/van-schijndel-metaal",
+    "https://www.vanschijndel.eu/nl/home",
+    "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "https://www.vanschijndel.eu/nl/producten/van-schijndel",
+    "https://www.moneypost.jp/1447206"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Van Schijndel Metaal 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.zoominfo.com/c/van-schijndel-metaal/430438094",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.n-denkei.co.jp/search/results/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Van Schijndel Metaal Japan",
+   "results": [
+    "https://vanschijndelmetaal.nl/",
+    "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "https://vanschijndelmetaal.nl/over-ons/",
+    "https://craft.co/van-schijndel-metaal",
+    "https://www.crunchbase.com/organization/van-schijndel-metaal",
+    "https://www.vanschijndel.eu/nl/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Van Schijndel Metaal manufacturing customer case study",
+   "results": [
+    "https://www.schakelonsin.nl/klantcases/van-schijndel-metaal-bv/",
+    "https://vanschijndelmetaal.nl/",
+    "https://www.timesaversint.com/customer-testimonials/van-schijndel-metaal-32-rb-series/",
+    "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "https://mhsmedia.nl/case-studies/van-schijndel-techniek/",
+    "https://www.youtube.com/watch?v=FVLj4_kB3qY",
+    "https://www.timesaversint.com/nl/klantverhaal/van-schijndel-metaal-32-rb-series/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Van Schijndel Metaal white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Van Schijndel Metaal founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/van-schijndel-metaal",
+    "https://www.zoominfo.com/c/van-schijndel-metaal/430438094",
+    "https://www.crunchbase.com/organization/van-schijndel",
+    "https://craft.co/van-schijndel-metaal",
+    "https://vanschijndelmetaal.nl/",
+    "https://www.liza.nl/en/18123833/van-schijndel-metaalindustrie",
+    "https://www.northdata.com/Van+Schijndel+Metaalindustrie+B·V·,+Rijen/KVK+18123833"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Van Schijndel Metaal",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/worldpeace2024",
+    "https://note.com/dashboard",
+    "https://note.com/goma1212goma/n/n38b75fd0a4fa",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Van Schijndel Metaal",
+   "results": [
+    "https://x.com/zincordongen",
+    "https://x.com/vschijndelautos",
+    "https://x.com/JosvanSchijndel",
+    "https://x.com/SchijndelVerz",
+    "https://x.com/",
+    "https://x.com/muggenhor",
+    "https://x.com/ArtinSign"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Van Schijndel Metaal",
+   "results": [
+    "https://nl.linkedin.com/company/van-schijndel-metaal",
+    "https://nl.linkedin.com/in/jessica-van-schijndel-14908b6",
+    "https://www.linkedin.com/company/bouwgroep-van-schijndel",
+    "https://www.linkedin.com/posts/activity-7371856528783462400-IS9J",
+    "https://www.linkedin.com/pub/dir/Stan/Van+Schijndel",
+    "https://nl.linkedin.com/posts/jessica-van-schijndel-14908b6_aluminium-plaatwerk-bij-van-schijndel-metaal-activity-6838457226294829056-Vd4k",
+    "https://www.linkedin.com/company/van-schijndel-installatie-techniek"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Van Schijndel Metaal",
+   "results": [
+    "https://www.facebook.com/vanschijndelmetaal/",
+    "https://www.facebook.com/pages/Van-Schijndel-Metaal/282436345201957/",
+    "https://www.facebook.com/Van-Schijndel-Metaal-BV-678875308831397/",
+    "https://www.facebook.com/pages/Van-Schijndel-Metaal/107219855977488/",
+    "https://www.facebook.com/Van-Schijndel-Metaal-Dongen-221781947685773/",
+    "https://www.facebook.com/vanschijndelmetaal/posts/431848744895059/",
+    "https://www.facebook.com/vanschijndelmetaal/photos/we-zijn-verhuisd-vanaf-9-september-2025-vind-je-van-schijndel-metaal-op-ons-nieu/1582402366506352/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Van Schijndel Metaal note 社長",
+   "results": [
+    "https://vanschijndelmetaal.nl/",
+    "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "https://craft.co/van-schijndel-metaal/executives",
+    "https://www.brainportindustries.com/nl/onze-leden/ledenoverzicht/nederland-jessica-van-schijndel-directeur-eigenaar-van-schijndel-metaal-b-v",
+    "https://rocketreach.co/van-schijndel-metaal-management_b44a426ffd1796b1",
+    "https://nl.linkedin.com/in/paul-de-jong-8562494a",
+    "https://nl.linkedin.com/company/van-schijndel-metaal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Van Schijndel Metaal X 投稿",
+   "results": [
+    "https://vanschijndelmetaal.nl/",
+    "https://x.com/zincordongen",
+    "https://www.instagram.com/p/DTfn_pQgF_U/",
+    "https://www.instagram.com/vanschijndelmetaal/",
+    "https://www.beneluxmanufacturing.com/suppliers/van-schijndel-metaal",
+    "https://www.brainportindustries.com/en/members/the-netherlands-jessica-van-schijndel-director-owner-van-schijndel-metaal-b-v",
+    "https://vimeo.com/298064506"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

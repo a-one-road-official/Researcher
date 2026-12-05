@@ -1,0 +1,424 @@
+{
+ "name": "BAOJI MACHINERY",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T03:50:47.068884+00:00",
+ "official_url": "https://www.bjmtw.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Baoji Oilfield Machinery Co., Ltd. (BOMCO) - LinkedIn Baoji Oilfield Machinery Co., Ltd. (BOMCO) - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bomco-cnpc",
+    "pass": 3
+   },
+   {
+    "quote": "#drilling | Baoji Oilfield Machinery Co., Ltd. (BOMCO) - LinkedIn #drilling | Baoji Oilfield Machinery Co., Ltd. (BOMCO) - LinkedIn LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/bomco-cnpc_drilling-activity-7064316518838280193-v9x_",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bjmtw.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bjmtw.com/default/about/22031014h59FI.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=vJr2VsQ3ygY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://futurecoo.net/three-japanese-firms-co-develop-automated-backhoe-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://36kr.jp/502580/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-nsNgl2gTYY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.antsmachine.com/boohi-baoji-machine-tool.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://bjmtw.cncmachinetool.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.bjsfpm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baojimachinetool.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://bomco.cnpc.com.cn/bomcoen/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.antsmachine.com/boohi-baoji-machine-tool.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baojimachinetool.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://bjmtw.cncmachinetool.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://bomco.cnpc.com.cn/bsen/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.bomco.cn/bomco/aboutus/common_column1.shtml",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kawasakirobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://bomco.cnpc.com.cn/bsen/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.bomco.cn/bomco/aboutus/common_column1.shtml",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.bjsfpm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://bomco.cnpc.com.cn/bomcoen/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bomco-cnpc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.bomco.cn/bomco/aboutus/common_column1.shtml",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cccme.cn/shop/cccme10287/introduction.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bomco-cnpc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bomco-cnpc_drilling-activity-7064316518838280193-v9x_",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BAOJI MACHINERY 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=vJr2VsQ3ygY",
+    "https://futureiot.tech/three-japanese-firms-co-develop-automated-backhoe-system/",
+    "https://36kr.jp/502580/",
+    "https://www.youtube.com/watch?v=-nsNgl2gTYY",
+    "https://www.prnasia.com/asia-story/archive/5097184_JA97184_3",
+    "https://corporate.beforward.jp/pochilogi/blog/japanese-machine/",
+    "https://ja.baohaooilfield.com/news/lantern-festival-71826037.html",
+    "http://sp-machine.jp/%E6%96%B0%E8%A8%AD%E5%82%99%E5%B0%8E%E5%85%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%9A%E9%9D%B4%E8%A3%BD%E9%80%A0%E7%94%A8-%E8%87%AA%E5%8B%95%E3%83%90%E3%83%95%E6%A9%9F%E6%A2%B0%E3%82%92/",
+    "https://robo-bridge.com/articles/china-robot-investment",
+    "https://jp.made-in-china.com/co_baojimachinetool/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BAOJI MACHINERY 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.antsmachine.com/boohi-baoji-machine-tool.html",
+    "http://bjmtw.cncmachinetool.com/",
+    "https://en.bjsfpm.com/",
+    "https://baojimachinetool.en.made-in-china.com/",
+    "https://www.bochi-ie.com/",
+    "http://bomco.cnpc.com.cn/bsen/",
+    "https://www.cccme.cn/shop/cccme10287/index.aspx",
+    "https://www.youtube.com/watch?v=zcpCYVZEQJg",
+    "https://baojimachine.com/",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BAOJI MACHINERY Japan",
+   "results": [
+    "http://bomco.cnpc.com.cn/bomcoen/",
+    "https://www.antsmachine.com/boohi-baoji-machine-tool.html",
+    "https://baojimachinetool.en.made-in-china.com/",
+    "http://bjmtw.cncmachinetool.com/",
+    "https://www.bochi-ie.com/",
+    "http://www.bomco.cn/bomco/aboutus/common_column1.shtml",
+    "https://www.youtube.com/watch?v=zcpCYVZEQJg",
+    "https://www.linkedin.com/company/bomco-cnpc",
+    "https://www.cccme.cn/shop/cccme10287/index.aspx",
+    "https://baojimachinery.en.alibaba.com/ja_JP/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BAOJI MACHINERY manufacturing customer case study",
+   "results": [
+    "http://bomco.cnpc.com.cn/bsen/",
+    "http://www.bomco.cn/bomco/aboutus/common_column1.shtml",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.bakerhughes.com/industrial-technology/additive-manufacturing/case-study",
+    "https://www.linkedin.com/company/bomco-cnpc",
+    "https://www.bisonametek.com/resources/learning-zone/case-studies",
+    "https://www.casestudies.com/customer/baoji-titanium-industry"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BAOJI MACHINERY white label OR reseller OR partner program",
+   "results": [
+    "http://bomco.cnpc.com.cn/bsen/",
+    "http://www.bomco.cn/bomco/aboutus/common_column1.shtml",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://en.bjsfpm.com/",
+    "https://partner2b.com/directory?type=OEM%20or%20white%20label",
+    "https://www.linkedin.com/company/bomco-cnpc",
+    "https://www.bigin.com/partners/reseller-partner-program.html",
+    "https://www.made-in-china.com/showroom/baolili1985/",
+    "https://baojimachine.com/about-us/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BAOJI MACHINERY founded funding employees revenue",
+   "results": [
+    "http://bomco.cnpc.com.cn/bomcoen/",
+    "https://www.linkedin.com/company/bomco-cnpc",
+    "http://www.bomco.cn/bomco/aboutus/common_column1.shtml",
+    "https://www.cccme.cn/shop/cccme10287/introduction.aspx",
+    "https://www.bloomberg.com/profile/company/BJSYJZ:CH",
+    "https://stockanalysis.com/quote/sha/600456/revenue/",
+    "https://abdas.org/business-directory/45196/cnpc-baoji-oilfield-machinery-co-ltd/",
+    "https://www.baohaopetroleum.com/showroom/china-drilling-rig-parts-for-baoji-oilfield-machinery-co-ltd-bomco-.html",
+    "https://bullfincher.io/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com BAOJI MACHINERY",
+   "results": [
+    "https://note.com/qy_research/n/nd6e29f1be475?hl=en",
+    "https://note.com/171works/n/n5f4907de1505?hl=en",
+    "https://note.com/qy_research/n/na3afc2da5792?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/vstats/n/n363b54cfa640",
+    "https://note.com/keiga/n/n679dddf768cf",
+    "https://note.com/caffelover/n/n0e6fee367342"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com BAOJI MACHINERY",
+   "results": [
+    "https://x.com/bochi_ie?lang=de",
+    "https://x.com/ManuelasWeb",
+    "https://x.com/zxj1220?lang=fi",
+    "https://x.com/VisitBaoji",
+    "https://x.com/baojiofficial",
+    "https://x.com/hashtag/Baoji",
+    "https://x.com/livebadminton12/status/2054769636479258667",
+    "https://x.com/",
+    "https://x.com/official_cnpc/status/1508610709810294785",
+    "https://x.com/george_loo73202/status/2121594463697190974"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com BAOJI MACHINERY",
+   "results": [
+    "https://www.linkedin.com/company/bomco-cnpc",
+    "https://www.linkedin.com/posts/bomco-cnpc_drilling-activity-7064316518838280193-v9x_",
+    "https://au.linkedin.com/company/bomco-offshore-oilfield-equipment-branch?trk=similar-pages_result-card_full-click",
+    "https://www.linkedin.com/posts/bomco-cnpc_bomco-automated-drilling-rig-with-high-efficiency-activity-7487910968459616257-OEHc",
+    "https://qa.linkedin.com/company/bomco-cnpc?trk=ppro_cprof",
+    "https://cn.linkedin.com/company/bomco-cnpc",
+    "https://www.linkedin.com/posts/bomco-cnpc_chinas-first-set-of-new-high-efficiency-activity-6686820257132367872-QRDI",
+    "https://ae.linkedin.com/company/baoji-wangong-machinery-manufacturing-co-ltd",
+    "https://www.linkedin.com/company/baoji-petroleum-steel-pipe-co-ltd-",
+    "https://www.linkedin.com/company/bjbhsy"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com BAOJI MACHINERY",
+   "results": [
+    "https://www.facebook.com/p/BOMCO-100064795094547/",
+    "https://www.facebook.com/zhongguoshiyou/posts/great-news-chinas-first-9000-meter-automated-drilling-rig-developed-by-baoji-oil/434074151426504/",
+    "https://www.facebook.com/groups/961245680691487/posts/3325774690905229/",
+    "https://www.facebook.com/zhongguoshiyou/posts/a-remote-controlled-drilling-rig-custom-designed-by-cnpc-baoji-oilfield-machiner/220492449451343/",
+    "https://www.facebook.com/groups/825248558237530/posts/2388930745202629/",
+    "https://www.facebook.com/BaojiAulister/videos/factory-real-shot-video-titanium-seamless-tubes-our-services-surface-polishing-p/870086444435946/",
+    "https://www.facebook.com/XD.Baoji.Electric/",
+    "https://www.facebook.com/Bingbingzhaochina/",
+    "https://www.facebook.com/XinhuaNewsAgency/videos/how-a-chinese-city-becomes-the-worlds-titanium-capital/975722365301027/",
+    "https://www.facebook.com/profile.php/?id=100076158597509"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BAOJI MACHINERY note 社長",
+   "results": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432714/",
+    "https://www.linkedin.com/in/baoji-wang-23510528",
+    "https://www.scribd.com/document/813237615/Baoji-TK36-operation-manual-12232016",
+    "https://note.com/masanori_hotsuki/m/m34dea557ad6e",
+    "https://note.com/mobio_osaka/n/n81a7e683ffe2",
+    "https://note.basicinc.jp/",
+    "https://note.com/tsugiyuki_toppa/n/n6dd7ea88d761",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432745/",
+    "https://baojimachinery.en.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BAOJI MACHINERY X 投稿",
+   "results": [
+    "http://bjmtw.cncmachinetool.com/",
+    "https://baojimachinetool.en.made-in-china.com/",
+    "http://www.cn-biyoute.com/about.html",
+    "https://x.com/MofaJapan_en/following",
+    "https://www.xjcmetal.com/",
+    "http://ijmmm.ustb.edu.cn/",
+    "https://twitter.com/byakko313/status/1325270361932328962",
+    "https://www.youtube.com/watch?v=Q22y96J4mM4",
+    "http://bomco.cnpc.com.cn/en/",
+    "https://baojimachinery.en.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

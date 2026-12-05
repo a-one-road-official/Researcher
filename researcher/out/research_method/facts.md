@@ -4242,38 +4242,40 @@
 ## 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）（entity resolution gold standard labeled pairs evaluation precision recall manual review）
 - 文脈：同一性
 - 手順・やり方：
-  - 「図1：画像だけでなく、境界や判定手順がラベルを決めます」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「ここでの参照基準は、手順書に従った人の判定です」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「複数人が同じ答えでも、手順そのものが目的とずれていれば、そのずれは残ります」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「食い違った画像と手順書を並べて、境界の解釈を確認します」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「不一致例に加え、一致例からも一定の方法で選んで見直す余地を残します」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「評価者間で数字の使い方をそろえる説明も必要です」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「Excel pandas 取引先名の表記ゆれを一括名寄せ｜マスタ重複で月6件出ていた二重請求を0件にした3手順」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「7ステップ、一晩」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「Salesforceの顧客データで、新しい使い方を始める前に見直すこと」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「取引先マスターの重複を防ぐAI名寄せ5ステップ」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「Offers a Spark-based framework for engineering-led implementations」（https://dataladder.com/best-entity-resolution-software/）
-  - 「offer managed matching services or customizable frameworks for teams that want to build entity resolution within an existing data platform.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「We selected platforms that offer entity resolution as a documented capability and represent distinct implementation categories, including data quality software, embedded ER engines, graph-based investigation platforms, master data management systems, managed cloud services and open-source frameworks.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Exact, fuzzy, rule-based, probabilistic, machine-learning, graph-based or hybrid methods」（https://dataladder.com/best-entity-resolution-software/）
-  - 「10-million-record benchmark methodology」（https://dataladder.com/best-entity-resolution-software/）
+  - 「【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説｜グロービス経営大学院 ナノ単科」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「この記事では、名寄せの基本から、データクレンジングとの違い、実施手順、精度を保つ工夫まで解説します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「用途ごとの違いも押さえ、自社や自身の目的に合った進め方を考えていきましょう」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「履歴を残したまま共通IDで結ぶ方法もあり、情報を消して一件にする方法だけが名寄せではありません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「確実性の高い会員番号などがある場合は、その番号を中心に記録を結び付ける方法が考えられます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「情報を入力する人や入力方法が複数あることも、重複を生む要因です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「判断に迷った記録は「要確認」として保留し、無理に自動処理へ含めない方法もあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「「株式会社」を機械的に削除するなどの処理は、別の会社との区別を弱める場合があるため、対象項目や処理方法を慎重に決めましょう」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「更新日が新しい情報を優先する方法、情報源の信頼性を基準にする方法、項目ごとに優先順位を設定する方法などがあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「判定の根拠が弱いものは候補として保留し、担当者が確認する手順を設けてください」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「名寄せは個人情報を扱うことがあるため、利用目的やアクセス権限、保管方法を確認してから実施します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「データの抽出、加工、外部委託、作業後の保管や削除など、工程ごとに管理方法を決めることが重要です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「少量のデータで、対象項目や照合条件が単純なら、表計算ソフトを使って名寄せを試す方法があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「自社の対象や照合ルールに適合するか、誤判定の確認方法があるかを事前に検証します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「例外の扱いや、既存情報を変更するときの手順も明記してください」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
 - 突き合わせ・推定：
-  - 「不一致の内容や目的によって、許容できる食い違いは違います」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「犯罪による個人情報漏洩も起きるなか、なぜ企業の負担軽減を求めるのか――2026年改正個人情報保護法と経団連の提言を検証する」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「Excel照合の前にやるデータ整形｜表記ゆれ・全角半角・空白をそろえる名寄せの基本」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「9. Estimate implementation and maintenance effort」（https://dataladder.com/best-entity-resolution-software/）
-  - 「人事データの名寄せとは、複数のシステムや台帳にある情報を照合し、同一人物のレコードを特定して対応付ける作業です」（https://saireco.jp/hr-system-nav/1758/）
-  - 「人事データを正しく名寄せするには、社員IDなどの識別子を軸に複数の項目を照合し、自動的に判定できるデータと人による確認が必要なデータを分けることが大切です」（https://saireco.jp/hr-system-nav/1758/）
-  - 「本記事では、照合キーの決め方から候補抽出、判定、統合、検証までを、人事データ特有の注意点とともに解説します」（https://saireco.jp/hr-system-nav/1758/）
-  - 「名寄せとは、複数のデータに含まれるレコードを照合し、同じ対象を表すものを特定して対応付ける作業です」（https://saireco.jp/hr-system-nav/1758/）
-  - 「照合した結果、同じ人物だと確認できてから、対応付けや統合方法を決めます」（https://saireco.jp/hr-system-nav/1758/）
-  - 「照合キーは社員IDを軸に複数項目で設計する」（https://saireco.jp/hr-system-nav/1758/）
-  - 「照合キーとは、複数のレコードが同一人物を表しているか確認するために使う項目です」（https://saireco.jp/hr-system-nav/1758/）
-  - 「氏名は重要な照合項目ですが、氏名だけで同一人物と判定するのは避けましょう」（https://saireco.jp/hr-system-nav/1758/）
-  - 「照合のために空白や文字種を揃える場合も、正式な氏名を上書きせず、照合用の項目を別に用意する方法があります」（https://saireco.jp/hr-system-nav/1758/）
-  - 「2. 表記と形式を整えて照合用項目を作る」（https://saireco.jp/hr-system-nav/1758/）
-  - 「変換前の値を削除せず、元の値と照合用の値を別々に残すことも大切です」（https://saireco.jp/hr-system-nav/1758/）
+  - 「名寄せとは、複数のデータに記録された情報を照合し、同じ人物・企業・世帯などに関するものを判定して、関連付けたり統合したりする作業です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「名寄せとは、複数の記録を照合し、同じ対象についての情報であると判断できたものに共通の識別子を付けたり、代表となる情報にまとめたりすることです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「顧客番号や法人番号のように重複しにくい番号があれば照合に役立ちますが、番号がない場合は氏名、住所、電話番号などの組み合わせを使います」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「氏名、ふりがな、生年月日、住所、電話番号、メールアドレスなどが照合項目になります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「法人番号のような識別情報が利用できれば、名称だけに頼るより照合しやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「旧社名や合併前の情報は削除せず、変更履歴として保持すると、過去の取引記録との照合にも役立ちます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「仮説を立て、データで検証する思考を身に付ける」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「これに対して名寄せは、整えたデータを照合し、同一の人物や企業などに属する記録を特定して結び付ける作業です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「データクレンジングは照合しやすい状態をつくる役割を担い、名寄せは同じ対象かどうかを判断する役割を担います」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「その後、照合に使う項目と、最終的に残す項目を定めます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「マッチングとは、複数の項目を使って、記録が同じ対象を指しているかを照合することです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「照合に使う項目と統合の条件は、作業前に文書化します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「そのうえで、決めた照合ルールを適用し、一致した記録、類似する候補、判定できない記録に分けます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「類似度による照合では、一定の基準を超えた候補を自動で統合し、それ以外を人が確認する運用が考えられます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「統合後に検証し、更新ルールを運用する」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
 - 一次情報の探し方：
+  - 「資料の用途と限界を理解し、登記事項証明書など他の情報と組み合わせることが大切です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「営業担当10人が各自1日1時間かけていた求人情報からのリスト作成も、SalesNowで自動で抽出できるようになっています」（https://salesnow.jp/media/125/）
   - 「参照基準とは、対象の状態を判定するために採用する基準です」（https://note.com/creater102/n/ndb8a06e06102）
   - 「【公式】株式会社MichibikuGroup｜AI×採用で工数削減」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
   - 「Combines profiling, cleansing, matching, deduplication and golden-record creation in a code-free workflow」（https://dataladder.com/best-entity-resolution-software/）
@@ -4287,40 +4289,38 @@
   - 「：登記された法人に幅広く付与されており、BtoB領域の対象を広くカバーする」（https://salesnow.jp/media/124/）
   - 「会社情報の更新・従業員数推移・求人出稿状況・ニュース／プレスリリース配信・上場状況という5つの一次データから算出しており、「どの企業が今動いているか」をアプローチ順の判断材料に使えます」（https://salesnow.jp/media/124/）
   - 「品番が手入力で揺れている、図面番号はあるが版がない、写真ファイル名から個体が追えない、測定値がPDFの画像にしかない、といった欠落はAI以前の課題です」（https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/）
-  - 「文書名だけが似ていても、顧客、品番、適用開始条件が一致しない限り審議資料へ自動採用しません」（https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/）
-  - 「This PDF file includes:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/）
 - 失敗・落とし穴：
+  - 「【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説｜グロービス経営大学院 ナノ単科」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「寮や集合住宅、事業所なども同じ住所を共有するため、住所の一致だけで世帯を判断すると誤りが生じます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「データクレンジングとは、データの誤りや欠損、表記のばらつきなどを確認し、決めた基準に沿って修正・整理する作業です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「統合後は、無作為に選んだ記録や誤りが起きやすいパターンを確認し、誤統合と見落としの両方を検証します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「顧客情報を修正する担当者、統合を承認する責任者、誤りが見つかった場合の戻し方を決めておくと、継続運用が安定します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「ただし、名寄せだけでデータが正確になるわけではなく、欠損や入力誤り、集計条件も別途確認する必要があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「名寄せで注意すべきなのは、別の対象を一つにまとめる誤統合です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「どちらの誤りが業務に大きな影響を及ぼすのかを検討し、用途に応じた判定基準を設ける必要があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「どのシステムから取得した値か、いつ更新されたか、どのルールで統合したかを追えるようにしておけば、誤りを発見した際に原因を調べやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「入力欄の形式をそろえる、必須項目を適切に設定する、選択肢を用意する、既存顧客の候補を表示するといった工夫で、登録時の誤りや重複を抑えやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「Bを真実と決めていないため、食い違う欄をそのままAの「誤り」とは呼べません」（https://note.com/creater102/n/ndb8a06e06102）
   - 「さらに、正解の状態が同じなら、二人の誤りは独立に起こるものとします」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「実データでは誤りが独立とは限りませんし、陽性割合を変えると難しさも変わるかもしれません」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「「低い自信だけ再確認する」と決めると、自信を持った共通の誤りを拾えません」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「顧客名表記揺れで機会を逃す組織：データ滞留を生む失敗の法則」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「人事データの名寄せとは？同一人物を正しく判定・統合する手順と注意点 |人事管理システム業務効率化ナビ | saireco（サイレコ）人事管理システム」（https://saireco.jp/hr-system-nav/1758/）
-  - 「人事データの名寄せとは？同一人物を正しく判定・統合する手順と注意点」（https://saireco.jp/hr-system-nav/1758/）
-  - 「本記事では、照合キーの決め方から候補抽出、判定、統合、検証までを、人事データ特有の注意点とともに解説します」（https://saireco.jp/hr-system-nav/1758/）
-  - 「異動、再雇用、退職後の再利用に注意する」（https://saireco.jp/hr-system-nav/1758/）
-  - 「変換ルールに誤りが見つかった場合に、元の情報へ戻って確認できます」（https://saireco.jp/hr-system-nav/1758/）
-  - 「入力誤り、ID再利用、別人への誤登録を確認する」（https://saireco.jp/hr-system-nav/1758/）
-  - 「誤統合と情報欠落を防ぐ5つの注意点」（https://saireco.jp/hr-system-nav/1758/）
-  - 「氏名が異なる場合も、旧姓や入力誤りの可能性があるため、直ちに別人とは判断できません」（https://saireco.jp/hr-system-nav/1758/）
-  - 「また、更新日時が新しくても、入力誤りや未承認の情報である可能性があります」（https://saireco.jp/hr-system-nav/1758/）
-  - 「同姓同名や入力誤りの可能性もあるため、社員ID、入社日、過去の所属など、利用できる別の情報や原資料も確認します」（https://saireco.jp/hr-system-nav/1758/）
 - 実例：
-  - 「Cの結果は評価者別傾向を見るために追加した架空の設定です」（https://note.com/creater102/n/ndb8a06e06102）
-  - 「安いAIに任せて、迷ったときだけ高いAIに回すと、本当に安くなる？｜Hightouchが報告した名寄せ監査の結果と、業務に当てはめる前に見ておく点」（https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B）
-  - 「Best Entity Resolution Tools by Use Case」（https://dataladder.com/best-entity-resolution-software/）
-  - 「combine entity resolution with graph analytics, relationship discovery and case investigation. These platforms are commonly evaluated for fraud, financial crime,」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Official documentation, published benchmarks, customer case studies and third-party reviews」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Implementation demands, ecosystem dependencies and use cases for which the product may not be appropriate」（https://dataladder.com/best-entity-resolution-software/）
-  - 「, data quality and MDM platforms by intended use case, matching approach, deployment model, technical requirements, public evidence and limitations. The tools are not ranked as universally best because suitability depends on the organization’s data, infrastructure and intended outcome.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Large financial institutions, government agencies and investigative teams that need to resolve entities and analyze networks for fraud, AML, KYC and other risk-related use cases.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Quantexa publishes platform documentation, solution descriptions, customer case studies and guidance for monitoring and tuning entity-resolution quality. Performance and outcome figures presented by the company should still be treated as vendor-reported unless supported by an independently documented evaluation.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Rule-based results identify the rule that generated a match, while ML workflows return group-level—and in some cases record-level—confidence information. AWS Entity Resolution does not provide a complete data-steward review and survivorship workflow, so uncertain matches may need to be reviewed in another application.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Zingg requires data engineering skills to configure schemas, prepare labeled examples, operate Spark jobs, integrate sources and manage outputs. Python APIs are available, but Python workflows still execute through Spark and the Zingg runtime.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Compare the best-fit use case, deployment model, and technical requirements of eight entity resolution and MDM platforms.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Comparison of eight entity resolution software tools by best-fit use case, deployment model, and whether coding is required.」（https://dataladder.com/best-entity-resolution-software/）
-  - 「Product documentation, tuning guidance and customer case studies」（https://dataladder.com/best-entity-resolution-software/）
-  - 「The best entity resolution software depends on the use case. DataMatch Enterprise is a strong fit for code-free data quality and matching; Senzing for embedded real-time resolution; Quantexa for fraud and AML analysis; Informatica and Reltio for enterprise MDM; Tamr for ML-assisted mastering; AWS Entity Resolution for AWS workflows; and Zingg for open-source Spark implementations.」（https://dataladder.com/best-entity-resolution-software/）
+  - 「名寄せの結果は、必ずしも全ての項目を一つの行に押し込むことではありません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「個人の情報では、氏名や住所が似ていても、同一人物と断定できないケースがあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「作業結果は、統合した件数だけで評価しないようにします」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「例外となるケースや、判断できない場合の扱いも決めておきます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「照合の結果をまとめる際は、どの記録を代表情報として扱うかを決めます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「たとえば、同姓同名、同じ住所に複数の企業があるケース、旧社名と新社名、異体字を含む氏名などを重点的に確認します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「結果として、郵送やメール配信の無駄を見直し、顧客とのやり取りにおける不自然な重複を減らすことにつながります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「関数やマクロを使った場合も、少数のデータで結果を確認してから全体へ適用します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「AIを使った照合機能がある場合も、類似度の根拠や判定結果を確認できるかが重要です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「導入前に実データの一部で試し、処理結果を担当者が評価します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「両者を一度きりの直線的な工程と考えず、結果を確認しながら必要な修正を重ねます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
+  - 「その後、統合結果を確認し、元データや変更履歴を追跡できる状態にします」（https://info.nano.globis.ac.jp/r/digital-glossary/article/248）
 - 検索結果の抜粋：
   - 「「名寄せ」って何？具体例と作業のポイント（特許情報分析）正解ラベルは誰が決める？参照基準とアノテーション品質を小さな実験...図面AIの精度はどう確かめる？正解例・見逃し・誤検出で評価する方法...取引先の登録審査に月11.3時間？名寄せをAIに任せる6ステップ｜マナ・...「この2件、同じ人ですよね？」——コードに“同じ”を判定させるときの8... — 検索結果を、単純に（データベースに収録された名義通りに）集計したのが、下記の「名寄せ前」リストです。左側「出願人」欄を見ると「あれ？今は存在しない会社名が多いよね。」と気付かれた方も多いと思います。 鉄鋼業界は2002年に川崎製鉄とNKKが経営統合 2012年に新日鉄と住金が合併していて、他に社名変更などもありました。 上記「名寄せ前」の表の中から、主な関係図を抜粋すると ざっくりで下記のようになります。 この関係図を踏まえて、黄色い系列」（https://note.com/sakaimisato/n/nf27719c00e5e）
 
@@ -13485,6 +13485,9 @@
   - 「later estimate also signifies this.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「of the size of the earlier estimates. Aside from the above issue, it is useful as a measure」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
 - 一次情報の探し方：
+  - 「速報値と確報値：あとから変わる統計の数字｜ナギサコーポレーション」（https://nagisacorporation.com/column/279/）
+  - 「統計ごとに、」（https://nagisacorporation.com/column/279/）
+  - 「毎月勤労統計では、」（https://nagisacorporation.com/column/279/）
   - 「http://www.oecd.org/dataoecd/44/36/40308976.pdf?contentId=40308977」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「http://www.oecd.org/dataoecd/20/26/34350524.pdf.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「2005, Paris http://www.oecd.org/dataoecd/55/17/35010765.pdf.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
@@ -13497,8 +13500,6 @@
   - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「Revisions in quarterly GDP of OECD and key partner countries update (PDF, 5.2MB)」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
 - 失敗・落とし穴：
   - 「revisions are more in one direction than another, suggesting possible bias in the earlier」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「the average size of the revisions, but it cannot provide an indication of directional bias」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
@@ -13516,6 +13517,7 @@
   - 「properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 - 実例：
+  - 「取得結果と、」（https://nagisacorporation.com/column/279/）
   - 「example, a user may be interested in studying revision between first published data and」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「statistical agency publishing the data. For example, if reconciliation with annual data」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「3.5 In the case of growth rates, how often is the later published growth rate in the」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
@@ -13530,7 +13532,6 @@
   - 「for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 
 ## 調べ物の言語の片寄り（日本語だけ・英語だけで探すと見落とす・PRISMA-S の言語の制限と灰色文献・官公庁・団体のサイトの探し方）（language bias search limits grey literature government websites search reporting PRISMA-S）
 - 文脈：失敗・落とし穴
@@ -14092,11 +14093,11 @@
 
 ## 仮説の形（主効果・調整・媒介）を事業・市場の調べ物の仮説に当てはめる書き方（規模で向きが変わる仮説を規模別の表で確かめる）（hypothesis forms moderation mediation business research segment analysis）
 - 文脈：手順
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ29頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
+- 実例：記載なし（読んだ29頁・検索12回）
 
 ## 法人番号（国税庁13桁）と会社法人番号（法務局12桁）の違いと、同名の別法人・グループ会社を本店所在地と法人種別で見分ける手順（登記・与信・名寄せの実務の書き手）（corporate number 13-digit vs company registration number 12-digit Japan entity matching same name different company）
 - 文脈：一次情報の探し方
@@ -18183,7 +18184,7 @@
   - 「Media outlets made mistakes. In some cases, they incorrectly reported that a suspect was in custody.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
   - 「The researchers studied two other examples of misinformation that spread in the wake of the bombing. One example, which claimed the U.S. government had a role in the blasts, resulted in 3,793 misinformation tweets and 212 corrections.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
   - 「The final false rumor study related to claims that Brown student Sunil Tripathi was one of the bombers. Regarding this, they identified 22,819 misinformation tweets and 4,485 correction tweets. This example was somewhat encouraging in that correction tweets eventually overtook the misinformation in terms of longevity, though certainly not in overall numbers.」（https://www.cjr.org/tow_center_reports/craig_silverman_lies_damn_lies_viral_content.php）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ0頁・検索12回）
 
 ## 非上場の売上で届出と推定が割れたときの確かめ方（グループの人数・観測の年・別業種の基準・ランキングの方法の注記）（private company revenue reported vs estimated discrepancy group-wide headcount observation date benchmark industry）
 - 文脈：推定
@@ -18274,38 +18275,41 @@
 ## 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）（statistical revisions analysis mean revision mean absolute revision revision policy methodological change exclusion）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
-  - 「今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「感染症の拡大は、飲食や宿泊といった対面型サービス消費に大幅な落ち込みと業種内のばらつきをもたらした」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「指数の信頼性を高めるため、長期的な消費トレンドの把握方法も改善された」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「法人企業統計の速報化はあきらめて、推計方法を変えないというのが既定路線かもしれない」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「1 次 QE と 2 次 QE の改定幅を小さくする方法の一つとして、 「1次 QE と同様 2 次 QE にも」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「2 つ目の案は、法人企業統計の速報値を加工する方法だ」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「この方法が１次QE の精度を落としている可能性があ」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「新型コロナウイルスのような大きなショックが起こった時この仮置き値を使って設備投資を推」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「報値を加工して２次 QE に近づける方法を模索するなど、今後も速報値改善への努力は続ける」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「Topic 4 Revisions Analysis | Time Series Methods for Official Statistics」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Time Series Methods for Official Statistics」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
+  - 「iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「9. Removing the UK RPI to CPI methodological change」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「13. Next steps」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「with most other countries if the UK’s unique deflator methodological improvement is removed.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「methods used to compile the quarterly path, the differences between the quarters are no larger than for many other countries.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「after the reference period, or to publish a first estimate and then ignore any subsequent new data and any methodological」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「assess the impact on UK revisions from removing the major UK methodological change of deflating using the Consumer」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「draw conclusions and recommend next steps」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「publication each year. Larger scale revisions to methodology and concepts vary by country, with some countries opening up」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「the back history as and when required, while other countries had a more rigid policy of large scale methodological changes」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「Major benchmarks and longer-term methods improvements become even more relevant if we expand the analysis to include」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「caused by more fundamental methodological improvements and changes to the national accounts framework, which tend to」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「However, once the UK’s unique deflator methodological improvement is removed the revisions again become much more in」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「2010 methodological changes likely to be leading to stronger growth than previously estimated in 2012 and 2013.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
 - 突き合わせ・推定：
-  - 「GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「2. 【推計手法の進化】デジタル化とサービス消費の捕捉」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「新たな推計では、オルタナティブデータである「JCB消費NOW」のクレジットカード決済情報を活用している」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「GDP 速報、年次推計との改定幅は改善－法人企業統計の速報化」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「検証には、東京財団政策研究所のリアルタ」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「毎年 12 月には第一次年次推計が発表され、前年度とその四半期ＱＥが改定」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「され、さらにその 1 年後には第二次年次推計が発表され、改定される」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「QE、2 次ＱＥと第一次年次推計、1 次ＱＥと第一次年次推計の改定幅について分析している」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「図表１ QE から年次推計への改定幅は縮小」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「2 次 QE と第一次年次推計、1 次 QE と第一次年次推計との間の改定幅は縮小した」（https://www.soumu.go.jp/main_content/000808714.pdf）
+  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「was estimated. The real-time dataset is constructed as follows.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the preliminary estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "noise").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
 - 一次情報の探し方：
+  - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し｜Yoshi_eco」（https://note.com/y44901726/n/n5825ef745b88）
   - 「【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し」（https://note.com/y44901726/n/n5825ef745b88）
   - 「GDP統計2020年基準改定への準拠」（https://note.com/y44901726/n/n5825ef745b88）
@@ -18318,26 +18322,30 @@
   - 「これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された」（https://note.com/y44901726/n/n5825ef745b88）
   - 「この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる」（https://note.com/y44901726/n/n5825ef745b88）
   - 「消費活動指数は「速報性」と「包括性」を両立する指標として期待されているが、確定値であるGDP統計との連動性を強化することで、景気判断の材料としての確実性が一段と高まったと言える」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「これにより、従来の商業動態統計では十分に捕捉できなかった「無店舗小売業（EC専門事業者）」による販売額を、家電、飲食料品、衣料品、医薬品・化粧品などの品目ごとに取り込むことが可能となった」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「感染症の影響を大きく受けた「外食」や「宿泊」については、基礎統計を「サービス産業動向調査」へと切り替えることで、業種内のばらつきをより正確に把握できるようになった」（https://note.com/y44901726/n/n5825ef745b88）
-  - 「例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる」（https://note.com/y44901726/n/n5825ef745b88）
 - 失敗・落とし穴：
-  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「指数を上回るバイアス（ 「ドリフト」と呼ぶ）が生じるデメリットが存在することか」（https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf）
-  - 「指数を用いて『貿易統計』の名目額を実質化する際には、注意が必要である（⇒ウエ」（https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf）
-  - 「の担当者でチェックを行い、入力ミスがないように細心の注意を払っている」（https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf）
-  - 「い補完価格が最もバイアスを与えないと考えられるためである」（https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf）
-  - 「一方、労働生産性が安定していなければ、物価指数にバイアスをもたらすと」（https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf）
-  - 「・労働生産性が変化した場合、次のように指数にバイアスが発生するため、 「労働時間当」（https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf）
-  - 「価ではない自己評価形式となっており、評価にバイアスがかかりやすくなること、ま」（https://nira.or.jp/paper/report0810.pdf）
-  - 「で、時系列的に連続させるには注意が必要である」（https://nira.or.jp/paper/report0810.pdf）
-  - 「これら低回収率がもたらすバイアスならびにその補正については」（https://nira.or.jp/paper/report0810.pdf）
-  - 「correcting for unit nonresponse bias in surveys," Journal of Econometrics, vol. 136(1), pages」（https://nira.or.jp/paper/report0810.pdf）
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「8. Testing GDP revisions for bias」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「There is no statistically significant bias to the UK GDP revisions at 1 year, 2 years or 3 years after the initial estimates at the」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「Our article showed that GDP revisions remain small and unbiased over the initial Blue Book revisions periods, and noted the」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「test the GDP revisions for the UK and of all these countries for bias」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「show the sign of revisions, it does not give an indication of any possible directional bias.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「While the magnitude and direction of revisions is important, it is also important to identify if there is a bias within a country’s」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「Japan, Norway, Spain and Switzerland. Countries with some bias in some of their estimates at the 5% or 10% significance」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「level include Canada, Denmark, France, New Zealand and Portugal. The countries with the highest levels of bias, often at the」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「after the first GDP estimates is at least as good as most other countries, and better than many, and shows no systematic bias.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「Netherlands who only benchmark periodically may not be showing true “bias” in their quarterly GDP growth estimates.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
 - 実例：
+  - 「(for example, a given month or quarter) a revision can be defined as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「higher growth rates in the volume estimates of the statistic that is being deflated – in this case consumption, and hence the」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「Canada is another example of the economic downturn becoming weaker through subsequent revisions. Initially their 4 quarter」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「their revisions policy that the GDP numbers produced at the preliminary stage (45 days after the period in this case) and」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
+  - 「rather than a genuine improvement in revisions performance in most cases. Denmark, Finland, France, Italy, Portugal,」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
   - 「例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる」（https://note.com/y44901726/n/n5825ef745b88）
   - 「今回の見直しで大きな成果となったクレジットカードデータの活用は、今後の統計作成における一つのモデルケースになると予想される」（https://note.com/y44901726/n/n5825ef745b88）
   - 「画通り調査は行われているが、調査結果は思わしくない」（https://www.soumu.go.jp/main_content/000808714.pdf）
@@ -18346,37 +18354,46 @@
   - 「2 次 QE の代わりに第一次年次推計や第二次年次推計と比べても同様の結果だ」（https://www.soumu.go.jp/main_content/000808714.pdf）
   - 「企業のうち 30％から 40％の企業は従来調査の結果と速報値とで数値が一致せず、その多くが速」（https://www.soumu.go.jp/main_content/000808714.pdf）
   - 「この結果からみると、法人企業統計の速報値の利用は難しそうだ」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「内閣府（2020）「2015 年（平成 27 年）基準改定における統合比率の再推計結果：国内家計最終」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「内閣府（2021） 「法人企業統計調査附帯調査の結果を踏まえた検討」第29 回国民経済計算体系」（https://www.soumu.go.jp/main_content/000808714.pdf）
-  - 「(for example, a given month or quarter) a revision can be defined as」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「その結果、企業物価指数」（https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf）
-  - 「例えば技術進歩が著しく指数の下落テンポが大きい財に」（https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf）
 
 ## 業種の範囲を分類コードで先に決める調べ方（日本標準産業分類・NAICS・SIC・開示の業種と統計の業種の対応・4-131）（industry research define scope classification codes NAICS SIC methodology）
 - 文脈：手法・業種
 - 手順・やり方：
+  - 「Franchise Territory Analysis Data: What to Gather and How to Check It」（https://bizminer.com/naics-vs-sic/）
+  - 「Market Data Quality: How to Judge It Before You Rely on It」（https://bizminer.com/naics-vs-sic/）
+  - 「SIC was a product of its time, a framework designed for a manufacturing-centric economy. But as service and tech companies exploded onto the scene, its limitations became glaringly obvious. The system just couldn't keep up.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「A Modern Framework for a Modern Economy」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「This fundamental shift groups businesses with similar operational processes together, giving us a much sharper and more logical view of the economy. It’s a flexible framework that can actually accommodate new industries without needing a total rewrite every few years. The official changeover happened in」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「, marking a huge step forward for economic analysis.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「, a big step up from SIC's roughly」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「still pop up in commercial databases, their foundations are worlds apart. NAICS offers a more logical, detailed, and relevant framework for making sense of today’s interconnected economy, making it the clear winner for almost any modern application.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「. This simple step cuts through the noise, eliminates irrelevant leads, and saves a massive amount of time and resources. Your campaign ROI shoots up because you're having direct conversations with qualified buyers, not shouting into a crowd.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「How to Find and Validate Industry Codes」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「But the real world is messy. Countless commercial databases, financial platforms, and legacy internal systems are still built on the SIC framework. So while NAICS is the right move for the future, you often can't just flip a switch. You'll likely need to speak both languages to keep things running smoothly.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「strategy. You start by identifying a company's correct NAICS code and then find its closest SIC equivalent. A perfect one-to-one translation isn't always possible given the deep structural differences, but this method lets you operate in a NAICS-first world while still feeding legacy systems the data they need.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
   - 「NAICS vs. SIC Codes: Differences and How to Convert」（https://bizminer.com/naics-vs-sic/）
   - 「This guide explains what separates the two systems, why SIC still appears in legacy records, and how to move from a SIC code to a NAICS code without corrupting your benchmark or your market sizing.」（https://bizminer.com/naics-vs-sic/）
   - 「How to convert a SIC code to a NAICS code」（https://bizminer.com/naics-vs-sic/）
-  - 「The economy changed faster than the manual did. Software, information services, health care delivery and e-commerce barely existed in the framework. The Office of Management and Budget adopted NAICS in 1997 to replace the SIC. The 2022 NAICS manual says it was」（https://bizminer.com/naics-vs-sic/）
-  - 「If you are building anything new, such as a market sizing model, a loan portfolio view or a prospect list, use NAICS as the primary key and treat SIC as a lookup attribute. If you are inheriting old data, convert it once, document the method and keep the original SIC code in a separate column for audit purposes.」（https://bizminer.com/naics-vs-sic/）
-  - 「A line in the work paper about method and date saves hours in a review.」（https://bizminer.com/naics-vs-sic/）
-  - 「Prospect List Filters: How to Build a List That Fits」（https://bizminer.com/naics-vs-sic/）
-  - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/naics-vs-sic/）
-  - 「Every U.S. business can be classified using NAICS and SIC based on its primary business activity. These standardized industry frameworks support research, analysis, segmentation, reporting, and business applications.」（https://siccode.com/）
-  - 「Business intelligence services built on the same governed classification framework support segmentation, outreach, and analytics while remaining anchored to standardized taxonomies.」（https://siccode.com/）
-  - 「NAICS and SIC define primary business activity for analytics, compliance, and institutional research. SICCODE.com documents methodology, named reviewers, and citation-backed guidance.」（https://siccode.com/）
-  - 「Classification frameworks and reference data support industry classification, research, and reporting across government, academic, and enterprise environments.」（https://siccode.com/）
 - 突き合わせ・推定：
   - 「Describe your ideal prospects. Our team will identify the right NAICS/SIC scope, estimate available counts, and help keep your business or email list precisely targeted.」（https://siccode.com/）
 - 一次情報の探し方：
+  - 「These codes are working behind the scenes whether you're applying for a loan, filing taxes, or building a B2B marketing list. They apply to all kinds of business structures, from massive corporations down to a single sole proprietorship.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「The switch from the Standard Industrial Classification (SIC) system to the North American Industry Classification System (NAICS) wasn't just a minor update. It was a complete overhaul, driven by the simple fact that the economy had outgrown its old filing cabinet. By the early 1990s, the SIC system, last touched up in」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「Ask Answers for publicly documented codes, prefer authoritative filings, and return empty arrays when evidence is unavailable. Verify the cited classification and business entity before storing it.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「'Find publicly documented NAICS and SIC codes for Stripe (stripe.com). Prefer official filings. Return empty arrays if no code is supported by a source; do not guess.'」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「"Prefer official filings. Return empty arrays if no code is supported "」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「can feel like choosing between a rotary phone and a smartphone. For any new project, government filing, or modern data analysis, the choice is clear:」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「You’ll see them pop up all the time in the private sector. Think older commercial databases, financial reporting tools, and legacy marketing lists that never got around to a full migration. Many companies hang onto their SIC codes just to stay compatible with these systems. For any new project, government filing, or modern data analysis, however, NAICS is the only way to go.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「, which should represent its largest source of revenue. This is the one that matters for things like government contracts and tax filings.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
   - 「Older contracts, filings, internal databases and CRM exports often carry a four-digit SIC field that nobody ever migrated.」（https://bizminer.com/naics-vs-sic/）
 - 失敗・落とし穴：
   - 「The one-to-many pattern is where mistakes creep in. If you convert 1,000 records by taking the first listed match, you will misclassify some of them, and any benchmark built on that list will be a blend of the wrong peers.」（https://bizminer.com/naics-vs-sic/）
   - 「Most of the classification mistakes we see are not about choosing NAICS over SIC. Everyone agrees NAICS is the standard. The mistakes happen after that: a SIC code converted by taking the first match, a four-digit code used where six digits were available, or a benchmark pulled without saying which edition it uses.」（https://bizminer.com/naics-vs-sic/）
 - 実例：
+  - 「For example, under SIC, a company that builds software and another that just resells software licenses might get lumped together. But with NAICS, they are correctly separated because their production processes, writing code versus managing distribution channels, are worlds apart.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「, for example, will likely face higher insurance premiums or stricter loan terms than a dental office under」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「is an example output object, not JSON Schema; read」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「Here's an example in TypeScript using the Context.dev SDK:」（https://www.context.dev/blog/sic-codes-and-naics-codes）
+  - 「But for internal use, like segmenting customers for a marketing campaign or doing deep-dive analytics, assigning secondary NAICS codes for other revenue streams gives you a much clearer picture. For example, a software company that also does consulting work would have its primary code for software development and a secondary one for consulting.」（https://www.context.dev/blog/sic-codes-and-naics-codes）
   - 「A practical example: two companies that make similar goods but sell to different customers could sit apart in SIC and sit together in NAICS, because NAICS looks at how they produce rather than whom they serve. For benchmarking, that is usually what you want. You are comparing cost structures and margins, and those follow the production process.」（https://bizminer.com/naics-vs-sic/）
   - 「(for example 2022) and the date you converted.」（https://bizminer.com/naics-vs-sic/）
   - 「A quick worked example」（https://bizminer.com/naics-vs-sic/）
@@ -18390,38 +18407,42 @@
 ## 情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131）（source interest bias stakeholder forecast verification analyst）
 - 文脈：手法・出どころ
 - 手順・やり方：
+  - 「手順は次の3段階です」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「危険度Aの主張は、次の手順で原文に当たります」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「前提と反論：この手順が当てはまらないケース」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「この手順は、AIが下書きし、人が仕上げて社内外に出す資料を前提にしています」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「この手順で論点を洗い出したうえで、専門家や担当部署の確認を受けてください」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「プレゼン構成をAIで作る：ストーリーの型7つ」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「2. 主張の根拠を確認する手順」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「検索結果から元資料を確認する手順 ①発信元を確かめ、②公表日と適用期間を読み、③元資料と主張を照合します」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「発信者、公表・更新日、適用期間、対象範囲、根拠となる調査方法や訂正履歴を確認する」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「商品名や型番が分からないときも、用途や条件を文章にして候補を探せます」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「候補を選ぶときは、選定理由に出た寸法や型番を商品ページやメーカーの仕様書で確認します」（https://sukyojuku.com/joho1-information-search-fact-check/）
   - 「「データとブランドの権利」では、許可される利用、保護された資料、許可の申請方法を説明しています」（https://trustdepin.com/ja/metodik）
   - 「TrustDePINBot/1.0 (+https://trustdepin.com/methodology#collector)」（https://trustdepin.com/ja/metodik）
   - 「TrustDePINは、分散型物理インフラネットワークについて、根拠に基づく情報を提供することを目指しています」（https://trustdepin.com/ja/metodik）
   - 「この連絡方法は、数値の評価に対する正式な異議申し立ての手続きがすでに運用されていることを示すものではありません」（https://trustdepin.com/ja/metodik）
-  - 「E-E-A-Tとは？SEO担当者が知るべき4要素と具体的な対策方法を解説 | リンクシェア・ジャパン」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「E-E-A-Tとは？SEO担当者が知るべき4要素と具体的な対策方法を解説」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「4.自社のE-E-A-T対策状況をチェックする方法」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「E-E-A-Tという言葉は各所で語られるようになりましたが、その本質と実践方法を正確に理解している人はまだ多くないのが実情です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「本記事では、E-E-A-Tの意味・語源・SEOやマーケティングへの影響から、低下が起きる原因・チェック方法・具体的な解消策・予防策まで、実務で役立つ情報を体系的に解説します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「E-E-A-Tは、検索品質評価者がコンテンツを判断するための『概念（フレームワーク）』であり、これらを満たすコンテンツが結果として検索上位に表示されやすい傾向がある、と捉えるのが正解です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「SEO業界の分析では、単なる既存情報の要約やキーワード詰め込み型のAI記事は順位が下落しやすく、一方で専門家の知見や一次情報が盛り込まれたAI活用コンテンツは順位を維持・向上させるケースが確認されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「「E-E-A-Tが大事と聞くけど、具体的に何をすればいいのか分からない」「一生懸命コンテンツを作っているのに、なかなか検索順位が上がらない」といった声は典型的なものです」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「「どのように（How）」は、どのような方法・プロセスでコンテンツが作られたか、事実確認はされているかを確認します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「Experience（経験）を強化する方法」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「Expertise（専門性）を強化する方法」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
 - 突き合わせ・推定：
+  - 「| A（原文で確認） | 数字・統計、法令・制度、料金・仕様、実在の組織や人物、引用、未検証の集計や重要な自社の数字 | 発表元の原文で確認」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「| C（目視） | 社内で既知の事実、妥当性を確認済みのデータの単純な転記 | 元データと突き合わせ、転記ミスを見る |」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「資料の外に出て、発表元の原文と突き合わせるほうが確かだと思います」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「一方で、AIは資料の中の食い違いや出典のない断定を探す「指摘役」には使えます」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「たとえば1枚目に「対象は500社」、5枚目に「約300社」とあるような食い違いは、指摘役に向いた種類のミスです」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「危険度Aの主張から、原文照合と横読みで確認する」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「：ファクトチェッカーは、ページの中で判断せず、外の情報源と突き合わせていた」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「7. 検索語の選び方と根拠の照合」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「検索結果から元資料を確認する手順 ①発信元を確かめ、②公表日と適用期間を読み、③元資料と主張を照合します」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「①発信元を確かめ、②公表日と適用期間を読み、③元資料と主張を照合します」（https://sukyojuku.com/joho1-information-search-fact-check/）
   - 「計画中の検証では審査作業に対して料金をいただきますが、支払い自体が承認をもたらすことは決してありません」（https://trustdepin.com/ja/metodik）
   - 「実際に参加していることは、プロジェクトの主張を独立して検証したことにはなりません」（https://trustdepin.com/ja/metodik）
   - 「支払いによって、有利な掲載、検証の承認、Trust Scoreの結果を得ることはできません」（https://trustdepin.com/ja/metodik）
   - 「TrustDePINは、数値のTrust Scoreや検証の判断を導入する前に、利益相反の評価、関与の回避、独立した確認のための正式な手続きを整備しています」（https://trustdepin.com/ja/metodik）
   - 「数値のTrust Scoreや検証バッジは発行されていません」（https://trustdepin.com/ja/metodik）
-  - 「開発中のDePIN検証（ベータ）で、対象範囲と根拠資料をどのように記録する予定かをご覧ください」（https://trustdepin.com/ja/metodik）
-  - 「現在の整備状況は、Trust Scoreと検証のページをご覧ください」（https://trustdepin.com/ja/metodik）
-  - 「同一テーマでの量産よりも、1テーマを深く検証したコンテンツを優先する方針が中長期的な評価につながります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「原典との照合で引用の誤りを見つけた経験から、原文に書かれたことは正しいという規則を導くこと」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「これらは関連研究から立てた仮説であり、仮説ごとに、検証に必要な観察を特定できる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「第二と第三の問いについては、関連する研究から検証可能な仮説を立てるところまでが根拠の届く範囲であり、特定の集団でこの言い方がどれだけ用いられるか、ある個人がなぜそれを用いたかは、対象となる判断と発話を直接調べなければ確定しない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「この区別に従うと、真正な虚偽報告という組み合わせは矛盾なく成立する」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「日本の民事訴訟法228条1項は、文書の成立が真正であることを証明しなければならないと定め、同条4項は、私文書に本人または代理人の署名または押印があるときは、真正に成立したものと推定すると定めている」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「しかし228条4項は、文書の真正な成立を推定するにとどまり、文書に示された内容が信用できるかどうか、すなわち実質的証拠力については何も規定していない[4]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「誤りの頻度を推定するには、別の標本と調査設計が必要である」（https://note.com/reading_monkey/n/nc163a82be160）
 - 一次情報の探し方：
+  - 「| A（原文で確認） | 数字・統計、法令・制度、料金・仕様、実在の組織や人物、引用、未検証の集計や重要な自社の数字 | 発表元の原文で確認」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「| B（信頼できる情報源） | 業界の一般的な傾向、用語の定義、歴史上の出来事の年 | 公的機関・公式サイト・辞書などで確認 |」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/pdf/20260331_1.pdf」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「2026年10月1日作成の印刷用PDFには、その時点の内容を収録しています」（https://sukyojuku.com/joho1-information-search-fact-check/）
   - 「SEO業界の分析では、単なる既存情報の要約やキーワード詰め込み型のAI記事は順位が下落しやすく、一方で専門家の知見や一次情報が盛り込まれたAI活用コンテンツは順位を維持・向上させるケースが確認されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「GoogleがE-E-A-Tを重視するのは、情報の海の中で、専門性や実体験に基づいた「一次情報」や、信頼できる発信者によるコンテンツを優先的にユーザーへ届けたいという意図があるためです」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「キュレーション・まとめサイトはネット上の情報の寄せ集めで一次情報がなく、Experienceの欠如とみなされやすいです」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
@@ -18433,11 +18454,8 @@
   - 「Googleビジネスプロフィールの整備、業界団体・商工会議所への掲載なども実在性を示すシグナルになります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「2.一次情報の付加: AIが生成した文章に、自社の独自見解や事例を必ず加筆する」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
   - 「記事制作を始める前に「著者・監修者は誰か」「どんな一次情報を入れるか」を決めてからライティングに入るルールを設けましょう」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「E-E-A-Tの低下は情報量の爆発的増加や生成AIの普及を背景に起こりやすく、著者情報の欠如や一次情報の不足が典型的な原因です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「第三は、採用された証拠がどれだけの重みをもつかの問題であり、104条(e)は、証拠の採否を裁判官が判断する手続が、他の証拠の重みや信用性に関する証拠を陪審の前に提出する当事者の権利を制限しないと定めている[7]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「真正性が認証されても、陳述内容の真実を証明するための採用が認められるとは限らず、採用されても、その重みは事実認定者が判断する」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「1961年のDallas County v. Commercial Union Assurance Co.事件で、第5巡回区控訴裁判所は、郡庁舎の塔の崩壊原因をめぐる争いにおいて、58年前の地方紙に掲載された、建設中の庁舎で火災があったという記事を証拠として採用した原審の判断を支持した」（https://note.com/reading_monkey/n/nc163a82be160）
 - 失敗・落とし穴：
+  - 「社内で既知の情報でも、誤りが契約・安全・重要な意思決定に影響するものはAにします」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
   - 「開示されていない可能性のある利益相反や事実の誤りを報告するには、該当するページと裏付けとなる情報を添えてTrustDePINにご連絡ください」（https://trustdepin.com/ja/metodik）
   - 「読者、プロジェクト、権利者は、事実の誤り、誤解を招く文脈、利益相反の可能性、資料の利用に関する懸念を報告できます」（https://trustdepin.com/ja/metodik）
   - 「E-E-A-T対策で陥りやすい失敗パターンがあります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
@@ -18452,23 +18470,22 @@
   - 「第二に、資料が互いに独立であっても、誤りうる資料を有限個集めることは、結論の確実性を保証しない」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「独立に作成された資料であっても、同じ測定装置の欠陥、同じ分類基準の誤り、同じ噂を情報源として共有していれば、資料同士の一致は共通の誤りから生じうる」（https://note.com/reading_monkey/n/nc163a82be160）
   - 「同じ方法による独立な反復は、偶然の誤りを減らすが、その方法に共通する系統的な誤りを減らさない」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「系統的な誤りを検査するのは、誤りの原因が異なる方法による一致である」（https://note.com/reading_monkey/n/nc163a82be160）
 - 実例：
+  - 「最後に全文を通して読み、結果を記録して締めます」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「・相関（一緒に動く）か、因果（原因と結果）か」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「No｜主張（要約）｜危険度｜情報源（URL・ページ／表番号）｜発表日／更新日｜結果」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「※結果が「修正」なら、修正後の表現も書く」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「前提と反論：この手順が当てはまらないケース」（https://note.com/kei_shinozaki/n/nd5d3fee46691）
+  - 「1. 検索結果と情報源の種類」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「3. 調査結果の元資料を確認する」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「練習ケース4 同じ年の案内から適用期間を確認する」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「検索結果の先頭に出た情報はどう確かめますか？」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「検索結果から元資料を確認する手順 ①発信元を確かめ、②公表日と適用期間を読み、③元資料と主張を照合します」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「臨時案内の適用期間を読む練習ケース4」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「練習ケース4 案内の適用期間」（https://sukyojuku.com/joho1-information-search-fact-check/）
+  - 「検索結果や商品ページなどのアイコンから相談を始めます」（https://sukyojuku.com/joho1-information-search-fact-check/）
   - 「個人的な利害や支払いが、掲載、カタログでの優先度、調査の結論、評価の結果を左右してはなりません」（https://trustdepin.com/ja/metodik）
   - 「支払いによって、有利な掲載、検証の承認、Trust Scoreの結果を得ることはできません」（https://trustdepin.com/ja/metodik）
-  - 「E-E-A-Tは、検索品質評価者がコンテンツを判断するための『概念（フレームワーク）』であり、これらを満たすコンテンツが結果として検索上位に表示されやすい傾向がある、と捉えるのが正解です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「SEO業界の分析では、単なる既存情報の要約やキーワード詰め込み型のAI記事は順位が下落しやすく、一方で専門家の知見や一次情報が盛り込まれたAI活用コンテンツは順位を維持・向上させるケースが確認されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「著者名・会社情報が薄い、更新日が古いといった理由で、検索順位が良くても問い合わせ率・コンバージョン率が落ちるケースがあり、特にBtoB商材では顕著です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「AI記事を大量生成するサイトは「Scaled content abuse（規模化されたコンテンツの不正利用）」としてスパムポリシー違反になり得るほか、手動ペナルティがなくても順位が上がりきらないケースが多く報告されています」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「AI生成記事をノーチェックで公開し、ハルシネーション（誤情報）を含んだまま配信するケースは代表的です」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「Experience（経験）については、独自の体験談・写真・動画など一次情報が入っているか、「〜ようです」「〜と言われています」といった伝聞表現ではなく実体験ベースの記述になっているか、顧客の声や導入事例が盛り込まれているかを確認します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「また、お客様の声・導入事例・レビューなど、第三者の経験も積極的に取り入れると、多角的な一次情報としての価値が高まります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「2.一次情報の付加: AIが生成した文章に、自社の独自見解や事例を必ず加筆する」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「例えば、「NISAを始めた初心者の体験談」と「ファイナンシャルプランナーによる資産運用の最適化アドバイス」は、同じ投資テーマでも必要な専門性レベルが全く異なります」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「リンクシェア・ジャパンのサービスを実際に導入いただいているお客様の事例をご紹介します」（https://jp.linkshare.com/knowledge/column/eeat-seo-guide）
-  - 「一次性という条件を満たしても排除されない誤りの経路が現実に存在するかどうかは、事例と実証研究によって確かめられる」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「実質的証拠力は、同法247条により、裁判所が口頭弁論の全趣旨と証拠調べの結果を考慮して、自由な心証によって判断する[5]」（https://note.com/reading_monkey/n/nc163a82be160）
-  - 「結論の強さは、記録の生成・保存・発見の条件を評価した結果に応じて決まる」（https://note.com/reading_monkey/n/nc163a82be160）
 
 ## 人数の定義の違い（統計の従業者・税の従業員数の時間換算1（800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方）
 - 文脈：従業員数 定義 違い 統計 社会保険;従業者 従業員 違い 経済センサス;FTE 換算 1人当たり売上 比較 注意

@@ -8,7 +8,7 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-02T19:00:51.340924+00:00",
+ "researched_at": "2026-12-05T04:01:48.037529+00:00",
  "evidence": {
   "失敗・落とし穴": [
    {
@@ -210,244 +210,146 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "突き合わせ・推定": [
+  "SNS・note（note・本文）": [
    {
-    "quote": "調査報道のための公開記録収集：方法、倫理、検証 | Shifter",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "五十の企業の背後に同じ取締役がいることを示す企業登記簿、契約が閾値を下回るように分割されたことを明らかにする調達告知、公的な発言と矛盾する裁判資料",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "仕事は、それを体系的に収集し、損なわれない形で保持し、誰かがそれに依拠する前に検証することだった",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "どこから始めるか、どう収集するか、証拠をどう保存するか、どう検証するか、そしてそれに伴う倫理的な問題である",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "まずは公式の一括データとAPIから始め、文書化された計画に基づいて収集し、すべての記録を提供されたとおりにハッシュとタイムスタンプとともに保存し、各発見を第二のソースと対象者に照らして検証し、個人データは記事に必要な範囲にとどめる",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Kiroku編集部は、公開ウェブページの保存、変更監視、証拠保全ワークフローを継続的に検証しながら、実務で使える保存ガイドを制作しています",
-    "url": "https://kiroku.today/guides/view-deleted-pages",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Kiroku編集部は、公開ウェブページの保存、変更監視、証拠保全ワークフローを継続的に検証しながら、実務で使える保存ガイドを制作しています",
-    "url": "https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "それが後で振り返って検証しようというときに役立つはずだ",
+    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会図書館WARP ほか》｜調部（しらべ）",
     "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "数年後、数十年後、数百年後にも検証可能な形で残す",
+    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会図書館WARP ほか》",
     "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "IPアドレスが分かると5ちゃんねる等の過去ログと照合して「匿名投稿」と「note上の本人」を結びつけられる（＝デラノニマイズ／非匿名化）の危険が現実に指摘された",
+    "quote": "――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "多くは国などの公的機関が保存・公開に取り組んでいているが、民間で最も有名なのが、アメリカの非営利団体",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "である。世界中のさまざまなウェブページを保存・公開してくれている便利なサイトだ。",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これを使えば、消えてしまったサイトや更新されて見られなくなったコンテンツなどを見返すことができる。リンク切れでアクセスできなくなったURLも確認できるし、閉館した劇場や放送が終了した大河ドラマの公式サイトもよみがる。",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "以前の記事では、推し活の観点からWayback Machineの利活用を書いたが、とかく「調査」が必要な場面において大活躍間違いなしなので、",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、Wayback Machine以外にもさまざまなウェブアーカイブがある。日本では、国立国会図書館が行っている",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ｜惣一郎さん",
     "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "OSINTでニュースを検証する方法―画像・動画・地図・公文書から事実を確かめる | Resixley Blog",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "OSINTでニュースを検証する方法―画像・動画・地図・公文書から事実を確かめる",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "「気になっていたあの記事、久しぶりにアクセスしたら消えていた……」",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "でニュースを検証する方法―画像・動画・地図・公文書から事実を確かめる",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "そんな経験は誰しも一度はあるのではないでしょうか。削除された記事や閉鎖されたサイトでも、",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "本記事は、連載「オールドメディアとネット時代の情報検証――認知戦・データサイエンス・OSINTから読み解く誤報と偏向報道【全10回】」の第7回である",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "を使えば、過去の状態を閲覧できる場合があります。",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "第7回では、インターネット上の公開情報から事実を検証するOSINTの基本を解説する",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "この記事では、現在使えるウェブ魚拓サービスの種類と、それぞれの使い方をわかりやすく解説します。",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "このように、公開されている情報を収集し、照合し、分析する手法をOSINTと呼ぶ",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "ウェブ魚拓とは、特定の時点のウェブページのスナップショット（静止画像のようなコピー）を保存しておくサービスです。魚拓とはもともと魚の形を墨で紙に写し取る日本の伝統技法ですが、ウェブの世界でもページの「型」を取るイメージからこの名前が使われています。",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "検索、地図、画像、動画、公文書など、一般に公開されている情報を、再検証できる手順によって組み合わせる方法である",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "過去のウェブサイトのデザインや内容を調べたい",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。 多くは国などの公的機関が保存・公開に取り組んでいているが、民間で ...",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "こうした情報を収集し、整理し、別の情報と照合して、調査上の問いへ答える",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。 図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "第4章 事実、主張、仮説を分ける",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ Feb 24, 2026 · 削除された記事や閉鎖されたサイトでも、ウェブ魚拓（ウェブアーカイブ）サービスを使えば、過去の状態を閲覧できる場合があります。 この記事では、現在使えるウェブ魚拓サービスの種類と、それぞれの使い方をわかりやすく解説します。",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Wayback Machineの使い方完全ガイド｜過去ページ閲覧・保存（Save Pag... — Sep 6, 2025 · インターネットは日々変化し、ウェブページが削除・更新されて「過去の情報」が失われることは珍しくありません。そんなときに役立つのが、 Wayback Machine（ウェイバック・マシン） です。 Wayback Machineは、非営利団体 Internet Archive が提供するウェブアーカイブ（ウェブの保存）サービスで、URL ...",
+    "url": "https://seo-nippou.com/entry/20250906",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... — Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。 多くは国などの公的機関が保存・公開に取り組んでいているが、民間で ...",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "OSINTでは、確認された事実と、投稿者の主張と、調査者の仮説を分けなければならない",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... — Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。 図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "調査者が「別の国の過去映像ではないか」と考えたなら、それは仮説である",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "事実、主張、仮説を混ぜると、検証前の推測が確定情報へ変わってしまう",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "自分自身の記憶違いを防ぎ、第三者が検証できる状態を作るためのものである",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "検証では、まず画像だけを見て、何が直接読み取れるかを記録する",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "第17章 動画検証は元動画を探すことから始まる",
-    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "あなたが今日、誰かのSNSプロフィール写真から撮影場所を特定したり、企業の登記情報から本当の経営者を調べたり、ニュースに流れた画像が本物かどうかを検証したりすることができると知ったら、どう感じますか？これらはすべて",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "8-1. 疑わしい画像・動画を検証する5ステップ",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "戦争犯罪の証拠収集、政治家の虚偽発言の検証、フェイクニュースのファクトチェック",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "マッチングアプリ相手の身元確認、怪しい求人のチェック、フィッシング詐欺の検証",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "がパスワードも使い回していたことが判明しています（パスワードの使い回しはHave I Been Pwnedのデータ分析による推計）",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ドメインに関連するメールアドレスの発見・検証",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "と呼ばれ、フェイクニュース検証・人道支援活動・戦争犯罪調査などで広く活用されています",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "：言語・通貨・建築様式・車のナンバープレートのデザインから、国・地域を推定する",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "：SunCalcやShadow Calculatorを使い、画像内の影の方向・長さから撮影時刻を推定する",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "：Google Earth・Sentinel Hub・Planet Labsで現地の衛星写真を確認し、地上写真と一致するかを検証する",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "セキュリティ研究者の調査によると、企業がセキュリティ担当者の求人票に「Fortinet製品の経験者歓迎」「Cisco ASAの運用経験」などと具体的に記載することで、攻撃者がその企業が使用している製品・バージョンを推定し、対応する既知の脆弱性を調べるケースが実際に報告されています",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "メールアドレス・パスワードの漏えいデータベース照合",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェイクニュースの検証（ファクトチェック）",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "写真・動画の背景に映っている建物・看板・地形・標識などを手がかりに、Googleストリートビューや衛星写真で「本当にその場所で撮られたものか」を検証する",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ジャーナリスト向けのOSINT・検証トレーニング資料",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ — Feb 24, 2026 · 削除された記事や閉鎖されたサイトでも、ウェブ魚拓（ウェブアーカイブ）サービスを使えば、過去の状態を閲覧できる場合があります。 この記事では、現在使えるウェブ魚拓サービスの種類と、それぞれの使い方をわかりやすく解説します。",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
@@ -888,6 +790,248 @@
    {
     "quote": "第1章で述べたように、入札のことを告知する「入札公告」や、結果を示した「入札（経過）調書」は、官庁や自治体のホームページに掲載されますが、これが削除されてしまった、というケースがありました",
     "url": "https://d-jedi.jp/n/n90e111c11d23?gs=897fa18ebc5e4cd2a39436da8e8c45e6",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "調査報道のための公開記録収集：方法、倫理、検証 | Shifter",
+    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "五十の企業の背後に同じ取締役がいることを示す企業登記簿、契約が閾値を下回るように分割されたことを明らかにする調達告知、公的な発言と矛盾する裁判資料",
+    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "仕事は、それを体系的に収集し、損なわれない形で保持し、誰かがそれに依拠する前に検証することだった",
+    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "どこから始めるか、どう収集するか、証拠をどう保存するか、どう検証するか、そしてそれに伴う倫理的な問題である",
+    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "まずは公式の一括データとAPIから始め、文書化された計画に基づいて収集し、すべての記録を提供されたとおりにハッシュとタイムスタンプとともに保存し、各発見を第二のソースと対象者に照らして検証し、個人データは記事に必要な範囲にとどめる",
+    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Kiroku編集部は、公開ウェブページの保存、変更監視、証拠保全ワークフローを継続的に検証しながら、実務で使える保存ガイドを制作しています",
+    "url": "https://kiroku.today/guides/view-deleted-pages",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Kiroku編集部は、公開ウェブページの保存、変更監視、証拠保全ワークフローを継続的に検証しながら、実務で使える保存ガイドを制作しています",
+    "url": "https://kiroku.today/guides/save-webpage-before-deleted-chrome-extension",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "それが後で振り返って検証しようというときに役立つはずだ",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "数年後、数十年後、数百年後にも検証可能な形で残す",
+    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "IPアドレスが分かると5ちゃんねる等の過去ログと照合して「匿名投稿」と「note上の本人」を結びつけられる（＝デラノニマイズ／非匿名化）の危険が現実に指摘された",
+    "url": "https://note.com/zz08/n/ncd84a61a7641",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "OSINTでニュースを検証する方法―画像・動画・地図・公文書から事実を確かめる | Resixley Blog",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "OSINTでニュースを検証する方法―画像・動画・地図・公文書から事実を確かめる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "でニュースを検証する方法―画像・動画・地図・公文書から事実を確かめる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本記事は、連載「オールドメディアとネット時代の情報検証――認知戦・データサイエンス・OSINTから読み解く誤報と偏向報道【全10回】」の第7回である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "第7回では、インターネット上の公開情報から事実を検証するOSINTの基本を解説する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "このように、公開されている情報を収集し、照合し、分析する手法をOSINTと呼ぶ",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "検索、地図、画像、動画、公文書など、一般に公開されている情報を、再検証できる手順によって組み合わせる方法である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "こうした情報を収集し、整理し、別の情報と照合して、調査上の問いへ答える",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "第4章 事実、主張、仮説を分ける",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "OSINTでは、確認された事実と、投稿者の主張と、調査者の仮説を分けなければならない",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "調査者が「別の国の過去映像ではないか」と考えたなら、それは仮説である",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "事実、主張、仮説を混ぜると、検証前の推測が確定情報へ変わってしまう",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "自分自身の記憶違いを防ぎ、第三者が検証できる状態を作るためのものである",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "検証では、まず画像だけを見て、何が直接読み取れるかを記録する",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "第17章 動画検証は元動画を探すことから始まる",
+    "url": "https://www.resixley.co.jp/blog/cognitive-warfare/osint-news-verification",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "あなたが今日、誰かのSNSプロフィール写真から撮影場所を特定したり、企業の登記情報から本当の経営者を調べたり、ニュースに流れた画像が本物かどうかを検証したりすることができると知ったら、どう感じますか？これらはすべて",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "8-1. 疑わしい画像・動画を検証する5ステップ",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "戦争犯罪の証拠収集、政治家の虚偽発言の検証、フェイクニュースのファクトチェック",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "マッチングアプリ相手の身元確認、怪しい求人のチェック、フィッシング詐欺の検証",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "がパスワードも使い回していたことが判明しています（パスワードの使い回しはHave I Been Pwnedのデータ分析による推計）",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ドメインに関連するメールアドレスの発見・検証",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "と呼ばれ、フェイクニュース検証・人道支援活動・戦争犯罪調査などで広く活用されています",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "：言語・通貨・建築様式・車のナンバープレートのデザインから、国・地域を推定する",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "：SunCalcやShadow Calculatorを使い、画像内の影の方向・長さから撮影時刻を推定する",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "：Google Earth・Sentinel Hub・Planet Labsで現地の衛星写真を確認し、地上写真と一致するかを検証する",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "セキュリティ研究者の調査によると、企業がセキュリティ担当者の求人票に「Fortinet製品の経験者歓迎」「Cisco ASAの運用経験」などと具体的に記載することで、攻撃者がその企業が使用している製品・バージョンを推定し、対応する既知の脆弱性を調べるケースが実際に報告されています",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "メールアドレス・パスワードの漏えいデータベース照合",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェイクニュースの検証（ファクトチェック）",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "写真・動画の背景に映っている建物・看板・地形・標識などを手がかりに、Googleストリートビューや衛星写真で「本当にその場所で撮られたものか」を検証する",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ジャーナリスト向けのOSINT・検証トレーニング資料",
+    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
@@ -1975,150 +2119,6 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。 多くは国などの公的機関が保存・公開に取り組んでいているが、民間で ...",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。 図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ Feb 24, 2026 · 削除された記事や閉鎖されたサイトでも、ウェブ魚拓（ウェブアーカイブ）サービスを使えば、過去の状態を閲覧できる場合があります。 この記事では、現在使えるウェブ魚拓サービスの種類と、それぞれの使い方をわかりやすく解説します。",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "SNS・note（note・本文）": [
-   {
-    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会図書館WARP ほか》｜調部（しらべ）",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会図書館WARP ほか》",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "多くは国などの公的機関が保存・公開に取り組んでいているが、民間で最も有名なのが、アメリカの非営利団体",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "である。世界中のさまざまなウェブページを保存・公開してくれている便利なサイトだ。",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これを使えば、消えてしまったサイトや更新されて見られなくなったコンテンツなどを見返すことができる。リンク切れでアクセスできなくなったURLも確認できるし、閉館した劇場や放送が終了した大河ドラマの公式サイトもよみがる。",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "以前の記事では、推し活の観点からWayback Machineの利活用を書いたが、とかく「調査」が必要な場面において大活躍間違いなしなので、",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、Wayback Machine以外にもさまざまなウェブアーカイブがある。日本では、国立国会図書館が行っている",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ｜惣一郎さん",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「気になっていたあの記事、久しぶりにアクセスしたら消えていた……」",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そんな経験は誰しも一度はあるのではないでしょうか。削除された記事や閉鎖されたサイトでも、",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "を使えば、過去の状態を閲覧できる場合があります。",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この記事では、現在使えるウェブ魚拓サービスの種類と、それぞれの使い方をわかりやすく解説します。",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ウェブ魚拓とは、特定の時点のウェブページのスナップショット（静止画像のようなコピー）を保存しておくサービスです。魚拓とはもともと魚の形を墨で紙に写し取る日本の伝統技法ですが、ウェブの世界でもページの「型」を取るイメージからこの名前が使われています。",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "過去のウェブサイトのデザインや内容を調べたい",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "Wayback Machineの使い方完全ガイド｜過去ページ閲覧・保存（Save Pag... — Sep 6, 2025 · インターネットは日々変化し、ウェブページが削除・更新されて「過去の情報」が失われることは珍しくありません。そんなときに役立つのが、 Wayback Machine（ウェイバック・マシン） です。 Wayback Machineは、非営利団体 Internet Archive が提供するウェブアーカイブ（ウェブの保存）サービスで、URL ...",
-    "url": "https://seo-nippou.com/entry/20250906",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... — Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。 多くは国などの公的機関が保存・公開に取り組んでいているが、民間で ...",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消えたウェブサイトが見たい ――さまざまなウェブアーカイブ《国立国会... — Jul 25, 2025 · ウェブアーカイブ――日々現れては消えてゆく数々のウェブサイトをアーカイブ（保存）する取り組み。 図書館が本を保存しているのと同じように、ウェブ上の情報も貴重な知的資源であるから保存しようということだ。",
-    "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "消えたURLの記事を読む方法｜ウェブ魚拓サービスの種類と使い方まとめ — Feb 24, 2026 · 削除された記事や閉鎖されたサイトでも、ウェブ魚拓（ウェブアーカイブ）サービスを使えば、過去の状態を閲覧できる場合があります。 この記事では、現在使えるウェブ魚拓サービスの種類と、それぞれの使い方をわかりやすく解説します。",
-    "url": "https://note.com/zz08/n/ncd84a61a7641",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
@@ -2126,11 +2126,6 @@
   "pass3": [
    {
     "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/fond_clam2634/n/n2b28288c2512",
     "status": "ok",
     "method": "http"
    },
@@ -2150,129 +2145,49 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/real_shark94/n/n1649296d93dc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/houjinbase/n/n3453fdaa031d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
+    "url": "https://kiroku.today/guides/view-deleted-pages",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%8B%A0/SNS%E4%B8%8A%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92%E8%A8%BC%E6%8B%A0%E3%81%A8%E3%81%97%E3%81%A6%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86%E3%81%A8%E3%83%84%E3%83%BC%E3%83%AB/",
+    "url": "https://web.archive.org/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
+    "url": "https://archiveseal.com/blog/vanished-site-archive",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://magazine.jpcoar.org/news/6f6f8472-3906-4263-a855-9f2123aa92ba",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/macccoto_lab/n/nfcdc31ed3e47",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sowasogo.jp/slanderdelete/delete06.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://legaldata.co.jp/column/data-delete-forensics-evidence/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://adec-cert.jp/files/request/DATAWIPEGUIDEBOOK.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sompocybersecurity.com/column/glossary/osint",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sun-denshi.co.jp/df/shadowdragon-news/shadowdragon-news-982/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.elcamy.com/blog/osint",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cyber.go.jp/pdf/council/cs/dai36/36shiryou01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://tools.osintnewsletter.com/osint-tools/wayback-machine",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://osint4all.com/tool/wayback-machine/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://trustsafety.net/tools/wayback-machine",
+    "url": "https://tsunagu-inc.jp/wayback/",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint",
+    "url": "https://yamanaka-bengoshi.jp/2026/11/03/wayback-machine-saiban-shoko/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://konohaya.com/24283",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://os-intelligent.com/tools/wayback-machine/",
+    "url": "https://daniel-blog.com/how-to-view-deleted-sites",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.linkedin.com/pulse/wayback-machine-powerful-tool-digital-investigations-janie-a-duncan-ca9oc",
-    "status": "robots_disallowed",
-    "method": ""
    },
    {
     "url": "https://note.com/shirabeshi/n/nee92b41d8cc1",
@@ -2286,10 +2201,10 @@
    "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） site:note.com",
    "results": [
     "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "https://note.com/fond_clam2634/n/n2b28288c2512",
     "https://note.com/michiko_katagiri/n/nc88904136e92",
     "https://note.com/zz08/n/ncd84a61a7641",
     "https://note.com/michiko_katagiri/n/n3716539f0829",
+    "https://note.com/real_shark94/n/n1649296d93dc",
     "https://note.com/houjinbase/n/n3453fdaa031d",
     "https://note.com/happy_hosta5785/n/n880c402788e0"
    ],
@@ -2301,93 +2216,13 @@
   {
    "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） note",
    "results": [
-    "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
-    "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%8B%A0/SNS%E4%B8%8A%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92%E8%A8%BC%E6%8B%A0%E3%81%A8%E3%81%97%E3%81%A6%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86%E3%81%A8%E3%83%84%E3%83%BC%E3%83%AB/",
-    "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "https://magazine.jpcoar.org/news/6f6f8472-3906-4263-a855-9f2123aa92ba",
-    "https://note.com/macccoto_lab/n/nfcdc31ed3e47",
-    "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
-    "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "https://note.com/lucid_lynx8370/n/n028754b3a61a",
-    "https://codebook.machinarecord.com/threatreport/7458/",
-    "https://note.com/shirabeshi/n/nee92b41d8cc1"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） やり方",
-   "results": [
-    "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%8B%A0/SNS%E4%B8%8A%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92%E8%A8%BC%E6%8B%A0%E3%81%A8%E3%81%97%E3%81%A6%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86%E3%81%A8%E3%83%84%E3%83%BC%E3%83%AB/",
-    "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "https://sowasogo.jp/slanderdelete/delete06.html",
-    "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://legaldata.co.jp/column/data-delete-forensics-evidence/",
-    "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
-    "https://adec-cert.jp/files/request/DATAWIPEGUIDEBOOK.pdf",
-    "https://ja.na4.teamsupport.com/knowledgeBase/17792522",
-    "https://note.com/shirabeshi/n/nee92b41d8cc1"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） 事例",
-   "results": [
-    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
-    "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://www.sompocybersecurity.com/column/glossary/osint",
-    "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
-    "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
-    "https://www.sun-denshi.co.jp/df/shadowdragon-news/shadowdragon-news-982/",
-    "https://elcamy.com/blog/osint",
-    "https://www.cyber.go.jp/pdf/council/cs/dai36/36shiryou01.pdf",
-    "https://isog-j.org/output/2013/0822/3_kubota.pdf",
-    "https://note.com/shirabeshi/n/nee92b41d8cc1"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "wayback machine verify deleted company statements OSINT evidence capture",
-   "results": [
-    "https://tools.osintnewsletter.com/osint-tools/wayback-machine",
-    "https://osint4all.com/tool/wayback-machine/",
-    "https://trustsafety.net/tools/wayback-machine",
-    "https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint",
-    "https://os-intelligent.com/tools/wayback-machine/",
-    "https://www.linkedin.com/pulse/wayback-machine-powerful-tool-digital-investigations-janie-a-duncan-ca9oc",
-    "https://andreafortuna.org/2024/04/26/osint-investigations-using-the-wayback-machine/",
-    "https://www.osintcurio.us/2021/03/03/using-archive-org-for-osint-investigations/",
-    "https://www.osint.industries/post/unlocking-the-past-osint-with-the-wayback-machine-and-internet-archive",
-    "https://web.archive.org/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com 消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手）",
-   "results": [
-    "https://note.com/shirabeshi/n/nee92b41d8cc1",
-    "https://note.com/fond_clam2634/n/n2b28288c2512",
-    "https://note.com/michiko_katagiri/n/nc88904136e92",
     "https://note.com/zz08/n/ncd84a61a7641",
     "https://note.com/michiko_katagiri/n/n3716539f0829",
-    "https://note.com/houjinbase/n/n3453fdaa031d",
-    "https://note.com/happy_hosta5785/n/n880c402788e0"
+    "https://kiroku.today/guides/view-deleted-pages",
+    "https://web.archive.org/",
+    "https://archiveseal.com/blog/vanished-site-archive",
+    "https://tsunagu-inc.jp/wayback/",
+    "https://yamanaka-bengoshi.jp/2026/11/03/wayback-machine-saiban-shoko/"
    ],
    "engines": [
     "ddgs:google"
@@ -2395,15 +2230,69 @@
    "n_hits": 7
   },
   {
+   "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） やり方",
+   "results": [
+    "https://konohaya.com/24283",
+    "https://note.com/zz08/n/ncd84a61a7641",
+    "https://kiroku.today/guides/view-deleted-pages",
+    "https://archiveseal.com/blog/vanished-site-archive",
+    "https://note.com/michiko_katagiri/n/n3716539f0829",
+    "https://web.archive.org/",
+    "https://daniel-blog.com/how-to-view-deleted-sites"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） 事例",
+   "results": [
+    "https://note.com/zz08/n/ncd84a61a7641",
+    "https://web.archive.org/",
+    "https://kiroku.today/guides/view-deleted-pages",
+    "https://archiveseal.com/blog/vanished-site-archive",
+    "https://note.com/michiko_katagiri/n/n3716539f0829",
+    "https://tsunagu-inc.jp/wayback/",
+    "https://daniel-blog.com/how-to-view-deleted-sites"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "wayback machine verify deleted company statements OSINT evidence capture",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手）",
+   "results": [
+    "https://note.com/shirabeshi/n/nee92b41d8cc1",
+    "https://note.com/michiko_katagiri/n/nc88904136e92",
+    "https://note.com/zz08/n/ncd84a61a7641",
+    "https://note.com/michiko_katagiri/n/n3716539f0829",
+    "https://note.com/real_shark94/n/n1649296d93dc",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://note.com/winter_nadachi/n/n6f74ed17e047"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "site:x.com 消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手）",
    "results": [
     "https://x.com/wantonblog/status/2077018992083189999",
-    "https://x.com/okinawanobases/status/2105985036419989820",
     "https://x.com/i/status/2066484384128237733",
+    "https://x.com/okinawanobases/status/2105985036419989820",
     "https://help.x.com/ja/managing-your-account/how-to-download-your-x-archive",
     "https://help.x.com/ja/rules-and-policies/enforcement-options",
     "https://x.com/yafumi0004/status/2080198802477306090",
-    "https://x.com/bishamon8888/status/2099035093922873827"
+    "https://x.com/i/trending/2077425343925784849"
    ],
    "engines": [
     "ddgs:google"
@@ -2413,27 +2302,27 @@
   {
    "query": "site:linkedin.com 消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手）",
    "results": [
-    "https://www.linkedin.com/help/linkedin/answer/a725907?lang=ja-JP",
     "https://www.linkedin.com/help/linkedin/answer/a566295/changing-the-name-of-your-company-page-or-showcase-page?lang=ja-JP",
+    "https://www.linkedin.com/company/ouest-france",
+    "https://jp.linkedin.com/pulse/朝起きたら会社が潰れていた話実話-剛-西中村",
+    "https://jp.linkedin.com/posts/taro-watanabe-69551044_tavneosavacopanのpivotal-studyであるp3論文をnejm-activity-7477884541169336320-NVyt",
     "https://jp.linkedin.com/posts/yukikiryu_やっぱり辞めるのやめたいです-辞めると思っていた社員が急に退職を撤回する-activity-7367707700094230528-hEwb",
-    "https://jp.linkedin.com/pulse/信託の変更撤回終了の仕組みとは-柔軟性と責任のバランスを理解する-三浦龍太郎-ryutaro-miura-q9arc",
     "https://jp.linkedin.com/pulse/why-retractions-rarely-retract-belief-biases-work-heide-anderson-jskgf?tl=ja",
-    "https://jp.linkedin.com/pulse/retraction-correction-mechanism-yogesh-agarwal-159nf?tl=ja",
-    "https://jp.linkedin.com/pulse/7-reasons-your-paper-gets-rejected-before-peer-review-how-le0pc?tl=ja"
+    "https://jp.linkedin.com/pulse/retraction-correction-mechanism-yogesh-agarwal-159nf?tl=ja"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手）",
    "results": [
+    "https://www.facebook.com/61591583654019/videos/1008557992018962/",
+    "https://www.facebook.com/JALgenkoku/",
     "https://www.facebook.com/noboru.murakumo/posts/戦後ghqにより消されたり変えられた文字は沢山ありますこの文字はそしじと読みますそしじは宗神主を合わせた人間として個の存在意義や役割という概念を表す文字であり愛/852210263766591/",
-    "https://www.facebook.com/newspostseven/posts/消された認定なら武力行使もの文字朝日新聞が高市首相答弁報道をしれっと修正疑惑-日中問題の火種になっても訂正記事を出さない姿勢に疑問噴出-httpsnews-po/1991009088375512/",
     "https://www.facebook.com/JamesBond007JP/videos/007消されたライセンス/1035718260184516/",
     "https://www.facebook.com/takaya.masato.5/videos/真実を語る者は消される/3231010177106461/",
-    "https://www.facebook.com/groups/801505558179490/posts/1255648599431848/",
     "https://www.facebook.com/mainichishimbun/posts/撤回された安全性論文-除草剤ラウンドアップをめぐる闇今回取り上げるのは企業の利益を目的として不正に作成された論文です内容は除草剤ラウンドアップに関するものです経/1252767823552236/",
     "https://www.facebook.com/matsuo.akihito/posts/退職願1週間後の撤回認められず-最高裁まで争い女性社員の敗訴確定8月23日今日の日経新聞の記事ですこれは会社員と経営者ではかなり受け止め方が違う記事だと思いまし/28137301372556696/"
    ],
@@ -2444,277 +2333,45 @@
   },
   {
    "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） note 社長",
-   "results": [
-    "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
-    "https://note.com/hwtnv/n/n0ad7dbf32718",
-    "https://www.itc.u-ryukyu.ac.jp/wp-content/uploads/Security_Column/SC_04.pdf",
-    "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://jp.security.ntt/insights_resources/",
-    "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
-    "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "https://note.com/macccoto_lab/n/nfcdc31ed3e47",
-    "https://note.com/shirabeshi/n/nee92b41d8cc1"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "消された・撤回された会社の記載を保存版（ウェブアーカイブ）で確かめ、取得の日時と一緒に証拠に残す手順（OSINT・調査報道の書き手） X 投稿",
    "results": [
-    "https://dprofessions.co.jp/%E5%BC%81%E8%AD%B7%E5%A3%AB/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%8B%A0/SNS%E4%B8%8A%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%92%E8%A8%BC%E6%8B%A0%E3%81%A8%E3%81%97%E3%81%A6%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86%E3%81%A8%E3%83%84%E3%83%BC%E3%83%AB/",
-    "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
-    "https://x.com/autumn_good_35",
-    "https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/031100251/",
-    "https://www.reddit.com/r/Military/comments/1918d0a/please_be_aware_several_of_these_twitter_osint/?tl=ja",
-    "https://qiita.com/osada/items/c75c34ce716ee4ffba8f",
-    "https://www.ipa.go.jp/archive/publish/wp-security/qv6pgp0000000v98-att/000087025.pdf",
-    "https://www.digitaldata-solution.co.jp/news/",
-    "https://konohaya.com/24283"
+    "https://note.com/zz08/n/ncd84a61a7641",
+    "https://kiroku.today/guides/view-deleted-pages",
+    "https://web.archive.org/",
+    "https://archiveseal.com/blog/vanished-site-archive",
+    "https://note.com/michiko_katagiri/n/n3716539f0829",
+    "https://warp.ndl.go.jp/",
+    "https://tsunagu-inc.jp/wayback/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "wayback machine verify deleted company statements OSINT evidence capture site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/devinchavira",
-    "https://md.linkedin.com/in/deonis-tomov-91b299180",
-    "https://in.linkedin.com/in/neerav-patel",
-    "https://ng.linkedin.com/in/bigsamtj",
-    "https://uk.linkedin.com/in/ayushman-kaul-90340495",
-    "https://il.linkedin.com/in/alex-carson-535824414"
+    "https://www.linkedin.com/posts/osint-moldova_osint-waybackmachine-internetarchive-activity-7472173617246621696-y60z",
+    "https://www.linkedin.com/posts/osint-industries_osint-in-the-past-tense-mastering-activity-7337486117715263488-U7DG",
+    "https://es.linkedin.com/posts/osintexcellence_osint-osint-ciberinteligencia-activity-7471204803474333696-F6td",
+    "https://ro.linkedin.com/posts/dan-rusu-0a1b8ab1_osint-waybackmachine-internetarchive-activity-7472272152273043456-PGQ2",
+    "https://id.linkedin.com/pulse/powerful-innovative-osint-tools-you-should-know-waqas-ahmed-tpswe?tl=id",
+    "https://www.linkedin.com/pulse/ultimate-wayback-machine-cheat-sheet-osint-archival-research-alif-rpoxe",
+    "https://www.linkedin.com/posts/2faisalgama_deleted-your-old-website-wayback-machine-activity-7458629589087514624-9NZr"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 6
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "ウェブサイトしか存在しない場合は、以下のように注意深く収集する",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "撮る道具と読む道具の違い、最初に使う6つのプラグイン、2つの名簿（pslistとpsscan）の見比べ方、Python 3.14での落とし穴、旧版Volatility 2との違い、メモリダンプを扱うときの注意まで図解します",
-    "url": "https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "調査報道のための公開記録収集：方法、倫理、検証 | Shifter",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "五十の企業の背後に同じ取締役がいることを示す企業登記簿、契約が閾値を下回るように分割されたことを明らかにする調達告知、公的な発言と矛盾する裁判資料",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "仕事は、それを体系的に収集し、損なわれない形で保持し、誰かがそれに依拠する前に検証することだった",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "どこから始めるか、どう収集するか、証拠をどう保存するか、どう検証するか、そしてそれに伴う倫理的な問題である",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "まずは公式の一括データとAPIから始め、文書化された計画に基づいて収集し、すべての記録を提供されたとおりにハッシュとタイムスタンプとともに保存し、各発見を第二のソースと対象者に照らして検証し、個人データは記事に必要な範囲にとどめる",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "これを大規模に行うことはデータ収集の問題であり、企業にとって収集を信頼できるものにする習慣は、結果が署名記事として公表される場合にはさらに重要になる",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ある時点での登記簿全体を捉えられるため、ページごとの閲覧では決して見えないパターン、例えば一つの住所に集まる企業群などを発見できる",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "\"ExampleNewsroom/1.0 (+https://example.org/research)\"",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, suppose an organisation states that its website has always included a particular disclaimer. An archived version from an earlier date may show whether that disclaimer was present at the time.",
-    "url": "https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "An old social media post, for example, may have been published in a different context and may not reflect someone’s current views or circumstances. Sharing it without considering the surrounding events could create a misleading impression.",
-    "url": "https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "調査報道のための公開記録収集：方法、倫理、検証 | Shifter",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "本ガイドでは、報道と調査のための公的記録収集の方法を示す",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "は、資料が法的手続きに発展しうる場合の追加手順を扱っている",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "設立代行業者の住所、名義取締役、定型的な提出書類",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "すべての主張が、誰もが確認できる記録にまで遡れ、編集部が説明できる方法で収集されている",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "How to Use Archives in an OSINT Investigation",
-    "url": "https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "五十の企業の背後に同じ取締役がいることを示す企業登記簿、契約が閾値を下回るように分割されたことを明らかにする調達告知、公的な発言と矛盾する裁判資料",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "本ガイドでは、報道と調査のための公的記録収集の方法を示す",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "多くの登記機関は、そのウェブサイトをスクレイピングするよりも完全で正当性のある無料のダウンロードやAPIを公開している",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公的記録内の個人データには、最小化、配慮、そして明確な公共の利益に基づく理由が依然として求められる",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ある時点での登記簿全体を捉えられるため、ページごとの閲覧では決して見えないパターン、例えば一つの住所に集まる企業群などを発見できる",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "どの登記簿、ポータル、アーカイブを使うか、そしてそれぞれがなぜその分野で権威あるものなのか",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公式API、一括ダウンロード、あるいは公的サービスに実質的な負荷をかけない速度でのウェブページからの慎重な収集",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "英国の登記簿にある公開企業ページで使用した例:",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公的記録はしばしば誤っていたり、古かったり、曖昧だったりする",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "登記簿は提出された内容を記録するのであって、真実を記録するのではない",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "名前は使い回され、住所は同じ設立代行業者を通じて登記された多数の企業によって共有される",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公的記録の収集は、あらゆる報道と同じ倫理的問いを提起する",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "登記簿には自宅住所、生年月日、家族の詳細が含まれる",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公的記録は調査が持ちうる最も強力な情報源の一つであり、同時に最も悪用しやすいものの一つでもある",
-    "url": "https://shifter.io/ja/blog/chosa-hodo-kokai-kiroku-shushu",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "By comparing dated snapshots with news reports, public filings, and other records, investigators can build a more detailed timeline of events.",
-    "url": "https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Publicly accessible court records, company filings, government publications, and official reports can provide additional evidence to support or challenge information found elsewhere. Availability varies by jurisdiction and record type.",
-    "url": "https://theosintgroup.blog/deleted-doesnt-always-mean-gone-the-role-of-archives-in-osint",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 7,
+ "new_this_run": {},
+ "runs": 8,
  "first_researched_at": "2026-11-08T04:01:41.315557+00:00"
 }

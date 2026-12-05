@@ -1,0 +1,400 @@
+{
+ "name": "Industrieverband Garten e.V. - IVG",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Industrial Components｜未接触",
+ "researched_at": "2026-12-05T04:02:11.156132+00:00",
+ "official_url": "https://www.industrieverband-blechumformung.de/startseite/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "So profitieren Sie und Ihr Unternehmen von einer",
+    "url": "https://www.industrieverband-blechumformung.de/startseite/",
+    "pass": 1
+   },
+   {
+    "quote": "Pressemeldungen des Verbands",
+    "url": "https://www.industrieverband-blechumformung.de/startseite/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Industrieverband Garten e.V. (IVG) - LinkedIn Der Industrieverband Garten (IVG) e.V. vertritt die Interessen der Hersteller von Gebrauchs- und Verbrauchsgütern in der Grünen Branche für den Hobby- und den Profimarkt. Er vereint derzeit ...",
+    "url": "https://www.linkedin.com/company/industrieverband-garten",
+    "pass": 3
+   },
+   {
+    "quote": "IVG Jahresbericht 2026 | Industrieverband Garten e.V. (IVG) 📊 Jahresbericht 2026 des IVG veröffentlicht Im Rahmen des IVG Medientag Garten haben wir unseren neuen Jahresbericht 2026 vorgestellt und geben darin einen fundierten Überblick über die wirtschaftliche Entwicklung der Grünen Branche – mit aktuellen Umsatz- und Absatzzahlen aus 2025, Markttrends, Witterungsverlauf und unseren zentralen Pro",
+    "url": "https://de.linkedin.com/posts/industrieverband-garten_ivg-jahresbericht-2026-activity-7427650515553054720-mcCO",
+    "pass": 3
+   },
+   {
+    "quote": "Der Industrieverband Garten (IVG) e.V. lädt auch in diesem ... Der Industrieverband Garten (IVG) e.V. lädt auch in diesem Jahr wieder zum IVG Forum Gartenmarkt ein. Die Veranstaltung findet Donnerstag, den 5. November 2026, im Maritim Hotel in Düsseldorf statt. Erwartet werden rund 300 Gäste aus Industrie, Handel und Medien. Das 17. IVG Forum Gartenmarkt steht unter dem Motto „Fit für den Wandel –",
+    "url": "https://de.linkedin.com/posts/industrieverband-garten_der-industrieverband-garten-ivg-ev-lädt-activity-7508439499148931072-_Qp-",
+    "pass": 3
+   },
+   {
+    "quote": "#ivg | Industrieverband Garten e.V. (IVG) - LinkedIn Freuen Sie sich auf eine spannende Keynote bei unserem #IVG Branchentag Erden & Substrate am 21. November 2024 in Bad Zwischenahn. Klimawandel, Energiewende, Nachhaltigkeitsanforderungen ...",
+    "url": "https://www.linkedin.com/posts/industrieverband-garten_ivg-activity-7243949423976673281-LR0L",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "IVG: Neue Internetseite... - GABOT Gartenbauportal - Facebook Feb 10, 2022 · Der Industrieverband Garten e.V. (IVG) hat eine neue Internetseite zum Thema Erden und Substrate online gestellt.",
+    "url": "https://www.facebook.com/gartenbauportal/posts/ivg-neue-internetseite-wwwerden-substrateinfo-der-industrieverband-garten-ev-ivg/7811335968892395/",
+    "pass": 3
+   },
+   {
+    "quote": "IVG: Gartenparty auf der... - GABOT Gartenbauportal | Facebook May 26, 2022 · Der Industrieverband Garten (IVG) e.V. präsentiert sich vom 19. bis 21. Juni 2022 wieder auf der internationalen Gartenlifestyle-Messe, nachdem in den vergangenen zwei Jahren die spoga+gafa in Köln aufgrund der Corona-Pandemie abgesagt werden musste.",
+    "url": "https://www.facebook.com/gartenbauportal/posts/ivg-gartenparty-auf-der-spogagafa-der-industrieverband-garten-ivg-ev-präsentiert/8314041985288455/",
+    "pass": 3
+   },
+   {
+    "quote": "50 Jahre IVG | Once again: It was a pleasure to celebrate ... Dec 6, 2023 · Once again: It was a pleasure to celebrate with you, Industrieverband Garten e.V. (IVG) ! We had the best time at the IVG Gartenmarkt event this month. Together, we celebrated 50 years of connecting with the green industry and we are happy to have the IVG as a reliable patron of spoga+gafa.",
+    "url": "https://www.facebook.com/spogagafa/posts/761081996053893/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.industrieverband-blechumformung.de/startseite/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ivg.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ivg.org/der-ivg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://substratbuch.ivg.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Anthropic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.microsoft.com/ja-jp/leadership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ivg.org/der-ivg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ivg.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/industrieverband-garten",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ivg.org/der-ivg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ivg.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://erden-substrate.info/wp-content/uploads/2026/05/IVG-Produktionsstatistiken_2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/industrieverband-garten",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/industrieverband-garten_ivg-jahresbericht-2026-activity-7427650515553054720-mcCO",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/industrieverband-garten_der-industrieverband-garten-ivg-ev-lädt-activity-7508439499148931072-_Qp-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/industrieverband-garten_ivg-activity-7243949423976673281-LR0L",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gartenbauportal/posts/ivg-neue-internetseite-wwwerden-substrateinfo-der-industrieverband-garten-ev-ivg/7811335968892395/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gartenbauportal/posts/ivg-gartenparty-auf-der-spogagafa-der-industrieverband-garten-ivg-ev-präsentiert/8314041985288455/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/spogagafa/posts/761081996053893/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Industrieverband Garten e.V. - IVG 日本 導入",
+   "results": [
+    "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "https://ivg.org/",
+    "https://ivg.org/der-ivg/",
+    "https://substratbuch.ivg.org/",
+    "https://erden-substrate.info/wp-content/uploads/2026/05/IVG-Produktionsstatistiken_2025.pdf",
+    "https://www.lifepr.de/newsroom/industrieverband-garten-ivg-ev/pressemitteilungen",
+    "https://niga.or.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industrieverband Garten e.V. - IVG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Anthropic",
+    "https://ja.wikipedia.org/wiki/シャーウィン・ウィリアムズ",
+    "https://www.siemens.com/ja-jp/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.bms.com/jp/about-us/key-facts.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industrieverband Garten e.V. - IVG Japan",
+   "results": [
+    "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "https://ivg.org/der-ivg/",
+    "https://ivg.org/",
+    "https://www.linkedin.com/company/industrieverband-garten",
+    "https://m.ivg.org/print/de/startseite",
+    "https://substratbuch.ivg.org/",
+    "https://www.companyhouse.de/Industrieverband-Garten-IVG-eV"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industrieverband Garten e.V. - IVG manufacturing customer case study",
+   "results": [
+    "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "https://ivg.org/der-ivg/",
+    "https://ivg.org/",
+    "https://erden-substrate.info/wp-content/uploads/2026/05/IVG-Produktionsstatistiken_2025.pdf",
+    "https://substratbuch.ivg.org/",
+    "https://erden-substrate.info/wp-content/uploads/2024/04/IVG-EVALUATION-OF-GERMAN-GROWING-MEDIA-PRODUCTION_2023.pdf",
+    "https://www.linkedin.com/company/industrieverband-garten"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industrieverband Garten e.V. - IVG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://dictionary.cambridge.org/dictionary/english/reseller",
+    "https://www.broadcom.com/how-to-buy",
+    "https://sellercentral.amazon.com/",
+    "https://music.youtube.com/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Industrieverband Garten e.V. - IVG founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Industrieverband Garten e.V. - IVG",
+   "results": [
+    "https://note.com/okouchi340045",
+    "https://note.com/katoras/n/nd910b7492a6d",
+    "https://note.com/cotoshino/n/n5273b55c2c79",
+    "https://note.com/richemaru/n/naa5c56321e40",
+    "https://note.com/prime_beetle8335/n/nb65c43c1b1ef",
+    "https://note.com/neo_tech_world/n/n547457d07c11",
+    "https://note.com/yomasaru/n/n46db8c2a80c3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Industrieverband Garten e.V. - IVG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Industrieverband Garten e.V. - IVG",
+   "results": [
+    "https://www.linkedin.com/company/industrieverband-garten",
+    "https://de.linkedin.com/posts/industrieverband-garten_ivg-jahresbericht-2026-activity-7427650515553054720-mcCO",
+    "https://de.linkedin.com/posts/industrieverband-garten_der-industrieverband-garten-ivg-ev-lädt-activity-7508439499148931072-_Qp-",
+    "https://www.linkedin.com/posts/industrieverband-garten_ivg-activity-7243949423976673281-LR0L",
+    "https://de.linkedin.com/posts/industrieverband-garten_der-industrieverband-garten-ev-ivg-lädt-activity-7504082362197110784-RZuj",
+    "https://www.linkedin.com/posts/industrieverband-garten_activity-7056552350265532416-w6Ue",
+    "https://www.linkedin.com/posts/industrieverband-garten_ivg-gartenmarkt-activity-7191033842223202304-0lEL"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Industrieverband Garten e.V. - IVG",
+   "results": [
+    "https://www.facebook.com/gartenbauportal/posts/ivg-neue-internetseite-wwwerden-substrateinfo-der-industrieverband-garten-ev-ivg/7811335968892395/",
+    "https://www.facebook.com/Industrieverband-Garten-103478081600410/",
+    "https://www.facebook.com/gartenbauportal/posts/ivg-gartenparty-auf-der-spogagafa-der-industrieverband-garten-ivg-ev-präsentiert/8314041985288455/",
+    "https://www.facebook.com/spogagafa/posts/761081996053893/",
+    "https://www.facebook.com/gartenbauportal/posts/ivg-preisanpassungen-bei-substraten-der-industrieverband-garten-ivg-ev-hat-unter/7816673041692021/",
+    "https://www.facebook.com/BeschaffungsdienstGaLaBau/posts/der-industrieverband-garten-ivg-ev-hat-seine-jährliche-datenerhebung-bei-den-sub/5276507439034542/",
+    "https://www.facebook.com/ivg.auction/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industrieverband Garten e.V. - IVG note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "https://ivg.org/der-ivg/",
+    "https://ivg.org/ansprechpartnerinnen/geschaeftsstelle/",
+    "https://substratbuch.ivg.org/substratbuch/impressum",
+    "https://intern.ivg.org/ivg-app-impressum.html",
+    "https://www.dega-gartenbau.de/aktuelles/news-gartenbau/article-11792704-204888/ivg-bestaetigt-christoph-buescher-als-vorsitzenden-.html",
+    "https://substratbuch.ivg.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Industrieverband Garten e.V. - IVG X 投稿",
+   "results": [
+    "https://de.wikipedia.org/wiki/Industrieverband_Garten",
+    "https://ivg.org/der-ivg/",
+    "https://ivg.org/",
+    "https://m.ivg.org/print/de/startseite",
+    "https://www.instagram.com/industrieverband_garten/",
+    "https://substratbuch.ivg.org/substratbuch/impressum",
+    "https://substratbuch.ivg.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

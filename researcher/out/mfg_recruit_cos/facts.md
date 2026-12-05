@@ -35,6 +35,7 @@
   - 「プリントシール機トップシェア、グッズやアニメなども手掛けるプライム上場企業」（https://shachomeikan.jp/industry_article/2593・3回目）
   - 「トヨタ自動車の出資会社だから安心！会社の安定感は抜群です！」（https://www.gakujo.ne.jp/campus/company/baseinfo/68585/・3回目）
 - 創業年度：
+  - 「創業以来60年以上にわたり、日本経済を支えてきた製造業の成長・発展を支援されてきました」（https://sales.en-sx.com/case/fujiarte・3回目）
   - 「今回は、創業から60年以上にわたり、製造派遣・請負のパ」（https://ryo-nakamura1.hatenablog.jp/entry/2026/01/21/190000_2・3回目）
   - 「設立: 1995年3月（創業1962年）」（https://ryo-nakamura1.hatenablog.jp/entry/2026/01/21/190000_2・3回目）
   - 「設立: 1995年3月（創業1962年3月）」（https://ryo-nakamura1.hatenablog.jp/entry/2026/01/21/190000_2・3回目）
@@ -46,7 +47,6 @@
   - 「1962年創業」（https://seizou-erabu.com/hyoban/fujiarte.html・3回目）
   - 「フジアルテは、1962年創業の大阪市の会社」（https://seizou-erabu.com/hyoban/fujiarte.html・3回目）
   - 「フジアルテ株式会社は、1962年創業の製造業に特化した総合人材サービス会社です」（https://fujiarte.co.jp/・1回目）
-  - 「持株会社設立およびホールディングス体制移行のお知らせ | 製造業の人材派遣会社ならフジアルテ」（https://fujiarte.co.jp/topics/post-7434・3回目）
 - 売上・規模：
   - 「全国37拠点と研修センター8か所で、製造派遣・製造請負・人材紹介を行っています」（https://fujiarte.co.jp/・1回目）
   - 「全国37の営業拠点と8か所の研修センター」（https://fujiarte.co.jp/about/network・1回目）
@@ -126,6 +126,7 @@
   - 「老舗製紙メーカー5代目社長が語る挫折を成長へ変化させるヒント」（https://shachomeikan.jp/industry_article/2593・3回目）
   - 「『生原酒ボトル缶』で業界に変革を起こした酒造メーカー新社長の挑戦」（https://shachomeikan.jp/industry_article/2593・3回目）
 - 検索結果の抜粋：
+  - 「フジアルテ 株式会社 - LinkedIn — フジアルテ 株式会社 - LinkedIn LinkedIn https://www.linkedin.com > フジアルテ株式会社」（https://www.linkedin.com/company/%E3%83%95%E3%82%B8%E3%82%A2%E3%83%AB%E3%83%86%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE・3回目）
   - 「【公式】製造・工場の求人・派遣はしごとアルテby フジアルテ — 【公式】製造・工場の求人・派遣はしごとアルテby フジアルテ しごとアルテ https://www.4510arte.jp」（https://www.4510arte.jp/・3回目）
   - 「フジアルテ 株式会社の転職・企業概要 - doda — フジアルテ 株式会社の転職・企業概要 - doda doda https://doda.jp > View > Company > j_id__10096952335」（https://doda.jp/DodaFront/View/Company/j_id__10096952335/・3回目）
   - 「フジアルテ (株)の会社概要 | マイナビ2028 — フジアルテ (株)の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp81695 > outline」（https://job.mynavi.jp/28/pc/search/corp81695/outline.html・3回目）
@@ -137,21 +138,20 @@
   - 「サービス紹介 | 製造業の人材派遣会社なら フジアルテ — サービス紹介 | 製造業の人材派遣会社なら フジアルテ フジアルテ https://fujiarte.co.jp > services」（https://fujiarte.co.jp/services・3回目）
   - 「フジアルテ （しごとアルテ）の評判｜寮・給料日・面接と派遣 ... — フジアルテ （しごとアルテ）の評判｜寮・給料日・面接と派遣 ... seizou-erabu.com https://seizou-erabu.com > 評判」（https://seizou-erabu.com/hyoban/fujiarte.html・3回目）
   - 「フジアルテ の「年収・給与制度」 OpenWork — フジアルテ の「年収・給与制度」 OpenWork OpenWork https://www.openwork.jp > 人材サービス > フジアルテ」（https://www.openwork.jp/company_answer.php?m_id=a0910000006Ps97&q_no=2・3回目）
-  - 「フジアルテ の 社長 と経営方針【代表 : 平尾隆志】の口コミ — フジアルテ の 社長 と経営方針【代表 : 平尾隆志】の口コミ 転職会議 https://jobtalk.jp > ... > 社長と経営方針の口コミ」（https://jobtalk.jp/companies/52053/answers/1031489・3回目）
-- 株主：記載なし（3回確認済み：公式30頁／PDF・画像3件／外部29頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式30頁／PDF・画像3件／外部29頁・検索12回）
+- 株主：記載なし（3回確認済み：公式30頁／PDF・画像3件／外部30頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式30頁／PDF・画像3件／外部30頁・検索12回）
 
 ## 日総工産株式会社
 - 公式URL：https://www.nisso.co.jp/（given）
 - 創業年度：創業：1971年（昭和46年）2月3日（https://www.nisso.co.jp/company/overview/・1回目）
+- 創業年度：設立：1971年(昭和46年)2月3日（https://www.hammock.jp/hpr/jirei/jirei_nisso.html・3回目）
 - 創業年度：設立：2023年10月2日（https://ja.wikipedia.org/wiki/%E6%97%A5%E7%B7%8F%E5%B7%A5%E7%94%A3・3回目）
-- 創業年度：設立：1971年 （ 昭和 46年） 2月3日（https://ja.wikipedia.org/wiki/%E6%97%A5%E7%B7%8F%E5%B7%A5%E7%94%A3・3回目）
 - 株主：NISSOホールディングス株式会社 100%（https://ja.wikipedia.org/wiki/%E6%97%A5%E7%B7%8F%E5%B7%A5%E7%94%A3・3回目）
 - 株主：10,018名（https://www.nisso-hd.com/ir/stock-bond/shareholder.html・3回目）
 - 株主：所有株式数（株） 所有株式数の割合（％）（https://www.nisso-hd.com/ir/stock-bond/shareholder.html・3回目）
 - 資本金：100百万円（2026年3月31日現在）（https://www.nisso.co.jp/company/overview/・1回目）
+- 資本金：2,016百万円（2022年3月31日現在）（https://www.hammock.jp/hpr/jirei/jirei_nisso.html・3回目）
 - 資本金：2,016百万円 （2025年3月31日現在）（https://ja.wikipedia.org/wiki/%E6%97%A5%E7%B7%8F%E5%B7%A5%E7%94%A3・3回目）
-- 資本金：100百万円 （2025年3月31日現在）（https://ja.wikipedia.org/wiki/%E6%97%A5%E7%B7%8F%E5%B7%A5%E7%94%A3・3回目）
 - 従業員数：541,700 1.61（https://www.nisso-hd.com/ir/stock-bond/shareholder.html・3回目）
 - 従業員数：1,237名（2025年5月12日現在）（https://job.mynavi.jp/28/pc/search/corp226291/outline.html・3回目）
 - 従業員数：公式サイトに記載なし（https://www.manufacturing-hr.com/company/nisso.html・3回目）
@@ -192,6 +192,9 @@
   - 「社SUBARU nw Sight」の設立を決定」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20250507532140/140120250507532140.pdf・3回目）
   - 「日総工産は1971年創業の」（https://jobhouse.jp/factory/columns/1181・3回目）
 - 売上・規模：
+  - 「・名刺を個人管理に任せており、会社として管理していなかった」（https://www.hammock.jp/hpr/jirei/jirei_nisso.html・3回目）
+  - 「人脈を可視化し、名刺情報を全社で共有できる仕組みを作りたかった」（https://www.hammock.jp/hpr/jirei/jirei_nisso.html・3回目）
+  - 「名刺情報をもっと大切にしたいという思いがありました」（飯岡氏）」（https://www.hammock.jp/hpr/jirei/jirei_nisso.html・3回目）
   - 「100百万円（2025年3月現在）」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
   - 「1,237名（2025年5月12日現在）」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
   - 「「日本の総ての生産を受託する」という意味をギュッと込めたのが「日総工産」という社名です」（https://job.mynavi.jp/27/pc/search/corp65057/outline.html・3回目）
@@ -201,9 +204,6 @@
   - 「※売上高経常利益率＝経常利益／売上高×100」（https://www.nisso-hd.com/ir/finance/profitability.html・3回目）
   - 「このような状況の中、当連結会計年度の経営成績は、売上高111,430百万円（前期比9.7％増）、営業利益3,190百」（https://www.nisso-hd.com/ir/finance/forecasts.html・3回目）
   - 「万円（前期比10.3％減）、経常利益3,200百万円（前期比10.2％減）、親会社株主に帰属する当期純利益1,902百万」（https://www.nisso-hd.com/ir/finance/forecasts.html・3回目）
-  - 「会 社 名 株式会社ツナググループ・ホールディングス」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
-  - 「代表者名 代表取締役兼執行役員社長 米田 光宏」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
-  - 「12 月に開催予定の当社第 18 回定時株主総会にて、ＮＩＳＳＯホールディングスが指名する」（https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240517500753/140120240517500753.pdf・3回目）
 - 料金：
   - 「2,015百万円（2021年3月31日現在）」（https://jobhouse.jp/factory/columns/1105・3回目）
   - 「実際にどんな寮にどのくらいの費用で住むことができるのか、覗いてみましょう」（https://jobhouse.jp/factory/columns/1105・3回目）
@@ -282,6 +282,7 @@
   - 「日総工産 の業績・財務 - 6569 / 上場廃止 / サービス業 — 日総工産 の業績・財務 - 6569 / 上場廃止 / サービス業 バフェット・コード https://www.buffett-code.com > company > financial」（https://www.buffett-code.com/company/6569/financial・3回目）
   - 「製造 派遣｜ 事例 紹介｜サービス - 日総工産株式会社 — 製造 派遣｜ 事例 紹介｜サービス - 日総工産株式会社 日総工産株式会社 https://www.nisso.co.jp > service > case」（https://www.nisso.co.jp/service/case/?service=manufacturing・3回目）
   - 「製造業 AIソリューション｜ 事例 紹介 - 日総工産株式会社 — 製造業 AIソリューション｜ 事例 紹介 - 日総工産株式会社 日総工産株式会社 https://www.nisso.co.jp > service > case」（https://www.nisso.co.jp/service/case/?service=ai・3回目）
+- 株主：記載なし（3回確認済み：公式30頁／PDF・画像1件／外部25頁・検索12回）
 - 従業員数：記載なし（3回確認済み：公式30頁／PDF・画像1件／外部25頁・検索12回）
 
 ## 株式会社PLEX
@@ -317,6 +318,7 @@
   - 「上智大学卒業後、2015年に株式会社エス・エム・エス（東証プライム上場）へ新卒入社」（https://plex.co.jp/about/message/・1回目）
   - 「上智大学卒業後、2015年に株式会社エス・エム・エス（東証プライム上場）へ新卒入社」（https://plex.co.jp/recruit/careeradvisor/・1回目）
 - 創業年度：
+  - 「1．創業9期目」（https://note.com/plex/n/nc93e99b8ead8・3回目）
   - 「株式会社プレックスは、物流・建設・製造など日本を支える「基幹産業」に向けて、人材・SaaS・M&A仲介の事業を展開する2018年創業の会社です」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「2018年4月9日に設立し、ドライバーの人材紹介から事業をスタートしました」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「また、2026年7月には「エッセンシャルワーカー採用研究所」を設立しました」（https://note.com/plex/n/n893ed80ad95d・3回目）
@@ -328,7 +330,6 @@
   - 「創業当初はマンションの一室をオフィスとして使用し、2018年7月にドライバー向けの人材紹介サービス「ドライバージョブ」を開始」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「プレックスは、株式による資金調達を行わない「ノンエクイティ経営」のもと、創業以来、黒字増収を続けてきました」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「【創業8期目・社員数約800名の急成長スタートアップ】」（https://www.wantedly.com/companies/plex/about・3回目）
-  - 「プレックスは創業8期目のスタートアップです」（https://www.wantedly.com/companies/plex/about・3回目）
 - 売上・規模：
   - 「各拠点の半径2km圏内に住む社員・内定者を対象に、月額2万円の家賃補助を支給しています（東京勤務のみ）」（https://plex.co.jp/recruit/system/・1回目）
   - 「2年目は年間予算、数億円のウェブマーケティングを担当し、3年目はデイサービスと介護利用者をつなぐ新規事業責任者に従事」（https://plex.co.jp/recruit/message/・1回目）
@@ -356,6 +357,9 @@
   - 「例えば、年収1,200万円から1,000万円に下がるようなケースでも、変動するのは賞与部分であり、固定給が下がるわけではありません」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「なお、1等級の年収レンジは500万〜900万円程度です」（https://note.com/plex/n/n893ed80ad95d・3回目）
 - 製造業の顧客：
+  - 「プレックスには「顧客価値を追求する」「さらなる高みを目指す」「一丸となってやり切る」という3つのVALUEがあり、さらに、これらを日々の行動に落とし込んだ9つの行動指針「PLEX Quality」が定められています」（https://note.com/plex/n/nc93e99b8ead8・3回目）
+  - 「その後、会場でのライブ投票によって「顧客賞」「高み賞」「一丸賞」の3つの賞が決定しました」（https://note.com/plex/n/nc93e99b8ead8・3回目）
+  - 「【顧客賞】A.Sさん（人材事業 セールス ）」（https://note.com/plex/n/nc93e99b8ead8・3回目）
   - 「Plexの公式の案内にも、NASではメーカーのパッケージ管理に新しい版がまだ届いていない場合があり、手動で入れる必要があると書かれています」（https://note.com/snake_dragon/n/n6b7b6c111256・3回目）
   - 「ドライバーの人材紹介からスタートし、現在は、施工管理技士、電気設備管理、製造業、自動車整備士など、10職種以上に対象領域を拡大しています」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「大切にしているバリューは、「顧客価値を追求する」「さらなる高みを目指す」「一丸となってやり切る」の3つです」（https://note.com/plex/n/n893ed80ad95d・3回目）
@@ -365,9 +369,6 @@
   - 「ＮＡＬ社は、製品あたり平均 50 個以上の子部品が必要なヘッドランプとリアランプを月数約百万個製造し、米国内の自動車メーカーのみならず、世界中の自動車メーカーとサプライヤーと取引きしています」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
   - 「しかし、システム管理費削減のため、また顧客自動車メーカーからの要望にいち早く対応するため、ＮＡＬ社は、優位性のある在庫管理と生産計画機能を併せ持ち、かつデータの一元管理と視覚化を可能にする新世代基幹業務システムを必要としていました」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
   - 「また、生産量の多さと業務の複雑さゆえ、会計、生産管理、出荷、取引先とのＥＤＩや製造設備との統合など多領域において業務プロセスを見直す必要がありました」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
-  - 「この選定プロジェクトの主目的は、どの生産設備が新システムに統合されるべきか、必要なハードウェアは何か、満たすべく顧客要件は何か、各領域業務要件は何かを明確にすること、また製造設備との統合（PLC）の必要性を判断することでした」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
-  - 「導入プロジェクト開始後は、プラントモランのコンサルタントチームが、5,600人ものユーザーへの教育を含め担当し、4拠点ある生産工場での導入支援を18ヶ月で完了しました」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
-  - 「一工場では棚差が許容範囲内にまで大幅に縮小」（https://www.plantemoran.com/explore-our-thinking/case-studies/jbs-nal-replaces-multiple-erp-systems-with-plex-manufacturing-cloud・3回目）
 - 売り方：
   - 「【無印店長から未経験で営業へ】30歳目前に転職を決意！“心を掴む”フレンドリー営業女子の素顔に密着」（https://plex.co.jp/recruit/careeradvisor/・1回目）
   - 「人材紹介もまだ立ち上がったばかりで、うまくいくかどうかわからない状態」（https://note.com/shunkurosaki/n/n4c1e5a3e2c3e・1回目）
@@ -395,6 +396,8 @@
   - 「なぜ今のタイミングでエンジニア職の新卒採用を始めたのか」（https://plex.co.jp/story/new-graduate-engineering-recruitment/・1回目）
   - 「「採用・定着に必要な要因を分析 離職と結びつくのは、給与ではなく職場環境のギャップ」——エッセンシャルワーカー採用研究所、第5弾レポートを発行」（https://plex.co.jp/・1回目）
 - 発言：
+  - 「プレックスの次世代を担うメンバーたちが、仕事で大切にしている想いを語る姿が映し出されました」（https://note.com/plex/n/nc93e99b8ead8・3回目）
+  - 「続いて、代表の黒﨑さんが登壇し、全社の経営方針や売上進捗を共有しました」（https://note.com/plex/n/nc93e99b8ead8・3回目）
   - 「100兆円市場に対する終わらない挑戦 -創業者の黒﨑と1人目新卒の松野が語る事業展開のこれまでとこれから-」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「Q7. プレックスの代表はどんな人ですか？」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「プレックスの代表取締役は、創業者の黒﨑 俊です」（https://note.com/plex/n/n893ed80ad95d・3回目）
@@ -405,9 +408,11 @@
   - 「・【年収1300万超え】代表＆人事が解説」（https://www.wantedly.com/companies/plex/about・3回目）
   - 「たとえばH.265（HEVC）で保存された動画をH.264へ変換し、古いスマホでもそのまま再生させるといった使い方が代表例」（https://arigatonas.com/nas-mediaserver-plex-jellyfin-emby/・3回目）
   - 「【独占記事】プレックス黒崎社長へインタビュー前編！マーケティングを活かした経営戦略とは？ | M&A業界の転職・新卒支援ならユニークボックス」（https://unique-box.jp/corporate-research/plex-kurosaki/・3回目）
-  - 「【独占記事】プレックス黒崎社長へインタビュー前編！マーケティングを活かした経営戦略とは？」（https://unique-box.jp/corporate-research/plex-kurosaki/・3回目）
-  - 「【独占記事】プレックス黒崎社長へインタビュー後編！求める人材は「ガッツのある人」」（https://unique-box.jp/corporate-research/plex-kurosaki/・3回目）
 - 検索結果の抜粋：
+  - 「Francisco Partners to Acquire Plex Systems, Inc. | Media — Francisco Partners to Acquire Plex Systems, Inc. | Media Francisco Partners https://www.franciscopartners.com > f...」（https://www.franciscopartners.com/media/francisco-partners-to-acquire-plex-systems-inc・3回目）
+  - 「Who owns Plex ? Are there multiple companies that have that ... — Who owns Plex ? Are there multiple companies that have that ... Reddit https://www.reddit.com > comments」（https://www.reddit.com/r/PleX/comments/oc9uhz/who_owns_plex_are_there_multiple_companies_that/・3回目）
+  - 「ロックウェル・オートメーションが Plex Systemsの買収を完了 — ロックウェル・オートメーションが Plex Systemsの買収を完了 Rockwell Automation https://www.rockwellautomation.com > ... > プレスリリース」（https://www.rockwellautomation.com/ja-jp/company/news/press-releases/rockwell-automation-completes-acquisition-of-plex-systems.html・3回目）
+  - 「Plex Systems Gets New Owner - CBS Detroit — Plex Systems Gets New Owner - CBS Detroit CBS News https://www.cbsnews.com > news > pl...」（https://www.cbsnews.com/detroit/news/plex-systems-gets-new-owner/・3回目）
   - 「Plex の 料金 について教えてください。アプリ内購入（IAP）と ... — Plex の 料金 について教えてください。アプリ内購入（IAP）と ... Reddit https://www.reddit.com > PleX > comments > help_me_u...」（https://www.reddit.com/r/PleX/comments/40yy7n/help_me_understand_plexs_costs_iap_vs/?tl=ja・3回目）
   - 「プレックスQ&A｜事業・年収・働き方についてよくある質問 — プレックスQ&A｜事業・年収・働き方についてよくある質問 note https://note.com > キャリア > 企業分析」（https://note.com/plex/n/n893ed80ad95d・3回目）
   - 「株式会社プレックス マーケティング・市場 ... - 長期インターン — 株式会社プレックス マーケティング・市場 ... - 長期インターン Infraインターン https://www.in-fra.jp > long-internships」（https://www.in-fra.jp/long-internships/23033・3回目）
@@ -416,13 +421,9 @@
   - 「Plex Pass — Plex Pass Plex https://www.plex.tv > plex-pas」（https://www.plex.tv/hi/plex-pas/・3回目）
   - 「Plex Systems | Investments - Francisco Partners — Plex Systems | Investments - Francisco Partners Francisco Partners https://www.franciscopartners.com > ...」（https://www.franciscopartners.com/investments/plex-systems・3回目）
   - 「「新規事業に関われる」と「任される」は何が違うのか ... — 「新規事業に関われる」と「任される」は何が違うのか ... 株式会社プレックス https://plex.co.jp > story > why-plex-planning」（https://plex.co.jp/story/why-plex-planning/・3回目）
-  - 「独ヘンケル、苦戦する米ヘアケア大手オラプレックス買収で ... — 独ヘンケル、苦戦する米ヘアケア大手オラプレックス買収で ... BigGo ファイナンス https://finance.biggo.jp > news」（https://finance.biggo.jp/news/zT3pJ50BOIb5Xxav9QEY・3回目）
-  - 「企業情報 - 株式会社プレックス — 企業情報 - 株式会社プレックス 株式会社プレックス https://plex.co.jp > about」（https://plex.co.jp/about/・3回目）
-  - 「株式会社プレックスの第19期決算公告の決算・財務情報 — 株式会社プレックスの第19期決算公告の決算・財務情報 prtimes.com https://prtimes.com > finance > settlement」（https://prtimes.com/finance/6470001004633/settlement/168393・3回目）
-  - 「Case Studies | Rockwell Automation | Plex | US — Case Studies | Rockwell Automation | Plex | US Rockwell Automation https://plex.rockwellautomation.com > ...」（https://plex.rockwellautomation.com/en-us/case-studies.html・3回目）
-- 株主：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部33頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部33頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部33頁・検索12回）
+- 株主：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部34頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部34頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式22頁／PDF・画像0件／外部34頁・検索12回）
 
 ## 株式会社R4
 - 公式URL：https://www.r-4.co.jp/（given）
@@ -431,13 +432,13 @@
 - 創業年度：設立：1994年1月（https://www.r-4.co.jp/company/・1回目）
 - 資本金：1000万円（https://www.r-4.co.jp/company/・1回目）
 - 資本金：1000万円（https://www.r-4.co.jp/recruit/company/・1回目）
-- 資本金：1000万円（https://job.mynavi.jp/27/pc/search/corp289840/outline.html・3回目）
+- 資本金：1000万円（https://job.mynavi.jp/28/pc/search/corp289840/outline.html・3回目）
 - 従業員数：80名（https://www.r-4.co.jp/company/・1回目）
 - 従業員数：80名（https://www.r-4.co.jp/recruit/company/・1回目）
-- 従業員数：79名(2023年2月時点)（https://winc-career.jp/president-id0183/company/・3回目）
+- 従業員数：79名（2026年5月時点）（https://job.mynavi.jp/28/pc/search/corp289840/outline.html・3回目）
+- 売上高：12億7,090万円（2026年3月実績）（https://job.mynavi.jp/28/pc/search/corp289840/outline.html・3回目）
 - 売上高：12億7,090万円（2026年3月実績）（https://job.mynavi.jp/27/pc/search/corp289840/outline.html・3回目）
 - 売上高：9億4903万円（https://syukatsu-kaigi.jp/companies/131465・3回目）
-- 売上高：9億4,903万円（2020年3月実績）※取扱高：14億9055万円（2020年3月実績）（https://www.onecareer.jp/companies/61232・3回目）
 - 事業内容：採用代行・アウトソーシング 求人広告 教育・社員研修 人材紹介 採用ツール制作 Indeed WEB制作 ブランディング・採用ブランディング 事業内容の詳細はこちら＞ 具体的なサービス内容はこちら＞（https://www.r-4.co.jp/company/・1回目）
 - 事業内容：人材紹介事業、ヘッドハンティング・サーチスカウト事業（https://www.r-4.co.jp/company/・1回目）
 - 事業内容：採用広報の企画 （人材採用のお手伝い） 、企業広報物の企画制作、自治体との地方活性化、媒体編集、人材紹介、その他（https://www.r-4.co.jp/company/・1回目）
@@ -564,7 +565,7 @@
   - 「財務応援 R4 Liteの よくあるご質問（FAQ）検索結果 - エプソン — 財務応援 R4 Liteの よくあるご質問（FAQ）検索結果 - エプソン エプソン ホームページ https://faq.r4support.epson.jp > list > 決算書出力順 > page」（https://faq.r4support.epson.jp/app/answers/list/kw/%E6%B1%BA%E7%AE%97%E6%9B%B8%E5%87%BA%E5%8A%9B%E9%A0%86/p/23/page/1・3回目）
   - 「報 道 発 表 年次別法人企業統計調査(令和 4 年度) - 財務省 — 報 道 発 表 年次別法人企業統計調査(令和 4 年度) - 財務省 財務省 PDF https://www.mof.go.jp > reference > ssc > results > r4」（https://www.mof.go.jp/pri/reference/ssc/results/r4.pdf・3回目）
   - 「株式会社 R4 - スピーダ スタートアップ情報リサーチ — 株式会社 R4 - スピーダ スタートアップ情報リサーチ スピーダ スタートアップ情報リサーチ https://initial.inc > companies > A-PKLTE」（https://initial.inc/companies/A-PKLTE・3回目）
-- 株主：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部31頁・検索12回）
+- 株主：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索12回）
 
 ## 株式会社nCore
 - 公式URL：https://ncore.co.jp/（given）
@@ -599,6 +600,7 @@
   - 「設立日 2014 年 12 月 5 日」（https://www.smbc.co.jp/news/pdf/j20230518_01.pdf・3回目）
   - 「設立日 2000 年 9 月29 日」（https://www.smbc.co.jp/news/pdf/j20230518_01.pdf・3回目）
 - 売上・規模：
+  - 「溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋梁」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「なお、 合併後の社名は株式会社BPORTUS（ビーポータス） （代表取締役 ： 田中 一基、 以下 「BPORTUS」）」（https://www.smfg.co.jp/news/pdf/j20230518_01.pdf・3回目）
   - 「累計受講者5000名超！品質事故や業務トラブル再発防止の鉄板講座」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
@@ -610,8 +612,8 @@
   - 「私たちは、ジミー・カーター元大統領に代表されるように、情熱と目的が交差する人生の第2幕を開けた多くの著名人から刺激を受けました」（https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/・3回目）
   - 「このように経験を重ねて成功するタイプを「実験家肌の天才」とガレンソン氏は名付けました」（https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/・3回目）
   - 「名古屋市中区丸の内3丁目23番20号」（https://catr.jp/companies/1a1ef/64747・3回目）
-  - 「名古屋市西区牛島町6番1号」（https://catr.jp/companies/1a1ef/64747・3回目）
 - 料金：
+  - 「日産社長、E2E自動運転「低価格車に」 英ウェイブと一般道で手放し実現」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「メーカー希望小売価格はメーカーサイトに基づいて掲載しています 寒い季節にぴったりの、カジュアルなスタイルで快適なスケッチャーズ ハンズフリー スリップインズ オンザゴー アンコール - コージーフィット デー」（https://search.kakaku.com/ncore/・3回目）
   - 「【価格差50倍！3千円ELEGIANT F900S VS 15万円TEAC AX-505】『FX-AUDIO FX502J-S』VS『S.M.S.L DA-8s』ブラインドテスト [No.112]」（https://www.youtube.com/watch?v=jolM7o-p3Kk&vl=ja・3回目）
   - 「価格（円、税込）」（https://tikatetu.com/audio/hypex-ncore-list/・3回目）
@@ -623,8 +625,12 @@
   - 「302兆8663億8100万円」（https://catr.jp/companies/1a1ef/64747・3回目）
   - 「2269億300万円」（https://catr.jp/companies/1a1ef/64747・3回目）
   - 「882億7000万円」（https://catr.jp/companies/1a1ef/64747・3回目）
-  - 「1476億5700万円」（https://catr.jp/companies/1a1ef/64747・3回目）
 - 製造業の顧客：
+  - 「楽天証券が情報漏洩原因を公表、顧客データを加工せず検証に 防御設定に穴」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
+  - 「欧米FA大手が描くソフト定義工場、機械の売り切りから知能化のストック型へ」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
+  - 「ソフトウエア定義の波、工場へ」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
+  - 「発覚を恐れて不正を重ねた開発担当者、顧客側で製品回収に発展」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
+  - 「スズキ、EV電池の「BYD頼み」脱却できるか 29年に国内LFP工場」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「メーカー希望小売価格はメーカーサイトに基づいて掲載しています 寒い季節にぴったりの、カジュアルなスタイルで快適なスケッチャーズ ハンズフリー スリップインズ オンザゴー アンコール - コージーフィット デー」（https://search.kakaku.com/ncore/・3回目）
   - 「2.「社長製造業」として初の取組～SMBC グループ内公募で社長を抜擢～」（https://www.smfg.co.jp/news/pdf/j20230518_01.pdf・3回目）
   - 「NCore 代表取締役に就任）は、従来取り組んでいる「社長製造業」の一環として、SMBC グループ」（https://www.smfg.co.jp/news/pdf/j20230518_01.pdf・3回目）
@@ -632,12 +638,8 @@
   - 「採用したい建材・設備メーカーランキング2026 from 日経アーキテクチュア」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「以前同社が開発したUcDシリーズのアンプモジュールが、国内外のオーディオメーカーに多数搭載されていることは、ご存知の方も多いと思います」（https://tikatetu.com/audio/hypex-ncore-list/・3回目）
   - 「調べたところ、大手メーカーはMarantzとTEACしか出していないようですね」（https://tikatetu.com/audio/hypex-ncore-list/・3回目）
-  - 「オランダのメーカーで、海外向けの発送をしているかは不明」（https://tikatetu.com/audio/hypex-ncore-list/・3回目）
-  - 「「Encore Container（アンコール・コンテナ）は、産業顧客の皆様に高品質なプラスチックドラムと中間バルクコンテナ（IBC）トート、そして業界で最も信頼できるサービスを提供することに注力しています」とCEOのチャド・オドム氏は述べました」（https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli・3回目）
-  - 「1月以降、South Carolina（サウスカロライナ）は製造業分野で20億ドル以上の投資と3,000人以上の新規雇用を誘致しました」（https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli・3回目）
-  - 「」 「この発表は、製造業とリサイクルという2つの分野における私たちの州の評価を高めるものでもあります」と商務長官ボビー・ヒットは述べました」（https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli・3回目）
-  - 「私たちは顧客のニーズを理解し、購入すべき設備や成功に必要なスペース、水道・下水の要件も把握しています」（https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli・3回目）
 - 売り方：
+  - 「園芸博施設は「大屋根リング」リユース材の宝庫、サーキュラー建築の展示会」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「12/8(火)開催「なぜなぜ分析」演習付きセミナー実践編」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「国内代理店（ナスペック）でも発売されるようです」（https://tikatetu.com/audio/hypex-ncore-list/・3回目）
   - 「同社はリコンディショニング工程で発生するプラスチック廃材を新しいドラム缶の製造に再利用し、スチール廃材は鉄鋼リサイクル会社との提携によりリサイクルしています」（https://www.sccommerce.com/ja/niyusurumu/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli・3回目）
@@ -649,8 +651,8 @@
   - 「お薦めセミナー」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「従来手法との違いとメリットを完全理解したうで7つの工程に分けて進め方をマスター！AIをフル活用する「仕様駆動開発」の手法を演習豊富なこのセミナーで体得しませんか」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「金融機関用システム開発事業」（https://salesnow.jp/db/companies/jcba81x205f1n4ub6・3回目）
-  - 「金融機関向けアドバイザリー事業」（https://salesnow.jp/db/companies/jcba81x205f1n4ub6・3回目）
 - 採用・人数：
+  - 「ホンダの「中国標準品」採用方針、過剰品質見直しで戸惑うケイレツ」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「ハンズフリースリップインズ機能を採用したこのアンクルブーツは、撥水加工が施されており、キルティング加工のアッパーにエアクールドゴガマットインソール、そして軽量なウルトラゴーアウトソールを搭載」（https://search.kakaku.com/ncore/・3回目）
   - 「1級建築士が「採用したい」建材・設備メーカー、全30部門最新ランキング」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「採用したい建材・設備メーカーランキング2026 from 日経アーキテクチュア」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
@@ -662,8 +664,8 @@
   - 「浦安市が「さくらのクラウド」採用、ガバメントクラウド移行で自治体初」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「Cooler Master Ncore 100 MAX Bronze Ediition オープンフレームデザイン採用 120mm水冷クーラー・850W SFX電源・PCIe4.0ラ...」（https://search.kakaku.com/ncore/・3回目）
   - 「フィジカルAI半導体、鍵は「低遅延と拡張性」 川崎重工が採用決めた国内新興」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
-  - 「Integrated 250のページを読むと分かりますが、このNCoreのパワーアンプモジュールを採用していることが書かれています」（https://note.com/skatebass0314/n/n978afebd2baf・3回目）
 - 発言：
+  - 「日産社長、E2E自動運転「低価格車に」 英ウェイブと一般道で手放し実現」（https://xtech.nikkei.com/atcl/nft/column/051100005/051900518/・3回目）
   - 「株式会社三井住友フィナンシャルグループ （執行役社長グループCEO：太田 純、 以下、 グループ」（https://www.smfg.co.jp/news/pdf/j20230518_01.pdf・3回目）
   - 「を総称して 「SMBC グループ」 ） と日本電気株式会社 （代表取締役 執行役員社長 兼 CEO： 森田 隆之、」（https://www.smfg.co.jp/news/pdf/j20230518_01.pdf・3回目）
   - 「以下、 グループを総称して 「NEC グループ」 ） は、 株式会社ブリースコーポレーション （代表取締役 ：」（https://www.smfg.co.jp/news/pdf/j20230518_01.pdf・3回目）
@@ -675,7 +677,6 @@
   - 「代表者 代表取締役 田中 一基（就任予定）」（https://www.smfg.co.jp/news/pdf/j20230518_01.pdf・3回目）
   - 「Morningstar インタビュー マーク・フリードマン氏が語る「アンコール・キャリア」(前編)」（https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/・3回目）
   - 「インタビュー マーク・フリードマン氏が語る「アンコール・キャリア」(前編)」（https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/・3回目）
-  - 「」の創立者であり、社長兼CEOで、『How to Live Forever: The Enduring Power of Connecting the Generations（永遠に生きるには：世代をつなぐ永続的な力）』の著者でもあります」（https://ibbotson.co.jp/news/morningstar-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%80%80%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E6%B0%8F%E3%81%8C%E8%AA%9E/・3回目）
 - 検索結果の抜粋：
   - 「N CORE 株式会社の企業情報 - アラームボックス — N CORE 株式会社の企業情報 - アラームボックス alarmbox.jp https://alarmbox.jp > アラームボックス企業情報 > 東京都」（https://alarmbox.jp/companyinfo/entities/5010401151989・3回目）
   - 「法人番号 7010401099145｜法人情報 - NCore 株式会社 — 法人番号 7010401099145｜法人情報 - NCore 株式会社 法律人 LawPlayer https://lawplayer.com > 日本法令検索 > 法人情報」（https://lawplayer.com/jp/company/7010401099145・3回目）
@@ -689,38 +690,39 @@
   - 「Encore Container（ アンコール コンテナ）がグリーンビル郡に ... — Encore Container（ アンコール コンテナ）がグリーンビル郡に ... South Carolina Department of Commerce https://www.sccommerce.com > newsroom > encore-conta...」（https://www.sccommerce.com/ja/newsroom/encore-containerankorukontenakakurinhirujunnibensheoyohizhizaoshishewosheli・3回目）
   - 「ノルウェージャン アンコール Cruise Itineraries | NCL — ノルウェージャン アンコール Cruise Itineraries | NCL Norwegian Cruise Line https://www.ncl.com > vacations > ships=ENCORE」（https://www.ncl.com/jp/ja/vacations?ships=ENCORE・3回目）
   - 「Testing the capabilities of Ncore , the world's ... - YouTube — Testing the capabilities of Ncore , the world's ... - YouTube YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=WxvCloXj-eA&vl=ja・3回目）
-- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
 
 ## 株式会社あいテレビ
 - 公式URL：https://www.itv6.jp/（given）
 - 創業年度：創 立：1991年 7月3日（https://www.itv6.jp/company/・1回目）
-- 創業年度：設立：1991年 （ 平成 3年） 7月3日 （株式会社伊予テレビ）（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 創業年度：創業：1991年7月3日（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
+- 創業年度：設立：1992年10月1日（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
 - 株主：TBSホールディングス　11.7％ MBSメディアホールディングス11.1％ 愛媛新聞　6.5％　愛媛県5.2％ 他株主数　45 ※2026年6月30日時点（https://www.itv6.jp/company/・1回目）
 - 株主：TBSホールディングス 8.96% 毎日新聞社 7.50% 愛媛新聞 社 5.00% （2008年3月31日現在）（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 株主：株式数 比率（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
-- 資本金：1億円（2020年7月28日現在） [ 1 ]（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 資本金：1億円（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
+- 資本金：1億円（2020年7月28日現在） [ 1 ]（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 資本金：3,000万円（https://www.terakoyagroup.com/info/72016・3回目）
-- 従業員数：79人（2021年1月1日現在）（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 従業員数：88名（2025年7月1日現在）（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
+- 従業員数：79人（2021年1月1日現在）（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 従業員数：88名（2025年7月1日現在）（https://job.mynavi.jp/28/pc/search/corp101256/outline.html・3回目）
-- 売上高：32億7300万2000円（2023年3月期） [ 2 ]（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 売上高：34.8億円（2025年度　3月決算）（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
+- 売上高：32億7300万2000円（2023年3月期） [ 2 ]（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 売上高：34.8億円（2025年度　3月決算）（https://job.mynavi.jp/28/pc/search/corp101256/outline.html・3回目）
 - 事業内容：(1)　放送法に基づく基幹放送事業 (2)　放送番組および各種コンテンツの企画、制作、販売など (3)　各種イベントの企画、運営、管理など (4)　各種商品の企画、製作、販売など（https://www.itv6.jp/company/・1回目）
-- 事業内容：放送法 によるテレビジョン放送（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 事業内容：（1）放送法による基幹放送事業 （2）放送番組、ビデオソフト、オーディオソフトの企画、制作および販売 （3）映画・音楽・その他各種文化事業の企画、製作、興行及び販売 愛媛県松山市竹原町（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
+- 事業内容：放送法 によるテレビジョン放送（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 代表者：代表取締役社長　左納　和宜（https://www.itv6.jp/company/・1回目）
 - 代表者：左納和宜（代表取締役社長）（https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
 - 代表者：吉見 達治（https://www.terakoyagroup.com/info/72016・3回目）
 - 株主構成：
+  - 「(株)ヤシマキザイ【東証スタンダード上場】」（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
   - 「日経が株主なのでテレビ東京の番組での穴埋めを行ったのだろうか」（https://chakuwiki.org/wiki/%E3%81%82%E3%81%84%E3%83%86%E3%83%AC%E3%83%93・3回目）
   - 「愛媛OV新アリーナ構想 親会社サイボウズが「ウェルピア伊予」取得の公募に参加へ」（https://www.itv6.jp/・1回目）
   - 「(株)ノバック【東証スタンダード市場上場】」（https://job.mynavi.jp/27/pc/search/corp101256/outline.html・3回目）
@@ -832,10 +834,7 @@
   - 「あいテレビ で愛媛での「DXの取り組み」が特集されました — あいテレビ で愛媛での「DXの取り組み」が特集されました 株式会社セラピア https://therapeer.co.jp > news」（https://therapeer.co.jp/news/20240227・3回目）
   - 「株式会社 あいテレビ 様 | 映像制作機器 XDCAM／NXCAM — 株式会社 あいテレビ 様 | 映像制作機器 XDCAM／NXCAM ソニーストア https://www.sony.jp > xdcam > casestudy > itv」（https://www.sony.jp/xdcam/casestudy/itv.html?srsltid=AY6E961VUk4zW3Oy8dARgu4oeAzp6T2PgYCWS3qGHn33tkq4GU9FFmCB・3回目）
   - 「株式会社 あいテレビ の企業紹介（松山市） — 株式会社 あいテレビ の企業紹介（松山市） ひめボスNAVI https://navi.himeboss.jp > 企業紹介」（https://navi.himeboss.jp/company_detail/208・3回目）
-- 資本金：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部26頁・検索12回）
 
 ## 株式会社アウトソーシング
 - 公式URL：https://www.outsourcing.co.jp/（given）
@@ -975,12 +974,12 @@
   - 「中間期は アウトソーシング 事業が大幅増益 - TradingView — 中間期は アウトソーシング 事業が大幅増益 - TradingView TradingView https://es.tradingview.com > news」（https://es.tradingview.com/news/fisco:c2033e4d08457:0/・3回目）
   - 「情シスの アウトソーシング費用 相場｜代行・外注の 料金 と委託 ... — 情シスの アウトソーシング費用 相場｜代行・外注の 料金 と委託 ... マネーフォワード Admina https://admina.moneyforward.com > トップ > ブログ一覧」（https://admina.moneyforward.com/jp/blog/it-department-outsourcing-cost-guide・3回目）
   - 「給与 アウトソーシング にかかる 費用 と 料金 体系についてのご紹介 — 給与 アウトソーシング にかかる 費用 と 料金 体系についてのご紹介 メイソンコンサルタントグループ株式会社 https://www.mason.co.jp > news > post799」（https://www.mason.co.jp/news/outsourcing_service-news/post799・3回目）
-- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
 
 ## 株式会社ウィルオブ・ワーク
 - 公式URL：https://willof-work.co.jp/（given）
@@ -1129,19 +1128,19 @@
 
 ## 株式会社エフエム広島
 - 公式URL：https://www.hfm.jp/（given）
-- 創業年度：設立：1982年2月27日（https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4・3回目）
 - 創業年度：設立：1982年 （ 昭和 57年） 2月27日（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
+- 創業年度：設立：1982年2月27日（https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4・3回目）
 - 創業年度：1982年 （ 昭和 57年） 2月27日（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
 - 株主：広島東洋カープ 24.8% （2020年7月1日時点） [ 5 ]（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
 - 株主：株式数 比率（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
-- 資本金：8千万円（https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4・3回目）
 - 資本金：8000万円 [ 2 ]（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
+- 資本金：8千万円（https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4・3回目）
 - 資本金：発行済株式総数 株主数（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
 - 従業員数：30人（2018年4月1日時点） [ 3 ]（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
 - 売上高：8億1385万円 （2018年3月期） [ 3 ]（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
-- 事業内容：FM（https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4・3回目）
 - 事業内容：放送法に基づく超短波放送事業（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
 - 事業内容：広島県と（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
+- 事業内容：FM（https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4・3回目）
 - 代表者：代表取締役社長 山口 真司 [ 1 ]（https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81・3回目）
 - 代表者：代表取締役社長 山口真司（https://madeinlocal.jp/category/companies/hiroshima009・3回目）
 - 株主構成：
@@ -1243,11 +1242,7 @@
   - 「広島 FM （ 広島 エフエム放送） - 広島ニュース 食べタインジャー — 広島 FM （ 広島 エフエム放送） - 広島ニュース 食べタインジャー 広島ニュース 食べタインジャー https://tabetainjya.com > local > hfm」（https://tabetainjya.com/local/hfm/・3回目）
   - 「営業情報 | 広島FM 【公式】 — 営業情報 | 広島FM 【公式】 hfm.jp https://hfm.jp > company > sales」（https://hfm.jp/company/sales/・3回目）
   - 「radiko(ラジコ) | 広島FM がスマホやPCで今すぐ聴ける - radiko — radiko(ラジコ) | 広島FM がスマホやPCで今すぐ聴ける - radiko radiko https://radiko.jp > index > HFM」（https://radiko.jp/index/HFM/・3回目）
-- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
 - 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
 
 ## 株式会社ジンジブ
 - 公式URL：https://jinjib.co.jp/（given）
@@ -1255,11 +1250,11 @@
 - 創業年度：設立：2015年３月23日（グループ創業1998年９月１日）（https://jinjib.co.jp/archives/27155・1回目）
 - 創業年度：設立：2015年3月23日（グループ創業1998年9月1日）（https://jinjib.co.jp/archives/27014・1回目）
 - 資本金：5,000万円（2026年8月1日現在）（https://jinjib.co.jp/company/outline・1回目）
-- 資本金：9,800万円（https://comperu.jp/0801-jinjib/・3回目）
 - 資本金：3億0,310万円（2024年12月末現在）（https://cocosugo.ktv.jp/search/overview/90・3回目）
+- 資本金：9,800万円（https://comperu.jp/0801-jinjib/・3回目）
 - 従業員数：193名（グループ合計251名）※2026年4月1日現在（https://jinjib.co.jp/company/outline・1回目）
-- 従業員数：96名（https://comperu.jp/0801-jinjib/・3回目）
 - 従業員数：224名（2025年4月1日現在）（https://cocosugo.ktv.jp/search/overview/90・3回目）
+- 従業員数：96名（https://comperu.jp/0801-jinjib/・3回目）
 - 売上高：972 1,517 2,082 2,400 2,687（https://www.nikkei.com/nkd/company/kessan/?scode=142A・3回目）
 - 売上高：- - 1,109 1,292 1,438（https://www.nikkei.com/nkd/company/kessan/?scode=142A・3回目）
 - 売上高：11.99% 1.55% 6.84% 14.86% 中位（https://edinetdb.jp/company/E39367・3回目）
@@ -1270,6 +1265,7 @@
 - 代表者：株式会社ジンジブ） 代表取締役 退任（https://jinjib.co.jp/company/executive・1回目）
 - 代表者：佐々木 満秀（ささき みつひで）（https://jinjib.co.jp/archives/27155・1回目）
 - 株主構成：
+  - 「上場企業、官公庁...」（https://comperu.jp/0801-jinjib/・3回目）
   - 「【一日密着】「寝る前に、必ず○○を見る」年商110億の上場社長、家から会社まで全部見せます！」（https://www.youtube.com/watch?v=YSjr4muS1zY・3回目）
   - 「株式会社effectual（エフェクチュアル）は、大手上場企業の出身メンバーが立ち上げたベンチャー企業です」（https://comperu.jp/0801-jinjib/・3回目）
   - 「説明会の冒頭で、佐々木社長から11月13日の決算発表後の株価下落について謝罪があり、経営トップとしての責任を感じていること、今期・来期の業績で株主に応えていく姿勢が示されました」（https://note.com/alive_viper2818/n/n13f406f781be・3回目）
@@ -1281,8 +1277,9 @@
   - 「株主優待は単なる株主還元だけでなく、中長期的な企業認知度の向上や株式の流動性改善にもつながる施策だと考えますが、導入についてどのように考えているのでしょうか」（https://note.com/alive_viper2818/n/n13f406f781be・3回目）
   - 「高校生や保護者に関連する株主優待も含め、前向きに検討したい意向」（https://note.com/alive_viper2818/n/n13f406f781be・3回目）
   - 「現時点では社内で具体的な議論は行われていないものの、株主優待の導入に対する佐々木社長の考え方を確認することができました」（https://note.com/alive_viper2818/n/n13f406f781be・3回目）
-  - 「株主優待は、その改善に向けた施策の一つになり得ると思いますが、導入に伴う費用や効果を考慮することも重要です」（https://note.com/alive_viper2818/n/n13f406f781be・3回目）
 - 創業年度：
+  - 「シエンプレ株式会社は、2008年の会社設立以降、累計で取引実績6,000社超、対策サイト20万サイト以上の実績を誇ります」（https://comperu.jp/0801-jinjib/・3回目）
+  - 「その後、当時所属していた会社が解散してしまったため、26歳で起業してタレントマネジメント会社を設立しました」（https://note.com/jinjib/n/n6d00283a43e1・3回目）
   - 「設立：2015年３月23日（グループ創業1998年９月１日）」（https://jinjib.co.jp/archives/27155・1回目）
   - 「発注先探しを無料相談（簡単1分） 企業情報 企業名 株式会社リビングサイエンス 設立 1990年 代表者 平野 淳 本社住所 〒15...」（https://comperu.jp/0801-jinjib/・3回目）
   - 「株式会社システムネットワークは、1986年に設立された、宮城県の会社です」（https://comperu.jp/0801-jinjib/・3回目）
@@ -1293,9 +1290,8 @@
   - 「株式会社ウィズワークは、2019年9月に設立された、東京都の会社です」（https://comperu.jp/0801-jinjib/・3回目）
   - 「人材を人財に変える教育をすることを理念として、2012年に設立されま...」（https://comperu.jp/0801-jinjib/・3回目）
   - 「【一挙まとめ】話題の激安スーパー「トライアル」／創業400年以上！地元民に愛され続ける「綿半」／PB商品で大躍進「ライフ」／「アキダイ」社長が語る生き残り戦略」（https://www.youtube.com/watch?v=YSjr4muS1zY・3回目）
-  - 「当社は、1998年９月、広告代理店として代表取締役社長の佐々木満秀が、個人創業したところからスタートしました」（https://kitaishihon.com/company/142A/story・3回目）
-  - 「設立当初は、フリーペーパー折込広告の事業を行っておりましたが、当時の携帯電話の普及を受けて、携帯業界特化型広告代理店として事業拡大しておりました」（https://kitaishihon.com/company/142A/story・3回目）
 - 売上・規模：
+  - 「業務提携をしていた某有名プロレスラーや人気アニメキャラクターの声優、戦隊ヒーローにも出演する若手の俳優などのマネジメントを任せていただき、日々テレビ局や広告代理店、映像制作会社を奔走しておりました」（https://note.com/jinjib/n/n6d00283a43e1・3回目）
   - 「愛知県名古屋市千種区吹上二丁目６番３号」（https://jinjib.co.jp/archives/27155・1回目）
   - 「拠点：大阪本社・東京・福岡・名古屋・仙台・広島・新潟・岡山・熊本・静岡」（https://jinjib.co.jp/archives/27155・1回目）
   - 「YouTubeチャンネル「さらば青春の光の100億円プロジェクト」にて対談いたしました」（https://jinjib.co.jp/archives/27155・1回目）
@@ -1307,7 +1303,6 @@
   - 「YouTubeチャンネル「さらば青春の光の100億円プロジェクト」にて対談いたしました」（https://jinjib.co.jp/・1回目）
   - 「YouTubeチャンネル「さらば青春の光の100億円プロジェクト」にて対談いたしました」（https://jinjib.co.jp/archives/27129・1回目）
   - 「YouTubeチャンネル「さらば青春の光の100億円プロジェクト」にて対談いたしました」（https://jinjib.co.jp/archives/27020・1回目）
-  - 「YouTubeチャンネル「さらば青春の光の100億円プロジェクト」にて対談いたしました」（https://jinjib.co.jp/archives/27014・1回目）
 - 料金：
   - 「株式会社シンクは、蓄積した様々な成功事例のノウハウを元に、事業成長につながる費用対効果の高いサービスをご提供します」（https://comperu.jp/0801-jinjib/・3回目）
   - 「取扱手数料も儲けにくいように1%と固定してしまえば良い」（https://weekly-net.co.jp/news/193609/・3回目）
@@ -1335,6 +1330,11 @@
   - 「【製造業向け】高卒採用支援 サービス提案書」（https://pr.mono.ipros.com/jinjib/product/detail/2001234128/・3回目）
   - 「若手人材の確保が難しくなる中、製造業をはじめとした企業に対し、高校生採用に関するノウハウ提供、採用活動の設計、高校生との接点づくり、入社後の定着支援まで幅広くサポートしています」（https://pr.mono.ipros.com/jinjib/product/detail/2001234128/・3回目）
 - 売り方：
+  - 「製造業を営む株式会社ナカミ様での、高卒採用事例をご紹介いたします」（https://pr.mono.ipros.com/jinjib/product/detail/2001234091/・3回目）
+  - 「企業・営業ブランディング(マーケティング)も行って...」（https://comperu.jp/0801-jinjib/・3回目）
+  - 「業務提携をしていた某有名プロレスラーや人気アニメキャラクターの声優、戦隊ヒーローにも出演する若手の俳優などのマネジメントを任せていただき、日々テレビ局や広告代理店、映像制作会社を奔走しておりました」（https://note.com/jinjib/n/n6d00283a43e1・3回目）
+  - 「ダメもとで人材スカウトサービスに登録していたら、エージェントからジンジブをご紹介していただきました」（https://note.com/jinjib/n/n6d00283a43e1・3回目）
+  - 「当時ホールディングス会社の人と未来グループの人事として入社し、出向でグループ会社の株式会社社長室の一員として、中途の人材紹介の営業を5カ月間ほど行いました」（https://note.com/jinjib/n/n6d00283a43e1・3回目）
   - 「最新の道具を使ったり、働きやすい環境が整っていることを感じ、生徒へも紹介しやすいと感じました」（https://jinjib.co.jp/archives/27155・1回目）
   - 「先生と直接お会いできて、実際に詳しく仕事内容などを知っていただいたうえで、生徒へご紹介いただけるのはとてもありがたい機会だと感じています」（https://jinjib.co.jp/archives/27155・1回目）
   - 「6/6 RSK山陽放送にて「おしごとフェア」についてご紹介いただきました」（https://jinjib.co.jp/archives/27155・1回目）
@@ -1342,11 +1342,6 @@
   - 「今回は、発注先探し、業者調査を日々行っている『コンペル』の専門コンサルタントが、福岡県でおすすめのテレアポ代行会社を厳選してご紹介します」（https://comperu.jp/0801-jinjib/・3回目）
   - 「今回は外注・発注先探しを日々行っている『コンペル』の専門コンサルタントが、山梨県でおすすめのSEO対策会社を厳選してご紹介します」（https://comperu.jp/0801-jinjib/・3回目）
   - 「今回は発注先探しや業者調査を日々行っている『コンペル』の専門コンサルタントが、京都府で実績のあるおすすめのシステム開発会社を厳選してご紹介し...」（https://comperu.jp/0801-jinjib/・3回目）
-  - 「テレアポ業者では単純に電話して終わりという会社が多い中、株式会社FTJはターゲット選定からトークスクリプトのABテストやブラッシュアップ」（https://comperu.jp/0801-jinjib/・3回目）
-  - 「日本最大級の業者探し・比較サイトのコンペルが厳選した、大宮市に拠点を持つおすすめのホームページ制作・WEBサイト制作会社6選を紹介します」（https://comperu.jp/0801-jinjib/・3回目）
-  - 「国策として営業ナンバーは平日は終日割引で良いだろ」（https://weekly-net.co.jp/news/193609/・3回目）
-  - 「高校生に伝わる魅力の伝え方と定着率アップの取り組みの事例をご紹介！」（https://pr.mono.ipros.com/jinjib/product/detail/2001234128/・3回目）
-  - 「製造業を営む株式会社アピック様での、高卒採用成功事例をご紹介いたします」（https://pr.mono.ipros.com/jinjib/product/detail/2001234128/・3回目）
 - 採用・人数：
   - 「「おしごとフェア」と「先生Fes」の開催を通じて、高校生と教員が幅広い業界や地域の仕事への理解を深め、高校生が最終学年での就職活動に向けて早期から準備を進められるよう、納得のいく進路選択と地域企業の採用を支援します」（https://jinjib.co.jp/archives/27155・1回目）
   - 「進路指導の先生と高卒採用を行う企業の情報交流会です」（https://jinjib.co.jp/archives/27155・1回目）
@@ -1386,9 +1381,9 @@
   - 「ジンジブ創業 秘話｜株式会社 ジンジブ - note — ジンジブ創業 秘話｜株式会社 ジンジブ - note note https://note.com > ... > ビジネスリーダーインタビュー」（https://note.com/jinjib/n/ne3e25f3e22f2・3回目）
   - 「(株) ジンジブ ｜夢は、18才から始まる。 (@jinjib_official) / X — (株) ジンジブ ｜夢は、18才から始まる。 (@jinjib_official) / X X https://x.com > jinjib_official」（https://x.com/jinjib_official・3回目）
   - 「ジンジブ の企業情報 - 142A / グロース / サービス業 — ジンジブ の企業情報 - 142A / グロース / サービス業 バフェット・コード https://www.buffett-code.com > company」（https://www.buffett-code.com/company/142A/・3回目）
-- 株主：記載なし（3回確認済み：公式28頁／PDF・画像0件／外部29頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式28頁／PDF・画像0件／外部29頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式28頁／PDF・画像0件／外部29頁・検索12回）
+- 株主：記載なし（3回確認済み：公式28頁／PDF・画像0件／外部32頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式28頁／PDF・画像0件／外部32頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式28頁／PDF・画像0件／外部32頁・検索12回）
 
 ## 株式会社タイズ
 - 公式URL：https://www.ties-inc.co.jp/（given）
@@ -1408,6 +1403,8 @@
 - 代表者：代表取締役社長 石黒 大地（https://zigexn.co.jp/11938/?srsltid=AYCX9vKtDG52jigPnmGGh9l_9_ln3k9FnVAg_vpzDXnS4k3BfFfUTAAH・3回目）
 - 代表者：代表取締役社長 平尾 丈（https://zigexn.co.jp/11938/?srsltid=AYCX9vKtDG52jigPnmGGh9l_9_ln3k9FnVAg_vpzDXnS4k3BfFfUTAAH・3回目）
 - 株主構成：
+  - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ – 株式会社じげん || ZIGExN Co., Ltd.」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
   - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ – 株式会社じげん || ZIGExN Co., Ltd.」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「㈱TPOは、Forbes Japanを運営するリンクタイズグループの100％出資子会社となりました – TPO」（https://tpo.me/news/%E3%88%B1tpo%E3%81%AF%E3%80%81forbes-japan%E3%82%92%E9%81%8B%E5%96%B6%E3%81%99%E3%82%8B%E3%83%AA%E3%83%B3%E3%82%AF%E3%82%BF%E3%82%A4%E3%82%BA%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE100%EF%BC%85・3回目）
@@ -1418,9 +1415,9 @@
   - 「システムサポートグループ【(株)システムサポートホールディングス(東証プライム上場)/他3社】」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
   - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ – 株式会社じげん || ZIGExN Co., Ltd.」（https://zigexn.co.jp/11938/?srsltid=AY6E962Y9whEF9FI18cYBOlhyzjuxhdl55D-ubjEw5q1EwEWWHurpbCw・3回目）
   - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ」（https://zigexn.co.jp/11938/?srsltid=AY6E962Y9whEF9FI18cYBOlhyzjuxhdl55D-ubjEw5q1EwEWWHurpbCw・3回目）
-  - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ – 株式会社じげん || ZIGExN Co., Ltd.」（https://zigexn.co.jp/11938/?srsltid=AY6E963U_AJEXF52koEOiMIexxdSnt3DsSa1weQTdfQKY60J9gTu1YCf・3回目）
-  - 「株式会社イーエイチアイ及び株式会社タイズの株式取得（完全子会社化）に関するお知らせ」（https://zigexn.co.jp/11938/?srsltid=AY6E963U_AJEXF52koEOiMIexxdSnt3DsSa1weQTdfQKY60J9gTu1YCf・3回目）
 - 創業年度：
+  - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「エイ・アイ・パートナーズ税務会計事務所設立 代表(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
   - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「エイ・アイ・パートナーズ税務会計事務所設立 代表(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/about/group/?srsltid=AY6E961RTYGlskBng7676US98FkQzAbDEVzyZIQ9bJEjr3HDMuXT6Te5・3回目）
@@ -1431,9 +1428,9 @@
   - 「・タイズは第2創業期」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
   - 「色々な絆を大切にしたいという思いで設立した会社です」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
   - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E962Y9whEF9FI18cYBOlhyzjuxhdl55D-ubjEw5q1EwEWWHurpbCw・3回目）
-  - 「エイ・アイ・パートナーズ税務会計事務所設立 代表(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E962Y9whEF9FI18cYBOlhyzjuxhdl55D-ubjEw5q1EwEWWHurpbCw・3回目）
-  - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E963U_AJEXF52koEOiMIexxdSnt3DsSa1weQTdfQKY60J9gTu1YCf・3回目）
 - 売上・規模：
+  - 「愛知県名古屋市東区泉1-23-30 名古屋パナソニックビル6F」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「愛知県名古屋市中村区那古野一丁目47番1号 名古屋国際センタービル24F」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
   - 「愛知県名古屋市東区泉1-23-30 名古屋パナソニックビル6F」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「愛知県名古屋市中村区那古野一丁目47番1号 名古屋国際センタービル24F」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「11年間10名だった会社が、売上30億円になるまで」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
@@ -1444,8 +1441,6 @@
   - 「社員10名の会社が、自社の方法論を商標登録しています」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
   - 「普通、10名の会社は商標を取りません」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
   - 「そして、なぜ11年も10名だったのか」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
-  - 「企業が求める「職種・給与・勤務地」と、転職希望者の希望条件をデジタルに突き合わせれば、確かに効率よく売上は上がる」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
-  - 「11年間10名だった理由が、ここにあります」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
 - 料金：
   - 「【HR戦略コンサル】メーカー支援特化型/年間休日125日♪/新卒3年目873万円！/関西、東京、名古屋で拡大募集！/成果サポート×適性ポジション「最速キャリア形成」」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
   - 「・入社3年目以内の平均年収873万円！」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
@@ -1460,32 +1455,34 @@
   - 「半期ごとに5万円まで、本やセミナーなどの学習費用を支援します」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
   - 「インフルエンザの予防接種にかかる費用を全額補助します」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
 - 製造業の顧客：
+  - 「タイズはメーカー向け人材紹介事業を展開しております」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「同社は、関西メーカーを中心に顧客基盤を有しており、ほぼ全ての関西の主要な大手機械、電気/半導体、化学メーカーとの間で取引実績がございます」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「また、各大手顧客の中途採用数に占める紹介成約実績において上位を獲得しております」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「当社グループは、これまで既存領域における送客力の強化、顧客基盤の拡大、新規領域への拡張により、ライフサービスプラットフォームの価値拡大に努めて参りました」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「本株式取得により、少子高齢化等を背景とした人手不足により人材確保ニーズが高まっている中、メーカー業界において新たに事業展開が可能となります」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「全国×製造業の優良メーカーに特化し、多数の大手企業様で採用支援実績シェア1位などを獲得」（https://www.r-agent.com/company/a1038/・3回目）
+  - 「【当社の魅力】全国のメーカー(小林製薬、ダイハツ工業、パナソニック、村田製作所などの大手クライアント)の転職支援においてシェアNo1の実績を誇ります」（https://www.r-agent.com/company/a1038/・3回目）
   - 「タイズはメーカー向け人材紹介事業を展開しております」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「同社は、関西メーカーを中心に顧客基盤を有しており、ほぼ全ての関西の主要な大手機械、電気/半導体、化学メーカーとの間で取引実績がございます」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「また、各大手顧客の中途採用数に占める紹介成約実績において上位を獲得しております」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「当社グループは、これまで既存領域における送客力の強化、顧客基盤の拡大、新規領域への拡張により、ライフサービスプラットフォームの価値拡大に努めて参りました」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「本株式取得により、少子高齢化等を背景とした人手不足により人材確保ニーズが高まっている中、メーカー業界において新たに事業展開が可能となります」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「必要な経験・能力等 【必須】メーカーでの営業経験 ★人材業界未経験からでも、入社後の大阪研修や現場でのフォロー体制が整っているため、ご安心ください！ 【メリハリのある仕事を大事にする】根性論・長時間労働ではなく、会社全体が生産性を意識しております」（https://www.r-agent.com/company/a1038/・3回目）
-  - 「【当社の強み】創業以来10年以上、大手メーカーを中心に転職実績を積み重ね、高い信頼を獲得しています」（https://www.r-agent.com/company/a1038/・3回目）
-  - 「特に大手上場企業でのシェアは高く、「優良メーカー」への転職支援はNo.1の自信と、多数の実績があります」（https://www.r-agent.com/company/a1038/・3回目）
-  - 「当社は全国の大手メーカー様で採用支援実績シェア1位などを獲得しているメーカー専門転職エージェントです」（https://www.r-agent.com/company/a1038/・3回目）
-  - 「必要な経験・能力等 【必須】製造業（EMC領域）の人材紹介経験（RA/CA問わず）2年以上 【当社の強み】創業以来10年以上、大手メーカーを中心に転職実績を積み重ね、高い信頼を獲得しています」（https://www.r-agent.com/company/a1038/・3回目）
-  - 「顧客例：クボタ、村田製作所、ダイキン工業、パナソニックなどでシェアトップクラスを獲得しております」（https://www.r-agent.com/company/a1038/・3回目）
-  - 「タイズはメーカー向け人材紹介事業を展開しております」（https://zigexn.co.jp/11938/?srsltid=AY6E962YUzHyLzbjjytfFjidf68_TP0DYqI19Y5ausao_Gs-2-kQ_e4V・3回目）
 - 売り方：
-  - 「タイズはメーカー向け人材紹介事業を展開しております」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「また、各大手顧客の中途採用数に占める紹介成約実績において上位を獲得しております」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「なお、本株式取得により、当社Vertical HR事業は、既存の『リジョブ』（美容、リラクゼーション、介護等の領域に特化した求人情報を提供する媒体）、『ミラクス介護』『ミラクス保育』（介護・保育分野における人材紹介・派遣事業）、『建設JOBs』（建設領域に特化した人材紹介事業）、『リアルエステートWORKS』（不動産領域に特化した人材紹介事業）に加え、５つ目の領域特化の人材系事業となります」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「人材紹介事業に関わる市場環境においては、厚生労働省の「令和元年度(2019年度) 職業紹介事業の事業報告の集計結果について」によると、2019年度の有料職業紹介事業における新規求職申込件数は20,019万件(前年度比17.6%)と試算されており、2016年度の12,993万件から拡大基調にあります（新型コロナウイルス感染症の拡大等によって影響を受けた2020年度を除いた最新データを参考）」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「人材紹介事業（建築業界特化型・不動産業界特化型）」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「保険相談サービス事業（リーズ） イベント事業（イベント＆セミナー）」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「人材紹介事業（運送・物流業／エッセンシャル領域）」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「運送・物流業界専門人材紹介サービス「ドラピタエージェント」：」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「エッセンシャル領域専門人材紹介サービス「BizAgent」」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「人材派遣、人材紹介、紹介予定派遣 等」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
-  - 「必要な経験・能力等 【必須】メーカーでの営業経験 ★人材業界未経験からでも、入社後の大阪研修や現場でのフォロー体制が整っているため、ご安心ください！ 【メリハリのある仕事を大事にする】根性論・長時間労働ではなく、会社全体が生産性を意識しております」（https://www.r-agent.com/company/a1038/・3回目）
-  - 「必要な経験・能力等 【必須】製造業（EMC領域）の人材紹介経験（RA/CA問わず）2年以上 【当社の強み】創業以来10年以上、大手メーカーを中心に転職実績を積み重ね、高い信頼を獲得しています」（https://www.r-agent.com/company/a1038/・3回目）
+  - 「タイズはメーカー向け人材紹介事業を展開しております」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「また、各大手顧客の中途採用数に占める紹介成約実績において上位を獲得しております」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「なお、本株式取得により、当社Vertical HR事業は、既存の『リジョブ』（美容、リラクゼーション、介護等の領域に特化した求人情報を提供する媒体）、『ミラクス介護』『ミラクス保育』（介護・保育分野における人材紹介・派遣事業）、『建設JOBs』（建設領域に特化した人材紹介事業）、『リアルエステートWORKS』（不動産領域に特化した人材紹介事業）に加え、５つ目の領域特化の人材系事業となります」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「人材紹介事業に関わる市場環境においては、厚生労働省の「令和元年度(2019年度) 職業紹介事業の事業報告の集計結果について」によると、2019年度の有料職業紹介事業における新規求職申込件数は20,019万件(前年度比17.6%)と試算されており、2016年度の12,993万件から拡大基調にあります（新型コロナウイルス感染症の拡大等によって影響を受けた2020年度を除いた最新データを参考）」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「人材紹介事業（建築業界特化型・不動産業界特化型）」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「保険相談サービス事業（リーズ） イベント事業（イベント＆セミナー）」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「人材紹介事業（運送・物流業／エッセンシャル領域）」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「運送・物流業界専門人材紹介サービス「ドラピタエージェント」：」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「エッセンシャル領域専門人材紹介サービス「BizAgent」」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「人材派遣、人材紹介、紹介予定派遣 等」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「年 出来事 2005年7月 「絆」をテーマに設立 2006年7月 有料職業紹介事業の許可取得（27-ユ-300393） 2008年 オフィス移転 2013年 オフィス移転」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
+  - 「「アナログマッチング」「人材紹介道」を商標登録」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
 - 採用・人数：
+  - 「また、各大手顧客の中途採用数に占める紹介成約実績において上位を獲得しております」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「【関西電力】新しい風求む！エネルギー・インフラを支え続ける関西電力が採用したい人材とは？【メーカー転職】」（https://www.youtube.com/watch?v=PJxDIqQkIqQ・3回目）
   - 「また、各大手顧客の中途採用数に占める紹介成約実績において上位を獲得しております」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「また、各大手顧客の中途採用数に占める紹介成約実績において上位を獲得しております」（https://zigexn.co.jp/11938/?srsltid=AY6E962YUzHyLzbjjytfFjidf68_TP0DYqI19Y5ausao_Gs-2-kQ_e4V・3回目）
   - 「(株)タイズの新卒採用・会社概要 | マイナビ2027」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
@@ -1496,22 +1493,22 @@
   - 「【メーカーの人事部】採用から人事組織をサポート♪＼大阪、東京、名古屋で拡大募集／」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
   - 「・採用・組織づくりなど、まだ答えのない経営課題へアプローチ！」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
   - 「・1社1社の採用・組織サポートが事業の継続そのものを支える！」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
-  - 「タイズはメーカーの人事・採用を手伝う会社です」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
-  - 「・どんな人を採用するか、一緒に考える」（https://job.mynavi.jp/27/pc/search/corp290642/outline.html・3回目）
 - 発言：
+  - 「当社は、株式会社イーエイチアイ（本社所在地：大阪府大阪市、代表取締役：広岡 栄志）及び株式会社タイズ（本社所在地：大阪府大阪市、代表取締役：広岡 栄志、以下「タイズ」といいます」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「エイ・アイ・パートナーズ税務会計事務所設立 代表(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「【涙・口論】元エースが語る「本気で働いた渋谷の日々」ーオープンハウスの裏側」（https://www.youtube.com/watch?v=PJxDIqQkIqQ・3回目）
+  - 「【創業者インタビュー】効率化ではなく、人と人を結びつける | トップメッセージ」（https://www.wantedly.com/companies/company_5236454/post_articles/877198・3回目）
+  - 「【創業者インタビュー】効率化ではなく、人と人を結びつける」（https://www.wantedly.com/companies/company_5236454/post_articles/877198・3回目）
+  - 「会社の規模も年々拡大しており、リーダー・マネージャーや新たな支社の支社長など、任せたいポジションがたくさんあります」（https://www.wantedly.com/companies/company_5236454/post_articles/877198・3回目）
   - 「当社は、株式会社イーエイチアイ（本社所在地：大阪府大阪市、代表取締役：広岡 栄志）及び株式会社タイズ（本社所在地：大阪府大阪市、代表取締役：広岡 栄志、以下「タイズ」といいます」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「エイ・アイ・パートナーズ税務会計事務所設立 代表(現任)」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「2024年6月、タイズの代表取締役社長が交代しました」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
   - 「2025年5月 アルティメイトリソーシズグループ代表取締役社長を兼任 2025年6月」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
-  - 「社長交代の8ヶ月前です」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
-  - 「この会社の社長は、」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
-  - 「そのグループの、しかもマーケ出身の人が、「アナログマッチング®」を商標登録した会社の社長になった」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
-  - 「その2つをまさに持っている人が、社長として送り込まれている」（https://note.com/humble_fowl4938/n/n5ff26948d9f6・3回目）
-  - 「株式会社エイ・アイ・パートナーズ設立 代表取締役(現任)」（https://zigexn.co.jp/about/group/?srsltid=AY6E961RTYGlskBng7676US98FkQzAbDEVzyZIQ9bJEjr3HDMuXT6Te5・3回目）
-  - 「エイ・アイ・パートナーズ税務会計事務所設立 代表(現任)」（https://zigexn.co.jp/about/group/?srsltid=AY6E961RTYGlskBng7676US98FkQzAbDEVzyZIQ9bJEjr3HDMuXT6Te5・3回目）
-  - 「当社は、株式会社イーエイチアイ（本社所在地：大阪府大阪市、代表取締役：広岡 栄志）及び株式会社タイズ（本社所在地：大阪府大阪市、代表取締役：広岡 栄志、以下「タイズ」といいます」（https://zigexn.co.jp/11938/?srsltid=AY6E962YUzHyLzbjjytfFjidf68_TP0DYqI19Y5ausao_Gs-2-kQ_e4V・3回目）
 - 検索結果の抜粋：
+  - 「株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... — 株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... 株式会社じげん || ZIGExN Co., Ltd. https://zigexn.co.jp > プレスリリース」（https://zigexn.co.jp/11938/?srsltid=AY6E962hJw7NJSt1Pqfa95KxbiKg1ap_ZD7EMGTUgR3ophce7KDp3Ayw・3回目）
+  - 「メーカー専門の転職エージェントの株式会社 タイズ 、事業成長 ... — メーカー専門の転職エージェントの株式会社 タイズ 、事業成長 ... 株式会社じげん || ZIGExN Co., Ltd. https://zigexn.co.jp > プレスリリース」（https://zigexn.co.jp/12298/?srsltid=AY6E961JVI5Ip_LEgsb5hA98BxCX_nhSv2VB0VeRzm8TCwgkhlGrJsI2・3回目）
   - 「株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... — 株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... 株式会社じげん || ZIGExN Co., Ltd. https://zigexn.co.jp > プレスリリース」（https://zigexn.co.jp/11938/?srsltid=AY6E963tRlNJxesARweeTPiAwJp_XfA224jTUrfttb5C7wgneL5xd6cA・3回目）
   - 「電気 料金 削減事業 | Ties ホールディングス — 電気 料金 削減事業 | Ties ホールディングス タイズホールディングス https://tt-hd.co.jp > electricity」（https://tt-hd.co.jp/electricity/・3回目）
   - 「ザ タイズ ホテル ボラカイ 口コミ、宿泊 料金 - エクスペディア — ザ タイズ ホテル ボラカイ 口コミ、宿泊 料金 - エクスペディア expedia https://www.expedia.co.jp > ... > ボラカイ島のホテル」（https://www.expedia.co.jp/Boracay-Island-Hotels-The-Tides-Hotel-Boracay.h5410549.Hotel-Information・3回目）
@@ -1522,15 +1519,13 @@
   - 「株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... — 株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... 株式会社じげん || ZIGExN Co., Ltd. https://zigexn.co.jp > プレスリリース」（https://zigexn.co.jp/11938/?srsltid=AY6E962Y9whEF9FI18cYBOlhyzjuxhdl55D-ubjEw5q1EwEWWHurpbCw・3回目）
   - 「メーカー専門の転職エージェントの株式会社 タイズ 、事業成長 ... — メーカー専門の転職エージェントの株式会社 タイズ 、事業成長 ... 株式会社じげん || ZIGExN Co., Ltd. https://zigexn.co.jp > プレスリリース」（https://zigexn.co.jp/12298/?srsltid=AY6E962y4Hj5JX0TWgp1LUqT56U1325i1tViZYwSXWVWgzGRKnirDeJ7・3回目）
   - 「【大手優良メーカー特化のHR企業】入社3年目平均年収942万 ... — 【大手優良メーカー特化のHR企業】入社3年目平均年収942万 ... チアキャリア https://cheercareer.jp > 株式会社タイズ」（https://cheercareer.jp/companies/4833/detail・3回目）
-  - 「株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... — 株式会社イーエイチアイ及び株式会社 タイズ の株式取得（完全 ... 株式会社じげん || ZIGExN Co., Ltd. https://zigexn.co.jp > プレスリリース」（https://zigexn.co.jp/11938/?srsltid=AY6E963U_AJEXF52koEOiMIexxdSnt3DsSa1weQTdfQKY60J9gTu1YCf・3回目）
-  - 「メーカー専門の転職エージェントの株式会社 タイズ 、事業成長 ... — メーカー専門の転職エージェントの株式会社 タイズ 、事業成長 ... 株式会社じげん || ZIGExN Co., Ltd. https://zigexn.co.jp > プレスリリース」（https://zigexn.co.jp/12298/?srsltid=AY6E9605czevsKLIVPpEGZBgIkKKbyGFVADhoSnN0PHAI8zxcbEpgZ-l・3回目）
-- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 
 ## 株式会社ネオキャリア
 - 公式URL：https://www.neo-career.co.jp/（given）
@@ -1596,6 +1591,7 @@
   - 「求職者情報の可視化：企業ブランドや役員・従業員のプロフィール、ビジネス実績などが見れる」（https://www.neo-career.co.jp/humanresource/knowhow/a-contents-middlecareer-about_directrecruiting-200228/・1回目）
   - 「データ連携：CRMや外部の採用管理システムと連携でき、多拠点・多部門にまたがる一括運用が可能」（https://www.neo-career.co.jp/humanresource/knowhow/a-contents-middlecareer-about_directrecruiting-200228/・1回目）
 - 料金：
+  - 「【漫画】再雇用で65歳まで残った男と、60歳で辞めた男…10年後、貯金に900万円の差がついた理由」（https://www.youtube.com/watch?v=A7H-IIGtreA・3回目）
   - 「万円～(1日程)」（https://www.neo-career.co.jp/humanresource/・1回目）
   - 「万円～(1名)」（https://www.neo-career.co.jp/humanresource/・1回目）
   - 「万円～(1週間)」（https://www.neo-career.co.jp/humanresource/・1回目）
@@ -1607,7 +1603,6 @@
   - 「協賛企業の支援を受けることで、参加校の費用負担を軽減し、生徒たちが日頃の活動成果や地域の魅力を発信できる場を設けるとともに、学校や地域を越えた交流の機会にもつなげます」（https://www.neo-career.co.jp/news/article_26493/・1回目）
   - 「【2026年12月】engage（エンゲージ）のメリットは？クチコミや料金プラン解説付き」（https://www.neo-career.co.jp/humanresource/・1回目）
   - 「doda（デューダ）掲載料金表【2026年12月】費用やプラン・キャンペーン情報解説」（https://www.neo-career.co.jp/humanresource/・1回目）
-  - 「エン転職の掲載料金表【2026年12月】求人掲載エリア別企画・プラン・採用成功事例解説」（https://www.neo-career.co.jp/humanresource/・1回目）
 - 製造業の顧客：
   - 「【1日密着／M&A総合研究所】年収3倍！新人賞受賞！外資系メーカーからM&A仲介に転職したエースアドバイザーの仕事の流儀」（https://www.youtube.com/watch?v=A7H-IIGtreA・3回目）
   - 「Facilo 市川 紘｜顧客体験の向上を通して日本人の住み替えをもっ…」（https://sogyotecho.jp/neo-career-2/・3回目）
@@ -1648,6 +1643,8 @@
   - 「ネオキャリアは、採用支援・就労支援・業務支援を通じて、幅広い業界の企業が抱える人材課題の解決に取り組んできました」（https://www.neo-career.co.jp/news/article_26488/・1回目）
   - 「こうした背景から、当社が持つ幅広い企業ネットワークや採用支援のノウハウと、特定技能外国人材の紹介から受け入れ後の支援までを手掛けるNINAITEの専門性を掛け合わせ、外国人材の採用支援体制を強化するために両社が連携することとなりました」（https://www.neo-career.co.jp/news/article_26488/・1回目）
 - 発言：
+  - 「AERA「アジアで勝つ日本人100人」に弊社代表・西澤が選出」（https://www.neo-career.co.jp/company/history/・1回目）
+  - 「日経ビジネス「若手経営者が選ぶベスト社長」に弊社代表・西澤が選出」（https://www.neo-career.co.jp/company/history/・1回目）
   - 「採用課題の解決、新しい採用の取り組みなどを取材したインタビュー記事が読める」（https://www.neo-career.co.jp/humanresource/middlecareer/・1回目）
   - 「天国と地獄を経験した起業家が語る「逆境を乗り越える秘訣」 - 創業手帳【公式】」（https://sogyotecho.jp/neo-career-1/・3回目）
   - 「天国と地獄を経験した起業家が語る「逆境を乗り越える秘訣」」（https://sogyotecho.jp/neo-career-1/・3回目）
@@ -1658,9 +1655,8 @@
   - 「2002年、代表取締役に就任すると、当時倒産寸前だった会社を立て直すことに成功」（https://sogyotecho.jp/neo-career-1/・3回目）
   - 「代表には学生時代から経営者を目指していたメンバーを立てて、私は取締役に就任しました」（https://sogyotecho.jp/neo-career-1/・3回目）
   - 「なぜ私が代表にならなかったかと言うと、「政治家と経営者は割に合わないからやめておけ」という父の助言からでした（笑）」（https://sogyotecho.jp/neo-career-1/・3回目）
-  - 「代表に財務状況を聞くと倒産寸前の状態になっていました」（https://sogyotecho.jp/neo-career-1/・3回目）
-  - 「さらに、そんな状況で最初の代表を含め、メンバーも何人か辞めてしまいました」（https://sogyotecho.jp/neo-career-1/・3回目）
 - 検索結果の抜粋：
+  - 「doda（デューダ）の 導入事例 ｜活用事例を職種・業種別にご ... — doda（デューダ）の 導入事例 ｜活用事例を職種・業種別にご ... 株式会社ネオキャリア https://www.neo-career.co.jp > ホーム > doda（デューダ）」（https://www.neo-career.co.jp/humanresource/doda/case/・3回目）
   - 「NIKKEI STYLE （日本経済新聞社）に弊社代表の インタビュー ... — NIKKEI STYLE （日本経済新聞社）に弊社代表の インタビュー ... 株式会社ネオキャリア https://www.neo-career.co.jp > ニュース > パブリシティ」（https://www.neo-career.co.jp/news/article_5491/・3回目）
   - 「株式会社 ネオキャリア の会社情報・決算公告・子会社・関連会社 — 株式会社 ネオキャリア の会社情報・決算公告・子会社・関連会社 官報決算データベース https://catr.jp > companies > cdacf」（https://catr.jp/companies/cdacf/2716・3回目）
   - 「株式会社 ネオキャリア | 『日本の人事部』 — 株式会社 ネオキャリア | 『日本の人事部』 日本の人事部 https://jinjibu.jp > ... > 新卒採用 > 新卒ナビサイト」（https://jinjibu.jp/corporate/CP0005322/・3回目）
@@ -1672,10 +1668,9 @@
   - 「事例 検索結果 - ネオキャリア — 事例 検索結果 - ネオキャリア 株式会社ネオキャリア https://www.neo-career.co.jp > case_search_result」（https://www.neo-career.co.jp/humanresource/case_search_result?type=%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8&tag=%E6%8E%A1%E7%94%A8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0・3回目）
   - 「ネオキャリア | 事例 | kintone（キントーン） - サイボウズ — ネオキャリア | 事例 | kintone（キントーン） - サイボウズ サイボウズ株式会社 https://kintone-sol.cybozu.co.jp > 導入事例」（https://kintone-sol.cybozu.co.jp/cases/neocareer.html・3回目）
   - 「導入事例 ｜BizFocus - ネオキャリア — 導入事例 ｜BizFocus - ネオキャリア bizfocus.jp https://bizfocus.jp > cases」（https://bizfocus.jp/cases・3回目）
-  - 「かわいがられる素直な人になろう（ ネオキャリア 西澤亮一 社長 ... — かわいがられる素直な人になろう（ ネオキャリア 西澤亮一 社長 ... Spotify https://open.spotify.com > episode」（https://open.spotify.com/episode/2kHRfg6098lTRiRKbP8eiV・3回目）
 
 ## 株式会社ペイジェント広島
-- 公式URL：https://www.kk-synergy.co.jp/（search:yahoo_jp:株式会社広島 採用支援）
+- 公式URL：https://www.kk-synergy.co.jp/（search:yahoo_jp:広島 採用支援）
 - 創業年度：設立：1995年(平成7年)2月（https://www.kk-synergy.co.jp/overview/・1回目）
 - 創業年度：設立：2005年(平成17年)9月（https://www.kk-synergy.co.jp/overview/・1回目）
 - 創業年度：1995年(平成7年)2月（https://www.kk-synergy.co.jp/overview/・1回目）
@@ -1784,10 +1779,10 @@
   - 「広洋工業株式会社 代表取締役社長 藤原 卓実 様」（https://www.kk-synergy.co.jp/voice/608601/・1回目）
   - 「東和エンジ株式会社 代表取締役 妹尾 隆博 様」（https://www.kk-synergy.co.jp/voice/608601/・1回目）
   - 「2018年5月に当社の代表取締役に新たに就任いたしました」（https://www.kk-synergy.co.jp/voice/608601/・1回目）
-- 株主：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索17回）
-- 資本金：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索17回）
-- 許認可：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索17回）
-- 株主構成：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索17回）
+- 株主：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索16回）
+- 資本金：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索16回）
+- 許認可：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索16回）
+- 株主構成：記載なし（3回確認済み：公式30頁／PDF・画像2件／外部18頁・検索16回）
 
 ## 株式会社メイテック
 - 公式URL：https://www.meitec.co.jp/（given）
@@ -1865,6 +1860,9 @@
   - 「159億3300万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
   - 「159億8500万円」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 製造業の顧客：
+  - 「製造業と共に生き、製造業と共に繁栄する」（https://www.meitecgroup-holdings.com/ja/group/essence.html・3回目）
+  - 「それは、決して最先端というだけではなく、その時代、その顧客、その製品にとって、なくてはならない要となる仕事でもあります」（https://www.meitecgroup-holdings.com/ja/group/essence.html・3回目）
+  - 「製造業の技術革新において、「大事な、欠かせない」価値を創り出す存在であること」（https://www.meitecgroup-holdings.com/ja/group/essence.html・3回目）
   - 「食品工場 « 株式会社メイテック｜株式会社メイテック公式サイト」（https://www.mayteck.co.jp/case/foodfactory/%E3%83%80%E3%82%B9%E3%83%88%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0/・3回目）
   - 「自動車メーカーや精密機器メーカー等の工場の作業環境と製品の浄化、保護のために粉塵やダストを排除する機能製品、省人省力化の製品を開発、提供しています」（https://www.mayteck.co.jp/case/foodfactory/%E3%83%80%E3%82%B9%E3%83%88%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0/・3回目）
   - 「特に印象に残っているのは、某食品メーカーとの商談です」（https://takuwil.spool.co.jp/column/article/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF-%E5%85%83%E4%B8%AD%E5%9B%BD%E7%8F%BE%E5%9C%B0%E6%B3%95%E4%BA%BA-%E5%8F%96%E7%B7%A0%E5%BD%B9%E7%A4%BE%E9%95%B7%E3%81%8C/・3回目）
@@ -1874,9 +1872,6 @@
   - 「ハイエンドエンジニアによる製造業の設計・開発部門への派遣サービスを主軸として、幅広いフェーズの技術者を派遣している」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
   - 「2018年にメイテックへ新卒入社した桐林遼さんは、医療機器の生産工場で評価や設備の保守、デジタル化に携わり、現在は3Dモデルを使ったシミュレーション環境の開発に取り組んでいます」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
   - 「以前は、工場で実際の装置を触りながら仕事をしていました」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
-  - 「医療機器メーカーの生産工場で、生産技術の部門に配属されました」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
-  - 「3〜4年目頃、工場のデジタル化に関わるようになりました」（https://www.meitec.co.jp/interview/kiribayashi-r・1回目）
-  - 「本品質マネジメントシステムにおいて、顧客要求事項を満足する品質[（技術力×人間力）＋組織力]を保証するプロセス、その品質を安定的かつ継続的に提供するプロセスとともに、顧客満足の最大化を図るために必要な、関係するプロセス全体をシステムとして構築し明らかにしています」（https://www.meitec.co.jp/about/our-commitment・1回目）
 - 売り方：
   - 「今回の銘柄は、機械設計・ソフト開発エンジニアの派遣・紹介に特化した大手グループ、」（https://note.com/deft_knot1002/n/n12e071618740・3回目）
   - 「・事業内容：機械設計・ソフト開発エンジニアの派遣・紹介」（https://note.com/deft_knot1002/n/n12e071618740・3回目）
@@ -1917,6 +1912,7 @@
   - 「2026年1月より経営を刷新し、関口晃介が代表取締役社長に昇格した」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
   - 「メイテック新社長に國分取締役昇格、生え抜きのエンジニア出身 西本氏は会長職へ」（https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF・3回目）
 - 検索結果の抜粋：
+  - 「「技術力で、突破する。」｜株式会社 メイテック — 「技術力で、突破する。」｜株式会社 メイテック 株式会社メイテック https://www.meitec.co.jp」（https://www.meitec.co.jp/・3回目）
   - 「企業情報｜ メイテック について｜株式会社 メイテック — 企業情報｜ メイテック について｜株式会社 メイテック 株式会社メイテック https://www.meitec.co.jp > about > company」（https://www.meitec.co.jp/about/company・3回目）
   - 「導入事例 - 株式会社メイテック — 導入事例 - 株式会社メイテック mayteck.co.jp https://www.mayteck.co.jp > case > ダストキャッチフィルム」（https://www.mayteck.co.jp/case/foodfactory/%E3%83%80%E3%82%B9%E3%83%88%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0/・3回目）
   - 「会社概要|エンジニアの転職なら メイテック ネクスト — 会社概要|エンジニアの転職なら メイテック ネクスト メイテックネクスト https://www.m-next.jp > company」（https://www.m-next.jp/company/・3回目）
@@ -1928,14 +1924,13 @@
   - 「食品工場 - 株式会社メイテック — 食品工場 - 株式会社メイテック mayteck.co.jp https://www.mayteck.co.jp > case > foodfactory」（https://www.mayteck.co.jp/case/foodfactory/・3回目）
   - 「(株) メイテック 【技術職コース】の会社概要 | マイナビ2028 — (株) メイテック 【技術職コース】の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp72008 > outline」（https://job.mynavi.jp/28/pc/search/corp72008/outline.html・3回目）
   - 「株式会社 メイテック キャスト東京営業所（株式会社 ... - エン派遣 — 株式会社 メイテック キャスト東京営業所（株式会社 ... - エン派遣 エン派遣 https://haken.en-japan.com > 派遣会社をさがす」（https://haken.en-japan.com/c_573/・3回目）
-  - 「グループ会社 - メイテック — グループ会社 - メイテック 株式会社メイテック https://www.meitec.co.jp > company > group」（https://www.meitec.co.jp/company/group.html・3回目）
-- 株主：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部27頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部27頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部27頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部27頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部27頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部27頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部27頁・検索12回）
+- 株主：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 資本金：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 事業内容：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
+- 代表者：記載なし（3回確認済み：公式15頁／PDF・画像0件／外部29頁・検索12回）
 
 ## 株式会社リクルート（ジョブズリサーチセンター）
 - 公式URL：https://jbrc.recruit.co.jp/（given）
@@ -1944,18 +1939,18 @@
 - 事業内容：管理職のマネジメント力強化 業種 サービス・インフラ（https://www.recruit-ms.co.jp/casestudy/・3回目）
 - 事業内容：メールマガジンのご登録をいただくことで、人事ご担当者さまにとって役立つ資料を無料でダウンロードいただけます。（https://www.recruit-ms.co.jp/casestudy/・3回目）
 - 株主構成：
+  - 「資本金：1億5,000万円（株式会社リクルートホールディングス100%出資））」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【オンライン開催】就活の視座が上がる！東証プライム上場・19社を擁する高松グループの業界研究＆プロ直伝「就活攻略」イベント！！」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【東証プライム上場｜早期選考案内あり】☆28卒☆圧倒的技術を誇るクラウド市場の急成長リーディングカンパニー｜IT業界研究OPEN COMPANY＜WEB開催＞＃文理不問＃リモート勤務可」（https://www.onecareer.jp/companies/206・3回目）
+  - 「1億5,000万円（株式会社リクルートホールディングス100%出資））」（https://www.onecareer.jp/companies/206・3回目）
+  - 「[OCR] 新規上場申請のための有価証券報告書」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「新規上場申請のための有価証券報告書 (1 の部)」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「1 【提出会社の親会社等の情報】 ……ードドドeee 161」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「第1 【連動子会社の最近の財務諾表】… 163」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「3 株価収益率は、当社株式が非上場でやるため記載しておりません」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
   - 「(注2) 2025年9月19日付で公衆の縦覧に供されている大量保有報告書の変更報告書において、三井住友トラスト・アセットマネジメント(株)並びにその共同保有者であるアモーヴァ・アセットマネジメント(株)が2025年9月15日現在で以下の株式を所有している旨が記載されているものの、当社として2026年9月30日時点における実質所有株式数の確認ができませんので、上記大株主の状況では考慮していません」（https://recruit-holdings.com/ja/ir/resources/stock-information/・3回目）
   - 「時点における実質所有株式数の確認ができませんので、上記⼤株主の状況では考慮していません」（https://recruit-holdings.com/ja/ir/resources/stock-information/・3回目）
   - 「年9月30日時点における実質所有株式数の確認ができませんので、上記⼤株主の状況では考慮していません」（https://recruit-holdings.com/ja/ir/resources/stock-information/・3回目）
-  - 「本日、親会社である株式会社リクルート（本社：東京都千代田区 代表取締役社長：北村 吉弘、以下リクルート）の取締役会において、2021年4月1日付で当社を含むリクルート傘下の完全子会社を吸収合併する旨が決議されましたので、ご報告いたします」（https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20210105_1274/・3回目）
-  - 「設立年:1963年、2014年上場」（https://note.com/kabuya66/n/n575e94b8ee7b・3回目）
-  - 「主要株主:凸版印刷 6.76%、電通 3.76%、大日本印刷 3.47%、リクルートグループ社員持株会 2.80%、TBSテレビ 1.99%、日本テレビ放送網 1.99%、エヌ・ティ・ティ・データ 1.88%」（https://note.com/kabuya66/n/n575e94b8ee7b・3回目）
-  - 「2019年 イギリスのSyft Onlineを子会社化」（https://note.com/kabuya66/n/n575e94b8ee7b・3回目）
-  - 「ダイエーグループ入りの際、ダイエーは「もの言わぬ株主」に徹する代わりに負債の肩代わりはしない立場をとった」（https://note.com/kabuya66/n/n575e94b8ee7b・3回目）
-  - 「上場企業3,174社中／人材・教育では1位（税引前利益6,446億円）」（https://uriage-jp.com/companies/recruit-holdings・3回目）
-  - 「上場企業3,252社中／人材・教育では1位（売上収益3兆6,974億円）」（https://uriage-jp.com/companies/recruit-holdings・3回目）
-  - 「上場企業の真ん中の会社（売上411億円）の」（https://uriage-jp.com/companies/recruit-holdings・3回目）
-  - 「マッチング&ソリューション事業の人材領域をHRテクノロジー事業に移管 マッチング&ソリューション事業の人材領域をHRテクノロジー事業に移管し、マッチング&ソリューション事業の名称をマーケティング・マッチング・テクノロジー事業に変更 (株)インディードリクルートパートナーズ*を連結子会社化」（https://uriage-jp.com/companies/recruit-holdings・3回目）
 - 創業年度：
   - 「NEWLOCAL | 地域承継／共同創業スタートアップ」（https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88・3回目）
   - 「オーダーメイドの漁具を届ける創業175年超の商社」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
@@ -1970,32 +1965,34 @@
   - 「リクルートの歴史は意外にも長く、1960年に東大の学生新聞の広告代理店として設立されたのがルーツです」（https://note.com/kabuya66/n/n575e94b8ee7b・3回目）
   - 「これが、リクルートグループが創業より大切にしビジネスのエンジンとして活用してきたビジネスモデルです」（https://note.com/kabuya66/n/n575e94b8ee7b・3回目）
 - 売上・規模：
-  - 「社長や従業員などがSNSで求人情報を発信する」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「ハローワークは厚生労働省が設置する行政機関で、正式名称を「公共職業安定所」といいます」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「は、名刺アプリを基盤とした中途採用に強みを持つダイレクトリクルーティングサービスです」（https://onepage.co.jp/media/11534/・3回目）
-  - 「有名大学出身者が8割」（https://onepage.co.jp/media/11534/・3回目）
-  - 「特徴的なのは、登録者の約8割が有名大学出身で、東大や京大、早稲田などの高学歴人材に特化している点」（https://onepage.co.jp/media/11534/・3回目）
-  - 「スカウト返信率が高く、平均80通で1名採用」（https://onepage.co.jp/media/11534/・3回目）
-  - 「特に、1名採用するために」（https://onepage.co.jp/media/11534/・3回目）
-  - 「愛知県名古屋市中区丸の内2丁目 14-16 河合ビル6F」（https://onepage.co.jp/media/11534/・3回目）
-  - 「53,168名」（https://recruit-holdings.com/ja/ir/resources/stock-information/・3回目）
-  - 「住所や氏名の変更、配当金受取方法、単元未満株式の買い取り請求等の株式に関する諸手続きについては、口座を開設されている証券会社へご連絡ください」（https://recruit-holdings.com/ja/ir/resources/stock-information/・3回目）
-  - 「また、成功報酬には、「入社者1名につき○○円」という定額で決定する方式と「入社者の理論年収の○○％」という定率で決定する方式があります」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
-  - 「成功報酬額は、入社者1名につき30～40万円程度で設定されている場合があります」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
+  - 「従業員数：1,484名（平成27年4月1日現在）」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【年内内定｜WEB説明会】売上成長率130%! 国内最大級の比較サイトを運営「ただ"売る"だけじゃない」（https://www.onecareer.jp/companies/206・3回目）
+  - 「1,484名（平成27年4月1日現在）」（https://www.onecareer.jp/companies/206・3回目）
+  - 「売上高 (百万円) 1, 049, 2241, 191, 567」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「経常利益 (百万円) 128, 165122, 050」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「当期純利益 (百万円) 71, 800 65, 421」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「包括利益 (百万円) 101, 669114, 324」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「純資産額 (百万円) 419, 247546, 621」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「総資産額 (百万円) 808, 522 860, 381」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「EES (百万円) 158, 598 126, 127」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「にようーー (百万円) A113, 795 48, 745」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「AEDES (百万円) 7, 756 A92, 923」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
 - 料金：
-  - 「Indeed（インディード）とは？仕組みや料金を解説！運用成功の秘訣も」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「ここでは、主な求人広告がどのような料金形態で利用できるのかをご紹介します」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「クリック課金型は、主に求人検索エンジンで採用されている料金システムで、掲載した求人広告が1回クリックされるたびに費用が発生します」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「掲載課金型は、主に求人広告サイトで採用されている料金システムで、掲載時に所定の費用を支払えば求人が掲載でき、その後は費用が発生しません」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「成果報酬型は、主に転職エージェントで採用されている料金システムで、初期費用や利用途中の費用がかからない代わりに、採用が決まると報酬として費用を支払います」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「実際に採用できた場合にのみ費用が発生するため、「せっかく求人広告を出したから……」という理由で無理に採用するといったことがなくなります」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「ハローワークでの求人には、料金が一切かかりません」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「採用活動に多くの費用をかけられない場合には、ハローワークの利用が1つの選択肢となるでしょう」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「むしろ求人検索エンジンは、基本的には無料で利用でき、より多くの露出をするために費用を支払うというのが一般的です」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「そのため、採用活動にかけられる費用が限られている場合には、無料で利用できる範囲で求人検索エンジンを使うという手段もあります」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「初期費用・月額費用・求人掲載・成功報酬はすべて無料」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「応募者とのやり取りができる機能も、追加費用なしで利用可能です」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
+  - 「資本金：1億5,000万円（株式会社リクルートホールディングス100%出資））」（https://www.onecareer.jp/companies/206・3回目）
+  - 「1億5,000万円（株式会社リクルートホールディングス100%出資））」（https://www.onecareer.jp/companies/206・3回目）
+  - 「売上高 (百万円) 1, 049, 2241, 191, 567」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「経常利益 (百万円) 128, 165122, 050」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「当期純利益 (百万円) 71, 800 65, 421」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「包括利益 (百万円) 101, 669114, 324」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「純資産額 (百万円) 419, 247546, 621」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「総資産額 (百万円) 808, 522 860, 381」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「EES (百万円) 158, 598 126, 127」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「にようーー (百万円) A113, 795 48, 745」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「AEDES (百万円) 7, 756 A92, 923」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「ae enn (百万円) 201, 433 187, 153」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
 - 製造業の顧客：
+  - 「★【面接確約/本選考直結】自社製品エンジニア｜要件定義〜開発まで一貫担当、フルスタックを目指せる｜国内導入シェアNo.1セキュリティメーカーの開発職説明会」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【28卒｜2daysインターン選考会】東証プライム・26期連続増収のSaaS企業で、"本物の商談"に同席！ 企業分析から顧客提案まで体験する2daysインターン選考会」（https://www.onecareer.jp/companies/206・3回目）
   - 「地方中小企業の人材確保への挑戦——製造業編｜研究プロジェクト｜リクルートワークス研究所」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
   - 「地方中小企業の人材確保への挑戦——製造業編」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
   - 「本シリーズでは、人材確保に向けた優れた取り組みを実践している製造業の中小企業の事例を探る」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
@@ -2006,9 +2003,10 @@
   - 「【製造業×若手採用】未来の人材を集める！若者を惹きつける求人情報の秘訣と離職防止対策セミナー [9/12(木)開催] | フジアルテ株式会社のプレスリリース」（https://prtimes.jp/main/html/rd/p/000000006.000143827.html・3回目）
   - 「【製造業×若手採用】未来の人材を集める！若者を惹きつける求人情報の秘訣と離職防止対策セミナー [9/12(木)開催]」（https://prtimes.jp/main/html/rd/p/000000006.000143827.html・3回目）
   - 「製造業の人事・労務・派遣ご担当者様に必ずお役に立てるセミナーですので、ぜひご参加ください」（https://prtimes.jp/main/html/rd/p/000000006.000143827.html・3回目）
-  - 「つまり、0から築いてきたものは殆どなくて、顧客接点にせよデータにせよ、ビジネスモデルやお金の流れにせよ、先輩の資産を使わせてもらっているだけ」（https://recruit-holdings.com/ja/blog/post_155/・3回目）
-  - 「【開催終了】緊急提言！人手不足に襲われる製造業の “次の一手”としての外国人材活用 | 製造業の人材派遣会社ならフジアルテ」（https://fujiarte.co.jp/seminar/post-553・3回目）
 - 売り方：
+  - 「【幹部候補生採用/社長登壇セミナー】ダーツ×エンタメで業界を席巻！単なる接客を超えて「人が集まる感動空間」を創る仕掛け人に #ファンづくり #エンタメビジネス #企画をスグ形に #イベントプロデュース」（https://www.onecareer.jp/companies/206・3回目）
+  - 「代表＆若手社員の登壇セミナー（WEB60分｜★3.93）」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【本選考直結｜40分で企業理解】IT・コンサル・法人営業の新しいキャリア｜AIソリューションで企業の課題解決に挑む｜WEB会社説明会」（https://www.onecareer.jp/companies/206・3回目）
   - 「【時価総額18兆円】リクルート事件を乗り越え、世界一のHRテック企業になるまで【営業利益率15％】」（https://www.youtube.com/watch?v=DeAR_eGpXsM・3回目）
   - 「求人広告の選び方とは？種類（有料・無料）と自社にあった求人媒体の決め方を紹介 | Airワーク 採用管理 採用マガジン」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
   - 「そこでこの記事では、求人広告の選び方をご紹介します」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
@@ -2018,36 +2016,38 @@
   - 「ここでは、主な求人広告がどのような料金形態で利用できるのかをご紹介します」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
   - 「続いて、無料で掲載できる求人広告をご紹介します」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
   - 「先ほど「クリック課金型」の代表例として求人検索エンジンをご紹介しましたが、すべての求人検索エンジンが有料サービスというわけではありません」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「求人広告の種類や料金形態についてご紹介してきましたが、採用において重要なのは”自社で求めている人材をどのように採用するか”です」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「ここでは、具体的にどの求人広告を使って採用をすればいいのか、求人媒体の決め方や選び方についてご紹介します」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「転職エージェントにも、IT業界を得意としている会社、エグゼクティブ層の紹介を得意としている会社など、得意分野を持っている会社が多いのです」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
 - 採用・人数：
-  - 「【キャリア戦略】オファー面談で絶対に確認すべきポイント5選！年収・キャリアパスで後悔しないためのコツを転職のプロが徹底解説【キャリアアップ／年収交渉／中途採用／大企業転職／年収アップ】」（https://www.youtube.com/watch?v=DeAR_eGpXsM・3回目）
-  - 「9,179回視聴 • 2026/04/24 • #28卒 #就活 #新卒採用」（https://www.youtube.com/watch?v=DeAR_eGpXsM・3回目）
-  - 「求人広告の選び方とは？種類（有料・無料）と自社にあった求人媒体の決め方を紹介 | Airワーク 採用管理 採用マガジン」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「0円でカンタンに求人募集ができる採用管理サービス」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
-  - 「リファラル（紹介）採用を中心に、定着に向け資格取得サポートや能力に見合う報酬で応える――株式会社境鉄工所」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
-  - 「「気仙沼の人事部」を立ち上げ、地域で採用・育成に取り組む――アサヤ株式会社」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
-  - 「町工場の採用を変えた「年間休日137日」――株式会社フジイ金型」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
-  - 「ダイレクトリクルーティングの費用相場は？料金形態やサービスの選び方を紹介 - 【中途採用ノウハウ】 | リクルートエージェント」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
-  - 「企業・法人様向け｜中途採用ならリクルートエージェント」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
-  - 「自社に必要な人材を採用する方法として、ダイレクトリクルーティングが注目されています」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
-  - 「ダイレクトリクルーティングとは、求職者に対して直接的なスカウトを行うサービスを利用した採用手法のことを指し、学生の採用にも活用されています」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
-  - 「ダイレクトリクルーティングの料金形態には、主に採用人数によって料金が変動する「成功報酬型」と月額や年額など一定期間の利用料金が固定的に決められている「定額型」という2種類があります」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
+  - 「（旧）リクルートジョブズの新卒採用・就職・会社概要とクチコミ｜就活サイト【ワンキャリア】」（https://www.onecareer.jp/companies/206・3回目）
+  - 「（旧）リクルートジョブズの新卒採用・就職・会社概要とクチコミ」（https://www.onecareer.jp/companies/206・3回目）
+  - 「（旧）リクルートジョブズで募集中のイベント」（https://www.onecareer.jp/companies/206・3回目）
+  - 「ワンキャリア上で募集中のイベントはありません」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【幹部候補生採用/社長登壇セミナー】ダーツ×エンタメで業界を席巻！単なる接客を超えて「人が集まる感動空間」を創る仕掛け人に #ファンづくり #エンタメビジネス #企画をスグ形に #イベントプロデュース」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【総合職採用／内々定まで最短2週間】無形商材の最前線で「市場価値」をバク上げする」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【WEB/未経験歓迎】｜積極採用中｜知識ゼロからプロへ」（https://www.onecareer.jp/companies/206・3回目）
+  - 「冬採用開始：院卒、未経験歓迎します！ １２月に内定可能」（https://www.onecareer.jp/companies/206・3回目）
+  - 「【28卒・SONYグループ】スキルに自信があるエンジニア募集！〈アプリ開発／大規模ネットワーク／個人開発・実績重視〉」（https://www.onecareer.jp/companies/206・3回目）
+  - 「私たちリクルートジョブズはリクルートグループにおいて、アルバイト、パート、派遣から正社員まで、多種多様な雇用領域における人材採用に関する総合サービスを提供しています」（https://www.onecareer.jp/companies/206・3回目）
+  - 「多種多様な雇用領域における人材採用に関する総合サービス」（https://www.onecareer.jp/companies/206・3回目）
+  - 「現在私たちは未来の労働マーケットを見据え、より多様な働き方を実現するために、採用コンサルティング事業や最先端のテクノロジーを駆使したサービスの提供にも注力しています」（https://www.onecareer.jp/companies/206・3回目）
 - 発言：
+  - 「【幹部候補生採用/社長登壇セミナー】ダーツ×エンタメで業界を席巻！単なる接客を超えて「人が集まる感動空間」を創る仕掛け人に #ファンづくり #エンタメビジネス #企画をスグ形に #イベントプロデュース」（https://www.onecareer.jp/companies/206・3回目）
+  - 「代表＆若手社員の登壇セミナー（WEB60分｜★3.93）」（https://www.onecareer.jp/companies/206・3回目）
+  - 「03 (6835) 1111 (代表)」（https://www.jpx.co.jp/files/tse/listing/new/b7gje6000004v9og-att/10recruit-1s.pdf・3回目）
+  - 「【AI革命で変貌するリクルート】出木場社長が描く人材データ×AIの世界戦略｜セオドア アカデミー」（https://note.com/seodoa_academy/n/ne690527a8ef1・3回目）
+  - 「【AI革命で変貌するリクルート】出木場社長が描く人材データ×AIの世界戦略」（https://note.com/seodoa_academy/n/ne690527a8ef1・3回目）
+  - 「日本のサービス産業を代表する企業として長年親しまれてきたリクルートですが、今、同社は大きな転換点に立っています」（https://note.com/seodoa_academy/n/ne690527a8ef1・3回目）
+  - 「出木場CEOは、かつてあるインタビューで「ボタン一つで仕事に就ける世界」というビジョンを語りました」（https://note.com/seodoa_academy/n/ne690527a8ef1・3回目）
   - 「【嫉妬するレベル】リクルートに転職した人にインタビューしてみたら「年収100万アップ&休日爆増」してた…」（https://www.youtube.com/watch?v=DeAR_eGpXsM・3回目）
   - 「社長や従業員などがSNSで求人情報を発信する」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
   - 「先ほど「クリック課金型」の代表例として求人検索エンジンをご紹介しましたが、すべての求人検索エンジンが有料サービスというわけではありません」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
   - 「自社媒体について熟知した専門のスタッフが、インタビューや調査のうえで求人広告を作るため、その媒体で効果の出やすい形で掲載することが可能です」（https://airregi.jp/work/recruitment/magazine/job-advertisement-choices/・3回目）
   - 「リクルートを経て福岡で独立した広報代行の社長が、仲間の成果に喜ぶ理由」（https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88・3回目）
-  - 「リクルートから参画した2人が語る、NEWLOCALの採用モメンタムと組織づくり」（https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88・3回目）
-  - 「今回は、ダイレクトリクルーティングの料金形態や費用相場、費用を抑えるための方法について、人事組織コンサルティングSeguros、代表コンサルタントの粟野友樹氏が解説します」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
-  - 「組織人事コンサルティングSeguros / 代表コンサルタント」（https://www.r-agent.com/business/knowhow/article/21769/・3回目）
-  - 「人生100年時代のキャリアの描き方／最強の創業メンバーをどう集めた？／35歳転職限界説【仕事の未来｜Visional 代表 南壮一郎】9 questions」（https://www.youtube.com/watch?v=DeAR_eGpXsM・3回目）
-  - 「株式会社リクルートジョブズ（本社：東京都中央区 代表取締役社長 ：柳川 昌紀）内に設置されたジョブズリサーチセンターは、有期雇用の今と未来を考える調査機関として、10月1日(火)に本格始動いたしましたのでご報告いたします」（https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20131001_528/・3回目）
-  - 「本日、親会社である株式会社リクルート（本社：東京都千代田区 代表取締役社長：北村 吉弘、以下リクルート）の取締役会において、2021年4月1日付で当社を含むリクルート傘下の完全子会社を吸収合併する旨が決議されましたので、ご報告いたします」（https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20210105_1274/・3回目）
-  - 「代表取締役社長 兼 取締役会議長 牛田 圭一」（https://www.recruit.co.jp/company/profile/・3回目）
 - 検索結果の抜粋：
+  - 「リクルート グループ会社案内 事業沿革 - Recruit Holdings — リクルート グループ会社案内 事業沿革 - Recruit Holdings Recruit Holdings PDF https://recruit-holdings.com > company > pdf > com...」（https://recruit-holdings.com/ja/company/pdf/companybrochure_jp_24.pdf・3回目）
+  - 「リクルート HDの企業情報 - 6098 / プライム / サービス業 — リクルート HDの企業情報 - 6098 / プライム / サービス業 バフェット・コード https://www.buffett-code.com > 業種 > サービス業」（https://www.buffett-code.com/company/6098/・3回目）
+  - 「株式会社 リクルート ホールディングス - Recruit Holdings — 株式会社 リクルート ホールディングス - Recruit Holdings Recruit Holdings PDF https://recruit-holdings.com > library > upload > sup...」（https://recruit-holdings.com/ja/ir/library/upload/supplemental_financial_data_201606_jp.pdf・3回目）
+  - 「“AIが仕事を奪う”のウソ～ リクルート社長 が語るキャリア事情 ... — “AIが仕事を奪う”のウソ～ リクルート社長 が語るキャリア事情 ... テレ東BIZ https://txbiz.tv-tokyo.co.jp > ... > 番組まるごと」（https://txbiz.tv-tokyo.co.jp/academy/vod/post_334802・3回目）
+  - 「リクルート ホールディングスCEOに聞いてみた | 失敗の総量を ... — リクルート ホールディングスCEOに聞いてみた | 失敗の総量を ... Recruit Holdings https://video.recruit-holdings.com > videos > all > video」（https://video.recruit-holdings.com/detail/videos/all/video/6317331398112・3回目）
   - 「スカウトサービスの 料金 比較｜dodaダイレクト・ リクルート ... — スカウトサービスの 料金 比較｜dodaダイレクト・ リクルート ... whoami-jobs.com https://www.whoami-jobs.com > scout-service-cost-compa...」（https://www.whoami-jobs.com/scout-service-cost-comparison/・3回目）
   - 「株式状況 | その他IR情報 | リクルート ホールディングス — 株式状況 | その他IR情報 | リクルート ホールディングス Recruit Holdings https://recruit-holdings.com > ... > IR情報 > その他IR情報」（https://recruit-holdings.com/ja/ir/resources/stock-information/・3回目）
   - 「地方中小企業の人材確保への挑戦—— 製造業 編 — 地方中小企業の人材確保への挑戦—— 製造業 編 リクルートワークス研究所 https://www.works-i.com > research > project > local02」（https://www.works-i.com/research/project/small-and-medium-enterprise/local02/・3回目）
@@ -2055,18 +2055,13 @@
   - 「リクルート ダイレクトスカウトの費用・ 料金 企業・法人向け — リクルート ダイレクトスカウトの費用・ 料金 企業・法人向け リクルートダイレクトスカウト https://directscout.recruit.co.jp > biz > price」（https://directscout.recruit.co.jp/biz/price.html・3回目）
   - 「Works University 米国の人材ビジネス 【14】個人リクルーター — Works University 米国の人材ビジネス 【14】個人リクルーター リクルートワークス研究所 PDF https://www.works-i.com > item > wu_us2018_14」（https://www.works-i.com/research/labour/item/wu_us2018_14.pdf・3回目）
   - 「社員 インタビュー ｜キャリア採用 - 株式会社リクルート — 社員 インタビュー ｜キャリア採用 - 株式会社リクルート 株式会社リクルート https://www.recruit.co.jp > mid-career > interview」（https://www.recruit.co.jp/employment/mid-career/interview/・3回目）
-  - 「グループ企業一覧 | 企業情報 | リクルート ホールディングス — グループ企業一覧 | 企業情報 | リクルート ホールディングス Recruit Holdings https://recruit-holdings.com > ホーム > 企業情報」（https://recruit-holdings.com/ja/about/group/・3回目）
-  - 「株式会社 リクルート の組織再編に関するお知らせ — 株式会社 リクルート の組織再編に関するお知らせ 株式会社リクルート https://www.recruit.co.jp > recruit-lifestyle > news > info」（https://www.recruit.co.jp/newsroom/recruit-lifestyle/news/info/nw29991_20210105/・3回目）
-  - 「沿革・歴史 - 株式会社リクルート — 沿革・歴史 - 株式会社リクルート 株式会社リクルート https://www.recruit.co.jp > company > history」（https://www.recruit.co.jp/company/history/・3回目）
-  - 「【 リクルート 】企業研究「 創業 時は、        の広告代理店だっ ... — 【 リクルート 】企業研究「 創業 時は、        の広告代理店だっ ... ビズリーチ・キャンパス https://br-campus.jp > articles > report」（https://br-campus.jp/articles/report/104・3回目）
-  - 「優秀な人材の宝庫！ リクルート ホールディングスってどんな ... — 優秀な人材の宝庫！ リクルート ホールディングスってどんな ... 投資の千里眼 http://www.toushi-senrigan.com > article > article67」（http://www.toushi-senrigan.com/article/article67.html・3回目）
-- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 資本金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 事業内容：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+- 代表者：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
 ## 株式会社中国新聞社（採用支援）
 - 公式URL：https://www.chugoku-np.co.jp/（given）
@@ -2115,6 +2110,8 @@
   - 「光市長「体の一部はカンロ飴」 カンロ、創業の地へ35回目の菓子寄贈」（https://www.chugoku-np.co.jp/articles/-/880757・1回目）
   - 「Mebiusが作詞作曲 東広島の志和中学校創立80周年記念テーマソング「志和（しあ）わせ」披露」（https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81・1回目）
 - 売上・規模：
+  - 「こだま～読者のエッセー「呼び名」 主婦・羽根五百子（80）＝ 広島県尾道市」（https://www.chugoku-np.co.jp/・1回目）
+  - 「広島市プレミアム商品券 市民の３割申し込まず、17億円余る 2次募集は？【ニュース深掘り】」（https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A・1回目）
   - 「ノーベル賞硤合さん、府中町の名誉町民第1号へ 議会で条例案可決」（https://www.chugoku-np.co.jp/articles/-/913482・1回目）
   - 「文科相、企業名公表を拒否」（https://www.chugoku-np.co.jp/category/news-kyodo・1回目）
   - 「DeNA元投手、竹原高校野球部コーチに就任 名将、故迫田穆成監督の志を継ぎ甲子園後押し」（https://www.chugoku-np.co.jp/articles/-/934401・1回目）
@@ -2125,8 +2122,6 @@
   - 「（94名中10名）」（https://job.mynavi.jp/28/pc/search/corp83036/outline.html・3回目）
   - 「2026年 7名 入社予定」（https://job.mynavi.jp/28/pc/search/corp83036/outline.html・3回目）
   - 「2025年 6名 入社」（https://job.mynavi.jp/28/pc/search/corp83036/outline.html・3回目）
-  - 「2024年 7名 入社」（https://job.mynavi.jp/28/pc/search/corp83036/outline.html・3回目）
-  - 「2023年 9名 入社」（https://job.mynavi.jp/28/pc/search/corp83036/outline.html・3回目）
 - 料金：
   - 「カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】」（https://www.chugoku-np.co.jp/・1回目）
   - 「カープ遠藤淳志が更改「今年頑張ってよかった」3500万円アップ【一問一答】」（https://www.chugoku-np.co.jp/list/audionews・1回目）
@@ -2180,18 +2175,18 @@
   - 「広島トヨタ全店舗でサンクスフェア 思い出フォトも募集中」（https://www.chugoku-np.co.jp/articles/-/469434・1回目）
   - 「中国新聞販売所では、新聞配達スタッフを募集しています」（https://www.chugoku-np.co.jp/articles/-/469434・1回目）
 - 発言：
-  - 「インタビュー04 | 中国新聞アド」（https://chu-ad.com/interview04/・3回目）
-  - 「『中国新聞LEADERS倶楽部』に糸賀社長のインタビュー記事が掲載されました」（https://www.my-life.jp/blog/776/・3回目）
-  - 「中国新聞元旦号『中国新聞LEADERS倶楽部』に弊社代表取締役 糸賀誠 のインタビュー記事が掲載されました」（https://www.my-life.jp/blog/776/・3回目）
-  - 「【インタビュー】西川ゴム工業の小川秀樹社長 海外事業強化の狙いは」（https://www.chugoku-np.co.jp/articles/-/880757・1回目）
-  - 「『中国新聞LEADERS倶楽部』に糸賀社長のインタビュー記事が掲載されました」（https://www.my-life.jp/blog/490/・3回目）
-  - 「中国新聞元旦号『中国新聞LEADERS倶楽部』に弊社代表取締役 糸賀誠 のインタビュー記事が掲載されました」（https://www.my-life.jp/blog/490/・3回目）
-  - 「ヨシワ工業（広島県海田町）吉野正弘社長（54）ものづくりが好き「現場は楽しい」【トップの素顔】」（https://www.chugoku-np.co.jp/・1回目）
-  - 「ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】」（https://www.chugoku-np.co.jp/articles/-/887542・1回目）
-  - 「ラピダス小池淳義社長が母校で語った熱いメッセージ 呉三津田高校創立120周年式典での講演全文【広島シリコンヒルズ】」（https://www.chugoku-np.co.jp/・1回目）
-  - 「社長宅にも発砲し損壊疑い、神戸」（https://www.chugoku-np.co.jp/category/news-kyodo・1回目）
-  - 「音楽専用ホール、広響の「悲願」より愛される楽団へ 部谷俊雄・新会長インタビュー」（https://www.chugoku-np.co.jp/articles/-/931246・1回目）
-  - 「ボクシング増田陸、初防衛は「面白い試合だった」 広島・広陵高出身 一夜明け手応え語る」（https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81・1回目）
+  - 「ホンダ社長に４９歳の四竈真人氏」（https://www.chugoku-np.co.jp/・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/list/audionews・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/feature/special/%E9%89%84%E9%81%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/category/news-kyodo・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/feature/visualnews・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/list/mynews・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/subcategory/%E4%B8%BB%E8%A6%81・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/feature/special/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E6%B7%B1%E6%8E%98%E3%82%8A・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/articles/-/934401・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/feature/special/%E3%81%A1%E3%82%85%E3%83%BC%E3%83%94%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/articles/-/783140・1回目）
+  - 「ホンダ社長に49歳の四竈（しかま）真人取締役 先進技術の開発リード」（https://www.chugoku-np.co.jp/articles/-/913482・1回目）
 - 検索結果の抜粋：
   - 「インタビュー 04 | 中国新聞 アド — インタビュー 04 | 中国新聞 アド 中国新聞アド https://chu-ad.com > interview04」（https://chu-ad.com/interview04/・3回目）
   - 「中国新聞社 「みみみ」ー 価値を守るデジタル推進 - HOWL — 中国新聞社 「みみみ」ー 価値を守るデジタル推進 - HOWL Fenrir Inc. https://howl.fenrir-inc.com > note」（https://howl.fenrir-inc.com/note/3・3回目）
@@ -2205,13 +2200,13 @@
   - 「トップメッセージ | 中国新聞社 コーポレートサイト — トップメッセージ | 中国新聞社 コーポレートサイト chugoku-np.com https://chugoku-np.com > company > message」（https://chugoku-np.com/company/message/・3回目）
   - 「社長インタビュー | 中国新聞 デジタル — 社長インタビュー | 中国新聞 デジタル 中国新聞デジタル https://www.chugoku-np.co.jp > 社長インタビュー」（https://www.chugoku-np.co.jp/subcategory/%E7%A4%BE%E9%95%B7%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC・3回目）
   - 「ワタシの就活の軸は「地元愛」 中国新聞社 の前田賢伸さん ... — ワタシの就活の軸は「地元愛」 中国新聞社 の前田賢伸さん ... YouTube https://www.youtube.com > shorts > JaLTWMaUWSs」（https://www.youtube.com/shorts/JaLTWMaUWSs・3回目）
-- 株主：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部19頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部19頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部19頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部19頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部19頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部19頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部19頁・検索12回）
+- 株主：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）
+- 資本金：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）
+- 事業内容：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）
+- 代表者：記載なし（3回確認済み：公式29頁／PDF・画像4件／外部26頁・検索12回）
 
 ## 株式会社山陽新聞社
 - 公式URL：https://www.sanyonews.jp/（given）
@@ -2261,32 +2256,33 @@
   - 「【ひと・交差点】頼鉄工所の頼社長 創業１００周年 成長へ基盤強化」（https://www.sanyonews.jp/・1回目）
   - 「【ひと・交差点】頼鉄工所の頼社長 創業１００周年 成長へ基盤強化」（https://www.sanyonews.jp/article/2021710・1回目）
 - 売上・規模：
+  - 「岡山県、公債費最大１６０億円負担増 ５年間試算、金利上昇が影響」（https://www.sanyonews.jp/・1回目）
+  - 「東京都内に住む会社員の斉藤渚さん（仮名、２８歳）は、韓国のカルチャーに最近まで「流行として触れる程度」だった」（https://www.sanyonews.jp/prime/prime_special・1回目）
+  - 「企業名やブランド名、商品名などを短いメロディや声、効果音などで表現する音のロゴ「サウンドロゴ」のカラオケ配信が相次いでいる」（https://www.sanyonews.jp/entertain/oricon・1回目）
+  - 「フランス・パリと東京で2拠点生活を送り、俳優活動を行う杏（40）が3日、自身のインスタグラムを更新」（https://www.sanyonews.jp/entertain/oricon・1回目）
+  - 「ソ・イングク、『徹子の部屋』初出演 “キス職人”の異名に照れ笑い「自負心を持つべき」 『進撃の巨人』名セリフも披露」（https://www.sanyonews.jp/entertain/oricon・1回目）
+  - 「髙橋海人、入所オーディションで歌った名曲を告白 本人の生歌に感激」（https://www.sanyonews.jp/entertain/oricon・1回目）
   - 「残留の床田「仲間が好き」 広島、４年総額１２億円」（https://www.sanyonews.jp/・1回目）
   - 「９月の愛知・名古屋アジア大会」（https://www.sanyonews.jp/prime/prime_special・1回目）
   - 「ミャンマー、外国人が消えた名所バガン クーデターと内戦、観光業は「過去最悪」」（https://www.sanyonews.jp/prime/prime_special・1回目）
   - 「複合商業施設の開業 ２８年度に 赤磐市、新拠点構想で見通し」（https://www.sanyonews.jp/article/2021710・1回目）
   - 「シャープの亀山工場買収へ ルネサス、半導体の生産拠点に」（https://www.sanyonews.jp/article/2021710・1回目）
   - 「残留の床田「仲間が好き」 広島、４年総額１２億円」（https://www.sanyonews.jp/global/global_sports・1回目）
-  - 「数字選択式宝くじ「ロト6」で1等4億円が発生【売場詳細あり】」（https://www.sanyonews.jp/entertain/oricon・1回目）
-  - 「数字選択式宝くじ「ロト6」で1等4億円が発生【売場詳細あり】」（https://www.sanyonews.jp/entertain/oricon/oricon_news・1回目）
-  - 「大みそか開催の『超RIZIN.6 師走の尾張名古屋下剋上祭り』（バンテ...」（https://www.sanyonews.jp/entertain/oricon/oricon_news・1回目）
-  - 「数字選択式宝くじ「ロト6」で1等4億円が発生【売場詳細あり】」（https://www.sanyonews.jp/entertain/oricon/oricon_news/・1回目）
-  - 「大みそか開催の『超RIZIN.6 師走の尾張名古屋下剋上祭り』（バンテ...」（https://www.sanyonews.jp/entertain/oricon/oricon_news/・1回目）
-  - 「椎名林檎の最新全国ツアーファイナル公演の放送・配信が決定 歴代ライブ計6本を一挙に」（https://www.sanyonews.jp/article/2032291・1回目）
 - 料金：
+  - 「【備蓄米運用見直し】コメ生産撤退に危機感 価格下落で産地や業者」（https://www.sanyonews.jp/・1回目）
+  - 「所得連動型の新たな現金給付制度「就業者負担軽減支援金」を巡り、政府は２０２９年度以降、１人当たり最大年１０万円程度の給付を検討す...」（https://www.sanyonews.jp/prime/prime_special・1回目）
+  - 「【備蓄米運用見直し】コメ生産撤退に危機感 価格下落で産地や業者」（https://www.sanyonews.jp/prime/prime_special・1回目）
+  - 「２０２４年夏の「令和の米騒動」以降、価格は乱高下しており「混乱を収め、コメ政策...」（https://www.sanyonews.jp/prime/prime_special・1回目）
+  - 「【万博費用】解散前提、寄せ集めの組織 万博、文書管理義務なく」（https://www.sanyonews.jp/prime/prime_special・1回目）
+  - 「楽天証券の口座で１千万円超の資産を運用しているという３０代の男性会社員は、顧客情報の漏えいが判明した後に不審...」（https://www.sanyonews.jp/prime/prime_special・1回目）
+  - 「国が価格を決めるため、物価が高騰しても独自に値上げすることはできない」（https://www.sanyonews.jp/article/2032492・1回目）
+  - 「このため、年間の合計所得が１２０万円以上ある６５歳以上の人の介護保険料を２７年度から引き上げるという」（https://www.sanyonews.jp/article/2032492・1回目）
+  - 「国が価格を決めるため、物価が高騰しても独自に値上げすることはできない」（https://www.sanyonews.jp/article/2032492?rct=shasetsu・1回目）
+  - 「このため、年間の合計所得が１２０万円以上ある６５歳以上の人の介護保険料を２７年度から引き上げるという」（https://www.sanyonews.jp/article/2032492?rct=shasetsu・1回目）
   - 「【東電】国管理の再建、限界露呈 事故費用、終わり見えず」（https://www.sanyonews.jp/prime/prime_special・1回目）
   - 「広島・遠藤、３５００万円増 「すごい大幅アップ」」（https://www.sanyonews.jp/global/global_sports・1回目）
-  - 「広島の遠藤が４日、３５００万円増の年俸５３００万円で契約を更改した」（https://www.sanyonews.jp/global/global_sports・1回目）
-  - 「【独自】1人あたり最大10万円程度で調整 食料品の消費税減税に合わせた中低所得者…」（https://newsdig.tbs.co.jp/articles/gallery/1756114・3回目）
-  - 「能登半島地震で海底隆起した国有地を珠洲市に256万円で売却 外側に護岸や堤防を計画…」（https://newsdig.tbs.co.jp/articles/gallery/1756114・3回目）
-  - 「新見市、固定資産税６５人計９１万円過大徴収 農地バンク税優遇漏れ」（https://www.sanyonews.jp/・1回目）
-  - 「岡山医学振興会は４日、医学分野の教育・研究、地域連携、国際交流に取り組む研究者２３人に２０２６年度の助成金（総額１４４５万円）を...」（https://www.sanyonews.jp/okayama/m_syakai/iryo_fukushi・1回目）
-  - 「所得連動型給付、最大１０万円 ２９年度以降、政府が検討」（https://www.sanyonews.jp/article/2021710・1回目）
-  - 「所得連動型給付、最大１０万円 ２９年度以降、政府が検討」（https://www.sanyonews.jp/global/global_syuyo・1回目）
-  - 「政府が、所得連動型の現金給付制度「就業者負担軽減支援金」を巡り、本格導入する２０２９年度以降に１人当たり年間最大１０万円程度を支...」（https://www.sanyonews.jp/global/global_syuyo・1回目）
-  - 「ＭＬＢ選手会３６００万円給付へ ロックアウトで」（https://www.sanyonews.jp/global/global_sports・1回目）
-  - 「上茶谷、倍増６２００万円 先発・救援で８勝３敗１Ｓ１０Ｈ」（https://www.sanyonews.jp/global/global_sports・1回目）
 - 製造業の顧客：
+  - 「楽天証券の口座で１千万円超の資産を運用しているという３０代の男性会社員は、顧客情報の漏えいが判明した後に不審...」（https://www.sanyonews.jp/prime/prime_special・1回目）
   - 「シャープの亀山工場買収へ ルネサス、半導体の生産拠点に」（https://www.sanyonews.jp/article/2021710・1回目）
   - 「原燃、劣化ウラン貯蔵量増を申請 六ケ所村の濃縮工場、近く満杯に」（https://www.sanyonews.jp/global/global_environment・1回目）
   - 「日本原燃は４日、青森県六ケ所村のウラン濃縮工場で発生する劣化ウランの貯蔵容量を増やすため、保管方法の変更を原子力規制委員会に申請...」（https://www.sanyonews.jp/global/global_environment・1回目）
@@ -2298,8 +2294,8 @@
   - 「廃プラ油化する工場を増強 環境意識の高まり見据え 新型プラント整備 来春に完成予定 ＣＦＰ」（https://www.sanyonews.jp/area/area_bingo/hiroshimaken/・1回目）
   - 「廃プラスチックリサイクル業のＣＦＰ（福山市引野町）は、廃プラを熱分解して油化する岡山ケミカルリサイクル工場（岡山ＣＲ、笠岡市みの...」（https://www.sanyonews.jp/area/area_bingo/hiroshimaken/・1回目）
   - 「廃プラ油化する工場を増強 環境意識の高まり見据え 新型プラント整備 来春に完成予定 ＣＦＰ」（https://www.sanyonews.jp/article/2021710・1回目）
-  - 「倉敷・水島 工場夜景で観光振興を まちづくり協 第１弾は写真コンクール」（https://www.sanyonews.jp/・1回目）
 - 売り方：
+  - 「川村壱馬＆大倉空人が愛読書やイチオシ作品を紹介 「LINEマンガ 宴（UTAGE）2026 WINTER」開催」（https://www.sanyonews.jp/entertain/oricon・1回目）
   - 「彩色備前の代表作「三十六歌仙置物」 就実大図書館、解説のセミナー」（https://www.sanyonews.jp/・1回目）
   - 「彩色備前の代表作「三十六歌仙置物」 就実大図書館、解説のセミナー」（https://www.sanyonews.jp/article/2021710・1回目）
   - 「北斗晶、25年経った自宅リビングのリフォーム開始を報告 「これ…どこでご飯食べるんだよ～」準備に追われる室内の様子を紹介」（https://www.sanyonews.jp/entertain/oricon・1回目）
@@ -2311,8 +2307,9 @@
   - 「世界陸連が自ら商業権管理へ 電通は主要代理店の一つで協議」（https://www.sanyonews.jp/global/global_sports・1回目）
   - 「その3年後の姿を紹介した投稿が大きな注目を集めてい...」（https://www.sanyonews.jp/entertain/oricon/oricon_news・1回目）
   - 「その3年後の姿を紹介した投稿が大きな注目を集めてい...」（https://www.sanyonews.jp/entertain/oricon/oricon_news/・1回目）
-  - 「東京電力ホールディングス（ＨＤ）がソフトバンクや米投資ファンドＫＫＲなど５陣営と進める提携協議で、原発を除く事業を束ねる中間持ち...」（https://www.sanyonews.jp/global/global_syuyo・1回目）
 - 採用・人数：
+  - 「一方、介護職員は他産業と比べて収入が低く、採用難や離職の一因となり人手不足に拍車がかかっている」（https://www.sanyonews.jp/article/2032492・1回目）
+  - 「一方、介護職員は他産業と比べて収入が低く、採用難や離職の一因となり人手不足に拍車がかかっている」（https://www.sanyonews.jp/article/2032492?rct=shasetsu・1回目）
   - 「文科省、学生募集停止の勧告検討 経営破綻恐れある私大に対し」（https://www.sanyonews.jp/article/2021710・1回目）
   - 「【香川オリーブガイナーズ】高校生のアイデアを企業の採用資料へ、大手前高松高校×株式会社玉造×香川オリーブガイナーズのコラボ授業を実施」（https://www.sanyonews.jp/・1回目）
   - 「【愛媛・松山】三福管理センター、「三福賃貸経営白書2027」発行募集・入居率・解約の実データから、90日計画まで」（https://www.sanyonews.jp/・1回目）
@@ -2323,9 +2320,12 @@
   - 「今回のテーマは「高校生が考える企業の採用資料」」（https://www.sanyonews.jp/article/2031896・1回目）
   - 「これまで2回の授業を通じて、玉造の事業や人事の仕事について学んできた生徒たちが、5つの班に分かれ、企業の採用資料1ページを企画・制作しました」（https://www.sanyonews.jp/article/2031896・1回目）
   - 「3回目となる今回の授業では、各班が制作した採用ページと、そこに込めた想いや工夫をプレゼンテーション」（https://www.sanyonews.jp/article/2031896・1回目）
-  - 「高校生たちが考えたアイデアは、今後、玉造の採用資料に取り入れていく予定です」（https://www.sanyonews.jp/article/2031896・1回目）
-  - 「自分たちで企画・制作した採用資料を発表する大手前高松高校の生徒たち」（https://www.sanyonews.jp/article/2031896・1回目）
 - 発言：
+  - 「ホンダ社長に４９歳の四竈真人氏 取締役、先進技術開発をリード」（https://www.sanyonews.jp/・1回目）
+  - 「ホンダ社長に４９歳の四竈真人氏 取締役、先進技術開発をリード」（https://www.sanyonews.jp/article/2021710・1回目）
+  - 「ホンダ社長に４９歳の四竈真人氏 取締役、先進技術開発をリード」（https://www.sanyonews.jp/global/global_syuyo・1回目）
+  - 「ホンダが四竈真人取締役（４９）を社長に昇格させる人事を固めたことが５日、分かった」（https://www.sanyonews.jp/global/global_syuyo・1回目）
+  - 「三部敏宏社長（６５）は会長に就く方向で調整して...」（https://www.sanyonews.jp/global/global_syuyo・1回目）
   - 「彩色備前の代表作「三十六歌仙置物」 就実大図書館、解説のセミナー」（https://www.sanyonews.jp/・1回目）
   - 「彩色備前の代表作「三十六歌仙置物」 就実大図書館、解説のセミナー」（https://www.sanyonews.jp/article/2021710・1回目）
   - 「サッカー女子日本代表「なでしこジャパン」は５日、岡山市のＪＦＥ晴れの国スタジアムで、来年のワールドカップ（Ｗ杯）開催国ブラジルと...」（https://www.sanyonews.jp/global/global_sports・1回目）
@@ -2333,11 +2333,6 @@
   - 「南原清隆・本田望結・鈴木明子・織田信成『フィギュアスケートGPファイナル』注目選手を語る」（https://www.sanyonews.jp/entertain/oricon/oricon_news/・1回目）
   - 「高松市に本社・演奏所を置くテレビ局のうち、瀬戸内海放送は岡山本社の代表電話番号を掲載しているが、西日本放送は高松本社の代表電話番号が掲載されている」（https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%BD%E6%96%B0%E8%81%9E・3回目）
   - 「アジア連覇で「自信に」 ハンドボール女子代表が帰国」（https://www.sanyonews.jp/global/global_sports・1回目）
-  - 「ハンドボール女子のアジア選手権で２大会連続３度目の優勝を果たした日本代表が４日、帰国して羽田空港で取材に応じ、ソウバク監督は「い...」（https://www.sanyonews.jp/global/global_sports・1回目）
-  - 「柔道のグランドスラム東京大会（５、６日・東京体育館）に出場する日本代表が４日、東京都北区の味の素ナショナルトレーニングセンターで...」（https://www.sanyonews.jp/global/global_sports・1回目）
-  - 「「苦しむ人に希望や幸せを」食べるものがなく体重２０キロ減、故郷に妻を残して… それでも「パレスチナ代表」として戦い続ける選手たち【アジア大会・戦火の地から】」（https://www.sanyonews.jp/・1回目）
-  - 「「苦しむ人に希望や幸せを」食べるものがなく体重２０キロ減、故郷に妻を残して… それでも「パレスチナ代表」として戦い続ける選手たち【アジア大会・戦火の地から】」（https://www.sanyonews.jp/prime/prime_special・1回目）
-  - 「米議会がエヌビディア副社長聴取 中国流出疑惑巡り、非公開」（https://www.sanyonews.jp/article/2021710・1回目）
 - 検索結果の抜粋：
   - 「山陽新聞 ポッドキャスト | Listen to the Podcast on Spotify — 山陽新聞 ポッドキャスト | Listen to the Podcast on Spotify Spotify https://open.spotify.com > show」（https://open.spotify.com/show/1aJqypg8KN2lb3JAuNgGsq・3回目）
   - 「山陽新聞社 : 日経会社情報DIGITAL — 山陽新聞社 : 日経会社情報DIGITAL 日本経済新聞 https://www.nikkei.com > nkd > company」（https://www.nikkei.com/nkd/company/?nik_code=0002199・3回目）
@@ -2351,10 +2346,5 @@
   - 「中小事業者のDX後押し 岡鉄工所、工場をショールームに — 中小事業者のDX後押し 岡鉄工所、工場をショールームに 山陽新聞 https://www.sanyonews.jp > article」（https://www.sanyonews.jp/article/1801251?kw=4・3回目）
   - 「水島工場稼働、最新技術で自動化 日清製粉 岡山と ... - 山陽新聞 — 水島工場稼働、最新技術で自動化 日清製粉 岡山と ... - 山陽新聞 山陽新聞 https://www.sanyonews.jp > article」（https://www.sanyonews.jp/article/1744297・3回目）
   - 「山陽新聞 に 社長インタビュー が掲載されました - 平林金属 — 山陽新聞 に 社長インタビュー が掲載されました - 平林金属 hirakin.co.jp https://www.hirakin.co.jp > ...」（https://www.hirakin.co.jp/10442/・3回目）
-- 株主：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部32頁・検索12回）
-- 資本金：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部32頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部32頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部32頁・検索12回）
-- 事業内容：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部32頁・検索12回）
-- 許認可：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部32頁・検索12回）
-- 代表者：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部32頁・検索12回）
+- 事業内容：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部33頁・検索12回）
+- 許認可：記載なし（3回確認済み：公式23頁／PDF・画像0件／外部33頁・検索12回）

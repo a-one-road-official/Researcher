@@ -1,0 +1,664 @@
+{
+ "name": "Best Gmbh",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T03:59:40.709531+00:00",
+ "official_url": "https://best-spanntechnik.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Im Standardprogramm bieten wir Ihnen mechanische, pneumatische und hydraulische Zentrierspanner samt einem umfangreichen Backenprogramm an. Auch ein mechanisches Nullpunktspannsystem haben wir in unserem Produktportfolio. Planscheiben und Handspannfutter können Sie bei uns in Baugrößen bis 2000 mm als Sonderanfertigung erhalten.",
+    "url": "https://best-spanntechnik.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Zögern Sie nicht uns anzusprechen, wir von BEST sind gerne in allen Angelegenheiten rund um die Spanntechnik für Sie da und helfen Ihnen kompetent weiter. Sie können uns telefonisch, per Fax oder per Mail erreichen. Wir melden uns dann umgehend bei Ihnen zurück und besprechen alles weitere in einem persönlichen Gespräch.",
+    "url": "https://best-spanntechnik.de/",
+    "pass": 1
+   },
+   {
+    "quote": "BEST GmbH has been supplying German and European foodstuffs all over the world as an exporter since 2003. Our teams from the warehouse and administration take care of the complete processing up to the handover to the forwarder including the required documents.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2003, BEST GmbH has been supplying German and European food and non-food products all over the world as a company specializing purely in exports.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "our entire team, with many years of experience in export sales and warehouse logistics, takes care of the complete processing of export orders, from order acceptance and order processing to export-appropriate packaging and loading of containers or handover to the forwarding agent, including the preparation of all required export documents and EU export customs papers.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of and relocation to the warehouse property Industriestraße 1 (former regional warehouse of Deutsche SPAR)",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "A wide range of German delicacies, food and non-food products, frozen and seasonal goods, baby and pet food and other German products have managed to fill many containers over the years...",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Food and non-food products",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Many years of trusting cooperation with Germany's largest discount brands enable us to offer a wide range of German products.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "We work hand in hand with renowned forwarding agents who export goods from Germany for wholesalers in other European countries and overseas. Smooth processing from loading to export formalities is the result of many years of cooperation in a spirit of partnership.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "A wide range of products, short delivery times, excellent service and our many years of experience make us specialists for \"German Food Export\". Because top quality goods deserve professional handling.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "... An importer or wholesaler of food and non-food products, or do you import them and run your own supermarkets? Then we would like to get to know you as a trading partner.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "25,000 products",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Whether shipping full loads by truck, sea containers by ship or by rail, or air freight by plane: we always prepare your goods thoroughly for export shipment abroad.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We introduce ourselves as your premium partner for \"German Food Export\".",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "From an assortment of over 25,000 products of German and European foodstuffs as well as non-food products, we palletise goods for our customers on a daily basis and prepare them for export by air, sea, rail and truck.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Preparing the export correctly",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "By planning logistical processes expertly and efficiently, and by optimizing our use of all means of transport, we keep logistical costs to a minimum.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "As a pure food and non-food exporter with many years of experience, we are specialists in exporting full containers and complete loads. For goods with a shorter shelf life, or when things have to move very quickly, we also offer air freight shipping on pallets.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our product range is very broad and deep. It comprises approximately 25,000 items and covers the entire range of articles from virtually every supermarket product category: from food to non-food products and from household goods to pet food, we offer common standard products as well as highly specialized goods.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "There are no minimum order quantities per item. When creating a suitable, broadly diverse assortment selection, we are at your side with all our experience, product and brand knowledge, and can advise you on our entire range of products.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading Brands and Private Labels",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to the well-known German and European traditional brand products, we also offer a wide range of products geared towards low-price entry with EDEKA's own brands. This includes several hundred products under private labels GUT & GÜNSTIG, EDEKA, EDEKA BIO, ELKOS, EDEKA ZUHAUSE.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our full range of German retail products also includes drugstore products such as",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "body care products and hygiene articles, cosmetics, cleaning products, detergents and household goods.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our range of articles requiring refrigeration includes dairy products, cheese, sausage and fish products, delicatessen salads and much more.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We also offer a wide range of frozen products. Frozen fruit and vegetables, pizzas, ready-to-eat meals, meat and fish products, frozen cakes and pies, impulse ice creams and much more.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "BEST GmbH has been supplying German and European foodstuffs all over the world as an exporter since 2003. Our teams from the warehouse and administration take care of the complete processing up to the handover to the forwarder including the required documents.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "our entire team, with many years of experience in export sales and warehouse logistics, takes care of the complete processing of export orders, from order acceptance and order processing to export-appropriate packaging and loading of containers or handover to the forwarding agent, including the preparation of all required export documents and EU export customs papers.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Shipment from our warehouse by sea container, truck, train or air freight",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of and relocation to the warehouse property Industriestraße 1 (former regional warehouse of Deutsche SPAR)",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "8,000 m² of storage space (dry goods warehouse, cold storage, deep-freeze warehouse) on a company site of 22,000 m².",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "in countries such as Brunei, the Philippines, Taiwan, New Zealand and Australia. Our clients are food and non-food importers and distributors, operators of supermarket chains, retail shops or, for example, specialized organic shops or delivery services and online shops.",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Team of highly experienced employees who deal exclusively with exports",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of and relocation to the warehouse property Industriestraße 1 (former regional warehouse of Deutsche SPAR)",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Conversion of employees’ company-owned vehicles to electric cars",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Over 35 employees",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Leading Brands and Private Labels",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to the well-known German and European traditional brand products, we also offer a wide range of products geared towards low-price entry with EDEKA's own brands. This includes several hundred products under private labels GUT & GÜNSTIG, EDEKA, EDEKA BIO, ELKOS, EDEKA ZUHAUSE.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For an initial conversation or questions, please contact us",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "You are also welcome to call us or send us an e-mail.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About Us | BEST GmbH — Since 2003, BEST GmbH has been supplying German and European food and non-food products all over the world as a company specializing purely in exports. Our customers receive one-stop service: our entire team, with many years of experience in export sales and warehouse logistics, takes care of the complete processing of export orders, from order acceptance and order processin",
+    "url": "https://www.best-brv.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Home | BEST GmbH — A wide range of products, short delivery times, excellent service and our many years of experience make us specialists for \"German Food Export\". Because top quality goods deserve professional handling.",
+    "url": "https://www.best-brv.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Best GmbH - Company Profile and News - Bloomberg Markets — Best GmbH provides software applications for the printing and publishing markets. The Company serves customers in Germany.",
+    "url": "https://www.bloomberg.com/profile/company/158667Z:GR",
+    "pass": 3
+   },
+   {
+    "quote": "Best GmbH - LinkedIn — Best GmbH | 24 followers on LinkedIn. CO 2 sparen? Wir haben die Lösung! | BEST ist ein mittelständisches Unternehmen, das sich seit der Gründung 1988 zu einem renommierten Spezialisten im ...",
+    "url": "https://www.linkedin.com/company/best-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Best GmbH - Crunchbase Company Profile & Fundingsolute gmbh Revenue, Funding & ValuationList of largest German companies - WikipediaBestSecret - 2026 Company Profile, Team, Funding ... - Tracxn — Best GmbH is a global software company providing market-leading proofing products for the print and publishing markets. solute gmbh has revenue of $12,000,000, estimated valuation of $38,400,000. Find con",
+    "url": "https://www.crunchbase.com/organization/best-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "skillbest - e-Learning Anbieter (@Skillbest_GmbH) / Posts / X Oct 16, 2017 · skillbest - e-Learning Anbieter (@Skillbest_GmbH) - Posts - Gute Ideen braucht die Digitalisierung. skillbest hat sie! | X (formerly Twitter)",
+    "url": "https://x.com/Skillbest_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "FAM Minerals & Mining GmbH / Germany (@FAM_GmbH) / X FAM GmbH is happy to have had yet another successful year with the Student Consultants from Mannheim Business School. Many congratulations to the students on successfully completing your MBA and we wish you all the very best for your future!!!",
+    "url": "https://x.com/FAM_GmbH",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Best GmbH - LinkedIn Best GmbH | 24 followers on LinkedIn. CO 2 sparen? Wir haben die Lösung! | BEST ist ein mittelständisches Unternehmen, das sich seit der Gründung 1988 zu einem renommierten Spezialisten im ...",
+    "url": "https://www.linkedin.com/company/best-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "BEST - Bioenergy and Sustainable Technologies GmbH - LinkedIn BEST - Bioenergy and Sustainable Technologies GmbH Research Services ideas with future Our Vision is to shape the transition to a sustainable and climate friendly bioeconomy!",
+    "url": "https://www.linkedin.com/company/best-research",
+    "pass": 3
+   },
+   {
+    "quote": "best it GmbH | LinkedIn best it GmbH | 1.895 Follower:innen auf LinkedIn. Turn tech into profit! | We turn Tech into Profit! Als Digital Experience Partner, der für Wachstum brennt, schaffen wir datengetriebene Kundenerlebnisse, die begeistern und Kunden in den Mittelpunkt stellen. Mehr als 100 leidenschaftliche Spezialisten verknüpfen Strategien, Daten, Technologien und Designs entlang der gesamt",
+    "url": "https://at.linkedin.com/company/bestit-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "BEST GmbH – Kaufmännischer Geschäftsführer bei BEST GmbH ...best systems | LinkedInBEST GmbH - Modulare Spanntechnik und Automation - LinkedInbest medical GmbH - LinkedIn Kaufmännischer Geschäftsführer bei BEST GmbH Versicherungsmakler · Berufserfahrung: BEST GmbH Versicherungsmakler · Ausbildung: BS Erfurt · Standort: Erfurt und Umgebung · 2 Kontakte auf LinkedIn. Sehen Sie sich das Profil von BE",
+    "url": "https://de.linkedin.com/in/best-gmbh-8225aa190",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BEST GmbH European Products Trading Service | BremervördeBEST GmbH - FacebookBEST GmbH European Products Trading Service | BremervördeGmbH - FacebookBEST protection GmbH | Bad Salzuflen - FacebookBest it GmbH - FacebookBEST 3 Geflügelernährung GmbH | Twistringen - Facebook Nov 7, 2026 · BEST GmbH European Products Trading Service, Bremervörde. 245 followers · 57 were here. Seit 2003 liefert BEST G",
+    "url": "https://www.facebook.com/BESTGmbH/",
+    "pass": 3
+   },
+   {
+    "quote": "BEST GmbH - Facebook Apr 17, 2024 · BEST GmbH. 40 likes. Ihr Spezialist für Kühl- und Heizstrahlflächen!",
+    "url": "https://www.facebook.com/people/BEST-GmbH/100063992407189/",
+    "pass": 3
+   },
+   {
+    "quote": "BEST GmbH European Products Trading Service | Bremervörde BEST GmbH European Products Trading Service, Bremervörde. 245 followers · 10 talking about this · 57 were here. Seit 2003 liefert BEST GmbH deutsche und...",
+    "url": "https://www.facebook.com/BESTGmbH/reels/",
+    "pass": 3
+   },
+   {
+    "quote": "GmbH - FacebookBEST protection GmbH | Bad Salzuflen - FacebookBest it GmbH - FacebookBEST 3 Geflügelernährung GmbH | Twistringen - Facebook 5 days ago · The National Museum of Norway in Oslo recently acquired a comprehensive selection of pieces from GmbH to be part of their permanent collection and exhibitions. Several full looks from the ‘Untitled Nations’ and ‘From Another Reality’ collections w",
+    "url": "https://www.facebook.com/gmbhofficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://best-spanntechnik.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.best-energysaving-tech.com/jp/project.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.best-brv.de/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.best-brv.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jbm-best.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.best-brv.de/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buymejapan.com/blogs/japanese-skincare-and-beauty/best-toothpaste-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/158667Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bestwheelsjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bosch-sds.com/customer-success-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_German_companies",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gmbh-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/beamng-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ib-vogt-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Skillbest_GmbH",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FAM_GmbH",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/best-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/best-research",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/company/bestit-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/best-gmbh-8225aa190",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BESTGmbH/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/BEST-GmbH/100063992407189/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BESTGmbH/reels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gmbhofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Best Gmbh 日本 導入",
+   "results": [
+    "https://www.best-energysaving-tech.com/jp/project.html",
+    "https://www.best-brv.de/en/about-us",
+    "https://www.best-brv.de/en/",
+    "https://www.jbm-best.jp/",
+    "https://www.bestweb.co.jp/lineup_gbest.html",
+    "https://www3.best-x.co.jp/",
+    "https://www3.best-x.co.jp/maker.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Best Gmbh 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Best Gmbh Japan",
+   "results": [
+    "https://www.best-brv.de/en/about-us",
+    "https://buymejapan.com/blogs/japanese-skincare-and-beauty/best-toothpaste-in-japan",
+    "https://www.bloomberg.com/profile/company/158667Z:GR",
+    "https://bestwheelsjapan.com/",
+    "https://www.linkedin.com/company/best-gmbh",
+    "https://www.best-brv.de/en/",
+    "https://www3.best-x.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Best Gmbh manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.eos.info/industries/customer-success-stories/manufacturing",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://bosch-sds.com/customer-success-story/",
+    "https://www.casestudies.com/company/eos-gmbh",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://elogic.co/projects/manufacturing-industry-case/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Best Gmbh white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Best Gmbh founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/List_of_largest_German_companies",
+    "https://prospeo.io/c/gmbh-revenue",
+    "https://compworth.com/company/beamng-gmbh",
+    "https://compworth.com/company/ib-vogt-gmbh",
+    "https://www.crunchbase.com/organization/best-gmbh",
+    "https://prospeo.io/c/solute-gmbh-revenue",
+    "https://tracxn.com/d/companies/bestsecret/__SDwmwJ-Llwofpkj5DhRFQlGZrK5z49ex5Kl4p7qXwrU"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Best Gmbh",
+   "results": [
+    "https://note.com/worldpeace2024",
+    "https://note.com/seigo77",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/seijide/n/na576d9e26698?hl=en",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Best Gmbh",
+   "results": [
+    "https://x.com/gmbh_stb",
+    "https://x.com/Skillbest_GmbH",
+    "https://x.com/FAM_GmbH",
+    "https://x.com/aconity3d",
+    "https://legal.x.com/suppliers.html",
+    "https://legal.x.com/de/imprint.html",
+    "https://x.com/Stadler_Group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Best Gmbh",
+   "results": [
+    "https://www.linkedin.com/company/best-gmbh",
+    "https://www.linkedin.com/company/best-research",
+    "https://at.linkedin.com/company/bestit-gmbh",
+    "https://de.linkedin.com/in/best-gmbh-8225aa190",
+    "https://de.linkedin.com/company/best-systems-gmbh",
+    "https://www.linkedin.com/company/best-gmbh-modulare-spanntechnik-und-automation",
+    "https://www.linkedin.com/company/best-medical-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Best Gmbh",
+   "results": [
+    "https://www.facebook.com/BESTGmbH/",
+    "https://www.facebook.com/people/BEST-GmbH/100063992407189/",
+    "https://www.facebook.com/BESTGmbH/reels/",
+    "https://www.facebook.com/gmbhofficial/",
+    "https://www.facebook.com/BESTprotection/",
+    "https://www.facebook.com/bestit.ecommerce/",
+    "https://www.facebook.com/BEST3Gefluegelernaehrung/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Best Gmbh note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.best-brv.de/en/about-us",
+    "https://www.best-brv.de/en/about-us/the-best-team",
+    "https://www.bloomberg.com/profile/company/158667Z:GR",
+    "https://note.com/kskngm39/n/ne3236061d671",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Best Gmbh X 投稿",
+   "results": [
+    "https://www.best-brv.de/en/about-us",
+    "https://x.com/best_bes_4/status/2093726340730269791",
+    "https://www.best-brv.de/en/",
+    "https://x.com/grok/status/2128395422699802891",
+    "https://www.xvideos.com/?k=透け透け下着",
+    "https://jp.xhamster.com/search/japanese+素人+投稿",
+    "https://www.xvideos.com/?k=素人投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

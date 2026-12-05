@@ -1,0 +1,410 @@
+{
+ "name": "大阪三井協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T04:17:56.072466+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "大阪工場 - 三井化学株式会社三井共同建設コンサルタント株式会社大阪三井協力会 | | タウンガイド大阪商船三井 - Wikipedia三井ボランティアネットワーク事業団株式会社商船三井 | Mitsui O.S.K. Lines, Ltd. — 工場の特色 大阪工場は、大阪の中心部から南へ約17キロ、関西国際空港からは北へ約25キロの距離にあり、日本でも有数の工業地帯である「堺泉北臨海工業地区」に位置しています。 三井共同建設コンサルタントは、総合建設コンサルタントとして国内外の数多くのインフラ整備事業を手掛けております。 社員一人ひとりの高い志と高い技術力によって、皆様に信頼される企業として半世紀以上の実績を積んできました。 ( 経済組合・団体 ) メニュー クーポン お知らせ 求人情報 地図 口コミ [PR] 「商売繁盛ツール」ステップメール付メルマガ 住所： 大阪市 住之江区新北島",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/domestic_04/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "大阪三井協力会 | | タウンガイド大阪 — ( 経済組合・団体 ) メニュー クーポン お知らせ 求人情報 地図 口コミ [PR] 「商売繁盛ツール」ステップメール付メルマガ 住所： 大阪市 住之江区新北島7丁目1−82 [経路図] 連絡先： 06-6685-3389 営業時間： :00～ :00 定休日：",
+    "url": "http://osaka.town-guide.jp/shop/pc/index.php?id=K00197324",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mv-net.com/kansai/international/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/sustainability/society/contribution/international/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui.com/jp/en/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%95%86%E8%88%B9%E4%B8%89%E4%BA%95",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/domestic_04/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://osaka.town-guide.jp/shop/pc/index.php?id=K00197324",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric.com/fa/solutions/digital-manufacturing/en/casestudy/5/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dbeaver.com/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Costco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wikimedia_Foundation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/sysco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/3pillar-global",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大阪三井協力会",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大阪市交通局協力会",
+    "http://osaka.town-guide.jp/shop/pc/index.php?id=K00197324",
+    "http://osaka.town-guide.net/pc/shop_detail.php?id=k00197324",
+    "https://www.wikiwand.com/ja/大阪市交通局協力会",
+    "https://bussankai.jp/",
+    "https://sanshinkai.net/about",
+    "https://sanshinkai.net/",
+    "https://kasseika.osaka-cci.go.jp/business/",
+    "https://hoopslink-kansai.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "株式会社大阪三井協力会",
+   "results": [
+    "https://ja.wikipedia.org/wiki/大阪市交通局協力会",
+    "https://www.mitsuihome.co.jp/company/kankyo/dandi/partnership/",
+    "https://www.wikiwand.com/ja/大阪市交通局協力会",
+    "https://jp.mitsuichemicals.com/jp/corporate/group/group/index.htm",
+    "https://sanshinkai.net/about",
+    "http://osaka.town-guide.jp/shop/pc/index.php?id=K00197324",
+    "https://www.mol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大阪三井協力会 株式会社",
+   "results": [
+    "https://jp.mitsuichemicals.com/jp/corporate/group/group/index.htm",
+    "https://www.kk-sankyo.com/company/",
+    "https://www.sankyokk.co.jp/",
+    "https://san-ki.jp/",
+    "https://jp.mitsuichemicals.com/jp/corporate/map/map_osaka_s/index.htm",
+    "https://www.mccnet.co.jp/",
+    "https://sakai-reform39.com/company-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大阪三井協力会 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三井グループ",
+    "https://www.mv-net.com/kansai/international/",
+    "https://jp.mitsuichemicals.com/jp/sustainability/society/contribution/international/index.htm",
+    "https://www.jmd.co.jp/",
+    "https://www.mol.co.jp/",
+    "https://www.mitsuifudosan.co.jp/corporate/news/2019/0819/",
+    "https://ene.osakagas.co.jp/case/case064.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大阪三井協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.mitsui.com/jp/en/company/index.html",
+    "https://www.mol.co.jp/corporate/group/",
+    "https://www.ms-ins.com/company/group/",
+    "https://www.mf-realty.jp/corp/group/",
+    "https://en.wikipedia.org/wiki/Mitsui",
+    "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "https://www.ms-ins.com/company/aboutus/outline/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "大阪三井協力会 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/商船三井",
+    "https://jp.mitsuichemicals.com/jp/corporate/group/domestic_04/index.htm",
+    "http://osaka.town-guide.jp/shop/pc/index.php?id=K00197324",
+    "https://jp.mitsuichemicals.com/jp/index.htm",
+    "https://www.mccnet.co.jp/",
+    "https://mv-net.com/",
+    "https://www.mol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大阪三井協力会 manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.mitsubishielectric.com/fa/solutions/digital-manufacturing/en/casestudy/5/index.html",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://vgqezpzqhugtcntt.public.blob.vercel-storage.com/resources/avatier-case-study-cabot.pdf",
+    "https://www.3ds.com/insights/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大阪三井協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.autodesk.com/support/partners",
+    "https://dbeaver.com/resellers/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://partner.vw.com/",
+    "https://dictionary.cambridge.org/dictionary/english/reseller",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://learn.g2.com/what-is-a-partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "大阪三井協力会 founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Costco",
+    "https://en.wikipedia.org/wiki/Wikimedia_Foundation",
+    "https://corpdigest.com/company/sysco",
+    "https://getlatka.com/companies/3pillar-global",
+    "https://compworth.com/company/founded",
+    "https://growjo.com/company/founded",
+    "https://apextraderfunding.com/",
+    "https://en.wikipedia.org/wiki/Mitsui",
+    "https://getlatka.com/companies/harvey",
+    "https://jo-katsu.com/campus/6289/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com 大阪三井協力会",
+   "results": [
+    "https://note.com/",
+    "https://note.com/dashboard",
+    "https://note.com/mki_press/n/n9e437ecdea58",
+    "https://note.com/eduq/n/n85c8b3f0865d",
+    "https://tales.note.com/ready_lotus9892/wlqrpeaat8v1q",
+    "https://note.com/kinma/n/n87c8c942e82f",
+    "https://note.com/taiwandreampro/n/nf1c9cb999616"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大阪三井協力会",
+   "results": [
+    "https://x.com/",
+    "https://x.com/Natural9_IRI/status/2034016099017363504",
+    "https://x.com/hiroshimizohata/status/2128721666683662631",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/ehimedaisuki123/status/2128993210546766150",
+    "https://x.com/osaka_pco",
+    "https://x.com/osaka_pco/status/2066475809158656100"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大阪三井協力会",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大阪三井協力会",
+   "results": [
+    "https://www.facebook.com/bigiartproject/photos/1677911960793673/",
+    "https://www.facebook.com/osakaov/",
+    "https://business.facebook.com/groups/kansai.live/",
+    "https://business.facebook.com/groups/japaneseproperties/",
+    "https://www.facebook.com/UltimateQublixPoker/",
+    "https://www.facebook.com/ikeda.chiikiokoshi/posts/こんにちは地域間交流推進員のまさこ母さんこと三井です-先週金曜日は地域おこし協力隊活動報告映画上映でした123名の参加申し込みがあり121名の参加者アンケートは/1246549037500789/",
+    "https://www.facebook.com/ikeda.chiikiokoshi/posts/こんにちは地域間交流推進員のまさこ母さんこと三井です-いよいよ明日町民の皆様と地域おこし協力隊の交流会を開催いたします-参加する協力隊員たちは皆様から活動やミッ/1352699066885785/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大阪三井協力会 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/yoshihito-kita-625852100",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://plus-note.jp/",
+    "https://www.nikken-times.co.jp/tips/1244776763.html",
+    "https://note.com/icnetlimited/n/n282d3a7c5fe8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大阪三井協力会 X 投稿",
+   "results": [
+    "https://x.com/mnl0h/status/2128468355552325993",
+    "https://x.com/SaveSACHICO",
+    "https://search.yahoo.co.jp/realtime/search/大阪/",
+    "https://help.x.com/ja/rules-and-policies/x-report-violation",
+    "https://sanshinkai.net/about",
+    "https://osakanpo.org/x/",
+    "https://bussankai.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

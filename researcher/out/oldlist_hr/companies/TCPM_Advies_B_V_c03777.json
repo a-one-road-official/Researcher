@@ -1,0 +1,371 @@
+{
+ "name": "TCPM Advies B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜AUMS不適合",
+ "researched_at": "2026-12-05T04:11:04.624827+00:00",
+ "official_url": "https://www.tcpm.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bij TCPM werken ruim 200 professionals dagelijks aan technische vraagstukken binnen de industrie. Van het ontwerpen en verbeteren van machines en productieprocessen tot het begeleiden van complexe projecten en het waarborgen van industriële veiligheid.",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "We combineren specialistische kennis met jarenlange praktijkervaring. Daarbij werken we nauw samen met onze opdrachtgevers en zoeken we naar oplossingen die passen bij hun organisatie, ambities en uitdagingen.",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Al ruim 35 jaar ondersteunt TCPM industriële opdrachtgevers bij technische uitdagingen. Met onze vier expertises – engineering, projectmanagement, industriële veiligheid en cybersecurity – bieden we ondersteuning in verschillende fasen van een project.",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Van een eerste advies of technisch ontwerp tot projectbegeleiding en de realisatie van oplossingen. We brengen kennis, ervaring en verschillende disciplines samen om opdrachtgevers verder te helpen.",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "“Bestaat het niet? Dan print ik het gewoon zelf”",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Budgetbeheer en kostenefficiëntie in kapitaalintensieve projecten",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "vakkundige engineers, projectmanagers en veiligheidsadviseurs die klaar zijn voor een nieuwe uitdaging. Bekijk nu ons uitgebreide vacature-aanbod en kom werken bij advies- en ingenieursbureau TCPM!",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Ontdek hoe wij ons door kennisdeling en samenwerking op zowel professioneel als persoonlijk vlak blijven ontplooien.",
+    "url": "https://www.tcpm.nl/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TCPM Advies B.V. Company Profile | Apeldoorn, Gelderland ...ルネサスのソリューションにUSB PDはお任せ！ | Renesas ルネサスTcpm-Japan, 兵庫県西宮市山口町船坂119－2, Nishinomiya-shi (2026)Over TCPM | TCPMTCP-Magic Japan - TCPM-JAPAN インターネットショッピング本日オープ... — Find company research, competitor information, contact details & financial data for TCPM Advies B.V. of Apeldoorn, Gelderland. Get the latest business insights from Dun & Bradstree",
+    "url": "https://www.dnb.com/business-directory/company-profiles.tcpm_advies_bv.747cf4f30639f11e9d4882c8a84a271f.html",
+    "pass": 3
+   },
+   {
+    "quote": "TCPM Revenue, Funding & ValuationTCPM Ingenieurs & Adviseurs - Overview, News & Similar ...TCPM Information - RocketReachTcpm - Overview, News & Similar companies | ZoomInfo.comTCPM Ingenieurs & Adviseurs 2026 Company Profile: Valuation ...TCPM West B.V., Vlaardingen, Netherlands, Kamer van ...TCPM Advies B.V. Company Profile | Apeldoorn, Gelderland ... — TCPM has revenue of $20,000,000, estimated",
+    "url": "https://prospeo.io/c/tcpm-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "TCPM Information - RocketReachTcpm - Overview, News & Similar companies | ZoomInfo.comTCPM Ingenieurs & Adviseurs 2026 Company Profile: Valuation ...TCPM West B.V., Vlaardingen, Netherlands, Kamer van ...TCPM Advies B.V. Company Profile | Apeldoorn, Gelderland ... — TCPM is an Industrial Machinery Manufacturing, Business Services General, and Business Services company located in Apeldoorn, Gelderl",
+    "url": "https://rocketreach.co/tcpm-profile_b5c68cc4f42e0c9c",
+    "pass": 3
+   },
+   {
+    "quote": "TCPM Ingenieurs & Adviseurs 2026 Company Profile: Valuation ...TCPM West B.V., Vlaardingen, Netherlands, Kamer van ...TCPM Advies B.V. Company Profile | Apeldoorn, Gelderland ... — Information on acquisition, funding, investors, and executives for TCPM Ingenieurs & Adviseurs. Use the PitchBook Platform to explore the full profile. TCPM West B.V., Vlaardingen, Netherlands, Kamer van Koophandel 0806",
+    "url": "https://pitchbook.com/profiles/company/224621-02",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tcpm.nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/tcpm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.tcpm_advies_bv.747cf4f30639f11e9d4882c8a84a271f.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findglocal.com/JP/Nishinomiya-shi/108651827988960/Tcpm-Japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tcpm-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/tcpm-ingenieurs--adviseurs/372849910",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/tcpm-profile_b5c68cc4f42e0c9c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/tcpm-ingenieurs-adviseurs/372849910",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TCPM Advies B.V. 日本 導入",
+   "results": [
+    "https://www.tcpm.nl/",
+    "https://jp.linkedin.com/company/tcpm",
+    "https://www.dnb.com/business-directory/company-profiles.tcpm_advies_bv.747cf4f30639f11e9d4882c8a84a271f.html",
+    "https://www.findglocal.com/JP/Nishinomiya-shi/108651827988960/Tcpm-Japan",
+    "https://www.tcpm.nl/over-tcpm/",
+    "https://www.facebook.com/TCPMagic/posts/tcpm-japan-インターネットショッピング本日オープン️-tcpm_japan-httpwwwtcpm-japancom海外から選りすぐりの衣類を取り寄せ/3937297739710440/",
+    "https://www.renesas.com/ja/support/engineer-school/usb-power-delivery-05"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TCPM Advies B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.ptc.com/ja/About/",
+    "https://www.ubs.com/jp/ja/about/japan.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TCPM Advies B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TCPM Advies B.V. manufacturing customer case study",
+   "results": [
+    "https://www.tcpm.nl/",
+    "https://www.tcpm.nl/engineering/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.ptc.com/en/case-studies/",
+    "https://www.linkedin.com/company/tcpm",
+    "https://www.nidv.eu/en/industry-guide/tcpm-b-v/",
+    "https://www.dnb.com/business-directory/company-profiles.tcpm_advies_bv.747cf4f30639f11e9d4882c8a84a271f.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TCPM Advies B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://partners.livechat.com/blog/best-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TCPM Advies B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/tcpm-revenue",
+    "https://www.zoominfo.com/c/tcpm-ingenieurs--adviseurs/372849910",
+    "https://rocketreach.co/tcpm-profile_b5c68cc4f42e0c9c",
+    "https://www.zoominfo.com/c/tcpm-ingenieurs-adviseurs/372849910",
+    "https://pitchbook.com/profiles/company/224621-02",
+    "https://www.northdata.com/TCPM+West+B·V·,+Vlaardingen/KVK+08062146",
+    "https://www.dnb.com/business-directory/company-profiles.tcpm_advies_bv.747cf4f30639f11e9d4882c8a84a271f.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TCPM Advies B.V.",
+   "results": [
+    "https://note.com/ak_wired_walker/n/n49c53b59eb01?hl=en",
+    "https://note.com/ak_wired_walker/n/n49c53b59eb01",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mounting_p/n/nf67b085fd09c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TCPM Advies B.V.",
+   "results": [
+    "https://x.com/TCPMtweets",
+    "https://x.com/TCPMSA",
+    "https://x.com/HoaTcpm",
+    "https://x.com/hashtag/TCPM",
+    "https://x.com/HoaTcpm/status/2111126923619230095",
+    "https://x.com/afkostka/status/2122728453673758979",
+    "https://x.com/hashtag/HighandLowSeries"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TCPM Advies B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/tcpm",
+    "https://nl.linkedin.com/company/tcpm/life",
+    "https://www.linkedin.com/company/tcpm/jobs",
+    "https://www.linkedin.com/posts/tcpm_state-of-the-art-engineering-voor-hycom-bv-activity-7072925717017063425-M1dU",
+    "https://nl.linkedin.com/in/rudieveenendaal",
+    "https://nl.linkedin.com/in/marktuinte",
+    "https://nl.linkedin.com/in/berendjan-van-keulen-63b82715"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TCPM Advies B.V.",
+   "results": [
+    "https://www.facebook.com/TCPMingenieurs.adviseurs/",
+    "https://www.facebook.com/TCPMingenieurs.adviseurs/photos/𝗠𝗔𝗡𝗔𝗚𝗘𝗠𝗘𝗡𝗧𝗗𝗨𝗢-𝗞𝗔𝗡𝗧𝗢𝗢𝗥-𝗡𝗢𝗢𝗥𝗗-𝗖𝗢𝗠𝗣𝗟𝗘𝗘𝗧begin-vorige-maand-maakte-jordi-de-stap-van-/1219760493494123/",
+    "https://www.facebook.com/TCPMingenieurs.adviseurs/posts/𝗩𝗢𝗢𝗥𝗞𝗢𝗠-𝗗𝗘𝗭𝗘-𝗩𝗜𝗘𝗥-𝗩𝗔𝗟𝗞𝗨𝗜𝗟𝗘𝗡-𝗕𝗜𝗝-𝗖𝗛𝗔𝗡𝗚𝗘𝗠𝗔𝗡𝗔𝗚𝗘𝗠𝗘𝗡𝗧changemanagement-is-essentieel-v/1151921170278056/",
+    "https://www.facebook.com/TCPMingenieurs.adviseurs/photos/tcpm-ingenieurs-adviseurs-is-gek-op-lego-wij-zetten-de-legomachines-in-op-oa-beu/2471040492947987/",
+    "https://www.facebook.com/tritiumadvies/",
+    "https://www.facebook.com/TCPMingenieurs.adviseurs/posts/tcpm-biedt-haar-medewerkers-graag-nét-dat-beetje-extra-zo-hebben-we-een-ruim-aan/2671634056221962/",
+    "https://www.facebook.com/TCPM20/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TCPM Advies B.V. note 社長",
+   "results": [
+    "https://www.tcpm.nl/",
+    "https://www.tcpm.nl/over-tcpm/",
+    "https://rocketreach.co/tcpm-advies-bv-management_b6bd3c70c835b7e1",
+    "https://www.dnb.com/business-directory/company-profiles.tcpm_advies_bv.747cf4f30639f11e9d4882c8a84a271f.html",
+    "https://www.bloomberg.com/profile/company/2528960D:NA",
+    "https://in.kompass.com/c/tcpm-advies-b-v/nl419969/",
+    "https://www.northdata.com/TCPM+Advies+B·V·,+Apeldoorn/KVK+08180092"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TCPM Advies B.V. X 投稿",
+   "results": [
+    "https://www.tcpm.nl/",
+    "https://x.com/TCPMtweets",
+    "https://x.com/werkenbijTCPM",
+    "https://www.tcpm.nl/over-tcpm/",
+    "https://www.dnb.com/business-directory/company-profiles.tcpm_advies_bv.747cf4f30639f11e9d4882c8a84a271f.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/tcpm-advies-bv-nl00375925",
+    "https://www.bloomberg.com/profile/company/2528960D:NA",
+    "https://www.northdata.com/TCPM+Advies+B·V·,+Apeldoorn/KVK+08180092"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

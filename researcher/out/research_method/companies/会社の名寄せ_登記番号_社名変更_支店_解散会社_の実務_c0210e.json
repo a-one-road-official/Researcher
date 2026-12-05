@@ -8,8 +8,454 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-02T18:57:06.019682+00:00",
+ "researched_at": "2026-12-05T04:05:06.706482+00:00",
  "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Frequently Asked Questions - California Secretary of StateEntity Resolution Explained: Matching Company Records Across ...Entity Resolution Without Fuzzy Matching: How Registry ...Tracking Entity Name Changes Across State SOS DatabasesHow to Verify a Business Was Dissolved & Get ProofTrack Entity Name Changes Through SOS Records — A business entity can be formed in California online at bizfileOnli",
+    "url": "https://www.sos.ca.gov/business-programs/business-entities/faqs",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "For DBAs across jurisdictions, check identifier issuer, registry coverage, source dates and whether parent-child and alias relationships are stored separately from duplicates. Request exportable evidence, a review queue, rule versioning and a way to reverse mistaken links. Provider suitability must be established on your data; this guide does not rank vendors.",
+    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "you can reliably collapse duplicates. No matter how rich your datasets or how cutting-edge your graph database, if you match “Acme Holdings LLC” (parent) to “Acme Corp Ltd” (subsidiary) by mistake, your risk scores, supply-chain exposure, and ESG metrics all fall like dominoes. Entity Resolution is the hinge on which the entire narrative, and any real-world compliance program, turns.",
+    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Many US states still hide officers, and only a slice of businesses carry LEIs. Bias can creep into machine-learning matches, and survivorship rules require human oversight. Finally, if your downstream teams ignore the golden source and keep editing records locally, duplicates will creep back. Entity resolution is a",
+    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Dates can change in format or have mistakes, but they typically reflect a consistent historical fact about the entity.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Entity resolution turns those ambiguous records into a relationship decision. The goal is not to maximize the number of matches; it is to create links that are defensible for the business use case.",
+    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Company, DBA or branch: three matching examples",
+    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The examples below are fictional. First decide whether your reporting row represents a legal entity, trading name, location or customer account. A relationship between records does not always mean the records should be merged.",
+    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Case study: Red Oak’s automated approach to detecting Outside Business Activities (OBAs)",
+    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Case study: Why automating fund verification is the new standard for Client Lifecycle Management (CLM) providers",
+    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Case study: How a large US bank re-checks the businesses on its book against the secretary of state",
+    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The practical design is layered: try deterministic matches first, score the rest probabilistically, auto-merge only above a high threshold, and send the middle band to a human with the evidence attached. That review step is where ambiguous cases like parents and subsidiaries get resolved correctly.",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Illustrative example: the KYC record from the top of this guide against the subsidiary",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Setting thresholds by use case",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Thresholds are set per use case: a sanctions check tolerates fewer false negatives than a marketing list.",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "07A Worked Example",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Illustrative example · fictitious company",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Deterministic matching uses exact rules, for example the same registration number and jurisdiction means the same company. Probabilistic matching combines several partial signals, such as name similarity, address, officers and domain, into a score and compares it with thresholds. Good systems apply deterministic rules first and score the rest.",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Typical examples include:",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In rare cases, legal entities can change their name. However, official government registration numbers usually remain constant.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "in risk profiles. For example, if a company’s address moves to a high-risk area, the compliance team can quickly re-evaluate the entity’s risk.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Entity Verification Case Study Compendium",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Case study: How a large US bank re-checks the businesses on its book against the secretary of state",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Case study: Why automating fund verification is the new standard for Client Lifecycle Management (CLM) providers",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Strip legal-form suffixes, punctuation and case; transliterate scripts; expand common abbreviations. Normalised strings are used only to compare. The names as stated in sources are kept. See",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A unique identifier that clearly refers to the same individual in both records: for example an individual's CRD number (the CRD system holds the registration records of individuals associated with broker-dealers, and investment adviser representatives are registered through it), or a unique canonical identifier issued by the source for that individual.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Where the evidence is insufficient or conflicting, the records stay separate. Records are never merged to make a profile look more complete. Ambiguous cases with a high impact, such as a senior decision-maker at an allocator, go to research review before any merge, and the review is recorded under the validation rules of the",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "If evidence shows a merge was wrong (for example a filing showing two distinct entities behind one identifier assignment), the merge is reversed under 5.9 and the reason is recorded.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "10. Edge cases",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "11. Worked examples",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 1: two pension systems sharing a domain family (illustrative).",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 2: a fund and its adviser.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 3: a rename.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 4: an acquisition.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 5: a family group.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 6: a high similarity score.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 7: duplicate vs sibling.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "First publication. Establishes the separation of identity, relation and role; the merge rule; the treatment of signals as relation candidates; the limits on deterministic and probabilistic matching; reversible merges; the no-family-sum rule; temporal rules for renames, mergers and acquisitions; and worked examples.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "If the API can’t return beneficial ownership structures where published, it’s incomplete for compliance use cases.",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". Bring the jurisdictions, identifier types, approximate record count and a description of the ambiguous cases your team needs to resolve. Check",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Registry identifiers are unique codes assigned to companies by government authorities at the time of incorporation. Examples include Company Registration Numbers (UK), EINs (US), Handelsregisternummer (Germany), and CNPJ (Brazil). They don’t change when a company rebrands and are unique within their jurisdiction.",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Deterministic matching using a registration number and jurisdiction code achieves near-perfect accuracy (~99.9%). Probabilistic matching based on company names typically achieves 60–95% accuracy depending on data quality, and requires confidence thresholds and manual review for borderline cases.",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "pull filings from every jurisdiction (plus SEC, tax, and licensing data).",
+    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", and every field links back to its official filing. That provenance isn’t a nice-to-have; auditors demand it, regulators expect it, and machine-learning teams need it for training sets.",
+    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "merges two different companies: one company's insolvency or adverse filing is attributed to the wrong counterparty, and decisions get made on someone else's data.",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Resolve each legal entity, then link them through ownership filings",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "resolved entities change status, names, officers and owners. Watch the register and re-resolve when a material filing appears, with",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Deduplication solves the row; linkage solves the roll-up. Once each record points at the right legal entity, ownership filings connect subsidiaries to parents, so exposure, spend or risk can be totalled at group level. Under OFAC's 50 Percent Rule, set out in",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "the subsidiary and parent are linked through the shareholder filing, and both are monitored for status, officer and ownership changes.",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Continuously, if possible. In the UK alone, 801,864 companies were incorporated and 726,735 dissolved in the year to March 2025. Names, statuses, officers and owners change, so resolved records should be monitored against the register and re-resolved when a material filing appears.",
+    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Filings such as annual reports, corporate bylaws, or statements of control.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Secondary identifiers often come from filings or user forms. Their quality and consistency vary greatly.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Check if the matched records align on secondary attributes—do the addresses, operational details, or official filings match?",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5.3 Regulatory filings and audits",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "– like addresses and corporate filings – are vital. They add context that strengthens risk assessments and reveals hidden links.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The question \"is this the same entity?\". Answered by a registry identifier or by a filing naming both as one.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "No public IRS register among the sources cited; taken from a filing that states it",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4.2 Filings that establish identity.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A registry identifier retrieved from the issuing body's own system (the Global LEI Index, EDGAR, BrokerCheck or IAPD, SIRENE, the Companies House register), or from a filing on a regulator's system that states it, has origin REGULATORY_PUBLIC_RECORD and derivation OBSERVED.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "a filing or registry record names both as one entity (4.2).",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Every merge records the surviving record, the absorbed record, the identifier or filing that justified it, the actor and the date. The absorbed record's identifier is kept and resolves to the surviving record. A merge with no recorded justifying identifier or filing is a defect. Any merge can be undone: the unmerge restores both records, and each claim returns to the record its evidence supports.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Filing or registry record naming both as one entity, or listing both identifiers as one filer's own",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Kept separate, not merged; identity only if a register or filing links both to one entity",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "If evidence shows a merge was wrong (for example a filing showing two distinct entities behind one identifier assignment), the merge is reversed under 5.9 and the reason is recorded.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Private family entities, foreign entities outside accessible registers and informal groups may carry none. Their records are kept separate, related where evidence supports it, and merged only when an identifier or naming filing appears. The correct number of merges without such evidence is zero.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Where an identifier identifies a tax account or a filer rather than a legal entity, a shared identifier establishes that the records share that account or filer. Identity of the legal entities then needs an identifier of legal-entity scope or a naming filing.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Rebrands without a filing.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Classic probabilistic record linkage accepts pairs in the upper weight band as links (Fellegi and Sunter, 1969). This methodology does not: it merges only on registry identifiers or naming filings, keeps every merge reversible, and records all other connections as typed, dated and sourced relations.",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Internal Revenue Service, Rev. 2-2014 (the revision hosted at irs.gov/pub/irs-pdf and linked from the IRS EIN page, reviewed 2026-07-17)",
+    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A single business can show up in a national registry under its formal legal name, in a regulatory filing under an abbreviated version, on its own website under a trading name, and in a commercial database under yet another variation. Without a way to recognize that all of those records describe the same legal entity, \"company data\" ends up fragmented into duplicates that don't talk to each other.",
+    "url": "https://www.techsalerator.com/post/entity-resolution-explained-matching-company-records-across-global-registries",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Entity resolution is the process that fixes this: matching records across registries, filings, and commercial sources to confirm they represent one company, then linking them under a single identifier.",
+    "url": "https://www.techsalerator.com/post/entity-resolution-explained-matching-company-records-across-global-registries",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Filing history and incorporation date",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Zephira sources company data directly from government registries worldwide. Not scraped. Not aggregated from third-party datasets. Every data point links back to its official filing.",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "How to Match the Same Business Across Multiple Data Sources",
@@ -240,456 +686,10 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "pull filings from every jurisdiction (plus SEC, tax, and licensing data).",
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", and every field links back to its official filing. That provenance isn’t a nice-to-have; auditors demand it, regulators expect it, and machine-learning teams need it for training sets.",
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "merges two different companies: one company's insolvency or adverse filing is attributed to the wrong counterparty, and decisions get made on someone else's data.",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Resolve each legal entity, then link them through ownership filings",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "resolved entities change status, names, officers and owners. Watch the register and re-resolve when a material filing appears, with",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Deduplication solves the row; linkage solves the roll-up. Once each record points at the right legal entity, ownership filings connect subsidiaries to parents, so exposure, spend or risk can be totalled at group level. Under OFAC's 50 Percent Rule, set out in",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "the subsidiary and parent are linked through the shareholder filing, and both are monitored for status, officer and ownership changes.",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Continuously, if possible. In the UK alone, 801,864 companies were incorporated and 726,735 dissolved in the year to March 2025. Names, statuses, officers and owners change, so resolved records should be monitored against the register and re-resolved when a material filing appears.",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Filings such as annual reports, corporate bylaws, or statements of control.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Secondary identifiers often come from filings or user forms. Their quality and consistency vary greatly.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Check if the matched records align on secondary attributes—do the addresses, operational details, or official filings match?",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "5.3 Regulatory filings and audits",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "– like addresses and corporate filings – are vital. They add context that strengthens risk assessments and reveals hidden links.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The question \"is this the same entity?\". Answered by a registry identifier or by a filing naming both as one.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "No public IRS register among the sources cited; taken from a filing that states it",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4.2 Filings that establish identity.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A registry identifier retrieved from the issuing body's own system (the Global LEI Index, EDGAR, BrokerCheck or IAPD, SIRENE, the Companies House register), or from a filing on a regulator's system that states it, has origin REGULATORY_PUBLIC_RECORD and derivation OBSERVED.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "a filing or registry record names both as one entity (4.2).",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Every merge records the surviving record, the absorbed record, the identifier or filing that justified it, the actor and the date. The absorbed record's identifier is kept and resolves to the surviving record. A merge with no recorded justifying identifier or filing is a defect. Any merge can be undone: the unmerge restores both records, and each claim returns to the record its evidence supports.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Filing or registry record naming both as one entity, or listing both identifiers as one filer's own",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Kept separate, not merged; identity only if a register or filing links both to one entity",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "If evidence shows a merge was wrong (for example a filing showing two distinct entities behind one identifier assignment), the merge is reversed under 5.9 and the reason is recorded.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Private family entities, foreign entities outside accessible registers and informal groups may carry none. Their records are kept separate, related where evidence supports it, and merged only when an identifier or naming filing appears. The correct number of merges without such evidence is zero.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Where an identifier identifies a tax account or a filer rather than a legal entity, a shared identifier establishes that the records share that account or filer. Identity of the legal entities then needs an identifier of legal-entity scope or a naming filing.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Rebrands without a filing.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Classic probabilistic record linkage accepts pairs in the upper weight band as links (Fellegi and Sunter, 1969). This methodology does not: it merges only on registry identifiers or naming filings, keeps every merge reversible, and records all other connections as typed, dated and sourced relations.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Internal Revenue Service, Rev. 2-2014 (the revision hosted at irs.gov/pub/irs-pdf and linked from the IRS EIN page, reviewed 2026-07-17)",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A single business can show up in a national registry under its formal legal name, in a regulatory filing under an abbreviated version, on its own website under a trading name, and in a commercial database under yet another variation. Without a way to recognize that all of those records describe the same legal entity, \"company data\" ends up fragmented into duplicates that don't talk to each other.",
-    "url": "https://www.techsalerator.com/post/entity-resolution-explained-matching-company-records-across-global-registries",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Entity resolution is the process that fixes this: matching records across registries, filings, and commercial sources to confirm they represent one company, then linking them under a single identifier.",
-    "url": "https://www.techsalerator.com/post/entity-resolution-explained-matching-company-records-across-global-registries",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Filing history and incorporation date",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Zephira sources company data directly from government registries worldwide. Not scraped. Not aggregated from third-party datasets. Every data point links back to its official filing.",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Entity resolution turns those ambiguous records into a relationship decision. The goal is not to maximize the number of matches; it is to create links that are defensible for the business use case.",
-    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Company, DBA or branch: three matching examples",
-    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The examples below are fictional. First decide whether your reporting row represents a legal entity, trading name, location or customer account. A relationship between records does not always mean the records should be merged.",
-    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Case study: Red Oak’s automated approach to detecting Outside Business Activities (OBAs)",
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Case study: Why automating fund verification is the new standard for Client Lifecycle Management (CLM) providers",
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Case study: How a large US bank re-checks the businesses on its book against the secretary of state",
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The practical design is layered: try deterministic matches first, score the rest probabilistically, auto-merge only above a high threshold, and send the middle band to a human with the evidence attached. That review step is where ambiguous cases like parents and subsidiaries get resolved correctly.",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Illustrative example: the KYC record from the top of this guide against the subsidiary",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Setting thresholds by use case",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Thresholds are set per use case: a sanctions check tolerates fewer false negatives than a marketing list.",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "07A Worked Example",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Illustrative example · fictitious company",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Deterministic matching uses exact rules, for example the same registration number and jurisdiction means the same company. Probabilistic matching combines several partial signals, such as name similarity, address, officers and domain, into a score and compares it with thresholds. Good systems apply deterministic rules first and score the rest.",
-    "url": "https://www.globaldatabase.com/company-entity-resolution-how-to-match-legal-entities-globally-200-countries",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Typical examples include:",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In rare cases, legal entities can change their name. However, official government registration numbers usually remain constant.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "in risk profiles. For example, if a company’s address moves to a high-risk area, the compliance team can quickly re-evaluate the entity’s risk.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Entity Verification Case Study Compendium",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Case study: How a large US bank re-checks the businesses on its book against the secretary of state",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Case study: Why automating fund verification is the new standard for Client Lifecycle Management (CLM) providers",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Strip legal-form suffixes, punctuation and case; transliterate scripts; expand common abbreviations. Normalised strings are used only to compare. The names as stated in sources are kept. See",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A unique identifier that clearly refers to the same individual in both records: for example an individual's CRD number (the CRD system holds the registration records of individuals associated with broker-dealers, and investment adviser representatives are registered through it), or a unique canonical identifier issued by the source for that individual.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Where the evidence is insufficient or conflicting, the records stay separate. Records are never merged to make a profile look more complete. Ambiguous cases with a high impact, such as a senior decision-maker at an allocator, go to research review before any merge, and the review is recorded under the validation rules of the",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "If evidence shows a merge was wrong (for example a filing showing two distinct entities behind one identifier assignment), the merge is reversed under 5.9 and the reason is recorded.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "10. Edge cases",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "11. Worked examples",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 1: two pension systems sharing a domain family (illustrative).",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 2: a fund and its adviser.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 3: a rename.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 4: an acquisition.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 5: a family group.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 6: a high similarity score.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 7: duplicate vs sibling.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "First publication. Establishes the separation of identity, relation and role; the merge rule; the treatment of signals as relation candidates; the limits on deterministic and probabilistic matching; reversible merges; the no-family-sum rule; temporal rules for renames, mergers and acquisitions; and worked examples.",
-    "url": "https://altss.com/knowledge-center/frameworks/entity-resolution-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "If the API can’t return beneficial ownership structures where published, it’s incomplete for compliance use cases.",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". Bring the jurisdictions, identifier types, approximate record count and a description of the ambiguous cases your team needs to resolve. Check",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Registry identifiers are unique codes assigned to companies by government authorities at the time of incorporation. Examples include Company Registration Numbers (UK), EINs (US), Handelsregisternummer (Germany), and CNPJ (Brazil). They don’t change when a company rebrands and are unique within their jurisdiction.",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Deterministic matching using a registration number and jurisdiction code achieves near-perfect accuracy (~99.9%). Probabilistic matching based on company names typically achieves 60–95% accuracy depending on data quality, and requires confidence thresholds and manual review for borderline cases.",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "For DBAs across jurisdictions, check identifier issuer, registry coverage, source dates and whether parent-child and alias relationships are stored separately from duplicates. Request exportable evidence, a review queue, rule versioning and a way to reverse mistaken links. Provider suitability must be established on your data; this guide does not rank vendors.",
-    "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "you can reliably collapse duplicates. No matter how rich your datasets or how cutting-edge your graph database, if you match “Acme Holdings LLC” (parent) to “Acme Corp Ltd” (subsidiary) by mistake, your risk scores, supply-chain exposure, and ESG metrics all fall like dominoes. Entity Resolution is the hinge on which the entire narrative, and any real-world compliance program, turns.",
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Many US states still hide officers, and only a slice of businesses carry LEIs. Bias can creep into machine-learning matches, and survivorship rules require human oversight. Finally, if your downstream teams ignore the golden source and keep editing records locally, duplicates will creep back. Entity resolution is a",
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Dates can change in format or have mistakes, but they typically reflect a consistent historical fact about the entity.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "Revenue and employee estimates",
     "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "Frequently Asked Questions - California Secretary of StateEntity Resolution Explained: Matching Company Records Across ...Entity Resolution Without Fuzzy Matching: How Registry ...Tracking Entity Name Changes Across State SOS DatabasesHow to Verify a Business Was Dissolved & Get ProofTrack Entity Name Changes Through SOS Records — A business entity can be formed in California online at bizfileOnli",
-    "url": "https://www.sos.ca.gov/business-programs/business-entities/faqs",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
@@ -698,16 +698,6 @@
  "figures": {},
  "checked": {
   "pass3": [
-   {
-    "url": "https://note.com/ichi_twnovel/n/n6451222506bb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/aozora7kumo7kaze/n/n779f261b24a6",
-    "status": "ok",
-    "method": "http"
-   },
    {
     "url": "https://note.com/sr_mako/n/n611995af6f74",
     "status": "ok",
@@ -719,7 +709,12 @@
     "method": "browser"
    },
    {
-    "url": "https://note.com/sai_note2222/n/n3455c961f865",
+    "url": "https://note.com/anomaly_inc/n/n6d00441f4ed8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/houjinbase/n/n3453fdaa031d",
     "status": "ok",
     "method": "http"
    },
@@ -729,37 +724,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/real_ram9758/n/n52ba2cf56d2e?sub_rt=share_pb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stande.jp/blog/3points-data-management",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.hitodeki.com/column/index.php",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://houmukyoku.moj.go.jp/shizuoka/page000001_00253.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://legal-gpt.com/head-office-trade-name-real-estate-registration/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "http://www.yasuda-shugo-office.com/category10/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://houmukyoku.moj.go.jp/homu/COMMERCE_11-1.html",
+    "url": "https://note.com/sai_note2222/n/n3455c961f865",
     "status": "ok",
     "method": "http"
    },
@@ -769,69 +734,54 @@
     "method": "http"
    },
    {
-    "url": "https://www.meinanlegalconsulting.jp/service/corporatebusiness-6/",
+    "url": "https://biz.moneyforward.com/establish/basic/86296/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nagisacorporation.com/column/224/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E7%B5%84%E7%B9%94%E5%86%8D%E7%B7%A8/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%81%8B%E3%82%89%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E5%A4%89%E6%9B%B4/",
+    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/establish/basic/76291/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.office-yoshida.net/column/column_028.htm",
+    "url": "https://bango-api.jp/guides/nayose/houjin-bangou-nayose",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.moj.go.jp/MINJI/MINJI50/minji50-01.html",
+    "url": "https://gomumari.com/knowledge/houjin-bangou-nayose/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.kaisan-kaisya.com/15826779980155",
+    "url": "https://salesnow.jp/media/124/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://corporate.ai-con.lawyer/articles/basic-knowledge/57",
+    "url": "https://innovel.jp/sales-glossary-record-matching/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.yano-office.com/company-registration-of-alteration/registration02/",
+    "url": "https://corpsta.com/blog/025-what-is-name-aggregation/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shiodome.co.jp/js/blog/3957",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.houjin-bangou.nta.go.jp/sp/oshirase/r08/r081023.html",
+    "url": "https://companydata.com/blog/entity-resolution/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cdp.com/glossary/entity-resolution/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://winpure.com/identity-resolution-vs-entity-resolution-what-is-the-difference/",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
@@ -839,12 +789,22 @@
     "method": "http"
    },
    {
-    "url": "https://senzing.com/what-is-entity-resolution/",
+    "url": "https://entitycheck.org/resources/dissolved/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sheshbabu.com/posts/entity-resolution-challenges/",
+    "url": "https://investorreadycapital.com/news-insights/how-should-founders-handle-a-convertible-note-when-the-investor-entity-has-dissolved-merged-or-changed-its-legal-name",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proofofgoodstanding.com/learn/track-entity-name-changes-through-sos-records",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://entitysearch.us/resources/dissolved/",
     "status": "ok",
     "method": "http"
    }
@@ -854,130 +814,13 @@
   {
    "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 site:note.com",
    "results": [
-    "https://note.com/ichi_twnovel/n/n6451222506bb",
-    "https://note.com/aozora7kumo7kaze/n/n779f261b24a6",
     "https://note.com/sr_mako/n/n611995af6f74",
     "https://note.com/kanai_sho/n/nff1ff5d30eac",
-    "https://note.com/sai_note2222/n/n3455c961f865",
+    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
     "https://note.com/vigilena/n/n588eb2ad97bd",
-    "https://note.com/houjinbase/n/n3453fdaa031d",
-    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
-    "https://note.com/jitsumu_seiri/n/n474d6d033f75"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 note",
-   "results": [
-    "https://note.com/sr_mako/n/n611995af6f74",
-    "https://note.com/real_ram9758/n/n52ba2cf56d2e?sub_rt=share_pb",
-    "https://www.stande.jp/blog/3points-data-management",
-    "https://www.hitodeki.com/column/index.php",
-    "https://houmukyoku.moj.go.jp/shizuoka/page000001_00253.pdf",
-    "https://legal-gpt.com/head-office-trade-name-real-estate-registration/",
-    "http://www.yasuda-shugo-office.com/category10/",
-    "https://shiodome.co.jp/js/blog/3957",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E7%B5%84%E7%B9%94%E5%86%8D%E7%B7%A8/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%81%8B%E3%82%89%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E5%A4%89%E6%9B%B4/",
-    "https://homare.tax/company-name-change-procedures/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 やり方",
-   "results": [
-    "https://houmukyoku.moj.go.jp/homu/COMMERCE_11-1.html",
-    "https://www.asakonet.co.jp/column/detail-7293/company-name-change-procedures-registration-flow/",
-    "https://www.meinanlegalconsulting.jp/service/corporatebusiness-6/",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E7%B5%84%E7%B9%94%E5%86%8D%E7%B7%A8/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%81%8B%E3%82%89%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E5%A4%89%E6%9B%B4/",
-    "https://biz.moneyforward.com/establish/basic/76291/",
-    "https://www.office-yoshida.net/column/column_028.htm",
-    "https://www.kaisan-kaisya.com/15826779980155",
-    "https://www.houjin-bangou.nta.go.jp/tetsuzuki/henko/index.html",
-    "https://www.jetro.go.jp/invest/setting_up/section1/page7.html",
-    "https://salesnow.jp/media/124/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 事例",
-   "results": [
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E7%B5%84%E7%B9%94%E5%86%8D%E7%B7%A8/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%81%8B%E3%82%89%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E5%A4%89%E6%9B%B4/",
-    "https://www.moj.go.jp/MINJI/MINJI50/minji50-01.html",
-    "https://www.office-yoshida.net/column/column_028.htm",
-    "https://www.amazon.co.jp/%E4%BA%8B%E4%BE%8B%E8%A7%A3%E8%AA%AC-%E6%B3%89%E6%B0%B4%E6%82%9F-ebook/dp/B096YZQKNC",
-    "https://www.kaisan-kaisya.com/15826779980155",
-    "https://corporate.ai-con.lawyer/articles/basic-knowledge/57",
-    "https://www.yano-office.com/company-registration-of-alteration/registration02/",
-    "https://shiodome.co.jp/js/blog/3957",
-    "https://www.houjin-bangou.nta.go.jp/sp/oshirase/r08/r081023.html",
-    "https://nagisacorporation.com/column/224/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "company entity resolution registry identifiers name changes branches dissolved",
-   "results": [
-    "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
-    "https://cdp.com/glossary/entity-resolution/",
-    "https://winpure.com/identity-resolution-vs-entity-resolution-what-is-the-difference/",
-    "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
-    "https://senzing.com/what-is-entity-resolution/",
-    "https://www.sheshbabu.com/posts/entity-resolution-challenges/",
-    "https://www.sigma360.com/how-entity-resolution-solves-for-rapidly-growing-risk-data-challenges/",
-    "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "https://companydata.com/blog/entity-resolution/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "site:note.com 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務",
-   "results": [
-    "https://note.com/ichi_twnovel/n/n6451222506bb",
-    "https://note.com/sr_mako/n/n611995af6f74",
-    "https://note.com/kanai_sho/n/nff1ff5d30eac",
-    "https://note.com/houjinbase/n/n3453fdaa031d",
     "https://note.com/sai_note2222/n/n3455c961f865",
-    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
-    "https://note.com/yorozu_review/n/n9fa6c9287f13",
-    "https://note.com/vigilena/n/n588eb2ad97bd"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "site:x.com 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務",
-   "results": [
-    "https://x.com/e_patent/status/2037752844573606155",
-    "https://x.com/oribe_pat/status/2083674134421090398",
-    "https://x.com/hiroaki_kosaki/status/2091792919204384807",
-    "https://x.com/hiroaki_kosaki/status/1882623383323693298",
-    "https://x.com/hiroaki_kosaki/status/2092169711207473457",
-    "https://x.com/megumi_voiq/status/2120723687208870366",
-    "https://x.com/ai_migite_log/status/2118180190157496549"
+    "https://note.com/sakaimisato/n/nf27719c00e5e"
    ],
    "engines": [
     "ddgs:google"
@@ -985,15 +828,79 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務",
+   "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 note",
    "results": [
-    "https://www.linkedin.com/in/eliana-moreno-809b0b15",
-    "https://jp.linkedin.com/in/宜範-伊藤-342995137",
-    "https://jp.linkedin.com/posts/takahiko-nishida-35899838_取引先の一覧を2つのシステムで突き合わせる前に確かめる4点を公開する-claude-activity-7493199656081096705-zUpz",
-    "https://www.linkedin.com/posts/ntt-com-online_2025128開催セミナー名寄せの本質と実践-mdm実務者のための再入門-activity-7277261975917621250-eVin",
-    "https://jp.linkedin.com/posts/yutaro-endo_hubspotの名寄せと重複レコード統合マージで戻せないものと統合ルールの決め方-activity-7521394164933120000-uut9",
-    "https://jp.linkedin.com/posts/fourglobe_line通知メッセージの電話番号名寄せと誤配信同一人物の重複登録番号再利用に備-activity-7521772571638366208-BJVI",
-    "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7"
+    "https://www.asakonet.co.jp/column/detail-7293/company-name-change-procedures-registration-flow/",
+    "https://biz.moneyforward.com/establish/basic/86296/",
+    "https://nagisacorporation.com/column/224/",
+    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "https://bango-api.jp/guides/nayose/houjin-bangou-nayose",
+    "https://gomumari.com/knowledge/houjin-bangou-nayose/",
+    "https://houritsumado.com/company-name-change-guide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 やり方",
+   "results": [
+    "https://salesnow.jp/media/124/",
+    "https://biz.moneyforward.com/establish/basic/86296/",
+    "https://innovel.jp/sales-glossary-record-matching/",
+    "https://nagisacorporation.com/column/224/",
+    "https://bango-api.jp/guides/nayose/houjin-bangou-nayose",
+    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "https://corpsta.com/blog/025-what-is-name-aggregation/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 事例",
+   "results": [
+    "https://biz.moneyforward.com/establish/basic/86296/",
+    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "https://nagisacorporation.com/column/224/",
+    "https://bango-api.jp/guides/nayose/houjin-bangou-nayose",
+    "https://gomumari.com/knowledge/houjin-bangou-nayose/",
+    "https://corpsta.com/blog/025-what-is-name-aggregation/",
+    "https://jp.sansan.com/media/aggregation-of-names/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "company entity resolution registry identifiers name changes branches dissolved",
+   "results": [
+    "https://companydata.com/blog/entity-resolution/",
+    "https://aiscrapinglab.com/blogs/entity-resolution-business-data-without-overmerging",
+    "https://entitycheck.org/resources/dissolved/",
+    "https://investorreadycapital.com/news-insights/how-should-founders-handle-a-convertible-note-when-the-investor-entity-has-dissolved-merged-or-changed-its-legal-name",
+    "https://www.proofofgoodstanding.com/learn/track-entity-name-changes-through-sos-records",
+    "https://entitysearch.us/resources/dissolved/",
+    "https://www.techsalerator.com/post/entity-resolution-explained-matching-company-records-across-global-registries"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務",
+   "results": [
+    "https://note.com/sr_mako/n/n611995af6f74",
+    "https://note.com/kanai_sho/n/nff1ff5d30eac",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://note.com/anomaly_inc/n/n6d00441f4ed8",
+    "https://note.com/vigilena/n/n588eb2ad97bd",
+    "https://note.com/sai_note2222/n/n3455c961f865",
+    "https://note.com/jitsumu_seiri/n/n474d6d033f75"
    ],
    "engines": [
     "ddgs:bing"
@@ -1001,15 +908,37 @@
    "n_hits": 7
   },
   {
+   "query": "site:x.com 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務",
+   "results": [
+    "https://x.com/hitodeki_com/status/2127964723895496827",
+    "https://x.com/e_patent/status/2037752844573606155",
+    "https://x.com/oribe_pat/status/2083674134421090398",
+    "https://x.com/hiroaki_kosaki/status/1882623383323693298",
+    "https://x.com/hiroaki_kosaki/status/2091792919204384807",
+    "https://x.com/hiroaki_kosaki/status/2092169711207473457",
+    "https://x.com/masa_pika/status/2119975256568029323"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
    "query": "site:facebook.com 会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務",
    "results": [
     "https://www.facebook.com/anozaki/posts/結構な企業がこの4月で社名変更します特許分析を行うときの-名寄せ-に注意が必要-qid10-03-05/26968266356124553/",
     "https://www.facebook.com/gvacorporate/posts/会社の商号変更社名変更における株主総会議事録の書き方という記事を掲載しました-商号変更-社名変更-株主総会議事録/1145342772929704/",
+    "https://www.facebook.com/ash.institute.co.ltd/photos/社名変更のお知らせこのたび弊社は車関連の事業から一切足を洗い今後はスタイリッシュな足湯の開発に取り組むこととし社名も株式会社あしゆインスティテユートと改名し法務/1136362531621882/",
     "https://www.facebook.com/HakusanInc/posts/社名変更本社登記移転および子会社合併のご案内謹啓-時下ますますご清栄のこととお慶び申し上げます平素は格別のご高配を賜り厚く御礼申し上げますさて-弊社は１０月１日/1150145435033016/",
-    "https://www.facebook.com/imaibuturyu/posts/5月末に社名変更をし決算奮闘中です決算を機に社名変更したのですが余りに実務の忙しさと定款変更などの業務と銀行取引先への案内でーーーもうこんな時間だｰｰhp-up/1521825671378865/",
     "https://www.facebook.com/100057489668461/posts/備忘録ノートその3登記の現場改め消滅会社被合併会社の会社法人等番号についてa登記上の抵当権者a商号変更b合併1抵当権抹消の前提として合併による抵当権移転が必要2/1887009914769829/",
-    "https://www.facebook.com/toyonakashihoshoshi/posts/会社の解散と清算人の登記前提として住所変更登記は必要か/692634228260559/",
-    "https://www.facebook.com/shimadakyoiku/posts/解散始末記第２部７法務局で解散登記と清算人選任登記-会社関係で登記という作業は今までにも何回かやったことがある初めて行ったのは会社を設立した平成６年１９９４年だ/1431481305433371/"
+    "https://www.facebook.com/tokyoaoyamashihoshoshi/posts/合同会社の設立組織変更解散登記-先月下旬から今月初めにかけて合同会社の法人格自体かかわるこれらの手続きを立て続けにご依頼ただき登記申請手続きを行わせていただいて/984919003336145/",
+    "https://www.facebook.com/kensuke.murai.39/videos/重要休眠会社のみなし解散今年も始まりました️2026年10月15日法務省による休眠会社等の整理作業が始まりました最後の登記から12年以上経過した株式会社などが対/4711393222424481/"
    ],
    "engines": [
     "ddgs:bing"
@@ -1019,64 +948,54 @@
   {
    "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 note 社長",
    "results": [
-    "https://note.com/sr_mako/n/n611995af6f74",
-    "https://note.com/real_ram9758/n/n52ba2cf56d2e?sub_rt=share_pb",
-    "https://www.hitodeki.com/column/index.php",
-    "https://note.com/koshimizu_haruka/n/n447663b7e925",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E7%B5%84%E7%B9%94%E5%86%8D%E7%B7%A8/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%81%8B%E3%82%89%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E5%A4%89%E6%9B%B4/",
-    "https://shiodome.co.jp/js/blog/3957",
-    "https://www.kaisan-kaisya.com/17641346670972",
-    "https://houmukyoku.moj.go.jp/shizuoka/page000001_00253.pdf",
-    "https://shiho-yoshida.com/service/registration/",
-    "https://nagisacorporation.com/column/224/"
+    "https://www.asakonet.co.jp/column/detail-7293/company-name-change-procedures-registration-flow/",
+    "https://innovel.jp/sales-glossary-record-matching/",
+    "https://nagisacorporation.com/column/224/",
+    "https://bango-api.jp/guides/nayose/houjin-bangou-nayose",
+    "https://gomumari.com/knowledge/houjin-bangou-nayose/",
+    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "https://corpsta.com/blog/025-what-is-name-aggregation/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "会社の名寄せ（登記番号・社名変更・支店・解散会社）の実務 X 投稿",
    "results": [
-    "https://note.com/sr_mako/n/n611995af6f74",
-    "https://houmukyoku.moj.go.jp/homu/COMMERCE_11-1.html",
-    "https://www.houjin-bangou.nta.go.jp/sp/oshirase/r08/r081023.html",
-    "https://www.asakonet.co.jp/column/detail-7293/company-name-change-procedures-registration-flow/",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E7%B5%84%E7%B9%94%E5%86%8D%E7%B7%A8/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%81%8B%E3%82%89%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E5%A4%89%E6%9B%B4/",
-    "https://www.s-nagoyaka.com/2016/02/08/%E8%A7%A3%E6%95%A3%E7%99%BB%E8%A8%98-%E6%B8%85%E7%AE%97%E7%B5%90%E4%BA%86%E7%99%BB%E8%A8%98%E3%81%A8%E6%94%AF%E5%BA%97%E3%81%AE%E7%99%BB%E8%A8%98/",
-    "https://shigyo-ai.com/column/minashi-kaisan-todoke",
-    "https://www.office-yoshida.net/column/column_028.htm",
-    "https://cloudpartners.jp/media/guides/company-change/company-change-manual.pdf?v=32623efcd2"
+    "https://s-kawauchi.com/knowledge/【司法書士が解説】社名変更（商号変更）の際に/",
+    "https://innovel.jp/sales-glossary-record-matching/",
+    "https://nagisacorporation.com/column/224/",
+    "https://bango-api.jp/guides/nayose/houjin-bangou-nayose",
+    "https://gomumari.com/knowledge/houjin-bangou-nayose/",
+    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "https://corpsta.com/blog/025-what-is-name-aggregation/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "company entity resolution registry identifiers name changes branches dissolved site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/online-company-registration-turkey-turkey-company-registry-qpcpf",
-    "https://www.linkedin.com/posts/sovandeth-toch_a-company-in-cambodia-may-close-due-to-financial-activity-7406617202021273600-YC6c",
-    "https://www.linkedin.com/pulse/irruption-new-business-form-which-promises-corporate-argentina",
-    "https://md.linkedin.com/in/nicolae-buldumac-43a8a910a",
-    "https://www.linkedin.com/pulse/key-changes-uaes-federal-decree-law-10-2025-amluae-vwqqf",
-    "https://uk.linkedin.com/in/jackson-torchia-2b4227157",
-    "https://www.linkedin.com/in/mollyobrien67",
-    "https://www.linkedin.com/posts/arnold-kasalwe-ca-zm_zambia-revenue-authority-v-nestle-zambia-activity-7367293926216568834-HwWq",
-    "https://www.linkedin.com/posts/hemailrashid_thecompaniesact1994-plc-privateltd-activity-7395441068504363008-jMAE",
-    "https://de.linkedin.com/in/stephen-harrison"
+    "https://www.linkedin.com/posts/opencorporates_entityresolution-identifiers-activity-7292209431256154114-TzO8",
+    "https://id.linkedin.com/pulse/harness-power-entity-resolution-qualytics-qualyticsinc-hwhfe?tl=id",
+    "https://pe.linkedin.com/pulse/company-restoration-reviving-your-dissolved-acduc",
+    "https://pr.linkedin.com/company/signature-resolution",
+    "https://www.linkedin.com/posts/zephira-ai_dataquality-entityresolution-kyb-activity-7429464593590030336-wOqP",
+    "https://www.linkedin.com/pulse/dissolution-company-naman-arora",
+    "https://www.linkedin.com/pulse/how-should-founders-handle-convertible-note-when-investor-levitz-midtc"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 17,
+ "runs": 18,
  "first_researched_at": "2026-11-06T02:52:21.796239+00:00"
 }

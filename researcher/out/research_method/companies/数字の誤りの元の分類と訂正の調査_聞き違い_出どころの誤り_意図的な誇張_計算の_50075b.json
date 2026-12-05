@@ -8,7 +8,7 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T18:57:23.825309+00:00",
+ "researched_at": "2026-12-05T03:40:20.287863+00:00",
  "evidence": {
   "失敗・落とし穴": [
    {
@@ -43,17 +43,12 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/reading_monkey/n/n46465d39b6fa",
+    "url": "https://note.com/suzukusa/n/n083d393b24af",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://note.com/keisemi/n/na16fa9657bbb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/paguinu/n/n9554f7ca3c71",
     "status": "ok",
     "method": "http"
    },
@@ -68,7 +63,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/reading_monkey/n/n1ec94596a997",
+    "url": "https://note.com/mindfulflowlife/n/n7597437087f4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/prsalon/n/n3992aab4dd60",
     "status": "ok",
     "method": "http"
    },
@@ -83,17 +83,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/suzukusa/n/n083d393b24af",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E8%AA%A4%E3%82%8A%E8%A8%82%E6%AD%A3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/kyohei_horiguchi/n/n3c91b7c22db0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/monch8ch/n/n8b411a5ab64f",
     "status": "ok",
     "method": "http"
    },
@@ -103,12 +98,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.nexty-ele.com/technical-column/hamming_code/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cn.chiba-u.jp/story_240219/",
+    "url": "https://datacrew-inc.com/column/data-preprocessing-checklist-numbers-dont-match-analysis/",
     "status": "ok",
     "method": "http"
    },
@@ -118,27 +108,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.marubun.co.jp/technicalsquare/42559/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.math.kindai.ac.jp/laboratory/chinen/fugou_f/fugou.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sukyojuku.com/joho1-ayamari-kenshutsu/",
+    "url": "https://www.chiseki.go.jp/info/images/%E5%9B%BD%E5%9C%9F%E8%AA%BF%E6%9F%BB%E4%BA%8B%E6%A5%AD%E4%BA%8B%E5%8B%99%E5%8F%96%E6%89%B1%E8%A6%81%E9%A0%98.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://www.kumamoto-wako.co.jp/archives/296",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/kikatu/result-3.html",
+    "url": "https://www.marubun.co.jp/technicalsquare/42559/",
     "status": "ok",
     "method": "http"
    },
@@ -148,27 +128,52 @@
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/001078162.pdf",
+    "url": "https://www.i-glocal.com/report/82357892359237/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000634889.pdf",
+    "url": "https://digitalkodomo.jp/kids-study/tanoshii/toukei/c/h-fraud.html",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://infravis.dev/article/error-detection/",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keyence.co.jp/ss/products/autoid/codereader/basic2d_qr.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.legalontech.com/jp/media/contract-correction",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.niph.go.jp/soshiki/07shougai/datakatsuyou/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ai-portalize.com/apps/number-crosscheck",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://www.mediaethicsmagazine.com/index.php/browse-back-issues/138-spring-2007/2923347-how-complete-are-newspaper-corrections-an-analysis-of-the-2005-qregret-the-errorq-compilation",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://niemanreports.org/correcting-the-errors-of-our-ways/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.poynter.org/tag/regret-the-error/",
+    "url": "https://www.poynter.org/reporting-editing/2007/we-stand-corrected-when-good-journalists-make-stupid-mistakes/",
     "status": "ok",
     "method": "browser"
    },
@@ -183,11 +188,6 @@
     "method": ""
    },
    {
-    "url": "https://niemanreports.org/reliable-news-errors-arent-part-of-the-equation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://exposingtheinvisible.org/en/articles/regret-error/",
     "status": "ok",
     "method": "http"
@@ -198,22 +198,21 @@
   {
    "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） site:note.com",
    "results": [
-    "https://note.com/reading_monkey/n/n46465d39b6fa",
+    "https://note.com/suzukusa/n/n083d393b24af",
     "https://note.com/keisemi/n/na16fa9657bbb",
-    "https://note.com/paguinu/n/n9554f7ca3c71",
     "https://note.com/cyber_forest/n/n3cd5c98dfc37",
     "https://note.com/kenji_tocho/n/n4d13a249425f",
-    "https://note.com/reading_monkey/n/n1ec94596a997",
+    "https://note.com/mindfulflowlife/n/n7597437087f4",
     "https://note.com/prsalon/n/n3992aab4dd60",
-    "https://note.com/wise_wolf4411/n/n5507a092003e",
-    "https://note.com/trans_it_jp/n/ne3c496e212ef",
-    "https://note.com/nihongo_momoiro/n/n5e2fcd0fe7af"
+    "https://note.com/nihongo_momoiro/n/n5e2fcd0fe7af",
+    "https://note.com/paguinu/n/n9554f7ca3c71",
+    "https://note.com/uekichi_jp/n/ndfc06c5624e4",
+    "https://note.com/designmemo/n/n12ed734f4d77"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） note",
@@ -221,172 +220,29 @@
     "https://note.com/tag/%E8%AA%A4%E3%82%8A%E8%A8%82%E6%AD%A3%E7%AC%A6%E5%8F%B7",
     "https://note.com/kjsnakei/n/nf32cbc9a0a36",
     "https://note.com/suzukusa/n/n083d393b24af",
-    "https://note.com/tag/%E8%AA%A4%E3%82%8A%E8%A8%82%E6%AD%A3",
     "https://note.com/kyohei_horiguchi/n/n3c91b7c22db0",
-    "https://www.mathsoc.jp/publication/tushin/1302/chinen13-2.pdf",
-    "https://www.street-academy.com/experts/articles/2353",
     "https://note.com/monch8ch/n/n8b411a5ab64f",
-    "https://infravis.dev/article/error-detection/",
-    "https://note.com/check_library/n/nef3e66fbe43d"
+    "https://www.mathsoc.jp/publication/tushin/1302/chinen13-2.pdf",
+    "https://note.com/prsalon/n/n3992aab4dd60",
+    "https://datacrew-inc.com/column/data-preprocessing-checklist-numbers-dont-match-analysis/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 8
   },
   {
    "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） やり方",
    "results": [
-    "https://www.nexty-ele.com/technical-column/hamming_code/",
-    "https://www.cn.chiba-u.jp/story_240219/",
     "https://www.hemory.com/ja/blog/tool-guides/score-transcript-errors-names-numbers-dates/",
+    "https://www.math.kindai.ac.jp/laboratory/chinen/fugou_f/fugou.html",
+    "https://www.chiseki.go.jp/info/images/%E5%9B%BD%E5%9C%9F%E8%AA%BF%E6%9F%BB%E4%BA%8B%E6%A5%AD%E4%BA%8B%E5%8B%99%E5%8F%96%E6%89%B1%E8%A6%81%E9%A0%98.pdf",
     "https://www.marubun.co.jp/technicalsquare/42559/",
-    "https://www.math.kindai.ac.jp/laboratory/chinen/fugou_f/fugou.html",
-    "https://sukyojuku.com/joho1-ayamari-kenshutsu/",
-    "https://www.kogures.com/hitoshi/webtext/hs-ayamari/index.html",
-    "https://emb.macnica.co.jp/articles/11414/",
-    "https://e-words.jp/w/%E8%AA%A4%E3%82%8A%E8%A8%82%E6%AD%A3.html",
-    "https://infravis.dev/article/error-detection/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） 事例",
-   "results": [
-    "https://www.youtube.com/watch?v=XQ0vmx0K-DA",
-    "https://www.kumamoto-wako.co.jp/archives/296",
-    "https://www.meti.go.jp/statistics/tyo/kikatu/result-3.html",
-    "https://www.cn.chiba-u.jp/story_240219/",
-    "https://www.nexty-ele.com/technical-column/hamming_code/",
-    "https://www.math.kindai.ac.jp/laboratory/chinen/fugou_f/fugou.html",
     "https://www.stat.go.jp/data/e-census/2012/kakuho/seigo.html",
-    "https://www.mathsoc.jp/publication/tushin/1302/chinen13-2.pdf",
-    "https://www.soumu.go.jp/main_content/001078162.pdf",
-    "https://www.soumu.go.jp/main_content/000634889.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "Craig Silverman Regret the Error numerical errors causes newspaper corrections study",
-   "results": [
-    "https://www.mediaethicsmagazine.com/index.php/browse-back-issues/138-spring-2007/2923347-how-complete-are-newspaper-corrections-an-analysis-of-the-2005-qregret-the-errorq-compilation",
-    "https://www.poynter.org/tag/regret-the-error/",
-    "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1055&context=journalismfacpub",
-    "https://books.google.com/books/about/Regret_the_Error.html?id=vdBOKzu91QEC",
-    "https://niemanreports.org/reliable-news-errors-arent-part-of-the-equation/",
-    "https://exposingtheinvisible.org/en/articles/regret-error/",
-    "https://americanpressinstitute.org/digital-corrections/",
-    "https://www.amazon.com/Regret-Error-Mistakes-Pollute-Imperil/dp/1402751532",
-    "https://stevebuttry.wordpress.com/2011/01/04/my-version-of-craig-silvermans-accuracy-checklist/",
-    "https://en.wikipedia.org/wiki/Craig_Silverman"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
-   "results": [
-    "https://note.com/reading_monkey/n/n46465d39b6fa",
-    "https://note.com/kenji_tocho/n/n4d13a249425f",
-    "https://note.com/reading_monkey/n/n1ec94596a997",
-    "https://note.com/paguinu/n/n96cf07f01cbc",
-    "https://note.com/reading_monkey/n/nba025095a408",
-    "https://note.com/epolicy_actvst/n/ne59a8b2e51eb",
-    "https://note.com/44310_morikawa/n/n177a89175ccd",
-    "https://note.com/ayako_iuchi/n/n7ab73530ab80",
-    "https://note.com/masayuki_arai/n/nde7921e8cad6",
-    "https://note.com/toruoga0916/n/nc3bab1e13afa"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
-   "results": [
-    "https://x.com/shizuokashikoho/with_replies",
-    "https://x.com/yukarimurakami5/status/2022479255343604007",
-    "https://help.x.com/ja/rules-and-policies/curationstyleguide",
-    "https://x.com/ToaruPro/status/2112357975247495177?lang=ar-x-fm",
-    "https://x.com/Kashiko_AIart/status/2091137586991645101",
-    "https://x.com/genkuroki/status/1846718438582243657",
-    "https://x.com/yhkondo/all?lang=bg",
-    "https://x.com/MakeAI_CEO/status/2070349324274582006",
-    "https://x.com/KagawaTomo/status/2126800832318640254",
-    "https://x.com/NazologyInfo/with_replies"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:linkedin.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
-   "results": [
-    "https://jp.linkedin.com/pulse/osemn-framework-data-science-pronounced-awesome-udit-sharma-26blc?tl=ja",
-    "https://jp.linkedin.com/pulse/performance-management-needs-new-metrics-ai-era-randy-bean-pm8bc?tl=ja",
-    "https://jp.linkedin.com/pulse/recursive-conscience-xerxes-wennerstierna-muupe?tl=ja",
-    "https://jp.linkedin.com/pulse/opus-5-more-capability-definitely-better-liar-raleigh-schickel-m0t5c?tl=ja",
-    "https://jp.linkedin.com/pulse/navigating-pitfalls-business-case-development-age-ai-mo-zain-ajaz-nxkje?tl=ja",
-    "https://jp.linkedin.com/pulse/ai-reliability-accounting-breaks-same-way-your-staff-does-mccarroll-q5uue?tl=ja",
-    "https://jp.linkedin.com/pulse/seed-corn-problem-what-we-lose-when-ai-eats-antonia-maar-wze3f?tl=ja",
-    "https://jp.linkedin.com/pulse/data-centric-ai-engineering-intelligent-systems-beyond-narendra-ashar-x6pjc?tl=ja",
-    "https://jp.linkedin.com/pulse/edi-modernization-really-operational-trust-problem-qwx7c?tl=ja",
-    "https://jp.linkedin.com/pulse/ai-agents-vs-human-workers-critical-analysis-96-cost-paradox-mathews-w2h7c?tl=ja"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:facebook.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
-   "results": [
-    "https://www.facebook.com/takaichisanae/posts/%E6%9C%AC%E6%97%A5%E5%8A%B4%E5%83%8D%E5%8A%9B%E8%AA%BF%E6%9F%BB%E7%B5%90%E6%9E%9C%E3%81%8C%E5%85%AC%E8%A1%A8%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%B0%B1%E6%A5%AD%E8%80%85%E6%95%B0%E3%81%AF6896%E4%B8%87%E4%BA%BA%E3%81%A81%E5%B9%B4%E5%89%8D%E3%81%AB%E6%AF%94%E3%81%B933%E4%B8%87%E4%BA%BA%E5%A2%97%E5%8A%A0%E3%81%97%E6%AF%94%E8%BC%83%E5%8F%AF%E8%83%BD%E3%81%AA%E6%98%AD%E5%92%8C28%E5%B9%B4%E4%BB%A5%E9%99%8D%E3%81%A7%E9%81%8E%E5%8E%BB%E6%9C%80%E5%A4%9A%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E7%94%A3%E6%A5%AD%E5%88%A5%E3%81%AB%E3%81%BF%E3%82%8B%E3%81%A8%E5%8C%BB%E7%99%82%E7%A6%8F%E7%A5%8929%E4%B8%87%E4%BA%BA/1486694200222895/",
-    "https://www.facebook.com/groups/3016656065276568/posts/4320835184858643/",
-    "https://www.facebook.com/p/%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6-%E8%85%8E%E6%B3%8C%E5%B0%BF%E5%99%A8%E5%A4%96%E7%A7%91%E5%AD%A6-100057144862296/",
-    "https://www.facebook.com/photorocky/?locale=ja_JP",
-    "https://www.facebook.com/takaichisanae/posts/%E6%9C%AC%E6%97%A5%E5%A4%95%E6%96%B9%E7%AC%AC9%E5%9B%9E%E6%97%A5%E6%9C%AC%E6%88%90%E9%95%B7%E6%88%A6%E7%95%A5%E4%BC%9A%E8%AD%B0%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%BE%E3%81%9A%E6%97%A5%E6%9C%AC%E6%88%90%E9%95%B7%E6%88%A6%E7%95%A5%E5%AE%9F%E8%A1%8C%E8%A8%88%E7%94%BB%E3%81%AB%E7%9B%9B%E3%82%8A%E8%BE%BC%E3%82%80%E4%B8%BB%E3%81%AA%E9%A0%85%E7%9B%AE%E3%82%92%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%97%E3%81%9F-%E7%89%B9%E3%81%AB%E6%88%A6%E7%95%A517%E5%88%86%E9%87%8E62%E3%81%AE%E4%B8%BB%E8%A6%81%E3%81%AA%E8%A3%BD%E5%93%81%E6%8A%80%E8%A1%93%E7%AD%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-1%E8%B6%B3%E5%85%83/1494530966105885/",
-    "https://www.facebook.com/help/163779957017799?locale=ja_JP",
-    "https://www.facebook.com/groups/2386473901653225/posts/4121626184804646/",
-    "https://www.facebook.com/media/set/?vanity&set=a.122187942722227136",
-    "https://www.facebook.com/groups/568276501123484/posts/1499633601321098/",
-    "https://www.facebook.com/cbre.co.jp/posts/%E8%B3%87%E6%9C%AC%E5%8A%B9%E7%8E%87%E3%81%A8%E4%B8%8D%E5%8B%95%E7%94%A3%E5%8F%96%E5%BE%97%E3%81%AF%E4%B8%A1%E7%AB%8B%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%8B-cbre%E3%81%AE%E6%9C%80%E6%96%B0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%A7%E3%81%AF%E4%B8%8D%E5%8B%95%E7%94%A3%E3%82%92%E5%8F%96%E5%BE%97%E3%81%97%E3%81%9F%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E3%82%92%E5%88%86%E6%9E%90%E3%81%97cre%E6%88%A6%E7%95%A5%E3%81%A8%E8%B3%87%E6%9C%AC%E5%8A%B9%E7%8E%87%E3%81%AE%E9%96%A2%E4%BF%82%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%80%83%E5%AF%9F%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E4%B8%BB%E3%81%AA%E8%AA%BF%E6%9F%BB%E7%B5%90%E6%9E%9C/1599652552175496/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） note 社長",
-   "results": [
-    "https://note.com/kyohei_horiguchi/n/n3c91b7c22db0",
-    "https://note.com/kjsnakei/n/nf32cbc9a0a36",
-    "https://note.com/check_library/n/nef3e66fbe43d",
-    "https://note.com/aimediaoperator/n/n156942f53c25",
-    "https://note.com/marketvalue/n/n1f76002c3b5b",
-    "https://note.com/kite0510/n/n50f5dd154720",
-    "https://learn.microsoft.com/ja-jp/officeupdates/current-channel",
-    "https://note.com/youma01/n/n66173425c137",
-    "https://shopping.bookoff.co.jp/used/0019864348"
+    "https://www.i-glocal.com/report/82357892359237/",
+    "https://www.akin-ai.jp/articles/transcription-error-prevention-analysis",
+    "https://emb.macnica.co.jp/articles/11414/",
+    "https://postd.cc/hamming-codes/"
    ],
    "engines": [
     "yahoo_jp"
@@ -394,41 +250,152 @@
    "n_hits": 9
   },
   {
-   "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） X 投稿",
+   "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） 事例",
    "results": [
-    "https://wasegg.com/archives/5313",
-    "https://gigazine.net/news/20240811-elon-misleading-claims/",
-    "https://x.com/i/trending/2097578438097879133",
-    "https://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/Y2-3.pdf",
-    "https://www.t.u-tokyo.ac.jp/press/pr2023-10-27-001",
-    "https://www.arabnews.jp/japan/%E7%BF%BB%E8%A8%B3%E3%83%9F%E3%82%B9-%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%A7%E8%87%A3%E3%81%8Cx%E3%81%AE%E3%81%9B%E3%81%84%E3%81%A7%E5%A4%96%E4%BA%A4%E3%81%AE%E5%8D%B1%E6%A9%9F%E3%81%AB-3001312",
-    "https://www.bbc.com/japanese/66956681",
-    "https://www.cnn.co.jp/tech/35254939.html",
-    "https://digitalforensic.jp/2016/03/14/column404/",
-    "https://sebaschans.com/blog/correct-errors-in-published-x-posts"
+    "https://digitalkodomo.jp/kids-study/tanoshii/toukei/c/h-fraud.html",
+    "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31.html",
+    "https://datacrew-inc.com/column/data-preprocessing-checklist-numbers-dont-match-analysis/",
+    "https://www.keyence.co.jp/ss/products/autoid/codereader/basic2d_qr.jsp",
+    "https://www.legalontech.com/jp/media/contract-correction",
+    "https://www.niph.go.jp/soshiki/07shougai/datakatsuyou/",
+    "https://ai-portalize.com/apps/number-crosscheck",
+    "https://www.mhlw.go.jp/toukei/list/30-1.html",
+    "https://biz.moneyforward.com/invoice/basic/52326/"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
+  },
+  {
+   "query": "Craig Silverman Regret the Error numerical errors causes newspaper corrections study",
+   "results": [
+    "https://www.mediaethicsmagazine.com/index.php/browse-back-issues/138-spring-2007/2923347-how-complete-are-newspaper-corrections-an-analysis-of-the-2005-qregret-the-errorq-compilation",
+    "https://niemanreports.org/correcting-the-errors-of-our-ways/",
+    "https://www.poynter.org/reporting-editing/2007/we-stand-corrected-when-good-journalists-make-stupid-mistakes/",
+    "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1055&context=journalismfacpub",
+    "https://books.google.com/books/about/Regret_the_Error.html?id=vdBOKzu91QEC",
+    "https://exposingtheinvisible.org/en/articles/regret-error/",
+    "https://americanpressinstitute.org/digital-corrections/",
+    "https://stevebuttry.wordpress.com/2011/01/04/my-version-of-craig-silvermans-accuracy-checklist/",
+    "https://en.wikipedia.org/wiki/Correction_(newspaper)"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
+   "results": [
+    "https://note.com/suzukusa/n/n083d393b24af",
+    "https://note.com/mindfulflowlife/n/n7597437087f4",
+    "https://note.com/reading_monkey/n/n46465d39b6fa",
+    "https://note.com/kenji_tocho/n/n4d13a249425f",
+    "https://note.com/reading_monkey/n/n1ec94596a997",
+    "https://note.com/reading_monkey/n/nba025095a408",
+    "https://note.com/hearty_tapir2395/n/n9f8491f1e602",
+    "https://note.com/paguinu/n/n96cf07f01cbc",
+    "https://note.com/ayako_iuchi/n/n7ab73530ab80",
+    "https://note.com/44310_morikawa/n/n177a89175ccd"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
+   "results": [
+    "https://help.x.com/ja/rules-and-policies/curationstyleguide",
+    "https://x.com/yukarimurakami5/status/2022479255343604007",
+    "https://x.com/arnaudmercier/status/2128516069287399694",
+    "https://x.com/shizuokashikoho/with_replies",
+    "https://x.com/yhkondo/all?lang=bg",
+    "https://x.com/ToaruPro/status/2112357975247495177?lang=ar-x-fm",
+    "https://x.com/genkuroki/status/1846718438582243657",
+    "https://x.com/NazologyInfo/with_replies",
+    "https://x.com/ronbuntter",
+    "https://x.com/Kashiko_AIart/status/2091137586991645101"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
+   "results": [
+    "https://jp.linkedin.com/learning/cert-prep-network-for-fundamental-information-technology-engineer-examination/4222179",
+    "https://jp.linkedin.com/pulse/data-update-1-2025-draw-dangers-aswath-damodaran-bx4bc?tl=ja",
+    "https://jp.linkedin.com/pulse/i-shipped-textbook-knew-contained-errors-my-students-fixed-kane-gw1rc?tl=ja",
+    "https://jp.linkedin.com/pulse/fraud-prevention-isnt-classification-problem-persona-identities-ycjfc?tl=ja",
+    "https://jp.linkedin.com/pulse/data-modeling-best-practices-7-mistakes-avoid-alex-merced-pq3ae?tl=ja",
+    "https://jp.linkedin.com/pulse/state-science-evolving-perspectives-human-error-ben-hutchinson?tl=ja",
+    "https://jp.linkedin.com/pulse/number-decided-before-anyone-does-math-mihir-mehta-ffnef?tl=ja",
+    "https://jp.linkedin.com/pulse/mapping-research-questions-model-types-classification-olli-p1awe?tl=ja",
+    "https://jp.linkedin.com/pulse/data-quality-free-andy-neely-dckqe?tl=ja",
+    "https://jp.linkedin.com/pulse/lessons-conducting-internal-investigations-from-brazil-thomas-fox-pfrqc?tl=ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）",
+   "results": [
+    "https://www.facebook.com/yuzanoumi/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） note 社長",
+   "results": [
+    "https://note.com/kyohei_horiguchi/n/n3c91b7c22db0",
+    "https://note.com/kjsnakei/n/nf32cbc9a0a36",
+    "https://note.com/youma01/n/n66173425c137",
+    "https://note.com/prsalon/n/n3992aab4dd60",
+    "https://note.com/pokemimi/n/nc4b6cfd25f67",
+    "https://note.com/uss1954_kousei/n/n7be784b40541",
+    "https://shopping.bookoff.co.jp/used/0019864348",
+    "https://datacrew-inc.com/column/data-preprocessing-checklist-numbers-dont-match-analysis/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118） X 投稿",
+   "results": [
+    "https://hashout.jp/ai/11159/",
+    "https://s--line.co.jp/x-account-gotoukou-boushi-check/",
+    "https://note.com/shinaishigoto/n/n7811792f3aed",
+    "https://opsfield.ai/blog/ai-hallucination/",
+    "https://pasqualepillitteri.it/ja/news/14734/daigaku-ai-kenshutsu-shoko-noryoku",
+    "https://x.com/wad0427/article/2091130367722102809",
+    "https://www.nikkei.com/article/DGXZQOUA2272D0S6A720C2000000/",
+    "https://rocket-boys.co.jp/security-measures-lab/anthropic-frontier-model-training-delay-ai-security-202612/",
+    "https://pivo-te.co.jp/article/1798"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "Craig Silverman Regret the Error numerical errors causes newspaper corrections study site:linkedin.com",
    "results": [
-    "https://ca.linkedin.com/in/craigjsilverman",
-    "https://www.linkedin.com/pulse/bringing-news-corrections-further-digital-age-dan-gillmor",
-    "https://www.linkedin.com/posts/nevillehobson_craig-silverman-on-fighting-digital-deception-activity-7338466365361577984-cbkj",
-    "https://www.linkedin.com/pulse/we-regret-error-evan-swensen-rthfc",
-    "https://www.linkedin.com/top-content/user-experience/troubleshooting-common-issues/common-mistakes-in-root-cause-analysis/",
-    "https://www.linkedin.com/pulse/understanding-medication-errors-series-part-2-margo-craig",
-    "https://www.linkedin.com/company/indicatormedia/"
+    "https://ca.linkedin.com/in/craigjsilverman"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 1
   }
  ],
  "missing": {
@@ -437,6 +404,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-09T02:57:22.882262+00:00"
 }

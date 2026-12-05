@@ -1,0 +1,399 @@
+{
+ "name": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T03:56:00.210051+00:00",
+ "official_url": "https://yenifirma.com.tr/firma-detay.php?seflink=bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "- Anahtar teslimi projeler (Tezgah seçimi, fikstür tasarım, imalat ve montajı, takımlandırma, kurulum, montaj, ön seri ve seri üretime kadar tüm mühendislik çalışmaları)",
+    "url": "https://www.maktekfuari.com/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yenifirma.com.tr/firma-detay.php?seflink=bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yenifirma.com.tr/images/firma/firma-gorsel-yok.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://bemltd.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://bemcnc.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://bem.ai/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bempartner.com/en/company_overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bemltd.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://bemcnc.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bemakmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bempartner.com/en/company_overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bempower.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.bemltd.com/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bemcnc.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mceneryautomation.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuma.com/knowledge-center/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bemltd.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bemcnc.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/bem-cnc-co/7784979",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2024%2025K%20FY2023.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mfg.com/manufacturer/bem-technology-coltd-chengdu-sichuan-1413619/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bemltd.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本 導入",
+   "results": [
+    "https://bemltd.com.tr/",
+    "https://bemcnc.com.tr/",
+    "https://bem.ai/company",
+    "https://www.bempartner.com/en/company_overview/",
+    "https://www.instagram.com/bem_basayar_endustri/",
+    "https://www.berkelektronik.com.tr/en",
+    "https://www.mermecgroup.com/japan/pageview.php?i=61",
+    "https://www.mfg.com/manufacturer/bem-technology-coltd-chengdu-sichuan-1413619/",
+    "http://bemtr.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.maktekfuari.com/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi",
+    "https://bemltd.com.tr/",
+    "https://bemcnc.com.tr/",
+    "https://www.bemakmakina.com.tr/",
+    "https://www.wt-park.com/2019/exhibitor/detail.php-l=jp&company=7869.html",
+    "http://www.dimac.co.jp/index.php",
+    "https://www.bemac-jp.com/en/business.html",
+    "https://smd.co.jp/en/dealers/",
+    "https://bpedm.com/ja/pages/homepage",
+    "https://www.ostimistihdam.com/firmalar/bem-mak-ne-muhend-sl-k-dis-t-c-paz-san-t-c-ltd-st"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.bempartner.com/en/company_overview/",
+    "https://www.bempower.de/",
+    "http://www.bemltd.com/?lang=en",
+    "https://bemcnc.com.tr/",
+    "https://www.mfg.com/manufacturer/bem-technology-coltd-chengdu-sichuan-1413619/",
+    "https://yandex.com.tr/maps/org/bem_limited_cnc_tezgahlari_sifir_ve_2_el/87624517925/",
+    "https://athigaman.en.made-in-china.com/",
+    "https://www.bemarubishi.co.jp/recruit/history.html",
+    "https://www.bemac-jp.com/en/about.html",
+    "https://www.maktekfuari.com/en/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "https://www.mceneryautomation.com/case-studies",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.okuma.com/knowledge-center/case-studies",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://amtec1.com/mini-case-study-exceeding-customer-expectations-through-superior-engineering/",
+    "https://www.shopfloorautomations.com/about-us/case-studies/",
+    "https://www.kdimfg.com/projects/case-studies/",
+    "https://www.maktekfuari.com/en/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://bemltd.com.tr/",
+    "https://www.maktekfuari.com/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi",
+    "https://bemcnc.com.tr/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.boyum-solutions.com/partner-resources/partner-program/",
+    "https://yandex.com.tr/maps/org/bem_limited_cnc_tezgahlari_sifir_ve_2_el/87624517925/",
+    "https://webinone.com/reseller-program",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/bem-cnc-co/7784979",
+    "https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2024%2025K%20FY2023.pdf",
+    "https://www.mfg.com/manufacturer/bem-technology-coltd-chengdu-sichuan-1413619/",
+    "https://bemltd.com.tr/",
+    "https://www.globalinforesearch.com/reports/2883691/turning-machining-services",
+    "https://www.blmacnc.com/eng/press-brakes/top-10-press-brake-and-laser-cutting-machine-manufacturers-in-the-world-history-and-products/",
+    "https://find-and-update.company-information.service.gov.uk/company/15738505/filing-history",
+    "https://www.govinfo.gov/content/pkg/FR-2018-05-31/html/2018-11633.htm",
+    "https://28digital.eu/fileadmin/newsroom/publications/Southeast_Europe_Startup_Report_2017.pdf",
+    "https://www.maktekfuari.com/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/high_city/n/n376f7fefe27c",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://x.com/BEM_BRK/with_replies",
+    "https://x.com/TCSanayi",
+    "https://jf.x.com/images/media-preview/2098017999642898565",
+    "https://x.com/ticaret",
+    "https://x.com/",
+    "https://x.com/TheArchivistLC/status/2124685679187939650"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/company/bem-cnc",
+    "https://www.linkedin.com/company/bemenergy",
+    "https://www.linkedin.com/company/bem-ai",
+    "https://tr.linkedin.com/jobs/view/cnc-servis-m%C3%BChendisi-at-bem-ltd-st%C4%B1-4147181823",
+    "https://www.linkedin.com/company/bem-cnc",
+    "https://tr.linkedin.com/jobs/view/makine-m%C3%BChendisi-at-bem-i%CC%87nsan-kaynaklar%C4%B1-ve-e%C4%9Fitim-a-%C5%9F-4037147246",
+    "https://tr.linkedin.com/company/bemkahve",
+    "https://www.linkedin.com/company/bem-power",
+    "https://tr.linkedin.com/company/bem_2",
+    "https://tr.linkedin.com/directory/companies/b-1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/pages/BEM-Enterprises-LLC/118782788246913",
+    "https://www.facebook.com/pages/BEM-Mech/300289960410210",
+    "https://www.facebook.com/bemdistributorsonline/",
+    "https://www.facebook.com/pages/BEM-LLC/103847908023955",
+    "https://www.facebook.com/bemsolutions/photos/",
+    "https://www.facebook.com/100069091334229/?locale=mk_MK",
+    "https://www.facebook.com/Bem.com.vn/",
+    "https://www.facebook.com/pages/Betemar-M%C3%BChendislik/151475821729889",
+    "https://www.facebook.com/groups/401779409325068/",
+    "https://www.facebook.com/BEM-makine-sanayi-1423636604337432/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ note 社長",
+   "results": [
+    "https://bem.ai/company",
+    "https://www.instagram.com/bem_basayar_endustri/",
+    "https://www.bempower.de/imprint/",
+    "http://www.bemltd.com/?lang=en",
+    "http://bemtr.com/",
+    "https://bestelectricmachine.com/commercialization-center/",
+    "https://www.bempartner.com/en/company_overview/",
+    "https://bemmalimusavirlik.com/en/about-us/",
+    "https://www.mfg.com/manufacturer/bem-technology-coltd-chengdu-sichuan-1413619/",
+    "https://bemltd.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BEM MAKİNE MÜHENDİSLİK DIŞ TİCARET PAZARLAMA SANAYİ VE TİCARET LİMİTED ŞİRKETİ X 投稿",
+   "results": [
+    "https://x.com/AMED_officialJP/following",
+    "http://www.twitter.com/FEMA_EMI",
+    "https://bemltd.com.tr/",
+    "https://bemcnc.com.tr/",
+    "https://yandex.com.tr/maps/org/bem_limited_cnc_tezgahlari_sifir_ve_2_el/87624517925/",
+    "https://www.instagram.com/reel/DVdo5SFE_Ae/",
+    "https://www.instagram.com/reel/DClkEAkNMFL/",
+    "https://tr.linkedin.com/company/bem-technology-group",
+    "https://www.bem-mak.com/",
+    "https://www.maktekfuari.com/brand/bem-makine-muhendislik-dis-ticaret-pazarlama-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

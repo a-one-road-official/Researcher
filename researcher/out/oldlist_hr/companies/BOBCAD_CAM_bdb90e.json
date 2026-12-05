@@ -1,0 +1,955 @@
+{
+ "name": "BOBCAD - CAM",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T04:09:34.091335+00:00",
+ "official_url": "https://bobcad.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "417 Plaza Dr, Dunedin, Florida , US",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Design, Program, and Simulate - all in one CAD/CAM system. Simple enough to learn fast.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2. Program",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, program, simulate, and post G-code without ever switching software. One",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Training How You Want It",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine shops and job shops use BobCAD-CAM to program 3-axis mills for everything from simple 2D profiles to precision molds and dies.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lathe and mill-turn operators use BobCAD-CAM to program turning and combined operations from a single integrated environment.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Woodworking shops, sign makers, and plastics fabricators use BobCAD-CAM to program CNC routers for production runs and custom work.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser, plasma, and waterjet operators use BobCAD-CAM to program cutting jobs quickly with machine-specific output for every controller type.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wire EDM operators use BobCAD-CAM to program precise wire paths for dies, punches, and complex profiles with full 4-axis taper support.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I love that one software does everything I need - 2, 3 and 4 axis mill work, 2 axis lathe work, wire EDM, and mill/turn. Easy to program similar parts with saving and loading features.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to programming complex parts, BobCAD-CAM's toolpaths and simulation are second to none. Best of all, BobCAD-CAM's tech support is always there to help if I get stuck.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We started with 1 machine and BobCAD 8 years ago. Since then we've grown into 5 machines and the confidence to take on any project. There hasn't been a part we couldn't program.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "等高線PROの仕上げ加工では、自動でピッチの追加や削除が可能な3つの設定が用意されています",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "3 AXIS PRO",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "3 AXIS PREMIUM",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "3 AXIS PROの機能に加え、フローラインや曲面モーフィングなど、高度なサーフェスベースのツールパスを完全網羅",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "4 AXIS PRO",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "3D PREMIUM相当のパスをすべて含み、複雑な多軸動作を安全に検証するマシンシミュレーションも標準搭載しています",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "5 AXIS PRO",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": ".bbcd, .cad .igs, .iges .stp, .step .stl .dxf .dwg .sat .3dm .x_t .x_b .sldprt",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "Windows 11 Professional",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "3 AXIS PRO",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3 AXIS PREMIUM",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3AXIS PROに面沿いやモーフィングなどのサーフェスベースのツールパスが追加されたモジュール",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "4 AXIS PRO",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3AXIS PREMIUMのツールパスに対応した同時4軸加工用モジュール",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "5 AXIS PRO",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3AXIS PREMIUMのツールパスに対応した同時5軸加工用モジュール",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "※3AXIS PREMIUMでは同時多軸制御で使用可能なツールパスを3軸制御で活用できます",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": ".bbcd, .cad .igs, .iges .stp, .step .stl .dxf .dwg .sat .3dm .x_t .x_b .sldprt",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3AXIS PRO / 3AXIS PREMIUM",
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "pass": 3
+   },
+   {
+    "quote": "4AXIS STANDARD / 4AXIS PRO",
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "pass": 3
+   },
+   {
+    "quote": "5AXIS STANDARD / 5AXIS PRO",
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "pass": 3
+   },
+   {
+    "quote": "等高線PROの仕上げ加工では、自動でピッチの追加や削除が可能な3つの設定が用意されています",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "3 AXIS PRO",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "3 AXIS PREMIUM",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "面沿いやモーフィングなどのサーフェスベースのツールパスがPROに追加されたモジュールです",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "4 AXIS PRO",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "PREMIUMのツールパスに対応した同時4軸加工用モジュールです",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "5 AXIS PRO",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "PREMIUMのツールパスに対応した同時5軸加工用モジュールです",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": ".bbcd, .cad .igs, .iges .stp, .step .stl .dxf .dwg .sat .3dm .x_t .x_b .sldprt",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercam is one of the oldest companies in the PC-based CAD/CAM industry. The company was built on the concept of providing an inexpensive PC-based CAM system at a time when …",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "SolidCAM's CAM software, for all CNC applications, is seamlessly integrated in SolidWorks and with full toolpath associativity to the SolidWorks model. SolidCAM has the Certified Gold Product status from SolidWorks. …",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Tebis offers world-leading advanced intelligent manufacturing technologies for manufacturing process optimization, standardization and CAM automation solutions deliver an immediate impact on product performance and long-term improvements in efficiency and safety …",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "4 Axis Pro: Advanced 4-Axis CNC Machining",
+    "url": "https://www.youtube.com/watch?v=YTVrlTp8JUg",
+    "pass": 3
+   },
+   {
+    "quote": "112回視聴 • 2026/04/02 • #CNCTraining #CNCProgramming #Productivity",
+    "url": "https://www.youtube.com/watch?v=YTVrlTp8JUg",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bobcad CAM has approximately",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Complete CAD/CAM Software. Trusted by Machinists Since 1985.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lathe and mill-turn operators use BobCAD-CAM to program turning and combined operations from a single integrated environment.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser, plasma, and waterjet operators use BobCAD-CAM to program cutting jobs quickly with machine-specific output for every controller type.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wire EDM operators use BobCAD-CAM to program precise wire paths for dies, punches, and complex profiles with full 4-axis taper support.",
+    "url": "https://www.bobcad.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tebis offers world-leading advanced intelligent manufacturing technologies for manufacturing process optimization, standardization and CAM automation solutions deliver an immediate impact on product performance and long-term improvements in efficiency and safety …",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "低価格3DCADCAMソフト - BobCAD-CAM - 株式会社システムクリエイト ホームページ",
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAMは、日本のモノづくり現場で稼働する多種多様な工作機械に対応するため、多彩な加工モジュールを網羅しています",
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "低価格3DCAD/CAM BobCAD-CAM - システムクリエイト — 3D CAD/CAM「BobCAD/CAM」は、低価格で導入できる手軽さと、充実した機能を両立搭載したCAD/CAMソフトです",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "Bob CAD-CAM — BobCAD-CAMは世界中で150,000を超えるライセンス発効数を誇るCAD-CAMソフトです。 加工・業務の内容に合わせて選べるモジュールが数多く用意されており、必要な機能を備えたモジュールを選択することでコストを抑えて導入できます。",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "低価格3DCADCAMソフト - BobCAD-CAM - 株式会社システムクリエイト ホ... — BobCAD-CAMは、2軸から同時5軸の切削、旋削（旋盤）、複合加工、ワイヤ放電など幅広い加工に対応し、低コストで導入・運用できる高機能CADCAMソフトです。",
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "pass": 3
+   },
+   {
+    "quote": "低価格3DCAD/CAM BobCAD-CAM - Bob CAD-CAM — BobCAD-CAMソフトウェアは、航空宇宙、自動車、生産製造、金型製造、一般機械加工、木工、医療製造業界、消費者製品、楽器、カスタム製造、などの多くのアプリケーションでCNC生産性を向上させることができます。",
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAMの評判や導入企業の事例を紹介 — 充実の機能を備えながら、低価格で世界中に多数のインストール実績を誇るBobCAD-CAM。そんなBobCAD-CAMの評判や主な機能とメリット、導入事例から見える特徴をまとめました。",
+    "url": "https://www.cadcam-z.com/cadcam-software-vendors-list/bobcad-cam.html",
+    "pass": 3
+   },
+   {
+    "quote": "Bob CAD-CAM — BobCAD-CAMは2軸から同時5軸のミーリング、旋盤･複合加工にワイヤ放など幅広い加工に対応する低価格3DCAD-CAMです。",
+    "url": "https://bobcadcam.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "低価格3DCAD/CAM BobCAD-CAM - システムクリエイト — BobCAD-CAMソフトウェアは、航空宇宙、自動車、生産製造、金型製造、一般機械加工、木工、医療製造業界、消費者製品、楽器、カスタム製造、などの多くのアプリケーションでCNC生産性を向上させることができます。",
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "pass": 3
+   },
+   {
+    "quote": "Complete CAD/CAM Software for CNC Machining | BobCAD-CAM — Find the CAD/CAM Software for Your CNC Machine CNC Milling Machine shops and job shops use BobCAD-CAM to program 3-axis mills for everything from simple 2D profiles to precision molds and dies.",
+    "url": "https://bobcad.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM, INC. Case Study: Tractech Manufacturing – Bobcad ... — Tractech Manufacturing partnered with BobCAD-CAM, INC. (Software Development) to solve key challenges. \"Bobcad’s Cam Software Boosts Tractech Manufacturing to New Heights\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/bobcad-cam-inc/case-study/bobcads-cam-software-boosts-tractech-manufacturing-to-new-heights",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM, INC. Case Study: ATR, Inc. – Bobcad’s Cam ... — ATR, Inc. partnered with BobCAD-CAM, INC. (Computer Software) to solve key challenges. \"Bobcad’s Cam Software Powers the Steele Family Businesses\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/bobcad-cam-inc/case-study/bobcads-cam-software-powers-the-steele-family-businesses",
+    "pass": 3
+   },
+   {
+    "quote": "6 BobCAD-CAM, INC. Case Studies, Success Stories, & Customer ... — BobCAD-CAM, INC. has a 4.8/5 star rating. Learn what their customers think, get 6 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Real CNC Results After Training | BobCAD-CAM Customer ...54 BobCAD-CAM, INC. Customer Reviews & ReferencesGoogle Ads Case Study: $390K in Sales for BobCAD-CAMComplete CAD/CAM Software for CNC Machining | BobCAD-CAM — Apr 2, 2026 · In this customer interview, Jordan shares his experience using BobCAD-CAM in a press shop environment, creating dies, pressure pads, and structural components. Read 39 B",
+    "url": "https://www.youtube.com/watch?v=YTVrlTp8JUg",
+    "pass": 3
+   },
+   {
+    "quote": "54 BobCAD-CAM, INC. Customer Reviews & References — Read 39 BobCAD-CAM, INC. reviews and testimonials from customers, explore 6 case studies and customer success stories, and watch 9 customer videos to see why companies chose BobCAD-CAM, INC. as their CAD/CAM Software",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM - $6 M Revenue, Employees & Growth | Kona Equity — BobCAD-CAM has an estimated annual revenue of $6 M, 28 employees, headquartered in Clearwater, FL, founded in 1985. Explore BobCAD-CAM revenue history, growth rate, competitors, and more in the Software company industry.",
+    "url": "https://www.konaequity.com/company/bobcad-cam-4391248575/",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM Inc - $15.5 M Revenue, Employees & Growth | Kona ... — BobCAD-CAM Inc has an estimated annual revenue of $15.5 M, 44 employees, headquartered in Clearwater, FL, founded in 1985. Explore BobCAD-CAM Inc revenue history, growth rate, competitors, and more in the Software Company industry.",
+    "url": "https://www.konaequity.com/company/bobcad-cam-inc-4391233830/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Bobcad CAM Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Bobcad CAM",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Bobcad CAM?",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Bobcad CAM generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Bobcad CAM have?",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "BobCAD-CAM (@BobCAD_CAM) / X Find everything you need to use BobCAD without leaving the interface! With our live page, you can schedule calls, search the Knowlege Base, the Help System, screen connect with tech support, and more ...",
+    "url": "https://x.com/BobCAD_CAM",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM on X: \"Download our Demo and Try this new feature ... Download our Demo and Try this new feature today! BobCAD CAM - https://t.co/m00TR9fjgj BobCAM for SOLIDWORKS - https://t.co/BP2ZSWuXbF BobCAM for RHINO - https://t.co ...",
+    "url": "https://x.com/BobCAD_CAM/status/1628831166546554883",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how BobCAD CAM has revolutionized functionality for ... BobCAD-CAM (@BobCAD_CAM). 114 views. Discover how BobCAD CAM has revolutionized functionality for all users! 🚀 In our latest video, delve into the exciting new profiling features designed to streamline processes, save time, optimize tooling, and boost cost-efficiency! 💡💰 #BobCADCAM #NewFeatures #Manufacturing",
+    "url": "https://x.com/BobCAD_CAM/status/1736804606531784761",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM UK (@BobCadUK) / Posts / X We are delivering advanced & affordable CAD/CAM software solutions from BobCAD-CAM in the UK and Ireland. edacad.co.uk ...",
+    "url": "https://x.com/BobcadUK",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BobCAD-CAM, INC. - LinkedIn BobCAD-CAM, INC. Software Development Tampa, FL 3,763 followers The World Leader in Powerful & Affordable CAD-CAM software.",
+    "url": "https://www.linkedin.com/company/bobcad-cam-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD CAM - support at BobCAD-CAM, INC. | LinkedIn support at BobCAD-CAM, INC. · Experience: BobCAD-CAM, INC. · Location: Tampa · 7 connections on LinkedIn. View BobCAD CAM’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://www.linkedin.com/in/bobcad-cam-9772842b6",
+    "pass": 3
+   },
+   {
+    "quote": "Peter Gillespie - CEO of BobCAD-CAM UK | LinkedInDaniela Urbano - BobCAD-CAM Latinoamérica | LinkedInBobcad CAM - LinkedInLarry Pendleton - Exec, Director at Bobcad-cam | LinkedInAlejandra Twaalfhoven - Owner at Bobcad CAM | LinkedIn CEO of BobCAD-CAM UK · Experience: BobCAD-CAM UK · Education: airedale · Location: Castleton · 93 connections on LinkedIn. View Peter Gillespie’s profile on LinkedIn,",
+    "url": "https://uk.linkedin.com/in/peter-gillespie-b410254a",
+    "pass": 3
+   },
+   {
+    "quote": "Daniela Urbano - BobCAD-CAM Latinoamérica | LinkedInBobcad CAM - LinkedInLarry Pendleton - Exec, Director at Bobcad-cam | LinkedInAlejandra Twaalfhoven - Owner at Bobcad CAM | LinkedIn Experiencia: BobCAD-CAM Latinoamérica · Ubicación: 760036 · 2 contactos en LinkedIn. Ver el perfil de Daniela Urbano en LinkedIn, una red profesional de más de 1.000 millones de miembros. Bobcad CAM | 20 followers o",
+    "url": "https://co.linkedin.com/in/daniela-urbano-60a280311",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BobCAD-CAM | Tampa FL - FacebookBobCAD-CAM Group - FacebookBobCAD-CAM TEXAS USER GROUP - FacebookWHAT’S NEW in BobCAD-CAM V38 ️ Feature of ... - FacebookIt’s Here — BobCAD-CAM V38 & BobCAM for SOLIDWORKS V13 Have ...BobCAD After Dark Group - FacebookFrom art to part, fast and easy - all inside BobCAD-CAM’s ART ... Jun 17, 2026 · BobCAD-CAM, Tampa. 21,076 followers · 1 talking about this · 238 were",
+    "url": "https://www.facebook.com/BobCADCAMInc/",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM Group - Facebook Been a bobcad cam users since V27, long time user of V30 premium, which i like, But what have they done with the new versions! Downloaded V38 demo and the feature setup seems dreadful, being forced to setup using such small envelope windows using vertical and horizontal sliders, this is terrible. Anyone else have issues with with?",
+    "url": "https://www.facebook.com/groups/1933657710283606/",
+    "pass": 3
+   },
+   {
+    "quote": "BobCAD-CAM TEXAS USER GROUP - Facebook BobCAD-CAM Facebook Group Rules: No promotional posting. Sharing tips and relevant CAD- CAM-related content is acceptable. No bashing or harassment - we are all here to help one another and bullying or negativity will result in you being permanently removed from the group. Do not message any members of this group without their prior consent.",
+    "url": "https://www.facebook.com/groups/452834451584077/",
+    "pass": 3
+   },
+   {
+    "quote": "WHAT’S NEW in BobCAD-CAM V38 ️ Feature of ... - Facebook Apr 13, 2026 · WHAT’S NEW in BobCAD-CAM V38 🛠️ Feature of the Day: 5-Axis Multi-Axis Toolpaths Take full control of complex parts with 5-axis multi- axis machining in BobCAD-CAM V38. Program roughing, wall finishing, floor finishing, and rest machining in one workflow—and improve surface quality using barrel tools with fewer passes.",
+    "url": "https://www.facebook.com/BobCADCAMInc/videos/whats-new-in-bobcad-cam-v38-️-feature-of-the-day-5-axis-multi-axis-toolpathstake/1505078090977265/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bobcad.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bobcadcam.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jbm.co.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.andor.co.jp/product/dealer_info/index.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://www.licom.co.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bobcadcam.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bobcadcam.jp/bobcadcam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/bobcad-cam-inc/case-study/bobcads-cam-software-boosts-tractech-manufacturing-to-new-heights",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/bobcad-cam-inc/case-study/bobcads-cam-software-powers-the-steele-family-businesses",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YTVrlTp8JUg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/bobcad-cam",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/bobcad-cam-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/bobcad-cam-4391248575/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/178746-94",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/BobCAD_CAM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BobCAD_CAM/status/1628831166546554883",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BobCAD_CAM/status/1736804606531784761",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BobcadUK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bobcad-cam-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/bobcad-cam-9772842b6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/peter-gillespie-b410254a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://co.linkedin.com/in/daniela-urbano-60a280311",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BobCADCAMInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1933657710283606/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/452834451584077/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BobCADCAMInc/videos/whats-new-in-bobcad-cam-v38-️-feature-of-the-day-5-axis-multi-axis-toolpathstake/1505078090977265/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BobCAD_CAM",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BOBCAD - CAM 日本 導入",
+   "results": [
+    "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "https://bobcadcam.jp/",
+    "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "https://bobcadcam.jp/bobcadcam",
+    "https://www.cadcam-z.com/cadcam-software-vendors-list/bobcad-cam.html",
+    "https://prtimes.jp/main/html/rd/p/000000041.000140772.html",
+    "https://www.youtube.com/watch?v=n8sXtgnGOiI"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOBCAD - CAM 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jbm.co.jp/agency/",
+    "https://www.andor.co.jp/product/dealer_info/index.html",
+    "http://www.licom.co.jp/index.html",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.mastercam.co.jp/",
+    "https://www.kodamacorp.co.jp/",
+    "https://www.broadridge.com/jp/",
+    "https://bobcad.com/contact",
+    "https://www.facebook.com/groups/1933657710283606/",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BOBCAD - CAM Japan",
+   "results": [
+    "https://bobcadcam.jp/",
+    "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "https://systemcreate-inc.co.jp/products/bobcadcam",
+    "https://bobcadcam.jp/bobcadcam",
+    "https://bobcad.com/",
+    "https://bobcad.com/support/downloads/",
+    "https://mono.ipros.com/product/detail/2000317132/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOBCAD - CAM manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/bobcad-cam-inc/case-study/bobcads-cam-software-boosts-tractech-manufacturing-to-new-heights",
+    "https://www.casestudies.com/company/bobcad-cam-inc/case-study/bobcads-cam-software-powers-the-steele-family-businesses",
+    "https://www.featuredcustomers.com/vendor/bobcad-cam-inc/case-studies",
+    "https://www.youtube.com/watch?v=YTVrlTp8JUg",
+    "https://www.featuredcustomers.com/vendor/bobcad-cam-inc",
+    "https://growth0perator.com/bobcad-case-study/",
+    "https://bobcad.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOBCAD - CAM white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOBCAD - CAM founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/bobcad-cam",
+    "https://prospeo.io/c/bobcad-cam-revenue",
+    "https://www.konaequity.com/company/bobcad-cam-4391248575/",
+    "https://pitchbook.com/profiles/company/178746-94",
+    "https://www.konaequity.com/company/bobcad-cam-inc-4391233830/",
+    "https://www.zoominfo.com/c/bobcad-cam-inc/15780459",
+    "https://www.zippia.com/bobcad-cam-careers-1429937/revenue/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BOBCAD - CAM",
+   "results": [
+    "https://note.com/cam_kagemusha/n/n56f606fbfbc6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/inuro/n/n4c0e865e210f",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BOBCAD - CAM",
+   "results": [
+    "https://x.com/BobCAD_CAM",
+    "https://x.com/BobCAD_CAM/status/1628831166546554883",
+    "https://x.com/BobCAD_CAM/status/1736804606531784761",
+    "https://x.com/BobcadUK",
+    "https://x.com/proaktiftek",
+    "https://x.com/3DCadPortal/status/2071984584879649105",
+    "https://x.com/BobCAD_CAM/status/1534475324808781824"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BOBCAD - CAM",
+   "results": [
+    "https://www.linkedin.com/company/bobcad-cam-inc-",
+    "https://www.linkedin.com/in/bobcad-cam-9772842b6",
+    "https://uk.linkedin.com/in/peter-gillespie-b410254a",
+    "https://co.linkedin.com/in/daniela-urbano-60a280311",
+    "https://www.linkedin.com/company/bobcad-cam",
+    "https://www.linkedin.com/in/larry-pendleton-6a9964a",
+    "https://www.linkedin.com/in/alejandra-twaalfhoven-0745b5b6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BOBCAD - CAM",
+   "results": [
+    "https://www.facebook.com/BobCADCAMInc/",
+    "https://www.facebook.com/groups/1933657710283606/",
+    "https://www.facebook.com/groups/452834451584077/",
+    "https://www.facebook.com/BobCADCAMInc/videos/whats-new-in-bobcad-cam-v38-️-feature-of-the-day-5-axis-multi-axis-toolpathstake/1505078090977265/",
+    "https://www.facebook.com/BobCADCAMInc/videos/-its-here-bobcad-cam-v38-bobcam-for-solidworks-v13-have-officially-launchedget-r/1153817329408982/",
+    "https://www.facebook.com/groups/bobcadafterdark/",
+    "https://www.facebook.com/BobCADCAMInc/videos/from-art-to-part-fast-and-easy-all-inside-bobcad-cams-art-system-cadcam-cncmachi/2056374124766067/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOBCAD - CAM note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://bobcad.com/support/getting-setup/",
+    "https://bobcad.com/",
+    "https://rocketreach.co/bobcad-cam-inc-management_b5c8f56df42e3650",
+    "https://www.cbinsights.com/company/bobcad-cam/people",
+    "https://bobcadcam.jp/",
+    "https://www.crunchbase.com/person/larry-pendleton-f498"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOBCAD - CAM X 投稿",
+   "results": [
+    "https://x.com/BobCAD_CAM",
+    "https://bobcad.com/",
+    "https://bobcadcam.jp/",
+    "https://bobcad.com/help/en/index.html",
+    "https://bobcad.com/support/downloads/",
+    "https://systemcreate-inc.co.jp/products/bobcad-cam-top",
+    "https://bobcad.com/support/knowledge-base/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

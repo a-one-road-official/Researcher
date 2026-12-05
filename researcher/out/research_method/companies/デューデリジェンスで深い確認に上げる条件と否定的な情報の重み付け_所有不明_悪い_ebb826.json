@@ -8,7 +8,7 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T17:56:41.976112+00:00",
+ "researched_at": "2026-12-05T03:58:16.447191+00:00",
  "evidence": {
   "実例": [
    {
@@ -210,40 +210,6 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "cleanly while court filings, regulatory announcements, or investigative reporting document serious risks that no list has yet captured.",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Court records and legal filings",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A database can only match what someone already collected and tagged. Court filings that were never digitized, regulatory actions in jurisdictions with weak data infrastructure, and disputes settled privately never enter the index. The absence of a hit is the absence of a record in that vendor’s collection, not the absence of risk.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Financial crime compliance costs institutions an estimated",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "– To cross-check emerging risks",
-    "url": "https://www.facctum.com/terms/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "What are the most common mistakes in adverse media screening programs?",
@@ -259,6 +225,26 @@
    },
    {
     "quote": "The most expensive mistake. A no-match result gets recorded as a positive finding when it is the absence of a finding. Build the language into your policy: an adverse media screening result is not a risk conclusion.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "cleanly while court filings, regulatory announcements, or investigative reporting document serious risks that no list has yet captured.",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Court records and legal filings",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A database can only match what someone already collected and tagged. Court filings that were never digitized, regulatory actions in jurisdictions with weak data infrastructure, and disputes settled privately never enter the index. The absence of a hit is the absence of a record in that vendor’s collection, not the absence of risk.",
     "url": "https://www.neotas.com/adverse-media-screening/",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -451,88 +437,413 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Financial crime compliance costs institutions an estimated",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "– To cross-check emerging risks",
+    "url": "https://www.facctum.com/terms/adverse-media-screening",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
  "checked": {
-  "pass3": []
+  "pass3": [
+   {
+    "url": "https://note.com/pe_gogo/n/n938ffe1f2eeb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cute_moraea566/n/n4bf16e2d643b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/unique_macaw1498/n/n3cb2f471c25d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pe_gogo/n/n0d1a4e86219c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kamigakihiroyasu/n/n45de72ab233a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/masamasa11_12/n/ne0134741ae69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/maco0411/n/nd2597e31f53a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokkyo_ai/n/n32813af64711",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ma.kotora.jp/archives/rec-news/rec-news-677",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faportal.deloitte.jp/times/articles/1788",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pe_gogo/n/n6421af2fc9bb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyo-malaw.jp/manda_mae_seibi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nihon-ma.co.jp/magazine/learn/due-diligence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokucho.co.jp/due-diligence/?srsltid=AY6E9616XzH0kMxBM1QGE8M6ZRNXvphOhP0o7l5NpayEBQzOSCJM6ic4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masouken.com/%E3%83%87%E3%83%A5%E3%83%BC%E3%83%87%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E3%81%A8%E3%81%AF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vortex-net.com/v-column/post-6644/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/7614/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamada-cg.co.jp/learning/due-diligence/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yotsubasougou.jp/works/problem/m-a/ma-legal-due-diligence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.legalontech.com/jp/media/legal-due-diligence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueworks.co.jp/topics/post-6573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smartkyc.com/12-essential-steps-for-an-effective-adverse-media-screening-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mco.mycomplianceoffice.com/blog/managing-adverse-media-screening-a-critical-element-of-aml-compliance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.azakaw.com/blog/adverse-media-screening",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lseg.com/en/risk-intelligence/financial-crime-risk-management/adverse-media-screening",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lexisnexis.com/en-int/glossary/compliance/adverse-media-screening",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
  },
  "search_log": [
   {
    "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/pe_gogo/n/n938ffe1f2eeb",
+    "https://note.com/cute_moraea566/n/n4bf16e2d643b",
+    "https://note.com/unique_macaw1498/n/n3cb2f471c25d",
+    "https://note.com/pe_gogo/n/n0d1a4e86219c",
+    "https://note.com/kamigakihiroyasu/n/n45de72ab233a",
+    "https://note.com/masamasa11_12/n/ne0134741ae69",
+    "https://note.com/mae_note/n/n24829e478c64",
+    "https://note.com/shamoji9/n/n39e18e0c9e8c",
+    "https://note.com/t_hayase/n/n25705f3ca44e",
+    "https://note.com/ma_watch/n/nfa5e37ff4be8"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/maco0411/n/nd2597e31f53a",
+    "https://note.com/pe_gogo/n/n938ffe1f2eeb",
+    "https://note.com/tokkyo_ai/n/n32813af64711",
+    "https://note.com/cute_moraea566/n/n4bf16e2d643b",
+    "https://ma.kotora.jp/archives/rec-news/rec-news-677",
+    "https://faportal.deloitte.jp/times/articles/1788",
+    "https://note.com/pe_gogo/n/n6421af2fc9bb",
+    "https://tokyo-malaw.jp/manda_mae_seibi/",
+    "https://jotonikki.com/b05-06/",
+    "https://note.com/yappyy/n/ncec06aeaf997"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.nihon-ma.co.jp/magazine/learn/due-diligence/",
+    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
+    "https://www.tokucho.co.jp/due-diligence/?srsltid=AY6E9616XzH0kMxBM1QGE8M6ZRNXvphOhP0o7l5NpayEBQzOSCJM6ic4",
+    "https://masouken.com/%E3%83%87%E3%83%A5%E3%83%BC%E3%83%87%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E3%81%A8%E3%81%AF",
+    "https://www.vortex-net.com/v-column/post-6644/",
+    "https://biz.moneyforward.com/contract/basic/7614/",
+    "https://ma-navigator.com/columns/tips-for-business-due-diligence",
+    "https://www.ondeck.jp/library/aboutdd",
+    "https://ma.kotora.jp/archives/rec-news/rec-news-677",
+    "https://www.ma-cp.com/about-ma/due-diligence/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.nihon-ma.co.jp/magazine/learn/due-diligence/",
+    "https://www.yamada-cg.co.jp/learning/due-diligence/",
+    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
+    "https://www.yotsubasougou.jp/works/problem/m-a/ma-legal-due-diligence/",
+    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
+    "https://www.legalontech.com/jp/media/legal-due-diligence",
+    "https://blueworks.co.jp/topics/post-6573/",
+    "https://www.youtube.com/watch?v=MijP1glFdk4",
+    "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/",
+    "https://www.ma-pmi-agent.co.jp/cmb/ma/column20251025.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "enhanced due diligence escalation triggers adverse media weighting OSINT",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.fluxforce.ai/glossary/adverse-media-screening",
+    "https://smartkyc.com/12-essential-steps-for-an-effective-adverse-media-screening-system/",
+    "https://mco.mycomplianceoffice.com/blog/managing-adverse-media-screening-a-critical-element-of-aml-compliance",
+    "https://www.azakaw.com/blog/adverse-media-screening",
+    "https://www.lseg.com/en/risk-intelligence/financial-crime-risk-management/adverse-media-screening",
+    "https://www.lexisnexis.com/en-int/glossary/compliance/adverse-media-screening",
+    "https://www.neotas.com/adverse-media-screening/",
+    "https://www.workfusion.com/blog/top-9-reasons-to-do-adverse-media-screening-with-ai-agent-evan/",
+    "https://www.silenteight.com/ai-agents-by-capability/adverse-media",
+    "https://smartkyc.com/adverse-media-screening-guide/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "site:note.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/pe_gogo/n/n938ffe1f2eeb",
+    "https://note.com/yoneyone_cpacpa/n/n71c488f70cdf",
+    "https://note.com/unique_macaw1498/n/n3cb2f471c25d",
+    "https://note.com/tag/%E3%83%87%E3%83%A5%E3%83%BC%E3%83%87%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
+    "https://note.com/ideal_fox0403/n/nb9c6ad5a9c03",
+    "https://note.com/tomof/n/n7ef910715d31",
+    "https://note.com/maco0411/n/nd2597e31f53a",
+    "https://note.com/yoneyone_cpacpa/n/n88df30f8f961",
+    "https://note.com/yocchiamo/n/nf4c9abac70c5",
+    "https://note.com/dealops_memo/n/nfd50a2d36450"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "site:x.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/murayama3939/status/2032229925839876216",
+    "https://x.com/HERENGA_Onuki/status/2112657862220783680",
+    "https://x.com/nozaki_mastudio/status/2067190199118148042",
+    "https://x.com/ejima_ma/status/2065539804494774356",
+    "https://x.com/i_r__man/status/2050527720744862189",
+    "https://x.com/AtsunoriKjM/status/2110203944005689822",
+    "https://x.com/HERENGA_Onuki/status/2106658832835596303"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/help/lms/answer/a420861/linkedin-insight-?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a1696117?lang=ja-JP",
+    "https://www.linkedin.com/posts/thomasmcneillphd_compensatory-analysis-activity-7503076228065693696-lPuV",
+    "https://jp.linkedin.com/pulse/art-preparing-due-diligence-kristopher-jones-v6qee?tl=ja",
+    "https://www.linkedin.com/top-content/career/building-professional-credibility/how-to-strengthen-due-diligence-credibility/",
+    "https://www.linkedin.com/help/lms/answer/a420844?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a1338495?lang=ja",
+    "https://www.linkedin.com/top-content/writing/legal-writing-and-documentation/due-diligence-documentation/",
+    "https://www.linkedin.com/pulse/due-diligence-reputation-research-testing-integrity-vj1ke",
+    "https://www.linkedin.com/pulse/why-operating-due-diligence-needs-decision-grade-evidence-kraft-nubye"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/japanvcassociation/posts/jvcaでは経済産業省-新規事業創造推進室より委託を受け投資家向けデューデリジェンスqaddqならびに四半期レポーティングqr雛形を作成しこのたび経済産業省のホ/3027995623914070/",
+    "https://www.facebook.com/UNDPTokyo/posts/undp外務省主催ビジネスと人権年次ダイアログ人権のためのビジネスケース政策デューディリジェンス情報開示を通じた新たな貿易時代の構築ビジネスと人権-をテーマに各/1337022631803797/",
+    "https://www.facebook.com/HuffPostJapan/posts/取引先を含むサプライチェーンの全過程で人権侵害のリスクを確認する人権デューデリジェンス日本も法律で企業に義務づけるべきなのか自民党と経団連で温度差があるようです/2003677709786701/",
+    "https://www.facebook.com/UNDPTokyo/photos/undp外務省主催ビジネスと人権年次ダイアログ人権のためのビジネスケース政策デューディリジェンス情報開示を通じた新たな貿易時代の構築ビジネスと人権-をテーマに各/1337020418470685/",
+    "https://www.facebook.com/funaisoken/posts/ma成長戦略デューデリジェンスで描く100億企業化への道-maにおいて投資対象の価値やリスクを評価するデューデリジェンスddは事業の成長性やシナジー効果を判断し/1522259086576961/",
+    "https://www.facebook.com/EYJapanOfficial/posts/失敗しない財務デューデリジェンスの活用方法デューデリジェンス-の結果を効果的に活用しma業務を進めることができるようmaと財務デューデリジェンスの流れと各ステッ/5581706358575341/",
+    "https://www.facebook.com/Mofa.Japan/photos/2月4日外務省と国連開発計画はビジネスと人権年次ダイアログ人権のためのビジネスケース政策デューディリジェンス情報開示を通じた新たな貿易時代の構築を国連大学で開催/1333679635466168/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/pe_gogo/n/n938ffe1f2eeb",
+    "https://note.com/isamu_nishijima/n/n23895da53549",
+    "https://batonz.jp/learn/expert_articles/3458",
+    "https://note.com/pe_gogo/n/n0d1a4e86219c",
+    "https://tokyo-malaw.jp/manda_mae_seibi/",
+    "https://note.com/hearty_falcon389/n/ndc35799e3007",
+    "https://nihon-teikei.co.jp/ma-advisor-in-real-life-deal-impact/",
+    "https://diamond.jp/articles/-/310067",
+    "https://www.clivia.co.jp/column/dd-report/",
+    "https://www.advi.co.jp/column/detail20/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.yamada-cg.co.jp/learning/due_diligence/",
+    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
+    "https://www.youtube.com/watch?v=MijP1glFdk4",
+    "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/",
+    "https://www.legalontech.com/jp/media/legal-due-diligence",
+    "https://www.lexology.com/library/detail.aspx?g=421ff29d-8955-46e8-a23e-8ed75fdf8f87",
+    "https://otemachiprep.com/glossary/confirmatory-due-diligence/",
+    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
+    "https://blueworks.co.jp/topics/post-6573/",
+    "https://www.ma-pmi-agent.co.jp/cmb/ma/column20251025.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "enhanced due diligence escalation triggers adverse media weighting OSINT site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/posts/bhaswar-das-122830107_aml-kyc-edd-activity-7422171493071028224-7O8Q",
+    "https://www.linkedin.com/top-content/finance/financial-due-diligence-checklist/adverse-media-screening-in-due-diligence/",
+    "https://www.linkedin.com/posts/fardeen-hassan-7a1a07191_when-algorithms-amplify-misinformation-adverse-activity-7513485274526642176-uvPS",
+    "https://www.linkedin.com/top-content/recruitment-hr/background-screening-regulations/adverse-media-screening-for-aml-compliance/",
+    "https://www.linkedin.com/posts/regfyl_the-importance-of-adverse-media-checks-activity-7338199705597755392-mpOc",
+    "https://www.linkedin.com/top-content/consulting/regulatory-compliance-consulting/entity-level-risk-investigations-for-compliance/",
+    "https://www.linkedin.com/in/svetarobski",
+    "https://sg.linkedin.com/in/jonathan-low-b77aa7295",
+    "https://ae.linkedin.com/in/sirnabeel",
+    "https://it.linkedin.com/in/julia-bridcut-21493212"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-09T02:57:13.148652+00:00"
 }

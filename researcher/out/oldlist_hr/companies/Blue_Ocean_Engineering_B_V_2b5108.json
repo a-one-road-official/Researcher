@@ -1,0 +1,369 @@
+{
+ "name": "Blue Ocean Engineering B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T04:05:03.349812+00:00",
+ "official_url": "https://www.oceancoyacht.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.oceancoyacht.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Oceanco, we only build custom yachts. But that doesn’t mean we take a standard approach. By redefining custom with our distinctive range of offerings, we put an owner’s experience and needs first.",
+    "url": "https://www.oceancoyacht.com/",
+    "pass": 1
+   },
+   {
+    "quote": "WHY WE APPROACH CUSTOM DIFFERENTLY",
+    "url": "https://www.oceancoyacht.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our drive to evolve pushes us to raise the bar. In our DNA as a company, we feel an instinct to progress, to evolve. It can be traced back to Oceanco’s earliest days and is still reflected in our endeavors today. To support. To collaborate. To grow.",
+    "url": "https://www.oceancoyacht.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Blue Ocean Engineering B.V. Company Profile | Alblasserdam ...株式会社Blue Ocean | ホビー・トレーディングカード正規流通卸My BOJ — Find company research, competitor information, contact details & financial data for Blue Ocean Engineering B.V. of Alblasserdam, Zuid-Holland. Get the latest business insights from Dun & Bradstreet. 株式会社Blue Oceanは、ホビー・トレーディングカードの正規流通品を、即日出荷の物流体制で全国の小売事業者へお届けする卸売会社です。日本一の卸を目指します。 Blue Ocean J",
+    "url": "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Ocean Engineering BV - Company Profile and News — Blue Ocean Engineering B.V. was founded in 2008. The company's line of business includes providing professional engineering services.",
+    "url": "https://www.bloomberg.com/profile/company/2373001D:NA",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Ocean Engineering B.V. Company Profile | Alblasserdam ...Blue Ocean株式会社｜日本と世界をつなぐ総合ビジネスパートナーBLUEOCEANENGG.COMブルーオーシャン産業 | 블루오션산업 - Blue OceanBlue Ocean Co Ltd/Japan - Company Profile and NewsHOME - 株式会社BlueOcean — Find company research, competitor information, contact details & financial data for Blue Ocean Engineering B.V. of Alblasserdam, Zuid-Holland. Get the latest business insights from ",
+    "url": "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOcean Revenue, Funding & Valuation - prospeo.ioBlue Ocean Revenue, Funding & Valuation - prospeo.ioBlueOcean Revenue 2024: $21.8M Est., $50M Raised - LATKABlue Ocean Engineering BV - Company Profile and NewsBlue Ocean Engineering B.V. Company Profile | Alblasserdam ...BlueOcean 2026 Company Profile: Valuation, Funding ... — BlueOcean has revenue of $5,200,000, estimated valuation of $16,700,00",
+    "url": "https://prospeo.io/c/blueocean-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.oceancoyacht.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oceancoyacht.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://blueocean55.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueoceanco.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://blueocean-japan.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2373001D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://blueoceanco.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blueoceanengg.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueocean.ca/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueoceancorporation.com/strategic-impact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueoceancorporation.com/consulting/case-studies/operational-excellence-in-semiconductor-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2351978917305632",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekahau.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/blue-ocean-engineering-bv/348171397",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/blueocean-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/blue-ocean-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/blueocean",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Blue Ocean Engineering B.V. 日本 導入",
+   "results": [
+    "https://blueocean55.com/",
+    "https://blueoceanco.jp/",
+    "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "https://blueocean-japan.net/",
+    "https://www.blue-ocean.co.kr/jp",
+    "https://blueocean-japan.jp/",
+    "https://www.chugoku-np.co.jp/articles/-/799654"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blue Ocean Engineering B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Blue Ocean Engineering B.V. Japan",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2373001D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "https://blueoceanco.jp/",
+    "https://www.blueoceanengg.com/",
+    "https://www.bloomberg.com/profile/company/BLUEOZ:JP",
+    "https://blue-oceans.co.jp/",
+    "https://www.blue-ocean.co.kr/jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blue Ocean Engineering B.V. manufacturing customer case study",
+   "results": [
+    "https://blueocean.ca/case-studies/",
+    "https://blueoceancorporation.com/strategic-impact",
+    "https://blueoceancorporation.com/consulting/case-studies/operational-excellence-in-semiconductor-manufacturing",
+    "https://www.sciencedirect.com/science/article/pii/S2351978917305632",
+    "https://www.sciencedirect.com/science/article/pii/S095965262033835X",
+    "https://www.blueoceanstrategy.com/teaching-materials/driving-the-future/",
+    "https://www.blueocean.consulting/case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blue Ocean Engineering B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.ekahau.com/partners/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://learn.microsoft.com/en-us/partner-center/marketplace-offers/resale-enabled-offers-overview"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blue Ocean Engineering B.V. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/blue-ocean-engineering-bv/348171397",
+    "https://prospeo.io/c/blueocean-revenue",
+    "https://prospeo.io/c/blue-ocean-revenue",
+    "https://getlatka.com/companies/blueocean",
+    "https://www.bloomberg.com/profile/company/2373001D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "https://pitchbook.com/profiles/company/279817-66"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Blue Ocean Engineering B.V.",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/tag/生徒会",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/yuugure0_0/n/n4206f473e528"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Blue Ocean Engineering B.V.",
+   "results": [
+    "https://x.com/oceanisblue_com",
+    "https://x.com/oceanisblue_com/with_replies",
+    "https://x.com/BlueOceanStrtgy",
+    "https://x.com/BlueOceanATS",
+    "https://x.com/BlueTrailEng",
+    "https://x.com/bluewaspmarine",
+    "https://x.com/oceanbvlds"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Blue Ocean Engineering B.V.",
+   "results": [
+    "https://www.linkedin.com/company/blue-ocean-company-bv",
+    "https://www.linkedin.com/company/blueoceanengineeringservices",
+    "https://pk.linkedin.com/company/blue-ocean-engineering",
+    "https://be.linkedin.com/company/blue-ocean-company-bv",
+    "https://nl.linkedin.com/company/blue-ocean-works",
+    "https://br.linkedin.com/company/blueocean-engineering-solutions",
+    "https://nl.linkedin.com/company/blue-ocean-marketing-nederland"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Blue Ocean Engineering B.V.",
+   "results": [
+    "https://www.facebook.com/blueoceanengr/",
+    "https://www.facebook.com/pages/Blue-Ocean-Engineering-SdnBhd/430602903727479/",
+    "https://www.facebook.com/blueocean.ug/",
+    "https://www.facebook.com/Blue-Ocean-Engineering-SdnBhd-430602903727479/",
+    "https://www.facebook.com/p/Blue-Ocean-Engineering-100069615211864/",
+    "https://www.facebook.com/ptblueoceanengineering/",
+    "https://www.facebook.com/people/Blue-Ocean-Engineering/100086213877548/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blue Ocean Engineering B.V. note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/2373001D:NA",
+    "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/blue-ocean-engineering-b-v-alblasserdam-28109590-000020337906",
+    "https://www.datocapital.nl/companies/Blue-Ocean-Engineering-Bv.html",
+    "https://www.blueoceanengg.com/",
+    "https://www.datocapital.nl/companies/Blue-Ocean-Bv-64992373.html",
+    "https://www.chugoku-np.co.jp/articles/-/799654"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blue Ocean Engineering B.V. X 投稿",
+   "results": [
+    "https://www.sciencedirect.com/journal/ocean-engineering/publish/guide-for-authors",
+    "https://blog.csdn.net/weixin_30536861/article/details/166126986",
+    "https://www.dnb.com/business-directory/company-profiles.blue_ocean_engineering_bv.4b45623a1df8a04fee8212209bba00ab.html",
+    "https://www.sciencedirect.com/journal/ocean-engineering",
+    "https://blog.csdn.net/weixin_31960565/article/details/166126990",
+    "https://www.blueoceanengg.com/",
+    "https://wenku.baidu.com/view/4aedd78022fff705cc1755270722192e44365871.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

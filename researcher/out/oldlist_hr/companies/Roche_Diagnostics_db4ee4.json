@@ -1,0 +1,1288 @@
+{
+ "name": "Roche Diagnostics",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜AUMS不適合",
+ "researched_at": "2026-12-05T03:41:22.820454+00:00",
+ "official_url": "https://diagnostics.roche.com/",
+ "identified_by": "search:yahoo_jp:Roche Diagnostics",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "You appear to be using incognito/private browsing mode or an ad blocker, which may adversely affect your experience on the site. Please disable any ad blockers and view the site in non-private mode.",
+    "url": "https://diagnostics.roche.com/us/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "Select your user profile",
+    "url": "https://diagnostics.roche.com/us/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "This blood-based biomarker test identifies Alzheimer’s-related amyloid pathology, advancing assessment across primary and specialty care.",
+    "url": "https://diagnostics.roche.com/us/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "For Research Use Only. Not for use in diagnostic procedures.",
+    "url": "https://diagnostics.roche.com/us/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "* AXELIOS 1 is for Research Use Only. Not for use in diagnostic procedures.",
+    "url": "https://diagnostics.roche.com/us/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "Empowering learning — e-learning content, PACE/CEU courses, and more",
+    "url": "https://diagnostics.roche.com/us/en/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "Roche is transforming healthcare and helping clinicians improve care through innovative tests and digital insights. There are huge advantages to having digitalisation in healthcare, as it can lead to quicker, more targeted treatments and improve patient care.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalisation is also important as we manufacture diagnostic products. A leader in advanced manufacturing, Roche Diagnostics Global Operations is harnessing the power of digitalisation to ensure product quality, reduce waste and create efficiencies for the benefit of patients worldwide.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Examples can be found throughout our global manufacturing and supply chain network, which includes more than 9,000 employees at 14 specialized manufacturing sites and 3 distribution centers around the world. This network produces and delivers approximately 31 billion healthcare tests annually used by doctors and clinicians across the globe to identify and diagnose disease.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Across our network, the digital journey started with converting paper-based production to",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "to track production metrics and develop analytical tools.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "with live production and testing information are helping our manufacturing teams visualise real-time quality data. With these dashboards, we are using trends to work toward predicting test results, allowing our teams to make quicker adjustments, save time and resources, and ensure product quality.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "commonly used in radiology laboratories to ensure that moulds to make product components meet specifications. This technology speeds up the manufacturing process while improving measurement precision. Similarly, at our Branchburg, New Jersey site, equipment has been re-engineered with",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "that simplifies our processes while enabling us to meet increasing demand from our customers. One project to increase manufacturing capacity involves a high degree of",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "digitising its production lines",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": ". In the next couple of years, “digital twins” of more than 100 consumable lines will be created. This will enable production lines the size of a gymnasium to be conveniently walked through virtually on a computer or smartphone.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "full connectivity across processes",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "through four main initiatives: automated production scheduling, digital shop floor management, digital quality control and digital product information. All initiatives have one common goal to enable",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to paperless production, our team in Suzhou, China is using a platform called",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "that empowers employees to make better decisions with data, e.g. for predicting material availability and scheduling production. The site is also using",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "to proactively manage the complexity of production ramp-up.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Global Operations is investing in digital skills development by adding staff who can identify digitalisation opportunities and drive efficiency improvements. Our employees are focusing on technology, processes and organisation to continue evolving the digital, data-driven plant.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Across the globe, digital manufacturing is a priority and an ongoing journey for Roche Diagnostics.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "We combine science, data and insights to transform the way diseases can be prevented, diagnosed and monitored. Our medical assays, digital solutions and services help people live healthier lives.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "The healthcare products we produce and deliver have an essential impact on people’s lives every day, every second. Get to know our global impact and team members.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "To reduce our environmental impact, Diagnostics Global Operations is focused on efforts that make the manufacturing, packaging and shipping of our products as sustainable as possible.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Many great ideas come from small companies, but the successful implementation of an idea in real practice needs a strong partner who understands the customer’s needs. We are based in Munich, so we might understand the German market, but we might not understand the Lithuanian market, or the Spanish market, and this is where Roche has great expertise.",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "CardioSignal works differently; its application helps healthcare professionals detect a patient’s atrial fibrillation – one of the most common manifestations of heart disease. By placing the cobas pulse device on the chest for just one minute, the application on the device can easily monitor the patient’s heart function in real-time.",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "Another advantage is that hospitals and labs adopting these integrated innovative tools for novel insights can rely on Roche’s high quality, data privacy and safety standards. This in turn, enables tech companies to gain faster access to new customers and users around the globe.",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "The biggest benefit of all, of course, is for patients themselves. When healthcare data flows seamlessly and directly between patients and healthcare providers, it’s much easier to manage health, prescribe medicines or give care instructions even when patients are at home.",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "We’re looking for people and ideas to help us innovate across the care continuum: from pre-pre-analytics to digital pathology, and with clinical algorithms in areas like oncology, neuroscience, and rare diseases.",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "Creating new approaches to external collaboration and fostering innovative, high-value partnerships will be crucial to transform healthcare over the next few years. Platforms that can facilitate the creation of digital ecosystems will make it easier for tech innovators and start-ups to participate and bring their new capabilities to multiple stakeholders across healthcare.",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "We aim to bring High Medical Value solutions to patients faster. For this, we need to team up with the best minds and tech innovators across the healthcare industry. Only by working together can we bring the most promising new ideas to patients around the globe with speed and scale.",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "An industry first professional blood glucose management solution with mobile digital health capabilities to improve patient care",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "A new open digital ecosystem for point of care professionals, driving improved patient outcomes and operational efficiencies in healthcare",
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "pass": 3
+   },
+   {
+    "quote": "Price-fixing conspiracy",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Drug pricing issue and exit in the Swiss market",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "prohibited in Wikipedia articles",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "and the leading provider of",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": ", the company was known early on for producing various vitamin preparations and derivatives.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In 1934, it became the first company to mass-produce synthetic",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "It manufactures and sells several cancer drugs and is a leader in this field. In 1956, the first antidepressant,",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": ". Iproniazid, however, was revealed to have its own benefits; some people felt it made them feel happier. It was withdrawn from the market in the early 1960s due to toxic side-effects.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Roche has also produced various",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "(HAART) was initiated by the United States FDA's approval of Hoffman LaRoche's HIV protease inhibitor, saquinavir. Within 2 years of its approval (and that of ritonavir 4 months later) annual deaths from AIDS in the United States fell from over 50,000 to approximately 18,000.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "On 28 April 1995, Hoffmann-La Roche sold Roche Biomedical Laboratories, Inc. to National Health Laboratories Holdings Inc. (which then changed its name to",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "; one of its products in development was",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": ", which gained FDA approval in November 2013 for the treatment of",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Roche acquired Medingo Ltd. in April 2010, for $160 million",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In 2011, the company received the International Society for Pharmaceutical Engineering Facility of the Year Award for Process Innovation for Roche's \"MyDose\" Clinical Supply project.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In March 2011, Roche acquired PVT Probenverteiltechnik GmbH for up to €85 million.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "On 26 June 2012, Roche announced the closure of the Nutley/Clifton campus, which was completed in 2013. The property is in the process of remediation.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "On 7 April 2014, Roche announced its intention to acquire IQuum for up to $450 million,",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In August 2014, the company agreed to purchase Californian-based pharmaceutical firm InterMune for $8.3 billion, at $74 a share this represents a 38% premium over the final share closing price,",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "processing company Bina Technologies for an undisclosed sum",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "for €470 million ($543 million) in order to increase the company's neuromuscular disease presence. The deal will centre on the Phase II and III",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In April 2015, Roche acquired CAPP Medical, and its chief development of technology for cancer screening and monitoring via the detection of circulating tumour DNA.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In June, the company acquired the diabetes management platform, mySugr GmbH for an undisclosed price.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "($114.50 per share) adding Spark's gene therapy portfolio to its previous acquired assets. Spark has an already approved treatment for",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "香川大学医学部附属病院における ベンタナ DP200および ... — 香川大学医学部附属病院における ベンタナ DP200および ... Roche Diagnostics PDF https://diagnostics.roche.com > acadia > brochure",
+    "url": "https://diagnostics.roche.com/content/dam/acadia/brochure/131/486/321100103A_%E3%83%AD%E3%82%B7%E3%83%A5%E9%A6%99%E5%B7%9D%E5%A4%A7%E5%AD%A6%E7%97%85%E9%99%A2%E3%82%B1%E3%83%BC%E3%82%B9%E3%83%AC%E3%83%9B%E3%82%9A%E3%83%BC%E3%83%884P_20211004.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics's Corporate Profile - CFN — Roche Diagnostics's Corporate Profile - CFN CFN https://careerforum.net > company_list > company_detail",
+    "url": "https://careerforum.net/en/company_list/1005/company_detail/",
+    "pass": 3
+   },
+   {
+    "quote": "Introduction | Roche Diagnostics Japan - YouTube — Introduction | Roche Diagnostics Japan - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=q_PwmQl1-Dk",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics office locations worldwide — Roche Diagnostics office locations worldwide Roche Diagnostics https://diagnostics.roche.com > about",
+    "url": "https://diagnostics.roche.com/global/en/about/roche-diagnostics-locations.html",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics in Japan - YouTube — Roche Diagnostics in Japan - YouTube YouTube https://www.youtube.com > playlist",
+    "url": "https://www.youtube.com/playlist?list=PLmXzuVn0p6GAysbn_A0kEKKp8NMnqv4QV",
+    "pass": 3
+   },
+   {
+    "quote": "10 60+ 3.3k - Roche Diagnostics — 10 60+ 3.3k - Roche Diagnostics Roche Diagnostics PDF https://diagnostics.roche.com > events > lab-week",
+    "url": "https://diagnostics.roche.com/content/dam/diagnostics/us/en/events/lab-week/mc-us-15815-m-health-case-study-092724.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics Case Study Overview | PDF - Scribd — Roche Diagnostics Case Study Overview | PDF - Scribd Scribd https://www.scribd.com > doc > Roch...",
+    "url": "https://www.scribd.com/doc/20684789/Roche-Diagnostics",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics — Roche Diagnostics Roche Diagnostics https://diagnostics.roche.com",
+    "url": "https://diagnostics.roche.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The Global Access Program - Roche Diagnostics — The Global Access Program - Roche Diagnostics Roche Diagnostics https://diagnostics.roche.com > about",
+    "url": "https://diagnostics.roche.com/global/en/about/global-access-program.html",
+    "pass": 3
+   },
+   {
+    "quote": "Training and education - Roche Diagnostics — Training and education - Roche Diagnostics Roche Diagnostics https://diagnostics.roche.com > trainin...",
+    "url": "https://diagnostics.roche.com/us/en/eservice-overview/training-and-education.html",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing Roche Diagnostics Partnering - YouTube — Introducing Roche Diagnostics Partnering - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=ssQHKoFJlMI",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ロシュ・ダイアグノスティックス株式会社の会社概要についてご紹介します",
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "pass": 3
+   },
+   {
+    "quote": "(Roche Diagnostics K.K.)",
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "pass": 3
+   },
+   {
+    "quote": "1998年8月1日（ロシュ日本拠点創業1932年）",
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "pass": 3
+   },
+   {
+    "quote": "〒108-0075 東京都港区港南1-2-70 品川シーズンテラス",
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "pass": 3
+   },
+   {
+    "quote": "東京都公安委員会 第301102515130号",
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.instagram.com/roche_diagnostics_japan/",
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics in Japan - YouTube",
+    "url": "https://www.youtube.com/playlist?list=PLmXzuVn0p6GAysbn_A0kEKKp8NMnqv4QV",
+    "pass": 3
+   },
+   {
+    "quote": ", which is a wholly owned independent subsidiary, and the Japanese biotechnology company",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Are you worried about how deeply you need to prepare for the specialized field of in vitro diagnostics for your Roche Diagnostics Japan interview?",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we introduce a PDF containing 100 expected questions specifically for mid-career interviews at Roche Diagnostics Japan K.K. It includes not only the questions themselves but also concrete explanations of what the interviewer is trying to evaluate with each question and how to answer effectively.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Characteristics of Interviews at Roche Diagnostics Japan K.K.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Interviews at Roche Diagnostics Japan have unique characteristics typical of an in vitro diagnostics leader promoting precision medicine.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The guide we have prepared this time is a collection of \"100 Expected Questions\" specifically for mid-career interviews at Roche Diagnostics Japan K.K.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Those considering a career change to Roche Diagnostics K.K.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For those who have a mid-career interview scheduled at Roche Diagnostics Japan",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Target company: Roche Diagnostics K.K. (for mid-career recruitment)",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Roche | Delivering value through digital manufacturing",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Delivering value through digital manufacturing",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalisation is also important as we manufacture diagnostic products. A leader in advanced manufacturing, Roche Diagnostics Global Operations is harnessing the power of digitalisation to ensure product quality, reduce waste and create efficiencies for the benefit of patients worldwide.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Examples can be found throughout our global manufacturing and supply chain network, which includes more than 9,000 employees at 14 specialized manufacturing sites and 3 distribution centers around the world. This network produces and delivers approximately 31 billion healthcare tests annually used by doctors and clinicians across the globe to identify and diagnose disease.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalising the factory",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "with live production and testing information are helping our manufacturing teams visualise real-time quality data. With these dashboards, we are using trends to work toward predicting test results, allowing our teams to make quicker adjustments, save time and resources, and ensure product quality.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "commonly used in radiology laboratories to ensure that moulds to make product components meet specifications. This technology speeds up the manufacturing process while improving measurement precision. Similarly, at our Branchburg, New Jersey site, equipment has been re-engineered with",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Also in Rotkreuz, our digital transformation includes replacing older manufacturing technologies with",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "that simplifies our processes while enabling us to meet increasing demand from our customers. One project to increase manufacturing capacity involves a high degree of",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "digitising its production lines",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": ". In the next couple of years, “digital twins” of more than 100 consumable lines will be created. This will enable production lines the size of a gymnasium to be conveniently walked through virtually on a computer or smartphone.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "through four main initiatives: automated production scheduling, digital shop floor management, digital quality control and digital product information. All initiatives have one common goal to enable",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "plant simulation technology",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Global Operations is investing in digital skills development by adding staff who can identify digitalisation opportunities and drive efficiency improvements. Our employees are focusing on technology, processes and organisation to continue evolving the digital, data-driven plant.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "in manufacturing. Operations Mannheim has established the Data2Value Community to advance the data hub concept. The goal is to train and inspire our organisation on data-driven decisions within the context of our connected plant.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Across the globe, digital manufacturing is a priority and an ongoing journey for Roche Diagnostics.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "To reduce our environmental impact, Diagnostics Global Operations is focused on efforts that make the manufacturing, packaging and shipping of our products as sustainable as possible.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": ". During the Second World War, Roche collaborated with the Nazi regime in Germany and used forced labour in its German and Polish-based factories.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "accident at a chemical factory",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": ". Roche purchased the rights to the drug in 1996, and in 2005, settled a royalty dispute, agreeing to pay Gilead tiered royalties of 14–22% of annual net sales without adjusting the payments for manufacturing costs, as had been allowed in the original licensing agreement.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "During the Second World War, Roche was reported to have collaborated with the Nazi regime in Germany and used prisoners-of-war or foreign forced labour in its German and Polish-based factories.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to internal research and development activities F. Hoffmann-La Roche is also involved in publicly funded collaborative research projects, with other industrial and academic partners. One example in the area of",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "\"Roche to Invest $50 Billion in U.S. Manufacturing, R&D as Tariffs Loom\"",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "International Journal of Industrial Organization",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "ABB Robotics will develop industry-grade laboratory solutions by leveraging its technical expertise cultivated in industrial robot development, its global production system, and its AI-powered robot portfolio. Roche Diagnostics will provide its diagnostic technology and clinical laboratory expertise, aiming to realize systems suitable for actual testing environments.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Examples can be found throughout our global manufacturing and supply chain network, which includes more than 9,000 employees at 14 specialized manufacturing sites and 3 distribution centers around the world. This network produces and delivers approximately 31 billion healthcare tests annually used by doctors and clinicians across the globe to identify and diagnose disease.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "that empowers employees to make better decisions with data, e.g. for predicting material availability and scheduling production. The site is also using",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Global Operations is investing in digital skills development by adding staff who can identify digitalisation opportunities and drive efficiency improvements. Our employees are focusing on technology, processes and organisation to continue evolving the digital, data-driven plant.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "elevating the digital skills of employees",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "At Roche, diversity and inclusion are key elements of our corporate culture. Let’s get to know some of the operations employees who are at the heart of Roche Diagnostics.",
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "pass": 3
+   },
+   {
+    "quote": "Roche is the fifth-largest pharmaceutical company in the world by revenue",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": ". Roche's revenues during fiscal year 2020, were 58.32 billion",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "It also moved all its Jewish employees to the United States to save them from Nazi attention.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": ", Italy, owned by a subsidiary of Roche, caused a large",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "contamination. In 1982, the United States arm of the company acquired Biomedical Reference Laboratories for US$163.5 million. That company dated from the late 1960s, and was located in",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In 1998, Roche acquired Corange Ltd, the parent company of Boehringer Mannheim and",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Also in 2005, Roche acquired the Swiss company GlycArt Biotechnology in order to acquire technology to",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "On 22 January 2008, Roche acquired",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "On 2 January 2009, Roche acquired Memory Pharmaceuticals Corp.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "On 26 March 2009, Roche acquired",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "after eight months of negotiations. As a result of the Genentech acquisition, Roche moved its",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Roche acquired Medingo Ltd. in April 2010, for $160 million",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In March 2011, Roche acquired PVT Probenverteiltechnik GmbH for up to €85 million.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In July 2010, Roche acquired mtm laboratories AG for up to 190 million EUR.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In October, Roche acquired Anadys Pharmaceuticals, Inc. for $230 million.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In July 2013, Roche Diagnostics acquired blood diagnostics company Constitution Medical Inc. for $220 million.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Later, in September, Genentech announced it would acquire Arrayit Corporation.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In December 2014, the company acquired",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In April 2015, Roche acquired CAPP Medical, and its chief development of technology for cancer screening and monitoring via the detection of circulating tumour DNA.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "Days later the company acquired Kapa Biosystems, Inc. for $445M, focussing on next generation sequencing and polymerase chain reaction applications.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In October 2015, the company acquired Adheron Therapeutics for $105 million (plus up to $475 million in milestone payments).",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In January 2017, the company acquired ForSight VISION4.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In June, the company acquired the diabetes management platform, mySugr GmbH for an undisclosed price.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "In November Roche acquired Viewics, Inc.",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "($114.50 per share) adding Spark's gene therapy portfolio to its previous acquired assets. Spark has an already approved treatment for",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   },
+   {
+    "quote": "ABB Robotics positions this collaboration as part of its strategy to strengthen cooperation with the entire laboratory ecosystem. By utilizing Physical AI technology that learns from real-world data and adapts to changing situations, the company intends to promote scalable and flexible lab automation, leading to improved diagnostic accuracy and enhanced patient care.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Boehringer Mannheim would be rebranded as Roche Diagnostics and DePuy was sold to",
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[2026 Edition] Roche Diagnostics Interview Preparation: 100 ... [2026 Edition] Roche Diagnostics Interview Preparation: 100 ... note https://note.com > キャリア > 就職活動",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ABB Robotics Collaborates with Roche Diagnostics to ... - note ABB Robotics Collaborates with Roche Diagnostics to ... - note note https://note.com > ... > ロボット技術",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[2026 Edition] Roche Diagnostics Interview Preparation: 100 Expected Questions | A Thorough Guide to Mid-Career Interview Questions and Model Answers｜Career Compass 転職ナビ",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[2026 Edition] Roche Diagnostics Interview Preparation: 100 Expected Questions | A Thorough Guide to Mid-Career Interview Questions and Model Answers",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Are you worried about how deeply you need to prepare for the specialized field of in vitro diagnostics for your Roche Diagnostics Japan interview?",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"I'm not sure if I can explain the vision of 'Personalised Healthcare' in my own words,\" \"How should I respond if technical topics like NGS (Next-Generation Sequencing) or companion diagnostics come up in the interview?\" \"Can I persuasively explain why I chose Roche over competitors like Siemens Healthineers or Abbott?\"—Joining Roche Diagnostics Japan, a global leader in in vitro diagnostics, requ",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The quality of your preparation changes your ability to respond in an interview. By understanding what questions will be asked in advance and organizing your own answers, you will certainly increase your composure and persuasiveness on the day.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we introduce a PDF containing 100 expected questions specifically for mid-career interviews at Roche Diagnostics Japan K.K. It includes not only the questions themselves but also concrete explanations of what the interviewer is trying to evaluate with each question and how to answer effectively.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Characteristics of Interviews at Roche Diagnostics Japan K.K.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Interviews at Roche Diagnostics Japan have unique characteristics typical of an in vitro diagnostics leader promoting precision medicine.",
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ABB Robotics Collaborates with Roche Diagnostics to Accelerate Clinical Laboratory Automation with AI-Powered Robots｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ABB Robotics Collaborates with Roche Diagnostics to Accelerate Clinical Laboratory Automation with AI-Powered Robots",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Jointly developing new robotic solutions for pathology and core laboratories, aiming to realize digitally connected labs.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Zurich, Switzerland, July 8 – ABB Robotics announced today that it has signed a global collaboration agreement with Roche Diagnostics to jointly develop and commercialize robotic solutions for clinical laboratories. The two companies aim to realize digitally connected labs that offer flexibility, processing speed, and reliability by introducing AI-powered robotic technology.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Through this collaboration, the companies will leverage ABB Robotics' broad range of robotic technologies, including autonomous mobile manipulators and articulated robots, to develop solutions that automate slide transport in pathology and specimen and material transport in core laboratories.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the medical field, while approximately 70% of treatment decisions are based on diagnostic test results, laboratories are facing a serious shortage of personnel. Against a backdrop of an aging population and the expansion of personalized medicine, accelerating testing and improving operational efficiency have become critical challenges.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Through this collaboration, ABB Robotics will support the improvement of processing capacity for testing institutions by automating key processes such as specimen pre-processing and intra-laboratory logistics on a large scale.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As a first initiative, for Roche Diagnostics' pathology department, the companies will develop a system to automate the transport and organization of pathology specimen slides, supporting the construction of a digitized workflow.",
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Roche Diagnostics USA (@RocheDiaUSA) / X Roche Diagnostics USA (@RocheDiaUSA) / X X https://x.com > RocheDiaUSA",
+    "url": "https://x.com/RocheDiaUSA",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics USA on X Roche Diagnostics USA on X X https://x.com > @RocheDiaUSA",
+    "url": "https://x.com/RocheDiaUSA/status/2122329089272905917",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics USA - X Roche Diagnostics USA - X X https://x.com > @RocheDiaUSA",
+    "url": "https://x.com/RocheDiaUSA/status/2127478967787778330",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Roche Diagnostics USA | LinkedIn Roche Diagnostics USA | LinkedIn LinkedIn https://www.linkedin.com > showcase",
+    "url": "https://www.linkedin.com/showcase/roche-diagnostics-usa/",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics UK & Ireland - LinkedIn Roche Diagnostics UK & Ireland - LinkedIn LinkedIn https://uk.linkedin.com > company",
+    "url": "https://uk.linkedin.com/company/roche-diagnostics-uk-ireland",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Roche Diagnostics USA (@RocheDiagnosticsUSA) - Facebook Roche Diagnostics USA (@RocheDiagnosticsUSA) - Facebook Facebook https://www.facebook.com > RocheDiagnosticsUSA",
+    "url": "https://www.facebook.com/RocheDiagnosticsUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "Roche Diagnostics USA (@RocheDiagnosticsUSA) - Facebook Roche Diagnostics USA (@RocheDiagnosticsUSA) - Facebook Facebook https://www.facebook.com > RocheDiagnosticsUSA",
+    "url": "https://www.facebook.com/RocheDiagnosticsUSA/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://diagnostics.roche.com/us/en/home.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.roche-diagnostics.jp/stories/recruit-project",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roche-diagnostics.jp/about/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forbesjapan.com/articles/detail/41847",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roche-diagnostics.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roche-diagnostics.jp/about/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careerforum.net/en/company_list/1005/company_detail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roche-diagnostics.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careers.roche.com/global/en/japan-jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/playlist?list=PLmXzuVn0p6GAysbn_A0kEKKp8NMnqv4QV",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.on24.com/customer-stories/roche-influences-76-percent-of-hcp-attendees-though-webinars/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/doc/20684789/Roche-Diagnostics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Roche",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roche.com/about/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/roche/__9Xp8XDFH_KsIPaAKevn7IOoAuNrnGKZhq1J7z92yOmY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.forbes.com/companies/roche-holding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RocheDiaUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RocheDiaUSA/status/2122329089272905917",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RocheDiaUSA/status/2127478967787778330",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/roche-diagnostics-usa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/roche-diagnostics-uk-ireland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RocheDiagnosticsUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RocheDiaUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RocheDiagnosticsUSA/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Roche Diagnostics",
+   "results": [
+    "https://diagnostics.roche.com/",
+    "https://www.roche.com/",
+    "https://en.wikipedia.org/wiki/Roche",
+    "https://www.linkedin.com/company/roche",
+    "https://www.roche.com/stories/dia-innovation",
+    "https://www.roche.com/about",
+    "https://grokipedia.com/page/Boehringer_Mannheim",
+    "https://diagnostics.roche.com/us/en/home.html",
+    "https://www.roche.com/about/business/diagnostics",
+    "https://diagnostics.roche.com/us/en/eservice-overview/technical-documents.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Roche Diagnostics 日本 導入",
+   "results": [
+    "https://www.roche-diagnostics.jp/stories/recruit-project",
+    "https://diagnostics.roche.com/content/dam/acadia/brochure/131/486/321100103A_%E3%83%AD%E3%82%B7%E3%83%A5%E9%A6%99%E5%B7%9D%E5%A4%A7%E5%AD%A6%E7%97%85%E9%99%A2%E3%82%B1%E3%83%BC%E3%82%B9%E3%83%AC%E3%83%9B%E3%82%9A%E3%83%BC%E3%83%884P_20211004.pdf",
+    "https://www.roche-diagnostics.jp/about/history",
+    "https://forbesjapan.com/articles/detail/41847",
+    "https://jp.smartsheet.com/customers/roche",
+    "https://assets.roche.com/f/239071/x/8851884344/20250410_re.pdf",
+    "https://dia-academy.jp/scorm/poct/case/",
+    "https://diagnostics.roche.com/jp/ja/products/instruments/cobas-b-101-ins-2892.html",
+    "https://prtimes.jp/main/html/rd/p/000000154.000050509.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Roche Diagnostics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.roche-diagnostics.jp/",
+    "https://www.roche-diagnostics.jp/about/company",
+    "https://careerforum.net/en/company_list/1005/company_detail/",
+    "https://diagnostics.roche.com/jp/ja/home.html",
+    "https://www.youtube.com/watch?v=q_PwmQl1-Dk",
+    "https://metoree.com/companies/46092/distributors/",
+    "https://diagnostics.roche.com/global/en/about/roche-diagnostics-locations.html",
+    "https://www.mysugr.com/support/ja/tedingshangquyinfanijitsukubiaoshi-0",
+    "https://www.instagram.com/roche_diagnostics_japan/",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Roche Diagnostics Japan",
+   "results": [
+    "https://www.roche-diagnostics.jp/",
+    "https://diagnostics.roche.com/global/en/about/roche-diagnostics-locations.html",
+    "https://careers.roche.com/global/en/japan-jobs",
+    "https://www.youtube.com/playlist?list=PLmXzuVn0p6GAysbn_A0kEKKp8NMnqv4QV",
+    "https://careerforum.net/en/company_list/1005/company_detail/",
+    "https://www.instagram.com/roche_diagnostics_japan/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "Roche Diagnostics manufacturing customer case study",
+   "results": [
+    "https://www.roche.com/stories/diagnostics-operations-digitalisation",
+    "https://www.on24.com/customer-stories/roche-influences-76-percent-of-hcp-attendees-though-webinars/",
+    "https://diagnostics.roche.com/content/dam/diagnostics/us/en/events/lab-week/mc-us-15815-m-health-case-study-092724.pdf",
+    "https://www.scribd.com/doc/20684789/Roche-Diagnostics",
+    "https://www.smartsheet.com/customers/roche?srsltid=AY6E963gB39_jkfmTxoFIy_RM5Qaju5KXjtU1qLLZYk3s0ocQ65ButG9",
+    "https://www.youtube.com/watch?v=GhGchd3QexI",
+    "https://riskonnect.com/customer-success-stories/roche-case-study/",
+    "https://emerj.com/artificial-intelligence-at-roche-diagnostics/",
+    "https://www.linkedin.com/company/roche",
+    "https://www.casestudies.com/customer/roche-diagnostics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Roche Diagnostics white label OR reseller OR partner program",
+   "results": [
+    "https://diagnostics.roche.com/",
+    "https://diagnostics.roche.com/global/en/about/global-access-program.html",
+    "https://www.roche.com/stories/bringing-digital-innovation-to-patients-faster",
+    "https://diagnostics.roche.com/us/en/eservice-overview/training-and-education.html",
+    "https://www.youtube.com/watch?v=ssQHKoFJlMI",
+    "https://www.veeva.com/medtech/resources/roche-diagnostics-best-practices-for-delivering-compliant-commercial-content/",
+    "https://www.roche.com/innovation/partnering",
+    "https://clpmag.com/lab-management/company-news/hnl-lab-medicine-roche-diagnostics-preferred-partnership/",
+    "https://diagnostics.roche.com/us/en/about-us/support-network.html",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Roche Diagnostics founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Roche",
+    "https://www.roche.com/about/history",
+    "https://tracxn.com/d/companies/roche/__9Xp8XDFH_KsIPaAKevn7IOoAuNrnGKZhq1J7z92yOmY",
+    "https://www.forbes.com/companies/roche-holding/",
+    "https://www.roche-middleeast.com/about/history",
+    "https://www.statista.com/statistics/266522/roche-group-number-of-employees-since-2007/?srsltid=AY6E961NAuMm8KO44KHXRusORdzin5W5wOcS09qhy86_-cNrX3GLRr1e",
+    "https://www.worldbenchmarkingalliance.org/company/roche",
+    "https://www.crunchbase.com/organization/roche",
+    "https://www.roche.com/about"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Roche Diagnostics",
+   "results": [
+    "https://note.com/careercompass_c/n/ne14faae537e2?hl=en",
+    "https://note.com/sankituushin/n/n85b8e5ea58b9?hl=en",
+    "https://note.com/medicalconsult/n/nc9a35110c184?hl=en",
+    "https://note.com/better_equation/n/n23fdd4c4bb9f?hl=en",
+    "https://note.com/cafenero/n/n4a64ac935c2b",
+    "https://note.com/loyal_myrtle1528/n/ndd6dd318aaf8?hl=en",
+    "https://note.com/l0l0l0l0l0l0l0l0/n/na035bd08625b",
+    "https://note.com/l0l0l0l0l0l0l0l0/n/n348e52f49c9e",
+    "https://note.com/hirokimiyano/n/n802ee4e22371?hl=en",
+    "https://note.com/rapid_oxalis1120/n/nbb6ac4fe661f?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Roche Diagnostics",
+   "results": [
+    "https://x.com/RocheDiaUSA",
+    "https://x.com/Roche",
+    "https://x.com/RocheDiaUSA/status/2122329089272905917",
+    "https://x.com/RocheDiaUSA/status/2127478967787778330",
+    "https://x.com/RocheDiaUSA/status/1965414297561170188",
+    "https://x.com/RocheDiaUSA/status/1952362263958241355",
+    "https://x.com/Roche/with_replies",
+    "https://x.com/DrAhmedKalebi/status/2128185648188096551",
+    "https://x.com/Roche/status/2044294651557871966?lang=bg",
+    "https://x.com/RocheDiaUK"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Roche Diagnostics",
+   "results": [
+    "https://www.linkedin.com/company/roche",
+    "https://www.linkedin.com/company/roche/jobs",
+    "https://www.linkedin.com/showcase/roche-diagnostics-usa/",
+    "https://uk.linkedin.com/company/roche-diagnostics-uk-ireland",
+    "https://www.linkedin.com/in/monte-curnutt-2990665",
+    "https://www.linkedin.com/company/roche-sequencing-usa",
+    "https://www.linkedin.com/in/daniel-malarek-82954922",
+    "https://www.linkedin.com/company/roche/life",
+    "https://www.linkedin.com/company/roche-nimblegen-inc",
+    "https://in.linkedin.com/company/roche"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Roche Diagnostics",
+   "results": [
+    "https://www.facebook.com/RocheDiagnosticsUSA/",
+    "https://www.facebook.com/roche/",
+    "https://www.facebook.com/ivytech/posts/were-excited-to-share-a-new-strategic-collaboration-with-roche-diagnostics-usa-t/1467235825436599/",
+    "https://www.facebook.com/RocheCareers/posts/-just-as-football-unites-the-world-roche-is-united-by-a-single-purpose-doing-now/1469691415200085/",
+    "https://www.facebook.com/groups/149747451812356/posts/27989165720777155/",
+    "https://www.facebook.com/fb-answers/roche-diagnostics-job-openings/",
+    "https://www.facebook.com/RocheDiagnosticsUSA/posts/new-as-the-next-president-and-ceo-of-roche-diagnostics-north-america-brad-moore-/2700571790077198/",
+    "https://www.facebook.com/WTHR13/posts/the-fda-just-granted-indianapolis-based-roche-diagnostics-and-partner-eli-lilly/1535281825311728/",
+    "https://www.facebook.com/RocheDiagnosticsUSA/posts/our-north-american-headquarters-for-roche-diagnostics-corporation-is-located-in-/2833322856802090/",
+    "https://www.facebook.com/RocheDiagnosticsUSA/videos/roche-in-60-seconds/648224030473280/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Roche Diagnostics note 社長",
+   "results": [
+    "https://www.roche.com/about/leadership/matt-sause",
+    "https://www.youtube.com/watch?v=GHDDmLHYUM8",
+    "https://www.roche.com/contact",
+    "https://www.roche-diagnostics.jp/about/company",
+    "https://careerforum.net/ja/company_list/1005/company_detail/",
+    "https://diagnostics.roche.com/us/en/eservice-overview/track-and-trace.html",
+    "https://diagnostics.roche.com/us/en/products/product-category/lab-type/pathology-lab/digital-pathology/open-environment.html",
+    "https://diagnostics.roche.com/us/en/products/instruments/ventana-he-600-ins-4090.html",
+    "https://www.medtechdive.com/news/roche-diagnostics-new-CEO/633292/",
+    "https://ja.wikipedia.org/wiki/小笠原信"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Roche Diagnostics X 投稿",
+   "results": [
+    "https://x.com/RocheDiaUSA",
+    "https://diagnostics.roche.com/us/en/about-us/social-media-community-guidelines.html",
+    "https://diagnostics.roche.com/",
+    "https://www.facebook.com/RocheDiagnosticsUSA/?locale=ja_JP",
+    "https://diagnostics.roche.com/us/en/resource-center-pages/coaguchek-xs-pro-training-video.html",
+    "https://assets.roche.com/f/176343/x/7656180b53/diagnostics-day-20-05-2025.pdf",
+    "https://xund.ai/roche",
+    "https://diagnostics.roche.com/us/en/news-listing/roche-in-the-news.html",
+    "https://x.com/RocheDiaUK",
+    "https://diagnostics.roche.com/us/en/home.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）"
+ }
+}

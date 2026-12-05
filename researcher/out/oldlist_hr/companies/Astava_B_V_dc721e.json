@@ -1,0 +1,409 @@
+{
+ "name": "Astava B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T03:48:27.128296+00:00",
+ "official_url": "https://www.astava.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Astava B.V. full company profile on Creditsafe",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "operates within the Production of other types of cranes and similar products industry.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Private Limited Liability Company (Bv) With Ordinary Structure",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "28140, Production of other types of cranes and similar products",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Tax Profit (Total Profit):",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Adverse payment profiles",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Carter Process Control GmbH",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Astava B.V. is in the industry of Production of other types of cranes and similar products.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your business when trading in less familiar locations with comprehensive international reports.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   },
+   {
+    "quote": "Easily add company profile data and director information into your apps and build bespoke tools for your business.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Astava B.V. full company profile on Creditsafe — Astava B.V. operates within the Production of other types of cranes and similar products industry. It was incorporated in 1976. Its headquarters are located at Oeverlandenweg 2, 7944 HZ, Meppel. The company number for Astava B.V. is 4034097, with a safe number NL00169212.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.astava.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ipp.be/astava/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vfs-ltd.com/products/manifolds/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.astava_international_bv.1afdbb9b67034020f07af75bf307abbf.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://iris21.co.jp/item/0016001/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%BF%E3%82%BF%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B7%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2109661/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipp.be/astava/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vfs-ltd.com/products/manifolds/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.astava_international_bv.1afdbb9b67034020f07af75bf307abbf.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ipp.be/astava/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vfs-ltd.com/products/manifolds/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/505154497/Astava-Distribution-Manifold",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.avast.com/business/partners/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.astera.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/astava-bv/347753404",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/118873-81",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/astava-instrumentation-solutions",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Astava-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Astava B.V. 日本 導入",
+   "results": [
+    "https://ipp.be/astava/",
+    "https://www.vfs-ltd.com/products/manifolds/",
+    "https://www.dnb.com/business-directory/company-profiles.astava_international_bv.1afdbb9b67034020f07af75bf307abbf.html",
+    "https://iris21.co.jp/item/0016001/",
+    "https://www.webasto.com/ja-jp/the-group.html",
+    "https://prtimes.jp/main/html/rd/p/000000033.000080710.html",
+    "https://www.tcs.com/jp-ja/customer-stories/astellas"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Astava B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ",
+    "https://mono.ipros.com/company/detail/2109661/",
+    "https://www.msh-systems.com/partners/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Astava B.V. Japan",
+   "results": [
+    "https://ipp.be/astava/",
+    "https://www.creditsafe.com/business-index/en-gb/company/astava-bv-nl00169212",
+    "https://www.vfs-ltd.com/products/manifolds/",
+    "https://www.dnb.com/business-directory/company-profiles.astava_international_bv.1afdbb9b67034020f07af75bf307abbf.html",
+    "https://www.worldoils.com/index.php/supplierdetails/167816",
+    "https://www.linkedin.com/company/astava",
+    "http://astam.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Astava B.V. manufacturing customer case study",
+   "results": [
+    "https://ipp.be/astava/",
+    "https://www.vfs-ltd.com/products/manifolds/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.scribd.com/document/505154497/Astava-Distribution-Manifold",
+    "https://blog.projectmaterials.com/suppliers/astava/",
+    "https://www.flowvalve.cl/wp-content/uploads/productos/Astava-Satefy-Manifolds.pdf",
+    "https://www.scribd.com/document/502834462/Ham-Let-Astava-Line-of-Manifolds"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Astava B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.avast.com/business/partners/reseller",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.astera.com/partners",
+    "https://www.avast.com/business/partners",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://whop.com/blog/reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Astava B.V. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/astava-bv/347753404",
+    "https://pitchbook.com/profiles/company/118873-81",
+    "https://www.crunchbase.com/organization/astava-instrumentation-solutions",
+    "https://www.datocapital.nl/companies/Astava-Bv.html",
+    "https://rocketreach.co/astava-instrumentation-solutions-profile_b455acbdfc94ad31",
+    "https://www.dnb.com/business-directory/company-profiles.astava_international_bv.1afdbb9b67034020f07af75bf307abbf.html",
+    "https://www.cbinsights.com/company/astava"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Astava B.V.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/nekonote_ai_lab/n/n52607456e848",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/minam_oto/n/n6e436359bf96"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Astava B.V.",
+   "results": [
+    "https://x.com/astava44",
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2124769676437905778",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://x.com/Cascadeglobal/status/2021240333120782501",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Astava B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Astava B.V.",
+   "results": [
+    "https://www.facebook.com/astava.astava/",
+    "https://www.facebook.com/p/Astava-Industry-61575138942539/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/Astava-BV-116322140206452/",
+    "https://www.facebook.com/Astava-BV-126195377432008/",
+    "https://www.facebook.com/p/Astava-Series-100069589313784/",
+    "https://www.facebook.com/mana.astava/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Astava B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.datocapital.nl/companies/Astava-Bv.html",
+    "https://www.dnb.com/business-directory/company-profiles.astava_international_bv.1afdbb9b67034020f07af75bf307abbf.html",
+    "https://contactout.com/company/Astava-BV-18746",
+    "https://www.linkedin.com/company/astava",
+    "https://nl.linkedin.com/company/astava",
+    "https://www.datocapital.nl/companies/Astava-Holding-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Astava B.V. X 投稿",
+   "results": [
+    "https://ipp.be/astava/",
+    "https://www.vfs-ltd.com/products/manifolds/",
+    "https://nl.linkedin.com/company/astava",
+    "https://www.dnb.com/business-directory/company-profiles.astava_international_bv.1afdbb9b67034020f07af75bf307abbf.html",
+    "https://www.cybo.com/NL-biz/astava-bv",
+    "https://www.fme.nl/onze-leden/astava-bv",
+    "https://www.xvideos.com/?k=素人投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

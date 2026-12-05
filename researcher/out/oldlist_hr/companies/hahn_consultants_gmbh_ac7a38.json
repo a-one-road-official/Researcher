@@ -1,0 +1,433 @@
+{
+ "name": "hahn,consultants gmbh",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜AUMS不適合",
+ "researched_at": "2026-12-05T03:45:30.449617+00:00",
+ "official_url": "https://www.hahn-consultants.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Prozess- und Organisationsentwicklung",
+    "url": "https://www.hahn-consultants.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Temp. Mgmt.-Funktionen / Projektmanagement",
+    "url": "https://www.hahn-consultants.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Kennen Sie unser 30/70/100-Prinzip?",
+    "url": "https://www.hahn-consultants.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Unternehmen noch einmal neu denken: Wir begleiten Sie durch den gesamten Prozess – und das mit Herz und Hand. Jetzt kontaktieren!",
+    "url": "https://www.hahn-consultants.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Maßnahmen umsetzen, Methoden implementieren. Wir unterstützen Sie dabei überholte Prozesse und Strukturen in Ihrem Unternehmen zielgerichtet neu zu gestalten.",
+    "url": "https://www.hahn-consultants.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bleiben Sie immer informiert und lesen Sie aktuelle Beiträge über erfolgreiche Projekte, bewährte Methoden und innovative Ansätze unseres Hauses.",
+    "url": "https://www.hahn-consultants.de/",
+    "pass": 1
+   },
+   {
+    "quote": "„In einer existenzbedrohenden Krise haben wir die Kompetenz, Professionalität und Sensibilität von hahn,consultants genutzt, um unser Unternehmen zu bewahren und im Anschluss nachhaltig neu aufzustellen.“",
+    "url": "https://www.hahn-consultants.de/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "11-50 employees",
+    "url": "https://www.xing.com/pages/hahnconsultantsgmbh/about_us",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Über hahn , consultants gmbh | XING — Über hahn , consultants gmbh | XING XING https://www.xing.com > about_us",
+    "url": "https://www.xing.com/pages/hahnconsultantsgmbh/about_us",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "hahn , consultants gmbh - LinkedIn hahn , consultants gmbh - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/hahn-consultants-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Holger Hahn – Executive Partner bei hahn , consultants gmbh Holger Hahn – Executive Partner bei hahn , consultants gmbh LinkedIn https://de.linkedin.com > holger-hahn...",
+    "url": "https://de.linkedin.com/in/holger-hahn-3804b1129",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Otta – Geschäftsführer bei hahn , consultants gmbh Michael Otta – Geschäftsführer bei hahn , consultants gmbh LinkedIn https://de.linkedin.com > michael-otta...",
+    "url": "https://de.linkedin.com/in/michael-otta-075107101",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hahn-consultants.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hahnautomation.group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hahn-consulting.de/en/references/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xing.com/pages/hahnconsultantsgmbh/about_us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hahn-consulting.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hahn-law.org/representative-activities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.h-advisors.global/agency/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.juergen-hahn-consulting.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hahnautomation.group/industries/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highvaluemanufacturingconsulting.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hahn.agency/services/creative-brand/brand-development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cognizant.com/us/en/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/remberg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/hcompany",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/HAHN_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/hahn-consultants-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/holger-hahn-3804b1129",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/michael-otta-075107101",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "hahn,consultants gmbh 日本 導入",
+   "results": [
+    "https://www.hahn-consultants.de/en/",
+    "https://www.hahnautomation.group/",
+    "https://www.hahn-consultants.de/en/about-us",
+    "https://hahn-consulting.de/en/references/",
+    "https://hahn-consulting.de/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E5%8F%97%E8%B3%9E/",
+    "https://hrcjapan.com/en/",
+    "https://pubmed.ncbi.nlm.nih.gov/41185668/",
+    "https://www.holstein.co.jp/en/pharmaceutical_consulting/",
+    "https://www.hahn-consultants.de/en/services",
+    "https://www.hahn-gasfedern.de/jp/同社"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "hahn,consultants gmbh 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.hahn-consultants.de/en/about-us",
+    "https://www.hahn-consultants.de/en/",
+    "https://www.xing.com/pages/hahnconsultantsgmbh/about_us",
+    "https://hahn-consulting.de/en/",
+    "https://hahnglobal.net/",
+    "https://www.hahn-law.org/",
+    "https://www.dan-hahn.com/info",
+    "https://www.hahn-consultants.de/en/contact",
+    "https://hahn-consulting.de/en/about-us/about-us-2/",
+    "https://www.phonak.com/ja-jp/global-locations"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "hahn,consultants gmbh Japan",
+   "results": [
+    "https://www.hahn-consultants.de/en/",
+    "https://www.hahn-law.org/representative-activities",
+    "https://us.h-advisors.global/agency/japan/",
+    "https://www.juergen-hahn-consulting.com/",
+    "https://hahn-consulting.de/ja/",
+    "https://www.hahnautomation.group/",
+    "https://hudsontalent.com/japan/",
+    "https://www.hahn-consultants.de/en/about-us",
+    "https://www.hahn-gasfedern.de/jp/%E5%90%8C%E7%A4%BE/%E8%B2%A9%E5%A3%B2%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC",
+    "https://www.dnb.com/business-directory/company-profiles.hahn_consultants_gmbh.f0b4b104ade1280b4fac86df5cb80c70.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "hahn,consultants gmbh manufacturing customer case study",
+   "results": [
+    "https://www.hahnautomation.group/industries/case-studies/",
+    "https://highvaluemanufacturingconsulting.com/case-studies/",
+    "https://hahn.agency/services/creative-brand/brand-development/",
+    "https://www.cognizant.com/us/en/case-studies",
+    "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "https://www.hagerman.com/resources/success-stories",
+    "https://www.stammconsultinggroup.com/case-studies/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://c3.ai/customers",
+    "https://www.hahnautomation.group/industries/case-studies/advanced-manufacturing-for-2k-medical-filters/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "hahn,consultants gmbh white label OR reseller OR partner program",
+   "results": [
+    "https://www.hahn-consultants.de/en/",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://wayfront.com/features/resellers",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://webinone.com/reseller-program",
+    "https://toslawyer.com/saas-white-label-reseller-agreement/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "hahn,consultants gmbh founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/remberg",
+    "https://www.owler.com/company/hcompany",
+    "https://growjo.com/company/HAHN_Group",
+    "https://www.hahn-consultants.de/en/about-us/origin-development",
+    "https://umbrex.com/resources/top-1000-global-private-equity-firms/hahn-company/",
+    "https://www.zoominfo.com/c/hahn--co/369361432",
+    "https://www.consultancy.eu/news/9512/hz-management-consulting-brings-in-investor-to-accelerate-growth",
+    "https://bullfincher.io/",
+    "https://www.htgf.de/en/htgf-financing-workpath/",
+    "https://prospeo.io/c/hahn-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com hahn,consultants gmbh",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/umaki11/n/nf8b810ea3fbe"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com hahn,consultants gmbh",
+   "results": [
+    "https://x.com/hahnconsult",
+    "https://x.com/hahnconsulting",
+    "https://x.com/AndrHahn",
+    "https://x.com/",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x",
+    "https://x.com/humilliatedTina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com hahn,consultants gmbh",
+   "results": [
+    "https://de.linkedin.com/company/hahn-consultants-gmbh",
+    "https://www.linkedin.com/posts/virtualbrain_hahnconsultants-gmbh-is-a-leading-german-activity-7422645734052642816--oYT",
+    "https://de.linkedin.com/in/holger-hahn-3804b1129",
+    "https://de.linkedin.com/in/michael-otta-075107101",
+    "https://de.linkedin.com/in/leon-diroll-48058b152",
+    "https://de.linkedin.com/in/jan-windhagen-35a959152",
+    "https://de.linkedin.com/in/narek-noramiryan-b99a0a243",
+    "https://de.linkedin.com/posts/hahn-consultants-gmbh_unternehmensberatung-recruiting-activity-7336315936720756736-jNoP",
+    "https://de.linkedin.com/in/emanuel-bolbolian-561a0a75",
+    "https://www.linkedin.com/company/hahn-consultants-gmbh"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com hahn,consultants gmbh",
+   "results": [
+    "https://www.facebook.com/HahnAir/posts/hahn-air-appoints-leaders-for-its-new-commercial-and-operation-divisions-read-mo/3161306777234068/",
+    "https://www.facebook.com/HahnAir/posts/hahn-air-partners-with-bamboo-airways/3798949823469757/",
+    "https://www.facebook.com/HahnAir/posts/global-reach-opens-new-revenue-opportunities-partnering-with-hahnair-lets-chair/1708357524630425/",
+    "https://www.facebook.com/HahnAir/posts/hahn-air-is-proud-to-welcomes-azimuth-airlines-in-its-leading-partner-portfolio/282608170538708/",
+    "https://www.facebook.com/hahnbaugruppe/mentions/",
+    "https://www.facebook.com/61570935916722/",
+    "https://hi-in.facebook.com/pages/Hahn-Consulting-Services-Kft/374349582666016",
+    "https://www.facebook.com/HahnAir/posts/a-warm-welcome-to-our-latest-partner-involatus-carrier-consulting-the-german-com/651749656957889/",
+    "https://www.facebook.com/HahnAir/posts/hahn-air-is-proud-to-partner-with-swedish-airline-air-leap-our-new-dual-partner/165102365622623/",
+    "https://www.facebook.com/HahnAir/posts/in-the-first-half-of-2021-15-airlines-entered-a-partnership-with-hahn-air-were-p/203867441746115/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "hahn,consultants gmbh note 社長",
+   "results": [
+    "https://www.hahn-consultants.de/en/",
+    "https://hahnmgmtadvisors.com/",
+    "https://www.hahn-consultants.de/en/about-us",
+    "https://www.kununu.com/de/hahn-consultants2",
+    "https://de.linkedin.com/company/hahn-consultants-gmbh",
+    "https://www.change-consulting-muenchen.de/en/keynote-speaker-philipp-hahn",
+    "https://note.com/ryze_consulting/n/nf20f70c656e3",
+    "https://www.xing.com/pages/hahnconsultantsgmbh/about_us",
+    "https://hahn-consulting.de/ja/%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E5%8F%97%E8%B3%9E/",
+    "https://www.hahn-consultants.de/en/about-us/management-team/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "hahn,consultants gmbh X 投稿",
+   "results": [
+    "https://www.hahn-consultants.de/en/",
+    "https://www.dnb.com/business-directory/company-profiles.hahn_consultants_gmbh.f0b4b104ade1280b4fac86df5cb80c70.html",
+    "https://www.dnb.com/business-directory/company-profiles.hahn_consultants_gmbh.43ed5d999e970194168b29684ef17547.html",
+    "https://www.hahn-consultants.de/",
+    "https://hahn-consult.de/",
+    "https://hahn-consulting.de/",
+    "https://x.com/shigoto_kagaku/status/2128093592308547737"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

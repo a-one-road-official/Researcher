@@ -1,0 +1,505 @@
+{
+ "name": "XINZHOU BEARING INDUSTRIAL",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T04:16:45.785963+00:00",
+ "official_url": "http://www.xinzhoubearing.com/",
+ "identified_by": "search:ddgs:google:XINZHOU BEARING INDUSTRIAL 株式会社",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Company Overview - Xinzhou Bearing Industrial Inc.",
+    "url": "http://www.xinzhoubearing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Xinzhou Bearing Industrial Inc.",
+    "url": "http://www.xinzhoubearing.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Company Overview - Xinzhou Bearing Industrial Inc.",
+    "url": "http://www.xinzhoubearing.com/company_profile.html?subpage=onsite",
+    "pass": 1
+   },
+   {
+    "quote": "Xinzhou Bearing Industrial Inc.",
+    "url": "http://www.xinzhoubearing.com/company_profile.html?subpage=onsite",
+    "pass": 1
+   },
+   {
+    "quote": ": Xinzhou Bearing Industrial Inc.",
+    "url": "http://www.xinzhoubearing.com/company_profile.html?subpage=onsite",
+    "pass": 1
+   },
+   {
+    "quote": "Company Overview - Xinzhou Bearing Industrial Inc.",
+    "url": "http://www.xinzhoubearing.com/company_profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "Xinzhou Bearing Industrial Inc.",
+    "url": "http://www.xinzhoubearing.com/company_profile.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The supplier's company premises have been checked by Alibaba.com staff to verify on-site operations exist. A third-party verification company has confirmed the legal existence of the supplier.Learn more about the third-party verification agency",
+    "url": "http://www.xinzhoubearing.com/company_profile.html?subpage=onsite",
+    "pass": 1
+   },
+   {
+    "quote": "Third-party verification service provider",
+    "url": "http://www.xinzhoubearing.com/company_profile.html?subpage=onsite",
+    "pass": 1
+   },
+   {
+    "quote": "This supplier certifies and commits that any products it lists on Alibaba.com for the purpose of being sold to Alibaba.com users in the European Union (EU) comply with the applicable rules of EU law.",
+    "url": "http://www.xinzhoubearing.com/company_profile.html?subpage=onsite",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.xinzhoubearing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.xinzhoubearing.com/company_profile.html?subpage=onsite",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.xinzhoubearing.com/company_profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.xinzhoubearing.com/company_profile/feedback.html",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?app=desktop&v=ee7D2_tEliM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.verywellhealth.com/stair-climbing-basics-2696293",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jensenhenrymd.com/mobility-videos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?app=desktop&v=onVNp1FvUpE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://chattanooga-hookup.dtcompareds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldofsolitaire.com/hu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldofsolitaire.com/sr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://legacy.worldofsolitaire.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldofsolitaire.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aces.edu/counties/chilton/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aces.edu/blog/topics/commercial-applicator/professional-services-testing-information-and-what-to-do-when-you-pass-your-exam-otps-otpc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aces.edu/counties/houston/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aces.edu/counties/wilcox/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chatib.us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chatix.chat/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chatib.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chatib.in/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/6361049?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/7650329?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL",
+   "results": [
+    "https://pacific.acrt.com/",
+    "https://acrt.com/",
+    "https://pacific.acrt.com/about/",
+    "https://acrt.com/about-acrt/",
+    "https://www.linkedin.com/company/acrt-pacific",
+    "https://careers.acrt.com/our-brands/acrt-pacific/",
+    "https://www.bizapedia.com/ca/acrt-pacific-llc.html",
+    "https://translate.google.co.in/",
+    "https://translate.google.com/?hl=hi",
+    "https://www.easyhindityping.com/english-to-hindi-translation"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社XINZHOU BEARING INDUSTRIAL",
+   "results": [
+    "https://studying.jp/",
+    "https://faq.studying.jp/コースの受講期限を過ぎるとどうなりますか？-677c85f2fef9e614331eec8b",
+    "https://studying.jp/campaign/",
+    "https://career.studying.jp/",
+    "https://books.studying.jp/",
+    "https://faq.studying.jp/合格お祝い制度-677c85f2fef9e614331eec8e",
+    "https://note.studying.jp/",
+    "https://studying.jp/zeirishi/norikaewari.html",
+    "https://studying.jp/gyousei/about-more/difficulty.html",
+    "https://studying.jp/gaimuin/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL 株式会社",
+   "results": [
+    "http://www.xinzhoubearing.com/",
+    "https://www.xzballbearing.com/",
+    "http://www.xinzhoubearing.com/zh_CN/index.html",
+    "https://china-bearing-buyer-guide.bearing.com.cn/details/94.html",
+    "https://xzindustry01.en.alibaba.com/",
+    "https://www.xzballbearing.com/about-us/profile/",
+    "https://www.xzsybearing.com/XINZHOU"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL 日本 導入",
+   "results": [
+    "https://m.youtube.com/watch?v=ee7D2_tEliM",
+    "https://www.verywellhealth.com/stair-climbing-basics-2696293",
+    "https://www.jensenhenrymd.com/mobility-videos",
+    "https://m.youtube.com/watch?v=onVNp1FvUpE",
+    "https://www.arthritis.org/health-wellness/healthy-living/managing-pain/joint-protection/how-to-safely-climb-stairs",
+    "https://www.tiktok.com/@body_unbroken/video/7712888428240571678",
+    "https://www.wwl.nhs.uk/media/.leaflets/62891f9b0a5ff8.46959652.pdf",
+    "https://www.hcpa.info/wp-content/uploads/2024/10/Instructions-on-how-to-support-a-person-to-come-down-the-stairs.pdf",
+    "https://after.surgery/guides/stairs-after-knee-replacement",
+    "https://www.reddit.com/r/ACL/comments/pa5sff/those_who_have_stairs_how_did_you_manage_to_get/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://chattanooga-hookup.dtcompareds.com/",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL Japan",
+   "results": [
+    "https://worldofsolitaire.com/hu/",
+    "https://worldofsolitaire.com/sr/",
+    "http://legacy.worldofsolitaire.com/",
+    "https://worldofsolitaire.com/",
+    "https://worldofsolitaire.com/fi/",
+    "https://worldofsolitaire.com/es/",
+    "https://worldofsolitaire.com/el/",
+    "https://worldofsolitaire.com/bg/",
+    "https://worldofsolitaire.com/nb/",
+    "https://worldofsolitaire.com/it/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL manufacturing customer case study",
+   "results": [
+    "https://www.aces.edu/counties/chilton/",
+    "https://www.aces.edu/blog/topics/commercial-applicator/professional-services-testing-information-and-what-to-do-when-you-pass-your-exam-otps-otpc/",
+    "https://www.aces.edu/counties/houston/",
+    "https://www.aces.edu/counties/wilcox/",
+    "https://www.aces.edu/blog/category/farming/livestock/beef/",
+    "https://www.aces.edu/blog/topics/products-programs-urban/successful-aging-initiative/",
+    "https://www.aces.edu/counties/colbert/",
+    "https://www.aces.edu/counties/clarke/",
+    "https://www.aces.edu/counties/pike/",
+    "https://www.aces.edu/blog/topics/beef/strategies-for-using-baleage-in-beef-cattle-operations/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL white label OR reseller OR partner program",
+   "results": [
+    "https://www.chatib.us/",
+    "https://chatib.chat/",
+    "https://chatib.net/",
+    "https://chatib.in/",
+    "https://chatib.chat/free-chat/",
+    "https://chat-ib.com/",
+    "https://chatib.org/",
+    "https://www.chatib.us/user/aiCelebs",
+    "https://chatix.chat/",
+    "https://www.chatibrooms.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL founded funding employees revenue",
+   "results": [
+    "https://www.youtube.com/",
+    "https://support.google.com/youtube/answer/6361049?hl=en",
+    "https://support.google.com/youtube/answer/7650329?hl=en",
+    "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "https://obsproject.com/forum/resources/youtube-chat-transparent-background-solely-css.486/",
+    "https://support.google.com/youtube/answer/12014038?hl=en-GB",
+    "https://support.google.com/youtube/answer/6308278?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/youtube/threads?hl=en",
+    "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform=Desktop",
+    "https://support.google.com/youtube/answer/3227660?hl=en&co=GENIE.Platform=Android"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:note.com XINZHOU BEARING INDUSTRIAL",
+   "results": [
+    "https://pacific.acrt.com/careers/",
+    "https://pacific.acrt.com/about/history/",
+    "https://pacific.acrt.com/careers/our-people/",
+    "https://pacific.acrt.com/",
+    "https://pacific.acrt.com/careers/search-vegetation-management-jobs/",
+    "https://pacific.acrt.com/vegetation-management-services/arborcision/",
+    "https://pacific.acrt.com/about/",
+    "https://pacific.acrt.com/contact/",
+    "https://pacific.acrt.com/vegetation-management-services/arborist-training/",
+    "https://pacific.acrt.com/in-your-neighborhood/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com XINZHOU BEARING INDUSTRIAL",
+   "results": [
+    "https://dabble.popsugar.com/",
+    "https://dabble.popsugar.com/terms-of-use/",
+    "https://dabble.popsugar.com/privacy-notice",
+    "https://pacific.acrt.com/careers/",
+    "https://pacific.acrt.com/about/history/",
+    "https://pacific.acrt.com/careers/our-people/",
+    "https://pacific.acrt.com/",
+    "https://pacific.acrt.com/careers/search-vegetation-management-jobs/",
+    "https://pacific.acrt.com/vegetation-management-services/arborcision/",
+    "https://pacific.acrt.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com XINZHOU BEARING INDUSTRIAL",
+   "results": [
+    "https://www.walmart.com/shop/cozy-home",
+    "https://www.walmart.com/shop/savings/household-essentials",
+    "https://www.walmart.com/c/kp/grocery-shopping-online",
+    "https://www.walmart.com/",
+    "https://www.walmart.com/store/596-herrin-il",
+    "https://www.walmart.com/store/3341-dallas-tx",
+    "https://business.walmart.com/browse/featured-shops/shop-all-bulk/6928710_6342864_1817613",
+    "https://www.walmart.com/ip/Great-Value-Milk-Whole-Vitamin-D-Half-Gallon-Plastic-Jug-64oz/10450118",
+    "https://business.walmart.com/",
+    "https://www.walmart.com/store/2318-indiana-pa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com XINZHOU BEARING INDUSTRIAL",
+   "results": [
+    "https://www.maxpreps.com/oh/cincinnati/princeton-vikings/football/roster/",
+    "https://www.maxpreps.com/oh/cincinnati/princeton-vikings/football/",
+    "https://www.maxpreps.com/oh/cincinnati/colerain-cardinals/football/",
+    "https://www.maxpreps.com/oh/cincinnati/princeton-vikings/football/schedule/",
+    "https://support.maxpreps.com/hc/en-us/articles/4406236028059-Inactive-Teams-and-Schools-on-MaxPreps",
+    "https://www.maxpreps.com/oh/cincinnati/princeton-vikings/football/rankings/",
+    "https://www.maxpreps.com/oh/football/game/lakota-west-west-chester-vs-princeton-cincinnati/9-18-2026/?c=007a4225-5b08-4c75-992a-7728cd7a0873",
+    "https://www.maxpreps.com/oh/cincinnati/princeton-vikings/football/roster/all-time/",
+    "https://www.maxpreps.com/oh/football/game/archbishop-moeller-cincinnati-vs-princeton-cincinnati/11-13-2026/?c=39bd9c31-fc61-4fb8-9678-e323f137cb92",
+    "https://www.maxpreps.com/oh/cincinnati/colerain-cardinals/football/schedule/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL note 社長",
+   "results": [
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "XINZHOU BEARING INDUSTRIAL X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

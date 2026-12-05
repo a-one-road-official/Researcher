@@ -1,0 +1,490 @@
+{
+ "name": "エム・イー・エス由良協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T03:58:24.016175+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "〃 岸本 武司 新日本海重工業協力事業協同組合 理事長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 吉村 清政 旭洋造船株式会社協力会 会 長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 中島 豊喜 福岡造船株式会社長崎協力会 会 長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 鶴田 威 南日本造船協力事業協同組合 理 事",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=198423",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mes.co.jp/news/2021/0401_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/yura/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/yura/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp272189/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mes.co.jp/news/2021/0401_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/yura/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mes.co.jp/news/2021/0401_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hcltech.com/case-study/manufacturing-redesign-drives-flexible-product-delivery-for-automotive-oem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitutoyo.com/webfoo/wp-content/uploads/MitutoyoStory01_20240305_E_0523.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://info.massgroup.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/yura/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sce.com/ja/partners/partner-resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genexus.com/en/japan/company-jp/partner-exclusive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mes.co.jp/en/ir/library/highlight/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/companies/mej",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/6563.T/profile/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://me-g.co.jp/en/profile/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エム・イー・エス由良協力会",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "https://apl.jmd.co.jp/article.php?no=145879",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://job.mynavi.jp/27/pc/search/corp272189/outline.html",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95E%26S",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A098-41452.pdf",
+    "https://sfs-inc.jp/ma/19530/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社エム・イー・エス由良協力会",
+   "results": [
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_h26_02.pdf",
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1002634.pdf",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A098-41452.pdf",
+    "https://www.jmd.co.jp/article.php?no=266293",
+    "https://www.me-s.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "エム・イー・エス由良協力会 株式会社",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "https://job.mynavi.jp/28/pc/search/corp272189/outline.html",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95E%26S",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://www.jmd.co.jp/article.php?no=198423",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "https://hidakashimpo.co.jp/?p=90402",
+    "https://www.me-s.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "エムイーエス由良協力会",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2022.pdf",
+    "https://kaireikai.main.jp/katsudo2024.09.07.htm",
+    "https://www.jmd.co.jp/article.php?no=265316",
+    "https://www.facebook.com/100004234110107/posts/%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%94%B1%E8%89%AF%E5%8D%94%E5%8A%9B%E4%BC%9A%E7%B7%8F%E4%BC%9A%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E6%9D%A5%E8%B3%93%E3%81%A8%E3%81%97%E3%81%A6%E6%8C%A8%E6%8B%B6%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%9D%E3%81%AE%E5%BE%8C%E6%87%87%E8%A6%AA%E4%BC%9A%E3%82%82%E3%81%82%E3%82%8A%E5%8D%94%E5%8A%9B%E4%BC%9A%E4%BC%9A%E5%93%A1%E3%81%A8%E8%87%AA%E8%A1%9B%E9%9A%8A%E9%9A%8A%E5%93%A1%E3%81%A8%E3%81%A7%E5%92%8C%E3%82%84%E3%81%8B%E3%81%AB%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E4%BC%9A%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F/3507240032760433/",
+    "https://www.instagram.com/p/C_hRajeShJX/",
+    "https://www.facebook.com/エムイーエス由良-281567848577143/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "エム・イー・エス由良協力会 日本 導入",
+   "results": [
+    "https://www.jmd.co.jp/article.php?no=198423",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S1002634.pdf",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "https://news.kobekeizai.jp/blog-entry-7737.html",
+    "https://www.jseinc.org/kaiun/KAIUN2021_5.pdf",
+    "https://www.kaijipress.com/news/old/2014/12/100286/bit.ly/bit.ly/4jLtyxx",
+    "https://sfs-inc.jp/ma/19530/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "エム・イー・エス由良協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "https://job.mynavi.jp/28/pc/search/corp272189/outline.html",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95E%26S",
+    "https://www.u-road.jp/2027/corporations/view/184",
+    "https://www.wakayama-uiturn.jp/highschool/recruit/page/?slug=tsuneishiyuradock",
+    "https://yuradock-recruit.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "エム・イー・エス由良協力会 Japan",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.khi.co.jp/pressrelease/detail/20141225_2.html",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95E%26S",
+    "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A098-41452.pdf",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_h26_02.pdf",
+    "https://www.mlit.go.jp/kisha/kisha06/00/000713/01.pdf",
+    "https://www.tsuneishi.co.jp/yura/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "エム・イー・エス由良協力会 manufacturing customer case study",
+   "results": [
+    "https://www.hcltech.com/case-study/manufacturing-redesign-drives-flexible-product-delivery-for-automotive-oem",
+    "https://www.mitutoyo.com/webfoo/wp-content/uploads/MitutoyoStory01_20240305_E_0523.pdf",
+    "https://info.massgroup.com/case-studies",
+    "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "https://www.mri.co.jp/en/about-us/group/collaboration-case-studies/index.html",
+    "https://www.kke.co.jp/en/solution/casestudy/",
+    "https://mesoforming.com/case-study-successful-implementation-of-thermoforming-machines-in-a-manufacturing-facility/",
+    "https://www.sai-digital.com/case-studies/multi-channel-experience-and-optimized-customer-engagement",
+    "https://www.lemans.co.jp/en/casestudy/index.html",
+    "https://www.me-s.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "エム・イー・エス由良協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.sce.com/ja/partners/partner-resources",
+    "https://www.tsuneishi-g.jp/news/press/2022/12/22890/",
+    "https://www.genexus.com/en/japan/company-jp/partner-exclusive",
+    "https://sawamotor.com/partners/white-label",
+    "https://www.e2r.jp/export/ja/",
+    "https://supplychain.ycp.com/ja/about",
+    "https://jp.one-line.com/ja/news/premier-alliance-cooperate-msc-asia-europe-trade",
+    "https://wrs.nedo.go.jp/en/outline/wre/exhibitor.html",
+    "https://en.wikipedia.org/wiki/PC_Connection"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "エム・イー・エス由良協力会 founded funding employees revenue",
+   "results": [
+    "https://www.mes.co.jp/en/ir/library/highlight/",
+    "https://app.dealroom.co/companies/mej",
+    "https://finance.yahoo.com/quote/6563.T/profile/",
+    "https://me-g.co.jp/en/profile/",
+    "https://www.moomoo.com/stock/2153-JP/company",
+    "https://finance.biggo.com/news/aaadd31d-3f7b-4f2b-93de-2b3f2136db75",
+    "https://huggingface.co/rinna/bilingual-gpt-neox-4b-instruction-ppo/resolve/86b9caf688a9be20e09b324f7e6be96ed0166984/spiece.vocab?download=true",
+    "https://rakusai.nichibun.ac.jp/hoji/contents/Nichibei/PDF/1921/06/19210604nba10.pdf",
+    "http://jv-consulting.jp/html/dic.pdf",
+    "https://en.wikipedia.org/wiki/Elon_Musk"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com エム・イー・エス由良協力会",
+   "results": [
+    "https://note.com/kobachou/n/n363142404325",
+    "https://note.com/clipcorporation/n/nca166f752145",
+    "https://note.com/royal_oxalis7899/n/n48d01c93c6ce",
+    "https://note.com/yurarosa",
+    "https://note.com/alert_lily2317/n/n5089cc612a23",
+    "https://note.com/ayb_outdoorlife/n/n9fb19756ec7f",
+    "https://note.com/ayb_outdoorlife/n/n91aa0ef26241",
+    "https://note.com/michihiro1/n/ncd2fea5088c8",
+    "https://note.com/ukakamon/n/n456145b386f2",
+    "https://note.com/ayb_outdoorlife/n/nc8d8878f049a"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com エム・イー・エス由良協力会",
+   "results": [
+    "https://x.com/MofaJapan_jp/status/1867188983962403104",
+    "https://x.com/swy_swy_swy",
+    "https://x.com/cao_japan/reposts",
+    "https://x.com/i/trending/2034783653008744711",
+    "https://x.com/MeYkikka/with_replies",
+    "https://x.com/tokuyamamura",
+    "https://x.com/SYT4444",
+    "https://x.com/y_m4692",
+    "https://x.com/yoox960093",
+    "https://x.com/M_S_D_U"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com エム・イー・エス由良協力会",
+   "results": [
+    "https://www.linkedin.com/company/1073/?skipRedirect=true",
+    "https://www.linkedin.com/company/mestokki",
+    "https://www.linkedin.com/posts/hirofumi-yamamoto-maritime-bridge_tsuneishi-renames-mitsui-es-can-japans-activity-7344547690329817088-e2ZJ",
+    "https://cl.linkedin.com/in/takahiro-yuya-814399340",
+    "https://jp.linkedin.com/in/yumika-harigae-9597b227b",
+    "https://uk.linkedin.com/in/miyuki-noguchi-782ba2165",
+    "https://jp.linkedin.com/in/junichi-yanase-7999aa84",
+    "https://jp.linkedin.com/in/yuya-takahashi-27960524",
+    "https://jp.linkedin.com/in/keiichiro-matsubara-55138520a",
+    "https://jp.linkedin.com/in/yusuke-kuramochi-4a609610b"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com エム・イー・エス由良協力会",
+   "results": [
+    "https://www.facebook.com/100082305257731/posts/3111446%E6%9D%B1%E5%8C%97%E9%9C%87%E7%81%BD%E7%A6%8F%E5%B3%B6%E5%8E%9F%E7%99%BA%E7%88%86%E7%99%BA%E4%BA%8B%E4%BB%B6%E6%9D%B1%E9%9B%BB%E8%A2%AB%E5%91%8A%E4%BD%8F%E6%89%80%E7%9F%A5%E3%82%8B%E6%96%B9%E3%81%AE%E3%83%96%E3%83%AD%E3%82%B0%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E3%81%AE%E3%81%A7%E9%81%BF%E9%9B%A3%E8%80%85%E8%A8%B4%E8%A8%9F%E5%9B%A3%E3%81%AF%E6%B3%95%E5%8B%99%E5%B1%80%E3%81%A7%E5%9C%9F%E5%9C%B0-%E5%AE%B6%E5%B1%8B%E7%99%BB%E8%A8%98%E7%B0%BF%E7%94%B3%E8%AB%8B%E5%A6%82%E4%BD%95%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B-cie%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%87%E6%AC%A1%E9%83%8E%E8%B2%A1%E5%B0%8F%E6%B2%A2/170419382378236/",
+    "https://www.facebook.com/yuraolive/",
+    "https://www.facebook.com/MESauto/",
+    "https://www.facebook.com/エムイーエス由良-281567848577143/",
+    "https://www.facebook.com/p/絆榮会洲本市由良-100069926026219/",
+    "https://www.facebook.com/100069926026219/",
+    "https://www.facebook.com/castanet.co/videos/動画no0128宮津市由良のオリーブオイルで社内懇親会/1198139220295173/",
+    "https://www.facebook.com/gogomiyazu/posts/協力隊の川端がしっかりと見せ場を作ってくれていました/338933216684861/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "エム・イー・エス由良協力会 note 社長",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://www.jmd.co.jp/article.php?no=198423",
+    "https://www.tsuneishi-g.jp/news/press/2026/03/30000/",
+    "https://note.com/sankituushin/n/n2c22162eefac",
+    "https://note.com/mes_es/n/nf0d8200b4958",
+    "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A098-41452.pdf",
+    "https://www.okinawatimes.co.jp/articles/-/1790825",
+    "https://www.tsuneishi.co.jp/yura/",
+    "https://note.com/yuravie"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "エム・イー・エス由良協力会 X 投稿",
+   "results": [
+    "https://www.tsuneishi.co.jp/yura/company/history/",
+    "https://www.mes.co.jp/news/2021/0401_01/",
+    "https://x.com/meti_NIPPON/with_replies",
+    "https://www.tsuneishi-g.jp/news/press/2026/03/30000/",
+    "https://monoque.jp/news/6cb863ee8aaa7125c919fd7c3debe2215ef1de45/",
+    "https://www.jmd.co.jp/article.php?no=265316",
+    "https://www.tsuneishi.co.jp/yura/",
+    "https://www.u-road.jp/2027/corporations/view/184",
+    "https://www.kaijipress.com/news/shipbuilding/2026/03/199908/",
+    "https://x.com/yura7_206/status/2127337512914075891"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索16回）"
+ }
+}
