@@ -3749,6 +3749,11 @@
 - 「タラップ事件でボロボロになった習近平さん、日本へ"最悪の脅し"をかけてしまうｗｗｗ」（https://www.youtube.com/watch?v=dMCT3YED7zY）
 - 「日本最大の工作機械見本市に行ってみた…凄すぎてヤバい！」（https://www.youtube.com/watch?v=dMCT3YED7zY）
 
+## ASC Process Systems（http://www.aschome.com/index.php/en/）
+- 「We design each system to the customer's process and operating specifications and to the codes that apply where it will run, including ASME, PED, and Chinese, Japanese, and Korean pressure vessel standards.」（https://www.aschome.com/industries）
+- 「We build our own vessels up to 17 ft in diameter and 150 ft long in our shop, and larger in the field, to ASME, PED, Chinese, Japanese, and other codes.」（https://www.aschome.com/about）
+- 「Yes. Besides ASME, ASC builds to the European Pressure Equipment Directive and holds pressure vessel licenses for China and South Korea. We also build to JIS for Japan and can advise on the code that applies where your equipment will run.」（https://www.aschome.com/about/certifications）
+
 ## ASTES4 SA（https://www.astes4.ch/）
 - 「7-3, Marunouchi 2-chome, Chiyoda-ku, Tokyo, 100-8310 Japan」（https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf）
 - 「Mitsubishi Electric’s sheet metal laser processing machine business is developing globally in Japan, the」（https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf）
@@ -4188,6 +4193,34 @@
 ## LISI Aerospace（https://www.lisi-aerospace-am.com/）
 - 「・日本:約6%」（https://note.com/r_i1356/n/n673a818e8d0d）
 - 「The LISI AEROSPACE division achieved sales of €838.9 million in 2023, with over 5,800 employees and 19 sites in 8 countries.」（https://prospeo.io/c/lisi-aerospace-revenue）
+
+## Thales Alenia Space France（）
+- 「Also outside Europe: Israel, Senegal, Canada, United States, Indonesia, Japan, Colombia, China.」（https://www.euacc.ai/organisations/thales-alenia-space-france-sas-999908205）
+
+## Thimonnier（https://www.thimonnier.com/）
+- 「Thimonnier トレーシーラー販売用, 新しいまたは使用済みのThimonnier トレーシーラーを購入 | Machineryline 日本」（https://machineryline.jp/-/tray-sealers/Thimonnier--c3818tm14966）
+
+## Ducati Energia（https://www.ducatienergia.com/）
+- 「Universal Japanese Motorcycle」（https://en.wikipedia.org/wiki/Ducati）
+- 「DUCATI Energia Group assets a staff list of about 1250 employees working in its 9 worldwide plants. The」（https://hexagonal-leader.eu/wp-content/uploads/2022/03/CASE-STUDY_DUCATI-ENERGIA_ENGLISH.pdf）
+
+## Famar（https://www.famar-group.com/）
+- 「公式サイトに日本の拠点や窓口は載っていません」（https://www.proglenth.com/cdmo/c/famar）
+- 「日本でも造影剤・核医学診断薬といった分野でのCDMO需要が高まる可能性があり、海外事例として参考にしていただければと思います」（https://cdmo.jp/insights/2026-05-20-famar-ge-healthcare-contract-manufacturing/）
+- 「同じ家族が25年以上経営する、独立した非上場の会社です」（https://www.proglenth.com/cdmo/c/famar）
+
+## Lamborghini Engineering（）
+- 「【1万回転までキッチリ回せ！】ホンダより凄い新型「ランボルギーニ テメラリオ」日本初登場 - AUTO BILD JAPAN Web（アウトビルトジャパンウェブ） 世界最大級のクルマ情報サイト」（https://autobild.jp/45332/）
+- 「【1万回転までキッチリ回せ！】ホンダより凄い新型「ランボルギーニ テメラリオ」日本初登場」（https://autobild.jp/45332/）
+- 「9000回転オーバーで800馬力を叩き出すV8ツインターボを搭載したランボルギーニの新型車「テメラリオ」が、11月29日に日本を含むアジア地域で初披露された」（https://autobild.jp/45332/）
+
+## FPT Industrial（https://www.fptindustrialstore.com/）
+- 「[SBI x FPT] Japanese money heads to a semiconductor factory in Hanoi.｜ベトナム経済研究会｜ベトテク太郎」（https://note.com/gonviet/n/nee13bdfa6dcc?hl=en）
+- 「[SBI x FPT] Japanese money heads to a semiconductor factory in Hanoi.」（https://note.com/gonviet/n/nee13bdfa6dcc?hl=en）
+
+## ABB Switzerland（）
+- 「: A Japanese manufacturer holding the world's top share in industrial robots and CNC systems. It competes directly with Yaskawa Electric's robotics and motion control businesses. It is also in competition with ABB's robotics division in global markets. It boasts high operating margins and an excepti」（https://note.com/kabutabi2000/n/na6924d582fe0?hl=en）
+- 「: >170 manufacturing sites, 110,000 employees, and proven restructuring (e.g., post-1988 growth, 2010s automation focus), positioning it as a top employer and Dow Jones Sustainability Index leader historically.[1][2][3]」（https://startupintros.com/orgs/abb-switzerland-ltd）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

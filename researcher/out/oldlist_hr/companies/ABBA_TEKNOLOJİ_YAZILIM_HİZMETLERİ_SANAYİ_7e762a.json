@@ -1,0 +1,445 @@
+{
+ "name": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T00:07:34.123319+00:00",
+ "official_url": "https://www.abbateknoloji.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "GO2cam CAM Yazılımı ve CNC Programlama | ABBA Teknoloji",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2 ve 4 eksen tel erozyon operasyonlarını, açılı kesimleri ve çoklu geçiş stratejilerini GO2cam ile programlayın.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tek programlama akışı.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Freze ve torna için GO2cam eğitim videoları; kayar otomat için gerçek tezgâh görüntüsü. Bir ekran seçin ve üretimin farklı adımlarını keşfedin.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Freze, torna ve kayar otomat için doğru programlama akışını kurun. Her adımda NC çıktısını tezgâhınızın gerçek davranışıyla eşleştirin.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PROGRAMLAMA · SİMÜLASYON · NC ÇIKTISI",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tornalama ve mill-turn operasyonlarında programlama sürecini tezgâhınıza göre kurgulayın.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "GO2cam uygulamanızın verimli kullanımı için eğitim videoları, örnek dosyalar ve teknik destek kaynaklarını inceleyin.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM ve CNC programlama hakkında teknik yazılar ve eğitim kaynakları.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "GO2cam Eğitim Videoları",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tezgâh modelinizi ve programlama ihtiyacınızı paylaşın. Size uygun GO2cam çözümünü konuşalım.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "YouTube videoları · isteğe bağlı",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "YouTube videolarına izin ver",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Google Ads, Meta Pixel ve LinkedIn Insight reklam ve dönüşüm ölçümü yapar. Ortak Google Tag Manager kapsayıcısı hem Analitik hem Reklam izni verilince yüklenir. Bu izinlerden birini geri aldığınızda izlemeyi durdurmak için sayfa yenilenir.",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@abbateknoloji.com",
+    "url": "https://www.abbateknoloji.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.abbateknoloji.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.aba-lab.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aba-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/abbateknoloji",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.abbatech.com/partners.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/abba-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vivatech.com/partners/ikaba",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://idtechproducts.com/ja/company/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/abba-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.abbatech.com/partners.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/abbatechnm/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/abba-teknoloji-yazilim-hizmetleri-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abbatech.com/partners.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/abbateknoloji",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/abba-technologies-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/abba-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/abba/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abbatech.com/about.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本 導入",
+   "results": [
+    "https://www.aba-lab.com/",
+    "https://aba-japan.co.jp/",
+    "https://tr.linkedin.com/company/abbateknoloji"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.abbatech.com/partners.html",
+    "https://www.linkedin.com/company/abba-technologies",
+    "https://vivatech.com/partners/ikaba",
+    "https://idtechproducts.com/ja/company/distributors/",
+    "https://www.indexpro.co.jp/distributor/location?did=4339",
+    "https://sys.biz.ne.jp/partner/index2.html",
+    "https://www.quest.com/community/jp-ja/w/platform-management-wiki/2293/microsoft-platform-management",
+    "https://www.abbatech.com/",
+    "http://abbaresorts-japan.com/news/",
+    "https://www.emis.com/php/company-profile/TR/Abba_Teknoloji_Yazilim_Hizmetleri_San_Ve_Tic_Ltd_Sti_en_13030358.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.linkedin.com/company/abba-technologies",
+    "https://www.abbatech.com/partners.html",
+    "https://www.facebook.com/abbatechnm/",
+    "https://www.abbateknoloji.com/",
+    "https://www.ddi-tech.com/en/urun/abba-plus",
+    "https://www.abbatech.com/",
+    "https://partnerconnect.hpe.com/partner/abba-technologies,-inc.121353307",
+    "https://yandex.com.tr/maps/org/abba_teknoloji_yazilim_hizmetleri/118978655145/",
+    "https://www.maktekfuari.com/en/exhibitor-list",
+    "https://www.emis.com/php/company-profile/TR/Abba_Teknoloji_Yazilim_Hizmetleri_San_Ve_Tic_Ltd_Sti_en_13030358.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://cadtalk.com/cadtalk-case-studies-for-manufacturers/",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.hagerman.com/resources/success-stories",
+    "https://www.abm.com/perspectives-category/case-studies",
+    "https://c3.ai/customers",
+    "https://www.emis.com/php/company-profile/TR/Abba_Teknoloji_Yazilim_Hizmetleri_San_Ve_Tic_Ltd_Sti_en_13030358.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.maktekfuari.com/brand/abba-teknoloji-yazilim-hizmetleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.abbatech.com/partners.html",
+    "https://www.abbateknoloji.com/",
+    "https://tr.linkedin.com/company/abbateknoloji",
+    "https://aamc.elevate.commpartners.com/products/eras-pdws-qa-session-2",
+    "https://app.partstech.com/suppliers/all",
+    "https://www.tamos.com/partners/resellers",
+    "https://revagency.net/apx/resources/supplier-resources/",
+    "https://www.trade.gov/sites/default/files/2023-12/Foreign%20Delegate%20List%20at%20CES%202024.pdf",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/abba-technologies-inc",
+    "https://www.linkedin.com/company/abba-technologies",
+    "https://www.reveliolabs.com/companies/abba/employees",
+    "https://www.abbatech.com/about.html",
+    "https://www.zoominfo.com/c/abba-technologies-inc/217260",
+    "https://www.usaspending.gov/recipient/64aed219-e09c-477d-eac5-ba5795ea3731-C/latest",
+    "https://bullfincher.io/",
+    "https://growjo.com/company/ABB",
+    "https://www.abbateknoloji.com/company/",
+    "https://www.emis.com/php/company-profile/TR/Abba_Teknoloji_Yazilim_Hizmetleri_San_Ve_Tic_Ltd_Sti_en_13030358.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/witty_clover608/n/na857017670b3",
+    "https://note.com/ichi_twnovel/n/n63b755c5426c",
+    "https://note.com/dx_ai_tools/n/nc61c836d8253",
+    "https://note.com/rockwell0000/n/n63dba3bbac6a",
+    "https://note.com/sikakusiken/n/nc5b744f41d46",
+    "https://note.com/matome4/n/n738eb0b9023a",
+    "https://note.com/tokugiman/n/nd65722d03fc1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://x.com/abbateknoloji",
+    "https://x.com/KonkordatoTakip/status/2119686686019883433",
+    "https://jf.x.com/images/media-preview/2093512739352146379",
+    "https://x.com/LewooLabs/status/2123348351479414971",
+    "https://x.com/Kafein_Co",
+    "https://x.com/BoraOzkent/status/1885066348096618965",
+    "https://x.com/TCSanayi",
+    "https://x.com/gaccaba"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/company/abbateknoloji",
+    "https://tr.linkedin.com/in/birkan-aydogan-b519644a",
+    "https://tr.linkedin.com/in/merih-y%C4%B1lmaz-247102200",
+    "https://www.linkedin.com/posts/abbateknoloji_abbateknoloji-go2cam-%C3%BCretim-activity-6985587158426234880-VZFr",
+    "https://tr.linkedin.com/jobs/view/cad-cam-sati%C5%9F-personeli%CC%87-at-abba-teknoloji-yaz%C4%B1l%C4%B1m-hizmetleri-san-ve-tic-ltd-%C5%9Fti-3053601919",
+    "https://tr.linkedin.com/posts/abbateknoloji_abba-teknoloji%CC%87-go2cam-t%C3%BCrkiye-activity-7245119453212921856-8MHk",
+    "https://www.linkedin.com/company/abba-technologies",
+    "https://tr.linkedin.com/jobs/view/%C3%BClke-sat%C4%B1%C5%9F-m%C3%BCd%C3%BCr%C3%BC-at-abba-teknoloji-yaz%C4%B1l%C4%B1m-hizmetleri-san-ve-tic-ltd-%C5%9Fti-4134562860",
+    "https://tr.linkedin.com/jobs/view/k%C4%B1demli-sat%C4%B1%C5%9F-temsilcisi-at-abba-teknoloji-yaz%C4%B1l%C4%B1m-hizmetleri-san-ve-tic-ltd-%C5%9Fti-3929090853",
+    "https://tr.linkedin.com/company/solid-yazilim"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/fb-answers/abba-technologies-reviews/",
+    "https://www.facebook.com/ABBA/",
+    "https://www.facebook.com/media/set/?vanity&set=a.1164018393289693",
+    "https://www.facebook.com/AbbaDetailing/videos/kampanyada-son-g%C3%BCnler/3026484577684308/",
+    "https://www.facebook.com/ABCompanee/",
+    "https://www.facebook.com/profile.php?id=100069508212563&locale=mk_MK",
+    "https://www.facebook.com/abbateknoloji/albums/453466926802768/",
+    "https://www.facebook.com/photo.php?fbid=4731428130409834&set=gm.4656757187922354&type=3",
+    "https://www.facebook.com/agabtech/",
+    "https://www.facebook.com/AlexBAnonuevoPhotography/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ note 社長",
+   "results": [
+    "https://www.linkedin.com/company/abba-technologies",
+    "https://www.abbatech.com/",
+    "https://www.cloudtango.net/providers/4696/abba-technologies",
+    "https://www.abbateknoloji.com/",
+    "https://www.ddi-tech.com/en/urun/abba-plus",
+    "https://contactout.com/company/Abba-Technologies-1354",
+    "https://abba.dev/about",
+    "https://www.abbatech.com/partners.html",
+    "https://abbadigital.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ABBA TEKNOLOJİ YAZILIM HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ X 投稿",
+   "results": [
+    "https://www.linkedin.com/company/abba-technologies",
+    "https://www.abbatech.com/",
+    "https://x.com/abba_kwaido",
+    "https://www.facebook.com/abbatechnm/",
+    "https://abbasite.com/",
+    "https://www.maktekfuari.com/brand/abba-teknoloji-yazilim-hizmetleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.abbateknoloji.com/",
+    "https://www.ddi-tech.com/en/cozum/abba",
+    "https://www.youtube.com/channel/UCYPs4y5esNqx6ax1CxZws6Q",
+    "https://www.emis.com/php/company-profile/TR/Abba_Teknoloji_Yazilim_Hizmetleri_San_Ve_Tic_Ltd_Sti_en_13030358.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

@@ -1,0 +1,455 @@
+{
+ "name": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T01:15:46.083393+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ — With over 20 years of knowledge and industry experience, Vatan CNC is one of the most well-established and experienced companies operating in the fields of CNC machine import, sales, and after-sales services.",
+    "url": "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ — 20 yılı aşkın bilgi birikimi ve sektör tecrübesine sahip olan Vatan CNC, CNC makine ithalatı, satışı ve satış sonrası hizmetler alanında faaliyet gösteren, sektörün en köklü ve deneyimli firmalarından biridir.",
+    "url": "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Fatih Van - VAN CNC TAKIM TEZGAHLARI SAN.TİC.A.Ş | LinkedInBest Cnc Takım Tezgahları - LinkedInMert Çelik - VATAN CNC TAKIM TEZGAHLARI | LinkedInVAN CNC TAKIM TEZGAHLARI SAN.TİC.A.Ş - LinkedInEMRE YARDIM - VATAN CNC TAKIM TEZGAHLARI SAN. TİC. LTD. ŞTİ ... Deneyim: VAN CNC TAKIM TEZGAHLARI SAN.TİC.A.Ş · Eğitim: Marmara Üniversitesi · Konum: 34110 · 500+ bağlantı LinkedIn‘de. Fatih Van adlı kişinin ",
+    "url": "https://tr.linkedin.com/in/fatih-van-2b7a17214",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "VATAN CNC | Gebze - FacebookVATAN CNC - VATAN CNC Bir başarıya daha imza atarak Ayda...VATAN CNC - VATAN CNC Bu cumartesi Full mesai 3. Makina 2....VATAN CNC - VATAN CNC TAJMAC-ZPS MCFV 1260 CNC ... - FacebookVATAN CNC - Union Mt - VATAN CNC Tapping center. Tapping ...VATAN CNC - Exclusive Distirbitörlüğünü Yaptığımız JYOTI...VATAN CNC - VATAN CNC durmuyor WIESSER MV700 CNC işleme... VATAN CNC is ",
+    "url": "https://www.facebook.com/vatancncturkiye/",
+    "pass": 3
+   },
+   {
+    "quote": "VATAN CNC - VATAN CNC Bu cumartesi Full mesai 3. Makina 2.... Dec 16, 2017 · VATAN CNC Bu cumartesi Full mesai 3. Makina 2. el müşterimize hayırlı olsun. VATAN CNC TAKIM TEZGAHLARINDA EN YAKIN ÇÖZÜM ORTAĞINIZ, 20 Senelik Teknik Tecrübesiyle Tüm problemlerinize çözüm ortağı lütfen bizimle iletişime geçin. VATAN CNC TAKIM TEZGAHLARI SAN. TİC. LTD. ŞTİ.",
+    "url": "https://www.facebook.com/vatancncturkiye/posts/1997227280565462/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://vatancnc.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vatancnc.com.tr/en/contactus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.turkishexporter.com.tr/tr/firmalar/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi-96661/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vatancnc.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vatancnc.com.tr/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/vatan-cnc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datanyze.com/companies/vatan-cnc/481209992",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vatancnc.com.tr/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/fatih-van-2b7a17214",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vatancncturkiye/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/vatancncturkiye/posts/1997227280565462/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/contactus",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.bulurum.com/details/2a4hac5e53101kch2f_f4caic7_h02a7",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "https://b2bhint.com/tr/company/tr/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi--755846-0",
+    "https://www.turkish-manufacturers.com/companies/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi_96661.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/en/about-us",
+    "https://vanmakina.com/en/about-van/",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://vanmakina.com/kurumsal/",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ 株式会社",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/en/about-us",
+    "https://vanmakina.com/en/about-van/",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://vanmakina.com/kurumsal/",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＶＡＴＡＮ　ＣＮＣ　ＴＡＫＩＭ　ＴＥＺＧＡＨＬＡＲＩ　ＳＡＮ　ＴİＣ　ＬＴＤ　ŞＴİ",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/contactus",
+    "https://tandem.com.tr/",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.bulurum.com/details/2a4hac5e53101kch2f_f4caic7_h02a7",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "https://vanmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATANCNCTAKIMTEZGAHLARISANTİCLTDŞTİ",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/contactus",
+    "https://b2bhint.com/tr/company/tr/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi--755846-0",
+    "https://b2bhint.com/en/company/tr/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi--755846-0",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "https://www.turkish-manufacturers.com/companies/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi_96661.html",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ Japan",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/en/about-us",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "https://www.bulurum.com/details/2a4hac5e53101kch2f_f4caic7_h02a7",
+    "https://www.turkish-manufacturers.com/companies/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi_96661.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ 日本",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/en/about-us",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "https://www.bulurum.com/details/2a4hac5e53101kch2f_f4caic7_h02a7",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "https://www.turkish-manufacturers.com/companies/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi_96661.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ K.K.",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/en/about-us",
+    "https://vanmakina.com/en/about-van/",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://vanmakina.com/kurumsal/",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/en/contactus",
+    "https://www.turkishexporter.com.tr/tr/firmalar/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi-96661/",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "https://www.dnb.com/business-directory/company-profiles.aytt_cnc_takim_tezgahlari_makine_sanayi_ve_ticaret_limited_sirketi.d8c91b271a696d7bb89a7c127d4c424a.html",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ Japan",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://vatancnc.com.tr/en/about-us",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "https://www.turkish-manufacturers.com/companies/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi_96661.html",
+    "https://www.bulurum.com/details/2a4hac5e53101kch2f_f4caic7_h02a7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.reseller.co.nz/",
+    "https://www.channelnewsasia.com/singapore/pokemon-card-reseller-cheat-450000-6601396",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/vatan-cnc",
+    "https://www.datanyze.com/companies/vatan-cnc/481209992",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "https://vatancnc.com.tr/en/about-us",
+    "https://b2bhint.com/en/company/tr/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi--755846-0",
+    "https://b2bhint.com/tr/company/tr/vatan-cnc-takim-tezgahlari-sanayi-ticaret-limited-sirketi--755846-0",
+    "https://tr.linkedin.com/company/vatan-cnc-takim-tezgahlari"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ",
+   "results": [
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/geoscience16",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/aminobe/n/n575eb6b12b6c",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/roja3_/n/n2adf4864590d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ",
+   "results": [
+    "https://jf.x.com/images/media-preview/2100275713655853158",
+    "https://x.com/VATANCNC/status/1707353377368072406",
+    "https://x.com/Hakankitigawa/status/1248072605913014272",
+    "https://x.com/MGMAKNA",
+    "https://x.com/MGMAKNA/with_replies",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/TexansPR/status/2128258165708050481"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/company/vatan-cnc-takim-tezgahlari",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "https://tr.linkedin.com/in/fatih-van-2b7a17214",
+    "https://www.linkedin.com/company/best-cnc-takim-tezgahlari",
+    "https://tr.linkedin.com/in/vatancnc",
+    "https://tr.linkedin.com/in/ozgurasut-vanmakina",
+    "https://tr.linkedin.com/in/emre-yardim-9b45661b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ",
+   "results": [
+    "https://www.facebook.com/vatancncturkiye/",
+    "https://www.facebook.com/vatancncturkiye/posts/2011205495834307/",
+    "https://www.facebook.com/vatancncturkiye/posts/1997227280565462/",
+    "https://www.facebook.com/vatancncturkiye/posts/1848063278815197/",
+    "https://www.facebook.com/vatancncturkiye/posts/1874196869535171/",
+    "https://www.facebook.com/vatancncturkiye/posts/exclusive-distirbitörlüğünü-yaptığımız-jyoti-firması-avrupalı-economic-times-der/2469153853372800/",
+    "https://www.facebook.com/vatancncturkiye/posts/2342392969382223/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VATAN CNC TAKIM TEZGAHLARI SAN TİC LTD ŞTİ X 投稿",
+   "results": [
+    "https://vatancnc.com.tr/en",
+    "https://www.linkedin.com/company/vatan-cnc-takim-tezgahlari-haitian-cnc",
+    "https://tr.linkedin.com/company/vatan-cnc-takim-tezgahlari",
+    "https://vatancnc.com.tr/en/contactus",
+    "https://www.maktekfuari.com/en/brand/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/katilimci-listesi/vatan-cnc-takim-tezgahlari-san-tic-ltd-sti-146498-3162",
+    "https://en.nbd.ltd/trader/info/I9NBD203855182"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部19頁・検索20回）"
+ }
+}

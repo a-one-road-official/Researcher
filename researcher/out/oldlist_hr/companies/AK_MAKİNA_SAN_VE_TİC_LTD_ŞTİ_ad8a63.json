@@ -1,0 +1,310 @@
+{
+ "name": "AK MAKİNA SAN VE TİC LTD ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T00:15:40.275983+00:00",
+ "official_url": "https://www.akmakina.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ak-makina-san-ve-tic-ltd-sti-145380-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AK MAKİNA SAN VE TİC LTD ŞTİ — Founded in 1981, Ak Makina has been a company that has provided high-tech machinery to the manufacturing industry since the beginning. It sells Hyundai Wia, Hanwha, Kafo, Akira Seiki, Hartech, and Palmary CNC machines and is frequently considered a top solution partner for many sectors, including the defense, medical, automotive, metal, and mold industries. Embracing",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ak-makina-san-ve-tic-ltd-sti-145380-3162",
+    "pass": 3
+   },
+   {
+    "quote": "AKMAKINA San. Tic. Ltd. Şti. Information - RocketReachAk Makina - Crunchbase Company Profile & FundingAk Makina San. Ve Tic. Ltd. Sti. Company Profile - Turkiye ...AK Makina Ltd Şti Company Profile | Management and Employees ListAk Makina Ltd. Sti. Company Profile - Turkiye | Contacts ...AK MAKİNA SAN VE TİC LTD ŞTİ — AKMAKINA San. Tic. Ltd. Şti. is a Machinery Manufacturing, Office Products, and ",
+    "url": "https://rocketreach.co/akmakina-san-tic-ltd-sti-profile_b5d84493f42e539c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ak-Em Makina San Tic Ltd Şti - FacebookAK MOULD AND MACHINE / AK MÜHENDİSLİK MAKİNA SAN. TİC. LTD ...AK MOULD AND MACHINE / AK MÜHENDİSLİK MAKİNA SAN. TİC. LTD ...AK MOULD AND MACHINE / AK MÜHENDİSLİK MAKİNA SAN. TİC. LTD ...AK MOULD AND MACHINE / AK MÜHENDİSLİK MAKİNA SAN. TİC. LTD ... Ak-Em Makina San Tic Ltd Şti. 1,456 likes · 447 talking about this · 35 were here. full bims makinası, kilitli p",
+    "url": "https://www.facebook.com/Akemmakina/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.akmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akmakine.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/ak-makina-san.-tic.-ltd.-ti.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.akmakina.com/tr/bize-ulasin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/ak-makina-san-ve-tic-ltd-sti-145380-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/akmakina-san-tic-ltd-sti-profile_b5d84493f42e539c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ak-makina-ltd-%C5%9Fti",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Akemmakina/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ 日本 導入",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "https://www.akmakina.com.tr/en",
+    "https://www.akmakina.com.tr/",
+    "https://www.akmakine.com.tr/",
+    "https://www.akarmakina.com/en/",
+    "https://www.akmakina.com/",
+    "https://akyapak.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "https://tr.linkedin.com/company/ak-makina-san.-tic.-ltd.-ti.",
+    "https://www.akmakina.com/tr/bize-ulasin",
+    "https://www.akmakina.com.tr/",
+    "https://www.akmakina.com/",
+    "https://www.akarmakina.com/en/",
+    "https://www.maktekfuari.com/en/exhibitor-list/ak-makina-san-ve-tic-ltd-sti-145380-3162",
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://laserts.com/aboutus",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.akmakina.com.tr/en",
+    "https://www.akmakina.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/ak-makina-san-ve-tic-ltd-sti-145380-3162",
+    "https://www.linkedin.com/posts/ak-makina-san.-tic.-ltd.-ti._mr-murat-akyüz-president-of-ak-makina-activity-7527969750006718464-UbUl",
+    "https://www.linkedin.com/company/ak-makina-san.-tic.-ltd.-ti.",
+    "https://www.akmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.facebook.com/groups/2356868454775088/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "https://rocketreach.co/akmakina-san-tic-ltd-sti-profile_b5d84493f42e539c",
+    "https://www.crunchbase.com/organization/ak-makina-ltd-şti",
+    "https://www.emis.cn/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "https://www.datanyze.com/companies/ak-makina-ltd-sti/541198429",
+    "https://www.emis.com/php/company-profile/TR/Ak_Makina_Ltd_Sti_en_3353765.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/ak-makina-san-ve-tic-ltd-sti-145380-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AK MAKİNA SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/yume_666/n/n8fec79d947a4",
+    "https://note.com/kuwaman_88/n/n1526cea3ed49",
+    "https://note.com/dorahuttofan/n/nc2bcea0207cf",
+    "https://note.com/asaimitsunori/n/n06d60e0533cc",
+    "https://note.com/eko_drama/n/n4f6733b1da0f",
+    "https://note.com/semicontimes/n/n9f490160f69f"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AK MAKİNA SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://x.com/AKMAKINA",
+    "https://x.com/AKMAKINA/status/1696517125580742997",
+    "https://x.com/CrommacG",
+    "https://x.com/ICM_Makina_LTD",
+    "https://x.com/ozka_makina",
+    "https://x.com/BerkaMakina",
+    "https://x.com/akrekorhortum"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AK MAKİNA SAN VE TİC LTD ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com AK MAKİNA SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://www.facebook.com/akmakinekalip/",
+    "https://www.facebook.com/akemakina/",
+    "https://www.facebook.com/Akemmakina/",
+    "https://www.facebook.com/akmakinekalip/videos/ak-mould-and-machine-ak-mühendislik-makina-san-tic-ltd-ştiak-makine-kalıp-imalat/1869346613747038/",
+    "https://www.facebook.com/akmakinekalip/videos/güçlü-beton-üretimi-doğru-kalıpla-başlar/1549451576117318/",
+    "https://www.facebook.com/akmakinekalip/videos/ak-mould-and-machine-ak-mühendislik-makina-san-tic-ltd-ştiak-makine-kalıp-imalat/974463575382461/",
+    "https://www.facebook.com/akmakinekalip/videos/built-to-perform-designed-to-last/2100546824142393/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ note 社長",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "https://www.akmakina.com.tr/",
+    "https://www.akmakina.com.tr/en",
+    "https://www.akmakine.com.tr/",
+    "https://www.akmakina.com/tr/bize-ulasin",
+    "https://www.akmakina.com/",
+    "https://www.ak-makina.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AK MAKİNA SAN VE TİC LTD ŞTİ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

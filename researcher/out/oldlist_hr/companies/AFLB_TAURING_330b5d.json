@@ -1,0 +1,434 @@
+{
+ "name": "AFLB TAURING",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T00:11:53.448406+00:00",
+ "official_url": "https://www.aflb-corporation.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Le Ns.macchine escono di serie conformi alla norma 4.0 e sono certificabili 5.0 in quanto le versioni elettriche hanno ridotto i consumi in modo considerevoli rispetto alle precedenti idrauliche",
+    "url": "https://www.aflb-corporation.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AFLB CORPORATION ha acquistato i marchi Tauring e il know How, pertanto sono nuovamente disponibili le famose curvaprofili Tauring con software migliorati e aggiornati ai più moderni sistemi operativi.",
+    "url": "https://www.aflb-corporation.com/about-us-1/",
+    "pass": 1
+   },
+   {
+    "quote": "Aflb Corporation nasce dalla passione per l'elettronica, la meccanica e l'esperienza decennale di alcuni membri dello staff nel settore della curvatura dei profili che con estremo sforzo ha dato luce a una nuova linea di curvaprofili",
+    "url": "https://www.aflb-corporation.com/about-us-1_chi/",
+    "pass": 1
+   },
+   {
+    "quote": "Profili: Possono essere eseguiti diversi profili in diversi materiali.",
+    "url": "https://www.aflb-corporation.com/about-us-1_macchine/mars",
+    "pass": 1
+   },
+   {
+    "quote": "Profili: Possono essere eseguiti diversi profili in diversi materiali.",
+    "url": "https://www.aflb-corporation.com/about-us-1_macchine/V50",
+    "pass": 1
+   },
+   {
+    "quote": "Per profili differenti contattaci",
+    "url": "https://www.aflb-corporation.com/about-us-1_macchine/serp",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アルミフレーム用キャスタ レベリング機能付AFLB TAURING林肇駐英日本国大使のAFL光ファイバー工場開設式典への出席 | 在英国... — ミスミのアルミフレーム用キャスタ レベリング機能付の通販。用途・条件から絞り込み、最適な型番を選定可能。3,000以上のメーカー、2,000万点以上の商品から選べ、豊富なCADデータも提供。標準品から特注部品まで、製造現場に必要な部品や工具・消耗品の通販ならMISUMI (ミスミ) MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software",
+    "url": "https://jp.misumi-ec.com/vona2/detail/110310650159/",
+    "pass": 3
+   },
+   {
+    "quote": "AFLB TAURING — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aflb-corporation.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aflb-corporation.com/about-us-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aflb-corporation.com/about-us-1_chi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aflb-corporation.com/about-us-1_macchine/mars",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aflb-corporation.com/about-us-1_macchine/V50",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aflb-corporation.com/about-us-1_macchine/saturn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aflb-corporation.com/about-us-1_macchine/serp",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tauring-group.com/about-us-1_en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tauring-group.com/index_en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.misumi-ec.com/vona2/detail/110310650159/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tauring-group.com/index_en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Australian_rules_football_in_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tauring-group.com/about-us-1_en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tauring-group.com/index_en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tauring-group.com/about-us-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.equipguo.com/en/post/3535.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bloomberg_L.P.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tspdatacenter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/exapedia/turing-funding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/anduril/__qqOI0HKR47lFXorj9FAQlDfmJOqfOpDNWiW3JcO--ss/funding-and-investors",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AFLB TAURING 日本 導入",
+   "results": [
+    "https://www.tauring-group.com/about-us-1_en/",
+    "https://www.aflb-corporation.com/about-us-1_macchine_en/mars",
+    "https://www.tauring-group.com/index_en/",
+    "https://jp.misumi-ec.com/vona2/detail/110310650159/",
+    "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "https://www.medtronic.com/jp-ja/healthcare-professionals/products/cardiac-rhythm/ablation-radiofrequency.html",
+    "https://www.uk.emb-japan.go.jp/itpr_ja/211112amb.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AFLB TAURING 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.tauring-group.com/index_en/",
+    "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://westarpos.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AFLB TAURING Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Australian_rules_football_in_Japan",
+    "https://www.aflb-corporation.com/index_en/",
+    "https://www.tauring-group.com/about-us-1_en/",
+    "https://www.aflb-corporation.com/about-us-1_macchine_en/mars",
+    "https://www.equipguo.com/en/post/3535.html",
+    "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "https://jafl.org/SAMURAIS/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AFLB TAURING manufacturing customer case study",
+   "results": [
+    "https://www.tauring-group.com/index_en/",
+    "https://www.tauring-group.com/about-us-1/",
+    "https://www.maktekfuari.com/en/brand/aflb-tauring",
+    "https://www.equipguo.com/en/post/3535.html",
+    "https://a3smecanique.fr/en/bending-machines-tauring/",
+    "https://www.tungstenautomation.com/case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AFLB TAURING white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://nextcloud.com/channel-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AFLB TAURING founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bloomberg_L.P.",
+    "https://www.tspdatacenter.com/",
+    "https://exa.ai/exapedia/turing-funding",
+    "https://tracxn.com/d/companies/anduril/__qqOI0HKR47lFXorj9FAQlDfmJOqfOpDNWiW3JcO--ss/funding-and-investors",
+    "https://craft.co/tauring-group",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://www.aflb-corporation.com/index_en/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AFLB TAURING",
+   "results": [
+    "https://note.com/diparururun",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/light_coot554",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AFLB TAURING",
+   "results": [
+    "https://x.com/Tauringroup",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2125534072269427022",
+    "https://x.com/hashtag/AFlb",
+    "https://x.com/The_AFLB",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AFLB TAURING",
+   "results": [
+    "https://www.linkedin.com/company/tauring-spa",
+    "https://www.linkedin.com/company/turingcom",
+    "https://it.linkedin.com/posts/aflb-corporation-254b84330_prima-consegna-del-2026-activity-7417534722450468865-QL3R",
+    "https://ca.linkedin.com/in/mo-ibrahim-49911595",
+    "https://fr.linkedin.com/posts/giuseppe-sportelli-801784a_tauring-tauringgroup-aflbcorp-activity-7389186792656367616-WK79",
+    "https://uk.linkedin.com/in/aflb",
+    "https://ps.linkedin.com/in/tabarak-zitawi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AFLB TAURING",
+   "results": [
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/groups/AtrialFibrillationSupportForum/permalink/10164862035312733/",
+    "https://www.facebook.com/groups/AtrialFibrillationSupportForum/posts/10160015887292733/",
+    "https://www.facebook.com/groups/AtrialFibrillationSupportForum/posts/10159439287052733/",
+    "https://www.facebook.com/groups/AtrialFibrillationSupportForum/posts/10158333945387733/",
+    "https://www.facebook.com/groups/AtrialFibrillationSupportForum/posts/10159919721787733/",
+    "https://www.facebook.com/groups/AtrialFibrillationSupportForum/posts/10163667079347733/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AFLB TAURING note 社長",
+   "results": [
+    "https://www.aflb-corporation.com/about-us-1_macchine_en/mars",
+    "http://tauring-group.com/about-us-1_chi_fra/",
+    "https://www.tauring-group.com/about-us-1_macchine/mars",
+    "https://www.equipguo.com/en/post/3535.html",
+    "https://a3smecanique.fr/en/bending-machines-tauring/",
+    "https://www.aflb-corporation.com/index_en/",
+    "https://www.maktekfuari.com/en/brand/aflb-tauring"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AFLB TAURING X 投稿",
+   "results": [
+    "http://www.tauring-group.com/",
+    "http://www.tauring-group.com/about-us-1_en/",
+    "https://x.com/Tauringroup",
+    "https://www.equipguo.com/en/post/3535.html",
+    "https://www.aflb-corporation.com/about-us-1_macchine_en/mars",
+    "https://www.tauring-group.com/index_en/",
+    "https://x.com/i/trending/2120565956866908282"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

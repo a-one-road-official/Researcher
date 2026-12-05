@@ -8,113 +8,68 @@
  ],
  "context": "一次情報",
  "kind": "market",
- "researched_at": "2026-12-02T18:07:50.774763+00:00",
+ "researched_at": "2026-12-05T00:16:23.975248+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.moj.go.jp/MINJI/minji06_00116.html",
+    "url": "https://note.com/odakawatanabe/n/nddd33b615135",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.miyake.gr.jp/notice/%E3%80%902022%E5%B9%B4%EF%BC%91%E6%9C%8831%E6%97%A5%E6%96%BD%E8%A1%8C%E3%80%91%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E6%83%85%E5%A0%B1%E4%B8%80%E8%A6%A7%EF%BC%88%E5%AE%9F%E8%B3%AA/",
+    "url": "https://note.com/blanknotejp/n/n5c912d06d234",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88-%EF%BD%82%EF%BD%8F%E3%83%AA%E3%82%B9%E3%83%88/",
+    "url": "https://note.com/koshimizu_haruka/n/n829b9910bbf1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.oita-everyone.com/houjin-jisshitsutekishihaisha/",
+    "url": "https://note.com/oboreru_tanuki/n/n58c09b318ff5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.kaizencpa.com/jp/Knowledge/info/id/1665.html",
+    "url": "https://note.com/just_letbe/n/n254b448929a4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://corporate.ai-con.lawyer/articles/company-basic/25",
+    "url": "https://note.com/market_scope_jp/n/nf0461cfca70f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://profession-net.com/professionjournal/law-493/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000810740.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://c-datalab.com/ja/blog/compliancerisk_20260417",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pwc.com/jp/ja/legal/news/assets/legal-20211029-jp-2.pdf",
+    "url": "https://nhimg.org/faq/how-should-compliance-teams-verify-company-ownership-across-jurisdictions-when-p/",
     "status": "http_403",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://yasuda-jimusho.com/2025/03/05/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%8F%96%E5%BE%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1/",
+    "url": "https://legalexecutiveassistant.com/research/legal-entity-records-research-controls",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://usjurisdiction.com/company-due-diligence/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://catalog.monex.co.jp/article/?p=51607",
+    "url": "https://sumsub.com/blog/company-due-diligence/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.y-itax.com/kangaeru/26893/%E6%B3%95%E5%8B%99%E5%B1%80%E3%81%AE%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E5%88%B6%E5%BA%A6%E3%81%A8%E9%87%91%E8%9E%8D%E6%A9%9F%E9%96%A2%E3%81%AE%E6%B3%95",
+    "url": "https://usjurisdiction.com/due-diligence-report/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.moj.go.jp/MINJI/minji06_00119.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fincen.gov/resources/statutes-and-regulations/cdd-rule-faqs",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.federalregister.gov/documents/2016/05/11/2016-10567/customer-due-diligence-requirements-for-financial-institutions",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.moneylaunderingnews.com/2018/04/fincens-beneficial-ownership-rule-more-practical-tips-and-answers-to-frequently-asked-questions/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://web.nebankers.org/handbook/results.aspx?ContentID=570",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Best-Practices-Beneficial-Ownership-Legal-Persons.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.americascreditunions.org/blogs/compliance/fincen-streamlines-customer-due-diligence-requirements",
+    "url": "https://www.hpt.group/insights/beneficial-ownership-registers-worldwide",
     "status": "ok",
     "method": "http"
    }
@@ -124,110 +79,66 @@
   {
    "query": "管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト） site:note.com",
    "results": [
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://www.miyake.gr.jp/notice/%E3%80%902022%E5%B9%B4%EF%BC%91%E6%9C%8831%E6%97%A5%E6%96%BD%E8%A1%8C%E3%80%91%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E6%83%85%E5%A0%B1%E4%B8%80%E8%A6%A7%EF%BC%88%E5%AE%9F%E8%B3%AA/",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88-%EF%BD%82%EF%BD%8F%E3%83%AA%E3%82%B9%E3%83%88/",
-    "https://www.oita-everyone.com/houjin-jisshitsutekishihaisha/",
-    "https://www.kaizencpa.com/jp/Mobile/Knowledge/info/id/1665.html",
-    "https://corporate.ai-con.lawyer/articles/company-basic/25",
-    "https://www.youtube.com/watch?v=yiE8E86Do7E",
-    "https://profession-net.com/professionjournal/law-493/",
-    "https://www.riskeyes.jp/hansha-check-column/347",
-    "https://note.com/odakawatanabe/n/nddd33b615135"
+    "https://note.com/odakawatanabe/n/nddd33b615135",
+    "https://note.com/blanknotejp/n/n5c912d06d234",
+    "https://note.com/koshimizu_haruka/n/n829b9910bbf1",
+    "https://note.com/oboreru_tanuki/n/n58c09b318ff5",
+    "https://note.com/just_letbe/n/n254b448929a4",
+    "https://note.com/market_scope_jp/n/nf0461cfca70f",
+    "https://note.com/notaspopeye/n/n7f13493a37e1"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト） note",
-   "results": [
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://www.miyake.gr.jp/notice/%E3%80%902022%E5%B9%B4%EF%BC%91%E6%9C%8831%E6%97%A5%E6%96%BD%E8%A1%8C%E3%80%91%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E6%83%85%E5%A0%B1%E4%B8%80%E8%A6%A7%EF%BC%88%E5%AE%9F%E8%B3%AA/",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88-%EF%BD%82%EF%BD%8F%E3%83%AA%E3%82%B9%E3%83%88/",
-    "https://www.oita-everyone.com/houjin-jisshitsutekishihaisha/",
-    "https://www.kaizencpa.com/jp/Mobile/Knowledge/info/id/1665.html",
-    "https://corporate.ai-con.lawyer/articles/company-basic/25",
-    "https://www.youtube.com/watch?v=yiE8E86Do7E",
-    "https://profession-net.com/professionjournal/law-493/",
-    "https://www.riskeyes.jp/hansha-check-column/347"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト） やり方",
-   "results": [
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://www.soumu.go.jp/main_content/000810740.pdf",
-    "https://c-datalab.com/ja/blog/compliancerisk_20260417",
-    "https://www.pwc.com/jp/ja/legal/news/assets/legal-20211029-jp-2.pdf",
-    "https://corporate.ai-con.lawyer/articles/company-basic/25",
-    "https://yasuda-jimusho.com/2025/03/05/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%8F%96%E5%BE%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1/",
-    "https://catalog.monex.co.jp/article/?p=51607",
-    "https://www.y-itax.com/kangaeru/26893/%E6%B3%95%E5%8B%99%E5%B1%80%E3%81%AE%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E5%88%B6%E5%BA%A6%E3%81%A8%E9%87%91%E8%9E%8D%E6%A9%9F%E9%96%A2%E3%81%AE%E6%B3%95",
-    "https://www.moj.go.jp/MINJI/minji06_00119.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト） 事例",
-   "results": [
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://www.soumu.go.jp/main_content/000810740.pdf",
-    "https://c-datalab.com/ja/blog/compliancerisk_20260417",
-    "https://www.pwc.com/jp/ja/legal/news/assets/legal-20211029-jp-2.pdf",
-    "https://corporate.ai-con.lawyer/articles/company-basic/25",
-    "https://yasuda-jimusho.com/2025/03/05/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%8F%96%E5%BE%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1/",
-    "https://catalog.monex.co.jp/article/?p=51607",
-    "https://www.y-itax.com/kangaeru/26893/%E6%B3%95%E5%8B%99%E5%B1%80%E3%81%AE%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E5%88%B6%E5%BA%A6%E3%81%A8%E9%87%91%E8%9E%8D%E6%A9%9F%E9%96%A2%E3%81%AE%E6%B3%95",
-    "https://www.moj.go.jp/MINJI/minji06_00119.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "company due diligence choose jurisdiction first registry evidence limits beneficial ownership solvency",
    "results": [
-    "https://www.fincen.gov/resources/statutes-and-regulations/cdd-rule-faqs",
-    "https://www.federalregister.gov/documents/2016/05/11/2016-10567/customer-due-diligence-requirements-for-financial-institutions",
-    "https://www.moneylaunderingnews.com/2018/04/fincens-beneficial-ownership-rule-more-practical-tips-and-answers-to-frequently-asked-questions/",
-    "https://web.nebankers.org/handbook/results.aspx?ContentID=570",
-    "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Best-Practices-Beneficial-Ownership-Legal-Persons.pdf",
-    "https://www.americascreditunions.org/blogs/compliance/fincen-streamlines-customer-due-diligence-requirements",
-    "https://www.abrigo.com/blog/beneficial-ownership-due-diligence-amla-changes/",
-    "https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/03",
-    "https://www.kslaw.com/insights/articles/fincen-limits-beneficial-ownership-review-for-subsequent-account-openings",
-    "https://www.thinkbrg.com/insights/publications/fincen-streamlines-beneficial-ownership-requirements/"
+    "https://nhimg.org/faq/how-should-compliance-teams-verify-company-ownership-across-jurisdictions-when-p/",
+    "https://legalexecutiveassistant.com/research/legal-entity-records-research-controls",
+    "https://usjurisdiction.com/company-due-diligence/",
+    "https://sumsub.com/blog/company-due-diligence/",
+    "https://usjurisdiction.com/due-diligence-report/",
+    "https://www.hpt.group/insights/beneficial-ownership-registers-worldwide",
+    "https://ibankcentral.com/resources/jurisdiction-guides/united-states-legal-due-diligence-jurisdictions"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:note.com 管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト）",
    "results": [
-    "https://note.com/odakawatanabe/n/nddd33b615135",
     "https://note.com/koshimizu_haruka/n/n829b9910bbf1",
-    "https://note.com/just_letbe/n/n254b448929a4",
     "https://note.com/blanknotejp/n/n5c912d06d234",
+    "https://note.com/just_letbe/n/n254b448929a4",
     "https://note.com/oboreru_tanuki/n/n58c09b318ff5",
+    "https://note.com/notaspopeye/n/n7f13493a37e1",
     "https://note.com/jimurecipe/n/na18cad2bd065",
-    "https://note.com/notaspopeye/n/n7f13493a37e1"
+    "https://note.com/market_scope_jp/n/nf0461cfca70f"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -235,115 +146,77 @@
    "query": "site:x.com 管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト）",
    "results": [
     "https://x.com/yoshida5755/status/2096926316776010231",
-    "https://x.com/hiroaki_kosaki/status/2024309838512345305",
+    "https://x.com/hiroaki_kosaki/status/2089181452206502312",
     "https://help.x.com/ja/rules-and-policies/x-legal-faqs",
     "https://help.x.com/ja/rules-and-policies/x-law-enforcement-support",
-    "https://x.com/bibunsekibun717/status/2093098828522279357",
-    "https://x.com/masa_pika/status/2127403092853624860",
-    "https://x.com/hiroaki_kosaki/status/2110202786529075272"
+    "https://x.com/hiroaki_kosaki/status/2024309838512345305",
+    "https://x.com/lowlawlow/status/2126505584925302847",
+    "https://x.com/masa_pika/status/2127403092853624860"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト）",
    "results": [
+    "https://sa.linkedin.com/company/tameeniksa",
     "https://www.linkedin.com/jobs/coventry-jobs",
     "https://jp.linkedin.com/pulse/data-sovereignty-theory-vs-reality-andrew-amu-mba-vme6f?tl=ja",
     "https://jp.linkedin.com/posts/yuta-kawano-094909a7_ジブチで法人設立の手続きを調べたとき登記のあとに残る手続きは委任状で現地のパートナー-activity-7531495718159634433-MzNl",
     "https://jp.linkedin.com/pulse/why-compliance-challenge-aggregation-often-underestimated-fundapps-ryooe?tl=ja",
-    "https://www.linkedin.com/jobs/national-field-sales-manager-jobs",
     "https://cn.linkedin.com/pulse/跨國知識產權訴訟的策略導航美國和英國法律體系的複雜性解析-ping-wang-bmiec",
     "https://www.linkedin.com/pulse/aiで書いた応募書類をaiが読む時代採用のやり方を変える前に会社が決めておく4つのこと-駿介-原-rkigc/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト）",
    "results": [
-    "https://www.facebook.com/4430.info/posts/不動産登記申請に添付する利益相反に関する議事録関係の質疑応答単なる羅列-取締役会の議事録の添付の要否登記研究６３２号-要旨-代表取締役を同じくする甲乙両会社が共/1873999412679386/",
+    "https://www.facebook.com/kodamalawoffice/photos/ndaも丁寧に検討しましょうmaの検討に入るため企業情報の開示をしたり開示を受けたりするときまず最初に秘密保持契約ndaを締結します事業価値やスキームに目が向い/1457691252828062/",
     "https://www.facebook.com/nisshiren.official/posts/会員向けeラーニング令和７年度業務研修会商業法人登記実務の現場からを日司連研修総合ポータルに掲載いたしました是非ご活用ください-日司連研修-司法書士会員研修/1341610754676276/",
-    "https://www.facebook.com/4430.info/posts/管轄外への本店移転の登記申請があった場合における登記すべき事項の取扱いについて-法務省民商第１１１号-平成２９年７月６日-法務局民事行政部長-殿-除く大阪-地方/1609297859149544/",
+    "https://www.facebook.com/4430.info/posts/不動産登記申請に添付する利益相反に関する議事録関係の質疑応答単なる羅列-取締役会の議事録の添付の要否登記研究６３２号-要旨-代表取締役を同じくする甲乙両会社が共/1873999412679386/",
     "https://www.facebook.com/beidouland/posts/轉知以不屬同一登記機關管轄之土地或建物權利為共同擔保向同一登記機關申請抵押權設定登記其登記費之計收簡化作法因應申請抵押權設定登記案件之受理機關已不限於土地或建物/666789055492341/",
-    "https://www.facebook.com/lawswinner/photos/114高等考試三級行政法測驗題-0606關於行政事件管轄權之敘述下列何者錯誤a行政事件如不能定土地管轄權關於不動產事件由不動產所在地行政機關管轄b同一事件有數個/1198455218966328/",
-    "https://www.facebook.com/ShinnipponHoki/posts/新刊情報不動産登記の落とし穴法令先判例から読み解く実務のポイント-編集代表済田秀治-編集沼田知之田中博幸を829金に入荷いたしましたまぎらわしい意外と知らないを/1385071816958642/",
-    "https://www.facebook.com/tokyoshihoushoshikai/photos/不動産登記受付帳の記録事項や開示手続の在り方の見直しを求める会長声明１不動産登記受付帳を利用した不動産売却等の勧誘-昨今不動産登記受付帳の開示請求で得られた情報/1484143586268643/"
+    "https://www.facebook.com/4430.info/posts/管轄外への本店移転の登記申請があった場合における登記すべき事項の取扱いについて-法務省民商第１１１号-平成２９年７月６日-法務局民事行政部長-殿-除く大阪-地方/1609297859149544/",
+    "https://www.facebook.com/lawswinner/posts/114高等考試三級行政法測驗題-0606關於行政事件管轄權之敘述下列何者錯誤a行政事件如不能定土地管轄權關於不動產事件由不動產所在地行政機關管轄b同一事件有數個/1198455318966318/",
+    "https://www.facebook.com/ShinnipponHoki/posts/新刊情報不動産登記の落とし穴法令先判例から読み解く実務のポイント-編集代表済田秀治-編集沼田知之田中博幸を829金に入荷いたしましたまぎらわしい意外と知らないを/1385071816958642/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト） note 社長",
-   "results": [
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://www.soumu.go.jp/main_content/000810740.pdf",
-    "https://c-datalab.com/ja/blog/compliancerisk_20260417",
-    "https://www.pwc.com/jp/ja/legal/news/assets/legal-20211029-jp-2.pdf",
-    "https://corporate.ai-con.lawyer/articles/company-basic/25",
-    "https://yasuda-jimusho.com/2025/03/05/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%8F%96%E5%BE%97%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1/",
-    "https://catalog.monex.co.jp/article/?p=51607",
-    "https://www.y-itax.com/kangaeru/26893/%E6%B3%95%E5%8B%99%E5%B1%80%E3%81%AE%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88%E5%88%B6%E5%BA%A6%E3%81%A8%E9%87%91%E8%9E%8D%E6%A9%9F%E9%96%A2%E3%81%AE%E6%B3%95",
-    "https://www.moj.go.jp/MINJI/minji06_00119.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト） X 投稿",
-   "results": [
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://www.miyake.gr.jp/notice/%E3%80%902022%E5%B9%B4%EF%BC%91%E6%9C%8831%E6%97%A5%E6%96%BD%E8%A1%8C%E3%80%91%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E6%83%85%E5%A0%B1%E4%B8%80%E8%A6%A7%EF%BC%88%E5%AE%9F%E8%B3%AA/",
-    "https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85%E3%83%AA%E3%82%B9%E3%83%88-%EF%BD%82%EF%BD%8F%E3%83%AA%E3%82%B9%E3%83%88/",
-    "https://www.oita-everyone.com/houjin-jisshitsutekishihaisha/",
-    "https://corporate.ai-con.lawyer/articles/company-basic/25",
-    "https://www.kaizencpa.com/jp/Mobile/Knowledge/info/id/1665.html",
-    "https://www.youtube.com/watch?v=yiE8E86Do7E",
-    "https://profession-net.com/professionjournal/law-493/",
-    "https://faq.coincheck.com/answer/6886c961d5225ee0cf6e70e9/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "company due diligence choose jurisdiction first registry evidence limits beneficial ownership solvency site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/temple-chambers_%F0%9D%97%98%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B4%F0%9D%97%BF%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%98%83-%F0%9D%97%A3%F0%9D%98%84%F0%9D%97%96-%F0%9D%97%9B%F0%9D%97%B6%F0%9D%97%B4%F0%9D%97%B5-activity-7503707425028579328-0JKZ",
-    "https://www.linkedin.com/pulse/company-formation-czech-republic-step-by-step-guide-sheyla-shamilli-mikge",
-    "https://vg.linkedin.com/in/scott-cruickshank-3a0783155",
-    "https://gg.linkedin.com/in/chris-hutley-hurst-aab99670",
-    "https://www.linkedin.com/pulse/transforming-risk-mitigation-asset-management-through-ramachandran-vccge",
-    "https://vn.linkedin.com/in/vu-nguyen-hai-ly-91b4343b",
-    "https://au.linkedin.com/in/malcom-grace-4a641467",
-    "https://www.linkedin.com/pulse/introductory-letter-complianceworld-rto1f",
-    "https://in.linkedin.com/in/aabir-shoaib",
-    "https://in.linkedin.com/in/chirayu-bagree-72918219a"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ21頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ21頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ21頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ21頁・検索12回）",
-  "実例": "記載なし（読んだ21頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ12頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ12頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ12頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ12頁・検索12回）",
+  "実例": "記載なし（読んだ12頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-07T01:06:35.135687+00:00"
 }

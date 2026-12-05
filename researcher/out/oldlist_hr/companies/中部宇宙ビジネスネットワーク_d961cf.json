@@ -1,0 +1,991 @@
+{
+ "name": "中部宇宙ビジネスネットワーク",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T00:56:48.762916+00:00",
+ "official_url": "https://www.chubu.meti.go.jp/b22aerospace/business-network/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "メール：bzl-chb-aerospace■meti.go.jp",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/business-network/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/press_2025/20260318/index.html",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "https://aerospacebiz.jaxa.jp/Spacebiz_global/export-control.html",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "bzl-hokkaido-aerospace@meti.go.jp",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_2026/20260408/index.html",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "bzl-chb-aerospace@meti.go.jp",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "aerospace@nagoya-cci.or.jp",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "bzl-hokkaido-aerospace@meti.go.jp",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "中部宇宙ビジネスネットワークは、愛知県・岐阜県・三重県・名古屋市・豊橋市・名古屋商工会議所・株式会社サイエンス・クリエイト・中部経済産業局（とりまとめ）によって構成され、中部地域の宇宙産業の振興に取り組んでいます",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/business-network/",
+    "pass": 1
+   },
+   {
+    "quote": "6月15日（月）日本出国・パリ到着 宿泊先チェックイン",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "6月16日（火）日本企業との連携を希望するフランス企業との交流会（パリ市内）",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "6月19日（金）フランス出国・日本到着",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "(4)日本国内に本社を有し、中小企業基本法の中小企業に該当する企業",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "日本の宇宙ビジネスの海外展開支援に係る企業様への最新アンケートや、",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "日本橋三井タワー（東京都中央区日本橋室町2-1-1）7階",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "3月12日(木) 17時 (日本時間)",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "©Organization for Small & Medium Enterprises and Regional Innovation, JAPAN",
+    "url": "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "pass": 3
+   },
+   {
+    "quote": "自治体業務効率化に役立つソリューションの導入事例を、専門家・",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "衛星リモート・センシングの基礎と自治体の導入事例",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社天地人 事業開発部 地理情報システムコンサルタント マネージャー 白坂 滋行 氏",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "エゾウィン株式会社 エリアマネージャー 堤 幸太 氏",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "野村不動産株式会社、デロイト トーマツ ベンチャーサポート株式会社",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "主催：野村不動産株式会社、デロイト トーマツ ベンチャーサポート株式会社",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "- 株式会社MJOLNIR SPACEWORKS",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "（デロイト トーマツ ベンチャーサポート株式会社内）",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "スパークス・アセット・マネジメント株式会社",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "パネリスト ：株式会社光製作所 航空宇宙事業部 取締役 事業部長 藤本 康之 氏",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "SEESE株式会社 代表取締役 李 直 氏",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "あいち・なごやエアロスペースコンソーシアムでは、日本最大級のビジネス交流展示会「メッセナゴヤ2026」の期間中、名古屋商工会議所と連携し、宇宙の研究開発に焦点を当てた特別展示「Space Approach EXPO 2026」を開催します",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "本ワークショップは、月面活動に関するアーキテクチャ検討会や日本の国際宇宙探査シナリオ案を踏まえた「月面活動に係る技術開発のための検討会」の検討状況を紹介し、官民プラットフォームの在り方、月面開発構想や",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区日本橋室町2-1-1 日本橋三井タワー 7階",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "岩戸工業株式会社、ウイングフィールド株式会社、榎本ビーエー株式会社、",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "各務原航空機器株式会社、川崎重工業株式会社、徳田工業株式会社、",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "鳥羽工産株式会社、株式会社光製作所、株式会社水野鉄工所、株式会社ヤシマ、株式会社和興",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "岐阜県の航空宇宙企業（主に川崎重工業株式会社航空宇宙システムカンパニー）の歴史を一挙に見ることができる大型グラフィックです",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "Letara株式会社 宇宙推進事業部 製造試験エンジニア 中久保 侑也様",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "SPACE COTAN株式会社 代表取締役社長兼CEO 小田切 義憲様",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ車体株式会社 領域長 CE（チーフエンジニア） 黒柳 輝治様",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "Letara株式会社 宇宙推進事業部 製造試験エンジニア 中久保 侑也 様",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "SPACE COTAN株式会社 代表取締役社長兼CEO 小田切 義憲 様",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ車体株式会社 領域長 CE（チーフエンジニア） 黒柳 輝治 様",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "衛星データ活用 株式会社Tellus｜ナゴヤイノベーターズガレージ（選択）",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "量産品質を強みに、宇宙分野への取組を本格化し始めた『株式会社",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "講 師：株式会社本田技術研究所 宇宙開発戦略室",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "２．株式会社本田技術研究所による県内企業の工場見学（個別）",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "14:05～14:30 株式会社プロドローン 代表取締役社長 戸谷 俊介 氏",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "14:30～14:55 株式会社Liberaware 取締役 林 昂平 氏",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/press_2025/20260318/index.html",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.hatch-tech-nagoya.jp/projectshowcase2026/",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "©Organization for Small & Medium Enterprises and Regional Innovation, JAPAN",
+    "url": "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.tokachi.pref.hokkaido.lg.jp/ss/srk/080126seminar.html",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "（２）「Space Approach EXPO 2026」への出展企業を募集中（名古屋商工会議所）",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "（３）「第9回 Space Approach Forum / 名古屋宇宙会」",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "あいち・なごやエアロスペースコンソーシアムでは、日本最大級のビジネス交流展示会「メッセナゴヤ2026」の期間中、名古屋商工会議所と連携し、宇宙の研究開発に焦点を当てた特別展示「Space Approach EXPO 2026」を開催します",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "●「Space Approach EXPO 2026」概要",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "今般、宇宙ビジネスの今後の可能性を探るシリーズセミナー第9回「Space Approach Forum」を開催します",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "c11354@pref.gifu.lg.jp",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.pref.gifu.lg.jp/site/pressrelease/478683.html",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b21jisedai/press_2025/20260130/index.html",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月18日号アーカ... — （1）中部地域の宇宙産業参入事例集を公表しました！ 中部宇宙ビジネスネットワークでは、自社の強みとネットワークを 活かして、既に宇宙産業に参入・チャレンジをしている中部地域の企 業の取組を紹介した事例集を作成しました。",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワーク | 中部経済産業局 — 中部地域の宇宙産業参入事例集 自社の強みとネットワークを活かして、先進的に宇宙産業に参入・チャレンジしている中部地域の企業の取組を掲載しております。 今後大きな成長が期待されている宇宙市場への参入のヒントにぜひご覧ください。",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワーク｜名古屋市公式ウェブサイト — Mar 18, 2026 · 宇宙ビジネスに興味がある企業・大学等に向けた中部地域のイベントをまとめた「中部宇宙イベントカレンダー」や、宇宙産業に参入・チャレンジをしている中部地域の企業の取組を掲載した「宇宙産業参入事例集」等を公開しています。",
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月9日号アーカイ... — Apr 14, 2026 · （経済産業省・JAXA 共催） 日本の宇宙ビジネスの海外展開支援に係る企業様への最新アンケートや、 JAXA宇宙戦略基金事業の運用において、安全保障貿易管理に関するお問合せを複数いただいています。",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "中部地域企業の宇宙産業参入事例集を公表 | 記事一覧 | J-Net21 [中小... — Mar 24, 2026 · 中部経済産業局や愛知県、岐阜県などが立ち上げた「中部宇宙ビジネスネットワーク」は、中部地域で先進的に宇宙産業に参入・チャレンジをし ...",
+    "url": "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワーク | 中部経済産業局 — 中部宇宙ビジネスネットワークは、愛知県・岐阜県・三重県・名古屋市・豊橋市・名古屋商工会議所・株式会社サイエンス・クリエイト・中部経済産業局（とりまとめ）によって構成され、中部地域の宇宙産業の振興に取り組んでいます。",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワーク｜名古屋市公式ウェブサイト — Mar 18, 2026 · 「中部宇宙ビジネスネットワーク」では、中部経済産業局を中心に、本市のほか、愛知県、岐阜県、三重県、豊橋市、名古屋商工会議所等が参画し、中部地域の宇宙産業の振興に取り組んでいます。",
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "pass": 3
+   },
+   {
+    "quote": "メールマガジン「中部宇宙ビジネスネットワークメールマガジン」 | 中... — 「中部宇宙ビジネスネットワークメールマガジン」について 「中部宇宙ビジネスネットワークメールマガジン」では、宇宙ビジネスに興味がある企業・支援機関・大学等の皆様に対して、不定期でイベントや補助金等の施策を随時情報提供しています。",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/mailmagazine/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月9日号アーカイ... — Apr 14, 2026 · こんにちは。 「中部宇宙ビジネスネットワーク」事務局、中部経済産業局 航空宇宙・次世代産業課 宇宙担当です。 今年は宇宙をテーマにしたドラマやエンタメがたくさん登場していますね！",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年4月9日号アーカイ... — 今回は宇宙開発利用の基礎知識を学ぶ基礎教育コースとリモセンデータを解析し、データを利用したビジネスやサイエンスを提案する衛星データ利用コースの受講生を募集します。",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "中部地域企業の宇宙産業参入事例集を公表します！ | 中部経済産業局 — Mar 18, 2026 · 中部宇宙ビジネスネットワークでは、世界で約54兆円、2040年には140兆円規模に成長が見込まれる宇宙産業を舞台に、宇宙分野の裾野を拡げるべく中部地域企業の取組をまとめた事例集を作成しました。",
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/press_2025/20260318/index.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月18日号アーカ... （1）中部地域の宇宙産業参入事例集を公表しました！ 中部宇宙ビジネスネットワークでは、自社の強みとネットワークを 活かして、既に宇宙産業に参入・チャレンジをしている中部地域の企 業の取組を紹介した事例集を作成しました。",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月9日号アーカイ... Apr 14, 2026 · こんにちは。 「中部宇宙ビジネスネットワーク」事務局、中部経済産業局 航空宇宙・次世代産業課 宇宙担当です。 今年は宇宙をテーマにしたドラマやエンタメがたくさん登場していますね！",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年1月8日号 Apr 13, 2026 · こんにちは。 「中部宇宙ビジネスネットワーク」事務局、中部経済産業局 航空宇宙・次世代産業課 宇宙担当です。 新年あけましておめでとうございます。 午年は挑戦の年。 宇宙ビジネスに果敢に挑戦する皆さまにとって 躍動の年となりますように☆彡",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年4月9日号アーカイ... 今回は宇宙開発利用の基礎知識を学ぶ基礎教育コースとリモセンデータを解析し、データを利用したビジネスやサイエンスを提案する衛星データ利用コースの受講生を募集します。",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2025年9月25日号アーカ... （1）北海道の宇宙関連企業と中部ものづくり企業の交流イベントを開催します！ 経済産業省北海道経済産業局は、北海道の宇宙関連企業と中部ものづくり企業とのネットワーク構築を支援するため、愛知県名古屋市で交流イベントを開催します。",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年2月12日号 中部経済産業局では、ドローンメーカーや先進的にドローン活用に 取り組まれている自治体から、災害時やインフラ点検などでの活用事例、 ドローン導入の決め手、組織内調整の実情、活用のメリットなどについて ご講演いただくセミナーを実施します。",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月18日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月18日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙ビジネスネットワーク」事務局、中部経済産業局",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人 宇宙産業機構が実施する「宇宙検定」について、",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋市が後援をすることが決まったようです。※地方自治体としては初！",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓=============================",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "（１）中部地域の宇宙産業参入事例集を公表しました！",
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月9日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年3月9日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙ビジネスネットワーク」事務局、中部経済産業局",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "今年は宇宙をテーマにしたドラマやエンタメがたくさん登場していますね！",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓=============================",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "-フランス企業との商談会、交流会、視察- ＜航空・宇宙も対象！＞",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "（２）宇宙ビジネス向け 安全保障貿易管理制度説明会および質疑応答",
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年1月8日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年1月8日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙ビジネスネットワーク」事務局、中部経済産業局",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "午年は挑戦の年。宇宙ビジネスに果敢に挑戦する皆さまにとって",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "中部地域の宇宙関係イベントの情報についてはこちらのカレンダーをご覧ください。",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓==================================",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "（１）【自治体関係者向け】衛星データ利活用セミナーを開催します！",
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年4月9日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年4月9日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙ビジネスネットワーク」事務局、中部経済産業局",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓=============================",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "（１）宇宙産業参入促進シンポジウム in Chubu について（中部経済産業局）",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "（２）「Space Approach EXPO 2026」への出展企業を募集中（名古屋商工会議所）",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "（３）「第9回 Space Approach Forum / 名古屋宇宙会」",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2025年9月25日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2025年9月25日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙ビジネスネットワーク」事務局、中部経済産業局",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "中部地域の宇宙イベントの情報についてはこちらのカレンダーをご覧ください。",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓==================================",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "（１）北海道の宇宙関連企業と中部ものづくり企業の交流イベントを開催します！",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "（２）名古屋市主催「NAGOYA BOOST 2025」の本格プログラム",
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年2月12日号アーカイブ｜宇宙ビジネス相談デスク宙サポ",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "中部宇宙ビジネスネットワークメールマガジン 2026年2月12日号アーカイブ",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "「中部宇宙ビジネスネットワーク」事務局、中部経済産業局",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "NASAの長官が宇宙船にまもなく最新のスマホが持ち込めるようになる",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "とXで宣言したそうですね。すてきな写真や動画が撮影されるのでしょうか☆",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.chubu.meti.go.jp/b22aerospace/event_calendar/index.html",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "====今回のお知らせはこちら↓=============================",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   },
+   {
+    "quote": "（１）【岐阜県主催】宇宙産業への新規参入・販路開拓セミナー",
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sero-contact@isee.nagoya-u.ac.jp",
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chubu.meti.go.jp/b22aerospace/business-network/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starlink.com/gd/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://leosatnetwork.com/guides/how-to-become-a-starlink-authorized-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accio.com/supplier/how-to-be-a-starlink-distributor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n032122cf83bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n673152b4619b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/na0488882a358",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/n65761af2f566",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中部宇宙ビジネスネットワーク 日本 導入",
+   "results": [
+    "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "https://note.com/sorasupport/n/n032122cf83bd",
+    "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "https://www.chubu.meti.go.jp/b22aerospace/press_2025/20260318/index.html",
+    "https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中部宇宙ビジネスネットワーク 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中部宇宙ビジネスネットワーク Japan",
+   "results": [
+    "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "https://www.chubu.meti.go.jp/b22aerospace/mailmagazine/index.html",
+    "https://note.com/sorasupport/n/n032122cf83bd",
+    "https://note.com/sorasupport/n/na0488882a358",
+    "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "https://www.c-astec.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中部宇宙ビジネスネットワーク manufacturing customer case study",
+   "results": [
+    "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "https://www.chubu.meti.go.jp/b22aerospace/press_2025/20260318/index.html",
+    "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "https://www.c-astec.jp/",
+    "https://www.c-astec.jp/news/2026100801",
+    "https://sorabatake.jp/40865/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中部宇宙ビジネスネットワーク white label OR reseller OR partner program",
+   "results": [
+    "https://starlink.com/gd/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "https://leosatnetwork.com/guides/how-to-become-a-starlink-authorized-reseller",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.accio.com/supplier/how-to-be-a-starlink-distributor",
+    "https://open.spotify.com/",
+    "https://maps.google.com/",
+    "https://starlink.com/dm/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中部宇宙ビジネスネットワーク founded funding employees revenue",
+   "results": [
+    "https://note.com/sorasupport/n/n032122cf83bd",
+    "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "https://www.chubu.meti.go.jp/b22aerospace/press_2025/20260318/index.html",
+    "https://orbitalradar.com/space-economy",
+    "https://www.c-astec.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 中部宇宙ビジネスネットワーク",
+   "results": [
+    "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "https://note.com/sorasupport/n/n032122cf83bd",
+    "https://note.com/sorasupport/n/n673152b4619b",
+    "https://note.com/sorasupport/n/na0488882a358",
+    "https://note.com/sorasupport/n/n865ab5e90b90",
+    "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "https://note.com/sorasupport/n/nc9e25f63cfe7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 中部宇宙ビジネスネットワーク",
+   "results": [
+    "https://x.com/tomoucky",
+    "https://x.com/WASABI1404/status/2034462074097827994",
+    "https://x.com/uchu_news/status/2029585442811916451",
+    "https://x.com/NTTPR/status/2123627768080724038",
+    "https://x.com/SpaceTide_Conf/status/2069379939644924384",
+    "https://x.com/spacebizmedia",
+    "https://x.com/PASCO9232"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中部宇宙ビジネスネットワーク",
+   "results": [
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/company/grupo-modelo-s-a--de-c-v-",
+    "https://in.linkedin.com/company/ustglobal",
+    "https://jp.linkedin.com/in/wataru-kato-5679745b",
+    "https://sg.linkedin.com/jobs/view/senior-business-development-representative-apac-at-flagright-4488391389",
+    "https://mx.linkedin.com/jobs/view/programa-de-prácticas-–-recursos-humanos-2027-at-baker-hughes-4482174133",
+    "https://jp.linkedin.com/posts/jbashore_忘年会-in-名古屋12月18日水は在日米国商工会議所中部支部accj-activity-7265969463584268288-RLQ5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 中部宇宙ビジネスネットワーク",
+   "results": [
+    "https://www.facebook.com/100085116046971/",
+    "https://www.facebook.com/ablabSS/",
+    "https://www.facebook.com/biotoptyubu/",
+    "https://www.facebook.com/IoTChubu/",
+    "https://www.facebook.com/NPOBiSnet/photos_albums/",
+    "https://www.facebook.com/groups/569801294571652/",
+    "https://www.facebook.com/yuya.hirano.52/videos/宇宙ビジネス展示会spexaに潜入年に一度の日本最大級の宇宙ビジネス展示会spexaの視察に伺いました岐阜県は日本最多の航空宇宙産業の事業所数を誇り言わずもがな/2294106627787406/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中部宇宙ビジネスネットワーク note 社長",
+   "results": [
+    "https://www.chubu.meti.go.jp/b22aerospace/mailmagazine/index.html",
+    "https://note.com/sorasupport/n/n9c502d4f04e8",
+    "https://note.com/sorasupport/n/n65761af2f566",
+    "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "https://j-net21.smrj.go.jp/news/nskto6000001qd28.html",
+    "https://sat-biznet.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中部宇宙ビジネスネットワーク X 投稿",
+   "results": [
+    "https://www.chubu.meti.go.jp/b22aerospace/mailmagazine/index.html",
+    "https://note.com/sorasupport/n/nf7c3b2255fda",
+    "https://lttcom.org/中部宇宙ヒシネスネットワークメールマカシンの/",
+    "https://www.chubu.meti.go.jp/b22aerospace/business-network/index.html",
+    "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026380/1035089/1037097/1026702.html",
+    "https://note.com/sorasupport/n/na0488882a358",
+    "https://my.mmagazine.meti.go.jp/my/chb-space/login"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

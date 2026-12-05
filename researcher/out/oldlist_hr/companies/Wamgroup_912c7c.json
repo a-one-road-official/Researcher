@@ -1,0 +1,604 @@
+{
+ "name": "Wamgroup",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T01:11:51.159570+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "WAMGROUPバルク固形物処理および廃水処理 — WAMGROUPは、 バルク固体処理および処理、廃水処理および 再生可能エネルギー生成の分野における機器ソリューションの世界的なリーディングプロバイダーであることを目指している。 WAMGROUPは、スクリューコンベアの世界的なマーケットリーダーであり、全製品ラインでトップの地位を占めて ...",
+    "url": "https://wamgroup.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP® Plus - お客様のニーズを理解する — 自社で設計し、自社工場で製造した機械・装置を通じて、産業のあり方を再定義します。WAMGROUP製品は単なるプラント部品ではなく、お客様の製品品質と戦略的意思決定に影響を与えます。当社の使命は明確です。お客様のニーズと市場要求に合わせた革新的で高品質なソリューションを提供 ...",
+    "url": "https://bulkhandling.wamgroup.com/ja/bulk-solids-handling-and-processing/wam-plus",
+    "pass": 3
+   },
+   {
+    "quote": "製造工場 - wamgroup.com — 2024年、WAMGROUP®のWEP（WAMエクセレンスプログラム）は、KAIZEN™ AWARD ITALIAで優勝を果たしました。 カイゼンの概念 ─ 継続的改善の哲学 ─ は日本に起源を持ち、この言葉は「改善」を意味する「kai」と「良い」を意味する「zen」を組み合わせたものです。",
+    "url": "https://wamgroup.com/ja/corporate/excellence/manufacturing-plants",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - wamgroup.com — WAMGROUPは、スクリューコンベヤの世界的マーケットリーダーであり、バルク固体のハンドリングおよびプロセス機器分野における最も著名な企業の一つです。1968年にイタリアのモデナで設立された同社は、40か国以上の60拠点で約2,500人を雇用しています。 同社の幅広い製品ラインナップには ...",
+    "url": "https://wamgroup.com/ja/corporate/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUPと共に働く — グローバルで多文化的なダイナミックなチームに参加し、すべてのプロジェクトに革新をもたらしましょう。WAMGROUPでは、あなたの才能が世界中で認められる機器ソリューションの創造に貢献します。",
+    "url": "https://wamgroup.com/ja/corporate/wamgroup-careers-worldwide/working-with-wamgroup",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP Bulk Solids Handling & Wastewater Treatment — WAMGROUP is a global leader in screw conveyor manufacturing, delivering innovative equipment for bulk solids handling & wastewater treatment technologies.",
+    "url": "https://wamgroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bulk Solids Handling & Processing — WAMGROUP possesses extensive knowledge and expertise in the development and supply of specialised bulk handling equipment tailored to a diverse array of applications and industries. These include Bulk Solids Handling and Processing Equipment for feed and food, building and construction, plastics, heavy industries, renewable energy, and environmental technology, ",
+    "url": "https://bulkhandling.wamgroup.com/en/wam",
+    "pass": 3
+   },
+   {
+    "quote": "Home [waminc.com] — The Italian WAMGROUP, worldwide leader in developing and manufacturing equipment and plant components for bulk solids handling and processing, has...",
+    "url": "https://waminc.com/en/WAMUS/home",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP Bulk Solids Handling & Wastewater Treatment — WAMGROUP is a global leader in screw conveyor manufacturing, delivering innovative equipment for bulk solids handling & wastewater treatment technologies.",
+    "url": "http://wamgroup.com/",
+    "pass": 3
+   },
+   {
+    "quote": "粉じんろ過 - dustfilters.wamgroup.com — 1970年代以来、WAMGROUP®は先駆的な集塵技術（ダストフィルトレーションテクノロジー）の分野で最前線を走り続けています。WAM®AIRディビジョンの名称のもと、同社は世界有数の産業用集塵製品のプロバイダーの一つです。WAM®AIRは毎年数万台のユニットを製造し、世界中で数十万台のダスト ...",
+    "url": "https://dustfilters.wamgroup.com/ja/wamair",
+    "pass": 3
+   },
+   {
+    "quote": "WAMFLO フランジ付丸型集塵機 - dustfilters.wamgroup.com — WAMFLO集塵機シリーズは、WAMの粉塵ろ過技術における数十年の経験の成果が作り上げたものです。生産開始以来、数万台が世界中の弊社製造工場から出荷されております。WAMFLOは、さまざまな構成で、事実上全業界のあらゆる用途に適していることが証明されています。",
+    "url": "https://dustfilters.wamgroup.com/ja/wamair/products/WAMFLO-フランジ付丸型集塵機",
+    "pass": 3
+   },
+   {
+    "quote": "Home [wam.co.jp] — The Italian WAMGROUP, worldwide leader in developing and manufacturing equipment and plant components for bulk solids handling and processing, has been represented in Japan by its own subsidiary since 1995. WAM Japan is responsible for distribution of the WAMGROUP product range in Japan. It is the goal of WAM Japan to provide a vast customer base with attractively priced product",
+    "url": "https://wam.co.jp/en/wamjp/home",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: WAMGROUP - TechRepublic — Feb 12, 2022 · Learn how this global manufacturing company based in Italy used Riverbed Zero Branch IT to secure its important data, consolidate servers from locations around the world, and achieve instant ...",
+    "url": "https://www.techrepublic.com/resource-library/whitepapers/case-study-wamgroup/",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP® Plus - Understanding the Customer's Needs — Our technology-driven in-house manufacturing ensures precision, efficiency, and quality. Utilising advanced machinery and automation, we streamline production processes, reduce lead times, and maintain stringent quality control.",
+    "url": "https://bulkhandling.wamgroup.com/en/bulk-solids-handling-and-processing/wam-plus",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP Research and Development — WAMGROUP's research and development mission is centered on delivering technological innovation that aligns with the Group's vision and values. Over nearly 60 years, our efforts in the manufacturing sector have led to the creation of numerous exclusive patents, underscoring our commitment to innovation. These patents are a testament to our focus on developing mar",
+    "url": "https://wamgroup.com/corporate/innovation/wamgroup-research-and-development",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Story: WAM Group - Automation Anywhere — Customer overview. Founded in 2013, WAM Brasil, now WAM Group, is a leader in the commercialization of fractional ownership of real estate, with more than 50% of the market share in Brazil. The company believes in the power of sharing helping families around the country in property ownership.",
+    "url": "https://www.automationanywhere.com/resources/customer-stories/wam-group",
+    "pass": 3
+   },
+   {
+    "quote": "WAM Group - Wikipedia — WAM Group is an Italian worldwide mechanical engineering and construction company, in the development and manufacture of equipment and components for bulk material handling and treatment plants. [7][8][9][1][10] WAM India at EXCON 2025, BIEC",
+    "url": "https://en.wikipedia.org/wiki/WAM_Group",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP - Overview, News & Similar companies | ZoomInfo.com — View WAMGROUP (www.wamgroup.com) location in Emilia-Romagna, Italy , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/wamgroup-spa/345827313",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP® Information - RocketReachWAMGROUP - Crunchbase Company Profile & FundingWamy 2026 Company Profile: Valuation, Funding & Investors ...Wamgroup’s Competitors, Revenue, Number of Employees, Funding ...WAM Group - WikipediaWAMGROUP® - Crunchbase Company Profile & Funding — WAMGROUP® is a Machinery Manufacturing, Industrial Machinery & Equipment, and Bulk Material Handling, Dust Filtration, S",
+    "url": "https://rocketreach.co/wamgroupr-profile_b5dc750ff42e4a8b",
+    "pass": 3
+   },
+   {
+    "quote": "WAMGROUP - Crunchbase Company Profile & FundingWamy 2026 Company Profile: Valuation, Funding & Investors ...Wamgroup’s Competitors, Revenue, Number of Employees, Funding ...WAM Group - WikipediaWAMGROUP® - Crunchbase Company Profile & Funding — WAMGROUP is a manufacture mechanical conveyors and screw conveyors. 1 day ago · Wamy has 7 total employees. What industry is Wamy in? Wamy’s primary indust",
+    "url": "https://www.crunchbase.com/organization/wamgroup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "WAMGROUP (@wamgroup) / Posts / X WAMGROUP (@wamgroup) - Posts - | X (formerly Twitter) 💬1 🔄6 🤍6 0 📎 🔁Reposted by WAMGROUP Veronica CapraCapraVeronica Dec 5 MicheTiraboschi Grazie mille è stato un piacere lavorare a questo articolo e speriamo appassioni lettori come ha appassionato noi @Michele_ADAPT @wamgroup 💬0 🔄3 🤍2 0 📎 🔁Reposted by WAMGROUP Beatrice ArduiniArduiniBea Dec 5 MicheTiraboschi ...",
+    "url": "https://x.com/wamgroup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "WAM South Africa | Johannesburg - FacebookWamgroup - FacebookFacebook - log in or sign upWAM GROUP - FacebookWAM GROUP | Cairo - FacebookWAM Eurasia Makina - FacebookWAM - Your Connection to WAMGROUP Solutions ... - Facebook WAM South Africa, Johannesburg. 303 followers · 3 talking about this. WAMGROUP is the global market leader in the field of Bulk Solids Handling &... Nov 15, 2026 · Wamgroup, A",
+    "url": "https://www.facebook.com/wamsouthafrica/",
+    "pass": 3
+   },
+   {
+    "quote": "Wamgroup - Facebook Nov 15, 2026 · Wamgroup, Abidjan. 590 followers. Wamgroup est une entreprise ivoirienne spécialisée dans l’intermédiation commerciale entre la Russie et la Côte d’Ivoire. * l’importation de produits russes, * la...",
+    "url": "https://www.facebook.com/Wamgroup.buisnesspage/",
+    "pass": 3
+   },
+   {
+    "quote": "WAM Eurasia Makina - Facebook Oct 28, 2026 · WAM Eurasia Makina. 61 followers · 3 were here. WAMGROUP is the global market leader in Screw Conveyors and holds top-ranking positions in each of its product lines in",
+    "url": "https://www.facebook.com/wameurasia/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://wamgroup.com/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bulkhandling.wamgroup.com/ja/bulk-solids-handling-and-processing/wam-plus",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://wamgroup.com/ja/corporate/excellence/manufacturing-plants",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://wamgroup.com/ja/corporate/about-us",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://wamgroup.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bulkhandling.wamgroup.com/en/wam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://waminc.com/en/WAMUS/home",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://wamgroup.com/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://wamgroup.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dustfilters.wamgroup.com/ja/wamair",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dustfilters.wamgroup.com/ja/wamair/products/WAMFLO-フランジ付丸型集塵機",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.techrepublic.com/resource-library/whitepapers/case-study-wamgroup/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bulkhandling.wamgroup.com/en/bulk-solids-handling-and-processing/wam-plus",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://wamgroup.com/corporate/innovation/wamgroup-research-and-development",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://wamgroup.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WAM_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/wamgroup-spa/345827313",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/wamgroupr-profile_b5dc750ff42e4a8b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/wamgroup",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/wamgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wamsouthafrica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Wamgroup.buisnesspage/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wameurasia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/wamgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wamgroup",
+   "results": [
+    "https://grokipedia.com/page/WAM_Group",
+    "https://wamgroup.com/",
+    "https://wamgroup.com/it",
+    "https://bulkhandling.wamgroup.com/",
+    "https://waminc.com/en-us/wamus/home",
+    "https://dustfilters.wamgroup.com/",
+    "https://waminc.com/en/WAMUS/home",
+    "https://valves.wamgroup.com/en/wamvalves/catalogue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社Wamgroup",
+   "results": [
+    "https://wamgroup.com/ja",
+    "http://wamgroup.com/",
+    "https://bulkhandling.wamgroup.com/ja/wam",
+    "https://dustfilters.wamgroup.com/ja/wamair",
+    "https://dustfilters.wamgroup.com/ja/wamair/products/WAMFLO-フランジ付丸型集塵機",
+    "https://wam.co.jp/ja/wamjp/home",
+    "https://www.atengineer.com/pr/wam/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup 株式会社",
+   "results": [
+    "http://wamgroup.com/",
+    "https://wamgroup.com/ja",
+    "https://www.atengineer.com/pr/wam/company",
+    "https://dustfilters.wamgroup.com/ja/wamair",
+    "https://wam.co.jp/ja/wamjp/home",
+    "https://wam.co.jp/en/wamjp/home",
+    "https://bulkhandling.wamgroup.com/ja/wam"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｗａｍｇｒｏｕｐ",
+   "results": [
+    "https://wamgroup.com/",
+    "https://waminc.com/en-us/wamus/home",
+    "https://waminc.com/en/WAMUS/home",
+    "https://wamgroup.com/en/corporate/about-us",
+    "https://dustfilters.wamgroup.com/en/wamair",
+    "https://bulkhandling.wamgroup.com/en/wam",
+    "https://wamgroup.ca/en/wamca/home"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup Japan",
+   "results": [
+    "https://wamgroup.com/ja",
+    "http://wamgroup.com/",
+    "https://dustfilters.wamgroup.com/ja/wamair",
+    "https://dustfilters.wamgroup.com/ja/wamair/products/WAMFLO-フランジ付丸型集塵機",
+    "https://wam.co.jp/en/wamjp/home",
+    "https://wam.co.jp/ja/wamjp/home",
+    "https://bulkhandling.wamgroup.com/ja/wam"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup 日本",
+   "results": [
+    "https://wamgroup.com/ja",
+    "https://wamgroup.com/ja/corporate/about-us",
+    "http://wamgroup.com/",
+    "https://bulkhandling.wamgroup.com/ja/wam/products",
+    "https://wamgroup.com/ja/corporate/excellence/manufacturing-plants",
+    "https://wam.co.jp/en/wamjp/home",
+    "https://wam.co.jp/ja/wamjp/home"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAM_Group",
+    "http://wamgroup.com/",
+    "https://wamgroup.com/en/corporate/about-us",
+    "https://wamgroup.co.id/en/wamid/home",
+    "https://www.linkedin.com/company/wamgroup",
+    "https://dustfilters.wamgroup.com/en/wamair",
+    "https://waminc.com/en-us/wamus/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup 日本 導入",
+   "results": [
+    "https://wamgroup.com/ja",
+    "https://bulkhandling.wamgroup.com/ja/bulk-solids-handling-and-processing/wam-plus",
+    "https://wamgroup.com/ja/corporate/excellence/manufacturing-plants",
+    "https://wamgroup.com/ja/corporate/about-us",
+    "https://wamgroup.com/ja/corporate/wamgroup-careers-worldwide/working-with-wamgroup",
+    "https://wamgroup.com/ja/corporate/explore-global-network",
+    "https://wam.co.jp/ja/wamjp/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://wamgroup.com/",
+    "https://bulkhandling.wamgroup.com/en/wam",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://waminc.com/en/WAMUS/home",
+    "https://wakotrade.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/Workday",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wamgroup Japan",
+   "results": [
+    "https://wamgroup.com/ja",
+    "http://wamgroup.com/",
+    "https://dustfilters.wamgroup.com/ja/wamair",
+    "https://dustfilters.wamgroup.com/ja/wamair/products/WAMFLO-フランジ付丸型集塵機",
+    "https://wam.co.jp/en/wamjp/home",
+    "https://wam.co.jp/ja/wamjp/home",
+    "https://bulkhandling.wamgroup.com/ja/wam"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup manufacturing customer case study",
+   "results": [
+    "https://www.techrepublic.com/resource-library/whitepapers/case-study-wamgroup/",
+    "https://bulkhandling.wamgroup.com/en/bulk-solids-handling-and-processing/wam-plus",
+    "https://wamgroup.com/corporate/innovation/wamgroup-research-and-development",
+    "http://wamgroup.com/",
+    "https://www.automationanywhere.com/resources/customer-stories/wam-group",
+    "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "https://dustfilters.wamgroup.com/en/wamair/products/WAMFLO-Flanged-Round-Dust-Collectors"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://partner.vw.com/",
+    "https://www.se.com/us/en/partners/it-partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/WAM_Group",
+    "https://www.zoominfo.com/c/wamgroup-spa/345827313",
+    "https://rocketreach.co/wamgroupr-profile_b5dc750ff42e4a8b",
+    "https://www.crunchbase.com/organization/wamgroup",
+    "https://pitchbook.com/profiles/company/811486-45",
+    "https://www.owler.com/company/wamgroup",
+    "https://www.crunchbase.com/organization/wamgroup-cc66"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Wamgroup",
+   "results": [
+    "https://note.com/hirokimiyano",
+    "https://note.com/dashboard",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Wamgroup",
+   "results": [
+    "https://x.com/wamgroup",
+    "https://x.com/",
+    "https://x.com/WallStreetApes/status/1915512833821024289",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/Imranmuhdz/status/2112219421255094417",
+    "https://x.com/MJTruthUltra/status/2118855125934453098"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Wamgroup",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Wamgroup",
+   "results": [
+    "https://www.facebook.com/wamsouthafrica/",
+    "https://www.facebook.com/Wamgroup.buisnesspage/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/wameurasia/",
+    "https://www.facebook.com/wamsouthafrica/photos/your-connection-to-wamgroup-solutions-just-got-better-were-excited-to-announce-t/820736414131337/",
+    "https://www.facebook.com/profile.php/?id=100081118881534",
+    "https://www.facebook.com/Ledo2030/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://wamgroup.com/wamsg/contact-us",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://wamgroup.com/",
+    "https://jp.linkedin.com/company/wamgroup",
+    "https://www.cbinsights.com/company/wamgroup/people",
+    "https://www.cbinsights.com/company/wam-group/people"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Wamgroup X 投稿",
+   "results": [
+    "https://x.com/wamgroup",
+    "https://wamgroup.com/",
+    "https://wamgroup.com/ja",
+    "https://www.instagram.com/wamlatin/",
+    "https://x.com/olivibra",
+    "https://dustfilters.wamgroup.com/en/wamair",
+    "https://wam.group/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）"
+ }
+}

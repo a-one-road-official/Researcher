@@ -9,77 +9,27 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-02T17:47:59.924847+00:00",
+ "researched_at": "2026-12-05T00:28:51.791855+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "Stage 1: Data Profiling",
-    "url": "https://matchdatapro.com/entity-resolution-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Well-configured pipelines on clean, standardised data achieve 93–97% precision and 88–93% recall. Precision measures what fraction of identified matches are correct. Recall measures what fraction of true matches were found. Accuracy depends heavily on data quality going in — profiling and standardisation before matching are the single biggest levers for improving both metrics.",
-    "url": "https://matchdatapro.com/entity-resolution-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ": 顧客から預かったデータや、特定の目的で契約・購入した外部データ（SaaSの統計情報や外部調査データなど）を、元の契約範囲を超えて二次利用したり、別プロジェクトに流用したりすることを禁止する",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ": 分析目的であっても、個人を特定できる情報（氏名、詳細な住所等）をそのまま扱うことは原則禁止とし、適切なマスキングや統計化処理を必須とする",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "非構造化データ（テキスト文書、メール、議事録、PDF等）は、個人情報がテキスト中の任意の箇所に出現し得るため、同じアプローチでは対応できない",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "顧客から受領したPDFをデータ基盤に連携したい",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ガバナンスチーム自らが、カタログの利用ログやメタデータの統計情報を集計し、それを元にアクションを提示することで、データ駆動組織としてあるべき背中を見せる必要がある",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "カタログの利用ログやメタデータの統計情報を集計し、ダッシュボード化して公開する",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "このタイムラグがビジネス上許容できるかを事前に定義し、リアルタイム性が不可欠な場合は、データ基盤を経由しない「基幹系同士の直接連携」を採用する方針とする",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3の帰結として、具体的な技術トレンド（データメッシュアーキテクチャ）を採用する",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Before writing survivorship rules or configuring matching logic, conduct a thorough data profiling exercise across all source systems. Understand the actual quality, completeness, and reliability of each field in each system. Rules designed without this knowledge are guesses. Rules designed with it are grounded in evidence.",
-    "url": "https://www.latentview.com/blog/mdm-golden-record/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "失敗・落とし穴": [
+   {
+    "quote": "B2B Account Deduplication: The Seven Pitfalls That Corrupt Your CRM (2026)",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Anti-money laundering entity resolution links scattered, deliberately inconsistent records back to the real person or company behind them, so screening, monitoring and investigations work on identity instead of noise. For AML there are really only two serious dedicated engines to consider — Tilores and Senzing — and building your own is the mistake to avoid.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Build your own IDR system: unify customer data, prevent fraud, and meet compliance. Avoid pitfalls with our comprehensive guide.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.",
     "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
@@ -153,7 +103,183 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "We checked the BBC's figures on Elon Musk's 2026 political giving against the FEC filings. The numbers hold up, the total is larger, and a search on his name finds only part of the trail.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "James Talarico has raised more than six times as much as Ken Paxton. We read every itemised contribution in both campaigns' FEC filings to see who gives, where they live and how concentrated the money is.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "We checked whether a retired Texan who made 76,000 political donations exceeded federal contribution limits. The first pass said 10 campaigns and 7 PACs. The full filings tell a different story.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Stage 1: Data Profiling",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Well-configured pipelines on clean, standardised data achieve 93–97% precision and 88–93% recall. Precision measures what fraction of identified matches are correct. Recall measures what fraction of true matches were found. Accuracy depends heavily on data quality going in — profiling and standardisation before matching are the single biggest levers for improving both metrics.",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ": 顧客から預かったデータや、特定の目的で契約・購入した外部データ（SaaSの統計情報や外部調査データなど）を、元の契約範囲を超えて二次利用したり、別プロジェクトに流用したりすることを禁止する",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ": 分析目的であっても、個人を特定できる情報（氏名、詳細な住所等）をそのまま扱うことは原則禁止とし、適切なマスキングや統計化処理を必須とする",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "非構造化データ（テキスト文書、メール、議事録、PDF等）は、個人情報がテキスト中の任意の箇所に出現し得るため、同じアプローチでは対応できない",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "顧客から受領したPDFをデータ基盤に連携したい",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ガバナンスチーム自らが、カタログの利用ログやメタデータの統計情報を集計し、それを元にアクションを提示することで、データ駆動組織としてあるべき背中を見せる必要がある",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "カタログの利用ログやメタデータの統計情報を集計し、ダッシュボード化して公開する",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "このタイムラグがビジネス上許容できるかを事前に定義し、リアルタイム性が不可欠な場合は、データ基盤を経由しない「基幹系同士の直接連携」を採用する方針とする",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3の帰結として、具体的な技術トレンド（データメッシュアーキテクチャ）を採用する",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Before writing survivorship rules or configuring matching logic, conduct a thorough data profiling exercise across all source systems. Understand the actual quality, completeness, and reliability of each field in each system. Rules designed without this knowledge are guesses. Rules designed with it are grounded in evidence.",
+    "url": "https://www.latentview.com/blog/mdm-golden-record/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "Three places a bank can resolve customer identity for AML alerts, what each fixes, the four fields every alert must carry and how to guard against a wrong merge.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Real-Time Entity Resolution Architecture: How to Integrate the API Into a Bank's Existing Stack",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A reviewer should be able to reconstruct one customer-record merge from original inputs to current outcome. The evidence packet needs source lineage, normalisation history, field-level agreement and conflict, the matching method, decision policy, human actions, downstream screening impact and a tested path to reverse an incorrect merge.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Run an Entity Resolution Vendor Bake-Off With Real Bank Data",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Resolve One Bank Customer Across Core Banking, CRM and Card Systems",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Leave a Legacy Matching Vendor Without Losing Match History (2026)",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A seven-step architecture for deduplicating historical bank customer records, reconciling the migration and continuing governed matching inside the bank's chosen perimeter.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Seven PoC inputs, privacy controls, evaluation criteria and refinement steps a bank needs for a defensible entity resolution proof of concept.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Handle Entity Merges, Splits and Stable IDs Downstream (2026)",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Change Entity Resolution Rules Without Breaking Production (2026)",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Entity Resolution Review Queues: How to Design Human Decisions for Ambiguous Matches in 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Build a Ground-Truth Dataset for Entity Resolution in 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Control Access to Resolved Customer Data in a RAG Pipeline: 6 Rules for 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Merge Duplicate CRM Records Safely: 5 Survivorship Rules for 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Monitor Entity Resolution Accuracy After Deployment: 7 Metrics for 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "How to Prepare for the Databricks DEA-C01 Exam?",
     "url": "https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885",
@@ -444,6 +570,96 @@
    }
   ],
   "実例": [
+   {
+    "quote": "By use case and by industry.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Data showcases and customer case studies.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Technical deep-dives, case studies, and product updates from the Tilores team.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Corrections, real-life changes, new records and deletions each do something different to a bank's customer links. A change-type policy, the split cases and three tests for any platform.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Beneficial ownership is arithmetic over people, not names. Work the AMLR and UK chain rules, the evidence each link needs and when to send a case to review.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Count the pairs between your auto-link and auto-reject lines on a sample, turn them into cases, minutes and reviewer-weeks, and size the queue before you buy.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A bank cannot write matching rules directly. We propose a first rule set, the business reviews edge cases, and we revise it over two or more rounds.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A Fundable Customer Master Business Case for a Smaller Bank",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A practical funding case for a smaller bank customer master, with staged investment, four use cases, measurable match quality and a clear build versus buy decision.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to query a unified customer profile through an API in real time: a working GraphQL query, an example response, and how that resolved context feeds an LLM agent through IdentityRAG and MCP.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "You proved entity resolution works with Splink in batch. Here's a concrete five-step playbook to move that matching logic into production with a real-time Tilores API, using the FEBRL benchmark dataset as a worked example.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Comparing Senzing and Tilores for entity resolution in 2026. A fair look at deployment models, real-time vs batch matching, developer experience, and when each tool fits your use case.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Top 10 Entity Resolution Tools for Enterprises in 2026: Ranked by Use Case",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Steven Renwick, CEO of Tilores, sat down with Max Latey, founder of graph technology consultancy Pinboard Consulting, to untangle why graph databases often fail at ER when they seem so well suited, and share hard-won lessons from real-world cases.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The Six Degrees of Kevin Bacon is actually a pretty good example of network or graph theory, whereby each actor is a “node” and the connections between them are “edges”. But how can we use Kevin Bacon to illustrate entity resolution?",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "A practical example: your CRM has one record for “Acme Corp.” Your billing system has one record for “ACME Corporation.” Neither system has a duplicate internally. But both records refer to the same customer. Deduplication alone will not surface this. Entity resolution will.",
     "url": "https://matchdatapro.com/entity-resolution-guide/",
@@ -805,6 +1021,31 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/famous_auklet634/n/n2dc0db47a808",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/anomaly_inc/n/n15611efccadc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/atstream/n/n15ddcade7e85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/michibikugroup/n/n138dc00939ca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sai_note2222/n/n3455c961f865",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://usonar.co.jp/blog/6256.html",
     "status": "ok",
     "method": "http"
@@ -820,22 +1061,17 @@
     "method": "http"
    },
    {
-    "url": "https://zenn.dev/yujmatsu/articles/20260406_dmbok_ch9_10_mdm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://moshi.sawakenweb.com/user/lectures/1766/detail",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://data-viz-lab.com/statistical-data-cleansing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zenn.dev/yujmatsu/articles/20260406_dmbok_ch9_10_mdm",
     "status": "ok",
     "method": "http"
    },
@@ -845,24 +1081,29 @@
     "method": "http"
    },
    {
-    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
+    "url": "https://www.meguro-library.jp/opw/OPS/OPSBOOK1.CSP",
     "status": "robots_disallowed",
     "method": ""
+   },
+   {
+    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14922",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4613",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://webofscience.zendesk.com/hc/ja-jp/articles/25350084904721-%E6%A4%9C%E7%B4%A2%E3%83%AB%E3%83%BC%E3%83%AB",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://cdp.com/ja/glossary/customer-360/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.fmworld.net/digital-paper/pdf/grid-rule-tate.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
@@ -875,12 +1116,22 @@
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/andrew_robertson/works/42736666?lang=ja",
+    "url": "https://salesnow.jp/media/125/",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://salesnow.jp/media/125/",
+    "url": "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://services.connecto-data.com/media/Data-Preparation/a55",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/mellowlaunch/items/8822735de5082515a690",
     "status": "ok",
     "method": "http"
    },
@@ -905,12 +1156,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "url": "https://aerospike.com/blog/entity-resolution-golden-record/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "url": "https://tilores.io/content/",
     "status": "ok",
     "method": "http"
    }
@@ -920,12 +1171,20 @@
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 site:note.com",
    "results": [
-    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a"
+    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a",
+    "https://note.com/famous_auklet634/n/n2dc0db47a808",
+    "https://note.com/anomaly_inc/n/n15611efccadc",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://note.com/michibikugroup/n/n138dc00939ca",
+    "https://note.com/sai_note2222/n/n3455c961f865",
+    "https://note.com/atstream/n/n4b6dd8a1e381",
+    "https://note.com/atstream/n/na4971a88118f"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 1
+   "n_hits": 8
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 note",
@@ -933,33 +1192,39 @@
     "https://usonar.co.jp/blog/6256.html",
     "https://note.com/kenji_tocho/n/n4d13a249425f",
     "https://www.issoh.co.jp/column/details/18983/",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
     "https://zenn.dev/yujmatsu/articles/20260406_dmbok_ch9_10_mdm",
-    "https://moshi.sawakenweb.com/user/lectures/1766/detail",
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14922",
     "https://data-viz-lab.com/statistical-data-cleansing",
-    "https://norudakeset-ishikawa.net/wp-content/uploads/8.pdf",
-    "https://note.com/kuweb/n/n6932ce117368"
+    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide",
+    "https://services.connecto-data.com/media/Data-Preparation/a55"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 15
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 やり方",
    "results": [
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://qiita.com/daimonji-bucket/items/47f806624a5924f2d47b",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
-    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
+    "https://www.meguro-library.jp/opw/OPS/OPSBOOK1.CSP",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14922",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4613",
+    "https://www.youtube.com/watch?v=8QuTqFuj_Cs",
+    "https://webofscience.zendesk.com/hc/ja-jp/articles/25350084904721-%E6%A4%9C%E7%B4%A2%E3%83%AB%E3%83%BC%E3%83%AB",
     "https://cdp.com/ja/glossary/customer-360/",
-    "https://www.fmworld.net/digital-paper/pdf/grid-rule-tate.pdf",
-    "https://www.youtube.com/watch?v=czAlsM-nv8U",
-    "https://da.library.ryukoku.ac.jp/iiif/230702/1/manifest.json"
+    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 15
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 事例",
@@ -968,15 +1233,18 @@
     "https://zenn.dev/yujmatsu/articles/20260406_dmbok_ch9_10_mdm",
     "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
     "https://metricgate.com/blogs/ja/exact-matching-vs-fuzzy-matching/",
+    "https://www.meguro-library.jp/opw/OPS/OPSBOOK1.CSP",
     "https://qiita.com/daimonji-bucket/items/47f806624a5924f2d47b",
     "https://cdp.com/ja/glossary/customer-360/",
-    "https://researchmap.jp/andrew_robertson/works/42736666?lang=ja",
-    "https://salesnow.jp/media/125/"
+    "https://salesnow.jp/media/125/",
+    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide",
+    "https://services.connecto-data.com/media/Data-Preparation/a55"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 15
   },
   {
    "query": "entity resolution survivorship rules golden record blocking practical guide",
@@ -985,288 +1253,380 @@
     "https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885",
     "https://matchdatapro.com/entity-resolution-guide/",
     "https://profisee.com/blog/mdm-survivorship/",
-    "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
-    "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
-    "https://senzing.com/what-is-entity-resolution/",
     "https://aerospike.com/blog/entity-resolution-golden-record/",
-    "https://towardsdatascience.com/practical-guide-to-entity-resolution-part-1-f7893402ea7e/"
+    "https://tilores.io/content/",
+    "https://www.datamagnet.co/post/golden-record-strategy/",
+    "https://dokumen.pub/hands-on-entity-resolution-a-practical-guide-to-data-matching-with-python-9781098148485.html",
+    "https://towardsdatascience.com/practical-guide-to-entity-resolution-part-1-f7893402ea7e/",
+    "https://entitybind.com/guides/survivorship-and-golden-records"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "site:note.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
    "results": [
-    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a"
+    "https://note.com/nbn26bnn/archives",
+    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a",
+    "https://note.com/famous_auklet634/n/n2dc0db47a808",
+    "https://note.com/anomaly_inc/n/n15611efccadc",
+    "https://note.com/michibikugroup/n/n138dc00939ca",
+    "https://note.com/sai_note2222/n/n3455c961f865",
+    "https://note.com/atstream/n/n15ddcade7e85",
+    "https://note.com/atstream/n/na4971a88118f",
+    "https://note.com/atstream/n/n4b6dd8a1e381"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 1
+   "n_hits": 9
   },
   {
    "query": "site:x.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/kiyoyoyo/status/2089680188032590125",
+    "https://x.com/Cora64189920179/status/2096129978245279925",
+    "https://x.com/naka_aki_spl/status/2125418040527552594",
+    "https://x.com/yaoyoroztech/status/2104405771513704773",
+    "https://x.com/NDibassy/status/2120723137889497116",
+    "https://x.com/peng_agent/status/2107758997268779478",
+    "https://x.com/takuyasan_0307/status/2109506753448874303"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/posts/bruker-biospin_%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%81%A7%E3%83%91%E3%83%AF%E3%83%95%E3%83%AB%E3%81%AAnmr%E8%A7%A3%E6%9E%90%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2mnova%E5%8C%96%E5%AD%A6%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E9%81%A9%E3%81%AAnmr%E3%83%87%E3%83%BC%E3%82%BF-activity-7348546482699956224-HwZb",
+    "https://jp.linkedin.com/pulse/unlocking-power-golden-records-comprehensive-note-data-nguyen?tl=ja",
+    "https://www.linkedin.com/company/harbor-freight-tools",
+    "https://jp.linkedin.com/pulse/master-data-hub-golden-record-sap-mdginformatica-question-karidi-cgxac?tl=ja",
+    "https://jp.linkedin.com/posts/空-sora-takeuchi-竹内-3631a729a_網羅性の高い企業情報と高精度な名寄せ機能で営業の01を加速-activity-7485509492445503488-bO7D",
+    "https://www.linkedin.com/posts/ntt-com-online_2025128開催セミナー名寄せの本質と実践-mdm実務者のための再入門-activity-7277261975917621250-eVin",
+    "https://in.linkedin.com/posts/khayama_全プランで-dns-レコードにコメントを追加可能にpro-以上のプランで-dns-activity-7011335214819930112-JCuu",
+    "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/ubemaniacs/posts/1293759730691497",
+    "https://www.facebook.com/groups/1054175972194423/posts/2126677378277605/",
+    "https://www.facebook.com/100078119944797/posts/nm%E3%83%A9%E3%83%9D%E3%83%BC%E3%83%AB%E6%94%AF%E9%83%A84%E6%9C%88%E4%BE%8B%E4%BC%9A%E9%96%8B%E5%82%AC-%E4%BB%8A%E6%9C%88%E3%82%82%E7%B4%A0%E6%95%B5%E3%81%AA%E7%9A%86%E6%A7%98%E3%81%A8%E6%BF%83%E5%8E%9A%E3%81%AA2%E6%99%82%E9%96%93%E3%82%92%E5%85%B1%E6%9C%89%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E5%9B%9E%E3%82%92%E9%87%8D%E3%81%AD%E3%82%8B%E3%81%9F%E3%81%B3%E3%81%AB%E3%83%AA%E3%83%94%E3%83%BC%E3%83%88%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B%E6%96%B9%E5%8F%A3%E3%82%B3%E3%83%9F%E3%81%A7%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B%E6%96%B9%E3%81%8C%E5%A2%97%E3%81%88%E3%81%A6%E6%9C%AC%E5%BD%93/952218527392137/",
+    "https://www.facebook.com/InfaJapan/posts/ゴールデンレコードとはマスターデータ管理mdmの世界にはゴールデンレコードという概念があります用語の定義からゴールデンレコードの作成と維持にあたっての重要な検討/1775885499296853/",
+    "https://www.facebook.com/business/help/1035626911721747/",
+    "https://www.facebook.com/business/help/1643671879847552/",
+    "https://www.facebook.com/masahiro.oyanagi/videos/件数の多さも驚きだが-本当に怖いのは名寄せだ９月２４日から１０月１６日までの２３日間国内の企業が公表した個人情報の流出恐れを含むは主要１２件だけで延べ１億件を超/1666935744848778/",
+    "https://www.facebook.com/JSDA.PR/posts/-最新の個人株主の動向についてを公開日証協は各種公表資料に基づき個人株主数の推移やその増減の要因等を取りまとめ2025年度末の個人株主の動向を公表しました個人株/1347014447566984/",
+    "https://www.facebook.com/yasunori.momono/videos/さすがにこれはわかるまいφωφ-ここまで情報量が少ない動画やといくら並み居る変態さんたちにもわからんやろ-これはどこの空港のエプロンから離陸に向けてタキシングし/29602643919329669/",
+    "https://www.facebook.com/PC119TOYAMA/posts/銀行側との紐付けに問題-ひもづけ1対1にむすびつけること同様の言葉名寄せ関連付けリンク-ドコモ口座-銀行との紐付けに本人確認のための2段階認証を用意していない-/1276861042647679/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 note 社長",
    "results": [
-    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4604",
-    "https://researchmap.jp/blogs/blog_entries/view/76981/a81221bd843574c2c857b180b7e39858",
-    "https://note.com/tag/%E4%BC%8F%E5%AD%97",
-    "https://www.mql5.com/ja/publish/1/1/43152409",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94029/revisions",
-    "https://www.meti.go.jp/policy/it_policy/privacy/5.pdf",
-    "https://note.com/sugachan_jinji/n/nce651fef5f8e"
+    "https://note.com/nrl_official/archives",
+    "https://note.com/kei_book/n/n2bda1e07739b",
+    "https://www.foresight.jp/blog/fp/archives/8060",
+    "https://indigoclassic-jpn.com/blog/xMyorbVf",
+    "https://business.nikkei.com/atcl/gen/19/00461/062700427/",
+    "https://note.com/info/n/nd30b80ad717a",
+    "https://doshin-cc.com/lect/detail/72569",
+    "https://www.chasing.com/ja/blog/123.html?srsltid=AY6E96073_kefBJfjgAPgSOegWaIz_NAOMTgY9CPHtios4cyHwm_uwxk",
+    "https://pc.lnln.jp/article/tomo_goda_column1",
+    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 X 投稿",
    "results": [
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://x.com/asahikawa_jp/status/1845029557507850303",
     "https://note.com/pokemimi/n/n6306c1aff751",
-    "https://x.com/shiki_jp/article/2122634591446220933/media/2122631068063072256",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://www.audiokinetic.com/ja/public-library/2025.1.10_9233/?source=Unity&id=unity_known_issues_limitations.html",
     "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14894",
-    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4604",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4613",
     "https://avex.jp/janne/heya/jac08/02.htm",
-    "https://web.hh-online.jp/upload/1357311.webm",
-    "https://future-architect.github.io/arch-guidelines/documents/forDataManagement/datamanagement_guidelines.html"
+    "https://future-architect.github.io/arch-guidelines/documents/forDataManagement/datamanagement_guidelines.html",
+    "https://www.mql5.com/ja/publish/1/1/43376869",
+    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "entity resolution survivorship rules golden record blocking practical guide site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/swamy-chillimunta-09b79b27_reltio-mdm-trusteddatafoundation-activity-7447877181441024001-SnvX",
+    "https://www.linkedin.com/pulse/what-entity-resolution-how-works-why-matter-midhun-mathew-iuulc",
+    "https://www.linkedin.com/posts/trisasen_mdm-masterdatamanagement-goldenrecord-activity-7504014706064588801-X2VQ",
+    "https://www.linkedin.com/pulse/what-survivorship-rules-shivansh-saxena-m7oac",
     "https://www.linkedin.com/pulse/master-data-hub-golden-record-sap-mdginformatica-question-karidi-cgxac",
-    "https://www.linkedin.com/pulse/mdm-renaissance-why-master-data-just-became-ai-athmaraman-jambunathan-q6c9e",
+    "https://www.linkedin.com/posts/joshdevph_brings-back-memories-entity-resolution-activity-7498418296015245312-VRe5",
+    "https://www.linkedin.com/pulse/modern-entity-resolution-ai-superpower-knowledge-giovanni-tummarello",
+    "https://www.linkedin.com/posts/malhawker_cdo-mdm-datagovernance-activity-7296165712362889218-z4ZB",
     "https://www.linkedin.com/pulse/top-10-scenario-based-mdm-interview-questions-answer-tips-hjggc",
-    "https://in.linkedin.com/in/jatin-maheshwari-62863912",
-    "https://in.linkedin.com/in/anandashish7",
-    "https://lu.linkedin.com/in/pedromtq",
-    "https://www.linkedin.com/pulse/life-insurance-domain-architecture-detailed-practical-choudhury-uj78c",
-    "https://in.linkedin.com/in/vishalgdeshmukh",
-    "https://www.linkedin.com/in/aarongagnon",
-    "https://www.linkedin.com/in/wenzelandrew"
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/customer-data-survivorship-best-practices/"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   }
  ],
  "missing": {},
  "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "Stage 1: Data Profiling",
-    "url": "https://matchdatapro.com/entity-resolution-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Well-configured pipelines on clean, standardised data achieve 93–97% precision and 88–93% recall. Precision measures what fraction of identified matches are correct. Recall measures what fraction of true matches were found. Accuracy depends heavily on data quality going in — profiling and standardisation before matching are the single biggest levers for improving both metrics.",
-    "url": "https://matchdatapro.com/entity-resolution-guide/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "失敗・落とし穴": [
    {
-    "quote": "that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.",
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "quote": "B2B Account Deduplication: The Seven Pitfalls That Corrupt Your CRM (2026)",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "One common mistake in survivorship MDM is deciding that a single system should control the complete master record.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "Anti-money laundering entity resolution links scattered, deliberately inconsistent records back to the real person or company behind them, so screening, monitoring and investigations work on identity instead of noise. For AML there are really only two serious dedicated engines to consider — Tilores and Senzing — and building your own is the mistake to avoid.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Build your own IDR system: unify customer data, prevent fraud, and meet compliance. Avoid pitfalls with our comprehensive guide.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "We checked the BBC's figures on Elon Musk's 2026 political giving against the FEC filings. The numbers hold up, the total is larger, and a search on his name finds only part of the trail.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "James Talarico has raised more than six times as much as Ken Paxton. We read every itemised contribution in both campaigns' FEC filings to see who gives, where they live and how concentrated the money is.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "We checked whether a retired Texan who made 76,000 political donations exceeded federal contribution limits. The first pass said 10 campaigns and 7 PACs. The full filings tell a different story.",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "How to Prepare for the Databricks DEA-C01 Exam?",
-    "url": "https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885",
+    "quote": "Three places a bank can resolve customer identity for AML alerts, what each fixes, the four fields every alert must carry and how to guard against a wrong merge.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Common Entity Resolution Failure Patterns and How to Fix Them",
-    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "quote": "Real-Time Entity Resolution Architecture: How to Integrate the API Into a Bank's Existing Stack",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "features and resolution steps",
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "quote": "A reviewer should be able to reconstruct one customer-record merge from original inputs to current outcome. The evidence packet needs source lineage, normalisation history, field-level agreement and conflict, the matching method, decision policy, human actions, downstream screening impact and a tested path to reverse an incorrect merge.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Give agents a resolve step that turns names into stable IDs, then let every other tool take the ID.",
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "quote": "How to Run an Entity Resolution Vendor Bake-Off With Real Bank Data",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Agents call a resolve step before they query, turning a name or email into a stable entity ID. They then fetch facts by that ID from the warehouse, graph, or documents. Reltio and Senzing both ship MCP servers for this kind of access. The key is returning the ID with its confidence and sources so the agent can cite them.",
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "quote": "How to Resolve One Bank Customer Across Core Banking, CRM and Card Systems",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Entity matching may show that all three records belong to the same customer. Survivorship deals with the next step: Which customer name, phone number, and address should the mastered record use?",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "How to Leave a Legacy Matching Vendor Without Losing Match History (2026)",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "can use deterministic, probabilistic, or AI-assisted matching methods to find records that may refer to the same real-world entity.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "A seven-step architecture for deduplicating historical bank customer records, reconciling the migration and continuing governed matching inside the bank's chosen perimeter.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Different attributes can need different survivorship methods. Mature",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "Seven PoC inputs, privacy controls, evaluation criteria and refinement steps a bank needs for a defensible entity resolution proof of concept.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "This method can help with company names, addresses, product descriptions, and other fields where extra detail matters.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "How to Handle Entity Merges, Splits and Stable IDs Downstream (2026)",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Change Entity Resolution Rules Without Breaking Production (2026)",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Entity Resolution Review Queues: How to Design Human Decisions for Ambiguous Matches in 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Build a Ground-Truth Dataset for Entity Resolution in 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Control Access to Resolved Customer Data in a RAG Pipeline: 6 Rules for 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Merge Duplicate CRM Records Safely: 5 Survivorship Rules for 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Monitor Entity Resolution Accuracy After Deployment: 7 Metrics for 2026",
+    "url": "https://tilores.io/content/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "実例": [
    {
-    "quote": "A practical example: your CRM has one record for “Acme Corp.” Your billing system has one record for “ACME Corporation.” Neither system has a duplicate internally. But both records refer to the same customer. Deduplication alone will not surface this. Entity resolution will.",
-    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "quote": "By use case and by industry.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "No. Entity resolution is specifically designed for the case where no shared identifier exists. The pipeline uses composite fuzzy scores across name, address, phone, email, and other available fields to determine match probability. Shared identifiers (such as a national ID or tax number) are used as high-weight anchor fields when available, but they are not required for the system to function.",
-    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "quote": "Data showcases and customer case studies.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Identity resolution decides which records describe the same real thing. Entity mastering decides what the company should trust once they do. It picks a value for each attribute, assigns a stable ID, routes doubtful cases to people, and keeps that entity correct as sources change. Resolution is a matching problem, while mastering is an ongoing governance job.",
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "quote": "Technical deep-dives, case studies, and product updates from the Tilores team.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Survivorship rules choose which value wins when matched sources disagree. Common strategies are source priority, most recent update, most frequent value, oldest value, and minimum or maximum value. Reltio, for example, documents more than ten strategies and defaults to the most recent update. Good programs set rules per attribute rather than one rule for the whole record.",
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "quote": "Corrections, real-life changes, new records and deletions each do something different to a bank's customer links. A change-type policy, the split cases and three tests for any platform.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Take these three customer records as an example:",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "Beneficial ownership is arithmetic over people, not names. Work the AMLR and UK chain rules, the evidence each link needs and when to send a case to review.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "The platform then checks the values held across the matched records. For example:",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "Count the pairs between your auto-link and auto-reject lines on a sample, turn them into cases, minutes and reviewer-weeks, and size the queue before you buy.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Source precedence assigns greater importance to one system for a particular attribute. For example:",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "A bank cannot write matching rules directly. We propose a first rule set, the business reviews edge cases, and we revise it over two or more rounds.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Some fields change often and need the newest acceptable information. Examples include:",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "A Fundable Customer Master Business Case for a Smaller Bank",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "In this case, the system checks the timestamps attached to the values and selects the latest value that meets the required conditions.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "A practical funding case for a smaller bank customer master, with staged investment, four use cases, measurable match quality and a clear build versus buy decision.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Organizations can also give different trust levels to sources or individual records. For example, an address checked and approved by a data steward may be preferred over a newer address that hasn't been verified yet.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "How to query a unified customer profile through an API in real time: a working GraphQL query, an example response, and how that resolved context feeds an LLM agent through IdentityRAG and MCP.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "For example: Use the ERP legal name when the value has been verified. If it has not been verified, use the CRM name when it was updated within the last 12 months. If neither condition is met, send the conflict to a data steward.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "You proved entity resolution works with Splink in batch. Here's a concrete five-step playbook to move that matching logic into production with a real-time Tilores API, using the FEBRL benchmark dataset as a worked example.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "For example, two trusted systems may show different legal names, and both values may have strong supporting evidence.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "Comparing Senzing and Tilores for entity resolution in 2026. A fair look at deployment models, real-time vs batch matching, developer experience, and when each tool fits your use case.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "can send the case to a data steward.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "Top 10 Entity Resolution Tools for Enterprises in 2026: Ranked by Use Case",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Source precedence gives a particular source system greater priority for a defined attribute. For example, an organization may use ERP for legal names and CRM for contact information.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "Steven Renwick, CEO of Tilores, sat down with Max Latey, founder of graph technology consultancy Pinboard Consulting, to untangle why graph databases often fail at ER when they seem so well suited, and share hard-won lessons from real-world cases.",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Yes. Mature MDM systems can send uncertain or exceptional cases to governed stewardship workflows, where stewards can review the available information and override an automated decision when required.",
-    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "quote": "The Six Degrees of Kevin Bacon is actually a pretty good example of network or graph theory, whereby each actor is a “node” and the connections between them are “edges”. But how can we use Kevin Bacon to illustrate entity resolution?",
+    "url": "https://tilores.io/content/",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.",
-    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T14:01:55.550182+00:00"
 }

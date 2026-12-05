@@ -8,16 +8,8 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-02T17:50:45.286040+00:00",
+ "researched_at": "2026-12-05T00:31:27.414801+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "One mistake in the matching criteria can hide many true matches.",
@@ -180,6 +172,14 @@
     "url": "https://arxiv.org/html/2404.05622",
     "pass": 3,
     "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.",
+    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
   "手順・やり方": [
@@ -1393,22 +1393,32 @@
  "checked": {
   "pass3": [
    {
+    "url": "https://note.com/knowledgebundle/n/n9e3ad113c64f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/kikaben/n/nc457443773b7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961DOjvFVum03PfscXuUExG9F3LbklRCzPX-rJ3geFuDGK3dlmdm",
+    "url": "https://note.com/tnishimaki/n/n6e244572e076",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://since2020.jp/media/f1-precision-recall/",
+    "url": "https://note.com/mathesispress/n/nee9e33458b88",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tks849/n/nba829fbeee49",
+    "url": "https://note.com/gyoza_tencho/n/n83d24cd7720b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bonobono_107/n/nc0174ef065d5",
     "status": "ok",
     "method": "http"
    },
@@ -1418,7 +1428,7 @@
     "method": "http"
    },
    {
-    "url": "https://ai-compass.weeybrid.co.jp/algorizm/weighted-f-measure-balancing-precision-and-recall/",
+    "url": "https://www.r-jc.jp/news-blog/7106/precision%E9%81%A9%E5%90%88%E7%8E%87%E5%86%8D%E7%8F%BE%E7%8E%87%E6%AD%A3%E8%A7%A3%E7%8E%87f1%E3%81%AE%E9%81%95%E3%81%84%E9%99%BD%E6%80%A71%E3%81%A7%E5%AE%9F%E6%B8%AC/",
     "status": "ok",
     "method": "http"
    },
@@ -1428,77 +1438,47 @@
     "method": "http"
    },
    {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E960GnldU_uaZXZlc_Fkk0L4llwjxdY5VN2kedOx0VbFwILbShxuF",
+    "url": "https://qiita.com/ke-suke-Soft/items/4aa992b84a7d250387a4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
+    "url": "https://qiita.com/mrmrmr/items/5db3ca86039c3f39daf6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.salesanalytics.co.jp/column/no00312/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cysec148.hatenablog.com/entry/2025/03/29/180644",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E963PdST-gk21F4oGPmDPT7Eo8r4fA-VpaDGQ8hjBQ3sJ8YgtuMNt",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.r-jc.jp/news-blog/7106/precision%E9%81%A9%E5%90%88%E7%8E%87%E5%86%8D%E7%8F%BE%E7%8E%87%E6%AD%A3%E8%A7%A3%E7%8E%87f1%E3%81%AE%E9%81%95%E3%81%84%E9%99%BD%E6%80%A71%E3%81%A7%E5%AE%9F%E6%B8%AC/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kobesoft.co.jp/mikata/words/ai-ml/precision-recall-f1/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://milab.mi-6.co.jp/article/t0017",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://medium.com/aimonks/exploring-entity-resolution-techniques-challenges-and-implementation-with-a-synthetic-dataset-d6641a63999e",
+    "url": "https://nuco.co.jp/blog/article/hsR55Y_l",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
+    "url": "https://arxiv.org/html/2404.05622",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://vldb.org/pvldb/vol3/R18.pdf",
+    "url": "https://inferensys.com/glossary/enterprise-knowledge-graphs/entity-resolution/precision-and-recall",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://senzing.zendesk.com/hc/en-us/articles/360045624093-Understanding-the-G2Audit-statistics",
+    "url": "https://dl.acm.org/doi/10.1145/3721985",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dl.acm.org/doi/epdf/10.1145/3721985",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/concepts/evaluation-metrics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
     "status": "ok",
     "method": "http"
    }
@@ -1507,88 +1487,79 @@
  "search_log": [
   {
    "query": "名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み） site:note.com",
+   "results": [
+    "https://note.com/knowledgebundle/n/n9e3ad113c64f",
+    "https://note.com/kikaben/n/nc457443773b7",
+    "https://note.com/tnishimaki/n/n6e244572e076",
+    "https://note.com/mathesispress/n/nee9e33458b88",
+    "https://note.com/gyoza_tencho/n/n83d24cd7720b",
+    "https://note.com/bonobono_107/n/nc0174ef065d5",
+    "https://note.com/daily_epoch/n/n137102559d8f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み） note",
    "results": [],
    "engines": [],
    "n_hits": 0
   },
   {
-   "query": "名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み） note",
-   "results": [
-    "https://note.com/kikaben/n/nc457443773b7",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961DOjvFVum03PfscXuUExG9F3LbklRCzPX-rJ3geFuDGK3dlmdm",
-    "https://since2020.jp/media/f1-precision-recall/",
-    "https://note.com/tks849/n/nba829fbeee49",
-    "https://cryptul.co.jp/insights/articles/236-precision-recall-threshold-design",
-    "https://ai-compass.weeybrid.co.jp/algorizm/weighted-f-measure-balancing-precision-and-recall/",
-    "https://note.com/kikaben/n/nb62d7c37cb6e",
-    "https://github.dev/kamakuraquantlab/Kenchoji/blob/main/articles/c054d44d00f04e.md",
-    "https://qiita.com/ke-suke-Soft/items/4aa992b84a7d250387a4"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
    "query": "名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み） やり方",
-   "results": [
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E960GnldU_uaZXZlc_Fkk0L4llwjxdY5VN2kedOx0VbFwILbShxuF",
-    "https://note.com/kikaben/n/nc457443773b7",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
-    "https://www.salesanalytics.co.jp/column/no00312/",
-    "https://cysec148.hatenablog.com/entry/2025/03/29/180644",
-    "https://note.nkmk.me/python-sklearn-confusion-matrix-score/",
-    "https://milab.mi-6.co.jp/article/t0017"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み） 事例",
    "results": [
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E963PdST-gk21F4oGPmDPT7Eo8r4fA-VpaDGQ8hjBQ3sJ8YgtuMNt",
-    "https://note.com/kikaben/n/nc457443773b7",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://www.r-jc.jp/news-blog/7106/precision%E9%81%A9%E5%90%88%E7%8E%87%E5%86%8D%E7%8F%BE%E7%8E%87%E6%AD%A3%E8%A7%A3%E7%8E%87f1%E3%81%AE%E9%81%95%E3%81%84%E9%99%BD%E6%80%A71%E3%81%A7%E5%AE%9F%E6%B8%AC/",
     "https://cryptul.co.jp/insights/articles/236-precision-recall-threshold-design",
-    "https://kobesoft.co.jp/mikata/words/ai-ml/precision-recall-f1/",
-    "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
-    "https://milab.mi-6.co.jp/article/t0017"
+    "https://www.r-jc.jp/news-blog/7106/precision適合率再現率正解率f1の違い陽性1で実測/",
+    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
+    "https://note.com/kikaben/n/nc457443773b7",
+    "https://qiita.com/ke-suke-Soft/items/4aa992b84a7d250387a4",
+    "https://qiita.com/mrmrmr/items/5db3ca86039c3f39daf6",
+    "https://nuco.co.jp/blog/article/hsR55Y_l"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "entity resolution evaluation precision recall F1 ground truth pairs",
    "results": [
-    "https://aws.amazon.com/blogs/industries/measuring-the-accuracy-of-rule-or-ml-based-matching-in-aws-entity-resolution/",
-    "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution/",
-    "https://arxiv.org/pdf/2404.05622",
-    "https://medium.com/aimonks/exploring-entity-resolution-techniques-challenges-and-implementation-with-a-synthetic-dataset-d6641a63999e",
-    "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "https://vldb.org/pvldb/vol3/R18.pdf",
-    "https://senzing.zendesk.com/hc/en-us/articles/360045624093-Understanding-the-G2Audit-statistics",
-    "https://www.reddit.com/r/LanguageTechnology/comments/12h2b5y/evaluation_of_entity_resolution_entity_linking/",
-    "https://dl.acm.org/doi/full/10.1145/3828660",
-    "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide"
+    "https://arxiv.org/html/2404.05622",
+    "https://inferensys.com/glossary/enterprise-knowledge-graphs/entity-resolution/precision-and-recall",
+    "https://dl.acm.org/doi/10.1145/3721985",
+    "https://dl.acm.org/doi/epdf/10.1145/3721985",
+    "https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/concepts/evaluation-metrics",
+    "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "https://aws.amazon.com/blogs/industries/measuring-the-accuracy-of-rule-or-ml-based-matching-in-aws-entity-resolution/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "site:note.com 名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/kikaben/n/nc457443773b7",
+    "https://note.com/tnishimaki/n/n6e244572e076",
+    "https://note.com/mathesispress/n/nee9e33458b88",
+    "https://note.com/bonobono_107/n/nc0174ef065d5",
+    "https://note.com/bonobono_107/n/ne56510f7b3a6",
+    "https://note.com/gyoza_tencho/n/n83d24cd7720b",
+    "https://note.com/daily_epoch/n/n137102559d8f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:x.com 名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み）",
@@ -1598,241 +1569,77 @@
   },
   {
    "query": "site:linkedin.com 名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/learning/microsoft-azure-ai-fundamentals-ai-900-machine-learning-fundamentals/4217106",
+    "https://jp.linkedin.com/pulse/confusion-matrix-accuracy-precision-recall-f1-score-measures-silwal?tl=ja",
+    "https://www.linkedin.com/posts/青山恒夫経営管理会計の伝道師_混同行列-適合率-再現率-activity-7177141738195595265-zyvp",
+    "https://jp.linkedin.com/pulse/performance-evaluation-metrics-classification-model-muhammad-daniyal?tl=ja",
+    "https://www.linkedin.com/posts/ゆにこ-やまざき-30a02447_モデル評価指標-分かりやすく-回帰問題-activity-7016791687326830592-s8q2",
+    "https://cn.linkedin.com/pulse/understanding-machine-learning-model-evaluation-metrics-ayush-gupta-5a73e?tl=zh",
+    "https://cn.linkedin.com/pulse/beyond-accuracy-understanding-precision-recall-f1-score-umair-hashmi-v1s2f?tl=zh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/groups/199643580185874/posts/3433446683472198/",
+    "https://www.facebook.com/saaskecloud/photos/おすすめコンテンツのご紹介マーケティングブログデータクレンジングと名寄せデータの質を高める実践方法を公開しましたデータクレンジングの重要性とビジネスへの影響とは/996842299114322/",
+    "https://www.facebook.com/photo.php/?fbid=1133322442150325",
+    "https://cy-gb.facebook.com/kuriharanouen/videos/本日は玄米を色彩選別機でカメムシ被害の選別まだまだ調整が甘いのですが少しずつ選別精度は上がってきていると思っています昨年カメムシや小石の混入などで悩んでいたとこ/281203725026308/",
+    "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
+    "https://www.facebook.com/masahiro.oyanagi/videos/件数の多さも驚きだが-本当に怖いのは名寄せだ９月２４日から１０月１６日までの２３日間国内の企業が公表した個人情報の流出恐れを含むは主要１２件だけで延べ１億件を超/1666935744848778/",
+    "https://www.facebook.com/onosokki/posts/faqより指示精度と分解能って何が違うのリニアゲージセンサに関して指示精度と分解能って何が違うのとよく聞かれますこれはリニアゲージセンサに限ったことではなく計測/3805920176152142/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み） note 社長",
-   "results": [
-    "https://note.com/kikaben/n/nc457443773b7",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961ybVkMHeZ5SUxQ4AmdnG1gV2_J1w7b_4u9durYxN_gxGYuhX58",
-    "https://ai-compass.weeybrid.co.jp/algorizm/weighted-f-measure-balancing-precision-and-recall/",
-    "https://www.brainpad.co.jp/doors/contents/01_tech_2017-08-25-140000/",
-    "https://doi.org/10.15017/7183617",
-    "https://note.com/kouseinen_note/n/nd598daee39ac",
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://mejiro.repo.nii.ac.jp/records/2000403",
-    "https://nan.ac/solutions/24030"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み） X 投稿",
    "results": [
+    "https://kasblo.com/ai-technology/ai-technology-explainers/precision-recall-f1-guide/",
     "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E96074RNJaaRzSH7H_x3k3vH0QGPwKHay2uslA2nNu_m5NizvsREk",
     "https://note.com/kikaben/n/nc457443773b7",
-    "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
-    "https://cysec148.hatenablog.com/entry/2025/03/29/180644",
-    "https://www.salesanalytics.co.jp/column/no00312/",
-    "https://note.nkmk.me/python-sklearn-confusion-matrix-score/",
-    "https://persol-serverworks.co.jp/blog/sagemaker/mixing-matrix.html"
+    "https://qiita.com/ke-suke-Soft/items/4aa992b84a7d250387a4",
+    "https://nuco.co.jp/blog/article/hsR55Y_l",
+    "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "https://qiita.com/mrmrmr/items/5db3ca86039c3f39daf6"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "entity resolution evaluation precision recall F1 ground truth pairs site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/mastering-document-field-matching-complete-guide-setu-chokshi-lb5xe",
-    "https://www.linkedin.com/in/maryastero",
-    "https://www.linkedin.com/in/cbratkovics",
-    "https://in.linkedin.com/in/pkbatth7",
-    "https://www.linkedin.com/in/haiyuancao",
-    "https://www.linkedin.com/in/sameer-khanna",
-    "https://www.linkedin.com/in/techsachinkumar",
-    "https://www.linkedin.com/in/joshua-norfolk",
-    "https://in.linkedin.com/in/sabhay-jain-7296a8182",
-    "https://www.linkedin.com/in/brian-jenkins-78134946"
+    "https://www.linkedin.com/pulse/building-scalable-entity-resolution-pipeline-under-pressure-singhal-kcfrc/",
+    "https://www.linkedin.com/pulse/accuracy-precision-recall-f1-what-ai-metrics-actually-chowdhury-j3qcc",
+    "https://pe.linkedin.com/pulse/model-evaluation-metrics-understanding-accuracy-recall-chaudhry-eexjc",
+    "https://www.linkedin.com/pulse/f1-score-ner-metric-evaluate-precision-recall-named-entity-banik-8xmjc",
+    "https://www.linkedin.com/posts/amrutha-lakshmi-kasu_llmevaluation-generativeai-promptengineering-activity-7444934914384429056-PcG9",
+    "https://www.linkedin.com/pulse/core-machine-learning-concepts-evaluation-metrics-precision-saha-fctfc",
+    "https://www.linkedin.com/pulse/ai-action-beyond-accuracy-understanding-precision-recall-nagireddi-80rpf"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 10
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "One mistake in the matching criteria can hide many true matches.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The comparison step inside entity resolution",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Pairwise decisions must become entities. The simplest approach takes connected components of the link graph. That has a known danger: if A matches B and B matches C, all three merge even if A and C are clearly different, and one wrong link can chain two large clusters together. More careful methods use cluster-level scoring, constraints (“these two must never merge”) or correlation clustering.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "We made performance a first-class concern early with a learned blocking model, which learns from the fields in your data and your labels how to group records efficiently (",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "When we open sourced Zingg we didn’t expect platform-native runs to be so well loved. Enterprises are increasingly wary of sending their most valuable data to a third party, and they want to use the tooling and frameworks they already have (",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "It depends on the data, the method and where you set the threshold. Measure precision and recall on a labelled sample, and expect to trade one against the other. The right balance differs by use case: sanctions screening and patient matching tolerate errors very differently from marketing.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The two errors, false merges and missed matches, are not equally costly, so the right threshold depends on the use case.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "jon.smith@example.net",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Case, spacing and punctuation",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The “1–10–100 rule” is often used to argue the cost case: roughly $1 to prevent a bad record, $10 to fix it later, $100 to live with it (",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Profile the sources, then standardise: parse names and addresses into components, normalise case and punctuation, convert phones to one format, expand abbreviations and map nicknames (“Jon” to “Jonathan”). Preparation raises match quality, but don’t destroy the originals, which you need for display and audit.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Resolves cases attributes alone cannot",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "A worked example (illustrative)",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Precision is the share of declared matches that are correct (TP/(TP+FP)). Recall is the share of true matches you found (TP/(TP+FN)). F1 is their harmonic mean. Example: a run declares 1,000 matching pairs and 950 are right, while there were 1,250 true pairs. Precision is 95%, recall is 76% and F1 is about 0.84.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Pew found healthcare institutions tend to err toward avoiding false merges, so failure to link a patient’s own records is the more common problem. In sanctions screening a missed match is the costly error, while false positives burden analysts. In marketing a missed duplicate is usually minor. Set thresholds per use case.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "resolves a record as it arrives, for example at sign-up or transaction time. Most organisations need a batch-resolved base plus incremental or real-time updates against it. See",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Entity resolution use cases",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The number of rules grows without bound. New sources, formats and volumes force constant updates, and corner cases still slip through.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Set thresholds per use case, not globally.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "It depends on the data, the method and where you set the threshold. Measure precision and recall on a labelled sample, and expect to trade one against the other. The right balance differs by use case: sanctions screening and patient matching tolerate errors very differently from marketing.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Principled, interpretable, can estimate without labels",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For each field, estimate two probabilities:",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "You rarely have a labelled answer key, and Pew found the same in healthcare. Estimate precision by reviewing a random sample of declared matches, and estimate recall by sampling across score bands or seeding known duplicates.",
-    "url": "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 17,
+ "new_this_run": {},
+ "runs": 18,
  "first_researched_at": "2026-11-06T02:49:43.828832+00:00"
 }

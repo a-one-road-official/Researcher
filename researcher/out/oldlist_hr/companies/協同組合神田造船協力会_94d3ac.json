@@ -1,0 +1,520 @@
+{
+ "name": "協同組合神田造船協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T00:17:11.609326+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "〃 岸本 武司 新日本海重工業協力事業協同組合 理事長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 吉村 清政 旭洋造船株式会社協力会 会 長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 中島 豊喜 福岡造船株式会社長崎協力会 会 長",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〃 鶴田 威 南日本造船協力事業協同組合 理 事",
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "～主催 一般社団法人 日本造船協力事業者団体連合会～",
+    "url": "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※その他、ご質問等ございましたら、 （一社）日本造船協力事業者団体連合会 事務局まで",
+    "url": "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〒105‐0001 東京都港区虎ノ門 1－11－2 日本財団第二ビル",
+    "url": "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(一社)日本造船協力事業者団体連合会 業務部",
+    "url": "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "口座名：一般社団法人日本造船協力事業者団体連合会 一般会計口",
+    "url": "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "広島県呉市川尻町東２丁目１４番２１号株式会社神田造船所内",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1240005006315",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail:kojima@nichizou.or.jp",
+    "url": "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "協同組合神田造船協力会 ｜法人番号 1240005006315｜広島県 ... — 協同組合神田造船協力会 ｜法人番号 1240005006315｜広島県 ... 法律人 LawPlayer https://lawplayer.com > 日本法令検索 > 法人情報",
+    "url": "https://lawplayer.com/jp/company/1240005006315",
+    "pass": 3
+   },
+   {
+    "quote": "協同組合神田造船協力会 （閉鎖） | 1240005006315 — 協同組合神田造船協力会 （閉鎖） | 1240005006315 info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1240005006315",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://lawplayer.com/jp/company/1240005006315",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1240005006315",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuneishi.co.jp/kure/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koyokure.mhlw.go.jp/files/1115/4882/1762/workure2019_P-06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://koyo-world.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pira.or.jp/member.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://drive.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/drive/my-drive?hl%3Dpl&followup=https://drive.google.com/drive/my-drive?hl%3Dpl&hl=pl&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-2095298192:1796429947691890",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/drive/home?hl%3Dja&followup=https://drive.google.com/drive/home?hl%3Dja&hl=ja&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1188821912:1796429948671887",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://drive.google.com/drive/folders/0Bz9C0ysJZ7PnMGZKeWcybUpXWGM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stlfinder.com/3dmodels/dewalt-battery-case/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.printables.com/model/104283-dewalt-battery-holder",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.printables.com/model/60829-dewalt-battery-holder",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yeggi.com/q/dewalt+battery+holder/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WhatsApp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whatsapp.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://web.whatsapp.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.whatsapp.com/download",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stackoverflow.com/questions/5023602/facebook-share-link-can-you-customize-the-message-body-text",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://stackoverflow.com/questions/37001004/facebook-login-message-url-blocked-this-redirect-failed-because-the-redirect",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.paypal-community.com/t5/Disputes-and-Limitations/Facebook-messenger-scam/td-p/1742765",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "協同組合神田造船協力会",
+   "results": [
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1240005006315",
+    "https://lawplayer.com/jp/company/1240005006315",
+    "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_h26_02.pdf",
+    "https://www.instagram.com/zosen_chan/",
+    "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "https://www.adv-coop.com/about.html",
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "株式会社協同組合神田造船協力会",
+   "results": [
+    "https://lawplayer.com/jp/company/1240005006315",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1240005006315",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://www.nikkei.com/article/DGXZQOCC207C00Q2A120C2000000/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_h26_02.pdf",
+    "https://irbank.net/mynumber/pref/34?c=34202&z=7372607",
+    "https://www.city.kure.lg.jp/soshiki/40/nittetunisshin.html",
+    "http://ns.jsea.or.jp/StatisticsJ/Membpage.htm",
+    "https://www.nikkei.com/article/DGXZQOCC3184X0R30C21A5000000/",
+    "https://www.theguardian.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 39
+  },
+  {
+   "query": "協同組合神田造船協力会 株式会社",
+   "results": [
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1240005006315",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://lawplayer.com/jp/company/1240005006315",
+    "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A098-41452.pdf",
+    "https://www.cajs.or.jp/companies/",
+    "https://www.adv-coop.com/about.html",
+    "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_h26_02.pdf",
+    "https://sajn.or.jp/membership/",
+    "https://m.imdb.com/title/tt3393786"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 39
+  },
+  {
+   "query": "協同組合神田造船協力会 日本 導入",
+   "results": [
+    "https://lawplayer.com/jp/company/1240005006315",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2017_10.pdf",
+    "https://blog.canpan.info/nichizoukyou/img/E5AE9FE696BDE8A681E9A09825_9.pdf",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1240005006315",
+    "https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/",
+    "https://www.mlit.go.jp/report/press/kaiji05_hh_000337.html",
+    "https://www.jmd.co.jp/article.php?no=22455",
+    "https://www.nikkei.com/article/DGKKZO79606030X20C22A1LCC000/",
+    "http://www.thesaurus.com/",
+    "https://www.thesaurus.com/browse/vulnerability"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "協同組合神田造船協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tsuneishi.co.jp/kure/company/history/",
+    "https://koyokure.mhlw.go.jp/index.php/download_file/view/733/200/",
+    "https://koyo-world.com/company/",
+    "https://www.pira.or.jp/member.html",
+    "https://www.tsuneishi-g.jp/news/press/2022/04/22622/",
+    "https://www.sendaikyo.org/",
+    "https://www.tdb.co.jp/report/bankruptcy/flash/5065/",
+    "https://www.kashimafuto.co.jp/secretariat/dairi/",
+    "https://www.lowes.com/pl/hardwood/hardwood-flooring/on-sale/4294856493-2",
+    "https://www.lowes.com/pl/refrigerators/french-door-refrigerators/on-sale/4294857963-2"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 38
+  },
+  {
+   "query": "協同組合神田造船協力会 Japan",
+   "results": [
+    "https://drive.google.com/",
+    "https://drive.google.com/drive/my-drive?hl=pl",
+    "https://drive.google.com/drive/home?hl=ja",
+    "https://drive.google.com/drive/folders/0Bz9C0ysJZ7PnMGZKeWcybUpXWGM",
+    "https://drive.google.com/drive/my-drive?hl=da",
+    "https://drive.google.com/drive/my-drive?hl=sk",
+    "https://drive.google.com/drive/my-drive?hl=cs",
+    "https://drive.google.com/drive/my-drive?hl=uk",
+    "https://drive.google.com/drive/my-drive?hl=no",
+    "https://drive.google.com/drive/home?hl=ru"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "協同組合神田造船協力会 manufacturing customer case study",
+   "results": [
+    "https://www.stlfinder.com/3dmodels/dewalt-battery-case/",
+    "https://www.printables.com/model/104283-dewalt-battery-holder",
+    "https://www.printables.com/model/60829-dewalt-battery-holder",
+    "https://www.yeggi.com/q/dewalt+battery+holder/",
+    "https://www.thingiverse.com/thing:2839522",
+    "https://makerworld.com/en/more-models/dewalt-battery-holder-3d-print-model-download",
+    "https://makerworld.com/en/models/43123-dewalt-20v-tool-and-battery-mounts",
+    "https://cults3d.com/en/tags/dewalt+battery",
+    "https://www.thingiverse.com/thing:4610821",
+    "https://www.stlfinder.com/3dmodels/20v-dewalt-battery/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "協同組合神田造船協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/WhatsApp",
+    "https://www.whatsapp.com/",
+    "https://web.whatsapp.com/",
+    "https://www.whatsapp.com/download",
+    "https://wa.me/",
+    "https://x.com/WhatsApp",
+    "https://play.google.com/store/apps/details?id=com.whatsapp&hl=en_US",
+    "https://krillion.io/",
+    "https://www.krillion.org/play/",
+    "https://krillion.to/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "協同組合神田造船協力会 founded funding employees revenue",
+   "results": [
+    "https://www.facebook.com/",
+    "https://stackoverflow.com/questions/5023602/facebook-share-link-can-you-customize-the-message-body-text",
+    "https://stackoverflow.com/questions/37001004/facebook-login-message-url-blocked-this-redirect-failed-because-the-redirect",
+    "https://www.paypal-community.com/t5/Disputes-and-Limitations/Facebook-messenger-scam/td-p/1742765",
+    "https://stackoverflow.com/questions/4421921/what-in-the-world-of-facebook-is-rsrc-php",
+    "https://stackoverflow.com/questions/5478702/add-facebook-share-button-to-static-html-page",
+    "https://stackoverflow.com/questions/29429296/responsive-width-facebook-page-plugin",
+    "https://stackoverflow.com/questions/5234651/find-facebook-user-url-to-profile-page-by-known-email-address",
+    "https://stackoverflow.com/questions/5058144/facebook-api-get-all-profile-pictures",
+    "https://stackoverflow.com/questions/23674131/android-facebook-integration-with-invalid-key-hash"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com 協同組合神田造船協力会",
+   "results": [
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com 協同組合神田造船協力会",
+   "results": [
+    "https://www.royalcanin.com/us/dogs/products/vet-products/gastrointestinal-low-fat-+-hydrolyzed-protein-2734",
+    "https://my.royalcanin.com/vet/GILowFat",
+    "https://www.royalcanin.com/us/dogs/products/vet-products/gastrointestinal-low-fat-3932",
+    "https://my.royalcanin.com/vet/GIHydrolyzedprotein",
+    "https://www.chewy.com/royal-canin-veterinary-diet/dp/2184870",
+    "https://www.petsmart.com/dog/food/veterinary-diets/royal-canin-veterinary-diet-multifunction-dry-dog-food---gastrointestinal-low-fat-hydrolyzed-protein-102222.html",
+    "https://www.chewy.com/royal-canin-veterinary-diet-adult/dp/35376",
+    "https://vcahospitals.com/shop/product/royal-canin-canine-gastrointestinal-low-fat-hydrolyzed-protein-dry-dog-food",
+    "https://vcahospitals.com/resources/preventive/pet-nutrition-royalcanin",
+    "https://savma.vetmed.ucdavis.edu/sites/g/files/dgvnsk5966/files/inline-files/Royal-Canin-Quick-Diet-Reference.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 協同組合神田造船協力会",
+   "results": [
+    "https://shop.www.mizuhobank.co.jp/b/mhbk/info/BA339873",
+    "https://zengin.ajtw.net/dbs5.php?abg=0001&abs=492",
+    "https://map.aeonbank.co.jp/aeonbank/spot/detail?code=0000008860"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:facebook.com 協同組合神田造船協力会",
+   "results": [
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "協同組合神田造船協力会 note 社長",
+   "results": [
+    "https://communities.sas.com/t5/SAS-Communities-Library/Tips-and-tricks-when-working-with-dates-in-SAS-Visual-Analytics/ta-p/939574",
+    "https://communities.sas.com/t5/SAS-Programming/compute-age-from-two-dates/td-p/278508",
+    "https://communities.sas.com/t5/SAS-Procedures/Difference-between-Two-date-in-years/td-p/319258",
+    "https://communities.sas.com/t5/SAS-Programming/Correctly-calculating-hours-between-two-times/td-p/555657",
+    "https://communities.sas.com/t5/SAS-Programming/Find-number-of-days-between-two-dates/td-p/879999",
+    "https://communities.sas.com/t5/SAS-Procedures/Dates-and-IF-statements/td-p/7410",
+    "https://communities.sas.com/t5/SAS-Programming/Getting-a-count-for-a-specific-date-range/td-p/506855",
+    "https://communities.sas.com/t5/SAS-Programming/calculated-exact-age-in-years-with-decimal-part/td-p/918945",
+    "https://communities.sas.com/t5/SAS-Programming/SAS-date-parameter-in-pass-through-SQL-statement/td-p/208559",
+    "https://communities.sas.com/t5/SAS-Programming/Difference-between-Two-dates-months/td-p/530243"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "協同組合神田造船協力会 X 投稿",
+   "results": [
+    "https://dfw.cbslocal.com/2021/07/13/texas-democrats-lengthy-stay-state-gop-arrest-warrants/",
+    "https://www.reddit.com/r/CryptoCurrency/comments/zsnwbw/since_you_all_love_predictions_i_built_a_trading/",
+    "https://www.reddit.com/r/WallStreetBetsCrypto/",
+    "https://www.reddit.com/r/ETFs/comments/195kndr/thoughts_on_new_ishares_bitcoin_trust_ibit/",
+    "https://www.reddit.com/r/Bitcoin/comments/1cc3qhf/the_bitcoin_power_law/",
+    "https://www.reddit.com/r/phinvest/comments/14z5884/planning_to_buy_bitcoin/",
+    "https://www.reddit.com/r/BitcoinBeginners/comments/oe10kk/how_do_i_use_bitcoin_to_buy_things/",
+    "https://www.reddit.com/r/kaspa/",
+    "https://www.reddit.com/r/EscapefromTarkov/comments/bozzeq/what_should_i_sell_my_bitcoin_for/",
+    "https://www.reddit.com/r/Bitcoin/comments/1r7447/forum_post_by_satoshi_nakamoto_from_february_11/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "name": "Atling Steady Rest",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T00:39:21.430943+00:00",
+ "official_url": "https://www.atling.com/steady-rests/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Atling Steady Rests | Precision for Turning Machines",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Both alternatives provide a compact steady rest with the high accuracy needed for a better finish of the workpiece.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Each of our steady rest product series comes with its own special advantages. For example, all of our standard models come with a gripping range from 6 to 870 millimeters. If needed, our standard models can be delivered with brackets and adapter plates to support installation in most machines. If you use Atling Zero Point Clamping Brackets, you’ll reduce setup time from hours to minutes.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Atling hydraulic steady rests are self-centering and precise",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Extra open arm without compromising size and gripping range",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "You can learn more about the special advantages for each steady rest product series in",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineered in Sweden for durability and precision",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Atling steady rests are Swedish-made products, manufactured from high-strength cast iron with all moveable parts hardened. Atling hydraulic steady rests are known worldwide for their durability, accuracy, and innovative design. Built with uncompromising quality standards, they provide reliable support in even the most demanding machining environments.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "With their compact design, Atling self-centering steady rests make it possible to install a hydraulic solution even in applications where space is limited. Fully self-centering and hydraulically operated, they ensure precise positioning of the workpiece, reduce setup time, minimize operator error, and deliver consistent repeatability in production.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "A steady rest is a device used to support long or slender workpieces during turning operations. In modern CNC machining, a steady rest is essential for stabilizing the workpiece, preventing deflection and vibration, which ensures precision and surface finish quality.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Selecting the appropriate steady rest for CNC/lathes depends on factors such as:",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Required precision and rigidity.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Selecting the right steady rest is critical for optimizing your CNC machining process. The choice depends on the workpiece length, the required precision, and the level of automation in your production. There are several types of steady rests designed for different turning applications:",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Use hydraulic actuation for fast, precise, and repeatable clamping.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, Atling offers models designed to fit other brands’ hole patterns, ensuring compatibility with various lathe and turning machines. Atling also offers custom-made steady rests, precision-engineered to fit perfectly on your specific machine tool. Please refer to our product specifications or contact our support team for more details.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine-tuning the centering should be performed during setup for each new workpiece diameter. Always follow the Atling technical manual for best practices.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Atling products are available through our network of authorized distributors. Please visit",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Both alternatives provide a compact steady rest with the high accuracy needed for a better finish of the workpiece.",
+    "url": "https://www.atling.com/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "All our distributors are certified and approved by Atling Steady Rest AB.",
+    "url": "https://www.atling.com/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "https://primetools.at/",
+    "url": "https://www.atling.com/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevotex Hungary Kft.",
+    "url": "https://www.atling.com/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Both alternatives provide a compact steady rest with the high accuracy needed for a better finish of the workpiece.",
+    "url": "https://www.atling.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the start over 70 years ago, a lot has happened. In 1973 we produced our very first",
+    "url": "https://www.atling.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to our rich history and global presence, we have collected solid experience and built expertise on how the industry works. Therefore, our standard products are made to suit most needs, but if you need a customized solution that is no problem, we will manage that as well.",
+    "url": "https://www.atling.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Even though a lot has happened and changed since the start in 1947, the foundation of our production has always been, and will always be, accuracy and high-quality standards. And just like our founder Gunnar Atling, we always want to improve our product to stay ahead of our competitors. Thanks to our never-ending curiosity, we continue to develop our business together with our customers.",
+    "url": "https://www.atling.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Lifting threads (mm) X6 - - - M16 M16 M16 M16 M20 M20 M20 M20 M24 M30",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Max operating pressure (bar) 25 60 60 70 70 70 70 70 60 60 60 60 60",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Min operating pressure - 10 bar",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Lifting threads (mm) X6 M16 M16 M16 M16 M20 M20 M20 M20 M24 M30",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Max operating pressure (bar) 70 70 70 70 70 60 60 60 60 60",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Min operating pressure - 20 bar",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Lifting threads (mm) X6 M16 M16 M20",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Max operating pressure (bar) 70 70 70",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Lifting threads (mm) X6 - - - M16",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Max operating pressure (bar) 15 30 30 30",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "» Rubber Rollers » Wide Rollers » Diamond Pads",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "workpiece. Its spring function",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Eccentric roller pins on the arms provides a quick",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The parts of the Atling steady rest is manufactured out of high-strength cast iron and all movable parts has been hardened. Manufacturing and assembling is made in our own factory which makes it possible for us to have a good overview and control of the production.",
+    "url": "https://www.rautgroupindia.com/steady_rest.html",
+    "pass": 3
+   },
+   {
+    "quote": "Mr Sandip is a joy to work with. He always goes above and beyond and we have never got any problems with their units. They sell a solid, quality product with great technical and sales support",
+    "url": "https://www.rautgroupindia.com/steady_rest.html",
+    "pass": 3
+   },
+   {
+    "quote": "Take some time sharing this project for the well being of its development.",
+    "url": "https://www.rautgroupindia.com/steady_rest.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us to discuss how we can help you to optimise your turning machines.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to discuss how we can help you to optimise your turning machines.",
+    "url": "https://www.atling.com/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to discuss how we can help you to optimise your turning machines.",
+    "url": "https://www.atling.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Serkide Polígono Industrial de Itziar",
+    "url": "https://www.atling.com/resellers/",
+    "pass": 1
+   },
+   {
+    "quote": "The parts of the Atling steady rest is manufactured out of high-strength cast iron and all movable parts has been hardened. Manufacturing and assembling is made in our own factory which makes it possible for us to have a good overview and control of the production.",
+    "url": "https://www.rautgroupindia.com/steady_rest.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Atling Steady Rests: Precision Solutions for Lathes — Explore Atling's self-centering hydraulic steady rests for lathe machines. Achieve top accuracy and surface finish with our compact and efficient solutions.",
+    "url": "https://www.atling.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Atling Steady Rests | Precision for Turning Machines — Discover Atling's Steady Rests for lathes and turning machines. Improve accuracy and reduce setup time with zero-point clamping brackets.",
+    "url": "https://www.atling.com/steady-rests/",
+    "pass": 3
+   },
+   {
+    "quote": "Atling Steady Rest (@atlingsteadies) • Instagram photos and ...Atling Steady Rest AB - LinkedInATLING振れ止めAtling | Ockelbo - FacebookSteady Rest - rautgroupindia.com — 394 Followers, 104 Following, 216 Posts - Atling Steady Rest (@atlingsteadies) on Instagram: \"Swedish manufacturer of high quality self centering steady rests\" Atling Steady Rest AB | 914 followers on LinkedIn. Swedish manufacturer o",
+    "url": "https://www.instagram.com/atlingsteadies/",
+    "pass": 3
+   },
+   {
+    "quote": "Atling Steady Rest AB - LinkedIn — Atling Steady Rest AB | 914 followers on LinkedIn. Swedish manufacturer of compact high quality self-centering steady rests | The Atling Steady Rest is carefully designed to fit a wide range of ...",
+    "url": "https://www.linkedin.com/company/atling-steadyrest-ab",
+    "pass": 3
+   },
+   {
+    "quote": "ATLING 振れ止め | 商品情報｜株式会社キャプテンインダストリーズATLING STEADY - spintechtools.comATLING振れ止めTHE NEXT GENERATION SELF CENTERING STEADY RESTSATLING STEADY RESTS — AXシリーズ：標準モデル ATLING振れ止めの、スタンダードモデルです。 今まではサイズ４以上にしか存在しなかった内部シリンダモデルに、サイズ３の内部シリンダモデル「AX3I」を製品バリエーションに追加しました。 ミニブースター内蔵 ASシリーズ：取付互換モデル AXシリーズはコンパクトなハウジングを持つので、一部のサイズではブラケットへの取付け穴の位置が他社製と互換性がありません。これを補うため、サイズ 6, 7, 8 についてハウジングを大型化して互換性を持たせたモデルをラインナップしています",
+    "url": "https://www.capind.co.jp/product/detail.php?id=129",
+    "pass": 3
+   },
+   {
+    "quote": "STEADY REST - rautgroupindia.com — The parts of the Atling steady rest is manufactured out of high-strength cast iron and all movable parts has been hardened. Manufacturing and assembling is made in our own factory which makes it possible for us to have a good overview and control of the production.",
+    "url": "https://www.rautgroupindia.com/steady_rest.html",
+    "pass": 3
+   },
+   {
+    "quote": "ATLING STEADY RESTS - prokcssmedia.blob.core.windows.net — The ZPC-Bracket provides fast mounting/ dismounting of steady rests, with repeatability of 2.5μ, in any turning machine. The steady rest is placed in the same position, every time it's clamped and doesn't have to be re-adjusted. » Zero Point Clamping",
+    "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hb5/h46/9840782934046/ATLING+CATALOGUE+DE+LUNETTES+DE+TOUR.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ATLING STEADY REST - brownandholmes.co.uk — Brackets and Fastenings Adapted to customer specifications Customized for any machine model Made by Atling’s mechanical design team",
+    "url": "https://www.brownandholmes.co.uk/wp-content/uploads/Atling-Presentation-2022-11-11.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Atling Steady Rest – a Swedish success story — May 11, 2026 · In 2026, more than 10.000 steady rests have been delivered to customers all over the world. The firm ambition is to expand significantly under the new company, focusing entirely on these products. Atling Steady Rest AB was founded in 2024. Keywords on why users prefer Atling Steady Rests are as valid today as they were in the very begin",
+    "url": "https://www.atling.com/4998/",
+    "pass": 3
+   },
+   {
+    "quote": "Atling - Crunchbase Company Profile & FundingAtling Steady Rest AB - Ockelbo - Bokslut - allabolag.seAtling Steady Rest AB i Ockelbo (559474-0358) - Merinfo.se — Atling is a manufacturer and distributor of self-centering steady rest products for the machining industry. Se bokslut för Atling Steady Rest AB. Uppgifter från resultaträkning och balansräkning. Se omsättning, årsresultat, eget kapital o",
+    "url": "https://www.crunchbase.com/organization/atling",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Air barrier connection",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "X2 - Air barrier connection - G1/8\"",
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Atling Steady Rest (@Atlingsteadies) / Posts / X May 9, 2018 · Atling Steady Rest (@Atlingsteadies) - Posts - Swedish manufacturer of high quality self centering steady rests for industrial applications. | X (formerly Twitter)",
+    "url": "https://x.com/Atlingsteadies",
+    "pass": 3
+   },
+   {
+    "quote": "\"#steadyrest\" - Results on X | Live Posts & Updates 💬0 🔄1 🤍4 0 📎 Atling Steady RestAtlingsteadies Sep 3 Come visit us at the @imtschicago exhibition next week! 🇺🇸We will for instance display a prototype of our new servo driven steady rest for the first time! ⚠️ You'll find us together with our American distributor Spintech tools #IMTS2018 #atling #steadyrest 💬0 🔄0 ...",
+    "url": "https://x.com/hashtag/steadyrest",
+    "pass": 3
+   },
+   {
+    "quote": "Brown and Holmes (@brownandholmes) / Posts / X Jan 7, 2015 · Atling Steadyrest This video showcases all the advantages the Atling Steady Rest range has over it's competitors.A compact solution, giving greater clamping range for a smalle...",
+    "url": "https://x.com/brownandholmes",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Atling Steady Rest AB - LinkedIn The Atling Steady Rest is carefully designed to fit a wide range of industrial sectors and to safely hold and center workpieces when exact precision is required. Thanks to the technical solution ...",
+    "url": "https://www.linkedin.com/company/atling-steadyrest-ab",
+    "pass": 3
+   },
+   {
+    "quote": "Atling steady rests are designed to combine three things ... Atling steady rests are designed to combine three things: high precision, easy maintenance and cost efficiency. One example: coolant through the gripper arms comes as standard. 🔹 It reduces the ...",
+    "url": "https://www.linkedin.com/posts/atling-steadyrest-ab_atling-steady-rests-are-designed-to-combine-activity-7526586167245389825-Gsle",
+    "pass": 3
+   },
+   {
+    "quote": "Peter Lindberg – CEO Atling Steady Rest AB | LinkedInAtling Steady Rest AB’s Post - LinkedInAtling Steady Rest AB - LinkedIn#manufacturing #steadyrest #machining | Atling Steady Rest ABAtling Steady Rest AB on LinkedIn: #manufacturing #atling # ... CEO Atling Steady Rest AB · Erfarenhet: Atling Steady Rest AB · Plats: Gävle · 203 kontakter på LinkedIn. Visa Peter Lindbergs profil på LinkedIn, ett ",
+    "url": "https://se.linkedin.com/in/peter-lindberg-3a677b5",
+    "pass": 3
+   },
+   {
+    "quote": "Atling Steady Rest AB’s Post - LinkedIn Atling Steady Rest is a premium solution designed to overcome these challenges. 𝗘𝘅𝗰𝗲𝗽𝘁𝗶𝗼𝗻𝗮𝗹 𝗴𝗿𝗶𝗽𝗽𝗶𝗻𝗴 𝗿𝗮𝗻𝗴𝗲 - maximum ...",
+    "url": "https://www.linkedin.com/posts/atling-steadyrest-ab_manufacturing-turningmachine-precisionmachining-activity-7470370244155301888-buSM",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Atling | Ockelbo - FacebookAtling - 𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴 𝗔𝘁𝗹𝗶𝗻𝗴 𝗦𝘁𝗲𝗮𝗱𝘆 𝗥𝗲𝘀...Atling - 𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴 𝗔𝘁𝗹𝗶𝗻𝗴 𝗦𝘁𝗲𝗮𝗱𝘆 𝗥𝗲𝘀...Atling - 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁 𝗱𝗲𝘀𝗶𝗴𝗻 𝘄𝗶𝘁𝗵 𝘂𝘀𝗲𝗿 𝗯...Atling Steady Rest LE150-420 - Saws & Blades - Janesville ...Atling Quick Change Steady Rests Let You Turn it Up!Atling - Precision starts with stability ⚙️ The steady rest ... Oct 26, 2026 · Atling und Stiefelmayer werden im September gemeinsam auf",
+    "url": "https://www.facebook.com/atlingsteadies/",
+    "pass": 3
+   },
+   {
+    "quote": "Atling - 𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴 𝗔𝘁𝗹𝗶𝗻𝗴 𝗦𝘁𝗲𝗮𝗱𝘆 𝗥𝗲𝘀... Jun 10, 2026 · Atling steady rests are designed to combine three things: high precision, easy maintenance and cost efficiency. One example: coolant through the gripper arms comes as standard. 🔹 It reduces the thermal load on the bearings, which in many cases extends bearing life by up to 50%. That is a significant saving over the lifetime of the steady res",
+    "url": "https://www.facebook.com/atlingsteadies/posts/𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁-𝗮-𝗽𝗿𝗲𝗺𝗶𝘂𝗺-𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻-𝗳𝗼𝗿-𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻-𝗺𝗮𝗰𝗵𝗶𝗻𝗶𝗻𝗴achievi/1489110826346769/",
+    "pass": 3
+   },
+   {
+    "quote": "Atling - 𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴 𝗔𝘁𝗹𝗶𝗻𝗴 𝗦𝘁𝗲𝗮𝗱𝘆 𝗥𝗲𝘀... Jun 10, 2026 · The expansion of the Atling Steady Rest AB network is progressing. We are happy to announce that we have entered a partnership with the Slovakian company SK Tools (www. sktools.sk) based in Bratislava. The company was established in 2014 and is well known for its high competence in the field of metal cutting and is a trusted partner within t",
+    "url": "https://www.facebook.com/atlingsteadies/photos/𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁-𝗮-𝗽𝗿𝗲𝗺𝗶𝘂𝗺-𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻-𝗳𝗼𝗿-𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻-𝗺𝗮𝗰𝗵𝗶𝗻𝗶𝗻𝗴achievi/1489110589680126/",
+    "pass": 3
+   },
+   {
+    "quote": "Atling - 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁 𝗱𝗲𝘀𝗶𝗴𝗻 𝘄𝗶𝘁𝗵 𝘂𝘀𝗲𝗿 𝗯... Mar 30, 2026 · Atling Steady Rest has served the global manufacturing industry since 1973. Read more about Atling Steady Rest at www.atling.com | Facebook Atling Mar 30 · Photos 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁 𝗱𝗲𝘀𝗶𝗴𝗻 𝘄𝗶𝘁𝗵 𝘂𝘀𝗲𝗿 𝗯𝗲𝗻𝗲𝗳𝗶𝘁𝘀 𝗶𝗻 𝗳𝗼𝗰𝘂𝘀.",
+    "url": "https://www.facebook.com/atlingsteadies/photos/𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁-𝗱𝗲𝘀𝗶𝗴𝗻-𝘄𝗶𝘁𝗵-𝘂𝘀𝗲𝗿-𝗯𝗲𝗻𝗲𝗳𝗶𝘁𝘀-𝗶𝗻-𝗳𝗼𝗰𝘂𝘀-𝗧𝗵𝗶𝘀-𝗶𝘀-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁the-uni/1429778025613383/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.atling.com/steady-rests/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atling.com/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atling.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.capind.co.jp/pdf/press/20170720_atling_steady_rest.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.capind.co.jp/product/detail.php?id=129",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/atlingsteadies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/atling-steadyrest-ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.capind.co.jp/product/detail.php?id=129",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rautgroupindia.com/steady_rest.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prokcssmedia.blob.core.windows.net/sys-master-images/hb5/h46/9840782934046/ATLING+CATALOGUE+DE+LUNETTES+DE+TOUR.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/en/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/atling-profile_b448f9f0fce67d64",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/atling-profile_b735763ec4287f0b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Atlingsteadies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/steadyrest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/brownandholmes",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/atling-steadyrest-ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/atling-steadyrest-ab_atling-steady-rests-are-designed-to-combine-activity-7526586167245389825-Gsle",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/in/peter-lindberg-3a677b5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/atling-steadyrest-ab_manufacturing-turningmachine-precisionmachining-activity-7470370244155301888-buSM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/atlingsteadies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/atlingsteadies/posts/𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁-𝗮-𝗽𝗿𝗲𝗺𝗶𝘂𝗺-𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻-𝗳𝗼𝗿-𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻-𝗺𝗮𝗰𝗵𝗶𝗻𝗶𝗻𝗴achievi/1489110826346769/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/atlingsteadies/photos/𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁-𝗮-𝗽𝗿𝗲𝗺𝗶𝘂𝗺-𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻-𝗳𝗼𝗿-𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻-𝗺𝗮𝗰𝗵𝗶𝗻𝗶𝗻𝗴achievi/1489110589680126/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/atlingsteadies/photos/𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁-𝗱𝗲𝘀𝗶𝗴𝗻-𝘄𝗶𝘁𝗵-𝘂𝘀𝗲𝗿-𝗯𝗲𝗻𝗲𝗳𝗶𝘁𝘀-𝗶𝗻-𝗳𝗼𝗰𝘂𝘀-𝗧𝗵𝗶𝘀-𝗶𝘀-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁the-uni/1429778025613383/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Atlingsteadies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Atling Steady Rest 日本 導入",
+   "results": [
+    "https://www.capind.co.jp/pdf/press/20170720_atling_steady_rest.pdf",
+    "https://www.atling.com/",
+    "https://www.atling.com/steady-rests/",
+    "https://www.capind.co.jp/product/detail.php?id=129",
+    "https://www.atpress.ne.jp/news/133620",
+    "https://newscast.jp/smart/news/0473389",
+    "https://www.linkedin.com/posts/atling-steadyrest-ab_were-up-and-running-at-jimtof-in-tokyo-activity-7520407678410674176-BdOy"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Atling Steady Rest 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.atling.com/resellers/",
+    "https://www.atling.com/",
+    "https://www.instagram.com/atlingsteadies/",
+    "https://www.linkedin.com/company/atling-steadyrest-ab",
+    "https://www.capind.co.jp/pdf/press/20170720_atling_steady_rest.pdf",
+    "https://www.facebook.com/atlingsteadies/",
+    "https://www.rautgroupindia.com/steady_rest.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Atling Steady Rest Japan",
+   "results": [
+    "https://www.atling.com/steady-rests/",
+    "https://www.atling.com/",
+    "https://www.capind.co.jp/product/detail.php?id=129",
+    "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "https://www.capind.co.jp/pdf/press/20170720_atling_steady_rest.pdf",
+    "https://spintechtools.com/wp-content/uploads/ATLING-Catalog-web.pdf",
+    "https://prokcssmedia.blob.core.windows.net/sys-master-images/hb5/h46/9840782934046/ATLING+CATALOGUE+DE+LUNETTES+DE+TOUR.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Atling Steady Rest manufacturing customer case study",
+   "results": [
+    "https://www.atling.com/",
+    "https://www.atling.com/steady-rests/",
+    "https://www.rautgroupindia.com/steady_rest.html",
+    "https://prokcssmedia.blob.core.windows.net/sys-master-images/hb5/h46/9840782934046/ATLING+CATALOGUE+DE+LUNETTES+DE+TOUR.pdf",
+    "https://www.brownandholmes.co.uk/wp-content/uploads/Atling-Presentation-2022-11-11.pdf",
+    "https://www.rautgroupindia.com/downloads/work-holding-system/steady-rest/steady-rest-AXI-ASI.pdf",
+    "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Atling Steady Rest white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.hpe.com/us/en/partners/partner-ready-vantage.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.broadcom.com/how-to-buy/partner-distributor-lookup"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Atling Steady Rest founded funding employees revenue",
+   "results": [
+    "https://www.atling.com/",
+    "https://rocketreach.co/atling-profile_b448f9f0fce67d64",
+    "https://rocketreach.co/atling-profile_b735763ec4287f0b",
+    "https://www.atling.com/4998/",
+    "https://www.crunchbase.com/organization/atling",
+    "https://www.allabolag.se/bokslut/atling-steady-rest-ab/ockelbo/maskinförnödenheter/2KIYPAEI5YG68",
+    "https://www.merinfo.se/foretag/Atling-Steady-Rest-AB-5594740358/2kiypae-2f4pc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Atling Steady Rest",
+   "results": [
+    "https://note.com/flat9_yuki",
+    "https://note.com/brave_raven4464",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Atling Steady Rest",
+   "results": [
+    "https://x.com/Atlingsteadies",
+    "https://x.com/hashtag/steadyrest",
+    "https://x.com/brownandholmes",
+    "https://x.com/c4tling_",
+    "https://x.com/financialjuice/status/2125584492031365477",
+    "https://x.com/geenstijl/status/2119489145479311654",
+    "https://x.com/Floor_Doppen/status/2120584501227094114"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Atling Steady Rest",
+   "results": [
+    "https://www.linkedin.com/company/atling-steadyrest-ab",
+    "https://www.linkedin.com/posts/atling-steadyrest-ab_atling-steady-rests-are-designed-to-combine-activity-7526586167245389825-Gsle",
+    "https://se.linkedin.com/in/peter-lindberg-3a677b5",
+    "https://www.linkedin.com/posts/atling-steadyrest-ab_manufacturing-turningmachine-precisionmachining-activity-7470370244155301888-buSM",
+    "https://www.linkedin.com/posts/atling-steadyrest-ab_atling-steadyrest-machining-activity-7430151784825786368-27mP",
+    "https://www.linkedin.com/posts/atling-steadyrest-ab_manufacturing-steadyrest-machining-activity-7444269682666283008-Egkb",
+    "https://www.linkedin.com/posts/atling-steadyrest-ab_manufacturing-atling-steadyrest-activity-7229757418954489856-blMD"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Atling Steady Rest",
+   "results": [
+    "https://www.facebook.com/atlingsteadies/",
+    "https://www.facebook.com/atlingsteadies/posts/𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁-𝗮-𝗽𝗿𝗲𝗺𝗶𝘂𝗺-𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻-𝗳𝗼𝗿-𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻-𝗺𝗮𝗰𝗵𝗶𝗻𝗶𝗻𝗴achievi/1489110826346769/",
+    "https://www.facebook.com/atlingsteadies/photos/𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁-𝗮-𝗽𝗿𝗲𝗺𝗶𝘂𝗺-𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻-𝗳𝗼𝗿-𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻-𝗺𝗮𝗰𝗵𝗶𝗻𝗶𝗻𝗴achievi/1489110589680126/",
+    "https://www.facebook.com/atlingsteadies/photos/𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁-𝗱𝗲𝘀𝗶𝗴𝗻-𝘄𝗶𝘁𝗵-𝘂𝘀𝗲𝗿-𝗯𝗲𝗻𝗲𝗳𝗶𝘁𝘀-𝗶𝗻-𝗳𝗼𝗰𝘂𝘀-𝗧𝗵𝗶𝘀-𝗶𝘀-𝗔𝘁𝗹𝗶𝗻𝗴-𝗦𝘁𝗲𝗮𝗱𝘆-𝗥𝗲𝘀𝘁the-uni/1429778025613383/",
+    "https://www.facebook.com/marketplace/item/1692525961932541/",
+    "https://www.facebook.com/LMCWorkholding/videos/atling-quick-change-steady-rests-let-you-turn-it-up/928355378688461/",
+    "https://www.facebook.com/atlingsteadies/photos/precision-starts-with-stability-️the-steady-rest-is-a-key-component-in-precision/1368391688418684/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Atling Steady Rest note 社長",
+   "results": [
+    "https://www.atling.com/",
+    "https://www.atling.com/steady-rests/",
+    "https://prokcssmedia.blob.core.windows.net/sys-master-images/hb5/h46/9840782934046/ATLING+CATALOGUE+DE+LUNETTES+DE+TOUR.pdf",
+    "https://manualzz.com/doc/7536903/atling-axi---asi-ax1e--ax2e--ax3e--ax4e--ax4i--ax5e--ax5i...",
+    "https://spintechtools.com/wp-content/uploads/Atling-Brochure-web.pdf",
+    "https://www.rautgroupindia.com/downloads/work-holding-system/steady-rest/steady-rest-AXI-ASI.pdf",
+    "https://www.fts-forever.com.tw/pdf/ATLING02.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Atling Steady Rest X 投稿",
+   "results": [
+    "https://x.com/Atlingsteadies",
+    "https://www.atling.com/",
+    "https://www.atling.com/steady-rests/",
+    "https://www.atling.com/wp-content/uploads/2024/10/Atling_Broschyr_Digital_V3.4D.pdf",
+    "https://www.instagram.com/p/DYP3zvjloqs/",
+    "https://www.atling.com/wp-content/uploads/2025/02/AXE-ASE-ANE-AXI-ASI_Version-2.1-ENG_250214.pdf",
+    "https://www.atling.com/maskiner/atling-steady-rest-with-internal-cylinder/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

@@ -1,0 +1,409 @@
+{
+ "name": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-05T00:09:25.458656+00:00",
+ "official_url": "https://www.addvalue.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AddValue Eklemeli İmalat is a leading engineering firm dedicated to the full adoption and seamless integration of additive manufacturing systems—commonly known as 3D printing and machining machines like lathes and milling machines—across diverse industries. With a focus on metal additive manufacturing and machining systems,",
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "AddValue is Turkey's trusted partner for CNC lathe and milling machine sales and integration. With a comprehensive machine portfolio under the EMCO and Asia CNC brands, we serve every scale of production — from small workshops to large industrial facilities.",
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond machine sales, we ensure maximum performance from your equipment through installation, commissioning, operator training, and periodic maintenance services. Metal additive manufacturing systems and autonomous cleaning robots round out our product range, but CNC solutions are at the core of what we do.",
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AddValue Eklemeli İmalat is a leading engineering firm dedicated to the full adoption and seamless integration of additive manufacturing systems—commonly known as 3D printing and machining machines like lathes and milling machines—across diverse industries. With a focus on metal additive manufacturing and machining systems,",
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "AddValue is Turkey's trusted partner for CNC lathe and milling machine sales and integration. With a comprehensive machine portfolio under the EMCO and Asia CNC brands, we serve every scale of production — from small workshops to large industrial facilities.",
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond machine sales, we ensure maximum performance from your equipment through installation, commissioning, operator training, and periodic maintenance services. Metal additive manufacturing systems and autonomous cleaning robots round out our product range, but CNC solutions are at the core of what we do.",
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.addvalue.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addvalue.com.tr/blog/1/metal-eklemeli-imalat-devi-blt---bright-laser-technologies-firmasinin-partnerligi-yeni-olusumumuz-ile-devam-ediyor",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tr.linkedin.com/company/addvaluetr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kawasakirobotics.com/asia-oceania/partner/k-addon-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/addvaluetr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://portal.brexa-tech.jp/node/2916",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://addvalue.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/addvaluetr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://addvalue.com.tr/EN/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/addvaluetr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://addvalue.com.tr/EN/kategori/2/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://motioncontrolsrobotics.com/about/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawasakirobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://addvalue.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/addvaluetr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://app.partstech.com/add-supplier",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kp.idef.com.tr/files/catalog-new-en.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://idex.org.tr/upload/files/68148dcbaa212.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.foundry-planet.com/fileadmin/redakteur/pdf-dateien/Foundry_Magazine-Turkey_2022-neu.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI 日本 導入",
+   "results": [
+    "https://tr.linkedin.com/company/addvaluetr",
+    "https://kawasakirobotics.com/asia-oceania/partner/k-addon-partners/",
+    "https://www.facebook.com/addvaluetr/",
+    "https://portal.brexa-tech.jp/node/2916",
+    "https://adaxis.eu/partners/",
+    "https://www.addrobox.com/specifications",
+    "https://addverb.com/",
+    "https://tr.linkedin.com/in/mustafa-oncel-mba-95379829",
+    "https://plus-automation.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://addvalue.com.tr/",
+    "https://tr.linkedin.com/company/addvaluetr",
+    "https://www.maktekfuari.com/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/addvaluetr/",
+    "https://sahaexpo.com/katilimci/addvalue",
+    "https://addvalue.com.tr/iletisim.php",
+    "https://www.instagram.com/addvalue_tr/",
+    "https://kawasakirobotics.com/k-addon-partners/",
+    "https://www.emis.com/php/company-profile/TR/Addvalue_Eklemeli_Imalat_Ve_Makina_Robot_Sistemleri_San_Ve_Tic_Ltd_Sti_en_17499573.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://addvalue.com.tr/EN/",
+    "https://tr.linkedin.com/company/addvaluetr",
+    "https://addvalue.com.tr/EN/kategori/2/industries",
+    "https://www.facebook.com/addvaluetr/",
+    "https://www.instagram.com/addvalue_tr/",
+    "https://sahaexpo.com/katilimci/addvalue",
+    "https://addvalue.com.tr/",
+    "https://www.maktekfuari.com/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Addvalue_Eklemeli_Imalat_Ve_Makina_Robot_Sistemleri_San_Ve_Tic_Ltd_Sti_en_17499573.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI manufacturing customer case study",
+   "results": [
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://appliedmfg.com/case-studies/",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://www.motoman.com/en-us/about/media-center/case-studies",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.automate.org/robotics/case-studies/toolcraft-case-study-the-first-production-line-for",
+    "https://www.kuka.com/en-us/industries/solutions-database",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9604G9o3GAqvSc2kjgQi-ahEpCYSZ4nnRXYiabrnGaoXHiPtVsNt"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI white label OR reseller OR partner program",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://addvalue.com.tr/",
+    "https://tr.linkedin.com/company/addvaluetr",
+    "https://app.partstech.com/add-supplier",
+    "https://revagency.net/apx/resources/supplier-resources/",
+    "https://www.maktekfuari.com/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/addvaluetr/",
+    "https://addupsolutions.com/company/partners/",
+    "https://tezmaksanrobotics.com/group-companies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI founded funding employees revenue",
+   "results": [
+    "https://kp.idef.com.tr/files/catalog-new-en.pdf",
+    "https://idex.org.tr/upload/files/68148dcbaa212.pdf",
+    "https://www.foundry-planet.com/fileadmin/redakteur/pdf-dateien/Foundry_Magazine-Turkey_2022-neu.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:note.com ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [
+    "https://note.com/satellite_tombo/n/n26e7cc44356e",
+    "https://note.com/satellite_tombo/n/nc01143934858",
+    "https://note.com/shi3zblog/n/n1abc371fac21",
+    "https://note.com/srmy_tcg/n/ned3d176688b2",
+    "https://note.com/2ch3ch/n/n4b6170083c78",
+    "https://note.com/m_3721_mori/n/nd055ba82705a",
+    "https://note.com/hinomaru_2025/n/nb874eec7e8a1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [
+    "https://x.com/ssysfakb/status/2097639282290614612",
+    "https://jf.x.com/images/media-preview/2101408417487446447",
+    "https://jf.x.com/images/media-preview/2098311458090287387",
+    "https://x.com/n1robot",
+    "https://x.com/SavunmaAkademi/status/2093307388040245283",
+    "https://jf.x.com/images/media-preview/2105674429464477705",
+    "https://x.com/PiyasaTturkiye/status/2095232621303226593"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [
+    "https://tr.linkedin.com/company/addvaluetr",
+    "https://tr.linkedin.com/in/mustafa-oncel-mba-95379829",
+    "https://www.linkedin.com/posts/addvaluetr_formnext-where-ideas-take-shape-de-bright-activity-7128520792417435648-bPCT",
+    "https://tr.linkedin.com/posts/addvaluetr_eklemeliimalat-additivemanufacturing-katmanliimalat-activity-7118457385655910400-Xzbk",
+    "https://tr.linkedin.com/posts/addvaluetr_3dmetalyaz%C4%B1c%C4%B1-h%C4%B1zl%C4%B1prototipleme-eklemeliimalat-activity-7386686362369953792-f9Lb",
+    "https://tr.linkedin.com/posts/addvaluetr_additive-eklemeli-activity-7374799732650631168-KOu-",
+    "https://ng.linkedin.com/company/addverb?trk=public_profile_experience-item_profile-section-card_subtitle-click",
+    "https://www.linkedin.com/company/additec",
+    "https://tr.linkedin.com/in/tolgahan-kili%C3%A7-b21b30124",
+    "https://www.linkedin.com/company/addman3d"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [
+    "https://www.facebook.com/addvaluetr/",
+    "https://m.facebook.com/addvaluetr/about/",
+    "https://www.facebook.com/Addiblast/",
+    "https://www.facebook.com/61560559543972/reels/",
+    "https://www.facebook.com/additiveinnovators/",
+    "https://www.facebook.com/additiveplus/videos/in-the-world-of-manufacturing-innovation-is-key-by-replacing-traditional-metals/374083814943050/",
+    "https://www.facebook.com/media/set/?set=a.1548388958784533.1073741831.1537384026551693&type=3",
+    "https://www.facebook.com/media/set/?set=a.189307597834376&type=3",
+    "https://www.facebook.com/AddverbTech/",
+    "https://www.facebook.com/additec.net/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI note 社長",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://addvalue.com.tr/",
+    "https://tr.linkedin.com/company/addvaluetr",
+    "https://note.com/startup_now0708/n/ne2b05632590f?hl=en",
+    "https://addverb.com/",
+    "https://cirse-summit.meta-dcr.com/speakers/104910",
+    "https://adeebrobotics.com/company/about/",
+    "https://www.facebook.com/AddverbTech/posts/we-are-delighted-to-onboard-mark-messina-an-industry-veteran-and-a-pioneer-in-th/3053270938227681/",
+    "https://data.fei.org/Person/Detail.aspx?personFEIID=10016570",
+    "https://www.emis.com/php/company-profile/TR/Addvalue_Eklemeli_Imalat_Ve_Makina_Robot_Sistemleri_San_Ve_Tic_Ltd_Sti_en_17499573.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ADDVALUE EKLEMELI IMALAT VE MAKINA ROBOT SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/addvalue-eklemeli-imalat-ve-makina-robot-sistemleri-sanayi-ve-ticaret-limited-sirketi",
+    "https://addvalue.com.tr/",
+    "https://addvalue.com.tr/EN/",
+    "https://www.instagram.com/addvalue_tr/",
+    "https://www.facebook.com/addvaluetr/",
+    "https://addvalue.com.tr/EN/kategori/2/industries",
+    "https://addvalue.com.tr/EN/kategori/1/medical"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

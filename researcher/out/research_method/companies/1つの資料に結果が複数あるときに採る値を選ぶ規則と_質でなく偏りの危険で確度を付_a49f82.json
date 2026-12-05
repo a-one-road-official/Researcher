@@ -8,18 +8,126 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T18:05:07.609823+00:00",
+ "researched_at": "2026-12-05T00:13:42.132069+00:00",
  "evidence": {
-  "実例": [
+  "失敗・落とし穴": [
    {
-    "quote": "A narrative review of selected papers, described as “systematic” without a registered protocol, documented search, or dual screening, is not a systematic review regardless of the label — this is explicitly called out as a counter-example on CASRAI’s own",
+    "quote": "Because it is a reporting standard, satisfying PRISMA is a necessary but not sufficient condition for a good systematic review. A review can be PRISMA-compliant on paper — every checklist item ticked — while still resting on a biased search or an inappropriate meta-analysis. The methodological rules for actually",
     "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "— How review-article length varies by type (narrative, systematic, scoping, meta-analysis) and by journal, with Cochrane, JAMA, BMJ, and Nature Reviews examples.",
+    "quote": "Methods — Risk of bias assessment",
     "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Specify the method and tool used to assess risk of bias, and how many reviewers were involved.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Reporting bias assessment",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Describe the method used to assess bias from missing results (e.g. selective non-reporting) within each synthesis.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Results — Risk of bias in studies",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Present risk-of-bias assessments for every included study.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Summarise the characteristics and risk of bias of studies contributing to each synthesis; present all statistical results, including heterogeneity and sensitivity findings, for each meta-analysis or other synthesis.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Results — Reporting biases",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Present an assessment of reporting bias for each synthesis.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PRISMA’s predecessor, QUOROM (1999), addressed reporting for meta-analyses of randomised trials specifically. PRISMA 2009 broadened the scope to systematic reviews generally, and PRISMA 2020 updated the checklist to reflect advances in how reviews identify, select, appraise, and synthesise studies — search reporting, risk-of-bias assessment, and certainty-of-evidence rating chief among them.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Choose and apply a risk-of-bias tool matched to your studies’ design",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4. Data extraction and risk-of-bias assessment",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Included studies are read in full and their data pulled into a standardised extraction form, ideally by more than one reviewer independently, to limit transcription error. Each included study is then assessed for risk of bias using a tool matched to its design — commonly the Cochrane",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "framework (high/moderate/low/very low), which combines risk of bias, inconsistency, indirectness, imprecision, and publication-bias considerations into a single certainty rating.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Systematic reviews and meta-analyses are among the most influential forms of evidence synthesis in medical research but publication depends on more than having a statistically significant pooled estimate. Authors must demonstrate transparent methods, reproducible searches, explicit eligibility criteria, appropriate risk-of-bias assessment, defensible statistical synthesis, and complete reporting.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Document eligibility, searching, selection, extraction, risk of bias, and synthesis",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "how risk of bias was assessed;",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Step 5: Describe Data Collection and Risk-of-Bias Assessment",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "risk-of-bias assessment",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
@@ -30,139 +138,375 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "paper, which provides examples and rationale for individual checklist items.",
+    "quote": "Risk-of-bias assessment affects interpretation of the evidence. A pooled effect estimate without a transparent assessment of study limitations can give a misleading impression of certainty.",
     "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "In this article we explain why reporting of each item is recommended, present bullet points that detail the reporting recommendations, and present examples from published reviews",
+    "quote": "Risk of bias is not the same as PRISMA compliance. PRISMA tells you how to report the assessment; it does not prescribe a universal risk-of-bias instrument.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Avoid converting a multidomain risk-of-bias assessment into an arbitrary single “quality score” unless the methodology specifically justifies that approach.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "publication-bias or small-study-effect assessments where appropriate; and",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PRISMA 2020 separates synthesis reporting into multiple sub-items. Authors should report the characteristics and risk of bias of studies contributing to each synthesis, statistical synthesis results, investigations of possible heterogeneity, and sensitivity analyses.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "publication or other reporting biases.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "identified evidence → included studies → extracted characteristics → risk of bias → synthesis → interpretation",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Risk-of-bias methods are specified and appropriate to study design.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Publication bias/small-study effects are assessed where appropriate.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Specify the methods used to assess risk of bias in the included studies",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Consider providing additional information in the title, such as the method of analysis used (for example, “a systematic review with meta-analysis”), the designs of included studies (for example, “a systematic review of randomised trials”), or an indication that the review is an update of an existing review or a continually updated (“living”) systematic review.",
+    "quote": "Provide a brief summary of the limitations of the evidence included in the review (such as study risk of bias, inconsistency, and imprecision)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Example of item 1 of PRISMA 2020 checklist.",
+    "quote": "Findings: Of 8122 records identified, 21 were eligible and data were available for 15 RCTs, all of which had a low to moderate risk of overall bias. Anxiety (five interventions, 728 participants) showed a greater response to intervention among women reporting intimate partner violence than among those who did not (difference in standardised mean differences [dSMD] 0.31, 95% CI 0.04 to 0.57, I",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Example of item 2 of PRISMA 2020 checklist.",
+    "quote": ") the study investigators considered most important (such as the study’s primary outcome). It is important to specify the methods that were used to select the results when multiple results were available so that users are able to judge the appropriateness of those methods and whether there is potential for bias in the selection of results.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Example of item 3 of PRISMA 2020 checklist.",
+    "quote": "Reviewers may make changes to the inclusion or definition of the outcome domains or to the importance given to them in the review (for example, an outcome listed as “important” in the protocol is considered “critical” in the review). Providing a rationale for the change allows readers to assess the legitimacy of the change and whether it has potential to introduce bias in the review process.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Example of item 4 of PRISMA 2020 checklist.",
+    "quote": "Study risk of bias assessment",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "For example, in a review examining the effects of psychological interventions for smoking cessation in pregnancy, the authors specified intervention groups (counselling, health education, feedback, incentive-based interventions, social support, and exercise) and the defining components of each group.",
+    "quote": "Item 11. Specify the methods used to assess risk of bias in the included studies, including details of the tool(s) used, how many reviewers assessed each study and whether they worked independently, and, if applicable, details of automation tools used in the process",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Specify eligibility criteria with regard to report characteristics, such as year of dissemination, language, and report status (for example, whether reports such as unpublished manuscripts and conference abstracts were eligible for inclusion).",
+    "quote": "Users of reviews need to know the risk of bias in the included studies to appropriately interpret the evidence. Numerous tools have been developed to assess study limitations for various designs.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Consider providing rationales for any notable restrictions to study eligibility. For example, authors might explain that the review was restricted to studies published from 2000 onward because that was the year the device was first available.",
+    "quote": "However, many tools have been criticised because of their content (which may extend beyond assessing study limitations that have the potential to bias findings) and the way in which the items are combined (such as scales where items are combined to yield a numerical score) (see",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Example of item 5 of PRISMA 2020 checklist.",
+    "quote": "Reporting details of the selected tool enables readers to assess whether the tool focuses solely on items that have the potential to bias findings. Reporting details of how studies were assessed (such as by one or two authors) allows readers to assess the potential for errors in the assessments.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Authors should fully report the “what, when, and how” of the sources searched; the “what” and “when” are covered in item #6, and the “how” is covered in item #7. Further guidance and examples about searching can be found in PRISMA-Search, an extension to the PRISMA statement for reporting literature searches in systematic reviews.",
+    "quote": "Reporting how risk of bias assessments were incorporated into the analysis is addressed in Items #13e and #13f.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Example of item 6 of PRISMA 2020 checklist.",
+    "quote": "Box 4. Assessment of risk of bias in studies and bias due to missing results.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Further guidance and examples of reporting search strategies can be found in PRISMA-Search.",
+    "quote": "In PRISMA 2020, we distinguish “quality” from “risk of bias” and have focused the relevant items and elaborations on the latter. Risk of bias refers to the potential for study findings to systematically deviate from the truth due to methodological flaws in the design, conduct or analysis.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "If published approaches such as search filters designed to retrieve specific types of records (for example, filter for randomised trials)",
+    "quote": "Quality is not well defined, but has been shown to encompass constructs beyond those that may bias the findings, including, for example, imprecision, reporting completeness, ethics, and applicability.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "or search strategies from other systematic reviews, were used, cite them. If published approaches were adapted—for example, if existing search filters were amended—note the changes made.",
+    "quote": "In systematic reviews, focus should be given to the design, conduct, and analysis features that may lead to important bias in the findings.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "PRISMA Guidelines: Step-by-Step Workflow + Examples",
+    "quote": "After reading this guide, you will understand what PRISMA recommends, how to apply the 27-item checklist step by step, how to create a compliant flow diagram, and how to avoid the most common reporting mistakes in your own systematic review.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "defines them with examples.",
+    "quote": "The original PRISMA statement was published in 2009 and updated in 2020 to reflect advances in systematic review methodology over the previous decade. PRISMA 2020 replaces the earlier version and includes new items related to automation tools, risk of bias assessment, certainty of evidence, and protocol registration.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "The PRISMA Flow Diagram (With Example)",
+    "quote": "If terms like risk of bias or protocol registration are new to you, the",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Example PRISMA Flow Diagram (Completed)",
+    "quote": "Recommends reporting individual study and overall bias assessment methods",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Below is a filled example for a systematic review on mindfulness interventions for academic stress.",
+    "quote": "Study risk of bias (Item 11).",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "We included randomized controlled trials and quasi-experimental studies that examined mindfulness-based interventions in undergraduate or graduate students and reported stress or anxiety outcomes. We excluded case reports, qualitative studies, and interventions shorter than four weeks.",
+    "quote": "Report the tool used to assess risk of bias (e.g., RoB 2 for randomized trials, ROBINS-I for non-randomized studies) and how the assessment was applied.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Before submitting your systematic review manuscript, verify your PRISMA compliance against published examples and the official checklist to catch any reporting gaps.",
+    "quote": "Reporting bias assessment (Item 14).",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Describe methods used to assess the risk of reporting bias across studies, such as",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Risk of bias results (Item 19).",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Present risk of bias assessments for each included study and describe patterns across studies.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Reporting bias results (Item 22).",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Present assessments of reporting bias for each synthesis.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step 4: Extract Data and Assess Risk of Bias",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Assess risk of bias for each included study using a validated tool. For randomized trials, RoB 2 is the current standard. For non-randomized studies, ROBINS-I is recommended. Report the risk of bias results both for individual studies and as patterns across the entire body of evidence. For a deeper comparison of how different platforms support",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ", consider how your chosen tools handle bias documentation at scale.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Describe how studies were grouped for synthesis, how missing data and effect estimates were handled, how results were presented, the meta-analysis method (if used), and any heterogeneity or sensitivity analyses.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "For every outcome, present summary statistics and effect estimates with precision (e.g. confidence intervals) for each study and each synthesis.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Pooling clinically or methodologically heterogeneous studies into a single effect estimate because a table of results is less satisfying to present, rather than because pooling was statistically and clinically appropriate.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Systematic reviews and meta-analyses are among the most influential forms of evidence synthesis in medical research but publication depends on more than having a statistically significant pooled estimate. Authors must demonstrate transparent methods, reproducible searches, explicit eligibility criteria, appropriate risk-of-bias assessment, defensible statistical synthesis, and complete reporting.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Do not formulate the research question after seeing the search results or pooled estimate. Changing the question or outcome emphasis in response to available evidence can introduce selective reporting and undermine methodological credibility.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Risk-of-bias assessment affects interpretation of the evidence. A pooled effect estimate without a transparent assessment of study limitations can give a misleading impression of certainty.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A statistically significant pooled estimate does not automatically represent high-certainty evidence.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Meta-analysis of effect estimates",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "—A statistical technique used to synthesize results when study effect estimates and their variances are available, yielding a quantitative summary of results",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "—The combination of a point estimate (such as a mean difference, risk ratio or proportion) and a measure of its precision (such as a confidence/credible interval) for a particular outcome",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Present results for main outcomes, preferably indicating the number of included studies and participants for each. If meta-analysis was done, report the summary estimate and confidence/credible interval. If comparing groups, indicate the direction of the effect (that is, which group is favoured)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Furthermore, authors need to interpret effect estimates in relation to whether the effect is of importance to decision makers. For a particular outcome and effect measure, this requires specification of thresholds (or ranges) used to interpret the size of effect (such as minimally important difference; ranges for no/trivial, small, moderate, and large effects).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "transforming effect estimates (such as converting standardised mean differences to odds ratios",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The principal graphical method for meta-analysis is the forest plot, which displays the effect estimates and confidence intervals of each study and often the summary estimate.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Similar to tabulation, ordering the studies in the forest plot based on study characteristics (such as by size of the effect estimate, year of publication, study weight, or overall risk of bias) rather than alphabetically (as is often done) can reveal patterns in the data.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Other graphs that aim to display information about the magnitude or direction of effects might be considered when a forest plot cannot be used due to incompletely reported effect estimates (such as no measure of precision reported).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Various statistical methods are available to synthesise results, the most common of which is meta-analysis of effect estimates (see",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "). Meta-analysis is used to synthesise effect estimates across studies, yielding a summary estimate. Different meta-analysis models are available, with the random-effects and fixed-effect models being in widespread use. Model choice can importantly affect the summary estimate and its confidence interval; hence the rationale for the selected model should be provided (see",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Meta-analysis is a statistical technique used to synthesise results when study effect estimates and their variances are available, yielding a quantitative summary of results.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The method facilitates interpretation that would otherwise be difficult to achieve if, for example, a narrative summary of each result was presented, particularly as the number of studies increases. Furthermore, meta-analysis increases the chance of detecting a clinically important effect as statistically significant, if it exists, and increases the precision of the estimated effect.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The summary estimate is a weighted average of the study effect estimates, where the study weights are determined primarily by the meta-analysis model. The two most common meta-analysis models are the “fixed-effect” and “random-effects” models.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Report summary data and effect estimates for each study, including confidence intervals.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -550,264 +894,16 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "突き合わせ・推定": [
+  "実例": [
    {
-    "quote": "Describe how studies were grouped for synthesis, how missing data and effect estimates were handled, how results were presented, the meta-analysis method (if used), and any heterogeneity or sensitivity analyses.",
+    "quote": "A narrative review of selected papers, described as “systematic” without a registered protocol, documented search, or dual screening, is not a systematic review regardless of the label — this is explicitly called out as a counter-example on CASRAI’s own",
     "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "For every outcome, present summary statistics and effect estimates with precision (e.g. confidence intervals) for each study and each synthesis.",
+    "quote": "— How review-article length varies by type (narrative, systematic, scoping, meta-analysis) and by journal, with Cochrane, JAMA, BMJ, and Nature Reviews examples.",
     "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Pooling clinically or methodologically heterogeneous studies into a single effect estimate because a table of results is less satisfying to present, rather than because pooling was statistically and clinically appropriate.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Systematic reviews and meta-analyses are among the most influential forms of evidence synthesis in medical research but publication depends on more than having a statistically significant pooled estimate. Authors must demonstrate transparent methods, reproducible searches, explicit eligibility criteria, appropriate risk-of-bias assessment, defensible statistical synthesis, and complete reporting.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Do not formulate the research question after seeing the search results or pooled estimate. Changing the question or outcome emphasis in response to available evidence can introduce selective reporting and undermine methodological credibility.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Risk-of-bias assessment affects interpretation of the evidence. A pooled effect estimate without a transparent assessment of study limitations can give a misleading impression of certainty.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A statistically significant pooled estimate does not automatically represent high-certainty evidence.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Meta-analysis of effect estimates",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "—A statistical technique used to synthesize results when study effect estimates and their variances are available, yielding a quantitative summary of results",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "—The combination of a point estimate (such as a mean difference, risk ratio or proportion) and a measure of its precision (such as a confidence/credible interval) for a particular outcome",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Present results for main outcomes, preferably indicating the number of included studies and participants for each. If meta-analysis was done, report the summary estimate and confidence/credible interval. If comparing groups, indicate the direction of the effect (that is, which group is favoured)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Furthermore, authors need to interpret effect estimates in relation to whether the effect is of importance to decision makers. For a particular outcome and effect measure, this requires specification of thresholds (or ranges) used to interpret the size of effect (such as minimally important difference; ranges for no/trivial, small, moderate, and large effects).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "transforming effect estimates (such as converting standardised mean differences to odds ratios",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The principal graphical method for meta-analysis is the forest plot, which displays the effect estimates and confidence intervals of each study and often the summary estimate.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Similar to tabulation, ordering the studies in the forest plot based on study characteristics (such as by size of the effect estimate, year of publication, study weight, or overall risk of bias) rather than alphabetically (as is often done) can reveal patterns in the data.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Other graphs that aim to display information about the magnitude or direction of effects might be considered when a forest plot cannot be used due to incompletely reported effect estimates (such as no measure of precision reported).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Various statistical methods are available to synthesise results, the most common of which is meta-analysis of effect estimates (see",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "). Meta-analysis is used to synthesise effect estimates across studies, yielding a summary estimate. Different meta-analysis models are available, with the random-effects and fixed-effect models being in widespread use. Model choice can importantly affect the summary estimate and its confidence interval; hence the rationale for the selected model should be provided (see",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Meta-analysis is a statistical technique used to synthesise results when study effect estimates and their variances are available, yielding a quantitative summary of results.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The method facilitates interpretation that would otherwise be difficult to achieve if, for example, a narrative summary of each result was presented, particularly as the number of studies increases. Furthermore, meta-analysis increases the chance of detecting a clinically important effect as statistically significant, if it exists, and increases the precision of the estimated effect.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The summary estimate is a weighted average of the study effect estimates, where the study weights are determined primarily by the meta-analysis model. The two most common meta-analysis models are the “fixed-effect” and “random-effects” models.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Report summary data and effect estimates for each study, including confidence intervals.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Because it is a reporting standard, satisfying PRISMA is a necessary but not sufficient condition for a good systematic review. A review can be PRISMA-compliant on paper — every checklist item ticked — while still resting on a biased search or an inappropriate meta-analysis. The methodological rules for actually",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Risk of bias assessment",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Specify the method and tool used to assess risk of bias, and how many reviewers were involved.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Reporting bias assessment",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Describe the method used to assess bias from missing results (e.g. selective non-reporting) within each synthesis.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Results — Risk of bias in studies",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Present risk-of-bias assessments for every included study.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Summarise the characteristics and risk of bias of studies contributing to each synthesis; present all statistical results, including heterogeneity and sensitivity findings, for each meta-analysis or other synthesis.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Results — Reporting biases",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Present an assessment of reporting bias for each synthesis.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PRISMA’s predecessor, QUOROM (1999), addressed reporting for meta-analyses of randomised trials specifically. PRISMA 2009 broadened the scope to systematic reviews generally, and PRISMA 2020 updated the checklist to reflect advances in how reviews identify, select, appraise, and synthesise studies — search reporting, risk-of-bias assessment, and certainty-of-evidence rating chief among them.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Choose and apply a risk-of-bias tool matched to your studies’ design",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. Data extraction and risk-of-bias assessment",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Included studies are read in full and their data pulled into a standardised extraction form, ideally by more than one reviewer independently, to limit transcription error. Each included study is then assessed for risk of bias using a tool matched to its design — commonly the Cochrane",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "framework (high/moderate/low/very low), which combines risk of bias, inconsistency, indirectness, imprecision, and publication-bias considerations into a single certainty rating.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Systematic reviews and meta-analyses are among the most influential forms of evidence synthesis in medical research but publication depends on more than having a statistically significant pooled estimate. Authors must demonstrate transparent methods, reproducible searches, explicit eligibility criteria, appropriate risk-of-bias assessment, defensible statistical synthesis, and complete reporting.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Document eligibility, searching, selection, extraction, risk of bias, and synthesis",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "how risk of bias was assessed;",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Step 5: Describe Data Collection and Risk-of-Bias Assessment",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "risk-of-bias assessment",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
@@ -818,235 +914,139 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Risk-of-bias assessment affects interpretation of the evidence. A pooled effect estimate without a transparent assessment of study limitations can give a misleading impression of certainty.",
+    "quote": "paper, which provides examples and rationale for individual checklist items.",
     "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Risk of bias is not the same as PRISMA compliance. PRISMA tells you how to report the assessment; it does not prescribe a universal risk-of-bias instrument.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Avoid converting a multidomain risk-of-bias assessment into an arbitrary single “quality score” unless the methodology specifically justifies that approach.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "publication-bias or small-study-effect assessments where appropriate; and",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PRISMA 2020 separates synthesis reporting into multiple sub-items. Authors should report the characteristics and risk of bias of studies contributing to each synthesis, statistical synthesis results, investigations of possible heterogeneity, and sensitivity analyses.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "publication or other reporting biases.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "identified evidence → included studies → extracted characteristics → risk of bias → synthesis → interpretation",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Risk-of-bias methods are specified and appropriate to study design.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Publication bias/small-study effects are assessed where appropriate.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Specify the methods used to assess risk of bias in the included studies",
+    "quote": "In this article we explain why reporting of each item is recommended, present bullet points that detail the reporting recommendations, and present examples from published reviews",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Provide a brief summary of the limitations of the evidence included in the review (such as study risk of bias, inconsistency, and imprecision)",
+    "quote": "Consider providing additional information in the title, such as the method of analysis used (for example, “a systematic review with meta-analysis”), the designs of included studies (for example, “a systematic review of randomised trials”), or an indication that the review is an update of an existing review or a continually updated (“living”) systematic review.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Findings: Of 8122 records identified, 21 were eligible and data were available for 15 RCTs, all of which had a low to moderate risk of overall bias. Anxiety (five interventions, 728 participants) showed a greater response to intervention among women reporting intimate partner violence than among those who did not (difference in standardised mean differences [dSMD] 0.31, 95% CI 0.04 to 0.57, I",
+    "quote": "Example of item 1 of PRISMA 2020 checklist.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": ") the study investigators considered most important (such as the study’s primary outcome). It is important to specify the methods that were used to select the results when multiple results were available so that users are able to judge the appropriateness of those methods and whether there is potential for bias in the selection of results.",
+    "quote": "Example of item 2 of PRISMA 2020 checklist.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Reviewers may make changes to the inclusion or definition of the outcome domains or to the importance given to them in the review (for example, an outcome listed as “important” in the protocol is considered “critical” in the review). Providing a rationale for the change allows readers to assess the legitimacy of the change and whether it has potential to introduce bias in the review process.",
+    "quote": "Example of item 3 of PRISMA 2020 checklist.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Study risk of bias assessment",
+    "quote": "Example of item 4 of PRISMA 2020 checklist.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Item 11. Specify the methods used to assess risk of bias in the included studies, including details of the tool(s) used, how many reviewers assessed each study and whether they worked independently, and, if applicable, details of automation tools used in the process",
+    "quote": "For example, in a review examining the effects of psychological interventions for smoking cessation in pregnancy, the authors specified intervention groups (counselling, health education, feedback, incentive-based interventions, social support, and exercise) and the defining components of each group.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Users of reviews need to know the risk of bias in the included studies to appropriately interpret the evidence. Numerous tools have been developed to assess study limitations for various designs.",
+    "quote": "Specify eligibility criteria with regard to report characteristics, such as year of dissemination, language, and report status (for example, whether reports such as unpublished manuscripts and conference abstracts were eligible for inclusion).",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "However, many tools have been criticised because of their content (which may extend beyond assessing study limitations that have the potential to bias findings) and the way in which the items are combined (such as scales where items are combined to yield a numerical score) (see",
+    "quote": "Consider providing rationales for any notable restrictions to study eligibility. For example, authors might explain that the review was restricted to studies published from 2000 onward because that was the year the device was first available.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Reporting details of the selected tool enables readers to assess whether the tool focuses solely on items that have the potential to bias findings. Reporting details of how studies were assessed (such as by one or two authors) allows readers to assess the potential for errors in the assessments.",
+    "quote": "Example of item 5 of PRISMA 2020 checklist.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Reporting how risk of bias assessments were incorporated into the analysis is addressed in Items #13e and #13f.",
+    "quote": "Authors should fully report the “what, when, and how” of the sources searched; the “what” and “when” are covered in item #6, and the “how” is covered in item #7. Further guidance and examples about searching can be found in PRISMA-Search, an extension to the PRISMA statement for reporting literature searches in systematic reviews.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Box 4. Assessment of risk of bias in studies and bias due to missing results.",
+    "quote": "Example of item 6 of PRISMA 2020 checklist.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "In PRISMA 2020, we distinguish “quality” from “risk of bias” and have focused the relevant items and elaborations on the latter. Risk of bias refers to the potential for study findings to systematically deviate from the truth due to methodological flaws in the design, conduct or analysis.",
+    "quote": "Further guidance and examples of reporting search strategies can be found in PRISMA-Search.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Quality is not well defined, but has been shown to encompass constructs beyond those that may bias the findings, including, for example, imprecision, reporting completeness, ethics, and applicability.",
+    "quote": "If published approaches such as search filters designed to retrieve specific types of records (for example, filter for randomised trials)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "In systematic reviews, focus should be given to the design, conduct, and analysis features that may lead to important bias in the findings.",
+    "quote": "or search strategies from other systematic reviews, were used, cite them. If published approaches were adapted—for example, if existing search filters were amended—note the changes made.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "After reading this guide, you will understand what PRISMA recommends, how to apply the 27-item checklist step by step, how to create a compliant flow diagram, and how to avoid the most common reporting mistakes in your own systematic review.",
+    "quote": "PRISMA Guidelines: Step-by-Step Workflow + Examples",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "The original PRISMA statement was published in 2009 and updated in 2020 to reflect advances in systematic review methodology over the previous decade. PRISMA 2020 replaces the earlier version and includes new items related to automation tools, risk of bias assessment, certainty of evidence, and protocol registration.",
+    "quote": "defines them with examples.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "If terms like risk of bias or protocol registration are new to you, the",
+    "quote": "The PRISMA Flow Diagram (With Example)",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Recommends reporting individual study and overall bias assessment methods",
+    "quote": "Example PRISMA Flow Diagram (Completed)",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Study risk of bias (Item 11).",
+    "quote": "Below is a filled example for a systematic review on mindfulness interventions for academic stress.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Report the tool used to assess risk of bias (e.g., RoB 2 for randomized trials, ROBINS-I for non-randomized studies) and how the assessment was applied.",
+    "quote": "We included randomized controlled trials and quasi-experimental studies that examined mindfulness-based interventions in undergraduate or graduate students and reported stress or anxiety outcomes. We excluded case reports, qualitative studies, and interventions shorter than four weeks.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Reporting bias assessment (Item 14).",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Describe methods used to assess the risk of reporting bias across studies, such as",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Risk of bias results (Item 19).",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Present risk of bias assessments for each included study and describe patterns across studies.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Reporting bias results (Item 22).",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Present assessments of reporting bias for each synthesis.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step 4: Extract Data and Assess Risk of Bias",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Assess risk of bias for each included study using a validated tool. For randomized trials, RoB 2 is the current standard. For non-randomized studies, ROBINS-I is recommended. Report the risk of bias results both for individual studies and as patterns across the entire body of evidence. For a deeper comparison of how different platforms support",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ", consider how your chosen tools handle bias documentation at scale.",
+    "quote": "Before submitting your systematic review manuscript, verify your PRISMA compliance against published examples and the official checklist to catch any reporting gaps.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -1077,6 +1077,11 @@
     "method": "pdf"
    },
    {
+    "url": "https://paperguide.ai/ja/blog/prisma-guidelines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "status": "ok",
     "method": "http"
@@ -1087,11 +1092,6 @@
     "method": "http"
    },
    {
-    "url": "https://www.j-sctr.org/publications/bn/14_10.pdf",
-    "status": "network_error:ConnectTimeout",
-    "method": "pdf"
-   },
-   {
     "url": "https://japan.editverse.com/prisma-systematic-review-reporting/",
     "status": "ok",
     "method": "http"
@@ -1099,7 +1099,7 @@
    {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://www.bmj.com/content/372/bmj.n71",
@@ -1107,13 +1107,8 @@
     "method": "browser"
    },
    {
-    "url": "https://guides.himmelfarb.gwu.edu/systematic_review/reporting-quality-risk-of-bias",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://directivepublications.org/blog/risk-of-bias-tools",
-    "status": "ok",
+    "url": "https://www.researchgate.net/publication/350469265_PRISMA_2020_explanation_and_elaboration_Updated_guidance_and_exemplars_for_reporting_systematic_reviews",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -1122,7 +1117,12 @@
     "method": "http"
    },
    {
-    "url": "https://library.hmsom.edu/SystematicReviews/Risk_Bias",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1743919121000522",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.himmelfarb.gwu.edu/systematic_review/reporting-quality-risk-of-bias",
     "status": "ok",
     "method": "http"
    }
@@ -1137,14 +1137,14 @@
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
-    "https://www.j-sctr.org/publications/bn/14_10.pdf",
     "https://japan.editverse.com/prisma-systematic-review-reporting/",
-    "https://note.com/ipass_study_note/n/nb968d92c0a5a"
+    "https://note.com/neuralworks/n/n53bc0ca3f1fd"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1157,9 +1157,9 @@
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
-    "https://www.j-sctr.org/publications/bn/14_10.pdf",
     "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
@@ -1175,9 +1175,9 @@
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
-    "https://www.j-sctr.org/publications/bn/14_10.pdf",
     "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
@@ -1193,9 +1193,9 @@
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
-    "https://www.j-sctr.org/publications/bn/14_10.pdf",
     "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
@@ -1208,40 +1208,40 @@
    "results": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "https://www.bmj.com/content/372/bmj.n71",
-    "https://guides.himmelfarb.gwu.edu/systematic_review/reporting-quality-risk-of-bias",
-    "https://directivepublications.org/blog/risk-of-bias-tools",
+    "https://www.researchgate.net/publication/350469265_PRISMA_2020_explanation_and_elaboration_Updated_guidance_and_exemplars_for_reporting_systematic_reviews",
     "https://www.prisma-statement.org/",
-    "https://library.hmsom.edu/SystematicReviews/Risk_Bias",
     "https://www.sciencedirect.com/science/article/pii/S1743919121000522",
-    "https://researchgold.org/blog/risk-of-bias-systematic-review-complete-guide",
-    "https://guides.lib.unc.edu/systematic-reviews/assess-quality",
-    "https://www.researchgate.net/publication/350469265_PRISMA_2020_explanation_and_elaboration_Updated_guidance_and_exemplars_for_reporting_systematic_reviews"
+    "https://guides.himmelfarb.gwu.edu/systematic_review/reporting-quality-risk-of-bias",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8876652/",
+    "https://libraryguides.vu.edu.au/systematicliteraturereviews/riskofbias",
+    "https://guides.mclibrary.duke.edu/sysreview/assess",
+    "https://www.bmj.com/content/372/bmj.n160"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "site:note.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
    "results": [
-    "https://note.com/pingue7/n/neebf3001025a",
-    "https://note.com/mxe05064/n/n15cf04403e39",
-    "https://note.com/medknowledge_ai/n/n62a7cfd8b308",
-    "https://note.com/ainest/n/n61ea38cb0f17",
-    "https://note.com/hitachiphysio/n/nea12bc3423ea",
-    "https://note.com/super_human/n/n62b8a87e9d9c",
     "https://note.com/mxe05064/n/n332de67c26ed",
-    "https://note.com/dsm_niigata/n/n94ca8a83a130",
-    "https://note.com/id_sugar_salt/n/n59dc105331c8",
-    "https://note.com/rami_engineer/n/n8ecd7ac00cc4"
+    "https://note.com/jack4manastalk/n/n2377770bce0d",
+    "https://note.com/ezuremanagement/n/n3e69d2b40cb9",
+    "https://note.com/kimatta_kotae/n/n2cdb8416843a",
+    "https://note.com/neuralworks/n/n53bc0ca3f1fd",
+    "https://note.com/talkoneselfpt/n/nd0d1c5ee90c8",
+    "https://note.com/morinokabu/n/n415de756dc75",
+    "https://note.com/morinokabu/n/n33260e401dc2",
+    "https://note.com/seodoa_academy/n/n3c0a142cadc2",
+    "https://note.com/rd_analytics_hub/n/n7679e3915ec2"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "site:x.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
@@ -1252,13 +1252,13 @@
     "https://x.com/mbtifv1997961",
     "https://x.com/LSI12d0tRdpb89X",
     "https://jf.x.com/images/media-preview/2097322389986054319",
-    "https://jf.x.com/images/media-preview/2093146266301518005",
-    "https://x.com/MSOfficeJP/status/2116085198458610034",
-    "https://x.com/hillbig/status/2099986084805689455",
-    "https://help.x.com/ja/managing-your-account/how-to-use-the-delegate-feature"
+    "https://jf.x.com/images/media-preview/2102602838627233924",
+    "https://help.x.com/ja/using-x/top-search-results-faqs",
+    "https://x.com/kmsakura397582/status/2099654169506570503",
+    "https://x.com/fujita_mika_ai/status/2125051779679461601"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 12
@@ -1266,13 +1266,13 @@
   {
    "query": "site:linkedin.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
    "results": [
-    "https://jp.linkedin.com/pulse/extracting-multiple-matching-values-excel-3-smart-methods-mandke-m99bf?tl=ja",
     "https://jp.linkedin.com/pulse/感覚値と期待値のズレサイコロを6回振ったときに6が出る確率は665-michio-okazaki-cvdlc",
-    "https://in.linkedin.com/posts/kazuro-furuya-8a0266229_人が例えば道を選択をするとき必ず悪口を言われると心せよ-2股の分かれ道で右を採ると-activity-7026546639637004288-a-oC",
+    "https://jp.linkedin.com/pulse/extracting-multiple-matching-values-excel-3-smart-methods-mandke-m99bf?tl=ja",
     "https://www.linkedin.com/feed/update/urn:li:activity:7327512850145390592/",
+    "https://in.linkedin.com/posts/kazuro-furuya-8a0266229_人が例えば道を選択をするとき必ず悪口を言われると心せよ-2股の分かれ道で右を採ると-activity-7026546639637004288-a-oC",
     "https://jp.linkedin.com/learning/excel-pivot-tables-365-2019/796397",
-    "https://jp.linkedin.com/posts/一-森-b6a74441_高分子材料の特性を効率的に予測発見するための統合型プラットフォームadept-polygraphmt-activity-7478553100044095488-4AWC",
-    "https://jp.linkedin.com/learning/excel-formulas-and-functions-365-2019/2909366"
+    "https://jp.linkedin.com/learning/excel-formulas-and-functions-365-2019/2909366",
+    "https://jp.linkedin.com/posts/一-森-b6a74441_高分子材料の特性を効率的に予測発見するための統合型プラットフォームadept-polygraphmt-activity-7478553100044095488-4AWC"
    ],
    "engines": [
     "ddgs:google"
@@ -1282,20 +1282,13 @@
   {
    "query": "site:facebook.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
    "results": [
-    "https://www.facebook.com/groups/wellbeinginfo/posts/2133736534103700/",
-    "https://www.facebook.com/groups/sannsai.kinoko/permalink/4476188399297269/",
-    "https://www.facebook.com/passion.mac.hirosaki/videos/選択肢が複数あるとき違いが分からず迷ってしまうことはありませんか-そんなときに使えるのがcompareスラッシュコマンド-複数の項目を並べて比較し判断しやすい形/1668086924381957/",
-    "https://www.facebook.com/Microsoft365Japan/videos/excel-40-年の常識を変えるアップデート1-セル-1-つの値-の制約がなくなり1-つのセル内から複数の情報を識別これによりセル内で配列やネストも可能にex/1105755518992422/",
-    "https://www.facebook.com/hioki.co.jp/videos/複数の計測器を簡単コントロール計測器統合制御をexcelで実現するアドインsequence-maker-詳しくはこちらhttpssequencemakerhio/4405721939548569/",
-    "https://www.facebook.com/mashmatrix/videos/列のコピペで複数の値をかんたんフィルタリング/400214403872759/",
-    "https://www.facebook.com/senbokuhome/videos/ただいま手洗い使わないの想定内です帰宅してすぐは結局みんな洗面所で手を洗ってるそれ分かってたからトイレのすぐ近くに手洗いを作りましたトイレ使ったときの手洗いとし/4282922572014553/",
-    "https://www.facebook.com/kwlabo/posts/人材戦略は採る育てるだけではない事業成長に向けた人材戦略の実態を調査アクシスコンサルティングでは採用活動や人材組織戦略に関わる管理職人事採用責任者648名を対象/1607138461454954/"
+    "https://www.facebook.com/fb-answers/prisma-systematic-literature-review/?locale=ja_JP",
+    "https://www.facebook.com/groups/wellbeinginfo/posts/2133736534103700/"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 2
   },
   {
    "query": "1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手） note 社長",
@@ -1305,9 +1298,9 @@
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
-    "https://www.j-sctr.org/publications/bn/14_10.pdf",
     "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
@@ -1323,9 +1316,9 @@
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
+    "https://paperguide.ai/ja/blog/prisma-guidelines/",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
-    "https://www.j-sctr.org/publications/bn/14_10.pdf",
     "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
@@ -1337,24 +1330,25 @@
    "query": "selection of results multiple results per study risk of bias vs quality PRISMA 2020 explanation site:linkedin.com",
    "results": [
     "https://www.linkedin.com/posts/emmanueltsekleves_systematicreview-prisma-research-activity-7382755520362733568-w6tr",
+    "https://www.linkedin.com/posts/samuel-bangura-19081b182_the-prisma-guidelines-activity-7418320795069841408-4bN8",
     "https://www.linkedin.com/posts/peter-munene-9ab033b8_systematicreview-phd-masters-activity-7484245329698099200-ZFux",
-    "https://www.linkedin.com/pulse/methods-scientific-literature-review-eu-mdr-compliance-med",
     "https://www.linkedin.com/posts/suryanandan_systematicreview-literaturereview-researchmethods-activity-7517477204512145408-HHZm",
     "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%A5%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%B5-%F0%9D%97%97%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%B6%F0%9D%97%B4%F0%9D%97%BB-%F0%9D%97%9B%F0%9D%97%B6-activity-7496191785765855232-pbIp",
-    "https://www.linkedin.com/posts/dr-iana-yana-malasevskaia-75a814246_systematicreview-metaanalysis-publicationbias-activity-7368599490594766850-KG9_",
-    "https://www.linkedin.com/posts/innocent-rejoicing-73b793204_one-of-the-most-common-sources-of-confusion-activity-7482389952182411264-wa9V",
-    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%9F%AD%F0%9D%9F%AC-%F0%9D%97%A7%F0%9D%98%86%F0%9D%97%BD%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%9F%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B2-activity-7518942543242477568-mY1n",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%9E%F0%9D%97%B2%F0%9D%98%86-s%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%B3%F0%9D%97%BC%F0%9D%97%BF-%F0%9D%97%AE-p%F0%9D%97%BF%F0%9D%97%BC%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%B9-activity-7407725334982340611-kUzF",
     "https://www.linkedin.com/posts/david-innocent-5427a3199_systematicreview-criticalappraisal-riskofbias-activity-7493226954008154112-ZSMP",
-    "https://www.linkedin.com/pulse/how-conduct-meta-analysis-8-practical-steps-dr-naureen-aleem-s3jxf"
+    "https://www.linkedin.com/posts/innocent-rejoicing-73b793204_one-of-the-most-common-sources-of-confusion-activity-7482389952182411264-wa9V",
+    "https://www.linkedin.com/pulse/methods-scientific-literature-review-eu-mdr-compliance-med",
+    "https://www.linkedin.com/posts/dr-iana-yana-malasevskaia-75a814246_systematicreview-metaanalysis-publicationbias-activity-7368599490594766850-KG9_"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-08T04:01:59.656820+00:00"
 }

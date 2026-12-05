@@ -1,0 +1,977 @@
+{
+ "name": "VICI VISION",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜未接触",
+ "researched_at": "2026-12-05T01:23:24.161613+00:00",
+ "official_url": "https://www.vicivision.com/",
+ "identified_by": "search:ddgs:google:VICI VISION",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Via J. Gutenberg 5, Santarcangelo di Romagna, RN 47822, IT",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "V-Tech Precision Co., Ltd.",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Preloze 12, Lokev 6219, Slovenia",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "April 2027",
+    "url": "https://www.vicivision.com/jp/events/",
+    "pass": 1
+   },
+   {
+    "quote": "Benham Precision Engineering: when optical measurement changes the pace of production",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Benham Precision Engineering: VICIVISION optical measurement for quality control in the aerospace industry.",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "EZU: with VICIVISION, measurement keeps pace with production",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Large-scale production demands inspection that can keep up: EZU finds the answer in VICIVISION.",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Technoset Ltd: measurement that builds confidence in production",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcoprofil chooses VICIVISION for industrial metrology",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how CNF Precision Engineering sped up their",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Precision Engineering is a leader in precision engineering",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "defence and motorsport. They provide a range of components",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "providing the highest quality components for their customers.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "pressure on its inspection processes.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tiny, complex parts CNF was producing.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION UK | CNF PRECISION ENGINEERING",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processes, CNF has seen major",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "improvements in both speed and",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "out checks with minimal training.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "program for us and gives us a fully",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "comprehensive report. It’s saving us a lot of",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "provide customers with comprehensive reports",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Faraday House, Woodyard Lane, Foston, Derbyshire, DE65 5BU",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Hi-Spec Precision Engineering sped up",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Over the last decade, Hi-Spec Precision Engineering has",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "position as a trusted supplier of high-precision components. From",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "As the business grew, so too did the pressure",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "on its inspection processes. Traditional",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "keep pace with production. Meeting those",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION UK | HI-SPEC PRECISION ENGINEERING",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "out about the VICIVISION 614 Prima was its",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ability to bring lab-grade precision directly",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "into the production environment.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "difference. The 614 Prima brought with it the",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "can now place a part, press a button, and",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processes, Hi-Spec has seen major",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "improvements in both speed and",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "carry out checks with minimal training.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "once hindered production, resulting in a",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "possible and provides us with total",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to provide customers with confidence. For us,",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Faraday House, Woodyard Lane, Foston, Derbyshire, DE65 5BU",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION manufactures optical measuring machines and quality control systems, designed for the improvement of efficiency in production.",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION realizza macchine di misura ottica e sistemi di controllo qualità dedicati al miglioramento dell’efficienza in produzione.",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Salesforce Marketing Cloud Account Engagement",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION - Optical Measuring Machines has approximately",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Wuxi-Singapore Industrial Park,",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Plot No. MYS 357, Peenya Plantation,",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "D12 & D-12B, First Cross Street, Ambattur Industrial Estate",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "No.19-4 Xingchuang Si Road, Wuxi-Singapore Industrial Park,",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "1 Ha'ofe Street, Kadima Industrial Zone 6092000, P.O.BOX 5049",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Ikitelli OSB Mah., Fatih Industrial Site, 7B Block No:2,",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Parque Industrial Benito Juarez, Acceso III, Numero 16-A,",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Benham Precision Engineering: VICIVISION optical measurement for quality control in the aerospace industry.",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcoprofil chooses VICIVISION for industrial metrology",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "and manufacturing across industries including aerospace,",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "world, including automotive, aerospace, and energy.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "that every part leaving the factory met their",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "measurement on the shop floor. What stood",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Automazione Industriale, Controllo Qualità, Macchine Di Misura Ottica, Metrologia Industriale, Optical Measuring Machines",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Tokyo 150-0002",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Vici & C. S.p.A / 光学式シャフト形状測定機 - 精密測定機器 | 株式会社シーケービー",
+    "url": "https://www.ckb.co.jp/product/3219/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Jr. Enrique Barron 1065, Santa Beatriz",
+    "url": "https://www.vicivision.com/ja/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "seconds, and shopfloor staff are able to carry",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Darren said: “The VICIVISION has been a",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "carry out checks with minimal training.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Darren Grainger, Director",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION - Optical Measuring Machines Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION - Optical Measuring Machines Revenue",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At VICIVISION - Optical Measuring Machines",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of VICIVISION - Optical Measuring Machines?",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION - Optical Measuring Machines generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does VICIVISION - Optical Measuring Machines have?",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "VICIVISION - Industrial optical measuring systems — News — one month ago VICI & C. Among the 70 Italian Companies Honored with the Best Managed Companies Award 2026",
+    "url": "https://www.vicivision.com/",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION America | Optical Measurement for the Shop Floor — VICI was founded in Italy in 1977 and introduced the VICIVISION brand in 1999, bringing its expertise in industrial automation to precision optical measurement.",
+    "url": "https://vicivisionamerica.com/",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION - 産業用光学測定システム — 産業用計測および品質管理のための先進的なソリューション。光学式・デジタル式測定機の幅広いラインアップをご覧 ...",
+    "url": "https://www.vicivision.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION / 光学式シャフト形状測定機 Xシリーズ | シーケービー - ... — 当社は1953年に創業しました。 創業以来、主に欧米諸国から工作機械、測定機器、鍛圧機械などを輸入販売し、日本の産業の近代化や工業化に貢献してきました。 私たちの歴史は、日本のものづくりと密接に関わっています。",
+    "url": "https://pr.mono.ipros.com/ckb/product/detail/2000849668/",
+    "pass": 3
+   },
+   {
+    "quote": "Metrology success stories and case studies - VICIVISION — Arcoprofil has chosen VICIVISION to make its production faster, more precise, and more reliable. Do you have any questions or need more information? Please don’t hesitate to contact us. Our team is ready to help and will get back to you as soon as possible.",
+    "url": "https://www.vicivision.com/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Metrology success stories and case studies - vici.it — Large-scale production demands inspection that can keep up: EZU finds the answer in VICIVISION. Want to learn more? Tell us about your needs: we listen to your ideas, turn them into concrete solutions, and build value together, step by step.",
+    "url": "https://vici.it/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "VICI - CNF Precision Case Study PDF — Discover how CNF Precision Engineering sped up their inspection results and removed quality bottlenecks thanks to optical measurement from VICIVISION UK. CNF Precision Engineering is a leader in precision engineering and manufacturing across industries including aerospace, defence and motorsport.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "VICI - Hi-Spec Precision Case Study PDF — When it came to finding the right solution, Hi-Spec looked for a system that offered ease of use, intuitive design, and speed of measurement on the shop floor. What stood out about the VICIVISION 614 Prima was its ability to bring lab-grade precision directly into the production environment.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION - Industrial optical measuring systems — A wide range of components demands versatile measuring systems that adapt to every manufacturing requirement. From simple parts to the most complex geometries, dimensional inspection becomes faster, easier, and more efficient.",
+    "url": "https://www.vicivision.com/",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION - Optical Measuring Machines Revenue, Funding ... — VICIVISION - Optical Measuring Machines has approximately 51-100 employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Vivid Vision 2026 Company Profile: Valuation, Funding ...VICI Stock Price, Funding, Valuation, Revenue & Financial ...VICIVISION - Optical Measuring Machines Information — Information on valuation, funding, cap tables, investors, and executives for Vivid Vision. Use the PitchBook Platform to explore the full profile. See VICI funding rounds, investors, investments, exits and more. Evaluate their f",
+    "url": "https://pitchbook.com/profiles/company/124683-67",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@vicivision-uk.com",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "info@vicivision-uk.com",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Vici Vision | Video Editing & Online Marketing (@ViciVideos ... Vici Vision | Video Editing & Online Marketing (@ViciVideos) - Posts - Helping Influencers and Business Owners Grow On Social Media & Increase Their Revenues Instagram... | X (formerly Twitter)",
+    "url": "https://x.com/ViciVideos",
+    "pass": 3
+   },
+   {
+    "quote": "\"#VICIVISION\" - Results on X | Live Posts & Updates Results for \"#VICIVISION\" on X (Twitter). Find the latest posts, discussions, and updates about #VICIVISION. 19 results found.",
+    "url": "https://x.com/hashtag/VICIVISION",
+    "pass": 3
+   },
+   {
+    "quote": "The International on X: \"TEAM VISION @VICI @xtremegamingcn ... 41K The International @dota2ti TEAM VISION @ VICI @ xtremegamingcn Team Yandex (4/4) 1:37 AM · Aug 11, 2026 · 7,559 Views",
+    "url": "https://x.com/dota2ti/status/2087096025215652201",
+    "pass": 3
+   },
+   {
+    "quote": "Vici Vision | Video Editing & Online Marketing - x.com Nov 14, 2023 · Vici Vision | Video Editing & Online Marketing (@ViciVideos) - Posts - Helping Influencers and Business Owners Grow On Social Media & Increase Their Revenues Instagram... | X (formerly Twitter)",
+    "url": "https://x.com/ViciVideos",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "VICIVISION - Optical Measuring Machines | LinkedIn VICIVISION is a brand of VICI & C. S.p.A. VICIVISION manufactures optical measuring machines and quality control systems, designed for the improvement of efficiency in production.",
+    "url": "https://it.linkedin.com/company/vicivision",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION America - LinkedIn VICIVISION AMERICA is a full-service partner of VICI & C SpA for sales, service, support and automation while maintaining the high standards you have come to expect from VICIVISION.",
+    "url": "https://www.linkedin.com/company/vicivision-america",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION UK - LinkedIn VICIVISION UK Engineering Services Foston, Derbyshire 1,114 followers Optical, non-contact turned-part measurement and quality control solutions for improved production efficiency.",
+    "url": "https://www.linkedin.com/company/vicivisionuk",
+    "pass": 3
+   },
+   {
+    "quote": "VICIVISION GmbH - Optische Messmaschinen zur ... Die VICIVISION GmbH mit Sitz in Abstatt, nahe Heilbronn wurde 2012 gegründet als deutsche Niederlassung der VICI & C. S.p.A., einer der Weltmarktführer von optischen Wellenmessgeräten für die...",
+    "url": "https://de.linkedin.com/company/vicivision-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Vici Vision | Vici OK - FacebookVici Vision - FacebookThe Vici Vision and Vision TV | Vici OK - FacebookVici Vision | FacebookVici Vision | FacebookVici Vision | FacebookVici Vision | Facebook Oct 21, 2026 · Vici Vision The Vici Vision is a legal newspaper published and circulated in Dewey County, Oklahoma. Come out to the Vici Community Room on Thursday, August 7th from 2-6pm & donate bloodto get",
+    "url": "https://www.facebook.com/TheViciNewspaper/",
+    "pass": 3
+   },
+   {
+    "quote": "Vici Vision - Facebook Come out to the Vici Community Room on Thursday, August 7th from 2-6pm & donate bloodto get our brand new Camp Donor Ringer Tee as well as 2 tickets to Frontier City or Hurricane",
+    "url": "https://www.facebook.com/pages/Vici-Vision/305202042965317/",
+    "pass": 3
+   },
+   {
+    "quote": "The Vici Vision and Vision TV | Vici OK - Facebook Jun 14, 2016 · If you like Vici, like us. We are all about Vici and the surrounding communities. Our promise is to deliver local news and news that impacts us locally.",
+    "url": "https://www.facebook.com/people/The-Vici-Vision-and-Vision-TV/100069930666549/",
+    "pass": 3
+   },
+   {
+    "quote": "Vici Vision | Facebook Apr 10, 2025 · Vici Vision, Vici. 3,050 followers · 248 talking about this. The Vici Vision is a legal newspaper published and circulated in Dewey County, Oklahoma.",
+    "url": "https://www.facebook.com/TheViciNewspaper/posts/1270234231776259/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.vicivision.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vicivision.com/ja/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vicivision.com/jp/events/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ckb.co.jp/product/3219/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vicivisionamerica.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vicibrands.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.visionnav.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bicsi.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jujubee.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vici.it/en/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nebius.com/nebius-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/vici/qtkr9qlrj9sn5p9he",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/vici",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/world-vision",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ViciVideos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/VICIVISION",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dota2ti/status/2087096025215652201",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/vicivision",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/vicivision-america",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/vicivisionuk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/vicivision-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheViciNewspaper/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Vici-Vision/305202042965317/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/The-Vici-Vision-and-Vision-TV/100069930666549/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheViciNewspaper/posts/1270234231776259/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ViciVideos",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VICI VISION",
+   "results": [
+    "https://www.vicivision.com/",
+    "https://vicivisionamerica.com/",
+    "https://www.vicivision.com/en/products/",
+    "https://vicivisionamerica.com/about-vicivision-america/",
+    "https://www.thevicivision.com/online-access",
+    "https://vicivision-uk.com/",
+    "https://vici.it/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VICI VISION 日本 導入",
+   "results": [
+    "https://www.vicivision.com/",
+    "https://www.ckb.co.jp/product/3219/",
+    "https://vicivisionamerica.com/",
+    "https://www.vicivision.com/ja/",
+    "https://pr.mono.ipros.com/ckb/product/detail/2000849668/",
+    "https://www.ckb.co.jp/manufacturer/vici/",
+    "https://mono.ipros.com/product/detail/2000849587/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VICI VISION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.vicibrands.com/",
+    "https://www.visionnav.co.jp/",
+    "https://www.bicsi.jp/",
+    "https://www.jujubee.jp/",
+    "https://www.ciqi.co.jp/",
+    "https://www.vision-sensing.jp/",
+    "https://www.vision-net.co.jp/solution/globalwifi.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VICI VISION Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VICI VISION manufacturing customer case study",
+   "results": [
+    "https://www.vicivision.com/en/case-studies/",
+    "https://vici.it/en/case-studies/",
+    "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-Hi-Spec-Precision-Case-Study-PDF.pdf",
+    "https://www.vicivision.com/",
+    "https://vicivisionamerica.com/",
+    "https://vici.it/en/case-studies/benham-precision-engineering/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VICI VISION white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VICI VISION founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/vicivision-optical-measuring-machines-revenue",
+    "https://www.thecompanycheck.com/company/b/vici/qtkr9qlrj9sn5p9he",
+    "https://getlatka.com/companies/vici",
+    "https://compworth.com/company/world-vision",
+    "https://pitchbook.com/profiles/company/124683-67",
+    "https://www.cbinsights.com/company/vici/financials",
+    "https://rocketreach.co/vicivision-optical-measuring-machines-profile_b54b8b90f9e703bd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com VICI VISION",
+   "results": [
+    "https://note.com/piccolotakamura/n/n1d964748c980",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VICI VISION",
+   "results": [
+    "https://x.com/ViciVideos",
+    "https://x.com/hashtag/VICIVISION",
+    "https://x.com/VICI",
+    "https://x.com/dota2ti/status/2087096025215652201",
+    "https://x.com/sportoz99/status/2127759486593224899",
+    "https://x.com/vinivicimusic",
+    "https://x.com/ViciTax"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VICI VISION",
+   "results": [
+    "https://it.linkedin.com/company/vicivision",
+    "https://www.linkedin.com/company/vicivision-america",
+    "https://www.linkedin.com/company/vicivisionuk",
+    "https://de.linkedin.com/company/vicivision-gmbh",
+    "https://it.linkedin.com/in/marco-vici-549711235",
+    "https://si.linkedin.com/in/rene-bernetič-65b756b9",
+    "https://www.linkedin.com/company/vicivision-gmbh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com VICI VISION",
+   "results": [
+    "https://www.facebook.com/TheViciNewspaper/",
+    "https://www.facebook.com/pages/Vici-Vision/305202042965317/",
+    "https://www.facebook.com/people/The-Vici-Vision-and-Vision-TV/100069930666549/",
+    "https://www.facebook.com/TheViciNewspaper/posts/1270234231776259/",
+    "https://www.facebook.com/TheViciNewspaper/posts/1258300766302939/",
+    "https://www.facebook.com/TheViciNewspaper/posts/930474729085546/",
+    "https://www.facebook.com/TheViciNewspaper/posts/1274316714701344/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VICI VISION note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.vicivision.com/",
+    "https://vicivisionamerica.com/",
+    "https://www.vicivision.com/en/company/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/vision_io",
+    "https://the-shashi.com/tse/9416/executives/ceo/ota-kenji/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VICI VISION X 投稿",
+   "results": [
+    "https://x.com/ViciVideos",
+    "https://www.vicivision.com/",
+    "https://www.thevicivision.com/submit-news",
+    "https://vicivisionamerica.com/products/x-series/",
+    "https://vicivisionamerica.com/",
+    "https://via.vicivisionamerica.com/",
+    "https://www.vicivision.com/en/products/x-series/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部29頁・検索13回）"
+ }
+}

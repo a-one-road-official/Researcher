@@ -1,0 +1,810 @@
+{
+ "name": "片山工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T00:20:59.728932+00:00",
+ "official_url": "https://katayama-kogyo.jp/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒722-2102 尾道市因島重井町４９６ TEL. 0845-25-1102（代表） FAX. 0845-25-1103",
+    "url": "https://katayama-kogyo.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1951年11月1日",
+    "url": "https://katayama-kogyo.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://katayama-kogyo.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "片山工業株式会社（尾道市因島市重井町） 信頼され、期待され、選ばれる企業へ | 信頼され、期待され、選ばれる企業へ",
+    "url": "https://katayama-kogyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "片山工業株式会社（尾道市因島市重井町） 信頼され、期待され、選ばれる企業へ",
+    "url": "https://katayama-kogyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 片山工業株式会社（尾道市因島市重井町） 信頼され、期待され、選ばれる企業へ",
+    "url": "https://katayama-kogyo.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 - 片山工業株式会社 | Katayama Kogyo",
+    "url": "https://www.katayamakogyo.com/company/history",
+    "pass": 3
+   },
+   {
+    "quote": "日本高圧フレキシブルパイプ製作所として、故片山覚而が創業",
+    "url": "https://www.katayamakogyo.com/company/history",
+    "pass": 3
+   },
+   {
+    "quote": "現在はKatayama New Business Corporation 株式会社にて事業を継承し、運営を行っている",
+    "url": "https://www.katayamakogyo.com/company/history",
+    "pass": 3
+   },
+   {
+    "quote": "片山工業、メキシコで自動車部品生産 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "メキシコでは日本を含む各国の完成車メーカーが相次いで工場の新設や能力増強に動いており、輸出拠点としても存在感を高めている",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄・橋本英二CEO 執念のUSスチール買収交渉で生きた「教養」",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "世界が恋した日本の広告 「SATO 2531」（2025年）",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "岡山大学、岡山県立大学、岡山理科大学、広島工業大学、近畿大学、高知工科大学、大阪工業大学、久留米工業大学、山陽小野田市立山口東京理科大学、大阪電気通信大学、職業能力開発総合大学校、広島大学、香川大学、山口大学、島根大学、愛媛大学、徳島大学、鳥取大学、福山大学、岡山商科大学、吉備国際大学、就実大学、大阪学院大学、鹿児島大学、関東学院大学、九州産業大学、福岡工業大学、京都産業大学、京都女子大学、県立広島大学、高知大学、神戸大学、島根県立大学、崇城大学、東亜大学、東海大学、徳山大学、長崎県立大学、奈良女子大学、ノートルダム清心女子大学、広島経済大学、広島国際学院大学、広島修道大学、福岡大学、福山平成大学、川崎医療福祉大学、安田女子大学、尾道市立大学",
+    "url": "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内有数の自動車部品メーカーとして確固たる地位を築いている片山工業株式会社さまでは、インターネットを介しておこなう発注データの取り込み作業が課題でした",
+    "url": "https://www.usknet.com/jirei/katayama/",
+    "pass": 3
+   },
+   {
+    "quote": "岡山県の南西部、井原市に本社を構える片山工業株式会社さま",
+    "url": "https://www.usknet.com/jirei/katayama/",
+    "pass": 3
+   },
+   {
+    "quote": "片山工業株式会社さまへのサポートでは、当社が作成したスクリプトをもとに、スクリプトの作成方法をご説明させていただきました",
+    "url": "https://www.usknet.com/jirei/katayama/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 片山工業株式会社 | Katayama Kogyo",
+    "url": "https://www.katayamakogyo.com/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "Katayama New Business Corporation株式会社",
+    "url": "https://www.katayamakogyo.com/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "〒150-0022 東京都渋谷区恵比寿南3-1-1 いちご恵比寿グリーングラス4F TEL：(03)6452-4700 FAX：(03)6452-4721",
+    "url": "https://www.katayamakogyo.com/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "岡山県井原市の片山工業株式会社 | Katayama Kogyo Co., Ltd.",
+    "url": "https://www.katayamakogyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "創業７5年「ものづくり」を通じて、日本をそして",
+    "url": "https://www.katayamakogyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "創業７5年「ものづくり」を通じて、日本をそして世界を元気にするために地域貢献などの取り組みも積極的に行っています",
+    "url": "https://www.katayamakogyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ワンチームで日本を、そして世界の生活の質を",
+    "url": "https://www.katayamakogyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都渋谷区恵比寿南 3-1-1 いちご恵比寿グリーングラス4F",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Ichigo Ebisu Green Glass 4F, Ebisu-minami, Shibuya-ku, Tokyo 150-0022",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Katayama New Business Corporation株式会社",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社メディアッティ・ブロードバンド・コミュニケーションズMediatti Broadband Communications, Inc. （MBC)",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社メディアッティ·ブロードバンド·コミュニケーションズ]",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "現在は片山ホールディングス株式会社、日本・アメリカ・メキシコの現地法人の代表取締役社長/CEO/取締役を務める",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "現在は片山ホールディングス株式会社および片山工業株式会社の取締役を務める",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "国際基督教大学でメディア、コミュニケーション、文化専攻の学士号と日本研究副専攻を取得",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "1974年4月に伊藤忠商事株式会社畜産部に入社",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "すかいらーくグループ、モスフードサービスグループ、株式会社ココスジャパンなど日本の大手レストランチェーンで代表取締役社長や常務取締役などを歴任",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "欧米系証券会社の米国本社および日本支社を経て、オリンパス・キャピタル・ホールディングス・アジアで日本及び東南アジアにおけるプライベート・エクイティ投資に従事",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "3月初めに現地法人「カタヤマ メキシコ」を米国子会社との共同出資で設立した...",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of technology and customer base through in-house development of new technology and M&A",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Training program for female employees",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Implementation of training programs to promote career advancement and job changes for female employees",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate and business acquisitions in business domains with high invested capital efficiency",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "INGRESS AUTO VENTURES INDIA PRIVATE",
+    "url": "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile | Katayama Holdings",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Director",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Masayuki Katayama (President & CEO)",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "President/Chief Executive Officer",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "With the aim of generating highly profitable and stable cash flows, we utilize our own balance sheet, explore M&A opportunities, and engage in asset management activiities, including Limited Partnership (LP) investments in various funds (e.g., private equity, private debt, venture capital, fund of funds).",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Training program for female employees",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Implementation of training programs to promote career advancement and job changes for female employees",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Regional expansion of Bento catering service, a community dedicated service developed in Ibara City, Okayama Prefecture",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Capital allocation to alternative investments (e.g., LP investments in private equity, private credit, venture capital, and fund of funds, etc.)",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Plan industry-academia collaboration programs",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "沿革 - 片山工業 株式会社 | Katayama Kogyo — 沿革 - 片山工業 株式会社 | Katayama Kogyo 片山工業株式会社 https://www.katayamakogyo.com > company > history",
+    "url": "https://www.katayamakogyo.com/company/history",
+    "pass": 3
+   },
+   {
+    "quote": "片山工業 、メキシコで自動車部品生産 - 日本 経済新聞 — 片山工業 、メキシコで自動車部品生産 - 日本 経済新聞 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "pass": 3
+   },
+   {
+    "quote": "片山工業 (株)の新卒採用・会社概要 | マイナビ2027 — 片山工業 (株)の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp240499 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "片山工業 株式会社 様 - 導入 事例 - ユーザックシステム — 片山工業 株式会社 様 - 導入 事例 - ユーザックシステム ユーザックシステム https://www.usknet.com > 導入事例",
+    "url": "https://www.usknet.com/jirei/katayama/",
+    "pass": 3
+   },
+   {
+    "quote": "片山工業 社長・片山昌之氏 家族的経営、日米雇用に貢献 — 片山工業 社長・片山昌之氏 家族的経営、日米雇用に貢献 日刊工業新聞 https://www.nikkan.co.jp > articles > view",
+    "url": "https://www.nikkan.co.jp/articles/view/763822",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 片山工業 株式会社 | Katayama Kogyo — 会社概要 - 片山工業 株式会社 | Katayama Kogyo 片山工業株式会社 https://www.katayamakogyo.com > company > profile",
+    "url": "https://www.katayamakogyo.com/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "岡山県井原市の 片山工業 株式会社 | Katayama Kogyo Co., Ltd. — 岡山県井原市の 片山工業 株式会社 | Katayama Kogyo Co., Ltd. 片山工業株式会社 https://www.katayamakogyo.com",
+    "url": "https://www.katayamakogyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "片山工業 （自動車部品） 「社員クチコミ」 就職・転職の採用 ... — 片山工業 （自動車部品） 「社員クチコミ」 就職・転職の採用 ... OpenWork https://www.openwork.jp > company",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000pn2b0",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Domestic Offices and Factories",
+    "url": "https://www.katayamakogyo.com/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "Portfolio management involving automotive parts manufacturing, food manufacturing and services, mobility and broadband businesses, M&A, and asset management",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Katayama Manufacturing LLC（KML)",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Business",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Specialization in the development, manufacturing, and distribution of automotive parts for OEM customers is at the core of Katayama’s aumotive manufactuing business, including KML, KK, KACI, and KMEX.",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "New business in the automotive field",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Business expansion into non-automotive fields",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Expansion of customer base in the automotive field",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "創業約80年、金属加工とOEM自動車部品製造のプロフェッショナル",
+    "url": "https://www.katayamakogyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "主として、KML、片山工業、KACI及びKMEXを中心とした自動車部品製造事業において、OEM顧客向けにドア構造（外装）及び排気系部品の開発、製造及び販売業務を行っています",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Specialization in the development, manufacturing, and distribution of automotive parts for OEM customers is at the core of Katayama’s aumotive manufactuing business, including KML, KK, KACI, and KMEX.",
+    "url": "https://www.katayamaholdings.com/company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "もりかねまさひろ on X: \"何気なく検索していたら 片山工業 の夏 ... もりかねまさひろ on X: \"何気なく検索していたら 片山工業 の夏 ... X https://x.com > @nyata",
+    "url": "https://x.com/nyata/status/894526303361159172",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Masayuki Katayama - 片山工業 株式会社 - 代表取締役社長 Masayuki Katayama - 片山工業 株式会社 - 代表取締役社長 LinkedIn https://jp.linkedin.com > masayuki-katayama-43293045",
+    "url": "https://jp.linkedin.com/in/masayuki-katayama-43293045",
+    "pass": 3
+   },
+   {
+    "quote": "片山 孝志 富山県 - 片山工業 株式会社 - 代表取締役 | LinkedIn 片山 孝志 富山県 - 片山工業 株式会社 - 代表取締役 | LinkedIn LinkedIn https://jp.linkedin.com > 孝志　　富山県-片山-a1777b1a0",
+    "url": "https://jp.linkedin.com/in/%E5%AD%9D%E5%BF%97%E3%80%80%E3%80%80%E5%AF%8C%E5%B1%B1%E7%9C%8C-%E7%89%87%E5%B1%B1-a1777b1a0",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://katayama-kogyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katayama-kogyo.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.katayamakogyo.com/company/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usknet.com/jirei/katayama/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/50079/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.katayamakogyo.com/company/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katayamakagaku.co.jp/company/office_list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katayamakogyo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katayamakogyo.com/company/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katayamaholdings.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.42-q.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E9618Vy5xazoRxBk5G9GX7zn4Oz-x-cNu8TPQx9T3f9O9gU9z1xsH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kdimfg.com/projects/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jotsjournal.org/articles/10.21061/jots.v27i2.a.3",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.monkeybusiness.agency/reseller-partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://frontierline.co.jp/en/answers/white-label-japan-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carnegieendowment.org/research/2023/02/the-people-powering-japans-startup-ecosystem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katayamaholdings.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-founder-led-stocks-211239926.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/lists/startups-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nyata/status/894526303361159172",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/masayuki-katayama-43293045",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E5%AD%9D%E5%BF%97%E3%80%80%E3%80%80%E5%AF%8C%E5%B1%B1%E7%9C%8C-%E7%89%87%E5%B1%B1-a1777b1a0",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "片山工業 日本 導入",
+   "results": [
+    "https://www.katayamakogyo.com/company/history",
+    "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "https://www.usknet.com/jirei/katayama/",
+    "https://www.nikkan.co.jp/articles/view/763822",
+    "https://www.kirari-okayama.jp/search/detail.php?no=518",
+    "https://www.nttd-es.co.jp/magazine/backnumber/no109/no109-katayamakogyo.html",
+    "https://chugokukeiren.jp/info/2019/02/mfg/754/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__00003694337/",
+    "https://www.katayamakogyo.com/company/overseas-bases"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "片山工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/50079/distributors/",
+    "https://www.katayamakogyo.com/company/profile",
+    "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "https://katayamakagaku.co.jp/company/office_list.html",
+    "https://www.katayamaholdings.com/company",
+    "https://www.kirari-okayama.jp/search/detail.php?no=518",
+    "https://www.openwork.jp/a0C1000000pn2b0/compa/a0C1000000kshcU/",
+    "https://www.xn--rhts7ab7w50i.com/",
+    "https://katayama-kogyo.jp/",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "片山工業 Japan",
+   "results": [
+    "https://www.katayamakogyo.com/",
+    "https://www.katayamakogyo.com/company/profile",
+    "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "https://www.katayamaholdings.com/company",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000pn2b0",
+    "https://commu.oka-pu.ac.jp/member/membership013/index.html",
+    "https://www.kirari-okayama.jp/search/detail.php?no=518",
+    "https://employment.en-japan.com/comp-60193/",
+    "https://www.youtube.com/watch?v=qHrP_Cjn6_Y",
+    "https://katayamakogyo.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "片山工業 manufacturing customer case study",
+   "results": [
+    "https://www.42-q.com/resources/case-studies/",
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E9618Vy5xazoRxBk5G9GX7zn4Oz-x-cNu8TPQx9T3f9O9gU9z1xsH",
+    "https://www.kdimfg.com/projects/case-studies/",
+    "https://jotsjournal.org/articles/10.21061/jots.v27i2.a.3",
+    "https://thed2mco.com/case-study",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.mitutoyo.com/webfoo/wp-content/uploads/MitutoyoStory01_20240305_E_0523.pdf",
+    "https://www.komatsu.com/en-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "片山工業 white label OR reseller OR partner program",
+   "results": [
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.monkeybusiness.agency/reseller-partner-program",
+    "https://frontierline.co.jp/en/answers/white-label-japan-partner/",
+    "https://sawamotor.com/partners/white-label",
+    "https://simvoly.com/case-study/case-study-9",
+    "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "https://www.fatbit.com/partner-program-engagement-models.html",
+    "https://edamamejapan.com/whitelabel-japan-marketing-for-agencies/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "片山工業 founded funding employees revenue",
+   "results": [
+    "https://carnegieendowment.org/research/2023/02/the-people-powering-japans-startup-ecosystem",
+    "https://www.katayamaholdings.com/company",
+    "https://finance.yahoo.com/markets/stocks/articles/3-japanese-founder-led-stocks-211239926.html",
+    "https://dealroom.co/lists/startups-japan/",
+    "https://www.privco.com/company/katayama-american",
+    "https://www.kanematsu.co.jp/en/integrated_report/IR2023_3",
+    "https://www.nttd-es.co.jp/magazine/backnumber/no109/no109-katayamakogyo.html",
+    "https://www.tradingview.com/markets/stocks-japan/market-movers-highest-profit-per-employee/",
+    "https://www.staffingindustry.com/news/global-daily-news/japan-crie-anabuki-revenue-and-profits-decline",
+    "https://en.wikipedia.org/wiki/Reddit"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 片山工業",
+   "results": [
+    "https://note.com/ykbozon/n/ne9e83f68e129",
+    "https://note.com/toyokeizai_bs/n/n12ef02d6c55c",
+    "https://note.com/onomichilife/n/n8be262e9fd47",
+    "https://note.com/ogataka/n/nae4e8fd1e22c",
+    "https://note.com/ykbozon/n/n912010dea235",
+    "https://note.com/tag/%E7%89%87%E5%B1%B1%E6%99%83",
+    "https://note.com/_kitatakuma/n/n6f3a64a16a35",
+    "https://note.com/tatsuhiko_ike/n/n737faa20ffd7",
+    "https://note.com/arent3d/n/n220d30c172df",
+    "https://note.com/may5x"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 片山工業",
+   "results": [
+    "https://x.com/nyata/status/894526303361159172",
+    "https://x.com/chemicaldailyad/status/1925333724096602571",
+    "https://x.com/Nathan9983/status/1988034869126197399",
+    "https://x.com/nikoukei/status/2127965274829885949",
+    "https://x.com/KanalocoLocal/status/1948489635543343569",
+    "https://x.com/satsukikatayama/status/971196561496485890",
+    "https://x.com/tomotake94/status/2055798637964464469",
+    "https://x.com/toshiapparel39/status/2115713913870512292",
+    "https://x.com/tomotake94/status/2096900548620628291",
+    "https://x.com/abenotti_gold/status/1374749110348095496"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 片山工業",
+   "results": [
+    "https://jp.linkedin.com/in/masayuki-katayama-43293045",
+    "https://jp.linkedin.com/in/%E5%AD%9D%E5%BF%97%E3%80%80%E3%80%80%E5%AF%8C%E5%B1%B1%E7%9C%8C-%E7%89%87%E5%B1%B1-a1777b1a0",
+    "https://www.linkedin.com/pub/dir/Masayuki/Katayama/jp-0-Japan",
+    "https://www.linkedin.com/company/%E7%89%87%E5%B1%B1%E5%8C%96%E5%AD%A6%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89?trk=public_jobs_jserp-result_job-search-card-subtitle",
+    "https://www.linkedin.com/pub/dir/Masayuki/Katayama",
+    "https://jp.linkedin.com/pub/dir/Masayuki/Katayama",
+    "https://www.linkedin.com/pub/dir/Takashi/Katayama",
+    "https://jp.linkedin.com/in/%E8%8B%B1%E6%96%89-%E7%89%87%E5%B1%B1-65a3303a6",
+    "https://jp.linkedin.com/in/%E9%81%94%E5%B7%B3-%E5%B0%8F%E5%B9%A1-73a91498",
+    "https://www.linkedin.com/company/片山工業（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 片山工業",
+   "results": [
+    "https://www.facebook.com/keizai.co.jp/posts/%E7%B5%8C%E6%B8%88%E3%83%AA%E3%83%9D%E3%83%BC%E3%83%88web-%E6%9C%80%E6%96%B0%E5%8F%B7%E3%81%AE%E9%80%B8%E5%93%81%E3%81%A7%E3%81%AF%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81%E8%A3%BD%E9%80%A0%E3%81%AE%E7%89%87%E5%B1%B1%E5%B7%A5%E6%A5%AD%E6%A0%AA%E7%89%87%E5%B1%B1%E6%98%8C%E4%B9%8B%E7%A4%BE%E9%95%B7%E3%81%AE%E6%9C%AC%E7%A4%BE%E3%81%AE%E5%8C%97%E5%81%B4%E3%81%AE%E5%A1%80%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E7%89%87%E5%B1%B1%E5%B7%A5%E6%A5%AD-%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81-%E7%B5%8C%E6%B8%88%E3%83%AA%E3%83%9D%E3%83%BC%E3%83%88-%E7%A6%8F%E5%B1%B1-%E4%BC%81%E6%A5%AD%E5%B9%B4%E9%91%91/1630336229107139/",
+    "https://www.facebook.com/100003909793673/videos/",
+    "https://www.facebook.com/p/%E7%89%87%E5%B1%B1%E9%8B%B2%E8%9E%BA%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100080221380751/",
+    "https://www.facebook.com/p/%E7%89%87%E5%B1%B1%E8%87%AA%E5%8B%95%E8%BB%8A%E5%B7%A5%E6%A5%AD-100003909793673/",
+    "https://www.facebook.com/100003909793673/videos/999636243221705/",
+    "https://www.facebook.com/100003909793673/videos/1684232366481130/",
+    "https://www.facebook.com/denchukun/posts/%E3%81%8A%E3%82%82%E3%81%84%E3%82%84%E3%82%8A%E4%BF%9D%E8%82%B2%E5%9C%92%E7%89%87%E5%B1%B1%E5%B7%A5%E6%A5%AD%E5%86%85%E3%81%AB%E3%81%8A%E3%81%98%E3%82%83%E3%81%BE%E3%81%97%E3%81%A6%E5%9C%92%E5%85%90%E3%81%AE%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A8%E6%AD%8C%E3%81%A3%E3%81%9F%E3%82%8A%E8%B8%8A%E3%81%A3%E3%81%9F%E3%82%8A%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%92%E3%81%97%E3%81%A6%E6%A5%BD%E3%81%97%E3%81%8F%E9%81%8E%E3%81%94%E3%81%97%E3%81%9F%E3%82%88%E7%8E%8B%E5%86%A0%E3%81%AE%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%81%AB%E3%81%AF%E3%81%B3%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%BF%E3%82%93%E3%81%AA%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8v/709479209118542/",
+    "https://www.facebook.com/katayama.akira.9/",
+    "https://www.facebook.com/public/%E7%89%87%E5%B1%B1%E5%AD%9D%E5%BF%97/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "片山工業 note 社長",
+   "results": [
+    "https://www.katayamakogyo.com/careers/message",
+    "https://www.nikkan.co.jp/articles/view/763822",
+    "https://job.mynavi.jp/27/pc/search/corp240499/outline.html",
+    "https://j-president.net/okayama/katayamakogyo/",
+    "https://www.nttd-es.co.jp/magazine/backnumber/no109/no109-katayamakogyo.html",
+    "https://www.youtube.com/watch?v=udO9OzMIPWY",
+    "https://www.katayamaholdings.com/company",
+    "https://www.nikkei.com/article/DGXNZO69415200U4A400C1LC0000/",
+    "https://www.katayamakogyo.jp/adoption_message/",
+    "https://www.xn--rhts7ab7w50i.com/history/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "片山工業 X 投稿",
+   "results": [
+    "https://x.com/KANAJAPAN1958",
+    "https://katayamakogyo.jp/",
+    "https://www.xn--rhts7ab7w50i.com/",
+    "http://www.atomic-katayama.jp/",
+    "https://bingolife.jp/work/company/2533/",
+    "http://www.katayama-iron.com/",
+    "https://www.kirari-okayama.jp/search/detail.php?no=518",
+    "https://katayama-kogyo.jp/",
+    "https://www.katayamakogyo.net/",
+    "https://www.katayamakogyo.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

@@ -1,0 +1,1182 @@
+{
+ "name": "Famar",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T00:24:38.165058+00:00",
+ "official_url": "https://www.famar-group.com/",
+ "identified_by": "search:ddgs:bing:Famar",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$179,000",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Alimos, Attica, Greece",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1949",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Learn more about this provider",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Used in order to detect spam and improve the website's security.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to keep settings on the website's accessibility widget. This helps people with e.g. vision disabilities to properly navigate the site.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to measure the efficiency of the website’s advertisement efforts, by collecting data on the conversion rate of the website’s ads across multiple websites.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to track user’s interaction with embedded content.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stores the user's video player preferences using embedded YouTube video",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tries to estimate the users' bandwidth on pages with integrated YouTube videos.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Registers a unique ID to keep statistics of what videos from YouTube the user has seen.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Necessary for the implementation and functionality of YouTube video-content on the website.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "[#IABV2_BODY_PREFERENCE_INTRO#]",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Building on our experience, we are your reliable partner to deliver flexible solutions, from development to production and distribution of a broad range of pharmaceutical and consumer care products.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Through the commitment of our 1.800 employees, and with a network of 7 Production sites and 2 Development services centers in Europe, we supply a wide range of more than 1.800 products in a variety of dosage forms, in 80 international markets.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FAMAR has established a network of 7 Production sites, 2 Development centers and 1 Distribution center, providing development, manufacturing, quality, regulatory and logistics services for a wide range of products.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FAMAR takes a responsible approach to all aspects of its operations. Throughout the organization, we apply EHS standards that define a framework of actions with respect to our Employees, our Customers, our Suppliers and Community needs.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about this provider",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Used in order to detect spam and improve the website's security.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to keep settings on the website's accessibility widget. This helps people with e.g. vision disabilities to properly navigate the site.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to measure the efficiency of the website’s advertisement efforts, by collecting data on the conversion rate of the website’s ads across multiple websites.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to track user’s interaction with embedded content.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Stores the user's video player preferences using embedded YouTube video",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Tries to estimate the users' bandwidth on pages with integrated YouTube videos.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Registers a unique ID to keep statistics of what videos from YouTube the user has seen.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Necessary for the implementation and functionality of YouTube video-content on the website.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "[#IABV2_BODY_PREFERENCE_INTRO#]",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about this provider",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Used in order to detect spam and improve the website's security.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to keep settings on the website's accessibility widget. This helps people with e.g. vision disabilities to properly navigate the site.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to measure the efficiency of the website’s advertisement efforts, by collecting data on the conversion rate of the website’s ads across multiple websites.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Used to track user’s interaction with embedded content.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Stores the user's video player preferences using embedded YouTube video",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tries to estimate the users' bandwidth on pages with integrated YouTube videos.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Registers a unique ID to keep statistics of what videos from YouTube the user has seen.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Necessary for the implementation and functionality of YouTube video-content on the website.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "[#IABV2_BODY_PREFERENCE_INTRO#]",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "CONSUMER CARE AND COSMETIC PRODUCTS",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-dose Sterile Liquids (Eye/Ear Drops - Nasal Sprays)",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Syrups, Suspensions, Solutions, Sprays, Drops",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "PR Newswire — FAMAR Group announces contract manufacturing agreement with GE HealthCare",
+    "url": "https://cdmo.jp/insights/2026-05-20-famar-ge-healthcare-contract-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Homburg買収発表（PRNewswire）",
+    "url": "https://cdmo.jp/companies/famar-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Riku Rautsola CEO就任（PRNewswire）",
+    "url": "https://cdmo.jp/companies/famar-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Medicom Healthcare資産購入契約（PRNewswire）",
+    "url": "https://cdmo.jp/companies/famar-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1973, Famar Group has represented a solid and innovative presence in the special machine tool industry.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "Each company in the group contributes specific expertise towards a common goal: optimising the production process from raw materials to finished goods, through integrated, modular, and bespoke solutions.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "L’intera filiera è sviluppata internamente — dalla progettazione meccanica al software, fino all’automazione robotizzata — per garantire qualità, precisione e affidabilità 100% Made in Italy.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine tools capable of handling any part the customer needs to produce, through complete independent solutions or versatile and highly productive integrated processes.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2018, Famar Group celebrates its 45th year, and in the same year, the company's international expansion leads to the birth of Famar Machinery Ltd, based commercially in Shanghai and responsible for the entire Eastern market.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "Opened in 2025 in Charlotte (North Carolina), the American branch consolidates Famar's presence on the American continent. It manages sales, service, and direct technical support, guaranteeing reduced response times and a constant presence with customers.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "a great reality present all over the world",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "The story of Famar began in 1973, with the launch of M.T. (Marinello-Testa) in Rivoli (TO), a small company specialising in mechanical processing and the overhaul of machine tools.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "With the move to Sant'Ambrogio di Torino in 1982, the journey of building high-tech special machine tools began, limited to the Turin production area.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "As early as 1986, Famar launched its first product intended to broaden its market horizons: the Benjamin twin-spindle horizontal lathe, a machine with a special and innovative loading system.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Pharmaceutical CDMO in Europe | FAMAR Contract Manufacturing",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FAMAR has established a network of 7 Production sites, 2 Development centers and 1 Distribution center, providing development, manufacturing, quality, regulatory and logistics services for a wide range of products.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FAMAR, a leading European contract development and manufacturing organization, is pleased to announce the appointment...",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Contract Manufacturing Services | FAMAR",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing Services",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "PR Newswire — FAMAR Group announces contract manufacturing agreement with GE HealthCare",
+    "url": "https://cdmo.jp/insights/2026-05-20-famar-ge-healthcare-contract-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "商業スケール、GMP臨床バッチ（Phase I/II/III）、GMP Pilot Plant（小ロット商業バッチ含む）",
+    "url": "https://cdmo.jp/companies/famar-group/",
+    "pass": 3
+   },
+   {
+    "quote": "In the new, technologically advanced Sant'Ambrogio facility, the over 6500 m² plant houses the design and development of innovative solutions for milling machinery.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2001, the Famar plant doubled in size to meet the ever-increasing demands of its customers.",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "providers of contract manufacturing",
+    "url": "https://firepro.com/wp-content/uploads/FAMAR-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing liquid, solid and semi-solid forms. The",
+    "url": "https://firepro.com/wp-content/uploads/FAMAR-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Packaging, Pharmaceutical Manufacturing, Technical Development, Logistics And Distribution, Product Transfer And Industrialization",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Famar is a European Contract Manufacturing and Development partner, for the Pharmaceutical and Healthcare industry.",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Provider of contract manufacturing services intended for the pharmaceutical and healthcare industry.",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   },
+   {
+    "quote": "Provider of contract manufacturing services intended for the pharmaceutical and healthcare industry. The company offers pharmaceutical manufacturing and development services starting from development to production and distribution of a broad range of pharmaceutical and consumer care products.",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   },
+   {
+    "quote": "Provider of contract manufacturing services intended for the pharmaceutical and healthcare industry. The company offers",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   },
+   {
+    "quote": "MIP Pharma (Homburg Plant)",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Through the commitment of our 1.800 employees, and with a network of 7 Production sites and 2 Development services centers in Europe, we supply a wide range of more than 1.800 products in a variety of dosage forms, in 80 international markets.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FAMAR takes a responsible approach to all aspects of its operations. Throughout the organization, we apply EHS standards that define a framework of actions with respect to our Employees, our Customers, our Suppliers and Community needs.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ家族が25年以上経営する、独立した非上場の会社です",
+    "url": "https://www.proglenth.com/cdmo/c/famar",
+    "pass": 3
+   },
+   {
+    "quote": "FirePro is certified and listed by the most prestigious US",
+    "url": "https://firepro.com/wp-content/uploads/FAMAR-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At FAMAR",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Through the outstanding knowledge and commitment of our 1.850 employees and with a network of 6 production sites and 2 R&D units, we supply a wide range of 1.800 products for more than 80 international markets.",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of FAMAR?",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does FAMAR have?",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Famar Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/famar/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/famar/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Famar has 1,758 total employees.",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   },
+   {
+    "quote": "What is Famar’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Famar is",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Please state your consent ID and date when you contact us regarding your consent.",
+    "url": "https://www.famar-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Please state your consent ID and date when you contact us regarding your consent.",
+    "url": "https://www.famar-group.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Please state your consent ID and date when you contact us regarding your consent.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tel.: +357 25 379999 | Fax: +357 25 354432 | Email: mail@firepro.com",
+    "url": "https://firepro.com/wp-content/uploads/FAMAR-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "公式サイトに日本の拠点や窓口は載っていません",
+    "url": "https://www.proglenth.com/cdmo/c/famar",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも造影剤・核医学診断薬といった分野でのCDMO需要が高まる可能性があり、海外事例として参考にしていただければと思います",
+    "url": "https://cdmo.jp/insights/2026-05-20-famar-ge-healthcare-contract-manufacturing/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FAMAR｜固形剤・液剤・半固形剤・無菌製剤の受託製造と開発、ギリシャ... — ギリシャを中心に欧州で製造を受けるCDMO、FAMARの受託の概要です。錠剤とカプセル、液剤と軟膏・坐剤、点眼剤やアンプル・凍結乾燥バイアルなどの無菌製剤、二次包装、開発、品質、薬事、物流と、7つの製造拠点をまとめています。",
+    "url": "https://www.proglenth.com/cdmo/c/famar",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR、GEヘルスケアと造影剤のCMO契約を締結——ドイツ・ホンブルク拠... — May 20, 2026 · 欧州CDMOのFAMAR Groupは、GEヘルスケアとヨウ素造影剤のバイアル充填・仕上げ製造契約を締結。独ホンブルク拠点で2028年より商業生産を開始し、2031年には年2500万患者分の供給を目指す。",
+    "url": "https://cdmo.jp/insights/2026-05-20-famar-ge-healthcare-contract-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Pharmaceutical CDMO in Europe | FAMAR Contract Manufacturing — Famar is a LEADING European provider of pharmaceutical manufacturing and development services with a legacy of 75 years of technology expertise.",
+    "url": "https://www.famar-group.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR Group｜固形・無菌注射・点眼液の欧州マルチサイトCDMO | cdmo.... — May 24, 2026 · 企業概要 FAMAR Groupは1949年にギリシャで創業した欧州のCDMOで、ドイツ・スペイン・イタリア・ギリシャに7製造拠点を展開する。固形経口製剤（錠剤・カプセル・顆粒・散剤・発泡錠）、無菌注射剤（アンプル・バイアル・凍結乾燥）、点眼液・半固形外用剤まで幅広い剤形に対応し、製剤開発 ...",
+    "url": "https://cdmo.jp/companies/famar-group/",
+    "pass": 3
+   },
+   {
+    "quote": "立形逆さ複合旋盤 FAMAR (伊) | 伊藤忠マシンテクノス — FAMAR TANDEM machine video FAMAR 伊藤忠マシンテクノス / ITOCHU MACHINE-TECHNOS Corporation Watch on",
+    "url": "https://itcmt.co.jp/products/2017/04/post-12.html",
+    "pass": 3
+   },
+   {
+    "quote": "Famar - Gruppo Famar — Since 1973, Famar Group has represented a solid and innovative presence in the special machine tool industry. Each company in the group contributes specific expertise towards a common goal: optimising the production process from raw materials to finished goods, through integrated, modular, and bespoke solutions. L’intera filiera è sviluppata internamente — dalla progettazion",
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "pass": 3
+   },
+   {
+    "quote": "Pharmaceutical Contract Manufacturing Services | FAMAR — FAMAR Group offers top-tier pharmaceutical, healthcare, and cosmetic manufacturing with advanced facilities and compliance across Europe. Learn more today.",
+    "url": "https://www.famar-group.com/manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR | LinkedIn — FAMAR | LinkedInのフォロワー数74,410人。Your Leading Contract Manufacturing and Development Partner | Famar is a European Contract Manufacturing and Development partner, for the Pharmaceutical and Healthcare industry. Building on our 75 years’ expertise, we are your reliable partner to deliver flexible solutions, from development to production and distribution. Driven by our ...",
+    "url": "https://jp.linkedin.com/company/famar",
+    "pass": 3
+   },
+   {
+    "quote": "Famar Group | LinkedIn — FAMAR Machinery Ltd, Chinese branch of the Group born to manage all the Chinese market. Famar Group machines are designed around Customer's workpiece, considering features, production volumes and machining time required and delivering on the market a highly competitive product.",
+    "url": "https://jp.linkedin.com/company/famar-srl",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR F - firepro.com — Risks Involved & Consequences FAMAR production facilities in Greece are in charge of manufacturing liquid, solid and semi-solid forms. The premises are an essential component of the company’s overall supply chain and operations. The need to engage certified and reliable fire suppression to protect key operational assets was imperative. Fires in these types of equipment can ",
+    "url": "https://firepro.com/wp-content/uploads/FAMAR-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Spindle Failure Analysis: FAMAR Spindle Case Study — Feb 3, 2026 · This FAMAR spindle case study highlights an important reality in CNC spindle repair: Small setup errors can lead to large-scale failures. Without precise measurement, proper documentation, and correct engineering, preload issues like this can go undetected—resulting in repeated failures, unplanned downtime, and increased operationa",
+    "url": "https://restlessmachines.com/spindle-failure-analysis-famar-spindle-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTINUOUS IMPROVEMENT - FAMAR Group — Explore Famar’s continuous improvement initiatives, operational excellence, innovation, and quality in pharmaceutical manufacturing and services.",
+    "url": "https://www.famar-group.com/continuous-improvement/",
+    "pass": 3
+   },
+   {
+    "quote": "Famar and IMA Active: partners in excellence. | IMA Group — Nov 28, 2022 · As seen in Manufacturing Chemist – December 2022 issue. Established in 1949, Famar is a leading European provider of pharmaceutical manufacturing and development services. For 70 years the company has been a reliable partner delivering flexible solutions, from development to production and distribution of a broad range of p",
+    "url": "https://imagroup.com/insights/famar-and-ima-active-partners-in-excellence/",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR Revenue, Funding & Valuation - prospeo.ioFamar Stock Price, Funding, Valuation, Revenue & Financial ...Famar 2026 Company Profile: Valuation, Funding & Investors ...FAMAR Information - RocketReachKEY FIGURES - Famar GroupFamar Abbigliamento 2026 Company Profile: Valuation, Funding ...FAMAR Group | Fundz — FAMAR has revenue of $320,000,000, estimated valuation of $1,024,000,000. Find contacts",
+    "url": "https://prospeo.io/c/famar-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Famar Stock Price, Funding, Valuation, Revenue & Financial ... — Jul 22, 2024 · See Famar funding rounds, investors, investments, exits and more. Evaluate their financials based on Famar's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/famar/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Famar 2026 Company Profile: Valuation, Funding & Investors ...FAMAR Information - RocketReachKEY FIGURES - Famar GroupFamar Abbigliamento 2026 Company Profile: Valuation, Funding ...FAMAR Group | Fundz — Information on valuation, funding, acquisitions, investors, and executives for Famar. Use the PitchBook Platform to explore the full profile. FAMAR is a Pharmaceutical Manufacturing, Personal Prod",
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR Information - RocketReachKEY FIGURES - Famar GroupFamar Abbigliamento 2026 Company Profile: Valuation, Funding ...FAMAR Group | Fundz — FAMAR is a Pharmaceutical Manufacturing, Personal Products, and Pharmaceuticals company located in GR with $246.3 million in revenue and 1,936 employees. Find top employees, contact details and business statistics at RocketReach. FAMAR in numbers: 75+ years ",
+    "url": "https://rocketreach.co/famar-profile_b5c6d07ef42e0cfe",
+    "pass": 3
+   },
+   {
+    "quote": "KEY FIGURES - Famar Group — FAMAR in numbers: 75+ years of pharmaceutical CDMO experience, with 7 production sites, 2 development centres and 1 distribution centre in Europe.",
+    "url": "https://www.famar-group.com/key-figures/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "FAMAR Group (@FAMAR_Group) / X Welcome to the new FAMAR Group page.A page born to get you informed about news, initiatives, products, curiosities and to interact with you!",
+    "url": "https://x.com/famar_group",
+    "pass": 3
+   },
+   {
+    "quote": "F.A.M.A.R (@FAMAR__2022) / X F.A.M.A.R @FAMAR__2022 Fermoy and Mallow against replacement Fermoy Joined December 2022",
+    "url": "https://x.com/FAMAR__2022",
+    "pass": 3
+   },
+   {
+    "quote": "F.A.M.A.D (@FAMAR_2022) / Posts / X Mar 30 Thanks to all who assisted and help promote last night's Fermoy's Vigil of Solidarity with the people of Gaza @CampaignCork @TheNewReview2 @sharonlambert0 @LiamQuaide @TadhgHickey @FAMAR_2022 @cronin132 A few pics and thanks again ️💚🖤 🇵🇸 🇮🇪 💬 2",
+    "url": "https://x.com/FAMAR_2022",
+    "pass": 3
+   },
+   {
+    "quote": "𝕱𝖆𝖒𝖆𝖗' (@Famar_famar) / X 18+ #byler #foah #finnwolfhard ️It was the best thing i've ever ️Oh, my darlin', don't stop lovin' me. You're the one",
+    "url": "https://x.com/Famar_famar",
+    "pass": 3
+   },
+   {
+    "quote": "𝕱𝖆𝖒𝖆𝖗' (@Famar_famar) on X - x.com Nov 8, 2026 · 𝕱𝖆𝖒𝖆𝖗' (@Famar_famar) on X Это 2я🧵 про эстетику рук Финна. И сейчас будут видео. В них даже не важно что он говорит, там только на руки внимание и обращаешь... Форма его кистей и запястей, как он бессознательно изгибает ...",
+    "url": "https://x.com/Famar_famar/status/2119326992298336413",
+    "pass": 3
+   },
+   {
+    "quote": "あーちゃろ (@Famar0825) / X \\モデルプレス夏休みプレゼント企画🎁／ ビクセン（Vixen）防振双眼鏡 ATERA II H12×30 を1名様に 1⃣モデルプレスX（@modelpress）をフォロー 2⃣「#モデルプレス読者プレゼント」とハッシュタグを添えてこの投稿を引用ポスト 📅8/23（日）23:59締切！",
+    "url": "https://x.com/Famar0825",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "FAMAR - LinkedIn Famar is a European Contract Manufacturing and Development partner, for the Pharmaceutical and Healthcare industry. Building on our 75 years’ expertise, we are your reliable partner to deliver ...",
+    "url": "https://www.linkedin.com/company/famar",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR - LinkedIn Famar is a European Contract Manufacturing and Development partner, for the Pharmaceutical and Healthcare industry. Building on our 75 years’ expertise, we are your reliable partner to deliver flexible solutions, from development to production and distribution. Driven by our customer-care mindset, we offer services covering the majority of pharmaceutical forms, while providing a p",
+    "url": "https://es.linkedin.com/company/famar",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR | LinkedIn Famar is a European Contract Manufacturing and Development partner, for the Pharmaceutical and Healthcare industry. Building on our 75 years’ expertise, we are your reliable partner to deliver flexible solutions, from development to production and distribution. Driven by our customer-care mindset, we offer services covering the majority of pharmaceutical forms, while providing a p",
+    "url": "https://it.linkedin.com/company/famar",
+    "pass": 3
+   },
+   {
+    "quote": "Grupo Famar - LinkedIn Grupo Famar | 74 followers on LinkedIn. Soluciones marítimas confiables para la industria acuícola | Servicios Acuícolas",
+    "url": "https://www.linkedin.com/company/grupo-famar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FAMAR GROUP | Avigliana - FacebookFamar Profiles - FacebookFAMAR Travel & Adventure - FacebookFAMAR - FacebookFamars USA - FacebookHerrajes Famar | Agüimes - FacebookFAMAR Soluzioni per Edilizia | Falconara Marittima - Facebook Oct 9, 2026 · FAMAR GROUP, Avigliana. 433 followers · 47 were here. FAMAR Group è da oltre 40 anni produttore di macchine utensili, nello specificio di torni verticali a ma",
+    "url": "https://www.facebook.com/famargroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Famar Profiles - Facebook View the profiles of people named Famar. Join Facebook to connect with Famar and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/public/Famar/",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR Travel & Adventure - Facebook The Official Cancun International Airport Company to provide Shuttle Services - Arrivals & Departures Transfers - Only Private Services - All Inclusive...",
+    "url": "https://business.facebook.com/groups/230960060014/",
+    "pass": 3
+   },
+   {
+    "quote": "FAMAR - Facebook Mar 11, 2026 · FAMAR. 712 likes. Sports league Dear Competitors, As promised, we would like to provide a further update regarding the IFMAR Electric Track World Championships scheduled later this month in China. IFMAR has been in daily communication with FEMCA, the event host, and several contacts in China. While discussions remain ongoing, the matters affecting the event have not",
+    "url": "https://www.facebook.com/p/FAMAR-100057645902713/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.famar-group.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.famar-group.com/careers/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.famar-group.com/manufacturing/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.famar-group.com/wp-content/uploads/2021/10/HERO_-1920x420.jpg",
+    "status": "network_error:SSLError",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.proglenth.com/cdmo/c/famar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdmo.jp/insights/2026-05-20-famar-ge-healthcare-contract-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdmo.jp/companies/famar-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.famargroup.com/en/gruppo-famar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/famar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://firepro.com/wp-content/uploads/FAMAR-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://restlessmachines.com/spindle-failure-analysis-famar-spindle-case-study/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/famar-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/famar/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/433521-91",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/famar-profile_b5c6d07ef42e0cfe",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/famar_group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FAMAR__2022",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FAMAR_2022",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Famar_famar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/famar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/famar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/famar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/grupo-famar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/famargroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Famar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/230960060014/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/FAMAR-100057645902713/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Famar_famar/status/2119326992298336413",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Famar0825",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Famar",
+   "results": [
+    "https://grokipedia.com/page/Famar",
+    "https://www.famar-group.com/",
+    "https://www.famargroup.com/en/",
+    "https://www.famargroup.com/en/gruppo-famar/",
+    "https://www.famar-group.com/manufacturing/",
+    "https://www.linkedin.com/company/famar",
+    "https://www.famar-srl.it/en/",
+    "https://framar.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Famar 日本 導入",
+   "results": [
+    "https://www.proglenth.com/cdmo/c/famar",
+    "https://cdmo.jp/insights/2026-05-20-famar-ge-healthcare-contract-manufacturing/",
+    "https://www.famar-group.com/",
+    "https://cdmo.jp/companies/famar-group/",
+    "https://itcmt.co.jp/products/2017/04/post-12.html",
+    "https://jp.linkedin.com/company/famar",
+    "https://www.mine-blog.tech/farmers-delight-addon/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Famar 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Famar Japan",
+   "results": [
+    "https://www.famargroup.com/en/gruppo-famar/",
+    "https://www.famar-group.com/",
+    "https://www.famar-group.com/manufacturing/",
+    "https://jp.linkedin.com/company/famar",
+    "https://jp.linkedin.com/company/famar-srl",
+    "https://itcmt.co.jp/products/2017/04/post-12.html",
+    "https://www.famargroup.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Famar manufacturing customer case study",
+   "results": [
+    "https://firepro.com/wp-content/uploads/FAMAR-Case-Study.pdf",
+    "https://restlessmachines.com/spindle-failure-analysis-famar-spindle-case-study/",
+    "https://www.famar-group.com/",
+    "https://www.famar-group.com/continuous-improvement/",
+    "https://imagroup.com/insights/famar-and-ima-active-partners-in-excellence/",
+    "https://presentations.boussiasevents.gr/files/_boussias_conferences_content/presentations/lean_conference/2023/Gavrilakis_leanmanufacturing_2023.pdf",
+    "https://www.famargroup.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Famar white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Famar founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/famar-revenue",
+    "https://www.cbinsights.com/company/famar/financials",
+    "https://pitchbook.com/profiles/company/433521-91",
+    "https://rocketreach.co/famar-profile_b5c6d07ef42e0cfe",
+    "https://www.famar-group.com/key-figures/",
+    "https://pitchbook.com/profiles/company/496687-69",
+    "https://app.fundz.net/companies/famar-group"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Famar",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/srt_taka/n/nff6c2d40c11b",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Famar",
+   "results": [
+    "https://x.com/famar_group",
+    "https://x.com/FAMAR__2022",
+    "https://x.com/FAMAR_2022",
+    "https://x.com/Famar_famar",
+    "https://x.com/Famar0825",
+    "https://x.com/Famar_famar/status/2115630324067528819",
+    "https://x.com/Famar_famar/status/2127227440992776703"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Famar",
+   "results": [
+    "https://www.linkedin.com/company/famar",
+    "https://es.linkedin.com/company/famar",
+    "https://it.linkedin.com/company/famar",
+    "https://www.linkedin.com/company/grupo-famar",
+    "https://ca.linkedin.com/in/mara-candido-b126b719",
+    "https://es.linkedin.com/in/bruce-vielle-39295218",
+    "https://de.linkedin.com/company/famar-werkzeugmaschinen-gmbh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Famar",
+   "results": [
+    "https://www.facebook.com/famargroup/",
+    "https://www.facebook.com/public/Famar/",
+    "https://business.facebook.com/groups/230960060014/",
+    "https://www.facebook.com/p/FAMAR-100057645902713/",
+    "https://www.facebook.com/FamarsUSA/",
+    "https://www.facebook.com/hfamar/",
+    "https://www.facebook.com/famaredilizia/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Famar note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.com/fit_quince943/n/n342e06bca864"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Famar X 投稿",
+   "results": [
+    "https://x.com/Famar_famar/status/2119326992298336413",
+    "https://www.famar-group.com/",
+    "https://x.com/Famar0825",
+    "https://vivionsquare.com/entry/70069",
+    "https://www.pixiv.net/users/140395",
+    "https://anonymous-post.mobi/archives/77561",
+    "http://fanbox.cc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部33頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部33頁・検索13回）"
+ }
+}

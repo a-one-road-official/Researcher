@@ -2014,21 +2014,21 @@
 ## 有価証券報告書の設備の状況・セグメント情報・将来見通しの読み方（reading annual report capex plan segment forward-looking statement）
 - 文脈：企業
 - 手順・やり方：
-  - 「【1分でわかる有報の読み方 Vol.11】「設備の状況」で企業の生産能力と未来の大型投資計画を見抜く｜まさ（税理士 髙筒雅彦）」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「【1分でわかる有報の読み方 Vol.11】「設備の状況」で企業の生産能力と未来の大型投資計画を見抜く」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「一見地味な固定資産のリストに見えますが、企業の生産能力の上限や、数年先を見据えた「攻めの大型投資計画」がいち早く分かる重要セクションです」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「これから建設・導入する工場や大型設備の投資予定額と完成時期を確認します」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「設備投資の「資金調達方法（手元資金か借入・増資か）」」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「計画中の大型設備投資をどうやって支払う予定かが記載されています」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「「衛星の量産工場やクリーンルームの新設」「大型試験設備（振動・熱真空試験機）の導入」「地上局ネットワークの増設」などの投資計画を追うことで、研究室レベルの試作段階から、本格的な量産・商業化インフラへの脱皮がどこまで進んでいるかを客観的に評価できます」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「なぜデータ収集がこれほどストレスになるのか、その根本原因と「ストレスフリーな連携」を実現する方法を解説します」（https://biz.moneyforward.com/accounting/basic/45916/）
-  - 「今後の設備投資について資金調達の方法も含めた計画も表示されるため、将来の安全性の予測にも役立ちます」（https://biz.moneyforward.com/accounting/basic/45916/）
-  - 「事業年度の開始時期と終了時期、定時株主総会の時期、基準日や配当の基準日、株式の単元数、公告の方法などが記載」（https://biz.moneyforward.com/accounting/basic/45916/）
-  - 「決算書のもらい方は、電話や対面、またはメールなどの文書で依頼し入手する、もしくは閲覧する方法が一般的です」（https://biz.moneyforward.com/accounting/basic/45916/）
-  - 「決算報告書の見方とは？初心者でも5分で経営状況を把握するコツ」（https://biz.moneyforward.com/accounting/basic/45916/）
-  - 「仮決算とは、中間申告の方法の1つです」（https://biz.moneyforward.com/accounting/basic/45916/）
-  - 「中間申告には予定申告もあり、どちらを選ぶかは自由ですが、それぞれどちらが適した方法なのかしっかりと理解しておく必要があります」（https://biz.moneyforward.com/accounting/basic/45916/）
-  - 「当社は第8期において東証グロース上場および公募増資・大型デット調達を実施し、自己資本比率78.6%という鉄壁の財務耐久力を確立しました」（https://note.com/good_dill292/n/n566358f01735）
+  - 「有価証券報告書、読む理由&コツ｜takのuma」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「有価証券報告書、読む理由&コツ」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「現に中小型液晶パネルを製造するジャパンディスプレイは、Appleが販売するiPhoneの売れ行きの不調が要因で経営が大きく揺らいでいます」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「そして、今回のnote記事のタイトルにもある「大局的に読む有価証券報告書」について、書籍『3つの視点で会社がわかる 「有報」の読み方（第3版）』（編者：EY新日本有限責任監査法人）の中で、以下の6つのステップで説明されていました」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「以下、それぞれのステップで、有価証券報告書のどこを見ると良いのかについて抜粋したいと思います」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「Step1：企業のビジネスを読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「Step2：企業の業績トレンドを読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「Step3：企業利益等の詳細を読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「Step4：企業の財務健全性を読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「Step5：企業の将来情報を読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「Step6：企業の会計トピックスを読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「☕️ Step1：企業のビジネスを読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「☕️ Step2：企業の業績トレンドを読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「☕️ Step3：企業利益等の詳細を読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
+  - 「☕️ Step4：企業の財務健全性を読み解く！」（https://note.com/coffee_katateni/n/nf0ea6f6644df）
 - 突き合わせ・推定：
   - 「監査人は、当社グループが単一CGUとして集計する前提の合理性、将来事業計画に基づく割引キャッシュ・フロー見積もりの妥当性を検証し、現時点で減損損失の認識は不要であると判断・認定いたしました」（https://note.com/good_dill292/n/n566358f01735）
   - 「専門用語「バーンレート」をわかりやすく平易に解説しつつ、資金ショートリスクの有無を検証します」（https://note.com/good_dill292/n/na85fb5504591）
@@ -2039,22 +2039,24 @@
   - 「会社自身の説明を読み、自分なりの仮説を持つ」（https://note.com/olp2017/n/ne86a3fa45995）
   - 「その仮説を、説明会や面接、社員の話で確かめる」（https://note.com/olp2017/n/ne86a3fa45995）
 - 一次情報の探し方：
-  - 「有価証券報告書は分量も多くとっつきにくいイメージがあります」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「毎回連載で少しずつ有価証券報告書の読み方を紐解いていきたいと思います」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「有価証券報告書（有報）の【設備の状況】には、企業が事業を行うために保有している工場、研究開発拠点、オフィスなどの「主要な設備」の帳簿価額や従業員数、そして今後予定している「設備の新設・除却等の計画」が記載されています」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「私自身の投資経験と税理士の専門知識を活かし、宇宙株をはじめとする注目企業の有価証券報告書を「要約・ポイント解説・リスク分析」した有料記事を配信しています」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「個別銘柄の有価証券報告書の要約・分析・解説の記事を格納したマガジンがあります」（https://note.com/good_dill292/n/n54e8c9bcb676）
-  - 「有価証券報告書とは？読み方や調べ方、見るべきポイントを解説 | [ファンダナビ]Funda Navi」（https://navi.funda.jp/article/securities-report）
-  - 「有価証券報告書とは？読み方や調べ方、見るべきポイントを解説」（https://navi.funda.jp/article/securities-report）
-  - 「有価証券報告書（ゆうかしょうけんほうこくしょ）とは、上場企業が年に一回提出する企業情報の詳細が記載された書類です」（https://navi.funda.jp/article/securities-report）
-  - 「なお、有価証券報告書は英語で「Securities Report」と表記されます」（https://navi.funda.jp/article/securities-report）
-  - 「この記事では、有価証券報告書の読み方や調べ方などを企業事例を用いてわかりやすく解説します」（https://navi.funda.jp/article/securities-report）
-  - 「決算の3か月後に発表される」（https://navi.funda.jp/article/securities-report）
-  - 「有価証券報告書の読み方を企業事例を用いて解説」（https://navi.funda.jp/article/securities-report）
-  - 「上場企業は、金融商品取引法第24条によって、有価証券報告書を内閣総理大臣へ提出することが義務付けられています」（https://navi.funda.jp/article/securities-report）
-  - 「そのため、有価証券報告書は誰でも閲覧することができます」（https://navi.funda.jp/article/securities-report）
-  - 「また、非上場企業でも規模の大きな有価証券の取引を行ったり、株主数が多かったりした場合には、有価証券報告書の提出が義務付けられます」（https://navi.funda.jp/article/securities-report）
+  - 「有価証券報告書は分量も多くとっつきにくいイメージがあります」（https://note.com/good_dill292/n/nf9ddd1965da0）
+  - 「毎回連載で少しずつ有価証券報告書の読み方を紐解いていきたいと思います」（https://note.com/good_dill292/n/nf9ddd1965da0）
+  - 「有価証券報告書（有報）の【経理の状況】における注記事項の目玉が「セグメント情報」です」（https://note.com/good_dill292/n/nf9ddd1965da0）
+  - 「【セグメント情報】を分解して見ることで、既存事業の稼ぐ力の強さと、新規宇宙事業の売上成長スピードを別々に評価できるため、会社全体の合算決算だけでは気づけない「隠れた成長株」を発掘する武器になります」（https://note.com/good_dill292/n/nf9ddd1965da0）
+  - 「私自身の投資経験と税理士の専門知識を活かし、宇宙株をはじめとする注目企業の有価証券報告書を「要約・ポイント解説・リスク分析」した有料記事を配信しています」（https://note.com/good_dill292/n/nf9ddd1965da0）
+  - 「個別銘柄の有価証券報告書の要約・分析・解説の記事を格納したマガジンがあります」（https://note.com/good_dill292/n/nf9ddd1965da0）
+  - 「Synspective 第8期（2025年12月31日決算）有価証券報告書【完全要約全文】｜まさ（税理士 髙筒雅彦）」（https://note.com/good_dill292/n/n566358f01735）
+  - 「📄『有価証券報告書』をキャリア視点で読んでみる ～会社自身が書いた「いちばん確かな自己紹介」を読んでみよう～🪴｜児玉麗｜キャリアコンサルタント／繊細で深く考える方のキャリアと心の支援」（https://note.com/olp2017/n/ne86a3fa45995）
+  - 「有価証券報告書、読む理由&コツ｜takのuma」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「有価証券報告書、読む理由&コツ」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「有価証券報告書（有報）は約１００ページくらいあり、読むのが大変」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「3月決算を迎え、４月以降開示されるこの文書」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「では、その次に読むものは・・・決算短信では」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「決算短信には、さらに詳細な業績や財務情報がある」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「決算短信では得られない詳細な情報があるので」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
 - 失敗・落とし穴：
+  - 「ファンダメンタルズ分析に基づいて投資する場合、企業のリスクや課題の把握は必ずしておかなければなりません」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
+  - 「中長期投資やファンダメンタルズ投資をする上で、最も大切な情報が「」（https://note.com/aum_kat1/n/nb9fe3a5efe22）
   - 「法定開示は投資家保護を主眼に置いたものですので、情報に誤りがあると、投資判断に有用な情報が開示されたことにはなりません」（https://biz.moneyforward.com/accounting/basic/45916/）
   - 「徹底的に、投資してはダメな理由と投資すべき理由を探すために」（https://note.com/good_dill292/n/n566358f01735）
   - 「⑥ 衛星打上の失敗のリスクについて：ロケット点火失敗・軌道投入不能（保険未カバーの事業機会損失）リスク」（https://note.com/good_dill292/n/n566358f01735）
@@ -2068,9 +2070,8 @@
   - 「40%以上あれば優良、20%を下回ると少し注意が必要」（https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/）
   - 「100%を下回っている状態は、短期的な資金繰りが厳しい可能性を示唆するため注意が必要です」（https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/）
   - 「有価証券報告書は、企業分析における非常に強力なツールですが、その情報を活用する上では、いくつかの注意点を理解しておく必要があります」（https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/）
-  - 「実際に、多くの有価証券報告書には、以下のような趣旨の注意書き（ディスクレーマー）が記載されています」（https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/）
-  - 「ここに書かれている情報を鵜呑みにするのではなく、あくまで数ある判断材料の一つとして客観的に捉える姿勢が重要です」（https://crexgroup.com/ja/data/column/research-methods/securities-report-reading-guide/）
 - 実例：
+  - 「会社全体の利益率が低く見えても、実は成長事業単体では極めて高い利益率を誇っているケースが多々あります」（https://note.com/good_dill292/n/nf9ddd1965da0）
   - 「」を2019年にイプシロンロケット4号機で打上げ（日本の政府系機関衛星開発をスタートアップが受託した初の事例）」（https://note.com/good_dill292/n/n41c622e52337）
   - 「▪ 国の宇宙関連予算の削減、防衛・安全保障政策の変更、あるいは入札・採択結果の不調等が生じた場合、当社グループの受注および業績に重大な悪影響を及ぼす可能性」（https://note.com/good_dill292/n/n41c622e52337）
   - 「」の打上げ中止を余儀なくされた事例のように、予期せぬ国際政治情勢の変化が打上げ計画や事業運用に重大な支障をきたすリスク」（https://note.com/good_dill292/n/n41c622e52337）
@@ -2085,7 +2086,6 @@
   - 「また、配当しすぎた結果、資金ショートするという事態は避けるため、手元の資金の状況もふまえて配当金額を決定します」（https://cpa-apple.com/2593/）
   - 「（実践編）「キャッシュ・フロー計算書」の事例分析 ～15社分のCF計算書を比較してみた～」（https://cpa-apple.com/2593/）
   - 「（実践）事例で理解する「財務諸表分析」～任天堂、ユニクロ、アサヒビール～【分析後編】」（https://cpa-apple.com/2593/）
-  - 「（実践）事例で理解する「財務諸表分析」～ケンタッキー、スシロー、丸亀正麺～【回答/分析編】」（https://cpa-apple.com/2593/）
 
 ## 公開文書のメタデータ・採用ページ・技術ブログから会社の業務の実態を読む（OSINT）（OSINT document metadata job postings tech blog business process）
 - 文脈：企業
@@ -3731,21 +3731,21 @@
 ## 競合仮説分析（ACH）とOSINTの情報評価の実務ブログ（誤り仮説・合わない証拠・結論を変える証拠）（analysis of competing hypotheses OSINT practitioner blog disconfirming evidence）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
+  - 「この記事では、プログラミング初心者・セキュリティ初心者でも理解できるように、GitHubの仕組みから使い方、プログラムのアップロード、さらにはサーバを借りて自分のサービスを公開するところまで、ステップごとに丁寧に解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「Let’s EncryptとCertbotで、無料のSSL/TLS証明書を取ってサイトをHTTPS化する手順を初心者向けに解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
+  - 「競合仮説分析（ACH）とは：8つの手順と限界」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「Forecasting: methodology and our track record」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「競合仮説分析（ACH）：使い方と、うまくいかないとき」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「問題を分析する自然なやり方は、早い段階で見解を固め、それを支える証拠を集めることだ」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ACHの8つの手順」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ホイヤーはACHを8段階の手順として示した（」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「“No announcement found” is informative only if you could reasonably expect to find one. Record which site, dates and search method were checked, whether the page was accessible and whether the source normally publishes that kind of notice. An incomplete archive or failed search does not establish absence.」（https://osintblog.com/blog/how-to-build-test-competing-hypotheses-osint）
   - 「【初心者完全解説】デジタルフォレンジック5大ツールの使い方｜FTK Imager・Autopsy・Magnet AXIOM・Volatility・Wireshark」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「FTK Imager・Autopsy・Magnet AXIOM・Volatility・Wiresharkの使い方を初心者向けに解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「Splunkの初期設定・データの入れ方・データの整え方・時刻の整合方法を解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「この記事ではSplunkの初期設定・データの入れ方・データの整え方・時刻の整合方法を、専門用語をかみ砕きながら丁寧に解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「加えて、情報分析そのものの進め方の改革の必要性が指摘されており、様々な」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「Stephen Marrin, ImproingIntelligence Analysis: Bridging the Gap between」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「Intelligence Centers: An Experiment in Applying Structured Methods, Joint Military」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「要性に余り理解を示さなかったのは、軍の教育機関において情報の分析方法が」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「した「合理的敵情判断ノ方法」及び「敵情補充ノ原則」である14」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「このほか、情報分析方法について論じたものとしては以下を参照のこ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「「合理的敵情判断ノ方法」及び「敵情補充ノ法則」に示されている井上の情」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「報分析の方法論（以下「井上の情報論」という）について、これまで情報分析」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「なお、教案とは、「教師が授業の目的、方法、時間配当、参考資料などにつ」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「拠の追加を行った場合、新要素について、第3段階の手順を実施する」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「上記の手順を経て得られた結果を報告するのが、第7 段階である」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
 - 突き合わせ・推定：
   - 「競合仮説分析は以下のプロセスに分割して定義されています」（https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry）
   - 「可能性のある仮説をできるだけ多く列挙します」（https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry）
@@ -3763,6 +3763,11 @@
   - 「逆に、出自不明のリーク（F）でも中身が独立に検証できれば F1〜F2 になります」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「独立性の検証は、格付け運用とセットで必ず組み込んでください」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
 - 一次情報の探し方：
+  - 「最も目を引く証拠である求人は、すべての仮説に合致し、何も決めない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「ある競合企業が過去2か月で、バッテリー技術者の求人を十数件出したとする」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「通常の人員入れ替わりであり、求人にはあまり意味がない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「最も目を引く証拠である求人の急増は、診断性が最も低いことがわかる」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「a client suspects that two shops share an operator. Before searching, write what you would expect under common ownership and under use of a shared web-design template. A matching footer could fit both; an independently verified ownership filing would test a different proposition. Then record which observation would make you abandon your preferred explanation.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「http://www.mofa.go.jp/mofaj/press/release/17/pdfs/rls_0913a.pdf、2013年 2月 11日ア」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「の方針』内閣官房、2008年、http://www.kantei.go.jp/jp/singi/zyouhou/080214kettei.pdf、」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「04_チラシ_中学生、高校生の皆さんへ.pdf」（https://mita-js.minato-tky.ed.jp/plugin/blogs/show/1/13/157?frame_12_page=108）
@@ -3773,44 +3778,46 @@
   - 「04_不安や悩みがあるときは…一人で悩まず、相談しよう（区市町村立学校用）.pdf」（https://mita-js.minato-tky.ed.jp/plugin/blogs/show/1/13/1927?frame_12_page=108）
   - 「インターネット上の書き込みなどに関する相談・通報窓口のご案内.pdf」（https://mita-js.minato-tky.ed.jp/plugin/blogs/show/1/13/1927?frame_12_page=108）
   - 「令和6年度三田中学校体罰防止スローガン.pdf」（https://mita-js.minato-tky.ed.jp/plugin/blogs/show/1/13/1927?frame_12_page=108）
-  - 「関係線を採用する前に、元になった各ソースを確認してください」（https://dataimpulse.com/ja-jp/blog/osint-tools/）
-  - 「メールアドレスや電話番号の調査は、許可された目的と、その目的に関連する公的記録の範囲にとどめましょう」（https://dataimpulse.com/ja-jp/blog/osint-tools/）
-  - 「で調べ、次に関連する公的な登記簿で裏付けを取ります」（https://dataimpulse.com/ja-jp/blog/osint-tools/）
-  - 「過去の役員就任と現在の役職、登記上の住所と実際の事業所の所在地も、それぞれ区別しましょう」（https://dataimpulse.com/ja-jp/blog/osint-tools/）
-  - 「site:example.com filetype:pdf」（https://dataimpulse.com/ja-jp/blog/osint-tools/）
 - 失敗・落とし穴：
+  - 「Cognitive bias field guide」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「実験によれば、ACHは思考の整理には役立つが、バイアスを自動的に取り除くわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「厳密に感じられるが、実際には弁護であり、賢い人々が自信満々の誤りに自分を言いくるめてしまうのはこうしてである」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「バイアスを知っていても、それから身を守れるわけではない」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「かにも、何があるかと同じように注意を払う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「：計画がすでに失敗したと仮定し、その理由を問う」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「認知バイアス：不確実性の中で決断しなければならないリーダーのためのガイド」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「Record uncertainty in the observation as well as the interpretation. If the displayed date might reflect an update, do not evaluate a timing hypothesis as though the event date were established. A matrix can organize a mistake just as efficiently as it organizes good evidence.」（https://osintblog.com/blog/how-to-build-test-competing-hypotheses-osint）
+  - 「The biases it works against」（https://osintblogs.com/posts/analysis-of-competing-hypotheses-an-osint-walkthrough）
+  - 「Volume of evidence is mistaken for strength」（https://osintblogs.com/posts/analysis-of-competing-hypotheses-an-osint-walkthrough）
   - 「70種類以上のセキュリティエンジンで一括チェックできる無料サービスの基本操作から、Intelligence・Retrohunt・Graphといった高度機能、OSINT調査でのピボット活用、安全に使うための注意点までまとめて解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「インテリジェンスの歴史は、失敗の歴史ともいわれている」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「戦争開戦前の大量破壊兵器に関する見積もりの失敗など、多くの「情報の失敗」」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「そして、こうした「情報の失敗」の原因と」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「2 「情報の失敗」とその対策については多くの先行研究があるが、主要なものとしては以」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「合致する証拠を重視する傾向（確証バイアス）21を持っている」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「こうした傾向を持つことから、人間は、あいまい、あるいは誤りと思われる」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「この特徴により、確証バイアスを避けることができる」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「までも仮説にとどまり、一度反証されれば、誤りとされるという反証主義を唱えた」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「仮想通貨の送金は本当に追跡できるのか？Etherscanなど無料の追跡サイトの使い方から、警察も使う専門ツール、追跡できても取り戻せない理由、詐欺被害に遭った際の正しい相談先や二次被害への注意点まで、初心者にもわかりやすく丁寧に解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「【初心者向け】Google Dorkとは？仕組みと使い方｜セキュリティ診断への活用と注意点」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「暗号資産（仮想通貨）の送金を追跡する方法｜Etherscanの使い方から専門ツール・詐欺被害時の注意点まで」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「ACHは様々な分野のアナリストによって、間違いの発生しやすい判断を行う場合に使用されます」（https://ameblo.jp/nodes-links/entry-12605882204.html）
-  - 「考えられるすべての仮説を考慮すると、認知バイアスが最小限に抑えられるからです」（https://ameblo.jp/nodes-links/entry-12605882204.html）
-  - 「この信念を裏付ける強力な経験的証拠はありませんが、認知バイアスを克服するのに役立つと広く信じされています」（https://ameblo.jp/nodes-links/entry-12605882204.html）
 - 実例：
+  - 「Cases, courts, and investigations」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「インテリジェンス分析官を対象とした実験の結果はまちまちである」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「. The exercise and worksheet below are original teaching examples. They are not a validated identity-detection model.」（https://osintblog.com/blog/how-to-build-test-competing-hypotheses-osint）
+  - 「to counter that habit. It makes you set out every reasonable explanation, test each piece of evidence against all of them, and pick the explanation with the least evidence against it. This guide walks through it with an open-source example.」（https://osintblogs.com/posts/analysis-of-competing-hypotheses-an-osint-walkthrough）
+  - 「What is metadata? Types, examples and what it reveals about you」（https://osintblogs.com/posts/analysis-of-competing-hypotheses-an-osint-walkthrough）
+  - 「Metadata is data that describes other data: who made a file, when, where and with what. The main types with plain examples from photos, documents, emails, phone calls and web pages, how to view it, why investigators rely on it, how far it can be trusted, and what it gives away about you.」（https://osintblogs.com/posts/analysis-of-competing-hypotheses-an-osint-walkthrough）
+  - 「UserSearch Cases and source-attributed results give each evidence row a checkable origin, which is what makes an ACH matrix defensible.」（https://usersearch.com/resources/intel-hub/blog/analysis-competing-hypotheses-osint/）
+  - 「column (for example 1 for a weak source, 2 for a strong one) and one column per hypothesis.」（https://usersearch.com/resources/intel-hub/blog/analysis-competing-hypotheses-osint/）
+  - 「Using a Case in Forensic Mode, the analyst runs Domain Intelligence on all twelve domains,」（https://usersearch.com/resources/intel-hub/blog/analysis-competing-hypotheses-osint/）
+  - 「. One account gives your team 100+ third-party data sources for the evidence rows, OneScan with attribution on every result for your weights, Cases that store each search behind each cell, shared Cases so a second analyst can build an independent matrix, and SargeBot to speed up collection and draft the report you then verify and sign.」（https://usersearch.com/resources/intel-hub/blog/analysis-competing-hypotheses-osint/）
+  - 「A fictional worked example」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「鮮戦争時の対中情報を事例として」『戦略研究』第5号、2007年 11月、145-159頁」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「例えば、北岡元は、前述の」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「7 例えば以下を参照のこと」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
   - 「事例に」『情報史研究』第3号、2011年 6月、39-76頁；楠公一「情報見積り手法の形」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「整合するかどうかを確認、マトリックスに結果を記入する」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「討の結果、全ての仮説に整合・不整合であった証拠については、仮説ごとの確」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「以上の結果を踏まえ、第5段階では、各仮説の相対的な確からしさについて」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「上記の手順を経て得られた結果を報告するのが、第7 段階である」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「に基づき、思惟考案してこれに技巧をめぐらし、質の良き結果を導かんとする」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「一案を立て、これについてその結果を検討する」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「結果が得られない場合には、他の案について同様の手順を繰り返す」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「は、判断の完結前に心理に描かれる結果の予想である」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「例えば、選言的推理や複」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「例えば、工夫の方法として、「工夫」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
-  - 「ノ方法ハ、…先ヅ一案ヲ立テ之ニヨリテソノ結果ヲ検シ、如何ナル結末ニ成ル」（https://www.mod.go.jp/msdf/navcol/assets/pdf/ssg2013_05_07.pdf）
 - 検索結果の抜粋：
+  - 「競合仮説分析（ACH）とは：8つの手順と限界 — ACHを考案したのは誰か？ 長年CIAの分析官を務めたリチャーズ・J・ホイヤー・ジュニアがACHを考案し、CIAのインテリジェンス研究センター（Center for the Study of Intelligence）が1999年に刊行した著書『Psychology of Intelligence Analysis』で説明した。」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「競合する仮説の分析 | 幻想の近現代（情報局815） — ACHは様々な分野のアナリストによって、間違いの発生しやすい判断を行う場合に使用されます。 これにより、アナリストは達成することが非常に難しい高度な情報分析を実現する認知上の制限を克服したり、少なくとも最小化したりすることができます。」（https://ameblo.jp/nodes-links/entry-12605882204.html）
+  - 「競合する仮説の分析｜幻想の近現代 — May 8, 2021 · アメリカのCIAにおいて45年のキャリアを持つR・ホイヤーによって1970年代に開発されたといわれています。 ACHは様々な分野のアナリストによって、間違いの発生しやすい判断を行う場合に使用されます。」（https://note.com/ia_wake/n/ne7dcc8132cdf）
+  - 「競合仮説分析（ACH）とは：8つの手順と限界 — 英語版（English version） 競合仮説分析（ACH：Analysis of Competing Hypotheses） は、複数の説明のうちどれが証拠に最もよく合うかを判断するための構造化された手法である。」（https://www.competitivefutures.com/kyogo-kasetsu-bunseki-ach/）
+  - 「Analysis of Competing Hypotheses (ACH): OSINT walkthrough — Nov 27, 2026 · Analysis of Competing Hypotheses is a structured way to avoid settling on the first explanation that fits. The eight steps, what diagnostic evidence means, a fully worked matrix for an online attribution question, and the method's real limits.」（https://osintblogs.com/posts/analysis-of-competing-hypotheses-an-osint-walkthrough）
+  - 「Analysis of Competing Hypotheses for OSINT - usersearch.com — Nov 18, 2026 · Analysis of competing hypotheses (ACH) is a structured method for choosing between several possible explanations by testing every piece of evidence against each of them and looking for what disproves, not what confirms.」（https://usersearch.com/resources/intel-hub/blog/analysis-competing-hypotheses-osint/）
+  - 「Cognitive Biases That Derail Investigations - OSINT Blog — Nov 10, 2026 · Analysis of competing hypotheses, developed by Heuer, asks you to list several plausible explanations and then assess each piece of evidence against all of them, usually in a simple matrix.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「競合する仮説の分析｜幻想の近現代 — May 8, 2021 · 仮説の集合を単なるリストとして扱うために、適切な抽象化レベルで証拠を仮説に関連付けることができない。 下位の議論、証拠の一部に関係する議論をあらわすことができない。 現実的なスケールでのACHはアナリストを混乱・困惑させる。」（https://note.com/ia_wake/n/ne7dcc8132cdf）
   - 「集めた情報を「評価」する技術Admiralty Code・循環報道・ACH・確度表... — Jul 10, 2026 · 集めた情報を「評価」する技術 Admiralty Code・循環報道・ACH・確度表現の実務ガイド OSINTは集めて終わりではありません。NATO式の格付け、循環報道の見抜き方、CIA発の分析手法ACH、確度の言語化まで——収集した生の情報を「使える結論」に変える評価工程を体系的に解説します。」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「Copilotで競合仮説分析(ACH)をやってみる - Qiita — Jan 10, 2026 · はじめに 競合仮説分析（Analysis of Competing Hypotheses: ACH、以下「ACH」）とは、複数の競合する仮説（説明やシナリオ）を同時に立て、それぞれを検証するための証拠を評価することで、認知バイアスを排除し、最も確からしい結論を導き出す体系...」（https://qiita.com/seahawk/items/dac052f04656ffc5adb7）
@@ -3819,13 +3826,6 @@
   - 「競合する仮説の分析 | 幻想の近現代（情報局815） — 「競合する仮説の分析」（以下 ACH）というのは、観測された競合する複数の仮説を評価するための公平な方法論と言われています。 アメリカのCIAにおいて45年のキャリアを持つR・ホイヤーによって1970年代に開発されたといわれています。」（https://ameblo.jp/nodes-links/entry-12605882204.html）
   - 「インテリジェンス思考術（第24回-完） – インテリジェンスの匠 — Apr 14, 2026 · 競合仮説分析（ACH）を使う 仮説競合分析とは 仮説を立て、検証する際に入り込む思い込みや先入観を抑える方法として、ACH（Analysis of Competing Hypotheses：競合仮説分析）があります。 この手法は、CIAの分析官リチャード・ホイヤーが、認知心理学をもとに整理したものです。背景には、KGBの二重 ...」（https://atsumori.shop/archives/2346）
   - 「Analysis of Competing Hypotheses: a step-by-step example — Oct 22, 2026 · Analysis of Competing Hypotheses (ACH) is a structured technique for deciding between several possible explanations of the same evidence. Richards Heuer developed it at the CIA in the 1970s, and it is still one of the most widely taught methods in intelligence analysis, investigative journalism and fraud investigation.」（https://qbzz.org/osint/analysis-of-competing-hypotheses/）
-  - 「集めた情報を「評価」する技術Admiralty Code・循環報道・ACH・確度表... — Jul 10, 2026 · OSINTは集めて終わりではありません。 NATO式の格付け、循環報道の見抜き方、CIA発の分析手法ACH、確度の言語化まで——収集した生の情報を「使える結論」に変える評価工程を体系的に解説します。」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「Copilotで競合仮説分析(ACH)をやってみる - Qiita — Jan 10, 2026 · 競合仮説分析（Analysis of Competing Hypotheses: ACH、以下「ACH」）とは、複数の競合する仮説（説明やシナリオ）を同時に立て、それぞれを検証するための証拠を評価することで、認知バイアスを排除し、最も確からしい結論を導き出す体系的な分析手法である。」（https://qiita.com/seahawk/items/dac052f04656ffc5adb7）
-  - 「OSINTerへの道 ～入門編～ - NTT docomo Business Engineers' Blog — Dec 19, 2024 · 本記事で紹介した 競合仮説分析（ACH） は、認知バイアスを克服し、客観性を高めるための有効な手法です。 この手法を用いることで、複数の仮説を公平に評価し、最も支持される仮説を導き出すプロセスが体系化されます。」（https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry）
-  - 「The “analysis of competing hypotheses” in intelligence ... — Mar 21, 2019 · We examined the use of the analysis of competing hypotheses (ACH)—a technique designed to reduce “confirmation bias.” Fifty intelligence analysts were randomly assigned to use ACH or not when completing a hypothesis testing task that had probabilistic ground truth.」（https://onlinelibrary.wiley.com/doi/full/10.1002/acp.3550）
-  - 「Analysis of Competing Hypotheses (ACH part 1) - SANS ISC — Analysis of Competing Hypotheses (ACH part 1) - SANS ISC SANS Internet Storm Center https://isc.sans.edu > diary」（https://isc.sans.edu/diary/22460）
-  - 「競合する仮説の分析 - note（ノート） — May 8, 2021 · 現実的なスケールでのACHはアナリストを混乱・困惑させる。 ゲルダ―はACHに代わって 仮説マッピング を提案しました。 以上が情報分析の一つの方法である競合する仮説の分析ACHです。 最後まで目を通していただきありがとうございました。」（https://note.com/ia_wake/n/ne7dcc8132cdf）
-  - 「Analysis of Competing Hypotheses: a step-by-step example — Oct 22, 2026 · How to use ACH, the structured technique that tests every piece of evidence against every explanation, with a worked example and a ready-to-copy matrix.」（https://qbzz.org/osint/analysis-of-competing-hypotheses/）
 
 ## 調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字）（how journalists read company accounts notes related party going concern）
 - 文脈：失敗・落とし穴
@@ -7974,85 +7974,85 @@
 ## 引用が元の本文に実在するかの機械検証（抜き出しと判定を分ける・RAG の引用の誤り・特許調査や法律調査の実務）（quote grounding verification extracted citation exists in source text RAG hallucination legal research）
 - 文脈：検証
 - 手順・やり方：
-  - 「HallucinationNerd: A Framework and Tool to Detect Hallucinations and Unsupported Claims」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「: A Framework and Tool to Detect Hallucinations and Unsupported Claims」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「] classify textual entailment at the sentence level but restrict the number of input tokens, so they may miss evidence located deep in a document. LLM-based evaluation frameworks such as RAGAS [」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「A citation-replacement evaluation methodology.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「citation looks like at each step; the second keeps everything the same but swaps in a claim whose numbers never appear in the cited page, so the reader can see exactly where and why the pipeline returns」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「4.2. Step 1: Claim Extraction」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「4.3. Step 2: Source Content Retrieval and Span Finding」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「4.4. Step 3: Verification via LLM Judge」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「“Creatine Loading Phase: Research, Benefits, Safety, and How To.”」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「implements a four-stage pipeline corresponding to the steps of」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「) issues one pass per vote, so wall-clock time for a benchmark run scales roughly with the number of votes. All prompts, thresholds, and output formats are configurable. The codebase is approximately 1000 lines of Python with no framework dependencies (no LangChain, no vector databases), keeping the system lightweight and reproducible.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「6.1. Citation-Replacement Methodology」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「To validate the system without requiring human annotation, we adopt a citation-replacement methodology. Starting from correctly cited claim–source pairs (the」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「As mentioned above, one reason we base our benchmark on ArXiv is to support reproducibility. Any hallucination-checking method depends on access to the full text of cited documents. For other researchers to reproduce or extend our work, they need this access as well. ArXiv provides that.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「we extract claims from its Related Work section, identifying every citation that resolves to an arXiv identifier so that the cited source can be downloaded in full. We then construct the benchmark by replacing half of those citations by randomly chosen arXiv papers. Here are the steps in detail:」（https://www.mdpi.com/2078-2489/17/11/1053）
+  - 「人間向けの文章を生成する代わりに、ソフトウェアがそのまま利用できる型付きの判断と確率を返すことに特化したAIである」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「TypeSafeの公式workflow evalでは、Jevは最上位の推論モデルよりaccuracyが低い一方、同じSystem One型タスクではコストとレイテンシを大きく下げている」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「重要なのは、難しい推論を担う大型モデルと、膨大な小さな判断を担うdecision modelと、正確な計算や副作用を担う通常コードを分業させるという設計思想である」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「また「hallucination-free」は、自由形式の未定義出力や型エラーを構造上排除するという意味が中心で、意味的な判断ミスがなくなるという意味ではない」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「Near Hereは狭いイベント判定で比較した小型モデルより高い精度と低いコストを報告した」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「第9章 型安全性と「ハルシネーションゼロ」の本当の意味」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「4,000万ドルのシードラウンドは、初期ラウンドとしては大型である」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「しかし出力は生成テキストではなく、型付きの判断と確率になる」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「非構造化状態が入り、型付き確率判断が出る」」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「重要なのは、これがモデルの小型化ではないという点である」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「questions（自分で名付けたキーと、型付き質問オブジェクトの対応表）」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「自然言語の取引リクエストを、通常の型付き関数の呼び出しに変換する」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「2段階の構造化データ抽出カスケード（mini → verify → reasoning）で、大型推論モデルの品質の大半を、その一部のコストで得る」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「TypeSafeが手順とコードを公開している実装例である」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「典型的な1回の呼び出しの値ではない」（https://note.com/kagawatomo/n/n5425654d0f5d）
 - 突き合わせ・推定：
-  - 「AIが示した公報番号と引用は、J-PlatPatの原文で1件ずつ照合するまで使わない」（https://coplus-one.jp/tokkyo-chosa-ai/）
-  - 「原文で1件ずつ照合します」（https://coplus-one.jp/tokkyo-chosa-ai/）
-  - 「侵害・非侵害を言い切るAIではなく、候補製品と根拠資料を集め、専門家が検証できるクレームチャートをつくる仕組み」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「今回の調査報告では、これを「クレーム解釈」、「候補発見」、「証拠収集」、「チャート起案」、「人による検証」の5工程に分けて整理しました」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「2．技術的なポイントは、分解・検索・引用検証の3つ」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「したがって、検証は二段階に分けたいと思います」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「ただし、こうした検証モデルを追加することと、特許上の評価が正しいことは別です」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「クレーム解釈 → 候補発見 → 収集・保全 → 索引・検索 → 要素対比 → 引用検証 → 人のレビュー」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「これはベンダーによる機能説明であり、今回こちらで精度を検証した結果ではありません」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「※本稿は文献・公開情報に基づく設計検討であり、実運用での精度や工数削減を検証した報告ではありません」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「P5 証拠箇所抽出 ─▶ P6 要素充足判定 ─▶ P7 グラウンディング検証 ─▶ P8 複数ジャッジ統合」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「`{{OUTPUT_MODE}}=json` とし、付録AのJSONスキーマで構造化出力（またはスキーマ検証）を行う」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「- 引用の機械検証（付録E）を P5・P6 の直後に必ず挟む」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「- §112(f) の推定（"means for" は推定あり、"configured to" 等は構造を示す語かどうか）を要件ごとに」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「クエリは事実の主張ではなく探索のための仮説である」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
+  - 「TypeSafeはこれをSystem One Modelと呼び、分類、ルーティング、スコアリング、承認、検証といった大量の意思決定を、通常のLLMよりはるかに低いレイテンシとコストでソフトウェアへ埋め込むことを狙っている」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「DevelopersIOやYTALの検証は、Jev単体が速く安くても、ネットワーク、候補生成、閾値、集約、fallbackを含むシステム設計で最終KPIが大きく変わることを示している」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「第12章 外部検証で分かったこと」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「同じ時期にEvery、Near Here、DevelopersIO、YTAL、Aeraなどの外部検証が相次いで公開されている」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「だがこれは検証可能な予測であり、そこは評価できる」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「同時に、これが最も検証しやすい主張でもある」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「第21章の表と突き合わせると、計算根拠が見える」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「複数の書類を突き合わせて整合性を検証する仕事（請求書処理）では、明確に劣る」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「自分で検証できるようにしている点は評価できる」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「詳細公開された20件はvendor-curated sliceであり、711件全体の不一致率を推定できない」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「発表翌日の9月16日、エンジニアのSean Goedecke氏が技術的な検証記事を公開した」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「複数書類を突き合わせて整合性を検証する仕事（請求書処理61.8％）は苦手」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「Hacker Newsの技術者たちも、エンコーダのみのTransformerに分類ヘッドを付けたもの、簡略化したテキスト拡散モデルなど、複数の仮説を挙げたが決着していない」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「推定コストは約0.25セント（約0.4円）」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「ただし本番投入の前には、もっと徹底した精度検証をしたいとしている」（https://note.com/kagawatomo/n/n5425654d0f5d）
 - 一次情報の探し方：
-  - 「: a user uploads a document (PDF, HTML, or plain text) containing inline citations, optionally sets the document format, and receives a per-claim report. For claims that carry no inline citation, the upload panel allows the user to enable a backup search over a selectable set of source databases (PubMed, arXiv, and Semantic Scholar, shown as checkboxes in」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「If a file path is provided, text is extracted page-by-page using PyMuPDF.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「is implemented in Python 3.10+ and requires only the OpenAI API (GPT-4o-mini) for LLM calls. Optional dependencies include PyMuPDF 1.24.0 for PDF parsing and BeautifulSoup 4.12.3 for web page extraction.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「and common PDF/HTML layouts, but a very unusual citation style or a malformed document may not be parsed and would then need manual input.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「Dahl, M.; Magesh, V.; Suzgun, M.; Ho, D.E. Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「Citations must be enabled on all or none of the documents in a request, only text is citable (scanned PDFs without extractable text are not), and combining citations with structured outputs returns a 400 error.」（https://balazscsorba.com/blog/llm-hallucination-grounding-citations）
-  - 「that open the source at the cited location (page number, anchor or highlighted range), not just at the top of a 60-page PDF.」（https://balazscsorba.com/blog/llm-hallucination-grounding-citations）
-  - 「over a citation grammar compiled into a finite-state automaton, and posthoc span alignment. In constrained decoding, the automaton tracks whether decoding is in Claim, DOCID, or SNIPPET mode, restricts allowable tokens accordingly, and retries up to 3 times with temperature increased by」（https://www.emergentmind.com/topics/citation-grounding-cg）
-  - 「生成AIで特許侵害を見つけられるか？～Web情報を使ったEoU調査を検討してみた～｜角渕由英（つのぶちよしひで）」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「生成AIで特許侵害を見つけられるか？～Web情報を使ったEoU調査を検討してみた～」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「「Web上の製品情報を生成AIで調べれば、自社の特許が使われている可能性のある製品を見つけられるのではないか？」」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「こうした公開情報を集め、特許の請求項と比較し、対応する記載を整理する」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「EoU調査では、対象特許のクレームを読み、候補製品を探し、資料を収集し、構成要件ごとに製品との対応関係を整理します」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「特許と製品資料を丸ごと渡して「侵害していますか」と聞くよりも、構成要件ごとに必要な証拠を探し、それぞれの対応を確認する形を基本にしたいと考えました」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「特許の新規性判断を対象として、クレームを構成要件に分けて個別に分析する方法を評価し、新規性に寄与する要素の特定が改善したと報告しています」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
+  - 「複数の論文と特許を持ち、本番運用AIシステムの構築を専門とする」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「それを超える選択肢を扱う場合、TypeSafeは「まず独立にスコアリングし、次に明示的な選択を行う」2段階方式を採用している」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「特許、小売商品、生物医学、ソースコードの深い階層へ文書を分類する」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「そして、実際の採用判断ではAera、Near Here、YTALのように、自社データと自社の失敗コストで評価する方が重要である」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「Jevを採用する側が見るべきものは、MMLUの順位ではない」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「C. 一次情報や信頼できる複数ソースで裏を取る」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「正答：C｜解説：一次情報と複数ソースで検証する姿勢が重要」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「を使い、銀行職員や公的機関、サポート窓口になりすまして、利用者から」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「プレテキスト（プレテキスティング）は、攻撃者が「社内ヘルプデスク」「取引先担当」「公的機関の職員」などを名乗り、筋の通った“前提ストーリー（Pretext）”を用意して相手を信用させる手口です」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「B. 健康情報が要配慮個人情報であることを前提に、目的の妥当性・本人同意・匿名化や統計化などを含めて慎重に設計する」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「を招くリスクがあるため、原則として入力を避ける、統計化や匿名化を優先するなど、運用ルールで守ることが重要です」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「B. 機微情報であり、差別的評価のおそれが高いため、目的の妥当性や匿名化・統計化の検討が不可欠」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「個人情報を特定の手順で加工し、本人を識別できず元に戻せないようにした上で、統計・分析などに活用するための法定カテゴリー」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「匿名加工情報として適切に作成・管理すれば、企業間での提供や統計分析などに活用しやすくなりますが、」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「：本人を特定できない形でデータを活用できるため、統計・分析・AI学習などを行いやすくなる」（https://note.com/vast_cosmos500/n/n18123aba930e）
 - 失敗・落とし穴：
-  - 「We build an unbiased benchmark by (i) choosing a sample of arXiv papers uniformly at random, (ii) for each paper」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「. Thus, one contribution is this mechanism for constructing an unbiased benchmark for such problems. The other is the benchmark itself.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「verdict means only that the cited source supports the claim without implying that the claim is objectively true, since the source itself may be mistaken.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「In head-to-head comparisons on an unbiased benchmark,」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「A verifier is a model or a classifier and it makes mistakes. Label a few hundred verdicts by hand and track the verifier's own precision and recall, otherwise you have moved trust from one unmeasured component to another.」（https://balazscsorba.com/blog/llm-hallucination-grounding-citations）
-  - 「Citation precision >= 0.98; citation recall >= 0.95; hallucination rate < 0.01; evaluated on held-out state appellate decisions with Weights & Biases」（https://inferensys.com/train/generative-ai-for-legal-precedent-and-citation-verification/state-appellate-citation-verification-models/fine-tuning-rag-architectures-for-state-appellate-citation-grounding-and-hallucination-reduction）
-  - 「12 even in the best setting, and reports a primacy bias in which」（https://www.emergentmind.com/topics/citation-grounding-cg）
-  - 「これらは調査報告でも、分解・検索・判定を通じて注意すべき点として整理しています」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「生成AIの誤りというと、存在しない文献やURLをつくることを想像しがちです」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「これはEoU調査の誤り率でも、現在の各サービスの性能を示す数値でもありませんが、「引用付きなら安全」とはいえないことを示す事例です」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「この役割分担を、注意書きではなく、検索・引用・保全・承認の仕組みとして実装する」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「(g) 検索・判定時の注意（例：マーケティング資料では別名で呼ばれる可能性、数値は仕様表を見る等）」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「2. 構成要件一覧（要件ID／原文／分解後の記述／種別／依存要件／否定・限定語／機能的表現／検索・判定時の注意）」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「特許側と製品側の語彙シフトで検索性能が3〜6倍落ちる（PatenTEB）ことと、黙示的開示・上位下位概念の対応がLLM判定の主要な失敗類型である（Ikoma & Mitamura）ことへの対策」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
-  - 「存在しない抜粋は破棄し、当該要件を再抽出するか「抽出失敗」として記録する」（https://note.com/tsunobuchi/n/nb8ca80cd6249）
+  - 「公式はさらに、confidenceを絶対視しないよう注意している」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「しかし、我々のモデル能力チームの個人が作ったものなので、何らかのバイアスが存在しうる」」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「そして、実際の採用判断ではAera、Near Here、YTALのように、自社データと自社の失敗コストで評価する方が重要である」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「「モデルが新しいものをゼロから発明する代わりにユーザーが提供した選択肢を選んでいる以上、これは技術的には単なる間違いだと言えるだろう」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「ただしNear Here自身が注意している」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「【失敗例とstate engineering】」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「Aeraは、必要情報がブラウザ画面上にしかなく、Jevへ渡したstateに存在しないケースなど、失敗も記載している」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「公式ドキュメントには、コーディングエージェント向けの注意も書かれている」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「前版では「API利用契約やDPAを公開リンクから確認できない」と書いたが、これは誤りだった」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「自社の請求書、不正検知、ルーティング、Agentトレース、MES異常判断における、精度・校正・レイテンシ・失敗パターンである」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「初稿の「API契約を公開確認できない」という記述は誤りだったため、第16章で全面修正した」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「小規模かつprompt selectionに使ったデータを含むので一般性能ランキングには使えないが、「Jevが精度で常に一段下」と単純化するのも誤りである」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「ネットニュースの記事を鵜呑みにせず、「誰が書いたか」「いつの情報か」「他の情報源はどうか」を確認してから信じる」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「をおおまかに把握し、「万能ではない」「誤りも起こす」と現実的に捉える力です」（https://note.com/vast_cosmos500/n/n18123aba930e）
+  - 「C. 便利さを認めつつ、誤りや偏りの可能性も理解する」（https://note.com/vast_cosmos500/n/n18123aba930e）
 - 実例：
-  - 「can also be used to verify the output of other AI systems. For example, we audited a set of outputs of Scholar GPT, a publicly available scholarly research agent. In that sample at least, its citations were faithful to the cited sources.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「—cases where a claim marked with a citation is not actually supported by the document that citation points to.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「provides a worked example.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「] model trained on 4.7 million examples to output a continuous factual consistency score between a claim and its citation. AlignScore truncates inputs to 512 tokens, which may cause it to miss evidence located later in longer source documents.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「the claim, together with the source link; for a “cited article doesn’t exist” card there is no source to link; and for a “could not access” (missing-data) card, the expanded view explains why the source could not be retrieved (for example, a paywall or an unresolvable identifier) rather than showing an excerpt.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「shows the results for the two examples used in」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「Per-claim results for the two worked examples of」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「through two concrete examples: one where a citation is correctly supported and one where it is not.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「The system retrieves the full text of reference [4]. For long documents, keyword-overlap chunking identifies the most relevant passage. In this case, the system locates the following span in the article’s results section:」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「4.5. A Hallucination Example」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「A flagged-cases file highlighting high-confidence hallucinations.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「All pronouns, coreferences, and implicit references are resolved so the claim is interpretable without the surrounding text. For example, “it was shown to improve performance” becomes “creatine supplementation was shown to improve exercise performance.”」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「The claim is directly stated or logically inferable from the source content, including cases where experimental results clearly demonstrate the claim. Just to be clear, a」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「The system produces three output artifacts: (i) a structured JSONL file with all per-claim results, (ii) a human-readable Markdown report, and (iii) a flagged-cases file containing only high-confidence hallucinations for priority review.」（https://www.mdpi.com/2078-2489/17/11/1053）
-  - 「examples by substituting the cited document with a randomly chosen arXiv paper that has no reason to support the claim, and measure whether」（https://www.mdpi.com/2078-2489/17/11/1053）
+  - 「知能のコストが一桁下がるごとに、桁違いに多くのユースケースが解放される」」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「公開されているクックブックでは、GDPRのWikipedia記事に対する13問の質問を1回のリクエストにまとめると、13回に分けた場合と比べて12.2倍安く、10.0倍速く、答えは変わらないという結果が示されている」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「確率0.2を割り当てた結果は約20％の頻度で起きるべきである」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「確率0.8を割り当てた結果は約80％の頻度で起きるべきである」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「確率1.0を割り当てた結果は100％起きるべきである」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「一つの結果に集中していれば自信のある答え、広く散らばっていれば不確かな答えである」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「「我々はconfidenceを、ほとんどのユースケースに合う便利な尺度として提供しているが、我々の定義に縛られることは決してない」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「同じシステム内でも、間違えたときの結果に応じて、行為ごとに異なる水準でゲートすべきである」」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「結果はプログラム的に処理して出力アクションを作る」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「4業務の平均（等ウェイト）での結果は次のとおり」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「TypeSafeが公開したcase filesをarchiveし、そのreference structureを再計算した監査である」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「TypeSafeの711ケースのうち、詳細なcase fileとして公開されていた20件を調べたところ、両referenceが揃っている19件中、」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「また、vendorが「all three miss the reference」とラベルした公開4ケースすべてで、2つのreference model自身も互いに不一致だったという」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「本番業務には客観的な正解が存在しないケースが多く、強いモデル2つの合議をproxy labelにする実務的理由はある」（https://note.com/kagawatomo/n/n5425654d0f5d）
+  - 「この自己評価は、第21章の評価結果（Terra 67.9％、Jev 67.8％）と整合する」（https://note.com/kagawatomo/n/n5425654d0f5d）
 - 検索結果の抜粋：
   - 「LLM hallucinations: grounding and citations · Balázs Csorba — Aug 20, 2026 · A Stanford study found leading RAG legal tools still hallucinated between 17% and 33% of the time, often by citing a real source that does not support the claim. Treat grounding as a pipeline, not a prompt: an evidence gate before generation, native citations during generation, claim-level verification after, and a UI tha」（https://balazscsorba.com/blog/llm-hallucination-grounding-citations）
 
@@ -8419,6 +8419,8 @@
   - 「Rayyanはこの作業を支援するツールの1つで、本記事では手順の例として使います」（https://japan.editverse.com/rayyan-screening-guide/）
   - 「検索式の作り方、PRISMA 2020の項目全体、メタアナリシスの統合方法は扱いません」（https://japan.editverse.com/rayyan-screening-guide/）
 - 突き合わせ・推定：
+  - 「対象は検索、研究選択、データ抽出、効果量、統合、異質性、確実性評価であり、主要な推定または記述の対象は「研究間で定義を揃えた効果量と、その統合推定」である」（https://note.com/platypus2000jp/n/n0c3d46b2c730）
+  - 「Python の実装では、結果を計算する部分と、結果がどの対象・定義・仮定から得られたかを検証する部分を分ける」（https://note.com/platypus2000jp/n/n0c3d46b2c730）
   - 「ファンネルプロット（funnel plot）は、メタアナリシスに含まれる各研究の効果推定値を横軸に、その精度（…」（https://japan.editverse.com/rayyan-screening-guide/）
   - 「メタアナリシス（メタ解析）は、複数の研究結果を1つの統合推定値にまとめ、個々の研究よりも精度の高い答えを導く方…」（https://japan.editverse.com/rayyan-screening-guide/）
   - 「まず、研究目的を対象、比較または記述対象、時間、アウトカムまたは情報源、推定量へ分解する」（https://note.com/platypus2000jp/n/n6896480d3f12）
@@ -8432,8 +8434,6 @@
   - 「この節の確認質問は「推定量の単位・方向・参照群が仕様通りか」である」（https://note.com/platypus2000jp/n/n6896480d3f12）
   - 「この章の内容を実務へ移すには、主張を一つ選び、その主張を支える入力、変換、推定、図表、解釈を五列の表に並べる」（https://note.com/platypus2000jp/n/n6896480d3f12）
   - 「次に、各列で第三者が検証できない箇所を探す」（https://note.com/platypus2000jp/n/n6896480d3f12）
-  - 「検証できない理由がデータ利用制約なら、合成データ、疑似コード、変数仕様、集計値、実行環境を提供して補う」（https://note.com/platypus2000jp/n/n6896480d3f12）
-  - 「検証できない理由が仕様の未決定なら、結果を強く述べる前に仕様を改める」（https://note.com/platypus2000jp/n/n6896480d3f12）
 - 一次情報の探し方：
   - 「統計モデルを複雑にしても、対象選択、測定、時間ゼロ、比較条件が曖昧なら推定の意味は安定しない」（https://note.com/platypus2000jp/n/n6896480d3f12）
   - 「全文献について、査読者ごとの判定（採用・除外・保留）を監査できる記録として残す」（https://japan.editverse.com/rayyan-screening-guide/）
@@ -8467,6 +8467,8 @@
   - 「Systematic reviews were developed to remove as much bias as possible from the literature review process. One of the most important ways they achieve this reduction in bias is by searching beyond literature databases, which are skewed toward English-language publications with positive results [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
   - 「]. Though searching a general search engine like Google or using a general search engine to search a specific website may introduce some bias into the search methodology through the personalization algorithms inherent in many of these tools [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
 - 実例：
+  - 「Python の実装では、結果を計算する部分と、結果がどの対象・定義・仮定から得られたかを検証する部分を分ける」（https://note.com/platypus2000jp/n/n0c3d46b2c730）
+  - 「pyproject.tomlまたはrequirementsの固定、Pythonの版、依存関係の解決結果、テスト実行結果を保存し、srcとtestsを分ける」（https://note.com/platypus2000jp/n/n0c3d46b2c730）
   - 「ファンネルプロットとは？出版バイアスとEgger検定を実例解説」（https://japan.editverse.com/rayyan-screening-guide/）
   - 「メタアナリシス（メタ解析）は、複数の研究結果を1つの統合推定値にまとめ、個々の研究よりも精度の高い答えを導く方…」（https://japan.editverse.com/rayyan-screening-guide/）
   - 「答えを本文の文章だけで済ませず、データ辞書、前処理ログ、解析用データ、表図、テスト結果をリンクさせる」（https://note.com/platypus2000jp/n/n6896480d3f12）
@@ -8480,8 +8482,8 @@
   - 「交絡因子（confounder）とは、曝露（要因）とアウトカム（結果）の両方に関連し、その結果、曝露とアウトカ…」（https://japan.editverse.com/rayyan-screening-guide/）
   - 「論文の方法（Methods）の役割は、読者が「どのように、なぜその方法で研究が行われたか」を理解し、結果を判断…」（https://japan.editverse.com/rayyan-screening-guide/）
   - 「同論文は、指針の作成グループらが検討の背景や作成の過程、指針の内容、準拠事例などを解説する内容です」（https://current.ndl.go.jp/car/43342）
-  - 「文献検索手順を記録するための指針として、検索対象としたデータベース名・臨床試験登録レジストリ・オンライン情報源等に関わる「情報源・方法」、検索式・制約や限界・検索フィルター・先行研究の手法の活用状況・検索の実施日等に関わる「検索手段」、検索プロセスの「ピアレビュー」、検索結果の合計レコード数・複数の情報源を用いた場合の重複処理に関わる「検索結果の管理」の4セクション・16項目のチェックリストで構成されています」（https://current.ndl.go.jp/car/43342）
-  - 「全国学校図書館協議会（全国SLA）、「第71回学校読書調査（2026年）」の結果を公表」（https://current.ndl.go.jp/car/43342）
+- 検索結果の抜粋：
+  - 「文献検索の記録はどう残すか：PRISMA-Sを個人の調査向けに簡略化した5... — Oct 20, 2026 · 半年後に同じ検索をやり直せるか。 系統的レビューの検索報告ガイドライン PRISMA-S の項目を手がかりに、卒業論文や個人の文献調査でも続けられる記録の5項目と、そのまま使えるCSVテンプレートを紹介します。」（https://www.ggfwzs.net/articles/search-log/）
 
 ## OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento）（osint.dev evidence capture workflow mistakes Berkeley Protocol registry corroboration）
 - 文脈：一次情報の探し方
@@ -10228,11 +10230,11 @@
 
 ## 管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト）（company due diligence choose jurisdiction first registry evidence limits beneficial ownership solvency）
 - 文脈：一次情報
-- 手順・やり方：記載なし（読んだ21頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
-- 実例：記載なし（読んだ21頁・検索12回）
+- 手順・やり方：記載なし（読んだ12頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ12頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ12頁・検索12回）
+- 実例：記載なし（読んだ12頁・検索12回）
 
 ## 照合の判定を自動でまとめる・自動で別物・保留の3つの帯に分け、線の位置を用途で決める実務と、組ごととまとまりごとの精度の測り方（entity resolution の評価・tilores・Binette ら）（entity resolution accept reject threshold human review band cluster-level precision recall evaluation）
 - 文脈：照合
@@ -10818,85 +10820,85 @@
 ## 悪いデータの見分け方の実務（埋め草の値・表計算の上限・先頭の0・細かすぎる桁・手で直した跡）Quartz の bad data guide と記者のデータ点検（bad data guide journalism spotting suspicious values spreadsheet limits leading zeros）
 - 文脈：失敗
 - 手順・やり方：
-  - 「An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「It’s very easy for false assumptions, errors or outright falsehoods to be introduced into these data collection processes. For this reason it’s important that methods used be transparent. It’s rare that you’ll know exactly how a dataset was gathered, but indications of a problem can include numbers that」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Comparison of two measurement methods (triple scan method and silicone replica technique) for assessing the internal and marginal fit of zirconia copings fabricated with different convergence angles: an in vitro study」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「How to Change Your Valorant Region in 2026」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「BBC iPlayer in New Zealand: How to Watch Live TV and Catch-Up in 2026」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「of new methods, our software provides both, ready-to-use Command-Line Tools and an API for C, Python and Perl (see RNAlib User Guide).」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「and install instructions as well as steps」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「shows how to improve the ViennaRNA Package.」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「『ファイナルファンタジー レゾナンス』アコレードトレーラー公開＆全国規模の協力型企画「#日本全国ドッ…」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「NISTEP HOMEPAGE TopFrame Japanese」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「2026年 10月 28日 (水) 10/28_NISTEPライブラリ停止のお知らせ」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「寄付をすると商品に書かれているわけでもないので、典型的な便乗商法商品、悪質な醸造元なのでしょう」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「英国型なら一回的だから緩くてよい、という比較法の整理は検証されないまま議論の骨格を支え、提言ではその痕跡だけが消えた、ということになります」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「第１章 芸術家になること──マクルーハンの理論と方法 033」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「steps to phantasien t」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
+  - 「今は北風が吹いていて一時的に冬型だけれど、すぐに緩むという予報」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「星型のネオンをデザインしたのは「マラリア病みの復員兵」」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「【Teams Phone】通話キューの「自動通話録音」を解説！Teams管理センターによる設定手順から検証結果まで」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「freee会計の始め方｜副業の確定申告を楽にする使い方と料金プラン」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「1日30分を「固定する」 副業の時間を確保するコツは、「空…」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「こんにちはこんにちは！！Muse、流行ってますね！ 時代は自律型AIエージェント…？Xとかで見かけるMuseの活用例だと、サイト巡回や、ニュースや市況のチェックみたいな定期実行に使っている人が多いみたいなんですが、 たぶんMuseが真価を発揮する分野の1つは、サーバー…」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「ガンダムキャラ診断が面白すぎる！無料で遊べる全56キャラ一覧・やり方・機体・相棒・安全性を徹底解説！」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「Claris、FileMakerにエージェント型開発を構築する「Claris FileMaker Agentic Development Kit」を発表」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「ロジクール、教育現場向けiPad用キーボード一体型ケースを発売」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「E Inkで写真表示できるスライドマウント型トラッカー「Kodak SlideTag」–「探す」とFind Hub両対応 Nov 30」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「Trimma 3.0 - 再エンコードなし！フレーム単位で切り出す動画・音声トリミングアプリ」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「◆ ロードバイクで良い前傾フォームを取る方法 - cyclesports.jp」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「2024年の1月頃から、健康維持・増進とか体型改善とかを目的にパーソナルトレーニング専門のジムに通っている」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「荒廃した世界を10ステージ駆け抜ける見下ろし型シューター『Dustline 2D』Steamでリリース予定」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「Microsoft FoundryのHosted Agent（Microsoft Agent Framework）で長時間実行用のエージェントを構成する」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
 - 突き合わせ・推定：
+  - 「【Teams Phone】通話キューの「自動通話録音」を解説！Teams管理センターによる設定手順から検証結果まで」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「◆ 個人ブログ基盤を AI にゼロから作らせたら何に躓いたか ― Astro × DDD × TDD 検証ノート 【KatoKyo works】」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「最近、形式手法の知識がなくても AI との会話によって形式手法のツール（Lean や TLA+ や Alloy、Z3 など）で検証できるようになりました」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「本日も、”仮説・妄想”で考えてみます」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「入力値検証・出力エスケープの見直し 40%」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「比例で10も議席取れば十分だ」みたいに成熟した（老いた）から？（仮説）」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「焼き立てまでの時間を逆算して一日の予定を組み立てる」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「無意識のうちに「こういうエラーだろう」という仮説を立てて、その証拠を探すように読んでしまっていました」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「（試験投稿・検証済み：カテゴリーについて）」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
   - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://qz.com/572338/the-quartz-guide-to-bad-data）
   - 「Outside of hard science, few things are routinely measured with more than two decimal places of accuracy. If a dataset lands on your desk that purports to show a factory’s emissions to the 7th decimal place that is a dead giveaway that it was estimated from other values. That in and of itself may not be a problem, but it’s important to be transparent about estimates. They are often wrong.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
   - 「Beware any data that purports to represent something that you could not possibly know. It’s not data. It’s somebody’s estimate and it’s probably wrong. Then again… it could be a story, so ask an expert to check it out.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
   - 「》 borg でバックアップとリストア検証 (qiita, 2024.08.26)」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
   - 「将棋雑記 旧パラを検証する246」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
   - 「まず、エレクトロニック・フロンティア財団（EFF）から提供された基地局の位置や種類に関するデータをもとに、そのデータの検証を行い、基地局の建設経緯を時系列で整理しました」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「ゲーデルの不完全性定理とω-無矛盾性とローヴェルの不動点定理」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「比較法を検証していないことを、委員自身が認めています」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「前回取り上げた英国法の読み違いは、まさにこの検証されていない部分で起きていました」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「英国型なら一回的だから緩くてよい、という比較法の整理は検証されないまま議論の骨格を支え、提言ではその痕跡だけが消えた、ということになります」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「もっともだと思ったので、検証してコミット」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「私はこのことをとても誇りに思っていましたが、今回の件以降、矛盾を感じずにいられません」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「それは確認するべきことだが、ここは仮説が正しいとして何が重要か考えてみよう」といったニュアンスのことを言うのです」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「一方で、こちらのラボで感じるのは、みんな新しい発見をすると、それをどんどん発展させる実験を重視する一方、別の手法で検証する実験にはあまり関心をもたない（やらないというのではなく）」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「リンク確認 02/23/2004大いなる仮説―DNAからのメッセージ／大野 乾 (著)」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
 - 一次情報の探し方：
-  - 「A tremendous amount of data—especially government data—is only available in PDF format. If you have real, textual data inside the PDF then there are several good options for extracting it. (If you’ve got」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Creative Cloud then also have access to Acrobat Pro, which has an excellent feature for exporting tables in PDFs to Excel. Either solution should be able to extract most tabular data from a PDF.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Thanks to FOIA laws it is frequently the case that governments are required to give you data—even though they really don’t want to. A very common tactic in these cases is for them to give you scans or photographs of the pages. These may be actual image files or, more likely, they will be gathered up into a PDF.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「EDレンズ6枚、高屈折レンズ5枚を採用」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「（最新の開票結果や公式発表については公的機関や報道各社の速報を参照）」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「》 GMOインターネットの情報漏えい事案で総務省が業界団体に「ブロッキング要請」との報道 NTTは動いた？ (ITmedia, 11/5)」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「★パテントサロン★ 特許・知的財産権情報サイト」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「平成１８年度公開講座（統計数理研究所）」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「AI時代を支える統計エキスパート人材育成（StatAxis）推奨講座」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「小田原北条氏について調べれば、「千代丸」という幼名を採用すること自体は不自然ではない」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「拙著「ネイチャーガイド日本の水生昆虫」ではこちらの学名を採用しました」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「約606万円！ ホンダ新「クーペSUV」発表！ 2リッター「VTEC」エンジン＆“ハニカムグリル”採用！ 新デザインの「大径ホイール」もイイ「ZR-V」伯国に登場」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「（①楽譜を写真に撮って「写真」アプリで補正、②Pagesに取り込みPDFで出力、③MuseScore でPDFをMIDI化）」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「前回も無駄に大きいプレゼンファイルの動画などを削除したはずなんだけど、今回は過去の卒論や中間発表のプレゼン資料をすべてPDF化して、さらにファイルサイズを縮小したPDFとして保存しなおす」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「えー、そんなメール来ていたっけなーと思いながら、去年の春に受講した書類をPDFファイルで提出」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
+  - 「エレコムのスイング式プラグ採用・100W対応の3ポートAC充電器2モデルが、Amazonブラックフライデー先行セールの対象です」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「加熱式たばこ「IQOS ILUMA シリーズ」より、透け感があるパーツを採用し、見る角度や光の当たり方によって表情が変化するデザインが特徴の数量限定「IQOS ILUMA i ビヨンド …」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「・[WEB] 11月22日、「リアルサウンド」にてインタビュー記事 ELLEGARDEN 細美武士「燃え尽きるまでやり切りたい」 次作で挑む“記憶”との決戦、キャリア総決算への覚悟 が公開されました」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「のあらすじ・ネタバレをチェック！全巻無料で読める場所は？raw/hitomi/zip/pdfの危険性も解説」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「俺は全てを【パリイ】する ～逆勘違いの世界最強は冒険者の夢をみる～のあらすじ・ネタバレ解説！全巻無料でどこで読めるか、raw・hitomi・zip・pdfの注意点も紹介」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「採用力・営業力・経営力を強化する｜川島一寛 公式ブログ」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「Protect your brand with trademark services spanning search to filing.」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「本当にお金がない借りれないの仕事は心身に負担がかかり、仮眠が必要であることは言うまでもありませんが、ブラックでも10万借りたいを採用しなかったのは危険すぎます」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「○300℃まで対応の耐熱性のラバーアウトソール採用」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「Zoomの第2四半期決算、売上高が初めて10億ドル超える」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「色鮮やかなグリーンのフラットケーブルを採用、計2モデル」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「★CDの画像を貼る際はこちらの方式を採用します」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「生活情報求人 (転職,バイト,派遣,就活)引越自動車資格・学習健康」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「求人 転職 派遣会社 アルバイト ... ・女性」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「電子商取引 経営 調査・統計 ... ・医療・健康」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
 - 失敗・落とし穴：
-  - 「You can not possibly review every dataset you encounter with for all of these problems. If you try to do that you will never get anything published. However, by familiarizing yourself with the kinds of issues you are likely to encounter you will have a better chance of identifying an issue before it causes you to make a mistake.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「is one very common mistake.) If you find those, you can be pretty sure the data was compiled or edited by hand and that is always a reason to be skeptical of it. Data that has been edited by hand is the most likely to have mistakes. This doesn’t mean you shouldn’t use it but you may need to manually correct those mistakes or otherwise account for them in your reporting.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「are, however, a valid FIPS code: for North Carolina. Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset. Watch out for data where this has happened before it was given to you.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「This problem tends to crop up in subjects where people have a strong confirmation bias. (“Just as I thought, crime is up!”) Whenever possible try comparing rates from several different starting points to see how the numbers shift. And whatever you do,」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Steven Levy が好きなら間違いなく楽しめると思います」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「問題集を何周もするという話をよく聞いていたので、私も対策本を3周やったんですが、一向に間違いが減らず、これは流石に復習のやり方に問題があると思い始めました」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「まだ少しぼんやりですが、こうやってみようかなという方法があるので、今のやり方だとダメだというのは分かるので、試行錯誤しながらやってみようと思います」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「#1 [prog] Windows用grep.exeの罠」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「社会が暗記教科であることは間違いありません」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「以下にまとめてみたが、間違いがあったら指摘してください」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「橋下徹氏「ダメだこりゃ」…高市首相演説時のヤジ絶賛の立民議員にツッコミ「多くの国民に…」」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「それでもダメなら、DAISOなどで売っているイヤーピースで、自分に合っているのを探してみて欲しい」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「3月19日は移動でドタバタしていたのは間違いないけど、メールが来ていなさそう」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「試合はジャイアンツにTDを許さなかったサンフランシスコ優位ですすみ（ジャイアンツはハーフバックオプションパス失敗などTDにあわやというシーンはあったが）、TV中継は解説もサンフランシスコ勝利が前提のような話しっぷりだった」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「ここから、４Dギャンブルを交えすれすれで攻撃をつなぎ、最後にマット・バーのFGでジャイアンツが15-13で勝った（マット・バーはこの試合でたしか一本失敗している）」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
+  - 「バス旅は続くよどこまでも〜忘れ物にはご注意ください〜」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「先日YAPCというカンファレンスに行ったのですがめっちゃよかった〜な一方、「ただ参加しているだけってダメなのかな・・・」という趣旨のポストを見かけました」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「ダメということは全然ないと思っていますが、そう思ってしまうのは本人の中に何か「自分は何も貢献できて…」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「フィッシング対策協議会を名乗る偽メールに注意｜Androidアプリを入れないための確認先」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「【BESMO E1レビュー】1台で2度吸いできる！価格・使い方・注意点を解説」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「AWS Continuum の AI ペネトレーションテストを実行して分かった準備と注意点」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「先行抽選に続いて、ローソンでも購入できるチャンスが！ この記事では、発売日時と価格、10月24日の購入制限、取扱店舗の公開予定、通販で探すときの注意…」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「そこで、ダメ元で100円ショップの補修クレヨンを使って自分で直してみることにしました！…」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「初期不良や調整不足に注意？一勝堂の自転車・ロードバイクの評判・口コミを徹底調査！」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「俺は全てを【パリイ】する ～逆勘違いの世界最強は冒険者の夢をみる～のあらすじ・ネタバレ解説！全巻無料でどこで読めるか、raw・hitomi・zip・pdfの注意点も紹介」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「放映権獲得→日本代表参加辞退→苦肉の策としてなでしこと抱き合わせで「なでしコパ」としてプッシュ、イチオシ選手は勿論メッシ→メッシがダメッシに→メッシに加えてネイマール推し→ブラジルまさかの敗退→なでしこのブリリアントなWWC優勝→日本中がなでしこ色に染まる→決勝はウルグアイ-パラグアイと言う超地味カード、と、NHKがやることなすことほとんど裏目に出た大会だったので、しょうがないと言えばしょうがないと思います」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「新型コロナのおかげでリモートワークが当たり前になり、自宅で過ごす時間が増えたことでいちばん嬉しそうだったのは間違いなくグスタフだったし、最後の最後までいっしょにいられてきっと幸せだっただろうと思う」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「方針の誤りから損害を生じる・・・・ 2025-10-20 06:45:06NEW ! テーマ：ブログ ​​​​​​今日(２０日）の易占い 火雷噬嗑（カライゼイゴウ）初爻⭐︎⭐︎ 今日の日は方針の誤りから問題を生じて 失敗をして損失を招いてしまう日となります」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「ワンタイムパスワードは何がダメ？基本から学ぶ多要素認証」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「それでもダメなら、DAISOなどで売っているイヤーピースで、自分に合っているのを探してみて欲しい」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
 - 実例：
-  - 「, but really isn’t. This is often the case with surveys where」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「You’ve got states and you need counties. You’ve got employers and you need employees. They gave you years, but you want months. In many cases we get data that has been aggregated too much for our purposes.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「you’re using Excel on a Mac, in which case it’s」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「In the vast majority of cases your text editor or spreadsheet application will figure out the correct encoding, however, if it screws it up you could publishing somebody’s name with a weird character in the middle. Your source should be able to tell you what encoding your data are in. In the event they can’t there are ways of guessing that are about fairly reliable. Ask a programmer.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「. In this case you’ve got counties, but you want states or you’ve got months but you want years. Fortunately this is usually pretty straightforward.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「). The smaller the relevant population, the larger the MOE will be. For example, according to the 2014 5-year ACS estimates, the number of Asians living in New York is」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「, where 2004 = 100). In either of these cases, 2004 may or may not be an appropriate year for comparison. It could have been an unusually high crime year.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「seconds. This is a major red flag that something has gone wrong in the production of the data. In this particular case an error in the code I wrote caused some failures to continue counting while all other messages were being sent and received.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「For example, the United Nations」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「Thanks to FOIA laws it is frequently the case that governments are required to give you data—even though they really don’t want to. A very common tactic in these cases is for them to give you scans or photographs of the pages. These may be actual image files or, more likely, they will be gathered up into a PDF.」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-  - 「羽田新ルートに関連しそうな26度契約情報につき、3つの段階（発注予定、入札公告、入札結果）に分けて整理しておいた」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「■ 「冷水のシャワー」を浴びる人は病欠が少なくなるとの研究結果」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「スイス・バーゼル大学の研究チームが被験者719人を対象に12週間の実験を行った結果、冷水シャワーを浴び続けた人はそうでない人と比べて体調不良の日数が26%減少し、病気による欠勤日数が31%少なくなったと報告」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「2026年米中間選挙の結果を受け、米共和党内でヘグセス国防長官に対する責任論や反発が急速に強まっている情勢を伝えるCNNの報道」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
-  - 「（最新の開票結果や公式発表については公的機関や報道各社の速報を参照）」（https://a.hatena.ne.jp/Carnegie1/?gid=null&amp）
+  - 「【Teams Phone】通話キューの「自動通話録音」を解説！Teams管理センターによる設定手順から検証結果まで」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「仕事もプライベートも「さかり」に突入した結果、なにが起きるか」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「ロジクール、教育現場向けiPad用キーボード一体型ケースを発売」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「◆ 「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる - Togetter」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「2024年以降ここ最近の体力事情と、生活上でのAI活用事例 - Nov 27, 2026」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「hochi.news【楽天】 浅村栄斗が減額制限超えで契約更改 ４年契約最終年の今季は不振「野球選手である以上結果が全て」移籍後最少の８７試合出場 １９年目の来季完全復活へ浅村が減額制限超えで契約を更改しました」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「実は、生食用をあえて鍋やフライに使うと、身が痩せて縮みやすく、旨味も薄く感じてしまうケースが多々あります」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「Xiaomiの純正ケース付きタブレットセットが割引価格で販売中」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「検索結果：612件中1件から50件まで表示」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「」 と唐突に夫より申し出があったので、色々考えた結果、着物に合わせられるヴィンテージの髪飾りをリクエストしました」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「iPhoneの充電上限を3年間80％に設定した結果 バッテリー寿命を延ばす効果があるのか確認」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「小さめの箱類は、出し入れしやすくカラーボックスの棚に収納、大型のプラケースや段ボールは高…」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「昨年、桃シーズンに桃スイーツを食べる活動＝"桃活"をやってみた」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「India's $38 billion antitrust case is plagiarized and should be scrapped, says Apple」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
+  - 「授業の最初の10分間は本を読むというもので、先生がケースに何十冊と本を詰め込んで持ってきた」（https://a.hatena.ne.jp/kazuh/.cgi?of=10）
 - 検索結果の抜粋：
   - 「The Quartz guide to bad dataHow to Read Zeros, Missing Values and Suppressed Data ...Spreadsheets for Investigative Journalists – Global ...bad-data-guide/README.md at master · Quartz/bad-data-guide — Jul 21, 2022 · This guide was written to help Quartz staff identify problems with data they report on. Oct 28, 2026 · The Census Bureau’s statistical quality guidance distinguishes, among others, a r」（https://qz.com/572338/the-quartz-guide-to-bad-data）
   - 「The Quartz Guide to Bad Data – Global Investigative ... — Jan 15, 2016 · Excel and other spreadsheets will often make the mistake of assuming numerals are numbers and stripping the leading zeros. This can cause all kinds of problems if you try to convert it to another file format or merge it with another dataset.」（https://gijn.org/stories/the-quartz-guide-to-bad-data/）
@@ -11676,85 +11678,85 @@
 ## 公的統計の前処理の実務（秘匿値X・不詳・按分の向き・地域コードや区分の年ごとの対応表・総数との突合・加工の記録）を書く書き手と媒体（official statistics data cleaning suppressed cells classification change concordance table reconciliation to totals）
 - 文脈：統計
 - 手順・やり方：
-  - 「統計データのクレンジングとは？手順と失敗を防ぐ進め方を解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データのクレンジングとは？手順と失敗を防ぐ進め方を解説」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「本記事では、統計データのクレンジング手順と、失敗を防ぐ進め方を実務目線で解説します」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データクレンジングの進め方：6つのSTEP」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「STEP1：データプロファイリングによる現状把握」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「STEP2：表記・単位・コード体系の標準化」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「STEP3：重複レコードの検出と統合」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「STEP4：欠損値の発生要因の切り分けと処理方針の決定」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「STEP5：外れ値・異常値の検証と判断」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「STEP6：処理履歴の記録とクレンジング結果の検証」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「「株式会社ABC」と「(株)ABC」が別レコードとして登録され、片方だけ売上が欠損しているといった状態が典型的です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「個票の正しさと統計量の正しさは一致しないため、統計データでは「どの統計量を守るか」を先に決めてから処理方法を選びます」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「もう1つは再現性であり、同じ元データと同じ手順から、誰が実行しても同じ集計結果が得られる状態です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「再現性の確認はより単純で、「同じ手順を第三者がなぞれるか」に尽きます」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「加工の途中経過を上書き保存する運用も、再現性を失う典型的な原因になります」（https://data-viz-lab.com/statistical-data-cleansing）
+  - 「）は、統計作成における業務マニュアル・手順書等の整備時に、政府統計職員」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「2. 統計作成ガイドブックの提供方法」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「1. 業務マニュアル・手順書等及び成果物・実施記録等の作成・保存」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「このため、整備した業務マニュアル・手順書等については、関係者と共有することが肝要です」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「その後、調査計画に基づき、・スケジュールの設定、・集計項目の設定、・調査方法の選定、・公表」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「方法の決定、・予算の確保、・法規上の諸手続き等を行います」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「1.4 調査方法及び調査系統の決定」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「1.7 提供方法の検討」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「④ 調査手順書作成 1.11 実査以降の業務に関する計画の作成」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「5.1 業務マニュアル・手順書等の整備状況の確認」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 利用者と利用目的の把握は以下のような方法により把握が可能です」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 既存統計の活用等の調査以外の作成方法がないか検討してください」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「い調査項目を置く場合、利用方法が明確でなければなりません」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「3. 調査票の配布・回収の方法や経由する組織を定めます」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「◼ 1.2 統計調査全体のスケジュールの設定 ◼ 1.3 集計事項及び調査事項の設定 ◼ 1.4 調査方法及び調査系統の決定」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
 - 突き合わせ・推定：
+  - 「受領した回答を電子データ化（データ入力含む）、審査（個票データ（調査票情報）時の矛盾や疑義を確認・」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「集計データは論理的な矛盾が発生していないかと」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「における再度の調査対象者の抽出や実査後における精度検証等にも確認す」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「別の者が同一の調査票を入力したものと照合（ベリファイ）することで検査し、記」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「- 項目間チェック ： 各質問の記入内容に矛盾や不合理がないか」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ また、基準・手順のとおり実施したことの履歴や事後検証等を目的として、」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「2. 集計前の個票データ（調査票情報）における個々のレコードの矛盾や疑義を見付け、修正します」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「されており、論理的な矛盾等は生じていないか」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 重点的な検証の結果［課題又は改善すべき点があっ」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
   - 「集計のたびに部署ごとで数字が食い違い、前年度との比較も成立しないという相談は少なくありません」（https://data-viz-lab.com/statistical-data-cleansing）
   - 「STEP5：外れ値・異常値の検証と判断」（https://data-viz-lab.com/statistical-data-cleansing）
   - 「STEP6：処理履歴の記録とクレンジング結果の検証」（https://data-viz-lab.com/statistical-data-cleansing）
   - 「アンケートデータ：不良回答・矛盾回答の判定基準」（https://data-viz-lab.com/statistical-data-cleansing）
   - 「月次で更新される売上データであれば、取り込み直後に標準化と重複検出を通し、検証結果をログに残す構成が現実的です」（https://data-viz-lab.com/statistical-data-cleansing）
   - 「ここでは現状把握から検証までを6つのSTEPに分け、それぞれで何を確認し、どこで判断が必要になるのかを具体的に示します」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「検証は、処理の前後を比較する形で行います」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「検証結果は表形式で残し、関係者のレビューを受けてください」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「ここでは欠損のパターン分類、除外と補完の使い分け、外れ値の切り分け、そして分析目的からの逆算という4つの観点で判断基準を整理します」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「補完を選ぶ際は、点推定だけでなく、ばらつきの過小評価が起きないかまで確認するのです」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「分散の過小評価を避けられるため、検定や区間推定を伴う分析ではこちらが適しています」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「改定をまたぐ集計では、対応表と注記の2つを突き合わせる作業が前提になるのです」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「按分を行ったレコードには推計値であることを示すフラグを立て、確定値と区別できるようにしてください」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「判定に使う代表的な観点は、回答所要時間、同一選択肢の連続、矛盾する回答の組み合わせ、自由記述の内容という4つです」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「矛盾回答の判定は、設問間の論理関係をあらかじめ定義しておくと自動化できます」（https://data-viz-lab.com/statistical-data-cleansing）
 - 一次情報の探し方：
-  - 「統計データのクレンジングとは？手順と失敗を防ぐ進め方を解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データのクレンジングとは？手順と失敗を防ぐ進め方を解説」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データのクレンジングでは、この不備を取り除き、比較に耐える状態へ整えていきます」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「本記事では、統計データのクレンジング手順と、失敗を防ぐ進め方を実務目線で解説します」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データのクレンジングとは：分析の信頼性を支える前処理工程」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データに生じやすい不備：欠損・外れ値・表記ゆれ・重複」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「一般的なデータクレンジングとの違い：統計的な妥当性という制約」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データクレンジングの進め方：6つのSTEP」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「公的統計・調査データをクレンジングする際の注意点」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計表の取り込み：セル結合・注記記号・秘匿値の処理」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データのクレンジングでよくある失敗パターン」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データの品質を維持するための実務ポイント」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「公共分野：年度をまたぐ統計表の定義差を吸収した例」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「まとめ：統計データのクレンジングは判断基準の明確化から始まる」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「集めたデータをそのまま集計しても正しい結論が得られない場合は、統計データをクレンジングする必要があります」（https://data-viz-lab.com/statistical-data-cleansing）
+  - 「令和４年度統計調査業務改善に関する調査研究事業」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「経済産業省 大臣官房調査統計グループ 統計企画室 御中」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「I. 統計作成ガイドブックを利用する前に 2」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「II. 統計作成プロセスの全体像 / 各プロセスごとの作業概要 4」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「1. 統計作成ガイドブックの目的」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「- 統計作成ガイドブック（以下「本ガイドブック」といいます」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「）は、統計作成における業務マニュアル・手順書等の整備時に、政府統計職員」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「▪ 統計作成という事業を俯瞰できるような一般的な「統計作成プロセス」の全体像及びフローを整理」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「（第２章 （一般的な）統計作成プロセス参照）」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「2. 統計作成ガイドブックの提供方法」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「- 統計作成プロセスの水準の段階的向上のために、本ガイドブック自身も「永遠のベータ版」として位置付け、適宜改定していきます」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「- 統計作成は、多様な業務が複合し、多くの関係者が携わる「総合プロジェクト」であり、様々なプロセスにおいて誤りにつながるリスクを内」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「評価における自己チェックを支援する標準的な様式として、統計作成プロセス診断の要求事項と関連付けた「業務マニュアル等チェックリ」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「- ある統計作成プロセスにおいて何らかの変更を行った場合、本ガイドブックを参照して、当該変更が当該統計作成プロセスの他の部分や」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「他の統計作成プロセスに与える影響の有無についての確認（変更管理）を行ってください」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
 - 失敗・落とし穴：
-  - 「統計データのクレンジングとは？手順と失敗を防ぐ進め方を解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データのクレンジングとは？手順と失敗を防ぐ進め方を解説」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「本記事では、統計データのクレンジング手順と、失敗を防ぐ進め方を実務目線で解説します」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「外れ値の切り分け：入力誤りと実態としての極端値」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「公的統計・調査データをクレンジングする際の注意点」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「統計データのクレンジングでよくある失敗パターン」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「未入力、システム連携の失敗、調査対象外」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「入力誤り、単位の取り違え、実態としての極端値」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「単位の混在は、桁違いの誤りとして報告資料の段階で表面化します」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「未回答なのか、該当なしなのか、システム連携の失敗なのか、そもそも調査対象外なのかで、取るべき処理は変わるのです」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「年齢が150、稼働時間が1日25時間、割引率が120%といった値は、統計的に外れているかどうかを問わず入力誤りです」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「検出した値は一律に処理せず、「入力誤り」「単位の取り違え」「実態としての極端値」の3つに分類し、分類ごとに対応を決めます」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「外れ値を見つけたときに最初に判断すべきは、その値が誤りなのか実態なのかという点です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「入力誤りであれば修正または除外しますが、実態であれば残さなければ分析の意味が失われます」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「は「X」「-」「※」などで表現され、そのまま読み込むと文字列として扱われるため、数値項目の型変換で必ず失敗します」（https://data-viz-lab.com/statistical-data-cleansing）
+  - 「- 統計作成は、多様な業務が複合し、多くの関係者が携わる「総合プロジェクト」であり、様々なプロセスにおいて誤りにつながるリスクを内」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「▪ 関係者を集めた会議体において統計作成プロセスの変更内容を共有し、注意喚起する」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⑫ 公表・問い合わせ対応 4.2 集計データ（統計表）の公表及び問合せ・誤り対応」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 下記のプロセスについては期間を要するため、特に注意を払いましょう」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「は必要であるので、申請手続を忘れないように注意してください」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 報償品等による回答の偏り（バイアス）が生じないようにしつつ、内容及び受領の有無を記」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 調査票は、紛失・散逸などが起きないよう細心の注意を払うとともに、各業務において、」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 作成した個票データのレコードには、誤りなどが含まれる、又は集計対象」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 審査の結果、誤りや疑義のあるレコードを見付けた場合、修正又は調査」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 集計データ（統計表）に誤りや疑義を見つけた場合、原因を究明し、」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「行うなど、充分に注意してください」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「集計データの情報漏えいがないよう注意してください」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 当該統計の調査の結果の用語の解説、利用上の注意等の品質に関する情報」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「こうした公表資料についても、数値の誤りや意図しない内容が掲載されない」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 事前に公表した公表日時より前に漏えいしないよう注意しつつ、公表日時に」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
 - 実例：
-  - 「欠損値や外れ値の扱いを誤ると、分布や代表値そのものがゆがみ、集計結果の信頼性が根本から崩れます」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「処理の順序と判断基準を決めないまま着手すると、担当者ごとに結果が変わり、再現性のない集計が量産されるのが実情です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「STEP6：処理履歴の記録とクレンジング結果の検証」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「外れ値をすべて除外し、実態を反映しない結果になる」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「処理履歴を残さず、集計結果を再現できない」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「調査会社：不良回答の判定により集計結果の信頼性を確保した例」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「4種類のうち、集計結果への影響が最も見えにくいのは表記ゆれと重複です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「その結果、相関係数や検定の結果が実態からずれ、意思決定を誤らせる原因になるのです」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「もう1つは再現性であり、同じ元データと同じ手順から、誰が実行しても同じ集計結果が得られる状態です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「月次で更新される売上データであれば、取り込み直後に標準化と重複検出を通し、検証結果をログに残す構成が現実的です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「ログがあれば、集計結果に疑義が生じたときに原因を特定でき、監査や外部への説明にも対応できます」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「検証結果は表形式で残し、関係者のレビューを受けてください」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「欠損値と外れ値は、処理方法そのものよりも「どういう条件でどれを選ぶか」という判断が結果を左右します」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「は、乱数を含む補完を複数回行って複数のデータセットを作り、それぞれの分析結果を統合する方法です」（https://data-viz-lab.com/statistical-data-cleansing）
-  - 「按分方法を変えると結果も変わるため、比率の根拠は必ず記録しておきます」（https://data-viz-lab.com/statistical-data-cleansing）
+  - 「▪ 本ガイドブックで変更内容の用語（例えば、調査する内容の変更の場合、「調査項目」）を検索して、関連しそうなプロセスを特定する」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「いう形式的審査だけでなく、社会情勢や過去結果等と比較して妥当かどうかという分析的審査も行います」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「公表した結果が誰かに使われることにこそ意味があるため、想定される」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 実査開始の直前に調査用品の不足が判明する事例もあることから、」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「作業を行った結果の証跡として記録を取るようにしてください」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 例えば、紙とオンラインなど、同一の調査対象者から重複した回答がないか」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「システムなどコンピュータを用いて行う方が結果的に効果的かつ効率的に」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ 審査の結果、誤りや疑義のあるレコードを見付けた場合、修正又は調査」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「- 分析的審査：結果数値は社会情勢や過去結果等と比較して当該統計」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 集計データ（統計表）の審査の結果、個票データの値を修正する場合は、修正」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「1. 調査の集計結果である集計データ（統計表）を作成します」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 当該統計の調査の結果の用語の解説、利用上の注意等の品質に関する情報」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「そのうち、調査結果の追加や改善の要望等については、今後の調査の企画、」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「⚫ また、問合せの際に、調査結果の追加や改善の要望、あるいは当該利用者」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
+  - 「• 点検・評価及び業務マニュアルのチェックの結果を踏まえ、必要に応じ、調査」（https://www.meti.go.jp/meti_lib/report/2022FY/000670.pdf）
 
 ## スキャンした画像のPDFの表をOCRで読むときの数字の確かめ方（桁・小数点・カンマの取り違え・合計との突き合わせ・行数の照合）を書く書き手と媒体（IJNet・Tabula の使い方の事例の続き）（verify numbers OCR scanned PDF tables journalism totals check digits errors）
 - 文脈：統計
@@ -18194,21 +18196,21 @@
 ## 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務（entity resolution survivorship rules golden record blocking practical guide）
 - 文脈：手順・やり方
 - 手順・やり方：
-  - 「How to Prepare for the Databricks DEA-C01 Exam?」（https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885）
-  - 「Common Entity Resolution Failure Patterns and How to Fix Them」（https://matchdatapro.com/entity-resolution-guide/）
-  - 「features and resolution steps」（https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer）
-  - 「Give agents a resolve step that turns names into stable IDs, then let every other tool take the ID.」（https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer）
-  - 「Agents call a resolve step before they query, turning a name or email into a stable entity ID. They then fetch facts by that ID from the warehouse, graph, or documents. Reltio and Senzing both ship MCP servers for this kind of access. The key is returning the ID with its confidence and sources so the agent can cite them.」（https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer）
-  - 「Entity matching may show that all three records belong to the same customer. Survivorship deals with the next step: Which customer name, phone number, and address should the mastered record use?」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「can use deterministic, probabilistic, or AI-assisted matching methods to find records that may refer to the same real-world entity.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「Different attributes can need different survivorship methods. Mature」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「This method can help with company names, addresses, product descriptions, and other fields where extra detail matters.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「作って、どれか1つでも当たれば候補にするのがコツです」（https://note.com/marketing_veji/n/n0cfb4b749249）
-  - 「手順（全5ステップ）」（https://note.com/marketing_veji/n/n0cfb4b749249）
-  - 「method: 'post',」（https://note.com/marketing_veji/n/n0cfb4b749249）
-  - 「匿名化して外部AIに渡す具体的な手順は、NDAつき資料の匿名化について書いた別記事で扱っているので、そちらをどうぞ」（https://note.com/marketing_veji/n/n0cfb4b749249）
-  - 「同じ考え方で「全部AIに投げない」自動化を組んだのが、Yahoo広告のレポートを全自動化する手順です」（https://note.com/marketing_veji/n/n0cfb4b749249）
-  - 「データガバナンス側は「方針を作って終わり」ではなく、データマネジメント側とすり合わせしながら、方針に準拠した具体的な運用フロー（簡単な手順書や申請フォーム）の作成まで踏み込むこと」（https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html）
+  - 「Three places a bank can resolve customer identity for AML alerts, what each fixes, the four fields every alert must carry and how to guard against a wrong merge.」（https://tilores.io/content/）
+  - 「Real-Time Entity Resolution Architecture: How to Integrate the API Into a Bank's Existing Stack」（https://tilores.io/content/）
+  - 「A reviewer should be able to reconstruct one customer-record merge from original inputs to current outcome. The evidence packet needs source lineage, normalisation history, field-level agreement and conflict, the matching method, decision policy, human actions, downstream screening impact and a tested path to reverse an incorrect merge.」（https://tilores.io/content/）
+  - 「How to Run an Entity Resolution Vendor Bake-Off With Real Bank Data」（https://tilores.io/content/）
+  - 「How to Resolve One Bank Customer Across Core Banking, CRM and Card Systems」（https://tilores.io/content/）
+  - 「How to Leave a Legacy Matching Vendor Without Losing Match History (2026)」（https://tilores.io/content/）
+  - 「A seven-step architecture for deduplicating historical bank customer records, reconciling the migration and continuing governed matching inside the bank's chosen perimeter.」（https://tilores.io/content/）
+  - 「Seven PoC inputs, privacy controls, evaluation criteria and refinement steps a bank needs for a defensible entity resolution proof of concept.」（https://tilores.io/content/）
+  - 「How to Handle Entity Merges, Splits and Stable IDs Downstream (2026)」（https://tilores.io/content/）
+  - 「How to Change Entity Resolution Rules Without Breaking Production (2026)」（https://tilores.io/content/）
+  - 「Entity Resolution Review Queues: How to Design Human Decisions for Ambiguous Matches in 2026」（https://tilores.io/content/）
+  - 「How to Build a Ground-Truth Dataset for Entity Resolution in 2026」（https://tilores.io/content/）
+  - 「How to Control Access to Resolved Customer Data in a RAG Pipeline: 6 Rules for 2026」（https://tilores.io/content/）
+  - 「How to Merge Duplicate CRM Records Safely: 5 Survivorship Rules for 2026」（https://tilores.io/content/）
+  - 「How to Monitor Entity Resolution Accuracy After Deployment: 7 Metrics for 2026」（https://tilores.io/content/）
 - 突き合わせ・推定：
   - 「that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.」（https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer）
   - 「掛け算すると、入力が約17,498ドル、出力が約15,000ドルで、」（https://note.com/marketing_veji/n/n0cfb4b749249）
@@ -18222,6 +18224,9 @@
   - 「AIモデルの特性に合わせたデータ連携仕様の評価と、新モデルへの切り替えに伴うデータ検証」（https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html）
   - 「Most organizations underestimate how much time survivorship rule design requires. Before building any technical infrastructure, invest time in understanding which source systems are most reliable for each data attribute. That knowledge is the foundation everything else is built on.」（https://www.latentview.com/blog/mdm-golden-record/）
 - 一次情報の探し方：
+  - 「We checked the BBC's figures on Elon Musk's 2026 political giving against the FEC filings. The numbers hold up, the total is larger, and a search on his name finds only part of the trail.」（https://tilores.io/content/）
+  - 「James Talarico has raised more than six times as much as Ken Paxton. We read every itemised contribution in both campaigns' FEC filings to see who gives, where they live and how concentrated the money is.」（https://tilores.io/content/）
+  - 「We checked whether a retired Texan who made 76,000 political donations exceeded federal contribution limits. The first pass said 10 campaigns and 7 PACs. The full filings tell a different story.」（https://tilores.io/content/）
   - 「Stage 1: Data Profiling」（https://matchdatapro.com/entity-resolution-guide/）
   - 「Well-configured pipelines on clean, standardised data achieve 93–97% precision and 88–93% recall. Precision measures what fraction of identified matches are correct. Recall measures what fraction of true matches were found. Accuracy depends heavily on data quality going in — profiling and standardisation before matching are the single biggest levers for improving both metrics.」（https://matchdatapro.com/entity-resolution-guide/）
   - 「: 顧客から預かったデータや、特定の目的で契約・購入した外部データ（SaaSの統計情報や外部調査データなど）を、元の契約範囲を超えて二次利用したり、別プロジェクトに流用したりすることを禁止する」（https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html）
@@ -18234,6 +18239,9 @@
   - 「3の帰結として、具体的な技術トレンド（データメッシュアーキテクチャ）を採用する」（https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html）
   - 「Before writing survivorship rules or configuring matching logic, conduct a thorough data profiling exercise across all source systems. Understand the actual quality, completeness, and reliability of each field in each system. Rules designed without this knowledge are guesses. Rules designed with it are grounded in evidence.」（https://www.latentview.com/blog/mdm-golden-record/）
 - 失敗・落とし穴：
+  - 「B2B Account Deduplication: The Seven Pitfalls That Corrupt Your CRM (2026)」（https://tilores.io/content/）
+  - 「Anti-money laundering entity resolution links scattered, deliberately inconsistent records back to the real person or company behind them, so screening, monitoring and investigations work on identity instead of noise. For AML there are really only two serious dedicated engines to consider — Tilores and Senzing — and building your own is the mistake to avoid.」（https://tilores.io/content/）
+  - 「Build your own IDR system: unify customer data, prevent fraud, and meet compliance. Avoid pitfalls with our comprehensive guide.」（https://tilores.io/content/）
   - 「that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.」（https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer）
   - 「One common mistake in survivorship MDM is deciding that a single system should control the complete master record.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
   - 「: 何がダメかだけではなく、どうすれば安全に使えるかの道筋を示す」（https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html）
@@ -18247,21 +18255,21 @@
   - 「生成AIサービスの利用に関する注意喚起（個人情報保護委員会）」（https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html）
   - 「AIの回答精度やバイアスを定期モニタリングし、源泉データの不備をカタログへフィードバックする」（https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html）
 - 実例：
-  - 「A practical example: your CRM has one record for “Acme Corp.” Your billing system has one record for “ACME Corporation.” Neither system has a duplicate internally. But both records refer to the same customer. Deduplication alone will not surface this. Entity resolution will.」（https://matchdatapro.com/entity-resolution-guide/）
-  - 「No. Entity resolution is specifically designed for the case where no shared identifier exists. The pipeline uses composite fuzzy scores across name, address, phone, email, and other available fields to determine match probability. Shared identifiers (such as a national ID or tax number) are used as high-weight anchor fields when available, but they are not required for the system to function.」（https://matchdatapro.com/entity-resolution-guide/）
-  - 「Identity resolution decides which records describe the same real thing. Entity mastering decides what the company should trust once they do. It picks a value for each attribute, assigns a stable ID, routes doubtful cases to people, and keeps that entity correct as sources change. Resolution is a matching problem, while mastering is an ongoing governance job.」（https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer）
-  - 「Survivorship rules choose which value wins when matched sources disagree. Common strategies are source priority, most recent update, most frequent value, oldest value, and minimum or maximum value. Reltio, for example, documents more than ten strategies and defaults to the most recent update. Good programs set rules per attribute rather than one rule for the whole record.」（https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer）
-  - 「Take these three customer records as an example:」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「The platform then checks the values held across the matched records. For example:」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「Source precedence assigns greater importance to one system for a particular attribute. For example:」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「Some fields change often and need the newest acceptable information. Examples include:」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「In this case, the system checks the timestamps attached to the values and selects the latest value that meets the required conditions.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「Organizations can also give different trust levels to sources or individual records. For example, an address checked and approved by a data steward may be preferred over a newer address that hasn't been verified yet.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「For example: Use the ERP legal name when the value has been verified. If it has not been verified, use the CRM name when it was updated within the last 12 months. If neither condition is met, send the conflict to a data steward.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「For example, two trusted systems may show different legal names, and both values may have strong supporting evidence.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「can send the case to a data steward.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「Source precedence gives a particular source system greater priority for a defined attribute. For example, an organization may use ERP for legal names and CRM for contact information.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
-  - 「Yes. Mature MDM systems can send uncertain or exceptional cases to governed stewardship workflows, where stewards can review the available information and override an automated decision when required.」（https://www.lakefusion.ai/blog/mdm-survivorship-rules）
+  - 「By use case and by industry.」（https://tilores.io/content/）
+  - 「Data showcases and customer case studies.」（https://tilores.io/content/）
+  - 「Technical deep-dives, case studies, and product updates from the Tilores team.」（https://tilores.io/content/）
+  - 「Corrections, real-life changes, new records and deletions each do something different to a bank's customer links. A change-type policy, the split cases and three tests for any platform.」（https://tilores.io/content/）
+  - 「Beneficial ownership is arithmetic over people, not names. Work the AMLR and UK chain rules, the evidence each link needs and when to send a case to review.」（https://tilores.io/content/）
+  - 「Count the pairs between your auto-link and auto-reject lines on a sample, turn them into cases, minutes and reviewer-weeks, and size the queue before you buy.」（https://tilores.io/content/）
+  - 「A bank cannot write matching rules directly. We propose a first rule set, the business reviews edge cases, and we revise it over two or more rounds.」（https://tilores.io/content/）
+  - 「A Fundable Customer Master Business Case for a Smaller Bank」（https://tilores.io/content/）
+  - 「A practical funding case for a smaller bank customer master, with staged investment, four use cases, measurable match quality and a clear build versus buy decision.」（https://tilores.io/content/）
+  - 「How to query a unified customer profile through an API in real time: a working GraphQL query, an example response, and how that resolved context feeds an LLM agent through IdentityRAG and MCP.」（https://tilores.io/content/）
+  - 「You proved entity resolution works with Splink in batch. Here's a concrete five-step playbook to move that matching logic into production with a real-time Tilores API, using the FEBRL benchmark dataset as a worked example.」（https://tilores.io/content/）
+  - 「Comparing Senzing and Tilores for entity resolution in 2026. A fair look at deployment models, real-time vs batch matching, developer experience, and when each tool fits your use case.」（https://tilores.io/content/）
+  - 「Top 10 Entity Resolution Tools for Enterprises in 2026: Ranked by Use Case」（https://tilores.io/content/）
+  - 「Steven Renwick, CEO of Tilores, sat down with Max Latey, founder of graph technology consultancy Pinboard Consulting, to untangle why graph databases often fail at ER when they seem so well suited, and share hard-won lessons from real-world cases.」（https://tilores.io/content/）
+  - 「The Six Degrees of Kevin Bacon is actually a pretty good example of network or graph theory, whereby each actor is a “node” and the connections between them are “edges”. But how can we use Kevin Bacon to illustrate entity resolution?」（https://tilores.io/content/）
 
 ## 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）（statistical revisions analysis mean revision mean absolute revision revision policy methodological change exclusion）
 - 文脈：突き合わせ・推定
