@@ -1,0 +1,917 @@
+{
+ "name": "ダイハツインフィニアース",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T13:06:14.301619+00:00",
+ "official_url": "https://www.d-infi.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒531-0076 大阪府大阪市北区大淀中1-1-30 梅田スカイビルタワーウエスト17・18階 TEL 06-6454-2331 , FAX 06-6454-2750 所在地一覧へ",
+    "url": "https://www.d-infi.com/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：明治 40年（ 1907年 ） 3月 1日",
+    "url": "https://www.d-infi.com/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "998名",
+    "url": "https://www.d-infi.com/company/outline.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "再販・ホワイトラベル": [
+   {
+    "quote": "ダイハツインフィニアースといすゞ自動車エンジン販売、OEM供給契約を締結 社会インフラ設備向けパワーソリューション事業を強化",
+    "url": "https://www.d-infi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "へのOEM供給・受託生産が25.5万台あり、軽自動車メーカーとしてのみならずトヨタグループの重要な生産拠点としての役割も大きい",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "9月 - トヨタ自動車に軽自動車をOEM供給することを発表",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "9月 - トヨタ自動車へインドネシア市場で新たにOEM供給することを発表",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "では2019年11月に発売された2代目「ロッキー」（および、そのOEMとなる初代",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "（10代目カーゴ）」に導入していたが、高価や燃費などを理由とした販売不振のため、トヨタからのOEM供給を除きHVの開発から一時全面撤退していた",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "対象は他社へのOEMや生産をすでに終了したものも含めて64車種で、ダイハツは同日に国内外で販売する全車種を出荷停止した",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "DAIHATSU公式HP 受託・OEM事業",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "HOME | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアース部品サービス株式会社",
+    "url": "https://www.d-infi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアースについて | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トップメッセージ | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアース株式会社 代表取締役社長",
+    "url": "https://www.d-infi.com/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内拠点 | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/base/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアース部品サービス株式会社",
+    "url": "https://www.d-infi.com/company/base/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアース梅田シティ株式会社",
+    "url": "https://www.d-infi.com/company/base/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒103-0023 東京都中央区日本橋本町2丁目2-10 ダイハツビルディング4階",
+    "url": "https://www.d-infi.com/company/base/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒110-0015 東京都台東区東上野2-1-13 東上野センタービル",
+    "url": "https://www.d-infi.com/company/base/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "フィロソフィー | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "大阪市北区大淀中１丁目に内燃機関の制作を目的として「発動機製造株式会社」を創設",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "当時の大阪高等工業学校（大阪大学工学部の前身）校長・安永義章、同校機械科長・鶴見正四郎が、実業家の岡実康、桑原政、竹内善次郎らに会社の創設を勧め、こうした事情の下で発動機製造株式会社は1907年（明治40）３月１日誕生しました",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "（日本・イギリス・ドイツ・アメリカ等で特許取得）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため社名が事業体にそぐわなくなってきたため、昭和26年12月19日、発動機製造株式会社の社名をダイハツ工業株式会社へと改称しました",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "船舶用および汎用ディーゼル機関の製造を行っていたダイハツ工業株式会社大阪事業部を分離、新たにダイハツディーゼル株式会社を設立",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "経営の専業化を目的にダイハツ工業株式会社大阪事業部を分離、新たに「ダイハツディーゼル株式会社」を設立しました",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州地区の内燃機関販売代理店として長崎マリンサービス株式会社を設立(現ダイハツインフィニアース西日本株式会社・連結子会社)",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "四国地区の内燃機関販売代理店としてダイハツディーゼル今治サービス株式会社を設立(現ダイハツインフィニアース四国株式会社・連結子会社)",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "守山工場、運輸大臣より舶用4サイクルディーゼル主機関について日本工業規格の表示許可取得",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿・中国・山陰地区の内燃機関販売代理店として中日本ダイハツディーゼル販売株式会社を設立(現ダイハツインフィニアース中日本株式会社・連結子会社)",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "関東・東北・北海道地区の内燃機関販売代理店として東日本ダイハツディーゼル販売株式会社を設立",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "(現ダイハツインフィニアース東日本株式会社・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "米国に北・中米総販売代理店としてDAIHATSU DIESEL（U.S.A.）,INC.を設立（現DAIHATSU INFINEARTH（AMERICA）,INC.・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "内燃機関の塗装・梱包・運送を目的としてダイハツディーゼル輸送株式会社を設立（現ディーエス商事株式会社・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "英国に欧州総販売代理店としてDAIHATSU DIESEL(EUROPE)LTD.設立（現DAIHATSU INFINEARTH (EUROPE) LTD.・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿地区の部品販売会社としてディー・ディー部品サービス株式会社を設立（現ダイハツインフィニアース部品サービス株式会社・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "旧大阪工場を積水ハウス株式会社へ売却した用地と隣接地の株式会社東芝、株式会社青木建設の用地を合わせた一帯の開発計画が進み、当社もこの事業に参画することに決定し、平成２年３月着工しました",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "旧本社跡地に積水ハウス株式会社他2社と再開発事業を行うにあたりダイハツディーゼル梅田シティ株式会社（現ダイハツインフィニアース梅田シティ株式会社・連結子会社）を設立、貸事務所および駐車場業を開始",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社トヨタタービンアンドシステムと小型ガスタービンの販売契約締結",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国に中国総販売代理店としてDAIHATSU DIESEL（SHANGHAI) CO.,LTD.（現DAIHATSU INFINEARTH(SHANGHAI) CO.,LTD.・連結子会社）を設立",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "環境対応型のエンジン、環境関連商品の開発に取り組み、超低ＮＯx常用ガスタービンを商品化、また環境関連商品として日本初 NON-Bacteria System（バクテリアを使用しない有機物分解）を採用した新しいタイプの食品廃棄物処理装置（商品名：還土抜群）を商品化、環境事業分野へ進出しました",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本鋼管株式会社（現JFEエンジニアリング株式会社）、岩谷産業株式会社の2社共同でDME（ジメチルエーテル）を燃料とした大型ディーゼルエンジン発電システムの開発に着手",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "三井造船株式会社（現 株式会社三井E＆S）とガスエンジンに関する技術提携契約を締結",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "本社をダイハツ（発動機製造株式会社）創業の地、大阪市北区大淀中１丁目１番30号（梅田スカイビルタワーウエスト）に移転し、平成17年７月19日より営業を開始しました",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "中長期ビジョン | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/strategy.html",
+    "pass": 1
+   },
+   {
+    "quote": "役員一覧 | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/board_members.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京支社長、営業統括本部 担当",
+    "url": "https://www.d-infi.com/company/board_members.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアース株式会社 （DAIHATSU INFINEARTH MFG. CO.,LTD.）",
+    "url": "https://www.d-infi.com/company/outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内サービス拠点 | ダイハツインフィニアース株式会社",
+    "url": "https://www.d-infi.com/products/service/network_japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアース部品サービス株式会社",
+    "url": "https://www.d-infi.com/products/service/network_japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツインフィニアース梅田シティ株式会社",
+    "url": "https://www.d-infi.com/products/service/network_japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒103-0023 東京都中央区日本橋本町2丁目2-10 ダイハツビルディング4階",
+    "url": "https://www.d-infi.com/products/service/network_japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒110-0015 東京都台東区東上野2-1-13 東上野センタービル",
+    "url": "https://www.d-infi.com/products/service/network_japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "現存する日本の自動車メーカーの中では最も古い歴史を持つ企業である",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "設立年の1907年、日本で最初の国産エンジンである「6馬力 吸入ガス発動機」を発明",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "また、この翌年ダイハツ自動車販売株式会社が設立されている",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "6月 - 東京出張所を開設",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "12月 - 東京工場を操業",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "の製造販売部門を分離独立しダイハツディーゼル株式会社（現・",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "11月 - 旭工業株式会社（旧・",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "ダイハツ工業株式会社とダイハツ自動車販売株式会社が合併",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "Commercial Japan Partnership Technologies",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "これにより日本国内の全ての工場の稼働が停止した",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "2003年の東京モーターショーでも660cc直列2気筒の2ストロークディーゼルエンジンが出展されたが、こちらは市販化には至っていない",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "装置の大手メーカーである日本エヤーブレーキ（現・",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "ダイハツ・P - 5（1968年日本GP仕様）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "1960年代に東京ダイハツの競技車両パーツ部門「ダイハツスポーツコーナー」の責任者となった寺尾慶弘は、DRS（ダイハツ・レーシング・サービス）とダイハツ愛好家たちによるDCCS（ダイハツ・カー・クラブ・スポーツ）を立ち上げ、以降DRSは海外、DCCSは国内でダイハツのモータースポーツ活動を主導していくことになる",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "九州地区の内燃機関販売代理店として長崎マリンサービス株式会社を設立(現ダイハツインフィニアース西日本株式会社・連結子会社)",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "四国地区の内燃機関販売代理店としてダイハツディーゼル今治サービス株式会社を設立(現ダイハツインフィニアース四国株式会社・連結子会社)",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿・中国・山陰地区の内燃機関販売代理店として中日本ダイハツディーゼル販売株式会社を設立(現ダイハツインフィニアース中日本株式会社・連結子会社)",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "(現ダイハツインフィニアース東日本株式会社・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "米国に北・中米総販売代理店としてDAIHATSU DIESEL（U.S.A.）,INC.を設立（現DAIHATSU INFINEARTH（AMERICA）,INC.・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "内燃機関の塗装・梱包・運送を目的としてダイハツディーゼル輸送株式会社を設立（現ディーエス商事株式会社・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "シンガポールにアジア総販売代理人としてDAIHATSU DEISEL（SINGAPORE）PTE. LTD.を設立（現DAIHATSU INFINEARTH（ASIA PACIFIC）PTE. LTD.・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "英国に欧州総販売代理店としてDAIHATSU DIESEL(EUROPE)LTD.設立（現DAIHATSU INFINEARTH (EUROPE) LTD.・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿地区の部品販売会社としてディー・ディー部品サービス株式会社を設立（現ダイハツインフィニアース部品サービス株式会社・連結子会社）",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "旧本社跡地に積水ハウス株式会社他2社と再開発事業を行うにあたりダイハツディーゼル梅田シティ株式会社（現ダイハツインフィニアース梅田シティ株式会社・連結子会社）を設立、貸事務所および駐車場業を開始",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国に中国総販売代理店としてDAIHATSU DIESEL（SHANGHAI) CO.,LTD.（現DAIHATSU INFINEARTH(SHANGHAI) CO.,LTD.・連結子会社）を設立",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "市場統合により、上場市場が大阪証券取引所市場第二部から東京証券取引所市場第二部へ変更",
+    "url": "https://www.d-infi.com/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "にはトヨタが株式を51.2%取得し、トヨタの連結子会社となった",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "にトヨタがダイハツの株式を100%取得し、完全子会社となった",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "8月 - インドネシアの子会社「アストラ・ダイハツ・モーター」へ増資し子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "の子会社「アストラ・ダイハツ・モーター」が現地当局との間で品質や安全性に問題がないと確認できたとして、インドネシア国内向けの出荷を再開",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "についても、トヨタが子会社のアイシンAW（現・",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタの完全子会社となった後は、トヨタと合同で仮想カンパニー「新興国小型車カンパニー」を設立、トヨタグループの先兵としてアジア展開の強化に努めることとなる",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "（1982年〜1984年、イノチェンティ・ミニをダイハツの子会社が輸入）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "報告書では2016年にトヨタの完全子会社になって以降、ダイハツへの生産委託の増加などトヨタの小型車海外展開を担う役割が、不正につながる過度な短期開発のプレッシャーの背景の一つとなったと指摘した一方、第三者委員会の会見ではトヨタはダイハツの自主性を尊重していたとしてトヨタ側の責任については否定した",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "新大阪駅・大阪国際空港はダイハツ工業本体、和歌山駅は傘下のディーラーである和歌山ダイハツ販売、中津駅は製造子会社である",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "非上場の親会社等の決算情報に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車とダイハツ工業、両ブランドで小型車事業強化 －ダイハツ工業を完全子会社化、グローバル戦略一本化－",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "ダイハツ インドネシアの子会社 国内向けの出荷を再開",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.d-infi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/base/japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/strategy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/board_members.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.d-infi.com/products/service/network_japan.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%BB%8A%E7%A8%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Daihatsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daihatsu.co.jp/top.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%BB%8A%E7%A8%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Daihatsu",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daihatsu.co.jp/top.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%BB%8A%E7%A8%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Daihatsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daihatsu.co.jp/top.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%BB%8A%E7%A8%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Daihatsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daihatsu.co.jp/top.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%BB%8A%E7%A8%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Daihatsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daihatsu.co.jp/top.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%BB%8A%E7%A8%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Daihatsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daihatsu.co.jp/top.htm",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ダイハツインフィニアース 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ダイハツインフィニアース 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ダイハツインフィニアース Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ダイハツインフィニアース manufacturing customer case study",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ダイハツインフィニアース white label OR reseller OR partner program",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ダイハツインフィニアース founded funding employees revenue",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com ダイハツインフィニアース",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com ダイハツインフィニアース",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com ダイハツインフィニアース",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ダイハツインフィニアース",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ダイハツインフィニアース note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ダイハツインフィニアース X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダイハツ工業",
+    "https://ja.wikipedia.org/wiki/ダイハツ工業の車種一覧",
+    "https://en.wikipedia.org/wiki/Daihatsu",
+    "https://www.daihatsu.co.jp/top.htm",
+    "https://www.daihatsu.co.jp/index",
+    "https://www.daihatsu.com/jp/",
+    "https://www.daihatsu.com/jp/company/business/index.html",
+    "https://www.aomori-daihatsu.co.jp/",
+    "https://www.youtube.com/DaihatsuOfficial",
+    "https://kagoshima.dd.daihatsu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

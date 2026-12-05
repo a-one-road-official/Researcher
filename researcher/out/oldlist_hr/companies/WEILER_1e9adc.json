@@ -1,0 +1,703 @@
+{
+ "name": "WEILER",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T12:44:34.980181+00:00",
+ "official_url": "http://www.weiler.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "PRÄZISIONS-DREHMASCHINEN FÜR INDUSTRIE & HANDWERK!",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die im Internet erreichbare russischsprachige Website steht in keiner geschäftlichen oder organisatorischen Verbindung zu unserem Unternehmen. Sie wurde weder von uns erstellt noch autorisiert. Für die dort veröffentlichten Inhalte, Aussagen oder Angebote übernehmen wir keine Verantwortung.",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "PRÄZISIONS-DREHMASCHINEN FÜR INDUSTRIE & HANDWERK",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "W35CNC - Die Präzisions-CNC-Drehmaschine für die Ausbildung.",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzisions-Drehmaschinen von WEILER: Drehmaschinen Made in Germany",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "WEILER ist Marktführer im deutschsprachigen Raum",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Drehmaschinen von WEILER sind Produkte der Premiumklasse „Made in Germany“",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Eine Drehmaschine von WEILER ist ein echtes Markenprodukt aus Deutschland.",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Dafür stehen wir mit unserem guten Namen. Denn alle Drehmaschinen fertigen wir selbst. Daher liegen sämtliche Produktionsschritte in unseren Händen und werden von uns überwacht.",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Eine Drehmaschine von WEILER bietet höchste Präzision bei der Bearbeitung.",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie können sicher sein, dass jede Drehmaschine deutlich präziser arbeitet, als die Norm zur Werkzeugmachergenauigkeit vorschreibt.",
+    "url": "https://www.weiler.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Weiler’s material transfer vehicles, commercial pavers, road wideners, windrow elevators, rock drills, compactors, soil stabilizer, broom, tack distributors, and force feed loader are engineered with innovative features to increase productivity while reducing operating costs.",
+    "url": "https://www.weilerproducts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler provides support for our products through proven innovative designs, dedicated product and service support specialists and an unmatched dealer network with Weiler factory trained technicians and parts availability.",
+    "url": "https://www.weilerproducts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From raw steel to final product, the employees at Weiler are building advanced, high quality products for paving contractors across North America and around the world. Click here for a complete listing of employment opportunities.",
+    "url": "https://www.weilerproducts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler Abrasives: Global Market Leader in Abrasive Products",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Show submenu for PRODUCTS",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Show submenu for PROGRAMS",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity Improvement",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Production",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Policies and Practices",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your Productivity Partner.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Achieve superior finishes and maximize productivity.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Improve grinding precision and reduce downtime.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Proven solutions for ship fabrication and repair.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Deliver precision and quality at every step.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Improve weld quality from start to finish.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dedicated Employees: Our team is passionate about delivering excellent products and even better service.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "At Weiler, we believe in fostering a culture of innovation, collaboration, and respect. Our employees are empowered to think creatively, challenge the status quo, and drive continuous improvement.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Let us help you increase efficiency in your operations by identifying improvements and reducing your total cost per part.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Let our experts help train your people to get the most out of our product so you get your work done faster, safer, and better.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Products | Weiler Abrasives",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.weilerabrasives.com/catalog/products",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "Show submenu for PRODUCTS",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "Show submenu for PROGRAMS",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity Improvement",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Production",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "Policies and Practices",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler innovations have transformed the material transfer vehicle market since their introduction and continue to lead the industry with new features designed to increase productivity while reducing operating costs. Weiler MTVs build upon a proven platform to ensure optimal performance, reliability and cost of ownership.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler commercial class pavers deliver outstanding performance in a wide range of applications by providing highway-class productivity in a small, maneuverable package.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler rock drills are based on long-standing, proven designs with highly productive drifter options, reliable carousel rod changer, durable and robust components and an operator friendly work environment.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Designed for varying applications, the S200 is available with either a soil or combination rotor. The 78\" (1981mm) wide drum is powered by dual planetary drive motors with a max working depth of 14\" (355 mm). Auto depth set point and auto load control provide accurate and efficient operation.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "The B400 is the most innovative selfpropelled broom on the market with features designed with years of industry experience. Built to withstand the demands of road construction, milling operations and all construction site needs.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "The C-Series split-drum compactors provide the compaction pressure you need, whether working on base materials or an asphalt mat. The split front drum enables the outer half of the drum to rotate faster than inner half resulting in quick work on corners and curves - without mat tearing.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineered to perform in a variety of applications year-round, the E1050 picks up soil, asphalt millings, snow, debris and other windrowed materials for high production material transfer.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Designed for the commercial paving contractor, the Weiler tack distributors provide high quality construction along with simple and efficient operation for commercial job site application. Available in both trailer and skid mounted, from 150 to 600 gallon configurations.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler LED Blade Lights provide durability and versatility. The dual panel provides a 210° beam spread for excellent flood lighting. The LED technology increases efficiency while reducing heat for a longer life span.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Weiler provides support for our products through proven innovative designs, dedicated product and service support specialists and an unmatched dealer network with Weiler factory trained technicians and parts availability.",
+    "url": "https://www.weilerproducts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Production",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Drive innovation and quality in automotive manufacturing.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Shape the Future of Manufacturing",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Production",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "From raw steel to final product, the employees at Weiler are building advanced, high quality products for paving contractors across North America and around the world. Click here for a complete listing of employment opportunities.",
+    "url": "https://www.weilerproducts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dedicated Employees: Our team is passionate about delivering excellent products and even better service.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "At Weiler, we believe in fostering a culture of innovation, collaboration, and respect. Our employees are empowered to think creatively, challenge the status quo, and drive continuous improvement.",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@weilerabrasives.com",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "info@weilerabrasives.com",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Weiler Products | Welcome — Based in Knoxville, Iowa, Weiler designs, engineers and manufactures equipment for the paving market.",
+    "url": "http://www.weilerproducts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler Abrasives: Global Market Leader in Abrasive Products — Weiler Abrasives is the industry leader in manufacturing abrasive products and brushes for every application. View our product selection today!!",
+    "url": "https://www.weilerabrasives.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Products | Weiler Abrasives — Products GLOBAL HEADQUARTERS One Weiler Dr, Cresco, PA 18326 (570) 595-7495 / (800) 835-9999 info@weilerabrasives.com",
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "pass": 3
+   },
+   {
+    "quote": "Equipment - Weiler Products — Based in Knoxville, Iowa, Weiler designs, engineers and manufactures equipment for the paving market.",
+    "url": "https://www.weilerproducts.com/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Weiler | Weiler Dealer — Weiler Dealer Login Registration Please complete and submit the form to obtain a account to access our product information section. * INDICATES REQUIRED FIELD",
+    "url": "https://www.weilerdealer.com/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.weiler.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weiler.de/kontakt/vertriebspartner/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.weilerproducts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerabrasives.com/catalog/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weilerproducts.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WEILER 日本 導入",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "WEILER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "WEILER Japan",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "WEILER manufacturing customer case study",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "WEILER white label OR reseller OR partner program",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "WEILER founded funding employees revenue",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com WEILER",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com WEILER",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com WEILER",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com WEILER",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "WEILER note 社長",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "WEILER X 投稿",
+   "results": [
+    "http://www.weilerproducts.com/",
+    "https://www.weilerabrasives.com/",
+    "https://www.weilerabrasives.com/catalog/products",
+    "https://www.weilerproducts.com/equipment/",
+    "https://www.weilerdealer.com/",
+    "https://www.amazon.com/stores/WeilerAbrasives/page/BD3C21C5-0520-4E25-9BC1-562665B8CC3B",
+    "https://emea.weilerabrasives.com/",
+    "https://www.weiler.de/en/",
+    "https://www.weilerforestry.com/",
+    "https://www.weiler.de/en/home/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

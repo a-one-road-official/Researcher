@@ -4459,8 +4459,8 @@
   - 「Show Your Work: The Intelligence Standard for Sourcing — Feb 13, 2026 · Source summary statements provide a holistic assessment of the entire source base supporting a product (ICD 206 2015). Where source descriptors address individual sources, source summary statements address the collection of sources as a whole.」（https://pangearesearch.substack.com/p/show-your-work-the-intelligence-standard）
   - 「ICD 206: Sourcing Requirements for Disseminated Analytic ... — It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary statements, to enhance the credibility and transparency of intelligence analysis.」（https://policycommons.net/artifacts/18286813/rements-products/19187285/）
   - 「ICD 206: Sourcing Requirements for Disseminated Analytic ... — Intelligence Community Directive (ICD) 206 establishes requirements for sourcing information in disseminated analytic products within the Intelligence Community (IC). It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary 」（https://policycommons.net/artifacts/18286813/rements-products/19187285/）
-- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
-- 実例：記載なし（読んだ12頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 実例：記載なし（読んだ24頁・検索12回）
 
 ## 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）（private company revenue estimate payroll method revenue per employee range overlap）
 - 文脈：推定
@@ -4877,6 +4877,9 @@
 ## 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）（entity matching key profiling missing rate composite key false merge）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching」（https://dataladder.com/record-linkage-techniques-for-incomplete-data/）
+  - 「CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records」（https://dataladder.com/record-linkage-techniques-for-incomplete-data/）
+  - 「How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching」（https://dataladder.com/record-linkage-techniques-for-incomplete-data/）
   - 「Yes, depending on the method」（https://dataladder.com/fuzzy-matching-101/）
   - 「Person and company names should not use identical matching rules because the way they are written and saved in systems varies significantly. For instance, person-name matching may require nickname dictionaries, phonetic methods, and culturally appropriate normalization. Company-name matching frequently requires legal-suffix removal, token comparison, and known business aliases.」（https://dataladder.com/fuzzy-matching-101/）
   - 「Fuzzy matching algorithms measure similarity in different ways. Some count character edits, while others compare tokens, pronunciation, or term frequency. The appropriate method depends on the type of variation in the data.」（https://dataladder.com/fuzzy-matching-101/）
@@ -4889,9 +4892,6 @@
   - 「Metaphone, NYSIIS, or another phonetic method」（https://dataladder.com/fuzzy-matching-101/）
   - 「Multiple field-specific methods combined with rules or probabilistic scoring」（https://dataladder.com/fuzzy-matching-101/）
   - 「A person-name field might use Jaro-Winkler and a phonetic method, while an address field uses token and n-gram comparisons. Email addresses, phone numbers, and account identifiers may require exact or specially normalized comparisons.」（https://dataladder.com/fuzzy-matching-101/）
-  - 「Probabilistic record linkage is not itself a fuzzy string algorithm. It is a framework for combining evidence from several fields. Fuzzy similarity scores can serve as inputs to that framework alongside exact agreements, missing-value handling, and contradictory evidence. See」（https://dataladder.com/fuzzy-matching-101/）
-  - 「Validate candidate algorithms using labeled matches and non-matches from the actual dataset. Generic benchmarks cannot determine which method will produce the best precision and recall for a particular organization.」（https://dataladder.com/fuzzy-matching-101/）
-  - 「How to Build a Reliable Fuzzy Matching Workflow」（https://dataladder.com/fuzzy-matching-101/）
 - 突き合わせ・推定：
   - 「Keep a separate holdout set that was not used to configure algorithms, weights, or thresholds. This provides a more realistic estimate of performance on unseen records.」（https://dataladder.com/fuzzy-matching-101/）
   - 「Produces an overly optimistic performance estimate」（https://dataladder.com/fuzzy-matching-101/）
@@ -5499,22 +5499,23 @@
 ## ウェブページの本文抽出の評価（メニュー・関連記事・定型文を外す方法と精度の測り方）（web main text extraction boilerplate removal evaluation precision recall）
 - 文脈：取り方
 - 手順・やり方：
-  - 「ヘッダーやフッター、広告、関連記事リンクといった定型要素(ボイラープレート)がHTML内に混在しており、単純なHTMLパースでは本文とノイズを区別できません」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
-  - 「Pythonからの利用例としては、fetch_url関数でページを取得し、extract関数に渡して本文テキストを得る、またoutput_formatをjsonに指定しwith_metadataを有効にすることでタイトルや著者を含むJSON形式の結果を得られる、という使い方がREADMEに示されています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
-  - 「クローリング機能の並行処理における負荷制御の具体的な設定方法や、大規模運用時の挙動についても、READMEの範囲では判断材料が限られています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
-  - 「Form Submission and Multi-Step Flows」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
-  - 「tokens are content. Similarly, Weninger et al. [36]’s CETR method」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「HTML code.3 Newer approaches use sequence labeling methods and」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「this section, we describe the individual datasets and steps taken to」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「Trends-2017 corpus according to the reproduction steps given by」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「for the inference step.」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「different evaluation method, where instead of comparing individual」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「should find a worthy successor. Our combined dataset is a small step」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「methods), this challenges the assumption that more complex models」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「Martin Potthast. 2020. Web Page Segmentation Revisited: Evaluation Framework」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「Networks and Statistical Methods. In Proceedings of the 32nd Pacific Asia Confer-」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「新製品の提案書に、メーカーが説明している使い方を引用したい」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
+  - 「present a method, which improves the precision of the」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「Therefore, we need a method with high precision,」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「state-of-the-art method: Justext [22]. Justext is a」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「method that mainly uses the HTML tree.」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「There are several methods for boilerplate removal」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「based. A domain-dependent method usually」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「methods depend on the availability of data, so we」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「did not use these methods in our work.」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「A visual-based method uses style and vi-」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「example of visual-based method, say, in [12].」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「We did not use visual-based methods, because」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「method only requires the HTML ﬁle. They can」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「15, 16]. Approximately half of these methods」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「or non-relevant. The other methods work by」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「some heuristics. HTML-based methods have low」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
 - 突き合わせ・推定：
+  - 「content. Some researchers estimated in 2005 that」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
   - 「plexity, one has to estimate it. To show that such an estimation is」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「that more complex models with better features can estimate page」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「on its estimated extraction complexity, as there is no one-size-fits-」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
@@ -5529,7 +5530,6 @@
   - 「3 つ目は、私自身の検証方法に関する注意です」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「そのギャップを少し埋めるため、別途、あえて採点対象にしないデモとして、実際の記事ページを 2 つ検証しました」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「公開ページでの文章検証は、実ニュース記事ではなく商品説明ブロックを使った」（https://thunderbit.com/ja/blog/trafilatura-review）
-  - 「phrases rather than individual words. Per-type 95% confidence intervals are estimated by non-parametric」（https://arxiv.org/pdf/2605.21097）
 - 一次情報の探し方：
   - 「PDF and Document Extraction」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
   - 「有料部分では、導入から抽出、設定の比較、欄外の欠落の発見、題名と日付の照合、資料の保存、人による採用確認まで進めます」（https://note.com/ai_hexwrench/n/n9bb6e7c6d135）
@@ -5553,6 +5553,11 @@
   - 「[3] under multilingual conditions. We first identified biases in exist-」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
   - 「configured not to extract comments, which can introduce a bias in」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
 - 実例：
+  - 「In our particular case, we were working」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「example of visual-based method, say, in [12].」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「node is relevant or not. In this case, every text node」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「other paragraphs. In this case we use the」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
+  - 「Examples of the non-relevant content that was」（https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf）
   - 「抽出結果の出力形式については、TXT、Markdown、CSV、JSON、HTML、XML、XML-TEIに対応すると記載されています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
   - 「Pythonからの利用例としては、fetch_url関数でページを取得し、extract関数に渡して本文テキストを得る、またoutput_formatをjsonに指定しwith_metadataを有効にすることでタイトルや著者を含むJSON形式の結果を得られる、という使い方がREADMEに示されています」（https://qiita.com/gitmeshi/items/df777bd66186576d2bc8）
   - 「The examples run against a saved test page,」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
@@ -5563,11 +5568,6 @@
   - 「deep neural networks. For example, Web2Text [32] uses a hidden」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「scarce. For example, Leonhardt et al . [24] used a dataset of only」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
   - 「most cases), Endrédy and Novák [11]’s GoldMiner algorithm learns」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「main—text, the prime example being the OSCAR corpus [2], which」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「71 cases in the same format. The pages were taken from the online」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「of 115 test cases with raw HTML pages and cleaned versions with」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「dataset, we had to correct several cases of text duplication in the」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「truth files. There was also one such case in the CleanEval dataset,」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
 - 検索結果の抜粋：
   - 「スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Defuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリブラウザを開かない記事抽出ツール — しかもきれいに整える | Thunder... — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置」（https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57）
   - 「スクレイピング時に本文だけを抽出する最高精度ツールが優秀！【日本...Webスクレイピング・本文抽出ツール「Trafilatura」の特徴と使い方Webページの本文抽出 (主要コンテンツ抽出) - Notes - 64p.orgDefuddle ─ Web ページの本文だけをきれいな Markdown に変換する、オ...Defuddle — ウェブページ本文抽出ライブラリ — スクレイピングでテキストを抽出するとルールベースでは除外できないヘッダーなどが大量に混ざってノイズになりますよね。 それをフィルタリングするツールの最高精度モデル(BoilerNet)が良い感じだったので紹介します。日本語対応版のソースコードも公開しています。 See full list on qiita.com See full list on qiita.com 日本語対応版のソースコード、モデルはこちらに置い」（https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57）
@@ -11620,59 +11620,78 @@
 ## 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）（calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls）
 - 文脈：推定
 - 手順・やり方：
-  - 「本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します」（https://ipo-method.com/accounting/11430/）
-  - 「子会社の決算日が違うとき、選べる方法は何か？」（https://ipo-method.com/accounting/11430/）
-  - 「3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？」（https://ipo-method.com/accounting/11430/）
-  - 「どの方法を選ぶか、どう判断するか？」（https://ipo-method.com/accounting/11430/）
-  - 「は、子会社の決算日そのものを連結決算日に変える方法です」（https://ipo-method.com/accounting/11430/）
-  - 「は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です」（https://ipo-method.com/accounting/11430/）
-  - 「は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します」（https://ipo-method.com/accounting/11430/）
-  - 「どの方法を選んだかは、外部からも見える情報です」（https://ipo-method.com/accounting/11430/）
-  - 「決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します」（https://ipo-method.com/accounting/11430/）
-  - 「決算期の統一は、ずれの問題を根本からなくす方法です」（https://ipo-method.com/accounting/11430/）
-  - 「定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）」（https://ipo-method.com/accounting/11430/）
-  - 「仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です」（https://ipo-method.com/accounting/11430/）
-  - 「3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです」（https://ipo-method.com/accounting/11430/）
-  - 「会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません」（https://ipo-method.com/accounting/11430/）
-  - 「この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません」（https://ipo-method.com/accounting/11430/）
+  - 「決算短信の累計からLTMを組み立てる手順は、」（https://finance-rice-field.com/ltm-ebitda-calendarization）
+  - 「どの期間に揃える場合も、全社を同じ12ヶ月に揃える作業をカレンダライゼーションと呼び、月数で按分する計算方法は変わりません」（https://finance-rice-field.com/ltm-ebitda-calendarization）
+  - 「3月決算と12月決算の会社を暦年ベースにそろえる月割り換算の計算方法」（https://otemachiprep.com/glossary/calendarization/）
+  - 「四半期の内訳が分からない場合の簡便的な方法として、決算期をまたぐ2つの事業年度の数値を、月数の割合で加重平均する「月割り（straight-line）」の考え方が使われます」（https://otemachiprep.com/glossary/calendarization/）
+  - 「その​AIの​使い方、」（https://otemachiprep.com/glossary/calendarization/）
+  - 「【コンプス実践 第5回】LTMの計算：四半期の累計から直近12か月を組む手順」（https://finance-rice-field.com/trading-comps-5）
+  - 「第5回では、投資銀行の実務で行われているLTMの計算方法を、架空の上場3社（A社・B社・C社）とX社の決算資料を使って解説します」（https://finance-rice-field.com/trading-comps-5）
+  - 「第1回で示した5つのステップの、ステップ④にあたります」（https://finance-rice-field.com/trading-comps-5）
+  - 「四半期ごとの数字に分け直してから足すよりも拾う数字が少なく、間違いが起きにくい方法です」（https://finance-rice-field.com/trading-comps-5）
+  - 「LTMに入れるのは、開示されたままの利益ではなく、第4回の方法で調整した利益（調整後EBITDAと調整後当期純利益）です」（https://finance-rice-field.com/trading-comps-5）
+  - 「次回の第6回（12月12日公開予定）では、ステップ⑤として、決算期の違う3社の予想を同じ期間にそろえるカレンダライズを行います」（https://finance-rice-field.com/trading-comps-5）
+  - 「を積み上げる2つの計算式と、両者が一致することの検算方法」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「Excelでこれらの期間集計を動的に作る型（EOMONTH・SUMIFS・INDEX/MATCHの組み方）」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「するか」という計算式とExcelでの型です」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「決算期が​異なる​会社を​Compsで​比較する​方法」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
 - 突き合わせ・推定：
+  - 「実務家はさらに、換算の前提（月割りか四半期積み上げか）を脚注に明記し、他のアナリストが検証できるようにしておきます」（https://otemachiprep.com/glossary/calendarization/）
+  - 「AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です」（https://otemachiprep.com/glossary/calendarization/）
+  - 「AIで作り、検証まで学ぶ8講座」（https://otemachiprep.com/glossary/calendarization/）
+  - 「四半期決算短信のキャッシュ・フローに関する注記を見落とし、減価償却費を推定で埋めてしまう」（https://finance-rice-field.com/trading-comps-5）
+  - 「が必要な場合は、当期累計から前四半期までの累計を差し引いて逆算する一手間が必要になります（例：Q2単体＝」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「この逆算をせず開示されている累計値をそのまま4倍・2倍するようなショートカットは、季節性のある事業では大きく実態からずれるため避けてください」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「で暫定的に年間水準を推計する方法もありますが、季節性の影響を強く受ける粗い近似です」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「基準日セルを1か所に集約し、そこから全期間を逆算する」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「​データが​直近1か​月分しかない​場合は、​ランレート​換算に​よる​粗い​推計にと​どまります」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「AIで作り、検証まで学ぶ8講座」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「四半期データを縦に持ち、直近4四半期をSUMする設計でも同じ結果になります（検算として両方式を突き合わせると事故を防げます）」（https://otemachiprep.com/glossary/ltm-ntm/）
+  - 「AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です」（https://otemachiprep.com/glossary/ltm-ntm/）
+  - 「AIで作り、検証まで学ぶ8講座」（https://otemachiprep.com/glossary/ltm-ntm/）
   - 「定時株主総会の日程表｜決算日から3か月をどう逆算するか」（https://ipo-method.com/accounting/11430/）
-  - 「連結消去仕訳が止まる原因は照合の段取り、内部取引と未実現利益の実務」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
-  - 「ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
-  - 「が生じた会社については、前後のFYを合成した推定12か月ベースの数値を使用した」」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「AIで作り、検証まで学ぶ8講座」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「「LTMでは12倍だが来期予想では9倍」という並びは、割高と割安の矛盾ではなく、成長期待の大きさそのものです」（https://finance-rice-field.com/ltm-ebitda-calendarization）
 - 一次情報の探し方：
-  - 「決算期の統一か仮決算か｜子会社の決算日のずれへの対応と選び方」（https://ipo-method.com/accounting/11430/）
-  - 「子会社の決算日が親会社と違うと、連結決算のたびに「子会社の決算をそのまま使ってよいのか」「連結決算日に仮決算を組ませるのか」「いっそ子会社の決算期をそろえるのか」という選択に迫られます」（https://ipo-method.com/accounting/11430/）
-  - 「決算日の違う会社を買収したとき、海外に子会社を設立したとき、上場準備で連結の体制を整えるときに、一度は検討することになる論点です」（https://ipo-method.com/accounting/11430/）
-  - 「結論からいえば、連結上の重要性が高く、決算日を変えられる子会社は決算期を統一するのが基本です」（https://ipo-method.com/accounting/11430/）
-  - 「現地法などで決算日を変えられない子会社は仮決算とし、差異が3か月以内で親子間取引も少ない小規模な子会社は、ずれを容認して重要な取引だけを調整する、という振り分けが実務的です」（https://ipo-method.com/accounting/11430/）
-  - 「決算日が異なる子会社の連結｜3か月を超えると仮決算、判定表と調整仕訳」（https://ipo-method.com/accounting/11430/）
-  - 「子会社の決算日が違うとき、選べる方法は何か？」（https://ipo-method.com/accounting/11430/）
-  - 「決算期を統一すると決めたら、何をどの順で進めるか？」（https://ipo-method.com/accounting/11430/）
-  - 「決算日が異なる子会社の扱いを決めるチェックリスト」（https://ipo-method.com/accounting/11430/）
-  - 「連結財務諸表は、親会社の事業年度の末日（連結決算日）を基準に作ります（連結財務諸表規則第3条第1項）」（https://ipo-method.com/accounting/11430/）
-  - 「子会社の決算日がこれと違う場合、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行うのが原則です（企業会計基準第22号「連結財務諸表に関する会計基準」第16項、連結財務諸表規則第12条第1項）」（https://ipo-method.com/accounting/11430/）
-  - 「ただし、決算日の差異が3か月を超えない場合は、子会社の正規の決算を基礎として連結することができます」（https://ipo-method.com/accounting/11430/）
-  - 「その場合は、決算日の違いから生じる連結会社間の取引に係る会計記録の重要な不一致を調整します（同基準注4、同規則第12条第1項ただし書・第2項）」（https://ipo-method.com/accounting/11430/）
-  - 「子会社の決算日が異なるときの3つの選択肢」（https://ipo-method.com/accounting/11430/）
-  - 「毎期、決算に相当する作業が2回」（https://ipo-method.com/accounting/11430/）
+  - 「決算短信の累計からLTMを組み立てる手順は、」（https://finance-rice-field.com/ltm-ebitda-calendarization）
+  - 「たとえば評価する対象会社が3月期決算であれば、コンプス全社を対象会社と同じ「4月〜翌年3月」に揃えることもあります」（https://finance-rice-field.com/ltm-ebitda-calendarization）
+  - 「決算期調整（カレンダライゼーション）とは？暦年換算の計算法｜大手町プレップ」（https://otemachiprep.com/glossary/calendarization/）
+  - 「決算期調整（カレンダライゼーション）の定義と、なぜ比較分析で必要になるのか」（https://otemachiprep.com/glossary/calendarization/）
+  - 「3月決算と12月決算の会社を暦年ベースにそろえる月割り換算の計算方法」（https://otemachiprep.com/glossary/calendarization/）
+  - 「日本企業の決算期の実態と、海外比較で生じる注意点（2026年8月時点）」（https://otemachiprep.com/glossary/calendarization/）
+  - 「決算期調整（カレンダライゼーション、Calendarization、読み方：けっさんきちょうせい）とは、決算期が異なる企業同士を比較できるようにするため、各社の財務数値を共通の暦年（1月〜12月）や四半期ベースに按分・換算する分析技法です」（https://otemachiprep.com/glossary/calendarization/）
+  - 「決算期がバラバラなままでは、売上高やEBITDAといった数値を横並びで比較しても、対象期間がずれているために正確な比較になりません」（https://otemachiprep.com/glossary/calendarization/）
+  - 「では、類似上場会社の株価倍率（EV/EBITDA等）を比較する際、決算期のズレが倍率の歪みにつながるため、暦年換算やLTM（直近12ヶ月）換算が欠かせません」（https://otemachiprep.com/glossary/calendarization/）
+  - 「では、日本の対象会社（3月決算が多い）と海外の比較対象会社（12月決算が多い）の業績を同じ土俵で議論するために使われます」（https://otemachiprep.com/glossary/calendarization/）
+  - 「でも、決算期の異なる取引先を業種内で相対比較する際に同様の按分が必要になります」（https://otemachiprep.com/glossary/calendarization/）
+  - 「四半期の内訳が分からない場合の簡便的な方法として、決算期をまたぐ2つの事業年度の数値を、月数の割合で加重平均する「月割り（straight-line）」の考え方が使われます」（https://otemachiprep.com/glossary/calendarization/）
+  - 「例えば3月決算（4月〜翌3月）の会社をその年の暦年（1月〜12月）に合わせる場合、当該事業年度のうち4月〜12月の9か月分と、翌事業年度のうち1月〜3月の3か月分を組み合わせます」（https://otemachiprep.com/glossary/calendarization/）
+  - 「3月決算の会社について、当期（前年4月〜当年3月）の売上高が120,000、翌期（当年4月〜翌年3月）の売上高が132,000だったとします」（https://otemachiprep.com/glossary/calendarization/）
+  - 「コンプス分析やLBOモデルでは、対象会社ごとの決算期情報を入力シートに持たせ、暦年換算・LTM換算を自動計算させるのが実務です」（https://otemachiprep.com/glossary/calendarization/）
 - 失敗・落とし穴：
+  - 「日本企業の決算期の実態と、海外比較で生じる注意点（2026年8月時点）」（https://otemachiprep.com/glossary/calendarization/）
+  - 「季節性の強い事業では月割りの前提が実態と乖離しやすい点に注意し、可能な限り四半期の実績値を優先します」（https://otemachiprep.com/glossary/calendarization/）
+  - 「四半期ごとの数字に分け直してから足すよりも拾う数字が少なく、間違いが起きにくい方法です」（https://finance-rice-field.com/trading-comps-5）
+  - 「LTMが実績や予想から大きく外れていたら、四半期単独の数字を拾った、前期の同じ期間を引き忘れた、調整前と調整後の数字を混ぜた、といった誤りを疑います」（https://finance-rice-field.com/trading-comps-5）
+  - 「LTMが直近通期と今期予想の間に収まっているかで、拾い間違いを確かめる」（https://finance-rice-field.com/trading-comps-5）
+  - 「特に小売・観光・建設のように季節性が強い業種では、月割りの単純按分は繁忙期・閑散期の偏りを均してしまい、実態と乖離しやすい点に注意してください」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「を4四半期分合算するような誤りが起こります」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「LTM EBITDAを​マルチプルに​使う際の​注意点」（https://otemachiprep.com/mod-027-ltm-ntm-calendarization/）
+  - 「四半期開示制度が変わった日本での実務上の注意点」（https://otemachiprep.com/glossary/ltm-ntm/）
+  - 「短信は監査対象外で、開示粒度が有報より粗い場合がある点には注意が必要です」（https://otemachiprep.com/glossary/ltm-ntm/）
   - 「減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です」（https://ipo-method.com/accounting/11430/）
   - 「ここで判断を誤りやすいのが、仮決算のコストの見積りである」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
   - 「LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴｜M&A、中の人」（https://note.com/ma_nakanohito/n/nfb2926887341）
   - 「LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴」（https://note.com/ma_nakanohito/n/nfb2926887341）
   - 「この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「LTMと「年換算」の違い：3つの落とし穴」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「月次の締めは何か月遅れか（2か月以上なら要注意）」（https://note.com/ma_nakanohito/n/nfb2926887341）
-  - 「で解説）の代替として使う近似値である点には注意が必要です」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「業種に​よる​季節性が​ある​場合の​注意点」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「バリュエーションの​落とし穴20」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
-  - 「注意点は3つ」（https://finance-rice-field.com/ltm-ebitda-calendarization）
 - 実例：
+  - 「例えば3月決算（4月〜翌3月）の会社をその年の暦年（1月〜12月）に合わせる場合、当該事業年度のうち4月〜12月の9か月分と、翌事業年度のうち1月〜3月の3か月分を組み合わせます」（https://otemachiprep.com/glossary/calendarization/）
+  - 「当期120,000と翌期132,000の間の水準に暦年換算値123,000が収まっており、成長が続く会社を月数の重みで按分した結果として整合的です」（https://otemachiprep.com/glossary/calendarization/）
+  - 「計算結果の確かめ方と、Excelでの作業」（https://finance-rice-field.com/trading-comps-5）
+  - 「3社とX社のLTM（計算結果）」（https://finance-rice-field.com/trading-comps-5）
+  - 「開示値でLTMを作ってから一過性損益をまとめて引いても、結果は同じです」（https://finance-rice-field.com/trading-comps-5）
+  - 「期間ごとに調整しておけば、こうした場合も自然に正しい結果になります」（https://finance-rice-field.com/trading-comps-5）
+  - 「四半期データを縦に持ち、直近4四半期をSUMする設計でも同じ結果になります（検算として両方式を突き合わせると事故を防げます）」（https://otemachiprep.com/glossary/ltm-ntm/）
+  - 「例えば通期100億円、前年同期75億円、当期90億円ならLTMは115億円です」（https://otemachiprep.com/glossary/ltm-ntm/）
   - 「国内だけでComp Setを組んでも、3月決算と12月決算・9月決算の会社が混在するケースは珍しくありません」（https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/）
 
 ## 公的統計の前処理の実務（秘匿値X・不詳・按分の向き・地域コードや区分の年ごとの対応表・総数との突合・加工の記録）を書く書き手と媒体（official statistics data cleaning suppressed cells classification change concordance table reconciliation to totals）
@@ -12718,6 +12737,8 @@
 ## 決算公告の貸借対照表を内訳の合計と資産合計で照合して読む実務と、株式会社以外の法人（医療法人・協同組合・社団）の決算の科目の違い（開示ワイヤー 決算公告ガイドの書き手）（reading Japanese statutory balance sheet notices verify totals non-stock corporations accounts）
 - 文脈：手法
 - 手順・やり方：
+  - 「会社分割と官報・決算公告の関係を徹底解説｜吸収分割・新設分割の実務手順」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
+  - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「公告の方法は定款で官報・日刊新聞紙・電子公告のいずれかを定め、官報または日刊新聞紙の場合は貸借対照表の「要旨」の公告で足ります（同条2項）」（https://kaijiwire.jp/guide/kessan-kokoku）
   - 「資本金の科目はなく、持分のある社団は「出資金」、基金拠出型の社団は「基金」が純資産の部に計上されます」（https://kaijiwire.jp/guide/kessan-kokoku）
   - 「公告の方法は官報、日刊新聞紙、電子公告のいずれかで、定款に定めがなければ官報です」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
@@ -12731,9 +12752,8 @@
   - 「大事な取引の前には、決算公告にあわせて、決算書そのものを見せてもらう、信用調査を使うなどの方法を組み合わせるのが確実です」（https://kessan-zukan.jp/guide/balance-sheet）
   - 「官報への決算公告申し込み方法｜15営業日前の締切と費用を解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「15営業日前の締切、1行3,589円の費用計算、必要書類の準備から掲載確認まで実務担当者向けに手順をわかりやすく説明します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「一般社団法人が電子公告で決算公告を行う方法｜手順・費用・株式会社との違いを解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「一般社団法人の決算公告を電子公告で行う方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 - 突き合わせ・推定：
+  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
   - 「この場合、印字された内訳（株主資本・負債の部の各科目など）から合計を算出し、資産合計との一致を検証できた行だけを表示しています」（https://kaijiwire.jp/guide/kessan-kokoku）
   - 「「検証中」は、その期の公告に当期純利益の印字はあるが、符号または単位の判読を検証中のため非掲載にしていることを示します」（https://kaijiwire.jp/guide/kessan-kokoku）
   - 「期の区切りは前後の期末からの推定で、欠落した期を詰めずに軸上に空きを残して描きます」（https://kaijiwire.jp/guide/kessan-kokoku）
@@ -12755,6 +12775,9 @@
   - 「企業ページのこれらの項目は国税庁法人番号公表サイト・gBizINFO・日本年金機構の適用事業所検索、および商業・法人登記から取得しています」（https://kaijiwire.jp/guide/kessan-kokoku）
   - 「株式会社以外の法人は、決算書の様式と科目の名称が会社法の計算書類と異なります」（https://kaijiwire.jp/guide/kessan-kokoku）
 - 失敗・落とし穴：
+  - 「決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
+  - 「定款変更・株主総会決議は不要な手続きの流れと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
+  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
   - 「100%を下回ると、1年以内に払うお金のほうが多いことになり、資金繰りに注意が必要とされます」（https://kessan-zukan.jp/guide/balance-sheet）
   - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
   - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
@@ -12768,6 +12791,10 @@
   - 「この「付記」は省略できない必須事項であり、見落としがちな点ですので注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
   - 「決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
 - 実例：
+  - 「分割公告と決算公告の同時掲載が必要なケース、費用・スケジュール・電子公告への切替まで」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
+  - 「食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
+  - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
+  - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「決算公告ニュース:9/14〜9/20は非上場企業HUMAN MADEの官報公告事例と、HEROZ・gumi・野村HDなど上場企業の決算発表シーズン本格化が話題となりました」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「変則決算でも公告が必要な理由と、変更年に公告が増えるケースを整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
@@ -12779,10 +12806,6 @@
   - 「貸借対照表の数値だけを転記して満足してしまい、損益計算書の数値である当期純利益の付記を忘れるケースが後を絶ちません」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
   - 「「流動資産は千円単位、固定資産は円単位」のように、同じ表の中で異なる単位が混在するケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
   - 「端数処理（四捨五入・切り捨て）の結果、資産合計と負債及び純資産合計に差異が生じることがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「「資本準備金」と「資本剰余金」を混同するケース、「当期未処分利益」と「利益剰余金」を取り違えるケースが見られます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「実務上、積極的に摘発されるケースは多くありませんが、法的リスクとして認識しておく必要があります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「近年はコンプライアンス意識の高まりから、取引先や金融機関が決算公告の実施を確認するケースも増えています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
-  - 「P/L全体は見えなくても、最終的な収益性の結果は確認できる仕組みになっています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 
 ## 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）（PRISMA-S reporting literature search platform database limits grey literature personalization bias reproducible）
 - 文脈：手法
@@ -16853,37 +16876,37 @@
 ## 毎月勤労統計の標本交替・ベンチマーク更新の断層の読み方（1月分の段差・ギャップの要因の分け方・統計委員会の評価・4-120）（Monthly Labour Survey Japan sample rotation benchmark revision gap）
 - 文脈：統計の版
 - 手順・やり方：
-  - 「お尋ねについては、平成二十七年十二月十一日の統計委員会基本計画部会において、厚生労働省から、御指摘の「資料三」を用いて、賃金及び労働時間の指数のいわゆる「ギャップ」の補正方法について「今後はギャップの分だけ調整して、新しい標本の指数を作成いたしまして、旧標本の指数に接続させるという方式に変えることを考えております」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「・・・こういった考え方、御意見あるいはギャップの要因に標本誤差によるものが大きいこととか、標本抽出に使う名簿をできるだけ最新のものにするとしてもどうしてもラグがあるといったことから、過去の数字をあえて改めるのではなくて、利用者にとっての分かりやすさとか納得性を勘案しまして、旧標本の指数に接続させる八ページの方法が適当と考えた次第です」、「労働者数の基準数値の更新を伴う入れ替えのときも同様です」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「過去の前年同月比の改訂をしない以上、八ページの方法が適当と考えております」等と説明したところである」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「）においては、毎月勤労統計の「賃金・労働時間指数のギャップ補正方法」について、主な論点の一つとして「労働者数の基準数値の更新時の補正方法について、どのような方法を検討しているのか」が示され、厚生労働省の検討状況を踏まえた上で、「課題解決に向けた今後の取組の方向性」として、御指摘の「ベンチマーク（ウエイト）更新時の補正方法」も含め「賃金・労働時間指数の補正方法について、本統計の意図しているものや期待される役割を考慮し、引き続き検討していく必要がある」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「御指摘の発言は、専ら毎月勤労統計調査の調査対象事業所におけるいわゆる「ローテーション・サンプリング」の導入後の標本の交替時における新旧計数の接続方法について述べたものであり、お尋ねの「理由」については、当該発言の中で述べられてはいない」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「間移動事業所の労働者数推計方法の変更である」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「この層間移動事業所の労働者数推計の方法が 2018 年 1 月に変更され、集計時の所属層の」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「厚生労働省の説明では、この間違った計算方法は、2018 年 1 月に集計プログラムを変更」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「間違った推計方法を過去のデータに適用して再集計してしまったということだ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「かのぼっておこなった際には、間違った方法はとらなかったようである」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「計表は「政府統計の総合窓口」(e-Stat) で公開されているし、調査・集計方法も報告書で説」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「これは D 群の調査方法が異なるためであり、また、２」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「抽出率の違いを反映した正確な推計方法を使っていたというのが厚生労働省の説 明なので、」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「の方法と結果を詳細に検討していれば、早い段階で、推計方法の誤りに気づくことができ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「労統計」が採択した新たな方法とは何か？」を解説しているのであるが、その答えとして」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「イト（ベンチマーク）更新に伴うギャップの処理方法が注目を集めた」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「労統計」の接続方法及び情報提供に係る統計委員会の評価」を取りまとめ、新旧データ接続検討ワーキンググループにおいて考え方を整理する際」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「マーク）更新に起因するギャップ」についても、遡及改定しないことが適当な処理方法であることを明確化した」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「調査方法 郵送調査、オンライン調査」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「以上の検討等を踏まえ、ワーキンググループでは各種統計調査の接続方法に係る『望ましい方法 』として次のとおり結論付けた」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「従前の方法を改め、新指数と旧指数をそのまま接続させるとともに、遡及改定も行わないこととしている」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「イト（ベンチマーク）更新に伴うギャップの処理方法が注目を集めた」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「労統計」の接続方法及び情報提供に係る統計委員会の評価」を取りまとめ、新旧データ接続検討ワーキンググループにおいて考え方を整理する際」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「マーク）更新に起因するギャップ」についても、遡及改定しないことが適当な処理方法であることを明確化した」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「その上で、今委員のお尋ねがありましたので、五人の意見書が指摘している、平成十六年以降行われたものは統計技術上適切な復元であるのかという点について、特別監察委員会の一月報告及び追加報告では、担当者の供述を得ながら、抽出調査することについて、調査計画の変更等の適切な手続を踏むことなく担当課のみの判断として調査方法を変更したこと、これは不適切な対応であった」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「いつ、どこで、誰が、何をやってこういうふうになって、今までずっとこのようなデータとか計算方法になったのかというのは、これは関係ないと思うんです」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「じゃ、今の毎月勤労統計は、非常に政治的な流れの中で計算方法やサンプリングの方法が変わってきているという、この第一の原則がまず守られているのか」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「特別監察委員会の一月二十二日の報告書では、これまでの集計方法の説明として、「規模三十人以上四百九十九人以下の事業所のうち、抽出されるべきサンプル数の多い地域・産業について、一定の抽出率で指定した調査対象事業所の中から、半分の事業所を調査対象から外すことで、実質的に抽出率を半分にし、その代わりに調査対象となった事業所を集計するときには、抽出すべきサンプル数の多い地域・産業についてその事業所が二つあったものとみなして集計する方式であり、全体のサンプル数が限られている中、全体の統計の精度を向上させようとしたものである」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「それで、その後、統計委員会にも無断でその方法を変えてしまった、こういった問題はあるわけですし、また、その後、後づけのように、厚生労働省と統計委員会が何だか統一見解ペーパーなるものを出したということはあるんですけれども、私がきょう質問したいのは、では、なぜこの検討会の結論が厚生労働省のその後の検討でひっくり返ってしまったのかということなんです」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「当時の政策統括官は、四点ほど申し上げたいと思います、ローテーションサンプリング方式への変更に係る総務省への申請に当たり、ウエート更新に係るギャップの補正について明示的に議論した記憶はないが、今回の毎月勤労統計調査の見直しについては、過去にさかのぼって数値の改定をすることがわかりにくい、これがそもそもの問題でしたから、問題となっていて、このことはウエート更新も含めたものであると考えていた、そして、なお、統計委員会において平成二十七年に行われた未諮問基幹統計の議論、これは毎月勤労統計が対象で議論をされましたが、その際にもウエート更新時も含めた数値の補正方法について議論されたと聞いており、今回の見直しに当たっても、経過措置期間中の取扱いについて同様の方法を提案したが、統計委員会における議論の結果、数値はそのまま接続し、遡及改定も行わないこととしたところであるという旨報告を受けております」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
 - 突き合わせ・推定：
-  - 「こうした経緯等から、同委員会において、御指摘の「諮問」を受けた平成二十八年十一月十八日から御指摘の「諮問」に係る答申を行った平成二十九年一月二十七日までの間に、御指摘の「ベンチマーク由来のギャップ」に着目した議論及び「試算や検証の実施もしくは指示」はなかったと承知している」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「推計の問題をとりあげて、この問いに応えることにしよう」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「間移動事業所の労働者数推計方法の変更である」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「この層ごとに、母集団において労働者数がどれだけいるかを推計」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「この母集団労働者数推計の手続きのなかに、労働者が辞めたり新しく採用されたりして」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「人) に抽出率逆数をかけて、層間移動した労働者数が母集団で何人いるかを推計する」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「この層間移動事業所の労働者数推計の方法が 2018 年 1 月に変更され、集計時の所属層の」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「一貫しておなじウエイトを使って層間移動事業所の労働者数を推計しているなら、これ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「所の労働者数が過大に推計されるこの傾向は、時間の経過とともに大きくなっていく」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「のようにしてゆがんだ推計母集団労働者数で重み付けて計算される平均給与などについて」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「間違った推計方法を過去のデータに適用して再集計してしまったということだ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「ウエイトを小さくしているので、給与額の推計はおそらく過大である」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「その後、2011 年 12 月から 2004 年 1 月までさかのぼって「時系列比較のための推計値」」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「そこには不審な増減はないので、この期間の推計をさ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「報を入手して検証することを期待できる状態にあったのである」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「• 毎月勤労統計調査は、産業・規模別に調査事業所の前月末労働者数の合計と母集団労働者数との比率（推計」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「比率）を用いて集計を行っている（前月末労働者数＝母集団労働者数となるように調査した数値に推計比率」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「このため、母集団労働者数を適切に設定することが賃金・労働時間を適切に推計するため」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「働者数の増減等により本月末労働者数を推計し、翌月の母集団労働者数とする推計方式（リンク・リラティ」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「• 上記のとおり、母集団労働者数は、毎月推計により更新していくため、年月がたつにつれて、推計と実績と」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「母集団労働者数 令和３年経済センサス－活動調査等に基づき推計した母集団労働者数 令和６ 年経済センサス－基礎調査に基づき推計（ベンチマーク更新）した母集団労働者数を使用」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「○その後、新旧データ接続検討ワーキンググループにおいては、標本交替による新旧断層への対応、母集団情報の変更に伴う更新（比推定におけ」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「＞ ■実数原表・実数推計等 ＞ 実数原表 ＞ 月次 ＞ 2026 年 ＞ １月」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「・国民経済計算の推計に際し、雇用者報酬の算定資料に利用」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「○ 毎月勤労統計調査の調査結果は、産業・規模別に母集団労働者数を用いた比推定により推計を行っている」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「数を更新し、実績と推計の乖離を是正 している」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「④推計比率(Ｒ)を用いて、」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「○ その後、新旧データ接続検討ワーキンググループにおいては、標本交替による新旧断層への対応、母集団情報の変更に伴う更新（比推定におけ」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「○大串（博）委員 藤澤さん、矛盾しませんかね」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「○荒井参考人 結論から申し上げますと、〇・二％そのものの正しさにつきましては検証はしておりませんが、仮にその数字が正しいものだとしましても、本人は、〇・二％程度であって誤差の範囲内であると思っていた、こういう供述をしておりまして、そういった過小評価をすることは許されるものじゃないという判断でございます」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
 - 一次情報の探し方：
   - 「毎月勤労統計調査 2026（令和８）年１月分確報の公表」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
   - 「○ 毎月勤労統計調査では、毎年１月分調査時に 30 人以上規模の調査対象事業所の部」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
@@ -16901,35 +16924,37 @@
   - 「（参考）毎月勤労統計調査における遡及改訂の考え方について」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
   - 「※ 平成 31 年２月 22 日 統計委員会委員長談話」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
 - 失敗・落とし穴：
-  - 「(MHLW). The survey faced the criticism that its sampling and estimation scheme was biased between 2004」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「の方法と結果を詳細に検討していれば、早い段階で、推計方法の誤りに気づくことができ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「の紹介では「報告書に固有名詞の誤りや表記のゆれなどがありましたので，訂正しました」」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「ぐらい差が出るだろうと考えていたけれども、実際には、毎勤は誤りがあっ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「0.3%程度であり、残りは層間移動事業所に関する計算間違いで賃金が高くなっているのだ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「• サンプルサイズが小さいことなど、注意が必要」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
-  - 「⚫ また、継続サンプルの賃金には、一般に、サバイバル・バイアスが存在することから、共通事業所系列は本系」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
-  - 「入れ替えによる断層（サバイバル・バイアスを含むと考えられる）を補正するものではない」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
-  - 「毎月勤労統計調査の労働者数推計のダメさ加減 (やりかたが統計学的に間違っており、実際にセンサスの労働者数と大きくずれるうえ、計算方法の細部がブラックボックスである) は当ブログでも指摘してきた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査｜飯塚 信夫」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「○ 賃上げや季節性の要因等もあるが、毎月勤労統計調査は、サンプルを継続的に調査していることから、生存者バイアス」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
-  - 「すなわち、毎月勤労統計の賃金において、「生存者バイアス」が一定程度存在することを示している」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○ 賃上げや季節性の要因等もあるが、毎月勤労統計調査は、サンプルを継続的に調査していることから、生存者バイアス」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「すなわち、毎月勤労統計の賃金において、「生存者バイアス」が一定程度存在することを示している」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「復元プログラムの重要性に対する認識も低く、かつ、システム改修の体制が事務処理の誤りが長年にわたって発見されにくい体制となっていたことがこの問題の背景にある」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「じゃ、その分を遡及改定しないと、これはやはりわからないというか、わかりにくい数字になることは間違いないわけです」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「実は、驚くなかれ、マイナス〇・三％という、より正しい実質賃金の共通事業所の数値さえ、十七ページや十八ページにありますように、サバイバルバイアスがプラスになっている」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「ということは、この調査結果によれば、共通事業所系列の前年比の賃金伸び率も、生き残りバイアス、大規模事業所が多いということで実態よりも上振れしている、高く出ている可能性があるということでよいですか」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「それは何かというと、毎月毎月とるわけですが、大企業の生き残りバイアスがかかると言われている……（山井委員「いや、ここに、資料に書いてあるじゃないですか」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「ここは生き残りバイアスがあって大規模事業所が多いと出ているけれども、共通事業所系列の賃金伸び率は上振れしていると私は聞いていますよ」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「○根本国務大臣 大企業で、去年もことしも生き残っている、そこは生き残りバイアスが高目に出る可能性は、一般論としてあり得ると思います」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「○根本国務大臣 大きな企業が生き残っている、そこは生き残っているんだから、生き残りバイアスがかかる可能性はある」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「「「共通事業所」には偏りやバイアスがあることから、その利用には一定の限界があり、「本系列」の見直しを考えるという選択肢もあるのではないか」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「しかし、その中から一定のバイアスをかけてこの中からだけ選んでいたら、これは無作為抽出とは言いませんね」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「それで、三行目から読みますけれども、「学術の世界で、このようなデータの不正やねつ造、盗作などがあれば、間違いなく学界から追放されることは、研究不正に対する最近の事案からも明らかである」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「ところが、その資料が間違いであった」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
+  - 「厚労省は、ちょっとさっきの広報の話にも通じるんですけれども、よくありますのが、調整をしておられるつもりかもしれないけれども、一番核心で不安に思っていらっしゃる方に調整がないまま、そこには届かないまま広く出してしまって、後で非常に今のような不安だけあおられてというところが、その出している内容が仮に真実であり妥当なものだとしても、結果的にはプロセスで失敗してしまうということを何度も恐らく繰り返していらっしゃると思います」（https://kokkai.ndl.go.jp/simple/detail?minId=119804260X00420190319&current=-1）
 - 実例：
-  - 「平成二十八年三月二十二日の統計委員会で決定された「平成二十六年度統計法施行状況に関する審議結果報告書（未諮問基幹統計確認関連分）」（以下「平成二十六年度審議結果報告書」という」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「（平成二十八年度中に想定している統計委員会への諮問時期までに検討結果を得る）」とされたところである」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「お尋ねの「経緯、議論」については、提出資料の一から七までに記載されているところであり、お尋ねの「根拠となる具体的な資料、議事録の箇所」については、多岐にわたることから、網羅的にお答えすることは困難であるが、例えば、平成二十七年十二月十一日の統計委員会基本計画部会の資料三や平成二十六年度審議結果報告書がある」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
-  - 「のデータ分析による問題の告発があったケースを収集した」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「報告においては、これらのケースについて、どのようなデータに基づいてどのような問題が告発」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「newspaper. The results show a few cases of non -experts analyzing data to find the surveys' defects. Experts」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「正抽出に対処した再集計結果である (これが現在では毎月勤労統計調査の「本系列」データ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「厚生労働省がおこなった再集計結果における母集団労働者数の動向が不審であることを」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「なる抽出率の復元」の結果であるとはとても考えにくい」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「この結果で注目されるのは、全産業計の「決まって支給する給与」平均額が、修正前よ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「の方法と結果を詳細に検討していれば、早い段階で、推計方法の誤りに気づくことができ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「その結果、以前とは違って、大きな差異が出なくなりました」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「に新規採用をおこなった事業所が上昇移動した結果なのであるが、2018 年 6 月の現金給与」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「比推定とは、調査で得られる結果を、調査とは別な経路で入手できる母集」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
-  - 「に 2 回全数調査として実施される経済センサスの結果から得られる「母集団」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「• 母集団労働者数は、事業所の全数調査である経済センサス等の結果を用いて設定し、毎月勤労統計調査の労」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「結果を労働者数のベンチマーク（水準点）として、毎月勤労統計調査の集計に用いる母集団労働者数の実績」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「【令和９年１月分調査結果の速報と確報の集計方式の違いの概要】」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「令和９年１月分結果速報 令和９年１月分結果確報」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「令和７年12 月分までの結果から計算し」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「令和８年１～12 月分の結果を含めて計」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「※ 令和９年１月確報の公表時に、新サンプル・新母集団結果のほか旧サンプル・旧母集団結果、新サンプル・旧母集団結果」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「に参考とした月次の基幹統計調査において結果を遡及改定していないことを踏まえ、毎月勤労統計調査の賃金指数における「ウエイト（ベンチ」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「準時を更新するため、実質賃金指数の算出に用いるCPIについても、令和９年新１月分調査結果から、令和７」（https://www.mhlw.go.jp/content/10700000/001770931.pdf）
+  - 「集計しており、2026（令和８）年１月分確報からは入替え後の集計結果による公表と」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「え前後の集計結果の差）を見ることが可能となっております」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「2026年１月入替え前後の集計結果の差」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「入れ替えており、入替え前後の集計結果の差（新旧サンプルの断層（ギャップ））を、毎年４月（１月分確報公表時）に公」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「○ 2026（令和８）年１月分の入替えによる集計結果の差は、現金給与総額では▲1,580円（ ▲ 0.5％）、きまって支給する給」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
+  - 「○ このため、地方調査の都道府県結果の平均をとっても、全国調査の全国平均とはならない」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20261204.pdf）
 - 検索結果の抜粋：
   - 「Monthly Labour Survey - 政府統計の総合窓口Statistics Bureau Home Page/Labour Force Survey/Monthly ResultsJapan Wages (Monthly Labour Survey) Sep 2026: avg. ¥310,651 ...Labour Force Survey Basic Tabulation Whole Japan Monthly2-4 ...Updates on the Output Gap and Potential Growth Rate, and ...Japan_Chartbook_Sep26_EN — 政府統計の総合窓口（e-Stat）は各府省等が公表する統計データを一つにまとめ、統計データを検索したり、地図上に表示できるなど、統計を利用する上で、たくさんの便利な機能を備えた政府統」（https://www.e-stat.go.jp/en/statistics/00450071）
 

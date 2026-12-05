@@ -1,0 +1,431 @@
+{
+ "name": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T13:14:33.424617+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Maktek Konya — HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+    "url": "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT ... — HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ (Konya): makine parkı, prosesler, malzemeler ve sertifikalar.",
+    "url": "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "pass": 3
+   },
+   {
+    "quote": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT ... — HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ in Konya: verified machines, processes, materials and…",
+    "url": "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.harde.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harde.com.tr/enjeksiyonkalipelemanlari",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/hardemoldcomponents/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harde.com.tr/%C3%BCr%C3%BCnler?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harde.com.tr/%C3%BCr%C3%BCnler?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.harde.com.tr/ürünler?lang=en",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.harde.com.tr/",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://maktekkonya.com/en/press-releases/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.harde.com.tr/iletisim",
+    "https://www.harde.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ 株式会社",
+   "results": [
+    "https://www.harde.com.tr/ürünler?lang=en",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.harde.com.tr/",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨＡＲＤＥ　ＫＡＬＩＰ　ＥＬＥＭＡＮＬＡＲＩ　ÇＥＬİＫ　ＶＥ　ＴＥＫＮİＫ　ＨＩＲＤＡＶＡＴ　İＴＨＡＬＡＴ　İＨＲＡＣＡＴ　ＳＡＮＡＹİ　ＶＥ　ＴİＣＡＲＥＴ　ＬİＭİＴＥＤ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://www.harde.com.tr/",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.harde.com.tr/ürünler?lang=en",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDEKALIPELEMANLARIÇELİKVETEKNİKHIRDAVATİTHALATİHRACATSANAYİVETİCARETLİMİTEDŞİRKETİ",
+   "results": [
+    "https://www.youtube.com/shorts/zeaPUQ9_lWM",
+    "https://www.bizapedia.com/people/romain-mallard.html",
+    "https://www.paypal.com/mobile-app/dashboard?source=/home_cta&pp_ref_id=0f691746-3d41-46d7-bb98-e5e6016b1481&redirect=true",
+    "https://www.ala.org/2026-division-annual-reports-ala-council",
+    "https://www.vehiclesafetysupply.com/holset-4033784h-hx50w-turbocharger-for-cummins-p-233922.html",
+    "https://identity.safeway.com/identityiq/login.jsf;jsessionid=7E176C93E61441D1F9CA66C0AC921853",
+    "https://www.amazon.com/gcx/-/ty/111-9878511-6327469/jnpgpqpnknpptop"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.harde.com.tr/ürünler?lang=en",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.harde.com.tr/",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.harde.com.tr/",
+    "https://www.harde.com.tr/iletisim",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ K.K.",
+   "results": [
+    "https://www.harde.com.tr/iletisim",
+    "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.harde.com.tr/",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.harde.com.tr/",
+    "https://www.harde.com.tr/enjeksiyonkalipelemanlari",
+    "https://www.instagram.com/hardemoldcomponents/",
+    "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.harde.com.tr/ürünler?lang=en",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.harde.com.tr/",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.harde.com.tr/ürünler?lang=en",
+    "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://kimuretir.com/en/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.harde.com.tr/",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/tag/きのこ書店",
+    "https://note.com/tigershark/n/n2dc62dd45050",
+    "https://note.com/chidaism/n/n53a827cfbaeb",
+    "https://note.com/beloved_tomoka/n/n1806f1371673",
+    "https://note.com/godel/n/n219ff14f4820",
+    "https://note.com/fladdict/n/n8988752e2713",
+    "https://note.com/fitnessgym_luana/n/n429afd2be8ad"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://jf.x.com/images/media-preview/2126592045578088895",
+    "https://x.com/cizimsiz77/status/2092870935468511417",
+    "https://jf.x.com/images/media-preview/2095633327269007404",
+    "https://jf.x.com/images/media-preview/2093920851297288405",
+    "https://jf.x.com/images/media-preview/2092020880641548333",
+    "https://x.com/CelikBaskan06",
+    "https://legal.x.com/tr/imprint.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.linkedin.com/company/çakir-i̇nşaat-ltd-şti̇",
+    "https://tr.linkedin.com/company/vuralgroup",
+    "https://tr.linkedin.com/company/dere-tekni̇k-hirdavat-kalip-eki̇pmanlari-sanayi̇-ve-ti̇caret-li̇mi̇ted-şi̇rketi̇",
+    "https://www.linkedin.com/pub/dir/Teknik/Hirdavat",
+    "https://www.linkedin.com/company/celik-halat-ve-tel-sanayii-celha-",
+    "https://www.linkedin.com/company/msh-tekni̇k-hirdavat-ve-kalip-elemanlari-sanayi̇-ti̇caret-ltd-şti̇",
+    "https://www.linkedin.com/company/grup-tekni̇k-hirdavat-mak-ve-i̇nş-ti̇c-ltd-şti̇"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/dizayntekhirdavat/",
+    "https://www.facebook.com/sayteknik.hirdavat/",
+    "https://www.facebook.com/Vuralteknik/",
+    "https://www.facebook.com/p/Teknik-Hırdavat-61556500850945/",
+    "https://www.facebook.com/p/Çelik-teknik-hırdavat-100063642626804/",
+    "https://www.facebook.com/people/Teknik-yapı-hırdavat/61555285752925/",
+    "https://www.facebook.com/p/Teknik-yapı-hırdavat-61555285752925/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HARDE KALIP ELEMANLARI ÇELİK VE TEKNİK HIRDAVAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ X 投稿",
+   "results": [
+    "https://www.harde.com.tr/iletisim",
+    "https://www.maktekfuari.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/en/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/brand/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
+    "https://kimuretir.com/tr/company/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticare",
+    "https://www.harde.com.tr/",
+    "https://118.com.tr/detail/harde-kalip-elemanlari-celik-ve-teknik-hirdavat-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

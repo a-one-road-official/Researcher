@@ -4125,6 +4125,11 @@
 - 「These provisions reflect a strategic shift toward recognizing intangible assets, including intellectual properties, as key drivers of competitiveness in Japanese corporations.」（https://grokipedia.com/page/Intellectual_Property_Management_in_Japanese_Corporate_Governance）
 - 「of Japan (the Code) was first established by the Tokyo Stock Exchange (TSE) in June 2015 as a set of fundamental principles to promote effective corporate governance among listed companies.」（https://grokipedia.com/page/Intellectual_Property_Management_in_Japanese_Corporate_Governance）
 
+## 株式会社アクセルスペース（https://nippon.com）
+- 「nippon.com | 日本の文化を世界へ」（https://www.nippon.com/）
+- 「来年3月に実施される国際サッカー連盟（FIFA）の会長選は、4選を目指すスイス人のジャンニ・インファンティノ会長に対し、日本サッカー協会（JFA）の田嶋幸三名誉会長、欧州連盟が擁立したフランス連盟のフィリップ・ディアロ会長が名乗りを上げ、三つどもえの選挙戦となった」（https://www.nippon.com/）
+- 「反旗を翻した日本の「サムライ精神」が波紋を広げている」（https://www.nippon.com/）
+
 ## 佐伯プラント船舶事業協同組合（）
 - 「求職活動を公的にサポートしてくれる窓口として、正社員、アルバイト、派遣社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/9320005005409）
 - 「佐伯プラント船舶事業協同組合 is a cooperative with its head office in Saiki, Oita Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/9320005005409）
@@ -4187,6 +4192,9 @@
 ## LICON MT（http://www.licon.com）
 - 「大量生産工場で日本の職人が輝く理由｜魂を込める製造プロセス」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
+
+## RATTUNDE（http://www.rattunde-co.de）
+- 「Wir von der RATTUNDE AG in Deutschland, bilden zusammen mit unseren 3 Niederlassungen in Amerika, Mexiko und Japan ein starkes Team. Global sind wir für unsere Kunden vor Ort und jeder Zeit erreichbar. Mit unserem Produktionsstandort in Ludwigslust, sind wir fest verankert.」（https://rattunde.one/）
 
 ## Jankowski（https://jankowski.de）
 - 「[OCR] 日本都市社会学会年報 29・2011 (143)」（https://www.jstage.jst.go.jp/article/jpasurban/2011/29/2011_143/_pdf/-char/ja）
@@ -4268,6 +4276,15 @@
 
 ## Marel Poultry B.V.（）
 - 「MAREL POULTRY B.V. Japan Export Data | Customs Records and Trade Data Analysis」（https://www.tradeindata.com/exporter/jp/marel-poultry-b.v./）
+
+## Mayfran Limburg B.V.（）
+- 「Mayfran produces worldwide at locations in the United States, Europe, Japan and India. The customer service is globally networked via subsidiaries and agencies. The group employs about 900 people worldwide and 250 employees in Europe.」（https://www.mayfran.co.uk/about-mayfran/milestones）
+- 「Since September 2012, Mayfran worldwide is part of the Japanese company, Tsubakimoto Chain Group, Osaka, Japan.」（https://www.mayfran.co.uk/about-mayfran/milestones）
+- 「Founding of the joint venture between TSUBAKIMOTO CHAIN and MAYFRAN LIMBURG B.V. in Japan to serve the Japanese and Asian market」（https://www.mayfran.co.uk/about-mayfran/milestones）
+- 「Since September 2012, Mayfran worldwide is part of the Japanese company, Tsubakimoto Chain Group, Osaka, Japan.」（https://www.mayfran.co.uk/about-mayfran/milestones）
+
+## Aalberts Surface Treatment Beuningen（https://www.aalberts-st.com/locations/beuningen/）
+- 「Comprehensive Japanese Company Reports」（https://databasesets.com/national-company/id/126181742）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

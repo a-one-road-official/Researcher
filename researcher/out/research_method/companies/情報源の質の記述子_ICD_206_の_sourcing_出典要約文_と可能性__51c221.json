@@ -8,8 +8,28 @@
  ],
  "context": "書き方",
  "kind": "market",
- "researched_at": "2026-12-02T22:05:43.970750+00:00",
+ "researched_at": "2026-12-05T12:19:28.372380+00:00",
  "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Show Your Work: The Intelligence Standard for Sourcing — Feb 13, 2026 · Source summary statements provide a holistic assessment of the entire source base supporting a product (ICD 206 2015). Where source descriptors address individual sources, source summary statements address the collection of sources as a whole.",
+    "url": "https://pangearesearch.substack.com/p/show-your-work-the-intelligence-standard",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ICD 206: Sourcing Requirements for Disseminated Analytic ... — It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary statements, to enhance the credibility and transparency of intelligence analysis.",
+    "url": "https://policycommons.net/artifacts/18286813/rements-products/19187285/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ICD 206: Sourcing Requirements for Disseminated Analytic ... — Intelligence Community Directive (ICD) 206 establishes requirements for sourcing information in disseminated analytic products within the Intelligence Community (IC). It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary ",
+    "url": "https://policycommons.net/artifacts/18286813/rements-products/19187285/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "objectivity, bias, politicization, or other issues in Standards application in analytic producti;.",
@@ -105,31 +125,16 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "Show Your Work: The Intelligence Standard for Sourcing — Feb 13, 2026 · Source summary statements provide a holistic assessment of the entire source base supporting a product (ICD 206 2015). Where source descriptors address individual sources, source summary statements address the collection of sources as a whole.",
-    "url": "https://pangearesearch.substack.com/p/show-your-work-the-intelligence-standard",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ICD 206: Sourcing Requirements for Disseminated Analytic ... — It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary statements, to enhance the credibility and transparency of intelligence analysis.",
-    "url": "https://policycommons.net/artifacts/18286813/rements-products/19187285/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ICD 206: Sourcing Requirements for Disseminated Analytic ... — Intelligence Community Directive (ICD) 206 establishes requirements for sourcing information in disseminated analytic products within the Intelligence Community (IC). It mandates the inclusion of sourcing information, such as source reference citations (SRCs), appended reference citations (ARCs), source descriptors, and source summary ",
-    "url": "https://policycommons.net/artifacts/18286813/rements-products/19187285/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/shuttendou",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/note_hanbai_lab/n/neeeb5a41ad80",
     "status": "ok",
@@ -156,14 +161,64 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/cool_aster5911/n/n605c2ae03236",
+    "url": "https://catill.bitbucket.io/CM/2_2_7.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_206.pdf",
+    "url": "https://www.enago.jp/knowledge-base/academic-article-source-reliability/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ckk_okd/n/ne579cde5e559",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://contents.nii.ac.jp/catill/project_reference/project/ncr2018-cat_ill/faq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wipo.int/ja/web/pct-system/newslett/practical_advice/pa_042017",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
     "status": "http_403",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.aitenglish.com/cec/cec2-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cp.pfa.or.jp/benesse/about/assets/file/2_01_2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.med-english.com/academy/a-30.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "status": "http_406",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jmo2.pmrj.jp/jmo/files_open/PTC/v250/drp_ptc_r322j.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/asca_corporation/n/n042e630b1b56",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://archive.dni.gov/files/documents/ICD/ICD-206.pdf",
@@ -171,9 +226,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://policycommons.net/artifacts/18286813/rements-products/19187285/",
+    "url": "https://archive.dni.gov/files/documents/ICD/ICS-206-01.pdf",
     "status": "http_403",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.hsdl.org/document/480352",
@@ -181,13 +236,18 @@
     "method": "browser"
    },
    {
+    "url": "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://pangearesearch.substack.com/p/show-your-work-the-intelligence-standard",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://irp.fas.org/dni/icd/",
-    "status": "ok",
+    "url": "https://github.com/SOsintOps/intelligence-field-notes/blob/main/docs/report-writing.md",
+    "status": "http_429",
     "method": "http"
    }
   ]
@@ -196,24 +256,38 @@
   {
    "query": "情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け site:note.com",
    "results": [
+    "https://note.com/shuttendou",
     "https://note.com/note_hanbai_lab/n/neeeb5a41ad80",
     "https://note.com/motoki129/n/nc8a83c1a73b9",
     "https://note.com/eikendojo/n/nbea9ffa5a7b2",
     "https://note.com/moritomokyan/n/n3302ffe0697d",
     "https://note.com/clear_rabbit8833/n/na73cdb968dce",
-    "https://note.com/cool_aster5911/n/n605c2ae03236",
-    "https://note.com/englishcom/n/nb46cf9e0b513"
+    "https://note.com/englishcom/n/nb46cf9e0b513",
+    "https://note.com/cool_aster5911/n/n605c2ae03236"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://catill.bitbucket.io/CM/2_2_7.html",
+    "https://www.enago.jp/knowledge-base/academic-article-source-reliability/",
+    "https://note.com/ckk_okd/n/ne579cde5e559",
+    "https://contents.nii.ac.jp/catill/project_reference/project/ncr2018-cat_ill/faq",
+    "https://www.wipo.int/ja/web/pct-system/newslett/practical_advice/pa_042017",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://note.com/netto/n/nde0a8ab9a76b",
+    "https://www.jmo2.pmrj.jp/jmo/files_open/PTC/v250/drp_ptc_r322j.html",
+    "https://www.aitenglish.com/cec/cec2-3"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け やり方",
@@ -223,45 +297,71 @@
   },
   {
    "query": "情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.aitenglish.com/cec/cec2-3",
+    "https://cp.pfa.or.jp/benesse/about/assets/file/2_01_2.pdf",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://www.med-english.com/academy/a-30.php",
+    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "https://www.jmo2.pmrj.jp/jmo/files_open/PTC/v250/drp_ptc_r322j.html",
+    "https://note.com/asca_corporation/n/n042e630b1b56",
+    "https://www.medicalingual.com/ctd-guideline/page-1585/",
+    "https://scispace.com/pdf/task-force-report-on-the-validation-of-diagnosis-codes-and-3pkbomx38z.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "ICD 206 sourcing requirements source descriptors source summary statement confidence likelihood",
    "results": [
-    "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_206.pdf",
     "https://archive.dni.gov/files/documents/ICD/ICD-206.pdf",
-    "https://policycommons.net/artifacts/18286813/rements-products/19187285/",
-    "https://www.hsdl.org/c/view?docid=480352",
+    "https://archive.dni.gov/files/documents/ICD/ICS-206-01.pdf",
+    "https://www.hsdl.org/document/480352",
+    "https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf",
     "https://pangearesearch.substack.com/p/show-your-work-the-intelligence-standard",
-    "https://irp.fas.org/dni/icd/",
-    "https://archive.dni.gov/index.php/what-we-do/ic-related-menus/ic-related-links/intelligence-community-directives"
+    "https://github.com/SOsintOps/intelligence-field-notes/blob/main/docs/report-writing.md",
+    "https://quizlet.com/516600355/knowledge-area-6-analytic-communication-flash-cards/",
+    "https://policycommons.net/artifacts/18286813/rements-products/19187285/",
+    "https://pangearesearch.io/research/sourcing-for-osint-icd-206-01/",
+    "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_206.pdf"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け",
+   "results": [
+    "https://note.com/note_hanbai_lab/n/neeeb5a41ad80",
+    "https://note.com/moritomokyan/n/n3302ffe0697d",
+    "https://note.com/motoki129/n/nc8a83c1a73b9",
+    "https://note.com/englishcom/n/nb46cf9e0b513",
+    "https://note.com/eikendojo/n/nbea9ffa5a7b2",
+    "https://note.com/clear_rabbit8833/n/na73cdb968dce",
+    "https://note.com/cool_aster5911/n/n605c2ae03236"
+   ],
+   "engines": [
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
-   "query": "site:note.com 情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "site:x.com 情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け",
    "results": [
-    "https://jf.x.com/images/media-preview/2122324222102143363",
     "https://x.com/ICD1998",
-    "https://x.com/gamegamegame_dd/status/2123882206934556756",
+    "https://jf.x.com/images/media-preview/2118172178546143446",
+    "https://x.com/angelheart0630/status/2121072054535606307",
+    "https://x.com/WhiteKnight_HT/status/2103709060000620598",
     "https://x.com/aooi_AI/status/2065590127624339574",
     "https://help.x.com/ja/resources/addressing-misleading-info",
-    "https://x.com/JapanTrialBrief/status/2127562824146952195",
-    "https://x.com/nxqnxp/status/2078156349788348590"
+    "https://x.com/gamegamegame_dd/status/2123882206934556756"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -270,14 +370,14 @@
    "results": [
     "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-sourcing-activity-7428112139405414400-PYxz",
     "https://www.linkedin.com/posts/odni_ics-206-01pdf-activity-7269818693260349440-zVb5",
-    "https://www.linkedin.com/pulse/ai-enabled-intelligence-advancing-tradecraft-through-icd-joshua-gobin-m6yze?tl=en",
-    "https://www.linkedin.com/top-content/networking/cybersecurity-best-practices/best-practices-for-osint-source-validation/",
-    "https://jp.linkedin.com/pulse/osint-isnt-problem-undisciplined-analysis-joshua-gobin-zopbe?tl=ja",
+    "https://jp.linkedin.com/pulse/value-icd-203-analytical-tradecraft-standards-private-eric-ford?tl=ja",
     "https://id.linkedin.com/pulse/accountability-mandate-why-corporate-intelligence-requires-gobin-0flse?tl=id",
-    "https://jp.linkedin.com/pulse/source-credibility-theory-timeless-progress-from-navlakha-phd--gz08f?tl=ja"
+    "https://jp.linkedin.com/pulse/osint-isnt-problem-undisciplined-analysis-joshua-gobin-zopbe?tl=ja",
+    "https://tw.linkedin.com/in/alex-huang-7a3aab21b",
+    "https://uk.linkedin.com/posts/independence-contract-drilling_photo-of-the-quarter-thank-you-drilling-activity-7025493006937980928-gNtx"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -286,22 +386,34 @@
    "results": [
     "https://www.facebook.com/jsqsh.anzen2005/",
     "https://www.facebook.com/japan.icd.org/",
-    "https://www.facebook.com/TCROSS.NEWS.JP/posts/26jcs速報-日本人患者におけるicd及びwcdの適応と予後-transition-japan-icdwcd研究transition-japan-icdwcd/1774378210478518/",
     "https://www.facebook.com/iwamibeer/posts/缶充填の豆知識202缶206缶について最近ほぼ毎日のように問い合わせがあるので再度情報をアップしますアルミ缶には蓋の口径により202缶204缶206缶があります/795790365891631/",
     "https://www.facebook.com/TCROSS.NEWS.JP/posts/esccongress2025高リスクのmi後の患者におけるicdの効果-refine-icd試験refine-icd試験よりホルター心電図で異常が認められたm/1596895034893504/",
-    "https://www.facebook.com/icdfamilytaiwan/posts/111805587572513/",
-    "https://www.facebook.com/100067669523711/posts/テキスト正誤表第２版-第11刷用を追加厚生労働省カリキュラム準拠要約筆記者養成テキスト正誤表第２版-第11刷用を追加しましたお手持ちのテキストの版をご確認の上ご/969071825358459/"
+    "https://www.facebook.com/people/第21回-医療の質安全学会-学術集会/61588115708138/",
+    "https://www.facebook.com/ritzcarltonokinawa/videos/sourcing-the-taste-of-okinawa沖縄の味を探求する鉄板焼き-喜瀬料理長-森-桂太リニューアルのため休館中のザリッツカールトン沖縄この期/1990752478201771/",
+    "https://www.facebook.com/kojoken1977/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://csajc1.sharepoint.com/:b:/s/CSAJapanMaterial/Eb4vym2MB9tNq8ju_8lOEesBkosBe8a4MnHBc1yqoU7GHg?e=cPi5qb",
+    "https://zendy.io/pdf-viewer/10.1038/ja.2014.57",
+    "https://www.atca.jp/wp-content/uploads/2019/04/20190402103852623.pdf",
+    "https://note.com/fumika_pen7/n/nc024e220107d",
+    "https://researchmap.jp/blogs/blog_entries/view/76981/5f49fc7e5ed8b96ccbd521d5099f2093",
+    "https://synapsesocial.com/ja/papers/69ccb68116edfba7beb88231",
+    "https://gentext.ai/guides/ja/gensho-shoyu-kakunin/",
+    "https://web-kanji.com/documents/27?cta=g_navi_pc",
+    "https://contents.xj-storage.jp/xcontents/AS02600/4fee8374/e2a7/4380/9201/66aaaacdae10/140120190628464892.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "情報源の質の記述子（ICD 206 の sourcing・出典要約文）と可能性・確度の書き分け X 投稿",
@@ -312,34 +424,29 @@
   {
    "query": "ICD 206 sourcing requirements source descriptors source summary statement confidence likelihood site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-sourcing-activity-7428112139405414400-PYxz",
-    "https://www.linkedin.com/top-content/networking/cybersecurity-best-practices/best-practices-for-osint-source-validation/",
-    "https://www.linkedin.com/pulse/uncertainty-design-why-icd-203206-guardrails-matter-more-joshua-gobin-wywse",
-    "https://id.linkedin.com/pulse/accountability-mandate-why-corporate-intelligence-requires-gobin-0flse?tl=id",
-    "https://www.linkedin.com/pulse/accountability-mandate-why-corporate-intelligence-requires-gobin-0flse",
     "https://www.linkedin.com/posts/jessicastutzman_osint-intelligencecommunity-opensourceintelligence-activity-7428900130843602944-xlft",
-    "https://www.linkedin.com/pulse/scrutiny-survival-framework-organizational-assessment-joshua-gobin-ssmce"
+    "https://www.linkedin.com/top-content/business-strategy/strategic-competitive-intelligence/evidence-based-intelligence-reporting/",
+    "https://www.linkedin.com/top-content/networking/cybersecurity-best-practices/best-practices-for-osint-source-validation/",
+    "https://www.linkedin.com/top-content/supply-chain-management/quality-control-in-procurement/verifying-sourcing-inquiries/",
+    "https://www.linkedin.com/pulse/linkedin-inferred-credibility-scores-essential-guide-kevin-d-turner--tw9ee",
+    "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-sourcing-activity-7428112139405414400-PYxz",
+    "https://www.linkedin.com/pulse/uncertainty-design-why-icd-203206-guardrails-matter-more-joshua-gobin-wywse",
+    "https://www.linkedin.com/posts/odni_ics-206-01pdf-activity-7269818693260349440-zVb5",
+    "https://www.linkedin.com/posts/american-university-aurora_thank-you-to-dr-jessica-stutzman-for-leading-activity-7513687320701616131-xslC",
+    "https://www.linkedin.com/pulse/accountability-mandate-why-corporate-intelligence-requires-gobin-0flse"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 11
   }
  ],
  "missing": {
-  "一次情報の探し方": "記載なし（読んだ12頁・検索12回）",
-  "実例": "記載なし（読んだ12頁・検索12回）"
+  "一次情報の探し方": "記載なし（読んだ24頁・検索12回）",
+  "実例": "記載なし（読んだ24頁・検索12回）"
  },
- "new_this_run": {
-  "検索結果の抜粋": [
-   {
-    "quote": "Show Your Work: The Intelligence Standard for Sourcing — Feb 13, 2026 · Source summary statements provide a holistic assessment of the entire source base supporting a product (ICD 206 2015). Where source descriptors address individual sources, source summary statements address the collection of sources as a whole.",
-    "url": "https://pangearesearch.substack.com/p/show-your-work-the-intelligence-standard",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 21,
+ "new_this_run": {},
+ "runs": 22,
  "first_researched_at": "2026-11-05T15:19:45.423228+00:00"
 }

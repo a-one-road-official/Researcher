@@ -1,0 +1,347 @@
+{
+ "name": "SMS GROUP",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T12:40:10.512790+00:00",
+ "official_url": "http://www.sms-group.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam.",
+    "url": "http://www.sms-group.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sms-group.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/SMS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hero-sms.com/cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms-activation.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SMS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hero-sms.com/cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms-activation.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SMS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hero-sms.com/cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms-activation.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SMS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hero-sms.com/cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms-activation.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SMS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hero-sms.com/cn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sms-activation.net/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SMS GROUP 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMS GROUP 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMS GROUP Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMS GROUP manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMS GROUP white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMS GROUP founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SMS GROUP",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SMS GROUP",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com SMS GROUP",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com SMS GROUP",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMS GROUP note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SMS GROUP X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/SMS",
+    "https://hero-sms.com/cn",
+    "https://www.sms.cn/",
+    "https://www.sms-activation.net/",
+    "https://receive-sms.io/zh/",
+    "https://www.sms.com/",
+    "https://grizzlysms.com/cn",
+    "https://thissms.com/",
+    "https://www.smsonline.cloud/zh",
+    "https://messages.google.com/web/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

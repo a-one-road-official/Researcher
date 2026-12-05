@@ -1,0 +1,577 @@
+{
+ "name": "OHTORI KIKO CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T12:44:09.191398+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "○東京支店 〒272-0144 千葉県市川市新井3-16-32",
+    "url": "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Proposed business field",
+    "url": "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "pass": 3
+   },
+   {
+    "quote": "Is this your company? Claim this listing to manage your profile.",
+    "url": "https://www.dotbglobal.com/companies/ohtori-kiko-co-ltd",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ohtori Kiko Co., Ltd. — Manufacturer & Supplier | dot.B Global",
+    "url": "https://www.dotbglobal.com/companies/ohtori-kiko-co-ltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OHTORI KIKO CO ., LTD . Booth No. - マイページ | JIMTOF — OHTORI KIKO CO ., LTD . Booth No. - マイページ | JIMTOF JIMTOF https://www.jimtof.org > search > Ex...",
+    "url": "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "pass": 3
+   },
+   {
+    "quote": "Ohtori Kiko Co ., Ltd . - dot B — Ohtori Kiko Co ., Ltd . - dot B dotbglobal.com https://www.dotbglobal.com > ohtori-...",
+    "url": "https://www.dotbglobal.com/company-list/ohtori-kiko-co-ltd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ohtori-kiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toriton.or.jp/2023_guidebook/2023_guidebook/pageindices/index108.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/14620/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sbic-wj.co.jp/outline/sort/23717/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dotbglobal.com/companies/ohtori-kiko-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/en/products/machinetool/page_7.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuma.co.jp/english/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ciwebgroup.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airstride.ai/platform/whitelabelling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/en/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori-kiko.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohtori.co.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "OHTORI KIKO CO., LTD.",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.ohtori-kiko.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://www.dotbglobal.com/company-list/ohtori-kiko-co-ltd/",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://www.ohtori-kiko.co.jp/en/company/history.html",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html",
+    "https://www.ohtori-kiko.co.jp/en/company/business.html",
+    "https://www.ohtori-kiko.co.jp/en/products/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社OHTORI KIKO CO., LTD.",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/",
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://www.sbic-wj.co.jp/outline/sort/23717/",
+    "https://nb-shinbun.from.tv/kaisya-guide/kousaku/aec2d7cff669466d4934cc1eae5a81a311f63a1c/",
+    "https://www.pref.tottori.lg.jp/154637.htm",
+    "https://monoto.co.jp/manufacturer-ohtorikiko/",
+    "https://www.kenkocho.co.jp/asp/data/kd_cotoda/504712",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. 株式会社",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://furusato.tori-info.co.jp/torinavi/corporate-search/322/",
+    "https://www.pref.tottori.lg.jp/154637.htm",
+    "https://www.sbic-wj.co.jp/outline/sort/23717/",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html",
+    "https://www.ohtori-kiko.co.jp/company/outline",
+    "https://ohtori.co.jp/JP/",
+    "https://www.ohtori-kiko.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ＯＨＴＯＲＩ　ＫＩＫＯ　ＣＯ．，　ＬＴＤ．",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.ohtori-kiko.co.jp/",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://www.dotbglobal.com/company-list/ohtori-kiko-co-ltd/",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://www.dnb.com/business-directory/company-profiles.ohtori_kiko_coltd.38e9b2469fdc620996e2644b1b254748.html",
+    "https://www.bloomberg.com/profile/company/5648553Z:JP",
+    "https://www.mobil.com/en/lubricants/for-businesses/industrial/lubricants/equipment-builders/ohtori-kiko-co-ltd",
+    "https://www.machinetools.com/en/companies/125342-ohtori-kiko-co-dot-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "OHTORIKIKOCO.,LTD.",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html",
+    "https://www.ohtori-kiko.co.jp/en/products/",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://www.ohtori-kiko.co.jp/en/products/hardware/",
+    "http://www.yeungkonghong.com/product_doorccessories/slides/Other/dia_flooe_hinge_21.pdf",
+    "https://www.ohtori-kiko.co.jp/en/company/business.html",
+    "https://nb-shinbun.from.tv/kaisya-guide/kousaku/aec2d7cff669466d4934cc1eae5a81a311f63a1c/",
+    "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "https://www.mobil.com/en/lubricants/en/for-businesses/industrial/lubricants/equipment-builders/ohtorikikocoltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. Japan",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.ohtori-kiko.co.jp/",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://www.ohtori-kiko.co.jp/en/products/",
+    "https://monoto.co.jp/manufacturer-ohtorikiko/",
+    "https://www.jimtof.org/2012/MHTML/en/exhibitor_details.aspx?id=52adeb84-fc33-419f-817b-0a944377a5d3",
+    "https://www.ohtori-kiko.co.jp/en/company/history.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. 日本",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/",
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://nb-shinbun.from.tv/kaisya-guide/kousaku/aec2d7cff669466d4934cc1eae5a81a311f63a1c/",
+    "https://www.sbic-wj.co.jp/outline/sort/23717/",
+    "https://www.pref.tottori.lg.jp/154637.htm",
+    "https://monoto.co.jp/manufacturer-ohtorikiko/",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. K.K.",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://www.ohtori-kiko.co.jp/",
+    "https://www.dotbglobal.com/company-list/ohtori-kiko-co-ltd/",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://torimeka.jp/en/facility/",
+    "https://www.gindumac.com/product/ohtori-kiko-osu-545_IT-MIL-OHT-2000-00001",
+    "https://www.ohtori-kiko.co.jp/en/company/history.html",
+    "https://www.ohtori.co.jp/",
+    "https://www.dnb.com/business-directory/company-profiles.ohtori_kiko_coltd.38e9b2469fdc620996e2644b1b254748.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. 日本 導入",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.toriton.or.jp/2023_guidebook/2023_guidebook/pageindices/index108.html",
+    "https://www.5axis-susume.com/list/ohtori.html",
+    "https://arwrk.net/recruit/ohtori-kiko/",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://www.sbic-wj.co.jp/outline/sort/23717/",
+    "https://toiku-shukatsu.net/search/company/TW0655/briefing.html",
+    "https://www.ohtori-kiko.co.jp/en/company/history.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/",
+    "https://metoree.com/companies/14620/distributors/",
+    "https://www.sbic-wj.co.jp/outline/sort/23717/",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://furusato.tori-info.co.jp/kigyo_guide/search/322/",
+    "https://www.pref.tottori.lg.jp/154637.htm",
+    "https://monoto.co.jp/manufacturer-ohtorikiko/",
+    "https://nb-shinbun.from.tv/kaisya-guide/kousaku/aec2d7cff669466d4934cc1eae5a81a311f63a1c/",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://www.mobil.com/en/lubricants/for-businesses/industrial/lubricants/equipment-builders/ohtori-kiko-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. Japan",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://www.dotbglobal.com/company-list/ohtori-kiko-co-ltd/",
+    "https://www.ohtori-kiko.co.jp/en/products/machinetool/page_7.html",
+    "https://www.jimtof.org/2012/MHTML/en/exhibitor_details.aspx?id=52adeb84-fc33-419f-817b-0a944377a5d3",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html",
+    "https://www.ohtori.co.jp/",
+    "https://www.gindumac.com/product/ohtori-kiko-osu-545_IT-MIL-OHT-2000-00001",
+    "https://www.oonishi-kiko.co.jp/en/",
+    "https://www.ohtori-kiko.co.jp/en/company/history.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.okuma.co.jp/english/case/",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.mobil.com/en/lubricants/for-businesses/industrial/lubricants/equipment-builders/ohtori-kiko-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://ciwebgroup.com/white-label",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://wayfront.com/features/resellers",
+    "https://www.makeitapp.com/en/reseller",
+    "https://www.cloudoffix.com/white-label-partner",
+    "https://www.ordertiger.com/online-ordering-white-label-reseller-program",
+    "https://www.open.cx/whitelabel",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/en/company/history.html",
+    "https://www.jimtof.org/2016/search/en/ExhibitorDetails?b=E5038",
+    "https://www.ohtori-kiko.co.jp/en/",
+    "https://www.ohtori.co.jp/company/about.html",
+    "https://www.owler.com/company/kokiholdingscoltd",
+    "https://www.oonishi-kiko.co.jp/en/company.html",
+    "https://sharedresearch.jp/en/companies/8585",
+    "https://www.ohara-inc.co.jp/en/company/profile/",
+    "https://www.marklines.com/en/top500/jtekt-column-systems",
+    "https://www.dnb.com/business-directory/company-profiles.ohtori_kiko_coltd.38e9b2469fdc620996e2644b1b254748.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com OHTORI KIKO CO., LTD.",
+   "results": [
+    "https://note.com/yodaka_nagoya/n/n094d81899982?hl=en",
+    "https://note.com/meikoprint/n/n83cd62ca7e86",
+    "https://note.com/sanokiko/n/na85129adfabe?hl=en",
+    "https://note.com/nikkouhou/n/nb8e1d9fc77d5?hl=en",
+    "https://note.com/shinwa_lyrics",
+    "https://note.com/kominami_kiko/n/n5d082cf43fc6?hl=en",
+    "https://note.com/ma_strategynews/n/nfab9b6ea995d?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com OHTORI KIKO CO., LTD.",
+   "results": [
+    "https://x.com/sankituushin",
+    "https://x.com/xDMcbOWz7yNyrne",
+    "https://x.com/ohtori_studio",
+    "https://x.com/ohtori_nu",
+    "https://about.x.com/",
+    "https://jf.x.com/images/media-preview/2126155195570933918",
+    "https://jf.x.com/images/media-preview/2088113424706527570",
+    "https://x.com/K_Ohtori",
+    "https://x.com/K_Ohtori/reposts"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com OHTORI KIKO CO., LTD.",
+   "results": [
+    "https://www.linkedin.com/company/23483/",
+    "https://jp.linkedin.com/in/wendongla",
+    "https://hk.linkedin.com/in/mak-kong-29b91b72",
+    "https://jp.linkedin.com/in/%E6%84%9B%E5%AD%90-%E8%8A%B1%E7%94%B0-a98854198",
+    "https://jp.linkedin.com/in/hirohisa-takemoto-1988b6106"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:facebook.com OHTORI KIKO CO., LTD.",
+   "results": [
+    "https://www.facebook.com/SiamGroupsIntertrade/posts/%E0%B8%88%E0%B9%8D%E0%B8%B2%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B8%82%E0%B8%B2%E0%B8%A2-%E0%B8%99%E0%B9%8D%E0%B8%B2%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%81%E0%B8%97%E0%B8%99-valves-of-japan-brands-aikawa-valve-co-ltd-bf-kogyo/932884046723882/",
+    "https://pl-pl.facebook.com/pages/%E6%9D%B1%E4%BA%AC%E6%A9%9F%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BETOKYO-KIKO-COLTD/177397939010648",
+    "https://www.facebook.com/media/set/?set=a.1690607751154774&type=3",
+    "https://www.facebook.com/public/Hattori-Keiko/",
+    "https://www.facebook.com/p/Kimiko-Hitori-100008991619300/",
+    "https://www.facebook.com/p/Hattori-Keiko-61596681394480/",
+    "https://www.facebook.com/hattorihijiki/?locale=eo_EO",
+    "https://ja-jp.facebook.com/public/Hatori-Noriko",
+    "https://www.facebook.com/61597058631966/photos/122093550213568621/",
+    "https://www.facebook.com/AnimeShindeiruV2/posts/ginga-tetsudo-999brrip-1978japsub-espmega-bueno-lleg%C3%B3-la-hora-de-traer-varias-co/770771285096315/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. note 社長",
+   "results": [
+    "https://www.ohtori-kiko.co.jp/",
+    "https://www.sbic-wj.co.jp/outline/sort/23717/",
+    "https://monoque.jp/kaisya-guide/kaisya-detail/?id=13049",
+    "https://toiku-shukatsu.net/search/company/TW0655/briefing.html",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%A5%E6%A9%9F%E5%B7%A5",
+    "https://www.toriton.or.jp/2023_guidebook/2023_guidebook/pageindices/index108.html",
+    "https://arwrk.net/recruit/ohtori-kiko/",
+    "https://syukatsu-kaigi.jp/companies/154958/word_mouths",
+    "https://www.ohtori-kiko.co.jp/en/company/outline.html",
+    "https://www.ohtori-kiko.co.jp/en/company/greeting.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OHTORI KIKO CO., LTD. X 投稿",
+   "results": [
+    "https://x.com/aoikotori/status/2120842391766888760",
+    "http://twitter.com/K19790309",
+    "https://x.com/aoikotori/status/2120830806285557849",
+    "https://otajo.jp/t/twitter/page/23",
+    "https://x.com/1044331korochan",
+    "https://x.com/sankituushin",
+    "https://x.com/kitamuraharuo/status/1990970885491335649",
+    "https://x.com/oishiikouramoch",
+    "https://x.com/koito_ak",
+    "https://www.ohtori-kiko.co.jp/en/company/greeting.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -1,0 +1,702 @@
+{
+ "name": "TSUGAMI CORPORATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T13:11:12.343187+00:00",
+ "official_url": "http://www.tsugami.co.jp/",
+ "identified_by": "search:ddgs:google:TSUGAMI CORPORATION",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1937年3月",
+    "url": "https://www.tsugami.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本店所在地",
+    "value": "東京都中央区日本橋富沢町12番20号",
+    "url": "https://www.tsugami.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "3,769名（連結, 2026年9月30日現在）",
+    "url": "https://www.tsugami.co.jp/company/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "規模・親会社": [
+   {
+    "quote": "連結子会社からの配当金受領に関するお知らせ",
+    "url": "https://www.tsugami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東京、大阪、新潟証券取引所に上場",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "計量法トレサビリティ制度に基づく端度器（ゲージブロック）の校正認定事業者として子会社（株）ツガミプレシジョンが認定取得",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "津上精密機床（中國）有限公司が香港証券取引所メインボード市場に上場",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "TSUGAMI PRECISION ENGINEERING INDIA PRIVATE LIMITED",
+    "url": "https://www.tsugami.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "TSUGAMI PRECISION ENGINEERING INDIA PRIVATE LIMITED（インド）",
+    "url": "https://www.tsugami.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "TSUGAMI PRECISION ENGINEERING INDIA PRIVATE LIMITEDを設立",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "TSUGAMI PRECISION ENGINEERING INDIA PRIVATE LIMITEDの鋳物工場が稼働",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "TSUGAMI PRECISION ENGINEERING INDIA PRIVATE LIMITEDの新工場が完成",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Tsugami corporation, Japan - Komachine Supplier Profile and Product List",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Precision Automatic Lathe, CNC Lathe, Machining Center, etc.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Key Products/Technologies",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Precision Automatic Lathes: A diverse lineup of automatic lathes including independent opposed gang tool type, opposed gang tool type, gang-tool slide & turret, and chuck work. Precision machining with economical materials is possible through guide-bushless technology, and long-term unmanned operation is supported by a large-capacity chip pan for improved productivity.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Grinding Machines: Ensuring stable accuracy and durability through wheelhead spindles with hydrodynamic bearings and V-flat guides finished by scrapers. Capable of handling various customer needs from raw materials to hardened steel, ceramics, and small to medium-sized components.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Thread and Form Rolling Machines: Plastic forming machines that transfer the shape of hydraulically or servo-driven rolling dies onto workpieces. Environmentally friendly with no chip generation, unlike cutting and grinding, and capable of multi-position rolling and process integration with CNC control.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Ability to provide high-precision, high-speed, and high-rigidity products: Delivering optimal machining quality and production efficiency to meet customer demands, based on precision technologies developed since its inception.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Extensive product lineup and technological innovation: Addressing complex machining requirements across various industries with a wide range of products including automatic lathes, CNC lathes, machining centers, precision grinding machines, and thread and form rolling machines. A pioneer in Swiss-type lathe technology for small parts machining.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Focus on research and development and customer-centric approach: Concentrating all efforts on R&D to adapt to rapid technological changes in industries like IT, and continuously developing products by directly incorporating customer feedback.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Global production and sales network: Operating production bases in Japan, China, and India, and exporting products worldwide from Japan and China. Tsugami America serves as the exclusive supplier of precision Tsugami CNC machine tools in North America.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Certifications for quality and environmental management systems: Adherence to international standards for product quality and environmental management, evidenced by ISO 9001:2015 for Quality Management Systems and ISO 14001 for Environmental Management Systems.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Industry: Supplying high-performance machine tools for precision component machining.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Electronics Industry: Providing precision machining solutions for IT-related components such as digital cameras, mobile phones, and optical communication devices.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Industry: Contributing to fields requiring high-precision machining, including medical equipment and surgical implants.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Optical Industry: Supporting precision machining technology for optical instruments and camera components.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Jewelry Industry: Utilized in the production of jewelry requiring intricate machining.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "ISO 9001:2015 Certification: Adherence to international standards for quality management systems and continuous improvement efforts.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Plot No. G-118, SIPCOT Industrial Park, Vallam Vadagal, Budhanur Village,",
+    "url": "https://www.tsugami.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "Plot No. G-118, SIPCOT Industrial Park,",
+    "url": "https://www.tsugami.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry: Supplying high-performance machine tools for precision component machining.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Industry: Contributing to fields requiring high-precision machining, including medical equipment and surgical implants.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Industry: Offering machines suitable for machining complex-shaped aerospace components.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "〒103-0006 東京都中央区日本橋富沢町12番20号日本橋T&Dビル",
+    "url": "https://www.tsugami.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都中央区日本橋富沢町12-20",
+    "url": "https://www.tsugami.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都中央区日本橋富沢町12番20号",
+    "url": "https://www.tsugami.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "6101（東京証券取引所 プライム市場）",
+    "url": "https://www.tsugami.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "創業者、津上退助が東京本所大平町でゲージブロックの研究を始める",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京、大阪、新潟証券取引所に上場",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券取引所の市場区分の見直しにより、東京証券取引所の市場第一部からプライム市場に移行",
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "パリ協定の枠組みや、日本政府が掲げた2050年までにCO2排出量を実質ゼロにする目標のもと、",
+    "url": "https://www.tsugami.co.jp/company/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "2021年8月16日 株式会社ツガミ サステナビリティ委員会",
+    "url": "https://www.tsugami.co.jp/company/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "2013年6月21日 株式会社ツガミ 長岡工場 工場長",
+    "url": "https://www.tsugami.co.jp/company/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ツガミよりみなさまへご挨拶申し上げます",
+    "url": "https://www.tsugami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ツガミの魅力 | 会社を知る｜採用情報｜株式会社ツガミ",
+    "url": "https://www.tsugami.co.jp/recruit/about/charm.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報・よくある質問｜採用情報｜株式会社ツガミ",
+    "url": "https://www.tsugami.co.jp/recruit/careers/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "長岡工場（新潟県長岡市）、本社（東京都中央区）、国内外拠点",
+    "url": "https://www.tsugami.co.jp/recruit/careers/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ツガミでは、すべての求職者等の皆様が安心して採用選考、インターンシップ、社員訪問その他の求職活動等に参加できるよう、求職者等に対するセクシュアルハラスメントの防止に取り組んでいます",
+    "url": "https://www.tsugami.co.jp/recruit/careers/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "メール：株式会社ツガミ ホームページ「お問い合わせ」-「採用に関するお問い合わせフォーム」",
+    "url": "https://www.tsugami.co.jp/recruit/careers/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Tsugami corporation, Japan - Komachine Supplier Profile and Product List",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "5-1 Nihonbashihisamatsuchō, Chuo City, Tokyo 103-0005, Japan",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Global production and sales network: Operating production bases in Japan, China, and India, and exporting products worldwide from Japan and China. Tsugami America serves as the exclusive supplier of precision Tsugami CNC machine tools in North America.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Japan, China, India, South Korea, Taiwan",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "TSUGAMI CORPORATION | Japan Machine Tool Builders' Association",
+    "url": "https://www.jmtba.or.jp/english/memberlists/tsugami-corporation/",
+    "pass": 3
+   },
+   {
+    "quote": "Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan",
+    "url": "https://www.jmtba.or.jp/english/memberlists/tsugami-corporation/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Tsugami corporation, Japan - Komachine Supplier Profile and ... — Tsugami Corporation, a company developing and manufacturing high-precision, high-speed, and high-rigidity machine tools such as automatic lathes, CNC lathes, and machining centers, based on precision technology developed since its establishment.",
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報｜株式会社ツガミ - news.tsugami.co.jp — 事業報告書 有価証券報告書 統合報告書 株式の状況 株主還元・配当 株主総会 株式事務手続き 電子公告 IRカレンダー IRよくあるご質問 採用情報 ニュース プレスリリース 展示会情報 お知らせ プライバシーポリシー ご利用条件 Copyright (C) 2015 TSUGAMI CORPORATION ...",
+    "url": "https://news.tsugami.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "TSUGAMI CORPORATION | Japan Machine Tool Builders' Association — Address: Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan E-mail: imd28@jmtba.or.jp",
+    "url": "https://www.jmtba.or.jp/english/memberlists/tsugami-corporation/",
+    "pass": 3
+   },
+   {
+    "quote": "Tsugami Corporation: Shareholders Board Members Managers and ... — 1 day ago · TSUGAMI CORPORATION is a Japan-based company mainly engaged in the manufacture and sale of automatic lathes, grinders, machining centers, rolling machines. The Company operates through Japan, China, India, Korea and other region five geography segments.",
+    "url": "https://www.marketscreener.com/quote/stock/TSUGAMI-CORPORATION-6494857/company/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Precision Tsugami (China) Corporation - LinkedIn The Company manufactures and sells high-end CNC machine tools including precision lathes, precision machining centres and precision grinding machines under the TSUGAMI brand.",
+    "url": "https://www.linkedin.com/company/precision-tsugami-china-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Kino Masahiro - Tsugami Corp | LinkedInRavi Saminathan - General Manager - Operations | LinkedInShirai hiroshi Tsugami jp - GM at Tsugami Corporation | LinkedInTeruhisa Tsugami - President&CEO at CANON TOKKI Corporation ... Experiencia: Tsugami Corp · Educación: 同志社大学 · Ubicación: Aguascalientes · Más de 500 contactos en LinkedIn. Ver el perfil de Kino Masahiro en LinkedIn, una red profesional de ",
+    "url": "https://mx.linkedin.com/in/kino-masahiro-226bb1194",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tsugami.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/company/network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/company/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/company/officer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/company/iso/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/recruit/about/charm.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugami.co.jp/recruit/careers/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%AC%E3%83%9F",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://news.tsugami.co.jp/company/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmtba.or.jp/english/memberlists/tsugami-corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/14563/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tsugamiamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuruga.co.jp/foreign/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketscreener.com/quote/stock/TSUGAMI-CORPORATION-6494857/company/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/tsugami-corporation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://news.tsugami.co.jp/company/outline/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugamiamerica.com/news/aps-testimonial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsugamiamerica.com/news/angstrom-testimonial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mags.manufacturinginfocus.com/brochures/2024/12/tsugami_america/flipbook.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/tsugami-america-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/tsugami/4dzjyuikd06nl981e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/precision-tsugami-china-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/in/kino-masahiro-226bb1194",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TSUGAMI CORPORATION",
+   "results": [
+    "https://www.tsugami.co.jp/eng/",
+    "http://www.tsugami.co.jp/",
+    "https://www.tsugamiamerica.com/",
+    "https://finance.yahoo.com/quote/6101.T/?fr=sycsrp_catchall",
+    "https://www.tsugamiamerica.com/all-tsugami-cnc-machines/",
+    "https://www.marketscreener.com/quote/stock/TSUGAMI-CORPORATION-6494857/company/",
+    "https://tsugami.co.in/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ツガミ",
+    "https://www.komachine.com/en/companies/tsugami-corporation",
+    "https://news.tsugami.co.jp/company/",
+    "https://www.jmtba.or.jp/english/memberlists/tsugami-corporation/",
+    "http://www.tsugami.co.jp/",
+    "https://mitena.co.jp/n-nisa/tsugami/",
+    "https://www.smallmc-focus.com/manufacturer/tsugami.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/14563/distributors/",
+    "https://www.tsugami.co.jp/eng/",
+    "https://www.tsugamiamerica.com/",
+    "https://www.tsuruga.co.jp/foreign/",
+    "https://mogami-net.jp/",
+    "https://www.yagami-inc.co.jp/",
+    "https://nakajimacorp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION Japan",
+   "results": [
+    "https://www.tsugami.co.jp/eng/",
+    "https://www.marketscreener.com/quote/stock/TSUGAMI-CORPORATION-6494857/company/",
+    "https://www.komachine.com/en/companies/tsugami-corporation",
+    "https://news.tsugami.co.jp/company/outline/",
+    "https://www.bloomberg.com/profile/company/6101:JP",
+    "https://news.tsugami.co.jp/company/",
+    "https://tsugami.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION manufacturing customer case study",
+   "results": [
+    "https://www.tsugamiamerica.com/news/aps-testimonial/",
+    "https://www.tsugamiamerica.com/news/angstrom-testimonial/",
+    "https://www.tsugami.co.jp/eng/",
+    "https://mags.manufacturinginfocus.com/brochures/2024/12/tsugami_america/flipbook.pdf",
+    "https://www.northlandtool.com/case-studies/tsugami-fma5-ii-spindle-repair/",
+    "https://www.youtube.com/watch?v=2PFK1Ldin1k",
+    "https://www.northlandtool.com/case-studies/tsugami-fma3-spindle-repair/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION founded funding employees revenue",
+   "results": [
+    "https://www.tsugami.co.jp/eng/ir/earnings/",
+    "https://www.tsugami.co.jp/eng/ir/security-report/",
+    "https://prospeo.io/c/tsugami-america-revenue",
+    "https://www.thecompanycheck.com/company/b/tsugami/4dzjyuikd06nl981e",
+    "https://pitchbook.com/profiles/company/165408-85",
+    "https://www.crunchbase.com/organization/tsugami",
+    "https://www.thecompanycheck.com/company/b/tsugami/i0wanqn1p0dpnmfzc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TSUGAMI CORPORATION",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com TSUGAMI CORPORATION",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com TSUGAMI CORPORATION",
+   "results": [
+    "https://www.linkedin.com/company/precision-tsugami-china-corporation",
+    "https://www.linkedin.com/company/（株）ツガミ",
+    "https://in.linkedin.com/company/tsugami-precision-engineering-india-private-limited",
+    "https://mx.linkedin.com/in/kino-masahiro-226bb1194",
+    "https://in.linkedin.com/in/ravi-saminathan-519370250",
+    "https://jp.linkedin.com/in/shirai-hiroshi-tsugami-jp-34993130",
+    "https://jp.linkedin.com/in/teruhisa-tsugami-aab5081a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TSUGAMI CORPORATION",
+   "results": [
+    "https://www.facebook.com/tsugami.america/",
+    "https://www.facebook.com/groups/439024353762059/",
+    "https://www.facebook.com/tsugami.america/posts/875546237916105/",
+    "https://www.facebook.com/tsugami.america/videos/step-into-the-world-of-cnc-machining-at-the-tsugami-america-fullerton-tech-cente/1311811543595826/",
+    "https://www.facebook.com/people/Tsugami-India/100084034181447/",
+    "https://www.facebook.com/tsugami.america/posts/want-to-take-a-machine-and-maintenance-training-class-see-our-current-schedule-a/1120535138049839/",
+    "https://www.facebook.com/tsugami.america/posts/790005273136869/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.tsugami.co.jp/company/officer/",
+    "https://www.tsugami.co.jp/eng/company/officer/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.theofficialboard.com/org-chart/tsugami",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSUGAMI CORPORATION X 投稿",
+   "results": [
+    "https://www.tsugami.co.jp/eng/",
+    "https://www.tsugamiamerica.com/",
+    "https://www.tsugamiamerica.com/machine/tsugami-tma8f-65-mm-turn-mill-multitasking-turning-center/",
+    "https://www.tsugami.com.cn/en/news/news-release/",
+    "https://www.tsugami.com.cn/en/ir/company-information/",
+    "http://www.tsugami.co.jp/",
+    "https://x.com/haratsumugi/status/2128858135049941010"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部21頁・検索13回）"
+ }
+}

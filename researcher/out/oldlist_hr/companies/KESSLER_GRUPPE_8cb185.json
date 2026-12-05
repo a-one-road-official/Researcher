@@ -1,0 +1,416 @@
+{
+ "name": "KESSLER GRUPPE",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T12:29:11.994421+00:00",
+ "official_url": "http://www.kessler-group.biz",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Motor spindles: Dynamic and robust for high loads",
+    "url": "https://kessler-group.biz/en/",
+    "pass": 1
+   },
+   {
+    "quote": "END-TO-END PRECISION FROM THE COMPONENTS TO THE ON-SITE SERVICE",
+    "url": "https://kessler-group.biz/en/",
+    "pass": 1
+   },
+   {
+    "quote": "KESSLER continues to invest in modern production technologies and digitalisation",
+    "url": "https://kessler-group.biz/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kessler-group.biz/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000720059/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vksuEjaYl8M",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.okadaimasui.com/20231129_613/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cined.com/jp/kessler-killshock-mini-stabilize-handheld-gimbal-road/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kessler-group.biz/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kessler-group.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://kesslergroupllc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kesslergroup.london/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kessler-group.biz/en/contact/sales-and-service-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kessler-co.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kessler-pr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.opus-group.com/News/john-kessler-joins-the-opus-board-of-directors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kessler-group.biz/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e80group.com/en/smart-factory/tag/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://luminovo.com/customers/case-studies/kessler-systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/kessler-inc/347347934",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/kessler-financial-services-l-p-careers-875664/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecncapitalcorp.com/wp-content/uploads/ECN-Capital-Kessler-Transaction-Announcement.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kessler-group.biz/en/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KESSLER GRUPPE 日本 導入",
+   "results": [
+    "https://mono.ipros.com/product/detail/2000720059/",
+    "https://www.youtube.com/watch?v=vksuEjaYl8M",
+    "https://www.okadaimasui.com/20231129_613/",
+    "https://www.cined.com/jp/kessler-killshock-mini-stabilize-handheld-gimbal-road/",
+    "https://globalregulatorypartners.co.jp/category/press-release/",
+    "https://www.instagram.com/reel/DLYypXxIrT2/",
+    "https://industrialmonitordirect.com/ja/blogs/knowledgebase/how-do-kessler-spindle-repairs-qualify-for-safe-reuse?srsltid=AY6E963cDWiR_ZVyiThBiWqq5sq279UbAPP_wBS6fZZbmEDujmkWw4JN",
+    "https://www.bd.com/ja-jp/videos/bd-kiestra-keio-interview-5",
+    "https://www.keyence.co.jp/ss/products/analytics/ki-casestudy/chemiphar.jsp",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "KESSLER GRUPPE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kessler-group.biz/en/",
+    "https://www.kessler-group.com/",
+    "https://kesslergroupllc.com/",
+    "https://www.kesslergroup.london/",
+    "https://kesslersofficial.com/authorized-distributors/",
+    "https://www.kessler.ch/en/about-kessler",
+    "https://kessler-group.biz/en/company/locations/",
+    "https://de.wikipedia.org/wiki/Franz_Kessler_(Unternehmen)",
+    "https://mono.ipros.com/product/detail/2000720059/",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "KESSLER GRUPPE Japan",
+   "results": [
+    "https://kessler-group.biz/en/contact/sales-and-service-partners/",
+    "https://kessler-co.com/en",
+    "https://www.linkedin.com/company/kessler-pr",
+    "https://www.opus-group.com/News/john-kessler-joins-the-opus-board-of-directors",
+    "https://www.igapartners.com/a_the_team_executive.htm",
+    "https://www.kessler-group.com/",
+    "https://www.cliffordchance.com/people_and_places/places/europe/germany/germany_german_japan_group.html",
+    "https://www.consultancy.eu/news/6891/joachim-stephan-succeeds-daniel-kessler-as-bcgs-switzerland-boss",
+    "https://keidanren.us/",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "KESSLER GRUPPE manufacturing customer case study",
+   "results": [
+    "https://www.factory-twin.com/casestudies",
+    "https://kessler-group.biz/en/",
+    "https://www.e80group.com/en/smart-factory/tag/case-studies",
+    "https://luminovo.com/customers/case-studies/kessler-systems",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.manageengine.com/academy/crisis-management-case-study.html",
+    "https://24flow.eu/customer-success/",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "KESSLER GRUPPE white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://wayfront.com/features/resellers",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://keldairhr.com/partners/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "KESSLER GRUPPE founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/kessler-inc/347347934",
+    "https://www.zippia.com/kessler-financial-services-l-p-careers-875664/revenue/",
+    "https://www.ecncapitalcorp.com/wp-content/uploads/ECN-Capital-Kessler-Transaction-Announcement.pdf",
+    "https://kessler-group.biz/en/company/about-us/",
+    "https://www.linkedin.com/in/andrea-kessler",
+    "https://www.reveliolabs.com/companies/kessler-enterprise/employees",
+    "https://kessler-co.com/en/Company/chronicle",
+    "https://growjo.com/company/Sterne_Kessler_Goldstein_and_Fox",
+    "https://kesslerscholars.org/annual-report-2025/",
+    "https://www.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "site:note.com KESSLER GRUPPE",
+   "results": [
+    "https://note.com/kind_sorrel3135/n/n4d6b16c23503",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler",
+    "https://en.m.wikipedia.org/wiki/Kessler_Twins",
+    "https://www.healthgrades.com/physician/dr-stephen-kessler-xyn6qtm",
+    "https://doctor.webmd.com/doctor/stephen-emerson-kessler-385ce366-5f42-4a6b-a05f-bfe46190df2f-overview",
+    "https://www.basketball-reference.com/players/k/kesslwa01.html",
+    "https://www.espn.com/nba/player/_/id/4433136/walker-kessler",
+    "https://kessler-group.biz/en/",
+    "https://www.altaderm.com/about/dr-kessler",
+    "https://www.altaderm.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com KESSLER GRUPPE",
+   "results": [
+    "https://x.com/hashtag/kessler",
+    "https://x.com/Alex__Kessler",
+    "https://x.com/reanitrain/status/847127707133599744",
+    "https://x.com/CAMS_COI_Ox",
+    "https://x.com/bethke_hannah",
+    "https://x.com/lottokernhaus",
+    "https://x.com/DVDKritik",
+    "https://x.com/NielsPhilip1",
+    "https://x.com/janfleischhauer",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com KESSLER GRUPPE",
+   "results": [
+    "https://de.linkedin.com/company/kessler-group",
+    "https://www.linkedin.com/in/kessler-offshore-engineering",
+    "https://www.linkedin.com/company/kessler-pr",
+    "https://www.linkedin.com/company/kessler-collection",
+    "https://www.linkedin.com/company/kessler-usa",
+    "https://www.linkedin.com/company/skg-law-firm",
+    "https://www.linkedin.com/in/barrymkessler",
+    "https://www.linkedin.com/in/harold-kessler-15970b17",
+    "https://mk.linkedin.com/company/kessler-macedonia",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:facebook.com KESSLER GRUPPE",
+   "results": [
+    "https://www.facebook.com/KESSLER.BadBuchau/",
+    "https://www.facebook.com/skesslerinNO/",
+    "https://www.facebook.com/skghelp/",
+    "https://www.facebook.com/KESSLER.BadBuchau/posts/kessler-group-auf-zwei-internationalen-messen-derzeit-sind-wir-parallel-auf-zwei/1778020230217162/",
+    "https://www.facebook.com/KESSLER.BadBuchau/posts/kessler-ehrt-langj%C3%A4hrige-mitarbeiter-und-ausgezeichnete-auszubildende-die-kessle/1433245624694626/",
+    "https://www.facebook.com/kesslerconstructiongroup/",
+    "https://www.facebook.com/KESSLER.BadBuchau/posts/warum-kessler-die-vorteile-auf-einen-blickwenn-es-um-service-und-reparatur-von-k/1719267202759132/",
+    "https://www.facebook.com/KESSLER.BadBuchau/albums/805666254119236/",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler",
+    "https://en.m.wikipedia.org/wiki/Kessler_Twins"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "KESSLER GRUPPE note 社長",
+   "results": [
+    "https://kessler-group.biz/en/publication-data/",
+    "https://kesslergroupllc.com/",
+    "https://www.linkedin.com/in/joe-kessler-81b04131",
+    "https://harpswell.org/news-events/anotefromshellykessler",
+    "https://www.facebook.com/GolfChannel/videos/nelly-korda-commends-the-work-of-lpga-commissioner-craig-kessler-in-his-first-ye/1466841118724392/",
+    "https://www.crcgroup.com/About-Us/Latest-News/neil-kessler-promoted-to-ceo-wholesale-division",
+    "https://rckessler.scholars.harvard.edu/news-0",
+    "https://www.nexstar.tv/wgn-radios-bob-kessler-to-anchor-weekday-midday-news/",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler",
+    "https://en.m.wikipedia.org/wiki/Kessler_Twins"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "KESSLER GRUPPE X 投稿",
+   "results": [
+    "https://x.com/ThirdWayKessler",
+    "https://www.youtube.com/watch?v=cauAnCb3X-w",
+    "https://kessler-group.biz/en/",
+    "http://kesslercontent.com/social",
+    "https://scholar.google.com/citations?user=fSgEyHcAAAAJ&hl=de",
+    "https://www.kessler-group.com/",
+    "https://x.com/MovieKessler",
+    "https://www.facebook.com/MikkelKessler/videos/still-got-it/374593884471686/",
+    "https://en.m.wikipedia.org/wiki/Walker_Kessler",
+    "https://en.m.wikipedia.org/wiki/Kessler_Twins"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

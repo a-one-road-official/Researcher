@@ -1,0 +1,456 @@
+{
+ "name": "ワブテックコーポレーションジャパン",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T12:40:40.544658+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.wabteccorp.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ims.evidentscientific.com/ja/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2117104/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wabteccorp.com/ja/press-releases?market=&text=&page=5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wabteccorp.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2117104/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ims.evidentscientific.com/ja/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keisokuten.jp/products/maker336.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wabteccorp.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ims.evidentscientific.com/ja/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2117104/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keisokuten.jp/products/maker336.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.42-q.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawasakirobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wabteccorp.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.mycompliancereport.com/report?cid=WAB",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shareholder.broadridge.com/wab/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/6727:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/wota/__nBliUeTtXwK8zJStWFN3O1pdqcSRTNRCSQ2ms7cdEFY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/155589-04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moomoo.com/stock/4937-JP/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ワブテックコーポレーションジャパン",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://mono.ipros.com/company/detail/2117104/",
+    "https://www.nikkei.com/nkd/company/us/WAB/",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://www.r-agent.com/company/h3300/",
+    "https://www.keisokuten.jp/products/maker336.html",
+    "https://www.wabteccorp.com/ja/press-releases",
+    "https://iijimakiko.co.jp/makers/%E3%83%AF%E3%83%96%E3%83%86%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%82%BA/",
+    "https://toukibo.ai-con.lawyer/search-service/result/3100001038506",
+    "https://www.wabteccorp.com/ja/about-wabtec"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社ワブテックコーポレーションジャパン",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://www.nikkei.com/nkd/company/us/WAB/",
+    "https://mono.ipros.com/company/detail/2117104/",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://www.r-agent.com/company/h3300/",
+    "https://www.wabteccorp.com/ja/press-releases?market=&text=&page=15",
+    "https://www.keisokuten.jp/products/maker336.html",
+    "https://iijimakiko.co.jp/makers/%E3%83%AF%E3%83%96%E3%83%86%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%82%BA/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10248101510/",
+    "https://www.wabteccorp.com/ja/about-wabtec"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン 株式会社",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://mono.ipros.com/company/detail/2117104/",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://www.keisokuten.jp/products/maker336.html",
+    "https://www.nikkei.com/nkd/company/us/WAB/",
+    "https://www.wabteccorp.com/ja/press-releases?market=&text=&page=15",
+    "https://iijimakiko.co.jp/makers/%E3%83%AF%E3%83%96%E3%83%86%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%82%BA/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10248101510/",
+    "https://toukibo.ai-con.lawyer/search-service/result/3100001038506",
+    "https://www.watec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン 日本 導入",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://mono.ipros.com/company/detail/2117104/",
+    "https://www.wabteccorp.com/ja/press-releases?market=&text=&page=5",
+    "https://www.keisokuten.jp/products/maker336.html",
+    "https://www.nishimura.com/en/experience/work/109346",
+    "https://inspectioneering.com/news/2025-01-14/11405/wabtec-to-acquire-evidents-inspection-technologies-division-for-178-billion",
+    "https://iijimakiko.co.jp/makers/%E3%83%AF%E3%83%96%E3%83%86%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%82%BA/",
+    "https://toukibo.ai-con.lawyer/search-service/result/3100001038506",
+    "https://www.wabteccorp.com/ja/about-wabtec"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://mono.ipros.com/company/detail/2117104/",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://www.keisokuten.jp/products/maker336.html",
+    "https://iijimakiko.co.jp/makers/%E3%83%AF%E3%83%96%E3%83%86%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%82%BA/",
+    "https://toukibo.ai-con.lawyer/search-service/result/3100001038506",
+    "https://www.wabteccorp.com/ja/press-releases?market=&text=&page=15",
+    "https://www.nikkei.com/nkd/company/us/WAB/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10248101510/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン Japan",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://mono.ipros.com/company/detail/2117104/",
+    "https://www.keisokuten.jp/products/maker336.html",
+    "https://www.r-agent.com/company/h3300/",
+    "https://iijimakiko.co.jp/makers/%E3%83%AF%E3%83%96%E3%83%86%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%82%BA/",
+    "https://ims.evidentscientific.com/ja/news/ims-divestiture",
+    "https://www.bizreach.jp/companies/40736/",
+    "https://toukibo.ai-con.lawyer/search-service/result/3100001038506",
+    "https://www.wabteccorp.com/ja/about-wabtec"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン manufacturing customer case study",
+   "results": [
+    "https://www.42-q.com/resources/case-studies/",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "https://www.guidewheel.com/case-studies",
+    "https://us.contec.com/blogs/case-studies?srsltid=AY6E962QIuII6n21IAinwirqQOFcV2AcIQjXZ7QoKF85HbbjfyD6AvFq",
+    "https://otcindustrial.com/case-studies",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.windriver.com/ja/success-stories",
+    "https://www.voxelai.com/customer-stories",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン white label OR reseller OR partner program",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://webinone.com/reseller-program",
+    "https://app.mycompliancereport.com/report?cid=WAB",
+    "https://shareholder.broadridge.com/wab/",
+    "https://www.nishimura.com/ja/experience/work/109346",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://wabstation.wabtec.com/",
+    "https://www.usaspending.gov/recipient/9a68461e-dc41-1714-1219-184cf631db2e-C/latest",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン founded funding employees revenue",
+   "results": [
+    "https://www.bloomberg.com/profile/company/6727:JP",
+    "https://tracxn.com/d/companies/wota/__nBliUeTtXwK8zJStWFN3O1pdqcSRTNRCSQ2ms7cdEFY",
+    "https://pitchbook.com/profiles/company/155589-04",
+    "https://www.moomoo.com/stock/4937-JP/company",
+    "https://en.wikipedia.org/wiki/Wabtec",
+    "https://getlatka.com/companies/wobot.ai",
+    "https://en.waqoo.jp/ir/results/",
+    "https://www.wabteccorp.com/home",
+    "https://www.teahose.com/guides/waabi-valuation",
+    "https://www.stocktitan.net/financials/WAB/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ワブテックコーポレーションジャパン",
+   "results": [
+    "https://note.com/evergreen_cpajp/n/nfbe6b0d6290d",
+    "https://note.com/zhenren63/n/nc704bd4ef449",
+    "https://note.com/scenelive_massu/n/n1d8f8b6598d2",
+    "https://note.com/teraism/n/nbe22c5e806ac",
+    "https://note.com/butamarukabu/n/n466daee67f00",
+    "https://note.com/butamarukabu/n/n015193326977",
+    "https://note.com/saimofusaimo285/n/n2ee59bfe1406",
+    "https://note.com/koziii/n/n1eebc9daecf5?hl=ko",
+    "https://note.com/ocaml/n/n2c027478b941",
+    "https://money.note.com/us-companies/WAB/detail"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ワブテックコーポレーションジャパン",
+   "results": [
+    "https://x.com/WabtecCorp",
+    "https://x.com/WabtecCorp/status/1934589029179179312",
+    "https://x.com/search?q=%24WAB&src=cashtag_click",
+    "https://x.com/WabtecCorp/status/1844338546615947458",
+    "https://x.com/WAB_LIVE",
+    "https://x.com/WabtecCorp/status/1176253394119536641",
+    "https://x.com/hashtag/wabtec",
+    "https://x.com/hashtag/WabtecTransit?src=hashtag_click",
+    "https://x.com/wagojapanltd",
+    "https://x.com/WagoJapanLtd/status/2067118637916229712"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ワブテックコーポレーションジャパン",
+   "results": [
+    "https://jp.linkedin.com/company/wabtec-corporation?trk=public_profile_experience-item_profile-section-card_image-click",
+    "https://www.linkedin.com/company/wabtec-corporation",
+    "https://mx.linkedin.com/company/wabtec-corporation?trk=public_profile_experience-item_profile-section-card_subtitle-click",
+    "https://www.linkedin.com/company/wabtec-corporation/life",
+    "https://fr.linkedin.com/company/wabtec-corporation",
+    "https://www.linkedin.com/company/wabtec-corporation/jobs",
+    "https://cn.linkedin.com/company/wabtec-corporation?trk=public_profile_experience-item_profile-section-card_subtitle-click",
+    "https://www.linkedin.com/posts/wabtec-corporation_wabtecdigitalintelligence-inspectiontechnologies-activity-7345910181223907328-q3OC",
+    "https://www.linkedin.com/company/wab-group",
+    "https://www.linkedin.com/company/wabtec-passenger-transit"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:facebook.com ワブテックコーポレーションジャパン",
+   "results": [
+    "https://www.facebook.com/wabtec/?locale=ja_JP",
+    "https://www.facebook.com/wabtec/videos/our-vision-mission-and-valueswabtec-corporation/2280807845647464/",
+    "https://www.facebook.com/wabtec/photos/",
+    "https://www.facebook.com/wabtec/videos/",
+    "https://www.facebook.com/wabtec/reels/",
+    "https://www.facebook.com/WatcoCompanies/",
+    "https://www.facebook.com/WatcoManufacturingCompany/",
+    "https://www.facebook.com/westcottdesigns/",
+    "https://www.facebook.com/WWBCorporation/photos/",
+    "https://www.facebook.com/westechvac/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン note 社長",
+   "results": [
+    "https://www.wabteccorp.com/ja",
+    "https://note.com/evergreen_cpajp/n/nfbe6b0d6290d",
+    "https://note.com/jtechjapan/n/na01857a4c505",
+    "https://ims.evidentscientific.com/ja/about",
+    "https://note.com/visavis_visit/m/m907aedd5c6eb",
+    "https://www.wabteccorp.com/ja/newsroom/press-releases/wabtec-corporation-appoints-juan-perez-to-the-board-of-directors",
+    "https://www.nikkei.com/nkd/company/us/WAB/finance/",
+    "https://note.jp/n/n4aa81beb4632",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://jp.investing.com/news/company-news/article-93CH-1765931"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ワブテックコーポレーションジャパン X 投稿",
+   "results": [
+    "https://www.wabteccorp.com/ja/press-releases?market=&page=9&text=",
+    "https://x.com/wozniaktokyo/media",
+    "https://www.wabteccorp.com/ja",
+    "https://www.jpcert.or.jp/twitter.html",
+    "https://www.maru-t.co.jp/news/article.php?d=326",
+    "https://www.vertex-grp.co.jp/ja/news/news1296621976259519285.html",
+    "http://twitter.com/search?q=%23WBC",
+    "https://www.youtube.com/watch?v=y_9rC0fFEkA",
+    "https://x.com/HBKOffice/status/2077300030155977182",
+    "https://ims.evidentscientific.com/ja/news/ims-divestiture"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

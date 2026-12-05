@@ -1,0 +1,1350 @@
+{
+ "name": "IDEC株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T13:16:41.487775+00:00",
+ "official_url": "https://us.idec.com/",
+ "identified_by": "search:ddgs:yahoo:IDEC",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Safety & Explosion Protection",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Insights, interviews, product news, use cases, and more",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Upcoming PLC/HMI Training",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "See current PLC/HMI Training Schedule and how to register.",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Product Cross-Reference",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Standards Approved Products",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "As a steadfast supplier to the automotive industry, IDEC combines both its technology achievements and customer experience insights to develop the most reliable products.",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "「IDEC」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "Safety & Explosion Protection",
+    "url": "https://www.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing products and solutions that enhance safety and productivity",
+    "url": "https://www.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Solving customer issues with a wide lineup of compact products that require less wiring and less labor to produce",
+    "url": "https://www.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing optimal solutions to meet customer needs",
+    "url": "https://www.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Table of Contents – Sustainability",
+    "url": "https://www.idec.com/en/company/locate-us",
+    "pass": 3
+   },
+   {
+    "quote": "Recruitment information",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Products and Services",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Products / Services TOP",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing High-Quality Products and Services",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Agriculture and livestock / Food product production",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity improvement",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Support for updating in-house safety standards for industrial robots to promote the introduction of collaborative robots",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Expert support for safety assessment of existing production facilities",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Solution Using Collaborative Robots to Automate Two Processes in Processing Machines",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "we provide the best solution",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "How are the strengths of IDEC products leveraged to solve the issues our customers are facing? Let us show you the value of social contribution through our products as customer feedback.",
+    "url": "https://www.idec.com/en/sustainability/csv/customer-success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Unconventional improvement- Hitachi Construction Machinery-",
+    "url": "https://www.idec.com/en/sustainability/csv/customer-success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Preventing Caught-between Accidents in Aerial Work -Daiwa House Industry-",
+    "url": "https://www.idec.com/en/sustainability/csv/customer-success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Our Manufacturing DX Promotion Case Study - IDEC Factory Solutions Co., Ltd.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study of DX Promotion",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Manufacturing DX Promotion Case Study",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Reducing costs by saving time in the control panel housing manufacturing process",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "When drilling holes in German RITTAL products for control panel enclosures in the past, a lot of time was spent. We first designed the outline and layout with ECAD or AutoCAD,",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "then created a sheet metal development drawing, then had a meeting with a sheet metal processor, adjusted the type of data, creating a dedicated drawing, etc.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "During the process of promoting DX in our company, two main topics were how to reduce such wasteful design labor hours and improve work efficiency.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2020, we introduced EPLAN P8 and Pro Panel, which are integrated electric CAD programs, and we were looking for ways to make design more efficient using them.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "After a warm-up period of about half a year in which we found an appropriate setup,",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "During the warm-up period, parts data was registered accurately at a high level. For the first time, efficient work could be done in this manufacturing process.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Within the ideology behind EPLAN, the normal manufacturing flow is all one process up to the point of working with RITTAL, so how we create and use that data is important.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Not a traditional sheet metal processor",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Rather than submitting to a traditional sheet metal processor, we can now directly submit a processing request based on EPLAN data to RITTAL Japan.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "● Guaranteed quality when drilling holes in the housing of ready-made products",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "(Designers take about 1/2 of their previous time: Procurement managers have reduced their time to zero)",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "● Reduction of processing costs",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "By changing to processing and assembly requests based on EPLAN data from RITTAL Japan, the instruction and communication time was reduced, and quality is guaranteed when drilling holes in the housing of ready-made products (scratches, spattering, etc.).",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "In particular, the time required of designers and procurement managers in the sheet metal processing flow has been greatly reduced (designers take about 1/2 of their previous time and procurement managers have reduced their time to zero), which reduces design labor hours.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, the cost of drilling holes in RITTAL products has been reduced compared to conventional sheet metal processing.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "In summary, it has become possible to improve quality by reducing human error, and costs have been reduced in multiple aspects such as monetary costs, time, labor, and risk of damage.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Factory Solutions is the first control panel manufacturer in Japan to use EPLAN data to unify the process from purchasing to processing RITTAL boxes. Currently, we have a proven track record of operating a linked system between EPLAN and RITTAL, and our technological capabilities and high efficiency have earned us the trust of many customers.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Program | Databricks",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Databricks partnering principles",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "We make data and AI accessible so teams can solve the world’s toughest challenges. Together with our partners, we provide customers with a vibrant ecosystem to assemble best-of-breed solutions addressing their specific needs.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Customers have the freedom to choose the tools that work best for your team through our open ecosystem. Every partner integration is seamless, providing the insights needed to build industry-leading solutions with Databricks and our partners.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Open source is the foundation of our platform. Partners can innovate, collaborate and grow through shared development, seamless integrations and joint go-to-market programs backed by Databricks technical and marketing support.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Security, privacy and trust",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Trust is the cornerstone of every partnership. We safeguard partner data, ensure objective solution evaluations, and uphold ethical, transparent marketing. We use partner data solely to strengthen our ecosystem and drive shared customer success.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Win deals faster and grow your pipeline with priority co-selling access, joint GTM funding, and connections with Databricks sales teams. Leverage new customer incentives and selling support to drive customer success.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Establish your brand as a trusted data and AI partner through joint marketing campaigns, partner success stories, and flagship industry events. Earn recognized certifications and gain public visibility to showcase your expertise and differentiate in the market.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Programs built for how you build",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you consult, integrate, provide data, build applications or partner through cloud platforms, we have a program that fits your model.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Power your customer facing, B2B products with the Databricks Data + AI Platform to drive competitive differentiation, accelerate your time to value and future proof your business",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Progress through the tiers to unlock additional benefits, from enhanced support to executive engagement and early access to product innovation",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by many industries in creating the optimum environment for humans & machines.",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Top Industrial Control & Automation Categories",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Components",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "As a steadfast supplier to the automotive industry, IDEC combines both its technology achievements and customer experience insights to develop the most reliable products.",
+    "url": "https://www.idec.com/en-us",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Components",
+    "url": "https://www.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - IDEC Factory Solutions Co., Ltd.",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Pharmaceutical manufacturing digital transformation solutions",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive / Industrial machinery / Housing equipment",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Support for updating in-house safety standards for industrial robots to promote the introduction of collaborative robots",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "© IDEC FACTORY SOLUTIONS.",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Manufacturing DX Promotion Case Study - IDEC Factory Solutions Co., Ltd.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study of DX Promotion",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Manufacturing DX Promotion Case Study",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Reducing costs by saving time in the control panel housing manufacturing process",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "During the warm-up period, parts data was registered accurately at a high level. For the first time, efficient work could be done in this manufacturing process.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Within the ideology behind EPLAN, the normal manufacturing flow is all one process up to the point of working with RITTAL, so how we create and use that data is important.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Factory Solutions is the first control panel manufacturer in Japan to use EPLAN data to unify the process from purchasing to processing RITTAL boxes. Currently, we have a proven track record of operating a linked system between EPLAN and RITTAL, and our technological capabilities and high efficiency have earned us the trust of many customers.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Join a best-in-class ecosystem of partners delivering transformative data and AI solutions, trusted by 60% of the Fortune 500",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本各地の公衆トイレで活躍する「地上型ソフィール」の制御システムに弊社PLC FC6A形を採用いただきました",
+    "url": "https://mktg.idec.com/ja-jp/iot-case-top",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC(アイデック)株式会社 FA制御機器",
+    "url": "https://www.idec.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "メンバサイトへのログインや各種資料のダウンロード、代理店ポータルサイト、コーポレートサイトについてのご質問とサイトの使い方ガイドを掲載しています",
+    "url": "https://www.idec.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "重量物搬送の負担軽減につながる導入事例のご紹介",
+    "url": "https://www.idec.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "販売代理店を探す | IDEC ロケーターツール",
+    "url": "https://www.idec.com/ja-jp/support/locate-us",
+    "pass": 3
+   },
+   {
+    "quote": "IDECは、産業用制御・安全・オートメーション分野で、長年にわたり日本で培った技術と信頼を基盤に、世界各地で事業を展開しています",
+    "url": "https://www.idec.com/ja-jp/support/locate-us",
+    "pass": 3
+   },
+   {
+    "quote": "© 2026 IDEC株式会社",
+    "url": "https://www.idec.com/ja-jp/support/locate-us",
+    "pass": 3
+   },
+   {
+    "quote": "「IDEC」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "代理店・取扱店の登録、",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "「IDEC」の代理店・取扱店：368件",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒180-0006 東京都武蔵野市中町1-4-1 香月ビル 4F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒171-0022 東京都豊島区南池袋1-16-15 ダイヤゲート池袋 8F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒101-0021 東京都千代田区外神田2-9-10",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒144-0056 東京都大田区西六郷4-21-5",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒556-0005 大阪府大阪市浪速区日本橋4-8-4",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒106-0044 東京都港区東麻布3-3-2",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒153-0042 東京都目黒区青葉台2-17-12",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0061 東京都中央区銀座7-7-11",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒101-0021 東京都千代田区外神田2-2-3 住友不動産御茶ノ水ビル",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒171-0052 東京都豊島区南長崎5-7-6",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒556-0004 大阪府大阪市浪速区日本橋西1-6-17",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒108-0014 東京都港区芝5-36-7 三田ベルジュビル 18F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0032 東京都中央区八丁堀4-1-4 八丁堀中央ビル",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒158-0097 東京都世田谷区用賀4-5-11",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒556-0004 大阪府大阪市浪速区日本橋西2-4-5",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒135-0004 東京都江東区森下3-4-14 長濱ビルディング 1F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒103-0023 東京都中央区日本橋本町3-9-4",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒113-0033 東京都文京区本郷3-13-2 富士電業ビル",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒101-0047 東京都千代田区内神田1-12-14 ライト本社ビル",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒101-0021 東京都千代田区外神田2-15-10",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒110-0003 東京都台東区根岸2-18-7",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "〒111-0053 東京都台東区浅草橋3-23-4",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC（アイデック）株式会社 代理店｜タカギコネクト｜制御機器、電子機器、IoTプロダクツの専門商社",
+    "url": "https://www.takagi-c.com/maker/idec.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本全国に営業所があり、海外については香港および上海に拠点がある",
+    "url": "https://www.takagi-c.com/maker/idec.html",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC was founded in 1945 as Izumi Shokai in Japan and celebrated its 80th anniversary in 2025.",
+    "url": "https://www.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2-6-64, Nishimiyahara, Yodogawa-Ku, Osaka City, Osaka, 532-0004, Japan",
+    "url": "https://www.idec.com/en/company/locate-us",
+    "pass": 3
+   },
+   {
+    "quote": "[Head Office] 491-0074, Higashishima-cho, Ichinomiya-shi, Aichi JAPAN",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Rather than submitting to a traditional sheet metal processor, we can now directly submit a processing request based on EPLAN data to RITTAL Japan.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "By changing to processing and assembly requests based on EPLAN data from RITTAL Japan, the instruction and communication time was reduced, and quality is guaranteed when drilling holes in the housing of ready-made products (scratches, spattering, etc.).",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Factory Solutions is the first control panel manufacturer in Japan to use EPLAN data to unify the process from purchasing to processing RITTAL boxes. Currently, we have a proven track record of operating a linked system between EPLAN and RITTAL, and our technological capabilities and high efficiency have earned us the trust of many customers.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "IDEC - Wikipedia — IDEC株式会社 （アイデック、 英: IDEC Corporation）は、ファクトリーオートメーション分野を中心とした制御機器の総合メーカーとして、1945年の創業以来、制御技術や安全技術を核とする、人と機械をつなぐHMI（Human-Machine Interface）を中心とした多様な製品を ...",
+    "url": "https://ja.wikipedia.org/wiki/IDEC",
+    "pass": 3
+   },
+   {
+    "quote": "ソリューション | IDEC 日本 — IDECは、それぞれの産業分野で製品・サービスによるソリューションで、生産現場でのお悩みに貢献します。 グローバルに展開するネットワークによって、お客様の効率的な生産活動を支援します。",
+    "url": "https://www.idec.com/ja-jp/solutions",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | IoT - IDEC — IDEC株式会社のIoT製品の導入事例をご紹介します。PLCの事例ではプログラマブルコントローラFC6A形を使用しています。",
+    "url": "https://mktg.idec.com/ja-jp/iot-case-top",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC (アイデック)株式会社 FA制御機器 — 台車を電動アシスト化して重量物搬送をサポートする、アシストホイールドライブ。 最大の特長は、 AWD1台で最大搬送重量 1,000 kgを搬送 できること。 実際にご活用いただいている企業様の 導入事例 をご紹介します。",
+    "url": "https://www.idec.com/ja-jp",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC株式会社様の導入事例｜イントラマート — イントラマートは、ローコード開発＆業務プロセスのデジタル化・オートメーション化で柔軟な働き方と圧倒的な生産性を実現します。 国内外の著名企業を中心に8,900社以上のお客様に導入されています。",
+    "url": "https://www.intra-mart.jp/case-study/006481-01.html",
+    "pass": 3
+   },
+   {
+    "quote": "販売代理店を探す | IDEC ロケーターツール — 国内の事業所やグループ会社や海外拠点の各住所、販売代理店を掲載しています。お近くの IDEC 認定パートナーを検索し、製品の在庫状況や現地サポートをご確認ください。",
+    "url": "https://www.idec.com/ja-jp/support/locate-us",
+    "pass": 3
+   },
+   {
+    "quote": "「IDEC」の代理店・取扱店 - indexPro — indexProが提供する、代理店検索サイトです。「IDEC」の製品を取り扱っている代理店・取扱店の情報をご提供します。",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "pass": 3
+   },
+   {
+    "quote": "「IDEC」の代理店356社 注目ランキング【2026年】| Metoree — IDECの代理店を全国356社 (東和電子、 北川電機商会、 三光社、 エビス商会、 テックトレーディング、 轍産業、 新田電材、 特電、 石田電業社、 サン電子、 サカエ電機、 浜田電機、 森松産業、 伊藤信産業、 ガスマシンツール等) 掲載中。実際の口コミ・ランキング・評価から比較・お選び ...",
+    "url": "https://metoree.com/companies/30440/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC（アイデック）株式会社 代理店｜タカギコネクト｜制御機器、電子... — タカギコネクトはIDEC（アイデック）株式会社の正規代理店です。IDEC（アイデック）の押しボタンスイッチや照光スイッチ、表示機などのHMIソリューション、盤内機器ソリューション、オートメーションソリューション、安全・防爆ソリューション、システム、その他機器の製造、販売はタカギ ...",
+    "url": "https://www.takagi-c.com/maker/idec.html",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC・IDEC代理店・部品一覧・日本代理店 - FindIC.jp — Aug 11, 2025 · IDEC日本代理店・販売代理店、IDEC会社電子部品のラインアップ一覧、とIDEC RJ2S-CL-D24,SH2B-05,SY4S-05等。IDEC電子パーツの検索・選択・調達。",
+    "url": "https://jp.findic.com/manufacturer/idec-VnXKZvJLr.html",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Corporation - Wikipedia — IDEC Corporation, formerly IDEC Izumi Corporation, is a Japanese manufacturer of automation and control products. The company was founded in Osaka by Tsuneo Funaki in 1945, [1] and it became a company organization in 1947.",
+    "url": "https://en.wikipedia.org/wiki/IDEC_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Corporation — IDEC was founded in 1945 as Izumi Shokai in Japan and celebrated its 80th anniversary in 2025. IDEC creates the optimum environment for humans and machines, and achieves safety, ANSHIN, and well-being for people around the world. IDEC Group will accelerate our efforts to transform into a truly global company and achieve sustainable growth.",
+    "url": "https://www.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC(アイデック)株式会社 FA制御機器 — IDECは、産業用制御・安全・オートメーション分野で、長年にわたり日本で培った技術と信頼を基盤に、世界各地で事業を展開しています。 革新的な製品とソリューションを通じて、製造現場の生産性と安全性の向上に貢献し、人と社会の豊かな未来を支えます。 業界をリードするスイッチ、安全機器、制御機器については、IDEC 株式会社のWebサイトをご覧ください。 IDEC株式会社は、世界のものづくりの現場における、安全・安心・ウェルビーイングの実現を目指しています。",
+    "url": "https://jp.idec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Global Network | IDEC Corporation — Use our distributor locator to find authorized IDEC partners near you for product availability and local support.",
+    "url": "https://www.idec.com/en/company/locate-us",
+    "pass": 3
+   },
+   {
+    "quote": "IDECH Corporation — Apr 20, 2026 · Under the slogan of “Mowing Revolution,” IDECH is committed to technological innovation and product development of mowing tools. Our attachments are unique products designed for safety and convenience in greening management, and are developed and manufactured using the most appropriate equipment.",
+    "url": "https://idech.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - IDEC Factory Solutions Co., Ltd. — Contact Us According to customer's request, we provide the best solution Tel 0586-73-8300 (Main) Weekdays 9:00 to 17:00 Mail: Click here for inquiries by email",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories | IDEC Corporation — How are the strengths of IDEC products leveraged to solve the issues our customers are facing? Let us show you the value of social contribution through our products as customer feedback.",
+    "url": "https://www.idec.com/en/sustainability/csv/customer-success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How IDEC Uses Software & Services — Explore case studies featuring IDEC as the customer — learn how vendors and partners helped IDEC solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/idec",
+    "pass": 3
+   },
+   {
+    "quote": "Our Manufacturing DX Promotion Case Study - IDEC Factory ... — During the warm-up period, parts data was registered accurately at a high level. For the first time, efficient work could be done in this manufacturing process. On the contrary, when we did not take the time to do that, we realized all over again that DX for control panels was difficult.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Blog | IDEC USA — 3 days ago · A monthly newsletter from the IDEC EMEA team. Clear visibility during production and comfortable lighting during maintenance require different levels of illumination. Discover how IDEC helped a European customer meet both needs by integrating the LF3D LED illumination unit into their CNC machine.",
+    "url": "https://www.idec.com/en-us/blog",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Annual Reports | Explore Our Operations — Read through IDEC Annual reports to understand IDEC’s operations and contributions to the interior design industry.",
+    "url": "https://idec.org/about/idec-annual-reports/",
+    "pass": 3
+   },
+   {
+    "quote": "Idec – Financial Footprint & Growth Factors – 2026 — Discover Idec's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/idec",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe IDEC – Valuation, Revenue & Market Scope – 2026 — Discover Groupe IDEC's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/groupe-idec",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe IDEC Revenue, Funding & Valuation - prospeo.ioFinancial Results | IDEC CorporationIDEC Displays Revenue, Funding & Valuation - prospeo.ioInvestor Relations | IDEC Corporation — Funding Data Explore Groupe IDEC 's funding history, including investment rounds, total capital raised, and key backers. Home Investor Relations Financial Results IR Library Financial Results Integrated Report (IDEC ",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Results | IDEC Corporation — Home Investor Relations Financial Results IR Library Financial Results Integrated Report (IDEC Report)",
+    "url": "https://www.idec.com/en/ir/financial-results",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Click here for inquiries by email",
+    "url": "https://en.idec-fs.com/solution/",
+    "pass": 3
+   },
+   {
+    "quote": "Program news is communicated via newsletters, webinars and direct emails. For questions, contact the Databricks Partner team at",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "partners@databricks.com",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Registering consultants for certifications using company email",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "For additional support, email",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "it became possible to automatically create a drawing of where to drill holes just by arranging various control devices on an outline drawing on EPLAN.",
+    "url": "https://en.idec-fs.com/dx/",
+    "pass": 3
+   },
+   {
+    "quote": "Join a best-in-class ecosystem of partners delivering transformative data and AI solutions, trusted by 60% of the Fortune 500",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "First-earned tier for partners showing initial commitment and success through baseline performance, revenue generation, certified team building and unlocking core financial incentive program eligibility",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Reserved for partners with proven practices, certified professionals, customer success stories, substantial revenue influence, at least one Brickbuilder specialization, published solutions and assigned partner managers",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Submitting use cases, recording joint customers and tracking sourced revenue through the Partner Portal",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Build, innovate and win alongside the data intelligence leader that the Fortune 500 trust",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe IDEC Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Groupe IDEC",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Groupe IDEC?",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Groupe IDEC generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Groupe IDEC have?",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner Program | Databricks",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Establish your brand as a trusted data and AI partner through joint marketing campaigns, partner success stories, and flagship industry events. Earn recognized certifications and gain public visibility to showcase your expertise and differentiate in the market.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Ready to become a partner?",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Review the four partner programs and select the one that aligns with your business model and capabilities",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "Which partner program should I apply for?",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "partner program comparison chart",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   },
+   {
+    "quote": "above for a detailed comparison of our partner programs.",
+    "url": "https://www.databricks.com/partners/partner-program",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "IDEC (@IDECWEB) / X The IDEC website is now open for the 2021-22 school year. You may now start updating your site registry, use the Random Sample Selector, create a price quote, and more.",
+    "url": "https://x.com/IDECWEB",
+    "pass": 3
+   },
+   {
+    "quote": "iDEC (@iDEC2026) / Posts / X The iDEC Festival is happening this weekend at the University of Cambridge! Over 200 participants from around the world will present their exciting projects — can’t wait to see what surprises they bring! 🔬🌍",
+    "url": "https://x.com/iDEC2026",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC SPORT Racing (@IDECSportRacing) / X IDEC SPORT is pleased to announce its partnership with OnTime for the 2025 season. A logistics specialist with a presence in three countries, including Spain and Portugal – two destinations on IDEC SPORT’s program.",
+    "url": "https://x.com/IDECSportRacing",
+    "pass": 3
+   },
+   {
+    "quote": "Keith Idec (@Idecboxing) / X The Idec Index: Haney-Garcia Rematch Is The Fight To Make Next | The Ring From ringmagazine.com 1 1",
+    "url": "https://x.com/Idecboxing",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "IDEC Corporation - Global Headquarters | LinkedIn IDEC is constantly working to become a global leader in industrial automation and safety control solutions. The Group operates in the US and Canada, EMEA, APAC, India, and China.",
+    "url": "https://www.linkedin.com/company/ideccorporation",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC USA - LinkedIn A global manufacturer with locations throughout Asia, North and South America, and Europe, IDEC Corporation has provided reliable automation, control and safety products worldwide for over seven...",
+    "url": "https://www.linkedin.com/company/idec",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Corporation - Global Headquarters | LinkedIn IDEC Corporation was founded in 1945 and is listed with the Tokyo Stock Exchange with the headquarters located in Osaka Japan. IDEC designs, manufactures and markets control automation products...",
+    "url": "https://jp.linkedin.com/company/ideccorporation",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Corporation - Global Headquarters | LinkedIn IDEC is constantly working to become a global leader in industrial automation and safety control solutions. The Group operates in the US and Canada, EMEA, APAC, India, and China.",
+    "url": "https://in.linkedin.com/company/ideccorporation",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "IDEC Corporation | Sunnyvale CA - FacebookInterior Design Educators Council / IDEC | Chicago IL - FacebookIdec - Instituto Brasileiro de Defesa do ConsumidorIDEC Elevator Products | Riviera Beach FL - FacebookInnovative Design & Engineering Consultancy | Lahore - FacebookPusat Pembangunan Maklumat dan Komunikasi - IDECIDEC | San Pedro Sula - Facebook May 23, 2019 · IDEC micro PLCs offer powerful f",
+    "url": "https://www.facebook.com/IDECUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "Interior Design Educators Council / IDEC | Chicago IL - FacebookIdec - Instituto Brasileiro de Defesa do ConsumidorIDEC Elevator Products | Riviera Beach FL - FacebookInnovative Design & Engineering Consultancy | Lahore - FacebookPusat Pembangunan Maklumat dan Komunikasi - IDECIDEC | San Pedro Sula - Facebook Aug 5, 2026 · Hear from our dynamic keynote speaker, Colin M. Gray, PhD, Associate Profes",
+    "url": "https://www.facebook.com/idecorg/",
+    "pass": 3
+   },
+   {
+    "quote": "Idec - Instituto Brasileiro de Defesa do ConsumidorIDEC Elevator Products | Riviera Beach FL - FacebookInnovative Design & Engineering Consultancy | Lahore - FacebookPusat Pembangunan Maklumat dan Komunikasi - IDECIDEC | San Pedro Sula - Facebook 1 day ago · No Idec, pesquisamos, denunciamos e cobramos avanços por um consumo que proteja de verdade nossa saúde e o meio ambiente. Fazemos isso com in",
+    "url": "https://www.facebook.com/idecbr/",
+    "pass": 3
+   },
+   {
+    "quote": "IDEC Elevator Products | Riviera Beach FL - FacebookInnovative Design & Engineering Consultancy | Lahore - FacebookPusat Pembangunan Maklumat dan Komunikasi - IDECIDEC | San Pedro Sula - Facebook At IDEC Elevator Products, we take pride in delivering products that combine durability, precision, and clean design to help bring every project together seamlessly. Sep 24, 2026 · We’re expanding our tea",
+    "url": "https://www.facebook.com/idecelevatorproducts/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.idec.com/en-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/IDEC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idec.com/ja-jp/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mktg.idec.com/ja-jp/iot-case-top",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idec.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idec.com/ja-jp/support/locate-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/30440/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.takagi-c.com/maker/idec.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IDEC_Corporation",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idec.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idec.com/en/company/locate-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.idec-fs.com/solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idec.com/en/sustainability/csv/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/idec",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.idec-fs.com/dx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idec.org/about/idec-annual-reports/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/idec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/groupe-idec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/groupe-idec-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/IDECWEB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iDEC2026",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IDECSportRacing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Idecboxing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ideccorporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/idec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/ideccorporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/ideccorporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IDECUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/idecorg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/idecbr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/idecelevatorproducts/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IDEC",
+   "results": [
+    "https://grokipedia.com/page/instituto_de_ciencias",
+    "https://ja.wikipedia.org/wiki/IDEC",
+    "https://us.idec.com/",
+    "https://www.idec.com/",
+    "https://www.idec.com/en-us/industrial-components/relays-timers/relays",
+    "https://idec.org/about/idec-communities/",
+    "https://www.idecindia.com/",
+    "https://idec.org/",
+    "https://idec.illinois.gov/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "IDEC 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/IDEC",
+    "https://www.idec.com/ja-jp/solutions",
+    "https://mktg.idec.com/ja-jp/iot-case-top",
+    "https://www.idec.com/ja-jp",
+    "https://www.intra-mart.jp/case-study/006481-01.html",
+    "https://idec-fs.com/casestudy/",
+    "https://ias.co.jp/products/idec"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IDEC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.idec.com/ja-jp/support/locate-us",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=254",
+    "https://metoree.com/companies/30440/distributors/",
+    "https://www.takagi-c.com/maker/idec.html",
+    "https://jp.findic.com/manufacturer/idec-VnXKZvJLr.html",
+    "https://idec-fs.com/partner_category/sales-partner/",
+    "https://www.idec.com/ja-jp/locate-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IDEC Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/IDEC_Corporation",
+    "https://www.idec.com/",
+    "https://jp.idec.com/",
+    "https://www.idec.com/en/company/locate-us",
+    "https://idech.co.jp/en/",
+    "https://jp.digitalcatalog.idec.com/",
+    "https://www.idec-fs.com/en/profile/outline/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IDEC manufacturing customer case study",
+   "results": [
+    "https://en.idec-fs.com/solution/",
+    "https://www.idec.com/en/sustainability/csv/customer-success-stories",
+    "https://www.casestudies.com/customer/idec",
+    "https://en.idec-fs.com/dx/",
+    "https://www.idec.com/en-us/blog",
+    "https://www.casestudies.com/company/stratasys/case-study/idec-cuts-preform-tool-production-to-60-hours-and-saves-67-with-stratasys",
+    "https://mktg.idec.com/en/ew1a-assist-wheel-drive-case-study-1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IDEC white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IDEC founded funding employees revenue",
+   "results": [
+    "https://idec.org/about/idec-annual-reports/",
+    "https://compworth.com/company/idec",
+    "https://compworth.com/company/groupe-idec",
+    "https://prospeo.io/c/groupe-idec-revenue",
+    "https://www.idec.com/en/ir/financial-results",
+    "https://prospeo.io/c/idec-displays-revenue",
+    "https://www.idec.com/en/ir"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com IDEC",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com IDEC",
+   "results": [
+    "https://x.com/IDECWEB",
+    "https://x.com/iDEC2026",
+    "https://x.com/IDECSportRacing",
+    "https://x.com/Idecboxing",
+    "https://x.com/sdawkminn",
+    "https://x.com/idecdisplays",
+    "https://x.com/Idecboxing/status/2128938353026330855"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com IDEC",
+   "results": [
+    "https://www.linkedin.com/company/ideccorporation",
+    "https://www.linkedin.com/company/idec",
+    "https://jp.linkedin.com/company/ideccorporation",
+    "https://in.linkedin.com/company/ideccorporation",
+    "https://jp.linkedin.com/company/idec",
+    "https://br.linkedin.com/company/idecbr",
+    "https://pk.linkedin.com/company/idec-in"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com IDEC",
+   "results": [
+    "https://www.facebook.com/IDECUSA/",
+    "https://www.facebook.com/idecorg/",
+    "https://www.facebook.com/idecbr/",
+    "https://www.facebook.com/idecelevatorproducts/",
+    "https://www.facebook.com/innovative.idec/",
+    "https://www.facebook.com/IDECuniputra/",
+    "https://www.facebook.com/IDECHN/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IDEC note 社長",
+   "results": [
+    "https://www.idec.com/en/company/management",
+    "https://www.idec.com/ja/company/management",
+    "https://the-shashi.com/tse/6652/executives/",
+    "https://kigyo-scope.jp/company/6652/ceo/",
+    "https://shachojp.com/p/idec",
+    "https://the-shashi.com/tse/6652/ceo/",
+    "https://irbank.net/E01951/officer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IDEC X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）"
+ }
+}

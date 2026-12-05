@@ -1,0 +1,843 @@
+{
+ "name": "FRÖMAG",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T13:35:43.624076+00:00",
+ "official_url": "https://froemag.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "froemag | Nutenziehmaschinen I Innenprofilieren I Maschinenfabrik FRÖMAG I FROEMAG",
+    "url": "https://froemag.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Um den höchsten Ansprüchen unserer Kunden gerecht zu werden, gibt es für FRÖMAG nur Eines: »Qualität«. Das ist und bleibt unser Credo, an dem wir auch zukünftig festhalten werden.",
+    "url": "https://froemag.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die sprichwörtliche FRÖMAG Wirtschaftlichkeit erreichen wir durch elektromechanische Antriebe, kurze Rüstzeiten, hohe Energieeffizienz, benutzerfreundliche Bedienung und höchste Präzision.",
+    "url": "https://froemag.de/",
+    "pass": 1
+   },
+   {
+    "quote": "FRÖMAG entwickelt, produziert und vertreibt Nutenzieh- und Stoßmaschinen sowie Räummaschinen für höchste Anforderungen.",
+    "url": "https://froemag.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Unternehmen ist mittlerweile mehr als 70 Jahre als Maschinenbau-Unternehmen am Standort Fröndenberg an der Ruhr tätig. Hier entwickeln und produzieren wir CNC-gesteuerte Werkzeugmaschinen zum Nutenziehen, Stoßen und Räumen.",
+    "url": "https://froemag.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bauen Maschinen, die für einfache Inbetriebnahme, schnelle Einrichtung und höchste Wirtschaftlichkeit ausgelegt sind. Maschinen, die seit Jahrzehnten verlässlich arbeiten, belegen unseren Qualitätsanspruch.",
+    "url": "https://froemag.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nachhaltigkeit ist nicht nur das Ergebnis von Innovation und Qualität, es ist auch ein FRÖMAG-Konstruktionsprinzip. Schon bei der Entwicklung neuer Produkte achten wir auf ressourcenschonende und umweltverträgliche Produktion. Hierzu zählen die Minimierung von Emissionen und Energieverbrauch sowie die Anwendung umweltverträglicher Fertigungsverfahren.",
+    "url": "https://froemag.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Keyseating and profiling machines",
+    "url": "https://www.directindustry.com/prod/froemag-11961.html",
+    "pass": 3
+   },
+   {
+    "quote": "Compare up to 10 products",
+    "url": "https://www.directindustry.com/prod/froemag-11961.html",
+    "pass": 3
+   },
+   {
+    "quote": "MINITOOL PRESENTATION",
+    "url": "https://www.revtool.eu/ja/utensili-per-scanalatrici/froemag.html",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "5 Products / 9 categories",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "The company has now been operating for more than 70 years as a mechanical engineering company at Fröndenberg an der Ruhr. Here we develop and produce CNC-controlled machine tools for keyseating, slotting and broaching.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "We build machines designed for easy commissioning, fast set-up and maximum efficiency. Machines that have been operating reliably for decades are proof of our quality standards.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Sustainability is not only the result of innovation and quality, it is also a FRÖMAG design principle. Even during the development of new products, we pay attention to resource-saving and environmentally compatible production. These include minimizing emissions and energy consumption and using environmentally compatible manufacturing processes.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "We are a medium-sized, family-owned company. Our actions are aligned with medium- and long-term goals. The competence and experience of our employees is the basis for successful operation in the market. That is why we place the greatest value on training and promotion.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalization, new communication technologies and technical development demand continuous training to maintain our leading position. This is a challenge that we face every day at FRÖMAG.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Gain new freedom for better design of complex products | Solid Edge",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Gain new freedom for better design of complex products",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Fast and flexible design of keyseating, slotting, profiling and broaching machines using Solid Edge with synchronous technology",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Mid-sized mechanical engineering company gains new freedom for better design of complex product lines",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision, reliability and efficiency",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Since its establishment in 1950, Maschinenfabrik FRÖMAG (FRÖMAG), located in Fröndenberg, has been developing and producing keyseating, slotting, profiling and broaching machines to exacting standards and specifications. Approximately 50 employees supply individual solutions to the company’s target industries, including drive and conveying technology, pump and valve manufacturing and wind energy.",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Complete product development portfolio",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Food Processing Equipment",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "(Cyprus, Guernsey, Jersey, Liechtenstein, Luxembourg, Malta, Monaco)",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "Sh. Bashkëveprim Reciprok",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "Premium plans starting from",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "Insolvency proceedings update",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "A dossier provides comprehensive company details as a PDF, together",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "have errors, and is provided on an \"as is\" basis with no guarantees of",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "Printing is only available to North Data premium service",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "froemag | Nutenziehmaschinen I Innenprofilieren I Maschinenfabrik FRÖMAG I FROEMAG",
+    "url": "https://froemag.de/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FRÖMAG: Machine-tools - DirectIndustry — Discover all the products from FRÖMAG and see a list of their distributors. Contact the manufacturer directly for a quote.",
+    "url": "https://www.directindustry.com/prod/froemag-11961.html",
+    "pass": 3
+   },
+   {
+    "quote": "Rev Broaching Tool - FRÖMAG — REV s.r.l. unipersonale - Via Carpi Ravarino, 158 - 41019 Soliera (MO) - Italy - VAT 番号 IT02542120361 - プライバシーポリシ - -クッキーポリシー",
+    "url": "https://www.revtool.eu/ja/utensili-per-scanalatrici/froemag.html",
+    "pass": 3
+   },
+   {
+    "quote": "機械工具メーカーFRÖMAG社は、2Dから3Dへと開発プロセスの変換の最初... — Jul 29, 2015 · 日本のお客様のご意見で追加された新機能もあり、設計 用のCADツールに匹敵するようなモデリング能力を実 現しています。 FEMAP v12 新機能｜インターメッシュジャパン株式会社 7y · Public 2019年2月4日より、オフィスが移転いたしました。 【新住所】 〒651-0084",
+    "url": "https://www.facebook.com/intermesh/posts/903874096326929/",
+    "pass": 3
+   },
+   {
+    "quote": "froemag | Nutenziehmaschinen I Innenprofilieren I ... — Maschinenfabrik FRÖMAG GmbH & Co. KG ... 58730 Fröndenberg Deutschland Tel.: +49 2373-7560 Fax: +49 2373-75633 info@froemag.com Werkzeuge Retrofit Gebrauchtmaschinen Lohnfertigung QM AGB Impressum Datenschutz Mitts & Merrill © Maschinenfabrik FRÖMAG GmbH & Co. KG, 2025",
+    "url": "https://froemag.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Maschinenfabrik FRÖMAG — FRÖMAG electromechanical vertical internal broaching machines FSR, guarantee high efficiency and low production cost due to their special design. The pull bridge of the machine is designed to accept broach holders according to the different standards.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "FRÖMAG: Machine-tools - DirectIndustry — Prices are indicative only and may vary by country, with changes to the cost of raw materials and exchange rates. Discover all the products from FRÖMAG and see a list of their distributors. Contact the manufacturer directly for a quote.",
+    "url": "https://www.directindustry.com/prod/froemag-11961.html",
+    "pass": 3
+   },
+   {
+    "quote": "Rev Broaching Tool - FRÖMAG — アシスタンスが必要ですか？",
+    "url": "https://www.revtool.eu/ja/utensili-per-scanalatrici/froemag.html",
+    "pass": 3
+   },
+   {
+    "quote": "Rev Broaching Tool - FRÖMAG — NEED HELP?",
+    "url": "https://www.revtool.eu/en/tools-for-keyseater-machine/froemag.html",
+    "pass": 3
+   },
+   {
+    "quote": "FRÖMAG - Customer Case Study — FRÖMAG partnered with Siemens PLM to solve key challenges. \"FRÖMAG - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/siemens-plm/case-study/fromag-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: FRÖMAG achieves faster, more flexible design of ... — This provided the company with a fast and flexible design environment. The results included gaining new freedom for better design of its complex product lines, ensuring the long-term deliverability of spare parts, and maintaining its leading position in the world market. View this case study…",
+    "url": "https://www.casestudies.com/company/solid-edge/case-study/fromag-converts-75000-legacy-records-with-solid-edge",
+    "pass": 3
+   },
+   {
+    "quote": "Machines and procedures | froemag — When machining a four-cylinder crank case, one slotting unit is stopped so that only eight tools are in circuit. See the basic technical procedures of the original FRÖMAG machines.",
+    "url": "https://froemag.de/machines/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Frömag GmbH, Fröndenberg, Germany - North Data — The visualizations for \"Maschinenfabrik Frömag GmbH, Fröndenberg, Germany\" are provided by North Data and may be reused under the terms of the Creative Commons CC-BY license.",
+    "url": "https://www.northdata.com/Maschinenfabrik+Frömag+GmbH,+Fröndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Frömag GmbH & Co. KG:Financial,Market Cap ... — Discovery Company profile page for Maschinenfabrik Frömag GmbH & Co. KG including technical research,competitor monitor,market trends,company profile& stock symbol",
+    "url": "https://discovery.patsnap.com/company/maschinenfabrik-fromag/financial/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded Revenue, Funding & Valuation - prospeo.ioMaschinenfabrik Frömag GmbH & Co. KG, Fröndenberg, GermanyMaschinenfabrik Frömag GmbH & Co. KG - ImplisenseFRÖMAG - Overview, News & Competitors | ZoomInfo.com — Founded generates an estimated annual revenue of $2,823,315. This revenue figure reflects the company's market position and business performance in its industry. Feb 19, 2025 · For this com",
+    "url": "https://prospeo.io/c/founded-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Frömag GmbH & Co. KG, Fröndenberg, Germany — Feb 19, 2025 · For this company, Earnings numbers are only available to our premium service subscribers. For this company, Revenue numbers are only available to our premium service subscribers. For this company, Employees numbers are only available to our premium service subscribers. → Maschinenfabrik Frömag …",
+    "url": "https://www.northdata.com/Maschinenfabrik+Frömag+GmbH+&+Co·+KG,+Fröndenberg/Amtsgericht+Hamm+HRA+2218",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Sustainability is not only the result of innovation and quality, it is also a FRÖMAG design principle. Even during the development of new products, we pay attention to resource-saving and environmentally compatible production. These include minimizing emissions and energy consumption and using environmentally compatible manufacturing processes.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "« From concept to manufacturing two to three times faster",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Since its establishment in 1950, Maschinenfabrik FRÖMAG (FRÖMAG), located in Fröndenberg, has been developing and producing keyseating, slotting, profiling and broaching machines to exacting standards and specifications. Approximately 50 employees supply individual solutions to the company’s target industries, including drive and conveying technology, pump and valve manufacturing and wind energy.",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Computer-Aided Manufacturing",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Supply Chain",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Supply Chain",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Food Processing Equipment",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Marine Craft & Equipment Manufacturing",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "Plastics Component Manufacturing",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   },
+   {
+    "quote": "UK standard industrial classification of economic activities (",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   },
+   {
+    "quote": "International Standard Industrial Classification (United Nations industry classification system) (",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We are a medium-sized, family-owned company. Our actions are aligned with medium- and long-term goals. The competence and experience of our employees is the basis for successful operation in the market. That is why we place the greatest value on training and promotion.",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Since its establishment in 1950, Maschinenfabrik FRÖMAG (FRÖMAG), located in Fröndenberg, has been developing and producing keyseating, slotting, profiling and broaching machines to exacting standards and specifications. Approximately 50 employees supply individual solutions to the company’s target industries, including drive and conveying technology, pump and valve manufacturing and wind energy.",
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Email notifications for new publications, people, addresses",
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Maschinenfabrik FRÖMAG GmbH & Co. KG - LinkedIn Maschinenfabrik FRÖMAG GmbH & Co. KG | 299 followers on LinkedIn. Innovation, quality and sustainability: We build CNC-machines for keyseating, profiling and broaching. | We produce machines ...",
+    "url": "https://www.linkedin.com/company/froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Schultheis – Managing Director bei Maschinenfabrik ...Maschinenfabrik FRÖMAG GmbH & Co. KG’s Post - LinkedInSabine Beyer – Vertrieb bei Maschinenfabrik FRÖMAG GmbH & Co ...Maschinenfabrik FRÖMAG GmbH & Co. KG på LinkedIn: # ...#emo #froemag #thisishowedoit | Maschinenfabrik FRÖMAG GmbH ...FRÖMAG ist seit mehr als 70 Jahre als Maschinenbau ... Managing Director bei Maschinenfabrik FRÖMAG Gm",
+    "url": "https://de.linkedin.com/in/michael-schultheis-froemag",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik FRÖMAG GmbH & Co. KG’s Post - LinkedIn Frömag keyseating set new standards in the manufacturing industry with their servo drives, sturdy design, longevity, and remote maintenance capabilities.",
+    "url": "https://www.linkedin.com/posts/froemag_handmethatkeyseater-froemag-mittsandmerril-activity-7174833311914041345-8GhC",
+    "pass": 3
+   },
+   {
+    "quote": "Sabine Beyer – Vertrieb bei Maschinenfabrik FRÖMAG GmbH & Co ...Maschinenfabrik FRÖMAG GmbH & Co. KG på LinkedIn: # ...#emo #froemag #thisishowedoit | Maschinenfabrik FRÖMAG GmbH ...FRÖMAG ist seit mehr als 70 Jahre als Maschinenbau ... Vertrieb bei Maschinenfabrik FRÖMAG GmbH & Co. KG · Berufserfahrung: Maschinenfabrik FRÖMAG GmbH & Co. KG · Standort: Fröndenberg/Ruhr · 98 Kontakte auf LinkedIn. ",
+    "url": "https://de.linkedin.com/in/sabine-beyer-036441194",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Maschinenfabrik Frömag GmbH & Co.KG | Fröndenberg - FacebookFrömag GmbH & Co. KG - FacebookUnlock the universe of precision with our advanced keyseating ...Perfect Quality... - Maschinenfabrik Frömag GmbH & Co.KGThe Superiority of Frömag Machines in KeyseatingFrömag ...Frömag Maschinenfabrik - FacebookReady to slice and dice with precision? Just like a sushi ... Jul 11, 2025 · Longevity for Long-T",
+    "url": "https://www.facebook.com/maschinenfabrik.froemag/",
+    "pass": 3
+   },
+   {
+    "quote": "Frömag GmbH & Co. KG - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Frömag-GmbH-Co-KG-1560348357539106/",
+    "pass": 3
+   },
+   {
+    "quote": "Perfect Quality... - Maschinenfabrik Frömag GmbH & Co.KG Experience Perfection in Motion! | Perfect Quality Perfect Integration Perfect Workflow FROEMAG Broaching machines #worldofbroaching #keyseating #3d #cnc #perfect #integration #magic #look | By Maschinenfabrik Frömag GmbH & Co.KG",
+    "url": "https://www.facebook.com/maschinenfabrik.froemag/posts/perfect-qualityperfect-integrationperfect-workflowfroemag-broaching-machinesworl/122121368780012522/",
+    "pass": 3
+   },
+   {
+    "quote": "The Superiority of Frömag Machines in KeyseatingFrömag ... Longevity for Long-Term Investments:Frömag places great emphasis on the longevity of its keyseating machines. By using high-quality materials and careful manufacturing, these machines are designed to function reliably even under challenging conditions for years to come.",
+    "url": "https://www.facebook.com/maschinenfabrik.froemag/videos/the-superiority-of-frömag-machines-in-keyseatingfrömag-keyseating-machines-have-/754961796731874/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://froemag.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.directindustry.com/prod/froemag-11961.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.revtool.eu/ja/utensili-per-scanalatrici/froemag.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/intermesh/posts/903874096326929/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/ja/About/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/FROM_JAPAN",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/froemag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/prod/froemag-11961.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.revtool.eu/ja/utensili-per-scanalatrici/froemag.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/siemens-plm/case-study/fromag-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/solid-edge/case-study/fromag-converts-75000-legacy-records-with-solid-edge",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/fromag.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Maschinenfabrik+Fr%C3%B6mag+GmbH,+Fr%C3%B6ndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://discovery.patsnap.com/company/maschinenfabrik-fromag/financial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/founded-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/froemag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/michael-schultheis-froemag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/froemag_handmethatkeyseater-froemag-mittsandmerril-activity-7174833311914041345-8GhC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/sabine-beyer-036441194",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/maschinenfabrik.froemag/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Frömag-GmbH-Co-KG-1560348357539106/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/maschinenfabrik.froemag/posts/perfect-qualityperfect-integrationperfect-workflowfroemag-broaching-machinesworl/122121368780012522/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/maschinenfabrik.froemag/videos/the-superiority-of-frömag-machines-in-keyseatingfrömag-keyseating-machines-have-/754961796731874/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FRÖMAG 日本 導入",
+   "results": [
+    "https://www.directindustry.com/prod/froemag-11961.html",
+    "https://www.revtool.eu/ja/utensili-per-scanalatrici/froemag.html",
+    "https://www.facebook.com/intermesh/posts/903874096326929/",
+    "https://froemag.de/",
+    "https://froemag.de/machines/?lang=en",
+    "https://www.homag.com/ja",
+    "https://www.homag.com/ja/グループ情報/製造拠点情報/ホマッグジャパン株式会社"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRÖMAG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.ptc.com/ja/About/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://japanesedistributors.com/",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRÖMAG Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/FROM_JAPAN",
+    "https://en.industryarena.com/froemag",
+    "https://www.directindustry.com/prod/froemag-11961.html",
+    "https://www.revtool.eu/ja/utensili-per-scanalatrici/froemag.html",
+    "https://www.revtool.eu/en/tools-for-keyseater-machine/froemag.html",
+    "https://froemag.de/machines/?lang=en",
+    "https://froemag.de/",
+    "https://www.homag.com/ja/グループ情報/製造拠点情報/ホマッグジャパン株式会社"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "FRÖMAG manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/siemens-plm/case-study/fromag-customer-case-study",
+    "https://www.casestudies.com/company/solid-edge/case-study/fromag-converts-75000-legacy-records-with-solid-edge",
+    "https://solidedge.siemens.com/en/customer-story/fromag/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/fromag.pdf",
+    "https://froemag.de/machines/?lang=en",
+    "https://froemag.de/",
+    "http://www.worksline.de/images/stories/referenzen/froemag/Froemag_CaseStudie_worksline.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRÖMAG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "http://partnerportal.fortinet.com/English/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRÖMAG founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/founded",
+    "https://www.northdata.com/Maschinenfabrik+Frömag+GmbH,+Fröndenberg/Amtsgericht+Dortmund+HRB+7727",
+    "https://discovery.patsnap.com/company/maschinenfabrik-fromag/financial/",
+    "https://prospeo.io/c/founded-revenue",
+    "https://www.northdata.com/Maschinenfabrik+Frömag+GmbH+&+Co·+KG,+Fröndenberg/Amtsgericht+Hamm+HRA+2218",
+    "https://implisense.com/en/companies/maschinenfabrik-froemag-gmbh-co-kg-froendenberg-DEJY3BAJ1439",
+    "https://www.zoominfo.com/c/fromag-gmbh/483714268"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FRÖMAG",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/LoL",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FRÖMAG",
+   "results": [
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/Max33Verstappen/status/2117604179510493592",
+    "https://x.com/tridaxsolutions",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/mittsandmerrill"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FRÖMAG",
+   "results": [
+    "https://www.linkedin.com/company/froemag",
+    "https://de.linkedin.com/in/michael-schultheis-froemag",
+    "https://www.linkedin.com/posts/froemag_handmethatkeyseater-froemag-mittsandmerril-activity-7174833311914041345-8GhC",
+    "https://de.linkedin.com/in/sabine-beyer-036441194",
+    "https://www.linkedin.com/posts/froemag_frömag-ist-seit-mehr-als-70-jahre-als-maschinenbau-unternehmen-activity-7023272569436798976-DsRI",
+    "https://se.linkedin.com/posts/froemag_froemag-fromag-keyseating-activity-7064210696569270273-Pkwa",
+    "https://www.linkedin.com/posts/froemag_emo-froemag-thisishowedoit-activity-7109539439013453825-U4Ca"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FRÖMAG",
+   "results": [
+    "https://www.facebook.com/maschinenfabrik.froemag/",
+    "https://www.facebook.com/Frömag-GmbH-Co-KG-1560348357539106/",
+    "https://www.facebook.com/maschinenfabrik.froemag/posts/perfect-qualityperfect-integrationperfect-workflowfroemag-broaching-machinesworl/122121368780012522/",
+    "https://www.facebook.com/maschinenfabrik.froemag/videos/the-superiority-of-frömag-machines-in-keyseatingfrömag-keyseating-machines-have-/754961796731874/",
+    "https://www.facebook.com/Frömag-Maschinenfabrik-625450620828260/",
+    "https://www.facebook.com/maschinenfabrik.froemag/videos/7727003537349603/",
+    "https://www.facebook.com/maschinenfabrik.froemag/videos/-ready-to-slice-and-dice-with-precision-just-like-a-sushi-chef-trusts-their-tool/360953893698905/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRÖMAG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://froemag.de/",
+    "https://x.com/sadaaki",
+    "https://froemag.de/machines/?lang=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRÖMAG X 投稿",
+   "results": [
+    "https://froemag.de/",
+    "https://froemag.de/?lang=en",
+    "https://froemag.de/tools/?lang=en",
+    "https://x.com/froemag",
+    "https://froemag.de/machines/?lang=en",
+    "https://x.com/TBS_VIVANT/status/2128602677588414890",
+    "https://froemag.de/maschinen/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

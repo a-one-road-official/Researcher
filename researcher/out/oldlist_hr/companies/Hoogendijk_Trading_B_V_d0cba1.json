@@ -1,0 +1,475 @@
+{
+ "name": "Hoogendijk Trading B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T13:15:38.756690+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Hoogendijk Trading B.V. Company Profile | Sliedrecht, Zuid ...Our History Since 1745 | HoogendijkHoogendijk Import Export B.V. | Dutchfish.nlHoogendijk Import Export BV - LinkedInHoogendijk Trading B.V. full company profile on Creditsafe業務用輸入食材 専門商社 トップ・トレーディング — Find company research, competitor information, contact details & financial data for Hoogendijk Trading B.V. of Sliedrecht, Zuid-Holland.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hoogendijk Trading B.V. full company profile on Creditsafe — Hoogendijk Trading B.V. operates within the Wholesale of equipment for hairdressers, gyms, solariums and beauty centres industry. It was incorporated in 1994. Its headquarters are located at Westerstraat 2, 3361 XS, Sliedrecht. The company number for Hoogendijk Trading B.V. is 23074222, with a safe number NL01161557.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "pass": 3
+   },
+   {
+    "quote": "Manufactoring - Hoogendijk SliedrechtAbout Us | Hoogendijk Frozen Food SupplierHoogendijk Trading B.V. Company Profile | Sliedrecht, Zuid ...Hoogendijk Import Export - Logres10 Manufacturing Case Studies [Detailed Review] [2026]Hoogendijk Trading B.V. | Creditsafe — Manufactoring Machinefabriek Hoogendijk has broad experience in placement and installation of complete propulsion lines and rudder sy",
+    "url": "https://www.hoogendijksliedrecht.nl/en/manufactoring/",
+    "pass": 3
+   },
+   {
+    "quote": "Hoogendijk Trading B.V. Company Profile | Sliedrecht, Zuid ...Hoogendijk Import Export - Logres10 Manufacturing Case Studies [Detailed Review] [2026]Hoogendijk Trading B.V. | Creditsafe — Find company research, competitor information, contact details & financial data for Hoogendijk Trading B.V. of Sliedrecht, Zuid-Holland. Get the latest business insights from Dun & Bradstreet. At Hoogendijk, cust",
+    "url": "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hoogendijk Trading B.V. Company Profile | Sliedrecht, Zuid ...Hoogendijk BV - Trade4goHoogendijk Trading Bv 23074222 - datocapital.nlHoogendijk Sliedrecht 2026 Company Profile: Valuation ...Hoogendijk Import Export BV Information - RocketReachHoogendijk B.V. Company Profile | Purmerend, Noord-Holland ...Hoogendijk Trading B.V. full company profile on Creditsafe — Find company research, competitor ",
+    "url": "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hoogendijk Import Export BV Information - RocketReachHoogendijk B.V. Company Profile | Purmerend, Noord-Holland ...Hoogendijk Trading B.V. full company profile on Creditsafe — Hoogendijk Import Export BV is an Import and Export, Hospitality General, and Hospitality company located in Vlaardingen, Zuid-holland with $5.5 million in revenue and 10 employees. Find top employees, contact details and bu",
+    "url": "https://rocketreach.co/hoogendijk-import-export-bv-profile_b40018a0fc03a607",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://hoogendijk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hoogendijk.com/our-history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/hoogendijkseafood",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.digima-japan.com/knowhow/indonesia/d-globalbusiness-250312.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hyperionjpn.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nikotrading.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoogendijksliedrecht.nl/en/manufactoring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hoogendijk.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logres.nl/en/customer-experiences/hoogendijk-import-export",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://trade4go.com/supplier/hoogendijk-bv-i.USRT-009152",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Hoogendijk-Trading-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/632734-21",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hoogendijk Trading B.V.",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_bv.133e180f4b4100e292855e43c92103d3.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419",
+    "https://freshdi.com/supplier/Hoogendijk-Trading"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Hoogendijk Trading B.V.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://www.listcompany.org/Hoogendijk_Trading_Info.html",
+    "https://www.datocapital.nl/companies/Hoogendijk-Trading-Bv.html",
+    "https://hoogendijk.com/",
+    "https://hoogendijk.com/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_bv.133e180f4b4100e292855e43c92103d3.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. 株式会社",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/about-us/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_bv.133e180f4b4100e292855e43c92103d3.html",
+    "https://www.listcompany.org/Hoogendijk_Trading_Info.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｈｏｏｇｅｎｄｉｊｋ　Ｔｒａｄｉｎｇ　Ｂ．Ｖ．",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://hoogendijk.com/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://www.creditsafe.com/business-index/nl-nl/company/hoogendijk-trading-bv-nl01161557",
+    "https://www.dnb.com/business-directory/company-profiles.t_hoogendijk_en_zonen_bv.50fd4fdc6e7ed4df1000f4b96c381fc4.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HoogendijkTradingB.V.",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://hoogendijk.com/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_bv.133e180f4b4100e292855e43c92103d3.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://www.datocapital.nl/companies/Hoogendijk-Trading-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. Japan",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/about-us/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419",
+    "https://www.linkedin.com/company/hoogendijkseafood",
+    "https://www.bloomberg.com/profile/company/1155589D:NA"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. 日本",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/about-us/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_bv.133e180f4b4100e292855e43c92103d3.html",
+    "https://www.datocapital.nl/companies/Hoogendijk-Trading-Bv.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. K.K.",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/about-us/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419",
+    "https://freshdi.com/supplier/Hoogendijk-Trading",
+    "https://www.datocapital.nl/companies/Hoogendijk-Trading-Bv.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. 日本 導入",
+   "results": [
+    "https://hoogendijk.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/our-history/",
+    "https://www.linkedin.com/company/hoogendijkseafood",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://dutchfish.nl/en/node/643",
+    "https://toptrading.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.digima-japan.com/knowhow/indonesia/d-globalbusiness-250312.php",
+    "https://hyperionjpn.com/",
+    "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "https://nikotrading.com/",
+    "https://www.takagi-seiko.co.jp/company/overseas/?lang=en",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Hoogendijk Trading B.V. manufacturing customer case study",
+   "results": [
+    "https://www.hoogendijksliedrecht.nl/en/manufactoring/",
+    "https://hoogendijk.com/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://www.logres.nl/en/customer-experiences/hoogendijk-import-export",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.creditsafe.com/business-index/en-ie/company/hoogendijk-trading-bv-nl01161557",
+    "https://hoogendijk.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. founded funding employees revenue",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://trade4go.com/supplier/hoogendijk-bv-i.USRT-009152",
+    "https://www.datocapital.nl/companies/Hoogendijk-Trading-Bv.html",
+    "https://pitchbook.com/profiles/company/632734-21",
+    "https://rocketreach.co/hoogendijk-import-export-bv-profile_b40018a0fc03a607",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_bv.133e180f4b4100e292855e43c92103d3.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Hoogendijk Trading B.V.",
+   "results": [
+    "https://note.com/lithe_allium4803",
+    "https://note.com/seigo77",
+    "https://note.com/npaka/n/ndaf7ede0fcd8",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Hoogendijk Trading B.V.",
+   "results": [
+    "https://x.com/hoogendijkbv",
+    "https://x.com/HdijkAuto",
+    "https://x.com/h_hoogendijk",
+    "https://x.com/MickyHoogendijk",
+    "https://x.com/Anoukhoogendijk",
+    "https://x.com/jbtradingbv",
+    "https://x.com/Hoog10HK"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Hoogendijk Trading B.V.",
+   "results": [
+    "https://www.linkedin.com/company/hoogendijkseafood",
+    "https://hk.linkedin.com/company/hoogendijk-sliedrecht",
+    "https://nl.linkedin.com/company/hoogendijk-bouw",
+    "https://www.linkedin.com/pub/dir/Hoogendijk/",
+    "https://nl.linkedin.com/in/arnold-ramselaar-88322527",
+    "https://be.linkedin.com/in/frankhoogendijk",
+    "https://www.linkedin.com/company/hgh-trading-bvba"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Hoogendijk Trading B.V.",
+   "results": [
+    "https://www.facebook.com/people/Hoogendijk-Transport/100057828572610/",
+    "https://www.facebook.com/Hoogendijkvld/",
+    "https://www.facebook.com/HoogendijkBulldozerverhuurGrondverzetBv/",
+    "https://www.facebook.com/Hoogendijk.automaterialen/",
+    "https://www.facebook.com/p/Hoogendijk-ATW-BV-100057348885517/",
+    "https://www.facebook.com/skedco.netherlands/",
+    "https://www.facebook.com/100070320828638/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. note 社長",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/our-team/",
+    "https://www.listcompany.org/Hoogendijk_Trading_Info.html",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-verbrandingsmotoren-pompen-en-compressoren/hoogendijk-trading-b-v-sliedrecht-23074222-000018142419",
+    "https://www.datocapital.nl/companies/Hoogendijk-Trading-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://hoogendijk.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hoogendijk Trading B.V. X 投稿",
+   "results": [
+    "https://x.com/hoogendijkbv",
+    "https://hoogendijk.com/",
+    "https://x.com/HdijkAuto",
+    "https://www.dnb.com/business-directory/company-profiles.hoogendijk_trading_bv.87422da91532c477bcce2a96ac41c782.html",
+    "https://hoogendijk.com/about-us/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hoogendijk-trading-bv-nl01161557",
+    "https://www.instagram.com/hoogendijkseafood/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

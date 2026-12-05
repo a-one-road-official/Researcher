@@ -1,0 +1,568 @@
+{
+ "name": "The Coatinc Company Holding B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T12:57:04.152449+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "The Coatinc Company Holding B.V. - LinkedIn The Coatinc Company Holding B.V. | 1.872 volgers op LinkedIn. Wij veredelen dromen. Van thermisch verzinken tot poedercoaten en natlakken. Wij kunnen alles aan. Durf jij het aan? | Wij veredelen dromen Bij The Coatinc Company hebben we alles in huis om ieder droomproject te laten slagen. Thermisch verzinken, hoge temperatuur verzinken, poedercoaten, natl",
+    "url": "https://nl.linkedin.com/company/the-coatinc-company-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "The Coatinc Company Holding B.V. - LinkedIn The Coatinc Company Holding B.V. | 1,870 followers on LinkedIn. Wij veredelen dromen. Van thermisch verzinken tot poedercoaten en natlakken. Wij kunnen alles aan. Durf jij het aan? | Wij veredelen dromen Bij The Coatinc Company hebben we alles in huis om ieder droomproject te laten slagen. Thermisch verzinken, hoge temperatuur verzinken, poedercoaten, na",
+    "url": "https://be.linkedin.com/company/the-coatinc-company-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "The Coatinc Company Holding B.V. - LinkedIn Over The Coatinc Company Holding B.V. The Coatinc Company Holding GmbH behoort in Europa tot de belangrijkste ondernemingen voor oppervlaktebehandeling en levert optimale kwaliteit.",
+    "url": "https://www.linkedin.com/company/the-coatinc-company-b-v",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The Coatinc Company | Kreuztal - FacebookThe Coatinc Company Holding Bv - FacebookThe Coatinc Company - FacebookThe Coatinc Company | Kreuztal - FacebookThe Coatinc Company - Coating + Zinc = Coatinc ... - FacebookThe Coatinc Company . Coatinc Groningen B.V VerzinkerijThe Coatinc Company Groningen - Facebook Sep 3, 2026 · The Coatinc Company, Kreuztal. 851 followers · 42 were here. We provide inno",
+    "url": "https://www.facebook.com/Coatinc/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://coatinc.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coatincus.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coatinc.com/en/company/internationality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0rEBwfFcrGY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://coatinc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURLa3NfLVF3EAE!2m1!1s0x0:0xdba2aee9f63552c1!3m1!1s2@1:CIHM0ogKEICAgIDKks_-Qw%7CCgwIlOXpiAYQoLCY-wI%7C?hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.wt-park.com/2019/exhibitor/detail.php-l=jp&company=7869.html",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://coatinc.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=AFkEGTv8s-M",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/coatinc-united-states-inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1214327D:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nordson.com/en/divisions/industrial-coating-solutions/support/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://coatinc.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silcotek.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.specguard.us.com/private-label-distribution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coatinc.com/en/partner-2/shareholdings/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nationwidecoatings.com/white-labeling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coatinc.com/en/company/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.henokiens.com/content.php?id=51&id_membre=65&lg=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.akzonobel.com/content/dam/akzonobel-corporate/global/en/investor-relations-images/result-center/archive-annual-reports/2029-2020/AkzoNobel-annual-report-2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nl.linkedin.com/company/the-coatinc-company-b-v",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/company/the-coatinc-company-b-v",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Coatinc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/the-coatinc-company-b-v",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "The Coatinc Company Holding B.V.",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://nl.linkedin.com/company/the-coatinc-company-b-v",
+    "https://profiles.crustdata.com/company/the-coatinc-company",
+    "https://www.creditsafe.com/business-index/en-gb/company/the-coatinc-company-holding-bv-nl01664802",
+    "https://coatinc.com/nl/locaties/",
+    "https://www.coatinc.com/",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html",
+    "https://www.bloomberg.com/profile/company/3332726Z:NA",
+    "https://be.lei.report/LEI/724500BT9E3H1R1VDB36",
+    "https://be.linkedin.com/company/the-coatinc-company-b-v"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社The Coatinc Company Holding B.V.",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://www.linkedin.com/showcase/coatinc-united-states-inc/",
+    "https://coatinc.com/en/partner-2/shareholdings/",
+    "https://www.youtube.com/watch?v=AFkEGTv8s-M",
+    "https://www.facebook.com/Coatinc/about/",
+    "https://www.reuters.com/plus/acumen/vision-2045/the-coatinc-company",
+    "https://www.identitaetsverstaerker.com/en/case/coatinc/",
+    "https://coatincus.com/",
+    "https://de.wikipedia.org/wiki/The_Coatinc_Company",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. 株式会社",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://www.linkedin.com/showcase/coatinc-united-states-inc/",
+    "https://www.youtube.com/watch?v=AFkEGTv8s-M",
+    "https://www.facebook.com/Coatinc/about/",
+    "https://coatinc.com/en/partner-2/shareholdings/",
+    "https://www.reuters.com/plus/acumen/vision-2045/the-coatinc-company",
+    "https://www.identitaetsverstaerker.com/en/case/coatinc/",
+    "https://de.wikipedia.org/wiki/The_Coatinc_Company",
+    "https://coatincus.com/",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ｔｈｅ　Ｃｏａｔｉｎｃ　Ｃｏｍｐａｎｙ　Ｈｏｌｄｉｎｇ　Ｂ．Ｖ．",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://www.stahl.com/",
+    "https://www.bloomberg.com/profile/company/0747742D:NA",
+    "https://www.axalta.com/content/dam/New%20Axalta%20Corporate%20Website/Public/Documents/ES/public-cbcr-fy2025-axaltacoatingsystems-spain-s-l.pdf",
+    "https://www.coatingsworld.com/top-company-profile/stahl-holdings-bv/",
+    "https://www.ppg.com/en-US",
+    "https://revenuebase.ai/companies/powder-coating-companies/netherlands",
+    "https://www.sec.gov/Archives/edgar/data/1616862/000161686216000044/exhibit211201510-k.htm",
+    "https://www.akzonobel.com/en",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TheCoatincCompanyHoldingB.V.",
+   "results": [
+    "https://ecf.cofc.uscourts.gov/cgi-bin/show_public_doc?2022cv1407-17-0",
+    "https://www.casemine.com/judgement/us/62f7295bc2281c7ac2f65372",
+    "https://www.courtlistener.com/docket/17075923/corinti-v-asset-plus-corporation/",
+    "https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-1_06-cv-01205/pdf/USCOURTS-ilnd-1_06-cv-01205-0.pdf",
+    "https://www.eimerstahl.com/cases",
+    "https://www.fbm.com/content/uploads/2019/01/2015-acc-materials-case-law.pdf",
+    "https://flcourts-media.flcourts.gov/content/download/834597/opinion/211963_DC05_04082022_084408_i.pdf",
+    "https://file.lacounty.gov/claimsboards/cms1_166933.pdf",
+    "https://www.youtube.com/watch?v=5pnGHuDSU4g"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. Japan",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://www.youtube.com/watch?v=AFkEGTv8s-M",
+    "https://www.linkedin.com/showcase/coatinc-united-states-inc/",
+    "https://www.bloomberg.com/profile/company/1214327D:GR",
+    "https://www.facebook.com/Coatinc/about/",
+    "https://coatincus.com/terms-of-use",
+    "https://coatinc.com/en/products/certifications/",
+    "https://www.youtube.com/@thecoatinccompany/videos",
+    "https://de.wikipedia.org/wiki/The_Coatinc_Company",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. 日本",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://www.linkedin.com/showcase/coatinc-united-states-inc/",
+    "https://www.facebook.com/Coatinc/about/",
+    "https://coatinc.com/en/partner-2/shareholdings/",
+    "https://www.identitaetsverstaerker.com/en/case/coatinc/",
+    "https://coatincus.com/",
+    "https://www.fme.nl/onze-leden/coatinc-company-holding-bv",
+    "https://coatinc.com/en/partner-2/growth-opportunities/",
+    "https://www.youtube.com/watch?v=0rEBwfFcrGY",
+    "https://coatinc.com/en/locations/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. K.K.",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://www.gleisslutz.com/en/mandates-firm-news/gleiss-lutz-advises-coatinc-company-full-reacquisition-family-business",
+    "https://coatinc.com/en/company/company-profile/",
+    "https://www.bloomberg.com/profile/company/3332726Z:NA",
+    "https://www.facebook.com/Coatinc/about/",
+    "https://www.youtube.com/watch?v=AFkEGTv8s-M",
+    "https://coatincus.com/terms-of-use",
+    "https://www.uniorg.de/en/references/the-coatinc-company-holding-gmbh/",
+    "https://www.mainsights.io/ma-news/german-metal-finishing-group-the-coatinc-company-holding-re-acquires-49-stake-from-uk-based-be-wedge-holdings",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. 日本 導入",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://coatincus.com/",
+    "https://coatinc.com/en/company/internationality/",
+    "https://www.youtube.com/watch?v=0rEBwfFcrGY",
+    "https://coatinc.com/en/career/employer-brand/",
+    "https://www.nttoryo.co.jp/company/world.html",
+    "https://www.akzonobel.com/en/countries/japan",
+    "https://www.bizreach.jp/static/articles/company-13160/",
+    "https://kiraresearch.com/ja/market-maps/japan/paints-and-coatings",
+    "https://coatinc.com/en/company/history/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://coatinc.co.jp/",
+    "https://g.co/kgs/XN1WkKx",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://www.wt-park.com/2019/exhibitor/detail.php-l=jp&company=7869.html",
+    "https://compalyze.co.jp/api/company/9120001189911/export",
+    "https://www.fudohsan.jp/company/10561",
+    "https://www.kouyoh.co.jp/business.php",
+    "https://www.coat.co.jp/index.php",
+    "https://next.gaishishukatsu.com/companies/2878",
+    "https://ja.wikipedia.org/wiki/コーニング_(企業)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. Japan",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://www.youtube.com/watch?v=AFkEGTv8s-M",
+    "https://www.linkedin.com/showcase/coatinc-united-states-inc/",
+    "https://www.bloomberg.com/profile/company/1214327D:GR",
+    "https://www.facebook.com/Coatinc/about/",
+    "https://coatincus.com/terms-of-use",
+    "https://coatinc.com/en/products/certifications/",
+    "https://www.youtube.com/@thecoatinccompany/videos",
+    "https://de.wikipedia.org/wiki/The_Coatinc_Company",
+    "https://coatinc.com/en/locations/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. manufacturing customer case study",
+   "results": [
+    "https://www.nordson.com/en/divisions/industrial-coating-solutions/support/case-studies",
+    "https://coatinc.com/en/",
+    "https://www.silcotek.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://coatingsystems.com/about-us/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://c3.ai/customers",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.smrtprojects.com/succesverhalen/coatinc/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.specguard.us.com/private-label-distribution/",
+    "https://coatinc.com/en/partner-2/shareholdings/",
+    "https://www.nationwidecoatings.com/white-labeling",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://suitedash.com/white-label-business-software/",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "https://webinone.com/reseller-program",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.silco-inc.com/private-label-program",
+    "https://www.godaddy.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. founded funding employees revenue",
+   "results": [
+    "https://coatinc.com/en/company/company-profile/",
+    "https://www.henokiens.com/content.php?id=51&id_membre=65&lg=en",
+    "https://www.siemens.com/siemensreport",
+    "https://www.akzonobel.com/content/dam/akzonobel-corporate/global/en/investor-relations-images/result-center/archive-annual-reports/2029-2020/AkzoNobel-annual-report-2024.pdf",
+    "https://www.reuters.com/plus/acumen/vision-2045/the-coatinc-company",
+    "https://www.northdata.com/The%20Coatinc%20Company%20Holding%20GmbH,%20Kreuztal/Amtsgericht%20Siegen%20HRB%203899",
+    "https://www.oerlikon.com/ecoma/files/Oerlikon_Annual_Report_2025.pdf?download=true",
+    "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2025/04/24/5-27-15/%E8%8B%B1%E6%96%87.pdf",
+    "https://holdings.panasonic/global/corporate/investors/pdf/annual/2024/pana_ar2024e_a4.pdf",
+    "https://coatinc.com/en/company/history/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com The Coatinc Company Holding B.V.",
+   "results": [
+    "https://note.com/keirimanx/n/nc4498fab7500?hl=en",
+    "https://note.com/mochizukisha/n/n241da42f7c47",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/hirokimiyano/n/n3aa82e180ae5",
+    "https://note.com/kokonoe_cluture/n/n219fcb49e7af",
+    "https://note.com/fukuyoro_bon/n/ne56c093132f6",
+    "https://note.com/rurallis/n/n958cb4d37147"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com The Coatinc Company Holding B.V.",
+   "results": [
+    "https://x.com/CoatincCompany/with_replies",
+    "https://x.com/CoatincCompany"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:linkedin.com The Coatinc Company Holding B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/the-coatinc-company-b-v",
+    "https://be.linkedin.com/company/the-coatinc-company-b-v",
+    "https://nl.linkedin.com/company/the-coatinc-company",
+    "https://www.linkedin.com/showcase/coatinc-belgie",
+    "https://be.linkedin.com/in/wesley-schoups-ab87b8129",
+    "https://www.linkedin.com/posts/the-coatinc-company-b-v_teamwerk-coatincninove-activity-7029401683054989314-799g",
+    "https://fr.linkedin.com/in/anthony-wagner-9894081a5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com The Coatinc Company Holding B.V.",
+   "results": [
+    "https://www.facebook.com/Coatinc/",
+    "https://www.facebook.com/pages/The+Coatinc+Company+Holding+Bv/308199085989618/",
+    "https://www.facebook.com/The-Coatinc-Company-867143276958358/",
+    "https://www.facebook.com/Coatinc/reels/",
+    "https://www.facebook.com/Coatinc/photos/coating-zinc-coatinc-the-coatinc-company-ist-dadie-siegener-verzinkerei-holding-/402258089883634/",
+    "https://www.facebook.com/pages/The-Coatinc-Company-Coatinc-Groningen-BV-Verzinkerij/100481902292199/",
+    "https://www.facebook.com/pages/The+Coatinc+Company+Groningen/104428937639407/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/3332726Z:NA",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html",
+    "https://www.linkedin.com/company/the-coatinc-company-b-v",
+    "https://coatinc.com/en/legal-notice/",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/the-coatinc-company-holding-b-v-alblasserdam-30066169-000011863528",
+    "https://be.lei.report/LEI/724500BT9E3H1R1VDB36",
+    "https://coatinc.com/en/company/company-profile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "The Coatinc Company Holding B.V. X 投稿",
+   "results": [
+    "https://coatinc.com/en/",
+    "https://x.com/CoatincCompany",
+    "https://www.dnb.com/business-directory/company-profiles.the_coatinc_company_holding_bv.df80313eb1ac3d27f643d60d0b0edc49.html",
+    "https://coatinc.com/en/company/history/",
+    "https://be.lei.report/LEI/724500BT9E3H1R1VDB36",
+    "https://galvanizeit.org/portfolio/the-coatinc-company-holding-gmbh",
+    "https://www.bloomberg.com/profile/company/3332726Z:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

@@ -8,309 +8,201 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T23:11:32.924682+00:00",
+ "researched_at": "2026-12-05T12:24:42.489668+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "国内だけでComp Setを組んでも、3月決算と12月決算・9月決算の会社が混在するケースは珍しくありません",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ここで判断を誤りやすいのが、仮決算のコストの見積りである",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴｜M&A、中の人",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "LTMと「年換算」の違い：3つの落とし穴",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "月次の締めは何か月遅れか（2か月以上なら要注意）",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "で解説）の代替として使う近似値である点には注意が必要です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "業種に​よる​季節性が​ある​場合の​注意点",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "バリュエーションの​落とし穴20",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "注意点は3つ",
-    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どの方法を選ぶか、どう判断するか？",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "は、子会社の決算日そのものを連結決算日に変える方法です",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "どの方法を選んだかは、外部からも見える情報です",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "決算期の統一は、ずれの問題を根本からなくす方法です",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません",
-    "url": "https://ipo-method.com/accounting/11430/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "期ズレを解消する方法は、大きく二つある",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "差異期間の損益を連結損益計算書に含めて処理する方法と、連結損益計算書を通さずに利益剰余金で直接調整する方法",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "買収した子会社の経理統合は、人の入れ替えより締めの型を先に移す",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "変更の期の差異期間の損益は、監査法人と協議のうえ利益剰余金で直接調整する方法を選び、注記した",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2社とも、切り替えた期には差異期間の損益を米欧の2社と同じ方法で処理して注記している",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "持分法適用会社の取り込み、数字が届かない関連会社を決算に載せる方法",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2. 一過性の大型受注が混ざる",
-    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "決算期が異なる会社をCompsで比較する方法｜CY化・スタブ期間・予想年度｜大手町プレップ",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "四半期データからLTM・NTMを実際に積み上げるExcel実装の手順は、姉妹記事の",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "EV/EBITDA​倍率と​類似会社比較法｜Comps​作成の​5ステップ",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "スタブ期間のEBITDAをComps用に年換算する際によくあるミスが、単純に「12か月 ÷ 期間月数」を掛けて引き伸ばすやり方です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "図2：決算期ズレへの対応方法を選ぶ判断フロー",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "で揃えたか、②補正方法",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "マルチプルのレンジだけを示して補正方法を書かないと、レビューする側は数値の信頼性を判断できません",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "季節性の​ない​事業であれば​単純な​月数按分でも​大きな​誤差は​生じませんが、​季節性が​ある​事業では​実態から​離れた​数値に​なりやすいため、​前年同期の​実績や​季節指数で​補正するのが​望ましい​方法です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "その​AIの​使い方、",
-    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本記事では、LTMの計算式と数値例、日本の開示資料からの数字の拾い方、そして決算期がずれたコンプスを揃えるカレンダライゼーションまで、実務の手順を解説します",
-    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "手順自体は単純ですが、分母の期間定義が揃って初めてマルチプルは比較可能になります",
-    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "決算短信の累計からLTMを組み立てる手順は、",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "たとえば評価する対象会社が3月期決算であれば、コンプス全社を対象会社と同じ「4月〜翌年3月」に揃えることもあります",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期調整（カレンダライゼーション）とは？暦年換算の計算法｜大手町プレップ",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期調整（カレンダライゼーション）の定義と、なぜ比較分析で必要になるのか",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3月決算と12月決算の会社を暦年ベースにそろえる月割り換算の計算方法",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本企業の決算期の実態と、海外比較で生じる注意点（2026年8月時点）",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期調整（カレンダライゼーション、Calendarization、読み方：けっさんきちょうせい）とは、決算期が異なる企業同士を比較できるようにするため、各社の財務数値を共通の暦年（1月〜12月）や四半期ベースに按分・換算する分析技法です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期がバラバラなままでは、売上高やEBITDAといった数値を横並びで比較しても、対象期間がずれているために正確な比較になりません",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、類似上場会社の株価倍率（EV/EBITDA等）を比較する際、決算期のズレが倍率の歪みにつながるため、暦年換算やLTM（直近12ヶ月）換算が欠かせません",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、日本の対象会社（3月決算が多い）と海外の比較対象会社（12月決算が多い）の業績を同じ土俵で議論するために使われます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "でも、決算期の異なる取引先を業種内で相対比較する際に同様の按分が必要になります",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期の内訳が分からない場合の簡便的な方法として、決算期をまたぐ2つの事業年度の数値を、月数の割合で加重平均する「月割り（straight-line）」の考え方が使われます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば3月決算（4月〜翌3月）の会社をその年の暦年（1月〜12月）に合わせる場合、当該事業年度のうち4月〜12月の9か月分と、翌事業年度のうち1月〜3月の3か月分を組み合わせます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3月決算の会社について、当期（前年4月〜当年3月）の売上高が120,000、翌期（当年4月〜翌年3月）の売上高が132,000だったとします",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "コンプス分析やLBOモデルでは、対象会社ごとの決算期情報を入力シートに持たせ、暦年換算・LTM換算を自動計算させるのが実務です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "各社の決算期（何月決算か）と直近開示された四半期・本決算の数値を入力欄として並べる",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期の​異なる​会社の​数値を​月割り・​LTMで​暦年換算し、​コンプス​分析の​比較​可能性を​担保できるようになる",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "いちばん手軽なのは、直近の通期決算の数字をそのまま使うことでしょう",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この時点で、3月決算のA社の直近通期（2026年3月期）は8か月前に終わった期間、12月決算のB社の直近通期（2025年12月期）は11か月前に終わった期間です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "どの会社も、いま手に入る最新の決算までの12か月分の実績にそろえます",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第5回では、投資銀行の実務で行われているLTMの計算方法を、架空の上場3社（A社・B社・C社）とX社の決算資料を使って解説します",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算月の違う3社で、式に入る数字がどう変わるか",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この記事では、実際の決算資料の形式に当てはめて、3社とX社のLTMを計算するところまで進めます",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3社は決算月が違うので、当期の累計期間の長さもばらばらです",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A社（3月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "B社（12月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第3四半期決算短信",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "C社（6月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第1四半期決算短信",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "X社（3月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMの式に入れる「当期の累計」と「前期の同じ期間」は、年に一度の有価証券報告書には載っていません",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2024年4月から、金融商品取引法にもとづく第1・第3四半期の四半期報告書は廃止され、取引所の四半期決算短信に一本化されました",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "決算期の統一か仮決算か｜子会社の決算日のずれへの対応と選び方",
     "url": "https://ipo-method.com/accounting/11430/",
@@ -690,7 +582,673 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "日本企業の決算期の実態と、海外比較で生じる注意点（2026年8月時点）",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "季節性の強い事業では月割りの前提が実態と乖離しやすい点に注意し、可能な限り四半期の実績値を優先します",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期ごとの数字に分け直してから足すよりも拾う数字が少なく、間違いが起きにくい方法です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMが実績や予想から大きく外れていたら、四半期単独の数字を拾った、前期の同じ期間を引き忘れた、調整前と調整後の数字を混ぜた、といった誤りを疑います",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMが直近通期と今期予想の間に収まっているかで、拾い間違いを確かめる",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "特に小売・観光・建設のように季節性が強い業種では、月割りの単純按分は繁忙期・閑散期の偏りを均してしまい、実態と乖離しやすい点に注意してください",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "を4四半期分合算するような誤りが起こります",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTM EBITDAを​マルチプルに​使う際の​注意点",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期開示制度が変わった日本での実務上の注意点",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "短信は監査対象外で、開示粒度が有報より粗い場合がある点には注意が必要です",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ここで判断を誤りやすいのが、仮決算のコストの見積りである",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴｜M&A、中の人",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "LTMとは？M&Aで直近12か月の利益を使う理由と年換算の3つの落とし穴",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "LTMと「年換算」の違い：3つの落とし穴",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "月次の締めは何か月遅れか（2か月以上なら要注意）",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "で解説）の代替として使う近似値である点には注意が必要です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "業種に​よる​季節性が​ある​場合の​注意点",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "バリュエーションの​落とし穴20",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "注意点は3つ",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "決算短信の累計からLTMを組み立てる手順は、",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "どの期間に揃える場合も、全社を同じ12ヶ月に揃える作業をカレンダライゼーションと呼び、月数で按分する計算方法は変わりません",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3月決算と12月決算の会社を暦年ベースにそろえる月割り換算の計算方法",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期の内訳が分からない場合の簡便的な方法として、決算期をまたぐ2つの事業年度の数値を、月数の割合で加重平均する「月割り（straight-line）」の考え方が使われます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "【コンプス実践 第5回】LTMの計算：四半期の累計から直近12か月を組む手順",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第5回では、投資銀行の実務で行われているLTMの計算方法を、架空の上場3社（A社・B社・C社）とX社の決算資料を使って解説します",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第1回で示した5つのステップの、ステップ④にあたります",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期ごとの数字に分け直してから足すよりも拾う数字が少なく、間違いが起きにくい方法です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMに入れるのは、開示されたままの利益ではなく、第4回の方法で調整した利益（調整後EBITDAと調整後当期純利益）です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "次回の第6回（12月12日公開予定）では、ステップ⑤として、決算期の違う3社の予想を同じ期間にそろえるカレンダライズを行います",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "を積み上げる2つの計算式と、両者が一致することの検算方法",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Excelでこれらの期間集計を動的に作る型（EOMONTH・SUMIFS・INDEX/MATCHの組み方）",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "するか」という計算式とExcelでの型です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期が​異なる​会社を​Compsで​比較する​方法",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "方法1で検算すると、FY2025通期実績（",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "＝12,700／1,970となり、方法2の四半期積み上げと完全に一致します",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（方法2で使う数値）",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "で暫定的に年間水準を推計する方法もありますが、季節性の影響を強く受ける粗い近似です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "を作る方法も、データの粒度によって2通りあります",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMの方法2",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期と​カレンダー​年度の​変換とは？​月割り補正の​方法",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "IC資料やレポートでは、スタブ期間を跨いだ数値であることと、その補正方法を必ず注記してください",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Excelでの​実装：EOMONTH・​SUMIFSの型",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "の段階でこの期間設計を決めておくのが実務上のコツです",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTM倍率とNTM倍率を混ぜて比較するのは典型的なミスです",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "深掘りでは「LTMとNTMのどちらの倍率が低く出やすいか（成長企業ではNTM）」「BS項目にLTMを使わない理由」「カレンダライズの方法」が問われます",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの方法を選ぶか、どう判断するか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、子会社の決算日そのものを連結決算日に変える方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "どの方法を選んだかは、外部からも見える情報です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "決算期の統一は、ずれの問題を根本からなくす方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "期ズレを解消する方法は、大きく二つある",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "差異期間の損益を連結損益計算書に含めて処理する方法と、連結損益計算書を通さずに利益剰余金で直接調整する方法",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "買収した子会社の経理統合は、人の入れ替えより締めの型を先に移す",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "変更の期の差異期間の損益は、監査法人と協議のうえ利益剰余金で直接調整する方法を選び、注記した",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2社とも、切り替えた期には差異期間の損益を米欧の2社と同じ方法で処理して注記している",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "持分法適用会社の取り込み、数字が届かない関連会社を決算に載せる方法",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、LTMの計算方法、M&Aで使われる理由、年換算との違いと3つの落とし穴、黒字転換した会社の見方を、CFOの立場から解説します",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2. 一過性の大型受注が混ざる",
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "決算期が異なる会社をCompsで比較する方法｜CY化・スタブ期間・予想年度｜大手町プレップ",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "四半期データからLTM・NTMを実際に積み上げるExcel実装の手順は、姉妹記事の",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "EV/EBITDA​倍率と​類似会社比較法｜Comps​作成の​5ステップ",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "スタブ期間のEBITDAをComps用に年換算する際によくあるミスが、単純に「12か月 ÷ 期間月数」を掛けて引き伸ばすやり方です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "図2：決算期ズレへの対応方法を選ぶ判断フロー",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "で揃えたか、②補正方法",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "マルチプルのレンジだけを示して補正方法を書かないと、レビューする側は数値の信頼性を判断できません",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "季節性の​ない​事業であれば​単純な​月数按分でも​大きな​誤差は​生じませんが、​季節性が​ある​事業では​実態から​離れた​数値に​なりやすいため、​前年同期の​実績や​季節指数で​補正するのが​望ましい​方法です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "補正を行った場合は、基準日・補正方法・補正できなかった会社の有無をフットノートで開示し、レビューする側が数値の前提を検証できる状態にしておくことが実務上の作法です",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "本記事では、LTMの計算式と数値例、日本の開示資料からの数字の拾い方、そして決算期がずれたコンプスを揃えるカレンダライゼーションまで、実務の手順を解説します",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "手順自体は単純ですが、分母の期間定義が揃って初めてマルチプルは比較可能になります",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "例えば3月決算（4月〜翌3月）の会社をその年の暦年（1月〜12月）に合わせる場合、当該事業年度のうち4月〜12月の9か月分と、翌事業年度のうち1月〜3月の3か月分を組み合わせます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "当期120,000と翌期132,000の間の水準に暦年換算値123,000が収まっており、成長が続く会社を月数の重みで按分した結果として整合的です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "計算結果の確かめ方と、Excelでの作業",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3社とX社のLTM（計算結果）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "開示値でLTMを作ってから一過性損益をまとめて引いても、結果は同じです",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "期間ごとに調整しておけば、こうした場合も自然に正しい結果になります",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期データを縦に持ち、直近4四半期をSUMする設計でも同じ結果になります（検算として両方式を突き合わせると事故を防げます）",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば通期100億円、前年同期75億円、当期90億円ならLTMは115億円です",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国内だけでComp Setを組んでも、3月決算と12月決算・9月決算の会社が混在するケースは珍しくありません",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "実務家はさらに、換算の前提（月割りか四半期積み上げか）を脚注に明記し、他のアナリストが検証できるようにしておきます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AIで作り、検証まで学ぶ8講座",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期決算短信のキャッシュ・フローに関する注記を見落とし、減価償却費を推定で埋めてしまう",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "が必要な場合は、当期累計から前四半期までの累計を差し引いて逆算する一手間が必要になります（例：Q2単体＝",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この逆算をせず開示されている累計値をそのまま4倍・2倍するようなショートカットは、季節性のある事業では大きく実態からずれるため避けてください",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "で暫定的に年間水準を推計する方法もありますが、季節性の影響を強く受ける粗い近似です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "基準日セルを1か所に集約し、そこから全期間を逆算する",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "​データが​直近1か​月分しかない​場合は、​ランレート​換算に​よる​粗い​推計にと​どまります",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AIで作り、検証まで学ぶ8講座",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期データを縦に持ち、直近4四半期をSUMする設計でも同じ結果になります（検算として両方式を突き合わせると事故を防げます）",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AIで作り、検証まで学ぶ8講座",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
     "url": "https://ipo-method.com/accounting/11430/",
@@ -745,32 +1303,32 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
+    "url": "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.obc.co.jp/360/list/post433",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/accounting/basic/68465/",
-    "status": "http_403",
+    "url": "https://mbp-japan.com/gunma/revo/column/5243331/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.kobelcosys.co.jp/column/monozukuri/251/",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ma_nakanohito/n/nfb2926887341",
     "status": "ok",
     "method": "http"
    },
@@ -780,7 +1338,32 @@
     "method": "http"
    },
    {
-    "url": "https://ishiomaru.com/differences/",
+    "url": "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.obc.co.jp/360/list/post433",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelcosys.co.jp/column/monozukuri/251/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/accounting/basic/68465/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/restructuring/qa-restructuring-2017-10-20-10",
     "status": "ok",
     "method": "http"
    },
@@ -790,7 +1373,37 @@
     "method": "http"
    },
    {
-    "url": "https://globis.jp/article/7092/",
+    "url": "https://ishiomaru.com/differences/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/otemachiprep/status/2128491954535006712",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://keishinlab.com/guides/keishin-kessanki-henko-12kagetsu-kansan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.platinumpartners.jp/column-tax-kessanki-henkou.html",
     "status": "ok",
     "method": "http"
    },
@@ -800,12 +1413,12 @@
     "method": "http"
    },
    {
-    "url": "https://breakingintowallstreet.com/kb/finance/last-twelve-months-ltm/",
+    "url": "https://finance-able.com/blog/calendarization/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://finance-able.com/blog/calendarization/",
+    "url": "https://breakingintowallstreet.com/kb/finance/last-twelve-months-ltm/",
     "status": "ok",
     "method": "http"
    },
@@ -821,7 +1434,7 @@
    },
    {
     "url": "https://www.wallstreetoasis.com/resources/skills/accounting/calendarization",
-    "status": "ok",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -830,22 +1443,22 @@
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） site:note.com",
    "results": [
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
-    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
-    "https://www.obc.co.jp/360/list/post433",
-    "https://biz.moneyforward.com/accounting/basic/68465/",
-    "https://www.kobelcosys.co.jp/column/monozukuri/251/",
-    "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
-    "https://ishiomaru.com/differences/",
-    "https://globis.jp/article/7092/",
-    "https://note.com/ma_nakanohito/n/nfb2926887341"
+    "https://otemachiprep.com/val-022-comps-fiscal-year-adjustment/",
+    "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "https://otemachiprep.com/glossary/calendarization/",
+    "https://mbp-japan.com/gunma/revo/column/5243331/",
+    "https://finance-rice-field.com/trading-comps-5/",
+    "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "https://note.com/loots/n/n087b9f4d306f",
+    "https://note.com/real_walrus5734/n/n92a5230a1463",
+    "https://note.com/takonove/n/ne3545384d432",
+    "https://note.com/lucky_bee22/n/n4be1125a8104"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 12
   },
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） note",
@@ -858,25 +1471,27 @@
     "https://www.kobelcosys.co.jp/column/monozukuri/251/",
     "https://biz.moneyforward.com/accounting/basic/68465/",
     "https://ishiomaru.com/differences/",
-    "https://www.canon-its.co.jp/solution/industry/cross-industry/superstream/column/article/tettei-vol-017"
+    "https://globis.jp/article/7092/",
+    "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 15
   },
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） やり方",
    "results": [
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/consolidated/qa-consolidated-kessanki-kotonaru-renketsu",
-    "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
-    "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
     "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
     "https://www.obc.co.jp/360/list/post433",
-    "https://www.kobelcosys.co.jp/column/monozukuri/251/",
     "https://biz.moneyforward.com/accounting/basic/68465/",
-    "https://ishiomaru.com/differences/",
-    "https://globis.jp/article/7092/"
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/restructuring/qa-restructuring-2017-10-20-10",
+    "https://www.kobelcosys.co.jp/column/monozukuri/251/",
+    "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
+    "https://www.canon-its.co.jp/solution/industry/cross-industry/superstream/column/article/tettei-vol-017",
+    "https://ishiomaru.com/differences/"
    ],
    "engines": [
     "yahoo_jp"
@@ -886,28 +1501,30 @@
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） 事例",
    "results": [
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
     "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
     "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
     "https://www.obc.co.jp/360/list/post433",
     "https://biz.moneyforward.com/accounting/basic/68465/",
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/restructuring/qa-restructuring-2017-10-20-10",
     "https://www.kobelcosys.co.jp/column/monozukuri/251/",
     "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
+    "https://www.canon-its.co.jp/solution/industry/cross-industry/superstream/column/article/tettei-vol-017",
     "https://ishiomaru.com/differences/",
-    "https://globis.jp/article/7092/"
+    "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls",
    "results": [
     "https://www.wallstreetprep.com/knowledge/calendarization/",
-    "https://breakingintowallstreet.com/kb/finance/last-twelve-months-ltm/",
-    "https://www.youtube.com/watch?v=rCrarrkKX7I",
     "https://finance-able.com/blog/calendarization/",
+    "https://www.youtube.com/watch?v=rCrarrkKX7I",
+    "https://breakingintowallstreet.com/kb/finance/last-twelve-months-ltm/",
     "https://corporatefinanceinstitute.com/resources/accounting/calendarization/",
     "https://ibinterviewquestions.com/guides/valuation-investment-banking/calendarization-aligning-financial-periods",
     "https://www.wallstreetoasis.com/resources/skills/accounting/calendarization",
@@ -916,7 +1533,7 @@
     "https://www.ivaluate.eu/blog/calendarization-in-comparable-company-analysis-timing-adjustments-2026-11-10"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -925,12 +1542,46 @@
    "query": "site:note.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
    "results": [
     "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "https://note.com/accountantbook/n/n1d6ba46aa02c",
     "https://note.com/loots/n/n087b9f4d306f",
     "https://note.com/real_walrus5734/n/n92a5230a1463",
-    "https://note.com/umekei8/n/naeddd8246451",
-    "https://note.com/takonove/n/ne3545384d432",
     "https://note.com/lucky_bee22/n/n4be1125a8104",
+    "https://note.com/takonove/n/ne3545384d432",
+    "https://note.com/umekei8/n/naeddd8246451",
     "https://note.com/k_k8183/n/naef4de786027"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
+   "results": [
+    "https://x.com/finricefield/status/2129161415801921691",
+    "https://x.com/finricefield/status/2129161410324070585",
+    "https://x.com/otemachiprep/status/2128491954535006712",
+    "https://x.com/finricefield/status/2129161404393398384",
+    "https://x.com/RoadToBanker/status/2127900551702823370",
+    "https://x.com/Dee_CPA_AI/status/2128625325894689002",
+    "https://x.com/F380503545921/status/2098005215123546539"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
+   "results": [
+    "https://www.linkedin.com/pulse/同じ数字でも意味は違う-daisuke-hiraoka-j2axc",
+    "https://jp.linkedin.com/posts/宏徳-高木-69a109108_競合の決算比較は数字より先に利益の定義をそろえる-競合の決算を調べて社長-activity-7531506276581879808-6gzX",
+    "https://jp.linkedin.com/posts/駿人-大野-72878b21b_報告の種類が増えると集計よりもそろえる作業に時間がかかることがあります-activity-7526071063697571840-rw8E",
+    "https://www.linkedin.com/pulse/3つの違う視点ひとつの同じ問い-vol12-masa-sawamoto-vlbzc/",
+    "https://jp.linkedin.com/in/史果-柏原-6a0697408",
+    "https://jp.linkedin.com/posts/yoshiki-kumazawa-91988713_外資系でいう-q1-は基本的に-first-quarter第1四半期-activity-7444178554004803584-pSme",
+    "https://jp.linkedin.com/posts/俊彦-木津-16287b37a_自社では何を見える化すればよいのか-ここまで経営の見える化についてお伝えしてきました-activity-7498880784049549312--hKU"
    ],
    "engines": [
     "ddgs:google"
@@ -938,36 +1589,15 @@
    "n_hits": 7
   },
   {
-   "query": "site:x.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
-   "results": [
-    "https://x.com/RoadToBanker/status/2127900551702823370",
-    "https://x.com/F380503545921/status/2098005215123546539",
-    "https://x.com/F380503545921/status/2098005204218400995",
-    "https://x.com/F380503545921/status/2098005206474924190",
-    "https://x.com/MeetsDX/status/2106903972066038104",
-    "https://x.com/wattawattaw"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 6
-  },
-  {
-   "query": "site:linkedin.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "site:facebook.com 決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗）",
    "results": [
     "https://www.facebook.com/kodatokaikei/",
+    "https://www.facebook.com/masuo.kitatani.5/videos/練習場のボールはコースと同じには飛びません海外メディアgolfcomがスイングロボットで打ち比べたテストがあります同じスイングで違うのはボールだけドライバーレン/1119171354264587/",
     "https://www.facebook.com/kameda.naoki/videos/同じ通りに同じ大きさの居酒屋が2つ-同じ料理同じ味同じ値段違うのは明日のお客さんの人数が分かるかどうかだけ-明日の人数が分からないお店1か月-多めに仕込んで来た/1932506751246860/",
-    "https://www.facebook.com/61576059511092/videos/970246705332362/",
     "https://www.facebook.com/Pragma0120/photos/決算書の話をしたい会計事務所経営の話をしたい社長未来会計の現場-vol26-セカンドオピニオン編③ある社長がこんな風におっしゃっていました税理士さんにはお願いし/1378860880911320/",
+    "https://www.facebook.com/pcschoolpareja/videos/-excelが苦手でも大丈夫列の幅がいつもバラバラで見づらい数字や文字が途中で切れてしまうそんなお悩みを一発で解決する方法を紹介します今回は-列幅を自動でそろえ/975623371412638/",
     "https://www.facebook.com/61591809867538/videos/1639755437795438/",
-    "https://www.facebook.com/17841427083835312/videos/1046505090062023/",
-    "https://www.facebook.com/DigitalValueConsulting.Inc/posts/弊社は無事に第6期を終え第7期がスタートしてから早くも2か月が経過しましたこのたび弊社hp社長ブログを更新いたしました-弊社三森代表の今期にかける想いや意気込み/1022591246958699/"
+    "https://www.facebook.com/groups/vamos.a.viajar/posts/10160539133725686/"
    ],
    "engines": [
     "ddgs:google"
@@ -977,62 +1607,633 @@
   {
    "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） note 社長",
    "results": [
+    "https://coconala.com/blogs/1789822/181845?srsltid=AY6E963YnR1fXH2r4XYk8z0k2d6CrGt30uODrCRuJOfkv3hH8qJb1xUV",
+    "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "https://note.com/ma_nakanohito/n/nfb2926887341",
+    "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/",
+    "https://keishinlab.com/guides/keishin-kessanki-henko-12kagetsu-kansan",
+    "https://www.platinumpartners.jp/column-tax-kessanki-henkou.html",
     "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/consolidated/qa-consolidated-kessanki-kotonaru-renketsu",
-    "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
-    "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
-    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "https://www.obc.co.jp/360/list/post433",
-    "https://www.kobelcosys.co.jp/column/monozukuri/251/",
-    "https://biz.moneyforward.com/accounting/basic/68465/",
-    "https://ishiomaru.com/differences/",
-    "https://globis.jp/article/7092/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） X 投稿",
-   "results": [
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/consolidated/qa-consolidated-kessanki-kotonaru-renketsu",
-    "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
-    "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
-    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "https://www.obc.co.jp/360/list/post433",
-    "https://www.kobelcosys.co.jp/column/monozukuri/251/",
-    "https://biz.moneyforward.com/accounting/basic/68465/",
-    "https://ishiomaru.com/differences/",
-    "https://globis.jp/article/7092/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls site:linkedin.com",
-   "results": [
-    "https://in.linkedin.com/in/rahul-rajesh-mulchandani",
-    "https://in.linkedin.com/in/nishyads",
-    "https://in.linkedin.com/in/anushka-awasthi-540620216",
-    "https://in.linkedin.com/in/jwala-singh-",
-    "https://www.linkedin.com/in/raj18",
-    "https://in.linkedin.com/in/jalaj30",
-    "https://www.linkedin.com/in/chris-casucci-4515a1b",
-    "https://in.linkedin.com/in/nishit-shah-spjimr",
-    "https://www.linkedin.com/posts/dr-bhoomi_investmentbankingcourse-wizenius-ebitda-activity-7502701296077127681-8zVV",
-    "https://www.linkedin.com/posts/-kanhaiyalal_calendarization-financialalignment-comparablecompanies-activity-7347285688414887936-fNc_"
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 8
+  },
+  {
+   "query": "決算期の違う会社の数字を同じ12か月にそろえる方法（カレンダー化・LTM・NTM・実績の月と見込みの月の合成・季節性の強い業種での失敗） X 投稿",
+   "results": [
+    "https://support.freee.co.jp/hc/ja/articles/50802240748441-%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%AE%E6%B1%BA%E7%AE%97%E6%9C%9F%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E8%A9%A6%E7%AE%97%E8%A1%A8-%E5%86%85%E9%83%A8%E5%8F%96%E5%BC%95%E3%81%AE%E5%90%8C%E6%9C%9F-%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://jisedai-kansa.jp/ipo-knowledge/post-1868/",
+    "https://www.obc.co.jp/360/list/post433",
+    "https://biz.moneyforward.com/accounting/basic/68465/",
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/restructuring/qa-restructuring-2017-10-20-10",
+    "https://www.kobelcosys.co.jp/column/monozukuri/251/",
+    "https://www.youtube.com/watch?v=RZr9Wz1WPKI",
+    "https://www.canon-its.co.jp/solution/industry/cross-industry/superstream/column/article/tettei-vol-017",
+    "https://ishiomaru.com/differences/",
+    "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "calendarization fiscal year alignment LTM NTM stub period comparable companies pitfalls site:linkedin.com",
+   "results": [
+    "https://in.linkedin.com/in/anshika-jain-9127571b2",
+    "https://in.linkedin.com/in/nishyads",
+    "https://in.linkedin.com/in/rahul-rajesh-mulchandani",
+    "https://in.linkedin.com/in/anushka-awasthi-540620216",
+    "https://www.linkedin.com/in/raj18",
+    "https://in.linkedin.com/in/jwala-singh-",
+    "https://in.linkedin.com/in/jalaj30",
+    "https://www.linkedin.com/in/chris-casucci-4515a1b",
+    "https://in.linkedin.com/in/nishit-shah-spjimr",
+    "https://www.linkedin.com/posts/dr-bhoomi_investmentbankingcourse-wizenius-ebitda-activity-7502701296077127681-8zVV"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 10,
+ "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "決算短信の累計からLTMを組み立てる手順は、",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "たとえば評価する対象会社が3月期決算であれば、コンプス全社を対象会社と同じ「4月〜翌年3月」に揃えることもあります",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期調整（カレンダライゼーション）とは？暦年換算の計算法｜大手町プレップ",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期調整（カレンダライゼーション）の定義と、なぜ比較分析で必要になるのか",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3月決算と12月決算の会社を暦年ベースにそろえる月割り換算の計算方法",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本企業の決算期の実態と、海外比較で生じる注意点（2026年8月時点）",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期調整（カレンダライゼーション、Calendarization、読み方：けっさんきちょうせい）とは、決算期が異なる企業同士を比較できるようにするため、各社の財務数値を共通の暦年（1月〜12月）や四半期ベースに按分・換算する分析技法です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期がバラバラなままでは、売上高やEBITDAといった数値を横並びで比較しても、対象期間がずれているために正確な比較になりません",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、類似上場会社の株価倍率（EV/EBITDA等）を比較する際、決算期のズレが倍率の歪みにつながるため、暦年換算やLTM（直近12ヶ月）換算が欠かせません",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、日本の対象会社（3月決算が多い）と海外の比較対象会社（12月決算が多い）の業績を同じ土俵で議論するために使われます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "でも、決算期の異なる取引先を業種内で相対比較する際に同様の按分が必要になります",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期の内訳が分からない場合の簡便的な方法として、決算期をまたぐ2つの事業年度の数値を、月数の割合で加重平均する「月割り（straight-line）」の考え方が使われます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば3月決算（4月〜翌3月）の会社をその年の暦年（1月〜12月）に合わせる場合、当該事業年度のうち4月〜12月の9か月分と、翌事業年度のうち1月〜3月の3か月分を組み合わせます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3月決算の会社について、当期（前年4月〜当年3月）の売上高が120,000、翌期（当年4月〜翌年3月）の売上高が132,000だったとします",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "コンプス分析やLBOモデルでは、対象会社ごとの決算期情報を入力シートに持たせ、暦年換算・LTM換算を自動計算させるのが実務です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "各社の決算期（何月決算か）と直近開示された四半期・本決算の数値を入力欄として並べる",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期の​異なる​会社の​数値を​月割り・​LTMで​暦年換算し、​コンプス​分析の​比較​可能性を​担保できるようになる",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "いちばん手軽なのは、直近の通期決算の数字をそのまま使うことでしょう",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この時点で、3月決算のA社の直近通期（2026年3月期）は8か月前に終わった期間、12月決算のB社の直近通期（2025年12月期）は11か月前に終わった期間です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "どの会社も、いま手に入る最新の決算までの12か月分の実績にそろえます",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第5回では、投資銀行の実務で行われているLTMの計算方法を、架空の上場3社（A社・B社・C社）とX社の決算資料を使って解説します",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算月の違う3社で、式に入る数字がどう変わるか",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この記事では、実際の決算資料の形式に当てはめて、3社とX社のLTMを計算するところまで進めます",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3社は決算月が違うので、当期の累計期間の長さもばらばらです",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A社（3月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "B社（12月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第3四半期決算短信",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "C社（6月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第1四半期決算短信",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "X社（3月決算）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMの式に入れる「当期の累計」と「前期の同じ期間」は、年に一度の有価証券報告書には載っていません",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2024年4月から、金融商品取引法にもとづく第1・第3四半期の四半期報告書は廃止され、取引所の四半期決算短信に一本化されました",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "日本企業の決算期の実態と、海外比較で生じる注意点（2026年8月時点）",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "季節性の強い事業では月割りの前提が実態と乖離しやすい点に注意し、可能な限り四半期の実績値を優先します",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期ごとの数字に分け直してから足すよりも拾う数字が少なく、間違いが起きにくい方法です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMが実績や予想から大きく外れていたら、四半期単独の数字を拾った、前期の同じ期間を引き忘れた、調整前と調整後の数字を混ぜた、といった誤りを疑います",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMが直近通期と今期予想の間に収まっているかで、拾い間違いを確かめる",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "特に小売・観光・建設のように季節性が強い業種では、月割りの単純按分は繁忙期・閑散期の偏りを均してしまい、実態と乖離しやすい点に注意してください",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "を4四半期分合算するような誤りが起こります",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTM EBITDAを​マルチプルに​使う際の​注意点",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期開示制度が変わった日本での実務上の注意点",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "短信は監査対象外で、開示粒度が有報より粗い場合がある点には注意が必要です",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "決算短信の累計からLTMを組み立てる手順は、",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "どの期間に揃える場合も、全社を同じ12ヶ月に揃える作業をカレンダライゼーションと呼び、月数で按分する計算方法は変わりません",
+    "url": "https://finance-rice-field.com/ltm-ebitda-calendarization",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3月決算と12月決算の会社を暦年ベースにそろえる月割り換算の計算方法",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期の内訳が分からない場合の簡便的な方法として、決算期をまたぐ2つの事業年度の数値を、月数の割合で加重平均する「月割り（straight-line）」の考え方が使われます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "【コンプス実践 第5回】LTMの計算：四半期の累計から直近12か月を組む手順",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第5回では、投資銀行の実務で行われているLTMの計算方法を、架空の上場3社（A社・B社・C社）とX社の決算資料を使って解説します",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第1回で示した5つのステップの、ステップ④にあたります",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期ごとの数字に分け直してから足すよりも拾う数字が少なく、間違いが起きにくい方法です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMに入れるのは、開示されたままの利益ではなく、第4回の方法で調整した利益（調整後EBITDAと調整後当期純利益）です",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "次回の第6回（12月12日公開予定）では、ステップ⑤として、決算期の違う3社の予想を同じ期間にそろえるカレンダライズを行います",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "を積み上げる2つの計算式と、両者が一致することの検算方法",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Excelでこれらの期間集計を動的に作る型（EOMONTH・SUMIFS・INDEX/MATCHの組み方）",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "するか」という計算式とExcelでの型です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期が​異なる​会社を​Compsで​比較する​方法",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "方法1で検算すると、FY2025通期実績（",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "＝12,700／1,970となり、方法2の四半期積み上げと完全に一致します",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（方法2で使う数値）",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "で暫定的に年間水準を推計する方法もありますが、季節性の影響を強く受ける粗い近似です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "を作る方法も、データの粒度によって2通りあります",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTMの方法2",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "決算期と​カレンダー​年度の​変換とは？​月割り補正の​方法",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "IC資料やレポートでは、スタブ期間を跨いだ数値であることと、その補正方法を必ず注記してください",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Excelでの​実装：EOMONTH・​SUMIFSの型",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "の段階でこの期間設計を決めておくのが実務上のコツです",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "LTM倍率とNTM倍率を混ぜて比較するのは典型的なミスです",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "深掘りでは「LTMとNTMのどちらの倍率が低く出やすいか（成長企業ではNTM）」「BS項目にLTMを使わない理由」「カレンダライズの方法」が問われます",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その​AIの​使い方、",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "例えば3月決算（4月〜翌3月）の会社をその年の暦年（1月〜12月）に合わせる場合、当該事業年度のうち4月〜12月の9か月分と、翌事業年度のうち1月〜3月の3か月分を組み合わせます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "当期120,000と翌期132,000の間の水準に暦年換算値123,000が収まっており、成長が続く会社を月数の重みで按分した結果として整合的です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "計算結果の確かめ方と、Excelでの作業",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "3社とX社のLTM（計算結果）",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "開示値でLTMを作ってから一過性損益をまとめて引いても、結果は同じです",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "期間ごとに調整しておけば、こうした場合も自然に正しい結果になります",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期データを縦に持ち、直近4四半期をSUMする設計でも同じ結果になります（検算として両方式を突き合わせると事故を防げます）",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば通期100億円、前年同期75億円、当期90億円ならLTMは115億円です",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "実務家はさらに、換算の前提（月割りか四半期積み上げか）を脚注に明記し、他のアナリストが検証できるようにしておきます",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AIで作り、検証まで学ぶ8講座",
+    "url": "https://otemachiprep.com/glossary/calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期決算短信のキャッシュ・フローに関する注記を見落とし、減価償却費を推定で埋めてしまう",
+    "url": "https://finance-rice-field.com/trading-comps-5",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "が必要な場合は、当期累計から前四半期までの累計を差し引いて逆算する一手間が必要になります（例：Q2単体＝",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この逆算をせず開示されている累計値をそのまま4倍・2倍するようなショートカットは、季節性のある事業では大きく実態からずれるため避けてください",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "で暫定的に年間水準を推計する方法もありますが、季節性の影響を強く受ける粗い近似です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "基準日セルを1か所に集約し、そこから全期間を逆算する",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "​データが​直近1か​月分しかない​場合は、​ランレート​換算に​よる​粗い​推計にと​どまります",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AIで作り、検証まで学ぶ8講座",
+    "url": "https://otemachiprep.com/mod-027-ltm-ntm-calendarization/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "四半期データを縦に持ち、直近4四半期をSUMする設計でも同じ結果になります（検算として両方式を突き合わせると事故を防げます）",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "AIで作り、検証まで学ぶ8講座",
+    "url": "https://otemachiprep.com/glossary/ltm-ntm/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
+ },
+ "runs": 11,
  "first_researched_at": "2026-11-07T10:53:26.370812+00:00"
 }

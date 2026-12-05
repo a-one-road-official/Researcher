@@ -1,0 +1,1567 @@
+{
+ "name": "GSC",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T12:59:16.908573+00:00",
+ "official_url": "https://gscapts.com/",
+ "identified_by": "search:ddgs:google:GSC",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Customer Satisfaction Is Our Top Priority",
+    "url": "https://gscapts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Just a great move-in experience. The management team here is world-class. Apartments are spacious and fairly quiet. The property is pretty well kept. I have enjoyed my time living ...",
+    "url": "https://gscapts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I've lived here at Madison for several years now. The place is always improving and is already at a point where I can honestly say it's the best place I've lived in Florida. If ...",
+    "url": "https://gscapts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Just a great move-in experience. The management team here is world-class. Apartments are spacious and fairly quiet. The property is pretty well kept. I have enjoyed my time living here so far.",
+    "url": "https://gscapts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I've lived here at Madison for several years now. The place is always improving and is already at a point where I can honestly say it's the best place I've lived in Florida. If something needs fixing, it gets fixed. The staff is very attentive and that includes both the office and maintenance staff. If you're considering moving to the Largo area, please give this place serious consideration.",
+    "url": "https://gscapts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To exceed the expectations of our residents in satisfying their community apartment needs. Our guiding principles are trust, honesty, integrity and ethical conduct. We believe that sensitivity and responsiveness to our residents are necessary to the growth and long-term success of our company.",
+    "url": "https://gscapts.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "To be a first-class provider of apartment homes and apartment management services.",
+    "url": "https://gscapts.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "First Class Service Providers Since 1971",
+    "url": "https://gscapts.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "(Provisional Translation) Basic Policy for Global Startup Campus Initiative (Summary)（PDF形式：394KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Provisional Translation) Basic Policy for Global Startup Campus Initiative（PDF形式：234KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Provisional Translation) Implementation Policy for Pilot Activities（PDF形式：209KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Provisional Translation) Implementation Guidelines for Pilot Activities（PDF形式：259KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Provisional Translation) Policy on Research Security and Research Integrity for the Global Startup Campus (GSC) Initiative（PDF形式：241KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Provisional Translation) Policy on Intellectual Property Matters for the Global Startup Campus (GSC) Initiative（PDF形式：170KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Provisional Translation) Basic Policy on Intellectual Property Management for the Global Startup Campus (GSC) Initiative （PDF形式：297KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Initiative is an initiative to establish a world-class hub for an innovation ecosystem in Japan that promotes high-risk research and development and drives Japan’s growth.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Addressing global societal challenges while driving Japan’s economic growth. Leveraging international competitiveness in critical and emerging technologies to strengthen economic security and enhance diplomatic capabilities. GSC Initiative promotes the advancement of science and technology, helping to drive Japan’s future growth.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Contribution to GDP, stock markets, and major companies to promoting innovation",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Japan Business Federation (Keidanren) announced a proposal about startups. [\"Vision for Startup Breakthrough,\" 2022]",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(providing business management",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "acquisition of intellectual property rights, etc.)",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Fellowship programs are being implemented to cultivate key talent essential for ecosystem-building, including outstanding researchers, startup founders, and VCs.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Promoting interaction through events and others for the formation of",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(Fellowship) Programs",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "International Research Program",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Budget: Approximately",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "This program has the following features:",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Based on the innovative themes, Principal Investigators (PIs) are selected, and ambitious researchers aiming for commercialization are supported.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Call for and select principal investigators on the themes: around summer 2026",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Venture Builder Program",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Targets include not only the outcomes of international research programs, but also research seeds and startups in the deep-tech field originating from Japanese universities, research institutions, and hub cities, with a focus on global expansion.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Providing commercialization support (*) through partnerships with leading domestic and international organizations experienced in bringing university research to market.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(*)For example, support measures may include providing business management know-how to researchers aiming to become entrepreneurs, mentoring, assistance in building communities, provision of gap funding, opportunities for networking between overseas VCs and startups, and establishing collaborative frameworks with domestic universities.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "The program is characterized by the implementation of a global-level program, utilizing domestic and international commercialization support organizations with a proven track record as partner entities.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Applications open starting in April 2026, depending on the program",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Calls for Applications for Each Program",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Talent Development Program",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Talent development through long-term overseas OJT Characterized by the implementation of the programs utilizing proven external organizations domestically and overseas as partner entities",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "<Outline of the Program>",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Dispatching young researchers to overseas universities' labs that can produces startups",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "project No.9",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "“A New Lawsuit Puts the Online White Supremacy Pipeline on Trial”",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Undergraduate Transfer Program (for international transfer students):",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "April 1, 2026",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "April 22, 2024",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "April 2, 2024",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "April 1, 2017",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "[Event Report] GSC Promotion in India",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "[Event Report] GSC Promotion at Universities in Vietnam",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Production",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Data Management",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "2025 Premiere: SOLIDWORKS & 3DEXPERIENCE",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity Assessments",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Business Process Review",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SOLIDWORKS PDM Professional",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The design approval process was paper-based.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Revision process was not automated.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Improved Process Using SOLIDWORKS PDM Professional",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "About SOLIDWORKS PDM Professional",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our leadership strongly believes in growing and developing our people. We desire for all employees to reach their full potential in a thriving, healthy workplace environment.",
+    "url": "https://gscapts.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Startups account for 44% of the total market capitalization of S&P 500 of the U.S., and 62% of the amount of investments in R&D made by U.S.-listed companies. [Ilya Strebulaev, “What It Takes to Build a Unicorn”]",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "acquisition of intellectual property rights, etc.)",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "※VC (ベンチャーキャピタル) とは高成長が見込まれる未上場スタートアップに投資する「ハイリスク・ハイリターン」の投資会社を指す",
+    "url": "https://www8.cao.go.jp/cstp/campus/gaiyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "グッドスマイルカンパニーの子会社であるグッドスマイルフィルムが企画、制作プロデュース、宣伝プロデュース、音楽制作などを行った作品を記す",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "のメインスポンサーとなり、2010年からは子会社の",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "Seamless file synchronization between remote employees.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Investments Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Investments Revenue",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At GSC Investments",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of GSC Investments?",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Investments generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does GSC Investments have?",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Google states that queries in AI Search are too diverse and would breach privacy standards. Instead, they appear in the Insights report aggregated into \"query groups\" that bundle queries with similar meanings. Top, rising, and declining groups are listed based on impressions.",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "IRP Japan｜グローバル・スタートアップ・キャンパス（GSC）構想 国際研究プログラム",
+    "url": "https://www.irpjapan.org/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の次世代イノベーションを加速させるグローバル研究プラットフォーム",
+    "url": "https://www.irpjapan.org/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "は、国内外の研究人材、アイデア、投資を結びつけることで、日本のディープテック・スタートアップ・エコシステムを強化する日本政府の施策です",
+    "url": "https://www.irpjapan.org/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Secretariat of Science, Technology and Innovation Policy, Cabinet Office, Japan",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Advancing Science and Technology as a Driver of Japan’s Economic Growth",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Initiative is an initiative to establish a world-class hub for an innovation ecosystem in Japan that promotes high-risk research and development and drives Japan’s growth.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Addressing global societal challenges while driving Japan’s economic growth. Leveraging international competitiveness in critical and emerging technologies to strengthen economic security and enhance diplomatic capabilities. GSC Initiative promotes the advancement of science and technology, helping to drive Japan’s future growth.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Japan Business Federation (Keidanren) announced a proposal about startups. [\"Vision for Startup Breakthrough,\" 2022]",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Targets include not only the outcomes of international research programs, but also research seeds and startups in the deep-tech field originating from Japanese universities, research institutions, and hub cities, with a focus on global expansion.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Promoting the formation of networks by accepting outstanding overseas researchers to pioneering labs in Japan",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "*As for Japanese organizations that accept young researchers, an open call will be issued separately.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "@ 他方、日本のスタートアップやイノベーション・エコシステムは、下記の解決すべき課題",
+    "url": "https://www8.cao.go.jp/cstp/campus/gaiyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "連携 ー a EE 0x) 札幌:北海道、東北國、東京園、中部較、関西園、広島、北九州、福岡",
+    "url": "https://www8.cao.go.jp/cstp/campus/gaiyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "フィギュアは自社製品以外に代理店業務として、マックスファクトリー、",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "5月 - 株式会社に改組",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社グッドスマイルロジスティクス&ソリューションズ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "Ultra Tokyo Connection, LLC",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マックスグッドスマイルホールディングス",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "国内2拠点目 グッドスマイルカンパニー望月工場の竣工式フィギュア製作などの生産効率向上の見込み 鳥取県倉吉市 - 日本海テレビ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "ネット掲示板「4chan」と、日本の玩具メーカーとの知られざる深い関係",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "「株式会社アクアマリン」「株式会社イージーエイト」発売商品についてのお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アクアマリン「時崎狂三 決意のafter date style」についてのお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アクアマリン発売商品についてのお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "グッドスマイルカンパニー、日本最高峰のモータースポーツSUPER GTのシリーズスポンサーに！",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": ",株式会社グッドスマイルカンパニー,2014年5月2日",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "レッドブル、世界最速のモータースポーツという「Red Bull Air Race Chiba 2015」を日本初開催",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": ",株式会社グッドスマイルパートナーズ,2018年12月11日",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "16 directions●株式会社ジュウロクホウイ公式サイト",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マックスグッドスマイルホールディングスの情報｜国税庁法人番号公表サイト",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "日本のコンピュータゲームメーカー・ブランド",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "2001年設立の日本企業",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Outbound (for current UTokyo (Komaba) students):",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "私は東京で生まれ育ち、現在はアメリカの首都ワシントンDCで生活しています",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "また、世界と交流する中で日本についても知る必要があるため、日本国内での交流も進めています",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "私自身、サマースクールや大学留学を通じて、日本について様々な質問を受け、その際に自分が東京しか知らないことを実感しました",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "世界と交流する中で、日本人として日本のことを知ることも重要です",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内と海外の両方での交流を提供していきたいと考えています",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、グローバル人材やデジタル人材育成のために様々な政策が打ち出されていますが、政策と現場の乖離が問題になっているようです",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "「Let's Think About 選択的夫婦別姓～グローバル視点で見た日本の現在地・共感とアクションのための対話イベント～」開催！by The GROW&GLOW COLLECTIVE",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "2025年は2月14日バレンタインデーに日本で Glocal Solutions from Classroom（GSC）を法人化した年でした！",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "私が国際機関で色々な国で働く中で、世界レベルで活躍する日本人が他の国籍に比べて少ないと感じていたので、世界で戦っていけるような日本人をもっと育てて、日本の国際社会での地位を上げると共に、世界の問題解決に日本人の知恵と経験を役立てていきたいと思い、国際社会で活躍できる次世代育成を目指して、立ち上げました",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "ペルー、日本、アメリカの3名の講師からそれぞれ、Inspirationが沸くような３Dプリンタの使い方（自分のストレスレベルに合わせたカカオをいれたチョコ作りなど）から、アメリカの学校での３Dプリンタの授業での取り入れ方、ブータンでの自助具づくりのメイカーソンの話、など、色々と事例を紹介していただきました",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "今年はプログラムをさらにブラッシュアップし、日本での対面交流プログラムも含めて開催予定なので、興味のある方はぜひご連絡ください",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "２）東京大学の国際教育学部の生徒さんへ向けた講演",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail: gsuc.h8k@cas.go.jp",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "info@gsc-3d.com",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "info@gsc-3d.com",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "IRP Japan｜グローバル・スタートアップ・キャンパス（GSC）構想 国際... — 科学からスタートアップへ グローバル・スタートアップ・キャンパス（GSC）構想 は、国内外の研究人材、アイデア、投資を結びつけることで、日本のディープテック・スタートアップ・エコシステムを強化する日本政府の施策です。",
+    "url": "https://www.irpjapan.org/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバル・スタートアップ・キャンパス（GSC）構想Global Startup C... — Sep 17, 2026 · グローバル・スタートアップ・キャンパス（GSC）構想における研究セキュリティ・研究インテグリティ等の対応方針（PDF形式：281KB） グローバル・スタートアップ・キャンパス（GSC）構想における知財関係の対応方針（PDF形式：373KB）",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Global Startup Campus (GSC) Initiative|Cabinet Secretariat — GSC Initiative is an initiative to establish a world-class hub for an innovation ecosystem in Japan that promotes high-risk research and development and drives Japan’s growth.",
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバル・スタートアップ・キャンパス (GSC) 構想の概要について — スタートアップはイノベーションと高い成長ポテンシャルを有する経済成長の担い手 他方、日本のスタートアップやイノベーション・エコシステムは、下記の解決すべき課題が存在 GSC構想の実現により、これらの課題を一体的に解決",
+    "url": "https://www8.cao.go.jp/cstp/campus/gaiyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「前例のない挑戦」…技術革新へ日米の生態系連携、GSC構想が動き出す... — Aug 29, 2025 · 米マサチューセッツ工科大学（MIT）などを誘致して日本のイノベーションエコシステム（協業の生態系）と海外のエコシステムをつなぐ重要施策だ。 構想を推進する運営法人の設立が遅れる中で、研究開発や人材交流などを先行的に進めることになった。",
+    "url": "https://newswitch.jp/p/46794",
+    "pass": 3
+   },
+   {
+    "quote": "GSC 2025 - Join the Global Spine Congress 2027 in Yokohama! — AO Spine’s annual meeting, the Global Spine Congress (GSC), is the leading world class spine congress gathering thousands of spine surgeons worldwide. In June 2027, GSC will welcome spine care professionals from around the world to meet in Yokohama, Japan.",
+    "url": "https://globalspinecongress.org/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバル・スタートアップ・キャンパス（GSC）構想Global Startup C... — Sep 17, 2026 · 「グローバル・スタートアップ・キャンパス（GSC）構想における研究セキュリティ・研究インテグリティ等の対応方針」を決定しました。 （PDF形式：281KB） 「グローバル・スタートアップ・キャンパス（GSC）構想における知財関係の対応方針」を決定しました。 （PDF形式：373KB） 「グローバル・スタートアップ・キャンパス（GSC）構想における知的財産マネジメントに係る基本方針」を決定しました。 （PDF形式：239KB） 令和8年4月1日更新. 令和7年7月9日決定.",
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Global Science Course — The Global Science Course (GSC) is established to foster future leaders in an international environment. It is also our aim to create an all-English learning hub in fundamental sciences for both Japanese and foreign undergraduate students.",
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Studies - GSC — GSC lends our expertise in 3D engineering software and hardware solutions to help your business grow. Find out more about Customer Case Studies here and contact us today.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies Archives - GSC — Apr 10, 2026 · In the world of high-precision manufacturing, operational visibility, data accuracy, and production efficiency are non-negotiable. For Standby Screw Machine Products, a leading machined parts manufacturer based in Ohio, these challenges…",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "GSC - Customer Case Study — GSC partnered with WebCrayonsBiz (Information Technology and Services) to solve key challenges. \"GSC - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/webcrayonsbiz/case-study/gsc-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: GSC Technologies Inc boosts Organize-it! sales ... — GSC Technologies Inc (Manufacturing) partnered with VIBRANT Marketing to solve key challenges. \"GSC Technologies Inc surpasses sales objectives in the USA with VIBRANT Marketing\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/vibrant-marketing/case-study/gsc-technologies-inc-surpasses-sales-objectives-in-the-usa-with-vibrant-marketing",
+    "pass": 3
+   },
+   {
+    "quote": "GSC's Success Factors and Strategies | PDF - Scribd — Goode Sure Components has achieved success through several factors: 1) Goode's 20 years of experience as a precision engineer and buyer gave him deep understanding of customer needs and buying behaviors.",
+    "url": "https://www.scribd.com/document/483163455/CASE",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Enterprises, Inc. - Wikipedia — Grocery Supply Company was founded in 1947 by Ken McKenzie, Curtis McKenzie, and Woodrow Brittain in Mount Vernon, Texas. The company was created to supply food and other products to grocery stores in the area. In 1953, the company moved to its present location in Sulphur Springs, Texas.",
+    "url": "https://en.wikipedia.org/wiki/GSC_Enterprises,_Inc.",
+    "pass": 3
+   },
+   {
+    "quote": "GSC – Overview – Funding, Revenue & Growth – 2026 — Discover GSC's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/gsc",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Investments Revenue, Funding & Valuation - prospeo.io — GSC Investments is a leading owner, operator, and developer of manufactured housing communities and small-bay industrial buildings. We are committed to creating long-term value for our tenants, partners, and stakeholders by combining disciplined investment strategies with hands-on operational expertise.",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "GSC - Overview, News & Similar companies | ZoomInfo.com — Oct 2, 2026 · Founded in 1947 and headquartered in Suluphur Springs, Texas, GSC is a grocery store supplier. The company supplies brands with products including sandwiches, pastries, pizza fried chicken and more.",
+    "url": "https://www.zoominfo.com/c/gsc-enterprises-inc/16843827",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Group – Estimated Net Worth, Growth & Competitor Overview … — Discover GSC Group's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/gsc-group",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Production",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Mark Two industrial grade printer",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "and saw ROI within 9 months. New 3D parts make up their production line including an ultrasonic welding fixture, multiple grippers, packaging prototypes and a new assembly machine.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: From a Broken Part to an Optimal Product Design",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SAS Forks is a manufacturer of attachments for wheel loaders and excavators for use in the auto salvage industry and other severe duty markets. When SAS Forks experienced an issue with a prototype of their EXTREME Auto Processor, SAS Forks turned to SOLIDWORKS Simulation to identify and correct the deficiency in the design.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Airstream came to GSC during a cost reduction initiative that involved changing the way they manufactured their time-tested camper frames. They wanted to switch to a more cost-effective manufacturing process while also light weighting their components.",
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Production",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Scaling Custom Manufacturing Without Slowing Down Engineering",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting Engineering to the Rest of the Business There’s a larger opportunity that often goes unaddressed in growing manufacturing organizations: engineering doesn’t operate in isolation, yet in many companies, it…",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Igniting the Next Generation of Manufacturing Talent: How Project IGNITE Is Turning Curiosity Into Career Pathways",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers across the country are facing a common challenge: a growing demand for skilled talent and a shrinking pipeline of young people entering technical careers. For many students, the issue…",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Turning Manufacturing Challenges into Global Growth with DELMIAWorks",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "In the world of high-precision manufacturing, operational visibility, data accuracy, and production efficiency are non-negotiable. For Standby Screw Machine Products, a leading machined parts manufacturer based in Ohio, these challenges…",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Improving Age-Old Manufacturing Processes with Markforged 3D Printing: Valmet Foundry Customer Case Study",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "By revamping age-old foundry processes, Valmet changed their manufacturing processes to be more cost-saving, convenient, and efficient than previously thought possible. It also gave them manufacturing independence for applications throughout their line. Learn more.",
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Investments is a leading owner, operator, and developer of manufactured housing communities and small-bay industrial buildings. We are committed to creating long-term value for our tenants, partners, and stakeholders by combining disciplined investment strategies with hands-on operational expertise.",
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "GSC代表・今泉沙織からのご挨拶(メンバー紹介Part1) Sep 5, 2024 · こんにちは！ Glocal Solutions from Classroom (GSC)・SNS担当のTAKUYAです。 今回はGSCの代表である、今泉沙織からのご挨拶とGSCの設立経緯などを紹介していこうと思います！",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "Clicks from AI Search Are Now Visible in GSC—Just Don't Add ... The 28-day opt-out experiment that made waves in November had to rely on period-over-period estimates because GSC wasn't breaking out AI-driven clicks separately.",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "GSC-Yokohama Hub｜note Global Shapers Community横浜ハブのメンバーによるnoteマガジン。 GSCとは世界経済フォーラムにより組織される多様なバックグラウンドを有する20-30代の若者によるコミュニティです。 ここではGSCの活動やメンバーの話をゆるくシェアしていきます。",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "GSC2025年の振り返り｜Glocal Solutions from Classroom(GSC) Jan 9, 2026 · 一般社団法人Glocal Solutions from Classroom（GSC）代表の今泉沙織です。 2026年もすでに10日経ってしまいましたが、ここで、2025年の振り返りをしたいと思います！ GSCについて初めて知ったという方にも私たちの活動を知っていただければと思います。",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "GSC代表・今泉沙織からのご挨拶(メンバー紹介Part1)｜Glocal Solutions from Classroom(GSC)",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "GSC代表・今泉沙織からのご挨拶(メンバー紹介Part1)",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "Glocal Solutions from Classroom(GSC)",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "Glocal Solutions from Classroom(GSC)・SNS担当のTAKUYAです。",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "今回はGSCの代表である、今泉沙織からのご挨拶とGSCの設立経緯などを紹介していこうと思います！",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "Glocal Solutions from Classroom代表の今泉沙織です。",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "私は東京で生まれ育ち、現在はアメリカの首都ワシントンDCで生活しています。",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン国際交流事業を始めたきっかけは、世界を身近に感じ、地球規模の問題を自分ごととして捉え、地元から世界の友達と共に問題解決できる人を増やし、より平和でサステナブルな地球を次の世代に残したいという思いからです。また、自分が世界銀行という国際機関で専門としていた教育テクノロジーやイノベーションの知識と経験を活かして、人材育成に貢献したいと考えたからです。",
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "pass": 3
+   },
+   {
+    "quote": "Clicks from AI Search Are Now Visible in GSC—Just Don't Add Them Together｜Humpday Works│中小企業・地方企業の集客課題をSEO×AIで改善",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Clicks from AI Search Are Now Visible in GSC—Just Don't Add Them Together",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Humpday Works│中小企業・地方企業の集客課題をSEO×AIで改善",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On December 1, Google added clicks and average CTR to the Generative AI performance report in Search Console.",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Until now, this report only showed impressions. For the past six months, we had been stuck in a state where we knew our content appeared in AI searches, but had no idea how many visitors actually came from them, forcing companies to get by on estimates. Now, we finally have official figures.",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, there is one major pitfall with this data. To state it upfront:",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "these clicks do not represent new incoming traffic",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". If you include them in monthly reports without understanding this, the numbers will not add up.",
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "GSC-Yokohama Hub｜note",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "Global Shapers Annual Summit 2026 参加レポート",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年1月スタディーツアー】津南町のサーキュラーエコノミーツアー",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "【開催レポート】ENJOY & EXPLORE THROUGH THE ART!!～アートを楽しみ、アートの可能性を探ろう！～by The GROW&GLOW COLLECTIVE",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "【Self-care×Wellbeing】国際女性デー 分科会 開催🌼by The GROW&GLOW COLLECTIVE",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "【参加者募集📣】2025年3月4日（火）国際女性デーイベント 「United Voices for Equality: 共創で加速する未来へのアクション」にて分科会を開催💐（Grow&Glow Collective企画）",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "「Let's Think About 選択的夫婦別姓～グローバル視点で見た日本の現在地・共感とアクションのための対話イベント～」開催！by The GROW&GLOW COLLECTIVE",
+    "url": "https://note.com/gscyokohama",
+    "pass": 3
+   },
+   {
+    "quote": "GSC2025年の振り返り｜Glocal Solutions from Classroom(GSC)",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "Glocal Solutions from Classroom(GSC)",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人Glocal Solutions from Classroom（GSC）代表の今泉沙織です。2026年もすでに10日経ってしまいましたが、ここで、2025年の振り返りをしたいと思います！",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "GSCについて初めて知ったという方にも私たちの活動を知っていただければと思います。",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "2025年は2月14日バレンタインデーに日本で Glocal Solutions from Classroom（GSC）を法人化した年でした！",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "私が国際機関で色々な国で働く中で、世界レベルで活躍する日本人が他の国籍に比べて少ないと感じていたので、世界で戦っていけるような日本人をもっと育てて、日本の国際社会での地位を上げると共に、世界の問題解決に日本人の知恵と経験を役立てていきたいと思い、国際社会で活躍できる次世代育成を目指して、立ち上げました。",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "2025年は以下の中高生をターゲットとしたプログラムを実施してきました。",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   },
+   {
+    "quote": "海外の生徒と課題解決やデジタルものづくり、異文化交流をしたい中高生",
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "GSC (@GSCinemas) / X Runners, your GSC x Alliance Bank Popcorn Run 2026 Runner Guide is here! 🏃♂️💚 Swipe for race pack collection, flag-off times, routes, parking, shuttle services and road closures.",
+    "url": "https://x.com/GSCinemas",
+    "pass": 3
+   },
+   {
+    "quote": "Good Smile Company (@goodsmile_en) / X GSC Figure Update! Good Smile Company MIRESI: Invisible Future Nendoroid Ende Stay tuned for more information coming soon! #miresi #nendoroid #goodsmile",
+    "url": "https://x.com/goodsmile_en",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Game World (@GSC_GW) / X GSC Game World celebrates 31 years of making games today. From the first Cossacks and Venom at the dawn of Ukrainian game development to S.T.A.L.K.E.R. 2 and Cost of Hope on modern PCs and consoles powered by Unreal Engine 5.",
+    "url": "https://x.com/GSC_GW",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Cup (@GSCCup) / X gsccup.com is updated thru the British Open. Austin O won the British and C Lyne ran away with the GSC Cup. Top 150 advance to Playoffs. If you made it, you’ll hear from me later this week.",
+    "url": "https://x.com/GSCCup",
+    "pass": 3
+   },
+   {
+    "quote": "DAKAI:GSC on X: \"予約投稿仕込んでたら寝落ちしてて草 続き頑張りま... 予約投稿仕込んでたら寝落ちしてて草 続き頑張ります、、、 02 Dec 2026 12:10:01",
+    "url": "https://x.com/GSC_kai/status/2128099363687903649",
+    "pass": 3
+   },
+   {
+    "quote": "グッドスマイルカンパニー【公式】 (@gsc_goodsmile) / X グッドスマイルカンパニーの公式Xアカウント。 最新情報や商品情報・関連情報などをお知らせします！ ※28新卒選考エントリー受付中：https://t.co/lPgl6vo99u ※商品等のご質問はカスタマーサポートへご連絡ください：https://t.co/OUheYprvvz",
+    "url": "https://x.com/gsc_goodsmile",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "GSC - LinkedIn Headquartered at the Port of Oakland and operating nationwide, the GSC Enterprises Family of Companies provides customized logistics and supply chain solutions to the world’s largest retailers ...",
+    "url": "https://www.linkedin.com/company/gogsc",
+    "pass": 3
+   },
+   {
+    "quote": "GSC - LinkedIn GSC provides comprehensive engineering solutions, with a seamless, integrated workflow, for every aspect of product development – design, simulation, 3D printing, communication, and data...",
+    "url": "https://www.linkedin.com/company/gsc3d",
+    "pass": 3
+   },
+   {
+    "quote": "Ben Armstrong, C.E.T., GSC - Graham | LinkedInGrupo Sevilla Control (GSC) - LinkedInGSC | LinkedInGSC Technologies Inc. - LinkedInResolve GSC | LinkedIn Experience: Graham · Education: Southern Alberta Institute of Technology · Location: Calgary · 500+ connections on LinkedIn. View Ben Armstrong, C.E.T., GSC’s profile on LinkedIn, a... Grupo Sevilla Control (GSC) is a leading manufacturer of machi",
+    "url": "https://ca.linkedin.com/in/ben-armstrong-c-e-t-gsc-aa6a028",
+    "pass": 3
+   },
+   {
+    "quote": "Grupo Sevilla Control (GSC) - LinkedIn Grupo Sevilla Control (GSC) is a leading manufacturer of machined & assemblies of aluminium and hard metal (titanium, inconel and steel) aerospace parts for the major OEMs (AIRBUS,BOEING) and...",
+    "url": "https://es.linkedin.com/company/gsc-aero",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "GSC - FacebookGood Smile Company 繁體中文 - FacebookGulf South Conference | Birmingham AL - FacebookGSC Group | Montebello Vicentino - FacebookGSC-Greater Second Church | Richmond IN - FacebookGlobal Songwriters Connection | Nashville TN - FacebookGSCMOVIES | Petaling Jaya - Facebook 3 days ago · GSC. 2,683,113 followers · 62,833 talking about this · 153,888 were here. This is the official page for Go",
+    "url": "https://www.facebook.com/GSCinemas/",
+    "pass": 3
+   },
+   {
+    "quote": "Good Smile Company 繁體中文 - FacebookGulf South Conference | Birmingham AL - FacebookGSC Group | Montebello Vicentino - FacebookGSC-Greater Second Church | Richmond IN - FacebookGlobal Songwriters Connection | Nashville TN - FacebookGSCMOVIES | Petaling Jaya - Facebook 1 day ago · Good Smile Company 繁體中文. 166,196 followers · 6,424 talking about this. 帶給各位玩家更加精采的模型生活！ https://www.goodsmile.com/zh Nov ",
+    "url": "https://www.facebook.com/goodsmiletaiwan/",
+    "pass": 3
+   },
+   {
+    "quote": "Gulf South Conference | Birmingham AL - FacebookGSC Group | Montebello Vicentino - FacebookGSC-Greater Second Church | Richmond IN - FacebookGlobal Songwriters Connection | Nashville TN - FacebookGSCMOVIES | Petaling Jaya - Facebook Nov 24, 2026 · Symantha Stalcup-Buckridge and 32 others Gulf South Conference 🏈 GSC Offensive Freshman of the Year 🏅 Emile Picarella #GSCfb x Delta State Statesmen Pam",
+    "url": "https://www.facebook.com/GSCSports/",
+    "pass": 3
+   },
+   {
+    "quote": "GSC Group | Montebello Vicentino - FacebookGSC-Greater Second Church | Richmond IN - FacebookGlobal Songwriters Connection | Nashville TN - FacebookGSCMOVIES | Petaling Jaya - Facebook 2 days ago · Per GSC Group, specializzata nello sviluppo e nella produzione di prodotti chimici per l’industria conciaria, l’attenzione alla gestione e al trattamento dei rifiuti, alla riduzione dell’impatto ambient",
+    "url": "https://www.facebook.com/gsc.gscgroup/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://gscapts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gscapts.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.irpjapan.org/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www8.cao.go.jp/cstp/campus/gaiyo.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%89%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/GQ_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://globalspinecongress.org/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www8.cao.go.jp/cstp/campus/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s.u-tokyo.ac.jp/GSC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gsc-3d.com/about/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/webcrayonsbiz/case-study/gsc-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/vibrant-marketing/case-study/gsc-technologies-inc-surpasses-sales-objectives-in-the-usa-with-vibrant-marketing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/GSC_Enterprises,_Inc.",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/gsc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gsc-investments-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/gsc-enterprises-inc/16843827",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gsfc/n/n2355439ae083",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gscyokohama",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gsfc/n/n1fff00e304a0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/GSCinemas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/goodsmile_en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GSC_GW",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GSCCup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gogsc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gsc3d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/ben-armstrong-c-e-t-gsc-aa6a028",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/gsc-aero",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GSCinemas/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/goodsmiletaiwan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GSCSports/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gsc.gscgroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GSC_kai/status/2128099363687903649",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gsc_goodsmile",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GSC",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GSC",
+    "https://gscapts.com/",
+    "https://www.gsc-3d.com/",
+    "https://www.globalsustainabilitychallenge.org/",
+    "https://www.gsc.com.my/",
+    "https://grokipedia.com/page/united_states_air_force_missile_combat_competition",
+    "https://search.google.com/search-console/about",
+    "https://www.gscnv.com/",
+    "https://www.greenshield.ca/en-ca"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GSC 日本 導入",
+   "results": [
+    "https://www.irpjapan.org/ja/",
+    "https://www8.cao.go.jp/cstp/campus/index.html",
+    "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/en/",
+    "https://www8.cao.go.jp/cstp/campus/gaiyo.pdf",
+    "https://newswitch.jp/p/46794",
+    "https://www.cas.go.jp/jp/seisaku/global_startup_campus_initiative/",
+    "https://pdcgs.or.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GSC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/グッドスマイルカンパニー",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://kimini.online/blog/archives/39927",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GSC Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GQ_JAPAN",
+    "https://globalspinecongress.org/",
+    "https://www8.cao.go.jp/cstp/campus/index.html",
+    "https://www.s.u-tokyo.ac.jp/GSC/",
+    "https://www.goodsmile.com/ja",
+    "https://www.goodsmile.com/en",
+    "https://www.goodsmile.info/en/",
+    "https://gsc-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "GSC manufacturing customer case study",
+   "results": [
+    "https://www.gsc-3d.com/about/customer-case-studies/",
+    "https://www.gsc-3d.com/blog/category/customer-case-studies/",
+    "https://www.casestudies.com/company/webcrayonsbiz/case-study/gsc-customer-case-study",
+    "https://www.casestudies.com/company/vibrant-marketing/case-study/gsc-technologies-inc-surpasses-sales-objectives-in-the-usa-with-vibrant-marketing",
+    "https://www.scribd.com/document/483163455/CASE",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/rsm-us-llp_gardeners-supply-company-gsc_104131.pdf",
+    "https://gscoutsourcing.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GSC white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://partners.spectrum.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GSC founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/GSC_Enterprises,_Inc.",
+    "https://compworth.com/company/gsc",
+    "https://prospeo.io/c/gsc-investments-revenue",
+    "https://www.zoominfo.com/c/gsc-enterprises-inc/16843827",
+    "https://compworth.com/company/gsc-group",
+    "https://prospeo.io/c/gsc-projects-revenue",
+    "https://growjo.com/company/GSC"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GSC",
+   "results": [
+    "https://note.com/gsfc/n/n2355439ae083",
+    "https://note.com/humpday_works/n/n712f233ae029?hl=en",
+    "https://note.com/gscyokohama",
+    "https://note.com/gsfc/n/n1fff00e304a0",
+    "https://note.com/gsc_fukuoka/n/n1b6862cbab37",
+    "https://note.com/seigo77",
+    "https://note.com/techbits/n/nc435d5e4ad1d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GSC",
+   "results": [
+    "https://x.com/GSCinemas",
+    "https://x.com/goodsmile_en",
+    "https://x.com/GSC_GW",
+    "https://x.com/GSCCup",
+    "https://x.com/gta6_gsc",
+    "https://x.com/gsc_goodsmile",
+    "https://x.com/GoodSmile_US"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GSC",
+   "results": [
+    "https://www.linkedin.com/company/gogsc",
+    "https://www.linkedin.com/company/gsc3d",
+    "https://ca.linkedin.com/in/ben-armstrong-c-e-t-gsc-aa6a028",
+    "https://es.linkedin.com/company/gsc-aero",
+    "https://br.linkedin.com/company/gsctransforma",
+    "https://ca.linkedin.com/company/gsctechnologiesinc",
+    "https://in.linkedin.com/company/resolve-gsc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GSC",
+   "results": [
+    "https://www.facebook.com/GSCinemas/",
+    "https://www.facebook.com/goodsmiletaiwan/",
+    "https://www.facebook.com/GSCSports/",
+    "https://www.facebook.com/gsc.gscgroup/",
+    "https://www.facebook.com/secondbaptistrichmondin/",
+    "https://www.facebook.com/GlobalSongwritersConnection/",
+    "https://www.facebook.com/gscmovies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GSC note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://www.gsc.co.jp/company/message/",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GSC X 投稿",
+   "results": [
+    "https://x.com/GSC_kai/status/2128099363687903649",
+    "https://x.com/gsc_goodsmile",
+    "https://socialxup.com/gsc_goodsmile",
+    "https://www.sciencedirect.com/journal/green-synthesis-and-catalysis",
+    "https://note.com/okodukai_prompt/n/n193931b3d665",
+    "https://note.com/mitiyoi_kjm/n/nadd0cc2c06c1",
+    "https://www.goodsmile.com/zh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部42頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部42頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部42頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部42頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部42頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部42頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部42頁・検索13回）"
+ }
+}

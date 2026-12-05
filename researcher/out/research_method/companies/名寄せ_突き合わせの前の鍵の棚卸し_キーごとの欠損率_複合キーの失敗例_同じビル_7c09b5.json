@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T22:02:41.524476+00:00",
+ "researched_at": "2026-12-05T12:19:13.453697+00:00",
  "evidence": {
   "突き合わせ・推定": [
    {
@@ -279,6 +279,230 @@
    },
    {
     "quote": "matching pairs within each block. To avoid selection bias, we add",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Libraries are appropriate when a technical team needs complete control over the matching logic and can build the surrounding workflow. A dedicated platform becomes more useful when teams also need profiling, standardization, candidate generation, field weighting, match review, audit trails, and controlled record consolidation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Programming libraries can support custom fuzzy matching applications. When matching becomes a repeatable business process, teams may also need profiling, standardization, field-specific rules, review workflows, audit trails, and controlled record consolidation.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Data profiling, cleansing, and standardization.",
+    "url": "https://dataladder.com/fuzzy-matching-101/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "代表レコードは、項目ごとに採用基準を決めます",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Step 1: Data Preparation and Profiling",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "MatchLogic Data Profiling Dashboard",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "MatchLogic's profiling engine scans millions of records in seconds, revealing completeness scores, format chaos, and duplicate risk before any matching rules are configured.",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Start with Data Profiling, Not Matching",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Profiling exposed missing data and format chaos before matching began",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Data matching is not a feature checkbox; it is an ongoing discipline that determines the quality of every downstream data process. The four technique families each serve specific data conditions, and the most effective implementations combine them in hybrid workflows, with the pipeline from profiling through merging refined over decades of research and practice.",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Getting each stage right takes investment in profiling, ground-truth labeling, threshold tuning, and ongoing monitoring.",
+    "url": "https://matchlogic.io/resources/data-matching-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "法人番号は国税庁長官が法人等（設立登記法人・国の機関・地方公共団体など）に対して1つ指定する13桁の識別番号であり、企業名や所在地が変更されても番号自体は変わりません",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最新日付優先は更新日時が新しいレコードの値を採用する方式で、最新情報を維持したい項目（電話番号・住所など）に適しています",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "判断基準を管理し、例外が出たときにどのルールを採用するかを決め、次回の監査へ反映する役割です",
+    "url": "https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step 1: Profiling Join Keys Before You Merge",
+    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the merge. A few minutes of profiling prevents hours of debugging.",
+    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This is related to a broader practice of profiling datasets before you work with them, which is covered in depth in",
+    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Validating and Profiling a New Dataset with pandas",
+    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Sampling for key profiling:",
+    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "# For a 10M row DataFrame, sample 100K rows for key profiling",
+    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Profiling Entity Matching Benchmark Tasks",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "define a set of profiling dimensions which capture central aspects",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "download. By profiling and complementing the benchmark tasks,",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "entity matching; benchmarking; profiling; reproducibility; baseline",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Bench-",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "be considered in addition to the data sets for profiling benchmark",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This paper fills this gap by proposing a set of profiling dimen-",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "• We define a set of profiling dimensions for analyzing en-",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "mark tasks. Section 4 presents the profiling dimensions of matching",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "filing matching tasks as well as reproducing matching results.",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Additionally, we report basic profiling information concerning the",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "4 MATCHING TASK PROFILING",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This section introduces the profiling dimensions that we use for an-",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "profiling results for the 21 tasks and create groups of tasks having",
+    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "therefore should be excluded from the profiling.",
     "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -748,231 +972,25 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "Libraries are appropriate when a technical team needs complete control over the matching logic and can build the surrounding workflow. A dedicated platform becomes more useful when teams also need profiling, standardization, candidate generation, field weighting, match review, audit trails, and controlled record consolidation.",
-    "url": "https://dataladder.com/fuzzy-matching-101/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Programming libraries can support custom fuzzy matching applications. When matching becomes a repeatable business process, teams may also need profiling, standardization, field-specific rules, review workflows, audit trails, and controlled record consolidation.",
-    "url": "https://dataladder.com/fuzzy-matching-101/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Data profiling, cleansing, and standardization.",
-    "url": "https://dataladder.com/fuzzy-matching-101/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "代表レコードは、項目ごとに採用基準を決めます",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Step 1: Data Preparation and Profiling",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "MatchLogic Data Profiling Dashboard",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "MatchLogic's profiling engine scans millions of records in seconds, revealing completeness scores, format chaos, and duplicate risk before any matching rules are configured.",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Start with Data Profiling, Not Matching",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Profiling exposed missing data and format chaos before matching began",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Data matching is not a feature checkbox; it is an ongoing discipline that determines the quality of every downstream data process. The four technique families each serve specific data conditions, and the most effective implementations combine them in hybrid workflows, with the pipeline from profiling through merging refined over decades of research and practice.",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Getting each stage right takes investment in profiling, ground-truth labeling, threshold tuning, and ongoing monitoring.",
-    "url": "https://matchlogic.io/resources/data-matching-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "法人番号は国税庁長官が法人等（設立登記法人・国の機関・地方公共団体など）に対して1つ指定する13桁の識別番号であり、企業名や所在地が変更されても番号自体は変わりません",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最新日付優先は更新日時が新しいレコードの値を採用する方式で、最新情報を維持したい項目（電話番号・住所など）に適しています",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "判断基準を管理し、例外が出たときにどのルールを採用するかを決め、次回の監査へ反映する役割です",
-    "url": "https://start-link.jp/hubspot-ai/btob-marketing/crm-basics/crm-data-cleansing-guide",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step 1: Profiling Join Keys Before You Merge",
-    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the merge. A few minutes of profiling prevents hours of debugging.",
-    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This is related to a broader practice of profiling datasets before you work with them, which is covered in depth in",
-    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Validating and Profiling a New Dataset with pandas",
-    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Sampling for key profiling:",
-    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "# For a 10M row DataFrame, sample 100K rows for key profiling",
-    "url": "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Profiling Entity Matching Benchmark Tasks",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "define a set of profiling dimensions which capture central aspects",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "download. By profiling and complementing the benchmark tasks,",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "entity matching; benchmarking; profiling; reproducibility; baseline",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Bench-",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "be considered in addition to the data sets for profiling benchmark",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This paper fills this gap by proposing a set of profiling dimen-",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "• We define a set of profiling dimensions for analyzing en-",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "mark tasks. Section 4 presents the profiling dimensions of matching",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "filing matching tasks as well as reproducing matching results.",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Additionally, we report basic profiling information concerning the",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "4 MATCHING TASK PROFILING",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This section introduces the profiling dimensions that we use for an-",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "profiling results for the 21 tasks and create groups of tasks having",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "therefore should be excluded from the profiling.",
-    "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Research/Web-based_Systems/pub/CIKM2020_Primpeli_Bizer.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching",
+    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records",
+    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching",
+    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "Yes, depending on the method",
     "url": "https://dataladder.com/fuzzy-matching-101/",
@@ -1615,42 +1633,42 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/anomaly_inc/n/nf8efabc04d11",
+    "url": "https://note.com/draw_a_vision/n/nfb6bbfc01c1d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/anomaly_inc/n/n15611efccadc",
+    "url": "https://note.com/akiranagao/n/n8c5f1cd02450",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_scout_jp/n/na264a18ce645",
+    "url": "https://note.com/moatbasket/n/nf23affbd25e2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/atstream/n/n4b6dd8a1e381",
+    "url": "https://note.com/takeuchimasahiro/n/n1afa805cd61b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/xxiv_/n/nffa74649861a",
+    "url": "https://note.com/yochirine/n/neaeecb09f741",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tender_clam9623/n/n9688b0e5c705",
+    "url": "https://note.com/suga_yan/n/n8b1d7119c694",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://blog.convibase.jp/key-management/",
+    "url": "https://note.com/witty_auk277/n/nbbb05599378b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E9%8D%B5%E7%AE%A1%E7%90%86",
+    "url": "https://rescue-service24.net/key/column/991/",
     "status": "ok",
     "method": "http"
    },
@@ -1660,7 +1678,22 @@
     "method": "http"
    },
    {
-    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "url": "https://tagmatch.avnz.co.jp/blog/key-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/lockpicking/comments/mk0drg/keyedalike_padlocks_are_they_a_terrible_idea/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www2.ebase-jp.com/ebase_conference_partner/DispDetail_Case_eB_BOOK.do?itemID=t000100004836&volumeName=00018",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://blog.convibase.jp/key-management/",
     "status": "ok",
     "method": "http"
    },
@@ -1670,32 +1703,7 @@
     "method": "http"
    },
    {
-    "url": "https://mamorio.biz/issue-key",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ssl.com/ja/%E8%A8%98%E4%BA%8B/%E9%8D%B5%E7%AE%A1%E7%90%86%E3%81%AE%E3%83%99%E3%82%B9%E3%83%88%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B9%E3%80%81%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AA%E3%82%AC%E3%82%A4%E3%83%89/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.na4.teamsupport.com/knowledgeBase/21652590",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115471",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://code41.com/ja/projects/unify/steps/chap72",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://kagiyakeyrescue.com/trivia/post_13588/",
+    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
@@ -1705,17 +1713,32 @@
     "method": "http"
    },
    {
-    "url": "https://soul-evolution-company.jp/keychecker/key-management/",
+    "url": "https://khsaoki.com/sparekey-002/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.astina.co/media/21497/",
+    "url": "https://sogyotecho.jp/office-kagi/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mooovin.jp/ja/article/detail/76",
+    "url": "https://yolo-go.biz/%E6%A5%BD%E6%A5%BD%E8%B2%A9%E5%A3%B2-%E8%A8%AD%E5%AE%9A%E3%82%92%E5%AE%8C%E5%85%A8%E5%9B%B3%E8%A7%A3%EF%BC%9A%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A%E3%81%8B%E3%82%89%E6%A8%A9%E9%99%90%E3%83%BB%E3%83%AF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.issoh.co.jp/column/details/18983/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "status": "ok",
     "method": "http"
    },
@@ -1725,12 +1748,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.itscom.co.jp/forbiz/column/office-environment/19249/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kaiketsu-factory.com/security/40361/",
+    "url": "https://mazrica.com/product/businesslab/sfa/deduplication-record-matching/",
     "status": "ok",
     "method": "http"
    },
@@ -1760,7 +1778,7 @@
     "method": "http"
    },
    {
-    "url": "https://easymorph.com/blog/5-most-common-mistakes-in-data-joins",
+    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
     "status": "ok",
     "method": "http"
    }
@@ -1770,49 +1788,35 @@
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） site:note.com",
    "results": [
-    "https://note.com/anomaly_inc/n/nf8efabc04d11",
-    "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/ai_scout_jp/n/na264a18ce645",
-    "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://note.com/xxiv_/n/nffa74649861a",
-    "https://note.com/tender_clam9623/n/n9688b0e5c705",
-    "https://note.com/sakustock/n/ne0054a63615f"
+    "https://note.com/draw_a_vision/n/nfb6bbfc01c1d",
+    "https://note.com/akiranagao/n/n8c5f1cd02450",
+    "https://note.com/moatbasket/n/nf23affbd25e2",
+    "https://note.com/takeuchimasahiro/n/n1afa805cd61b",
+    "https://note.com/yochirine/n/neaeecb09f741",
+    "https://note.com/suga_yan/n/n8b1d7119c694",
+    "https://note.com/dotsandseeds/n/ne80f26d9ab17",
+    "https://note.com/aloeco_llc/n/n45bc53c12ce3",
+    "https://note.com/conundrum/n/nbaf9e0625da4",
+    "https://note.com/anomaly_inc/n/nf8efabc04d11"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） note",
    "results": [
-    "https://blog.convibase.jp/key-management/",
-    "https://note.com/tag/%E9%8D%B5%E7%AE%A1%E7%90%86",
+    "https://note.com/witty_auk277/n/nbbb05599378b",
+    "https://rescue-service24.net/key/column/991/",
     "https://note.com/cashless_expert/n/n6de389134ee1",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.youtube.com/watch?v=IoN3IrJesOc",
-    "https://traka.total-link.jp/230612/",
-    "https://mamorio.biz/issue-key",
-    "https://note.com/ripla_business/n/n6e9acd1a6b8b",
-    "https://khsaoki.com/sparekey-002/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） やり方",
-   "results": [
-    "https://blog.convibase.jp/key-management/",
-    "https://www.ssl.com/ja/%E8%A8%98%E4%BA%8B/%E9%8D%B5%E7%AE%A1%E7%90%86%E3%81%AE%E3%83%99%E3%82%B9%E3%83%88%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B9%E3%80%81%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AA%E3%82%AC%E3%82%A4%E3%83%89/",
-    "https://ja.na4.teamsupport.com/knowledgeBase/21652590",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115471",
-    "https://code41.com/ja/projects/unify/steps/chap72",
-    "https://kagiyakeyrescue.com/trivia/post_13588/",
-    "https://traka.total-link.jp/230612/",
-    "https://www.astrolab.co.jp/bihinkanri/column/importance-and-effective-method-of-managing-keys/",
-    "https://khsaoki.com/sparekey-002/",
+    "https://www.youtube.com/watch?v=Ip44hqQxeB4",
+    "https://tagmatch.avnz.co.jp/blog/key-management/",
+    "https://www.reddit.com/r/lockpicking/comments/mk0drg/keyedalike_padlocks_are_they_a_terrible_idea/?tl=ja",
+    "https://www2.ebase-jp.com/ebase_conference_partner/DispDetail_Case_eB_BOOK.do?volumeName=00018&itemID=t000100004836",
+    "https://curumi.co.jp/case-studies/contact-role-unknown",
+    "https://note.com/takayuki_sase/n/nc509fe602df6",
     "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
    ],
    "engines": [
@@ -1822,24 +1826,44 @@
    "n_hits": 16
   },
   {
-   "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） 事例",
+   "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） やり方",
    "results": [
     "https://blog.convibase.jp/key-management/",
-    "https://soul-evolution-company.jp/keychecker/key-management/",
-    "https://www.astina.co/media/21497/",
-    "https://mooovin.jp/ja/article/detail/76",
-    "https://usonar.co.jp/blog/b_1935.html",
-    "https://www.itscom.co.jp/forbiz/column/office-environment/19249/",
-    "https://www.kaiketsu-factory.com/security/40361/",
     "https://traka.total-link.jp/230612/",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://www.astrolab.co.jp/bihinkanri/column/importance-and-effective-method-of-managing-keys/",
+    "https://www.youtube.com/watch?v=IoN3IrJesOc",
     "https://khsaoki.com/sparekey-002/",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
+    "https://sogyotecho.jp/office-kagi/",
+    "https://kagiyakeyrescue.com/trivia/post_13588/",
+    "https://rescue-service24.net/key/column/973/",
+    "https://www.issoh.co.jp/column/details/18983/"
    ],
    "engines": [
     "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 20
+  },
+  {
+   "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） 事例",
+   "results": [
+    "https://yolo-go.biz/%E6%A5%BD%E6%A5%BD%E8%B2%A9%E5%A3%B2-%E8%A8%AD%E5%AE%9A%E3%82%92%E5%AE%8C%E5%85%A8%E5%9B%B3%E8%A7%A3%EF%BC%9A%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A%E3%81%8B%E3%82%89%E6%A8%A9%E9%99%90%E3%83%BB%E3%83%AF/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "https://www.issoh.co.jp/column/details/18983/",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://usonar.co.jp/blog/b_1935.html",
+    "https://mazrica.com/product/businesslab/sfa/deduplication-record-matching/",
+    "https://kizuna-salesflow.com/blog/sfa-duplicate-merge/",
+    "https://aurant-technologies.com/blog/cdp-identity-matching-key-order/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
   },
   {
    "query": "entity matching key profiling missing rate composite key false merge",
@@ -1849,14 +1873,14 @@
     "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
     "https://milanjovanovic.tech/blog/ef-core-composite-keys",
     "https://mikro-orm.io/docs/composite-keys",
-    "https://easymorph.com/blog/5-most-common-mistakes-in-data-joins",
     "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
-    "https://quizlet.com/95269104/chapter-3-relational-database-model-flash-cards/",
+    "https://easymorph.com/blog/5-most-common-mistakes-in-data-joins",
     "https://learn.microsoft.com/en-us/ef/core/modeling/keys",
+    "https://quizlet.com/95269104/chapter-3-relational-database-model-flash-cards/",
     "https://www.wickedsmartdata.com/articles/detecting-and-resolving-data-quality-issues-across-merged-dataframes-diagnosing-join-mismatches-duplicate-keys-and-row-count-surprises-in-pandas"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1864,51 +1888,56 @@
   {
    "query": "site:note.com 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）",
    "results": [
+    "https://note.com/tonton_security/n/n14a22580d56d",
+    "https://note.com/sainokunimansion/n/ndcc3da56bd2c",
+    "https://note.com/ample_drake7250/n/n377419777a1b",
+    "https://note.com/posi7293/n/n53e7aed0e9e8",
+    "https://note.com/happy_avocet7237/n/nf00d11430072",
+    "https://note.com/sekkeichan_note/n/n22d3d886dea6",
+    "https://note.com/sosshop_official/n/nb577b08125b7",
     "https://note.com/anomaly_inc/n/nf8efabc04d11",
-    "https://note.com/anomaly_inc/n/n15611efccadc",
-    "https://note.com/anomaly_inc/n/n97a5977ecc26",
-    "https://note.com/atstream/n/n4b6dd8a1e381",
-    "https://note.com/ai_scout_jp/n/na264a18ce645",
-    "https://note.com/xxiv_/n/nffa74649861a",
-    "https://note.com/sakustock/n/ne0054a63615f"
+    "https://note.com/sr_mako/n/n611995af6f74",
+    "https://note.com/atstream/n/n4b6dd8a1e381"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:x.com 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）",
    "results": [
     "https://x.com/cv_usk/status/2126932414836646275",
+    "https://x.com/KagawaTomo/status/2128245827676311771",
     "https://x.com/codelabjp",
     "https://x.com/kotoha_ai_auto/status/2087399771057361310",
     "https://x.com/boss_sec_labo/status/2111657313614573684",
-    "https://x.com/boss_sec_labo/status/2114236798163669191",
     "https://x.com/boss_sec_labo/status/2112896734502539563",
     "https://x.com/wren_fukushima/status/2112775798281367773",
-    "https://x.com/shizuokagyousei/status/2123576045635039474",
+    "https://x.com/boss_sec_labo/status/2114236798163669191",
+    "https://x.com/MyTechBlogJP/status/2108086381390266677",
     "https://x.com/issoh_co_jp/status/2121076490532229163"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）",
    "results": [
-    "https://www.linkedin.com/company/atco-group",
+    "https://www.linkedin.com/in/edward-kuperman-1457a9189",
+    "https://in.linkedin.com/company/investment-exchange",
     "https://jp.linkedin.com/posts/takahiko-nishida-35899838_取引先の一覧を2つのシステムで突き合わせる前に確かめる4点を公開する-claude-activity-7493199656081096705-zUpz",
     "https://jp.linkedin.com/pulse/346連載-兵力で勝てないなら頭で勝つ-vol2偵察なくして作戦なし-ai導入の前に業務の棚卸しから始めよ-忍-渡辺-3cgjc",
-    "https://www.linkedin.com/pulse/キャリアの棚卸しで何を見落としているのか-tomohiro-sogawa-3hauc/",
-    "https://jp.linkedin.com/posts/優貴乃-岩﨑-9a2798353_ai導入前の業務棚卸しシート-activity-7473600460126412800-uzHg",
-    "https://jp.linkedin.com/posts/高井-翔平-313547287_業務棚卸しの重要性と進め方-ai活用を成功させるための鍵は最新のitスキルではなく-activity-7475480348139679744-dB7Q",
-    "https://jp.linkedin.com/posts/manjumoto-daishi-a63256219_業務棚卸シート自動生成プロンプト-業務の棚卸しって-やった方がいいのはわかってるけど-activity-7422409224476897280-Ucpz"
+    "https://www.linkedin.com/posts/幸治-古谷-476521133_初対面で記憶に残るには何で役立つ人かの一言化と得意領域の明確化が鍵紹介実績-activity-7502493850196852736-zgie",
+    "https://jp.linkedin.com/posts/manjumoto-daishi-a63256219_業務棚卸シート自動生成プロンプト-業務の棚卸しって-やった方がいいのはわかってるけど-activity-7422409224476897280-Ucpz",
+    "https://jp.linkedin.com/posts/卓應-杉本-7a2a29323_aiを入れる業務がまだ決まっていなくてもご相談いただけます-以前この投稿では-activity-7480183835356315648-Ysw7"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1917,27 +1946,27 @@
    "results": [
     "https://www.facebook.com/NipponSoftOfficial/photos/ma合併後の顧客データの統合でお困りではありませんかmaにともなうシステム統合ではデータの品質整合性の壁名寄せの難しさといった課題をいかに解決していくかが顧客デ/122278510886231505/",
     "https://www.facebook.com/story.php/?story_fbid=1211807907615758&id=100063596796246",
-    "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
     "https://www.facebook.com/groups/jinjizu/posts/38900324842900126/",
-    "https://www.facebook.com/marketplace/item/29707360258855263/",
-    "https://www.facebook.com/hikikomorianonymousjp/posts/回復プログラム12ステップにおいて私たちが具体的に取り組むことになるのが棚卸しステップ45と埋め合わせステップ89です棚卸しと埋め合わせに取り組むためにはスポン/1167963207073154/",
-    "https://www.facebook.com/gensendo/videos/この時期が今年もやってきました-棚卸しという名の地獄-薬備品消耗品えこんなにあるのこれどこいった去年こんなにあったっけ数字と現実の間で繰り広げられる年に一度の大/1950667868949389/"
+    "https://www.facebook.com/qpress.arai3/videos/社長その契約やめる方法まで決めていますか137の後日談です月額契約の棚卸しはできたのに解約できたのは6分の1だけ止められなかったのは申告期限とデータと名義のせい/1789861335633198/",
+    "https://www.facebook.com/gensendo/videos/この時期が今年もやってきました-棚卸しという名の地獄-薬備品消耗品えこんなにあるのこれどこいった去年こんなにあったっけ数字と現実の間で繰り広げられる年に一度の大/1950667868949389/",
+    "https://www.facebook.com/tosihito.kiuchi/videos/toshy-k-mokunai曲はこの世界の片すみでオリジナル曲ですかそうですかピアチェーレの夜は更けてシニア率多めですけどこらドラムはちょっとお休みですけどス/1544913906931306/",
+    "https://www.facebook.com/hikikomorianonymousjp/posts/回復プログラム12ステップにおいて私たちが具体的に取り組むことになるのが棚卸しステップ45と埋め合わせステップ89です棚卸しと埋め合わせに取り組むためにはスポン/1167963207073154/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社） note 社長",
    "results": [
+    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "https://rescue-service24.net/key/column/991/",
     "https://note.com/cashless_expert/n/n6de389134ee1",
-    "https://note.com/takayuki_sase/n/nc509fe602df6",
     "https://note.com/toshiyukishiraki/n/n7ec885780254",
-    "https://substack.com/@naturesales/note/c-391990999",
-    "https://curumi.co.jp/case-studies/wiki-duplicate-pages",
-    "https://office-nishikawa.jp/blog/post/844/",
-    "https://note.com/miyashita_pitin/n/ne3b371b7d7c7",
+    "https://curumi.co.jp/case-studies/lead-definition-split",
+    "https://note.com/takayuki_sase/n/nc509fe602df6",
+    "https://itokumi.com/html/07.html",
     "https://www.smfg.co.jp/investor/financial/small/pdf/2000_07_sakura_report.pdf"
    ],
    "engines": [
@@ -1953,14 +1982,14 @@
     "https://blog.convibase.jp/key-management/",
     "https://www.youtube.com/watch?v=IoN3IrJesOc",
     "https://khsaoki.com/sparekey-002/",
+    "https://admina.moneyforward.com/jp/blog/api-key-leak-prevention-rotation",
     "https://rescue-service24.net/key/column/973/",
-    "https://www.italki.com/ja/group-class/topic-detail/1127702094",
-    "https://www.laplaced.net/2023/01/14/%E5%90%8D%E5%AF%84%E3%81%9B%E3%81%AE%E9%87%8D%E8%A6%81%E6%80%A7%E2%80%90%E5%90%8D%E5%AF%84%E3%81%9B%E3%81%AB%E3%81%BE%E3%81%A4%E3%82%8F%E3%82%8B%E6%88%90%E5%8A%9F%E4%BA%8B%E4%BE%8B%E3%83%BB%E5%A4%B1-2/",
+    "https://www.reddit.com/r/sysadmin/comments/yprxdd/normal_for_racks_to_have_all_same_key_we_have/?tl=ja",
     "https://traka.total-link.jp/230612/",
     "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1968,26 +1997,47 @@
   {
    "query": "entity matching key profiling missing rate composite key false merge site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/vaishnavi-muralidhar_dataengineering-sql-analyticsengineering-activity-7457774024773902337-rt8r",
+    "https://www.linkedin.com/top-content/business-strategy/the-role-of-data-in-business/entity-matching-in-business-data/",
     "https://www.linkedin.com/posts/amobi-onovo-ph-d-global-health-pgdip-data-science-mph-epidemiology-135a1025_evidencelab-dataquality-deduplication-activity-7518326608022196224-UNBT",
-    "https://www.linkedin.com/in/mukuldesai",
-    "https://www.linkedin.com/posts/shubham-srivstv_a-senior-data-engineer-candidate-was-asked-activity-7410368930533449728-v8Ql",
-    "https://ch.linkedin.com/in/swtimmer",
-    "https://www.linkedin.com/in/kusum-grandhi",
-    "https://www.linkedin.com/in/aasimayazwani",
+    "https://www.linkedin.com/pulse/bad-data-big-decisions-how-integrity-breakdowns-lead-andre-bnv7e",
+    "https://www.linkedin.com/posts/sumonigupta_database-problems-do-not-start-with-slow-activity-7453783016918917120-oJP4",
     "https://www.linkedin.com/posts/dataaiarchitect_databricks-medallionarchitecture-dataengineering-activity-7526165288208228352-2Xbx",
-    "https://www.linkedin.com/pulse/agents-consumers-andor-stewards-jeff-ignacio-vbj5c",
-    "https://www.linkedin.com/in/subratamaitra",
-    "https://www.linkedin.com/in/sebastiankohlmeier"
+    "https://www.linkedin.com/top-content/technology/data-protection-and-backup-solutions/how-to-detect-and-contain-data-failures/",
+    "https://www.linkedin.com/top-content/design/data-visualization-tips/mistakes-to-avoid-in-data-graph-projects/",
+    "https://www.linkedin.com/posts/shubham-srivstv_a-senior-data-engineer-candidate-was-asked-activity-7410368930533449728-v8Ql",
+    "https://www.linkedin.com/top-content/engineering/systems-engineering-integration-techniques/ensuring-data-reliability-in-system-integration/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 20,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching",
+    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records",
+    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching",
+    "url": "https://dataladder.com/record-linkage-techniques-for-incomplete-data/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
+ },
+ "runs": 21,
  "first_researched_at": "2026-11-05T17:50:35.263143+00:00"
 }

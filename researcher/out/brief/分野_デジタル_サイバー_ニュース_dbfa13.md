@@ -1,24 +1,24 @@
 # 分野_デジタル・サイバー_ニュース（業界ニュース（毎日）・顧客起点の3C＋PEST・事実のみ）
 
 ### 業界ニュース（毎日）｜定置用蓄電池（stationary energy storage battery）
-- 取得：2026-12-04T09:46・調査12回目・読んだ頁42
+- 取得：2026-12-05T12:58・調査13回目・読んだ頁42
 - 痛み・損（深さの印）（3件）：
   - ［記事］2026-12-01「対応しきれない案件、度重なるシミュレーションの修正、失注、顧客からの信頼失墜、そして優秀な社員の離職という、経営の根幹を揺るがす「業務崩壊」」https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc
   - ［記事］2026-12-01「営業担当者が提案書作成に余分にかけている時間、度重なる修正対応、メーカーからの返答を待つ間の機会損失、専門知識を持つ社員の心理的負担」https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc
   - ［記事］2026-11-06「蓄電池の購入判断は、補助の有無に加えて自家消費・売電の機会損失・維持費を確認します」https://www.enegaeru.com/smartintroductionofhomeenergystoragesystems-zeh
-- 顧客（金を払う側）（69件）：
+- 顧客（金を払う側）（72件）：
+  - ［一次］2026-12-05「用蓄電システムの 2040 年における導入量を推計した」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
+  - ［一次］2026-12-05「⚫ 2020 年度の「定置用蓄電システム普及拡大検討会」において、蓄電システムメーカー等の事業の」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
   - ［一次］2026-11-10「⚫ 国内の事業環境や市場動向を調査し、定置用蓄電システムの中長期的な導入拡」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/20250307_1.pdf
   - ［一次］2026-11-10「系統用蓄電システム等の導入支援事業の審査項目等に関する議論」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/20250307_1.pdf
   - ［一次］2026-11-06「 国内の事業環境や市場動向を調査し、定置用蓄電システムの中長期的な導入拡大に向け」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
-  - ［一次］2026-11-06「 再エネの更なる導入拡大への貢献、EV普及も踏まえた定置用蓄電システムの役割、定置用蓄電システム」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
-  - ［一次］2026-11-06「 蓄電システムメーカー等の事業の予見性を高めるため、目標価格と共に今後の定置用蓄電システムの」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
-- 顧客の顧客（発注元が求めること）（64件）：
+- 顧客の顧客（発注元が求めること）（60件）：
+  - ［一次］2026-12-05「BCP価値単価 10,000円/kWh/年 • 2020年度定置用蓄電システム普及拡大検討会の結果とりまとめより設定」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
   - ［一次］2026-11-08「燃料電池・蓄電池市場の展望（前編）脱炭素を支える蓄電池（世界）」https://www.jetro.go.jp/biz/areareports/2026/35235847cd678650.html
   - ［一次］2026-11-08「世界的な脱炭素化の流れが加速する中、再生可能エネルギー（再エネ）の拡大やモビリティーの電動化、水素エネルギーなどの活用が重要な課題となっている」https://www.jetro.go.jp/biz/areareports/2026/35235847cd678650.html
   - ［一次］2026-11-08「蓄電池は電気を貯蔵し、必要なときに利用できる技術であり、脱炭素化を支える基盤技術の1つだ」https://www.jetro.go.jp/biz/areareports/2026/35235847cd678650.html
   - ［一次］2026-11-08「そのため、各国で脱炭素化に向けた規制強化や電動化政策が進む中、BEVの普及拡大は車載用蓄電池需要を大きく押し上げており、蓄電池市場全体の成長を牽引する最大の要因の1つとなっている」https://www.jetro.go.jp/biz/areareports/2026/35235847cd678650.html
-  - ［一次］2026-11-08「しかし近年は蓄電池の大容量化が進み、停電対策に加えて、再エネの活用拡大や電力コストの最適化、事業継続計画（BCP）の強化、さらには脱炭素化への対応を目的とした蓄電池導入の動きが少しずつ広がっている」https://www.jetro.go.jp/biz/areareports/2026/35235847cd678650.html
-- 顧客の競合（奪いに来る側）（56件）：
+- 顧客の競合（奪いに来る側）（55件）：
   - ［一次］2026-11-06「 家庭用蓄電システムは、日本、ドイツ、豪州、米国CA州において比較的導入が拡大している」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
   - ［一次］2026-11-06「米国CA州における家庭用蓄電システムの価格水準」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
   - ［一次］2026-11-06「米国CA州における家庭用蓄電システムの導入政策」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
@@ -30,31 +30,31 @@
   - ［記事］2026-11-10「三菱UFJの実証では、家庭用蓄電池間の電力転送にスマートコントラクトを採用し、仲介手数料を7.5%削減しつつユーザー収益を23%増加させることに成功しています」https://www.enegaeru.com/battery-bizmodel
   - ［記事］2026-11-05「【メーカー・商社経営層必見】産業用太陽光・蓄電池販売革命：エネがえるBizで実現する10分ROI診断と市場シェア拡大戦略」https://www.enegaeru.com/biz-lib-strategyidea
   - ［記事］2026-11-05「This is a paid press release. Contact the press release distributor directly with any enquiries.」https://uk.finance.yahoo.com/news/grid-scale-stationary-battery-storage-083900924.html
-- 政治（法・予算・規制）（66件）：
+- 政治（法・予算・規制）（69件）：
   - ［一次］2026-11-06「1. 定置用蓄電システムの普及拡大に関する政府の取組」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
   - ［一次］2026-11-06「出所）SII「災害時に活用可能な家庭用蓄電システム導入促進事業費補助金」等データより三菱総研作成」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
   - ［一次］2026-11-06「系統用蓄電池等電力貯蔵システム導入支援関連の予算措置の状況」https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/shiryo06.pdf
   - ［一次］2026-11-06「• 2025年度当初予算案において、引き続き、GX経済移行債を活用した系統用蓄電池等電力貯蔵システム導入支」https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/shiryo06.pdf
   - ［一次］2026-11-06「家庭用、業務産業用、再エネ併設用蓄電システム導入支援関連の予算措置の状況」https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/shiryo06.pdf
-- 経済（規模・価格・為替）（50件）：
+- 経済（規模・価格・為替）（51件）：
+  - ［一次］2026-12-05「蓄電システムの導入量 2024まで 実績値 富士経済「エネルギー・大型二次電池・材料の将来展望」シリーズ、「定置用蓄電池・ＥＳＳ関連市場の現状と将来展望2025」蓄電デバイスの市場規模推移・予測の日本における導入容量実績を引用」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
+  - ［一次］2026-12-05「※3 ：時間帯別料金メニューの価格差を利用したタイムシフトも従量料金削減のユースケースとして考えられるが、余剰電力活用と比較して収益に与える影響は軽微であるため、考慮していない」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
   - ［一次］2026-11-06「国内家庭用蓄電システムの価格水準（2019年度）(1/2)」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
-  - ［記事］2026-12-04「第4回長期脱炭素電源オークション、蓄電池の上限価格に誤り」https://sakuratrading.asia/bess-news
-  - ［記事］2026-12-04「第4回の長期脱炭素電源オークションに蓄電池で応札する予定なら、上限価格の表をもう一度引き直してほしい」https://sakuratrading.asia/bess-news
-  - ［記事］2026-12-04「要綱にあった上限価格の一部に誤りがあったためで、蓄電池のエリア別の上限は四国が71,621円から71,154円/kW/年へ下がり、中国は71,154円から71,211円へ上がる」https://sakuratrading.asia/bess-news
-  - ［記事］2026-12-03「だが、日中しか発電しない太陽光発電では夜間の電力需要は賄えないし、太陽光発電が普及したことで電力の需給調整に支障を来たし、卸電力取引の価格差が100円を超える異常事態が発生した」https://www.pveye.jp/special_contents/detail/110/
+  - ［記事］2026-12-05「OCCTOが2026年11月16日に公表した説明資料によると、実需給2028年度に影響する供給力提供開始時期の変更は、この時刻までに容量市場システムで申し込めば経済的ペナルティが約定価格×契約容量×5%、過ぎれば10%になる」https://sakuratrading.asia/bess-news
+  - ［記事］2026-12-05「資料1は、需給調整市場の募集量・上限価格の見直しと今後の多くの運転開始を踏まえ、「ほぼ需給調整市場のみで運用を行う従来のビジネスモデルに影響を及ぼす可能性がある」と書いた」https://sakuratrading.asia/bess-news
 - 社会（人・担い手）（24件）：
   - ［一次］2026-11-10「4. 経済産業省/近畿経済産業局 関西蓄電池人材育成等コンソーシアム」https://www.baj.or.jp/about/ades5k0000000naj.html
   - ［一次］2026-11-10「⑴「関西蓄電池人材育成等コンソーシアムを設立します」https://www.baj.or.jp/about/ades5k0000000naj.html
   - ［一次］2026-11-10「⑵「第1回 関西蓄電池人材育成等コンソーシアム本会合」（22年10月13日）」https://www.baj.or.jp/about/ades5k0000000naj.html
   - ［一次］2026-11-10「⑶「第2回 関西蓄電池人材育成等コンソーシアム本会合」（22年12月22日）」https://www.baj.or.jp/about/ades5k0000000naj.html
   - ［一次］2026-11-10「⑷「第3回 関西蓄電池人材育成等コンソーシアム本会合」（23年3月2日）」https://www.baj.or.jp/about/ades5k0000000naj.html
-- 技術（新しい技術・実証）（48件）：
+- 技術（新しい技術・実証）（45件）：
   - ［一次］2026-12-03「産業用リチウムイオン電池開発・製造.com, “コンビニエンスストア向け業務用蓄電池”, 閲覧日：2025年12月5日,」https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/distributed_energy_wg/pdf/002_04_00.pdf
   - ［一次］2026-11-08「※1） 令和5年度経産省ZEH事業、令和5年度環境省ZEH事業、令和5年度環境省ZEH-M事業、分散型エネルギーリソースの更なる活用に向けた実証事業（DER等導入事業・C事業）等のデータを基に推計」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/20250307_1.pdf
   - ［一次］2026-11-06「事業費補助金」（VPP実証）の申請データに基に、業務・産業用蓄電システム価格の相場を推計したとこ」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/004_04_00.pdf
-  - ［記事］2026-12-04「中級（系統用蓄電池の開発・投資・EPC・運用に携わる方）」https://bessnews.jp/institutional/standard/4629602102001/
-  - ［記事］2026-12-04「変圧器増設を蓄電池で避けられるか、関西送配電とパワーエックスが2027年度に実証へ」https://bessnews.jp/institutional/standard/4629602102001/
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+  - ［記事］2026-12-05「東京都は2026年10月7日、業務用EVを電力の需給調整リソースとして使う実証事業「電力需給調整機能としてのEV活用促進事業」で、参加する事業者グループの募集を始めた」https://sakuratrading.asia/bess-news
+  - ［記事］2026-12-05「データセンター等を早くつなぐため、系統用蓄電池にN-1充電停止装置の事後設置や充放電制限を求めることの検討を提起（次世代電力系統WG 第13回）」https://sakuratrading.asia/bess-news
 - SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - 検索結果の抜粋（1件）：
   - ［記事］2026-12-01「定置用 蓄電システム向け 蓄電池 の市場を調査。2045年の世界 ... — 定置用 蓄電システム向け 蓄電池 の市場を調査。2045年の世界 ... fkg-report.jp https://www.fkg-report.jp > market-trends」https://www.fkg-report.jp/market-trends/2026/3440.html

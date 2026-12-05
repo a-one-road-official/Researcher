@@ -1,0 +1,556 @@
+{
+ "name": "HortiRec B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T13:47:14.224690+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Hortirec B.V. full company profile on Creditsafe",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Private Limited Liability Company (Bv) With Ordinary Structure",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Tax Profit (Total Profit):",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Adverse payment profiles",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Previous Directors / Secretaries",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "The Augur Score (0-600) is an empirically derived commercial credit score which predicts the likelihood of business failure in the next 12 months",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Paspro Technology ApS",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your business when trading in less familiar locations with comprehensive international reports.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Easily add company profile data and director information into your apps and build bespoke tools for your business.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "A-Plant 2000 ApS",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Hortirec B.V. full company profile on Creditsafe — Find up to date company insights for Hortirec B.V.. Get Contact details, financial insights, industry benchmarks, competitors from creditsafe.com",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "HortiRec B.V. ... HortiRiJo AGRIBUSINESS - business directory. — Het HortiRec systeem is ontworpen om het door de tuinder gewenste vochtigheid, temperatuur en CO₂ niveau in de kas te handhaven, zonder...",
+    "url": "https://bizstanding.com/directory/US/HO/1641/",
+    "pass": 3
+   },
+   {
+    "quote": "Hortirec B.V. - Bedrijfsinformatie | Business Index - Creditsafe — Bekijk actuele bedrijfsinformatie van Hortirec B.V.. Bekijk de contactgegevens, financiële prestaties, industrie-benchmarks en meer.",
+    "url": "https://www.creditsafe.com/business-index/nl-nl/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "Case de Sucesso I Hortitec 2026 - Agristar - YouTubeHortimec B.V. - LinkedIn10 Manufacturing Case Studies [Detailed Review] [2026]Industrial Manufacturing Case Studies - OracleManufacturing Case Studies You Can Learn From - FactbirdUse case examples • Consumer products • Optimize production ...Hortirec B.V. full company profile on Creditsafe — Neste case de sucesso, você confere como a Agência Bee",
+    "url": "https://www.youtube.com/watch?v=fbRulnI92iA",
+    "pass": 3
+   },
+   {
+    "quote": "Hortirec B.V. full company profile on Creditsafe — This shows comparison to the Average Days Beyond Terms of Hortirec B.V. within its industry.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   },
+   {
+    "quote": "HortiRec B.V. Information - RocketReach — HortiRec B.V. is a Research Services, Business Services General, and Business Services company located in Son En Breugel, Noord-Brabant with $1 million in revenue and 0 employees.",
+    "url": "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "pass": 3
+   },
+   {
+    "quote": "Hortirec B.V. full company profile on Creditsafe — Find up to date company insights for Hortirec B.V.. Get Contact details, financial insights, industry benchmarks, competitors from creditsafe.com.",
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://bizstanding.com/directory/US/HO/1641/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hortimec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://horti-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Anthropic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sobi.com/japan/ja/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/browse/hrj/_pubinfo/-char/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/browse/hrj",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizstanding.com/directory/US/HO/1641/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fbRulnI92iA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reply.io/blog/best-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hortispeed-bv-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/hortitec-dca1",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HortiRec B.V.",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://bizstanding.com/p/hortirec+bv-53831675",
+    "https://www.creditsafe.com/business-index/nl-nl/company/hortirec-bv-nl02667221",
+    "https://us.kompass.com/c/hortirec-b-v/nln1937143/",
+    "https://hortimec.com/",
+    "https://horti-tech.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HortiRec B.V.",
+   "results": [
+    "https://horti-tech.com/",
+    "https://bizstanding.com/p/hortirec+bv-53831675",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://www.liza.nl/nl/50869779/hortirec",
+    "https://www.creditsafe.com/business-index/en-ie/company/hortirec-bv-nl02667221"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. 株式会社",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://www.creditsafe.com/business-index/en-ie/company/hortirec-bv-nl02667221",
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://za.kompass.com/en/c/hortirec-b-v/nln1937143/",
+    "https://hortimec.com/",
+    "https://hortica.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨｏｒｔｉＲｅｃ　Ｂ．Ｖ．",
+   "results": [
+    "https://hortimec.com/",
+    "https://www.liza.nl/nl/50869779/hortirec",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://bizstanding.com/p/hortirec+bv-53831675",
+    "https://www.creditsafe.com/business-index/nl-nl/company/hortirec-bv-nl02667221",
+    "https://www.youtube.com/watch?v=kmkdq8Sya54"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRecB.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HortiRec B.V. Japan",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://www.jstage.jst.go.jp/browse/hrj/_pubinfo/-char/en",
+    "https://www.jstage.jst.go.jp/browse/hrj",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://www.creditsafe.com/business-index/nl-nl/company/hortirec-bv-nl02667221",
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://www.creditsafe.com/business-index/en-ie/company/hortirec-bv-nl02667221"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. 日本",
+   "results": [
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://hortimec.com/",
+    "https://www.jstage.jst.go.jp/browse/hrj/_pubinfo/-char/en",
+    "https://www.jstage.jst.go.jp/browse/hrj",
+    "https://www.orec.co.jp/",
+    "https://hortica.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. K.K.",
+   "results": [
+    "https://bizstanding.com/p/hortirec+bv-53831675",
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://www.liza.nl/nl/50869779/hortirec",
+    "https://horti-tech.com/",
+    "https://hortimec.com/",
+    "https://www.youtube.com/shorts/RTlElP-B-SE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. 日本 導入",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://hortimec.com/",
+    "https://horti-tech.com/",
+    "https://www.orec.co.jp/",
+    "https://www.orec.holdings/",
+    "https://www.horticert.org/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Anthropic",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.sobi.com/japan/ja/about",
+    "https://www.benichu.com/network/group_overseas/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.grifols.com/en/japan",
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://www.fme.nl/onze-leden/hortirec-bv",
+    "https://www.toshin-dental.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HortiRec B.V. Japan",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://www.jstage.jst.go.jp/browse/hrj/_pubinfo/-char/en",
+    "https://www.jstage.jst.go.jp/browse/hrj",
+    "https://bizstanding.com/directory/US/HO/1641/",
+    "https://www.creditsafe.com/business-index/nl-nl/company/hortirec-bv-nl02667221",
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://www.creditsafe.com/business-index/en-ie/company/hortirec-bv-nl02667221"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. manufacturing customer case study",
+   "results": [
+    "https://www.youtube.com/watch?v=fbRulnI92iA",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.palantir.com/docs/foundry/use-case-examples/optimizing-production-with-erp-data-across-the-supply-chain",
+    "https://www.linkedin.com/company/hortimec-b-v"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "https://reply.io/blog/best-saas-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.exagrid.com/reseller-partner-program/",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://prospeo.io/c/hortispeed-bv-revenue",
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://www.crunchbase.com/organization/hortitec-dca1",
+    "https://www.crunchbase.com/organization/hortitec",
+    "https://prospeo.io/c/hortiflora-bv-revenue",
+    "https://rocketreach.co/hortitec-profile_b4402de1fdce037f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HortiRec B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/seigo77",
+    "https://note.com/____twitte____/n/n8c6cd0e2423c",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mounting_p/n/nf67b085fd09c",
+    "https://note.com/mounting_p/n/n729c50630c3b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HortiRec B.V.",
+   "results": [
+    "https://x.com/Horticul_MDPI",
+    "https://x.com/Hortitec_Chile",
+    "https://x.com/hashtag/Hortitec",
+    "https://x.com/hortitec_mex",
+    "https://x.com/HortitecSpain",
+    "https://x.com/ADAS_Hortic",
+    "https://x.com/TDavenport_NFL/status/2125701113567461774"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HortiRec B.V.",
+   "results": [
+    "https://www.linkedin.com/company/hortitech-bv",
+    "https://es.linkedin.com/in/hortitec-hortitec-01974140b",
+    "https://br.linkedin.com/company/horticeressementes",
+    "https://in.linkedin.com/jobs/HORTIREC-jobs",
+    "https://www.linkedin.com/company/hortimec-b-v",
+    "https://es.linkedin.com/company/hortitec",
+    "https://mx.linkedin.com/company/hortitecmexico"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HortiRec B.V.",
+   "results": [
+    "https://www.facebook.com/hortitec/",
+    "https://www.facebook.com/www.hortitecbda.bm/",
+    "https://www.facebook.com/p/Hortitec-SRL-100063562477930/",
+    "https://www.facebook.com/Hortitecmexico/",
+    "https://www.facebook.com/hortitec.colombia/",
+    "https://www.facebook.com/hortitec/reels/",
+    "https://www.facebook.com/hortitechgreenhouse/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://www.creditsafe.com/business-index/nl-nl/company/hortirec-bv-nl02667221",
+    "https://www.liza.nl/nl/50869779/hortirec",
+    "https://hortimec.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HortiRec B.V. X 投稿",
+   "results": [
+    "https://www.creditsafe.com/business-index/en-gb/company/hortirec-bv-nl02667221",
+    "https://www.youtube.com/shorts/ysWF68rEg4A",
+    "https://rocketreach.co/hortirec-bv-profile_b746efc3c5392de5",
+    "https://x.com/hortitec_mex",
+    "https://x.com/HortitecSpain",
+    "https://hortres.com/",
+    "https://academic.oup.com/hr/issue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "name": "Robert Bosch B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AUMS不適合",
+ "researched_at": "2026-12-05T13:02:46.836659+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Robert Bosch B.V. - Facebook Robert Bosch B.V.",
+    "url": "https://www.facebook.com/Robert-Bosch-BV-457958794302903/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%90%E3%83%BC%E3%83%88%E3%83%BB%E3%83%9C%E3%83%83%E3%82%B7%E3%83%A5_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bosch.com/stories/focus-on-innovation-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bosch.co.jp/press/group-2610-01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2507/23/news042.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bosch-engineering.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.bosch.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bosch.com/stories/focus-on-innovation-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bosch.co.jp/publications/basic-data/2026-basic-data-en-01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bosch-semiconductors.com/contact-overview/contact-sales-jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bosch.co.jp/publications/basic-data/2026-basic-data-ja-01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/robert-bosch",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://bosch-sds.com/customer-success-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plm.automation.siemens.com/de_de/Images/cs_robert_bosch_en_tcm73-117669.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bosch-industrial.com/gb/en/commercial-industrial/solutions/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschautoparts.com/online-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschtools.com/us/en/authorized-online-reseller-program/reseller-agreement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschautoparts.com/documents/647135/2227745/02.01.2022_Bosch_AA_Authorized_Internet_Reseller_Agreement_US.pdf/f2aab924-76ba-1682-f15e-da721df25c48?version=1.0&t=1706200711814&download=true",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bosch.com/company/facts-and-figures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alion.io/company/bosch/financials",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/bosch",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/12694-69",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/Robert-Bosch-BV-457958794302903/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Robert Bosch B.V.",
+   "results": [
+    "https://www.bosch.com/company/",
+    "https://www.bloomberg.com/profile/company/7353418Z:NA",
+    "https://www.bosch.com/company/investor-relations/",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/robert-bosch-b-v-eindhoven-33190908-000019153457",
+    "https://www.dnb.com/business-directory/company-profiles.robert_bosch_bv.8a07904260b20fd673ca890ed96b4b6f.html",
+    "https://www.bosch.nl/ons-bedrijf/bosch-in-nederland/tilburg/",
+    "https://www.bosch.nl/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Robert Bosch B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bosch_(company)",
+    "https://ja.wikipedia.org/wiki/ロバート・ボッシュ_(企業)",
+    "https://www.bosch.com/company/",
+    "https://www.bloomberg.com/profile/company/7353418Z:NA",
+    "https://www.bosch.com/company/investor-relations/",
+    "https://www.dnb.com/business-directory/company-profiles.robert_bosch_bv.8a07904260b20fd673ca890ed96b4b6f.html",
+    "https://www.info-clipper.com/en/company/netherlands/robert-bosch-bv.nld6sftit.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ロバート・ボッシュ_(企業)",
+    "https://www.bosch.com/company/",
+    "https://www.bloomberg.com/profile/company/7353418Z:NA",
+    "https://jobs.bosch.com/ja/corporate-information/",
+    "https://www.bosch.com/company/investor-relations/",
+    "https://corporate.bosch.co.jp/",
+    "https://corporate.bosch.co.jp/our-company/bosch-group-worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｒｏｂｅｒｔ　Ｂｏｓｃｈ　Ｂ．Ｖ．",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bosch_(company)",
+    "https://en.wikipedia.org/wiki/Robert_Bosch",
+    "https://www.bosch.com/company/",
+    "https://companyinfo.nl/organisatieprofiel/groothandel-in-informatie-en-communicatieapparatuur/robert-bosch-b-v-eindhoven-33190908-000019153457",
+    "https://www.bloomberg.com/profile/company/7353418Z:NA",
+    "https://www.bosch.com/company/our-history/",
+    "https://www.bosch.nl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RobertBoschB.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Robert_Bosch",
+    "https://en.wikipedia.org/wiki/Bosch_(company)",
+    "https://www.bosch.com/company/",
+    "https://www.bloomberg.com/profile/company/7353418Z:NA",
+    "https://www.bosch.com/stories/robert-bosch-the-visionary/",
+    "https://www.info-clipper.com/en/company/netherlands/robert-bosch-bv.nld6sftit.html",
+    "https://www.dnb.com/business-directory/company-profiles.robert_bosch_bv.8a07904260b20fd673ca890ed96b4b6f.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. Japan",
+   "results": [
+    "https://www.bosch.com/stories/focus-on-innovation-japan/",
+    "https://www.bosch.co.jp/publications/basic-data/2026-basic-data-en-01.pdf",
+    "https://www.bosch-semiconductors.com/contact-overview/contact-sales-jp.html",
+    "https://www.bosch.co.jp/publications/basic-data/2026-basic-data-ja-01.pdf",
+    "https://www.boschjapan-brandtopics.jp/",
+    "https://corporate.bosch.co.jp/",
+    "https://corporate.bosch.co.jp/our-company/bosch-group-worldwide/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ロバート・ボッシュ_(企業)",
+    "https://www.bosch.com/stories/focus-on-innovation-japan/",
+    "https://jobs.bosch.com/ja/corporate-information/",
+    "https://www.bosch-semiconductors.com/contact-overview/contact-sales-jp.html",
+    "http://saiyo.boschjapan-brandtopics.jp/about/company.html",
+    "https://corporate.bosch.co.jp/",
+    "https://corporate.bosch.co.jp/our-company/bosch-group-worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bosch_(company)",
+    "https://en.wikipedia.org/wiki/Robert_Bosch",
+    "https://www.bosch.com/company/",
+    "https://www.bloomberg.com/profile/company/7353418Z:NA",
+    "https://www.bosch.us/our-company/bosch-group-worldwide/",
+    "https://www.bosch.com/company/investor-relations/",
+    "https://www.bosch.us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ロバート・ボッシュ_(企業)",
+    "https://www.bosch.com/stories/focus-on-innovation-japan/",
+    "https://www.bosch.co.jp/press/group-2610-01/",
+    "https://monoist.itmedia.co.jp/mn/articles/2507/23/news042.html",
+    "https://www.boschjapan-brandtopics.jp/",
+    "https://corporate.bosch.co.jp/",
+    "https://corporate.bosch.co.jp/our-company/our-history/bosch-group-in-japan-history/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://bosch-engineering.jp/",
+    "https://corporate.bosch.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://boseprofessional.com/ja/company/about-us",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. Japan",
+   "results": [
+    "https://www.bosch.com/stories/focus-on-innovation-japan/",
+    "https://www.bosch.co.jp/publications/basic-data/2026-basic-data-en-01.pdf",
+    "https://www.bosch-semiconductors.com/contact-overview/contact-sales-jp.html",
+    "https://www.bosch.co.jp/publications/basic-data/2026-basic-data-ja-01.pdf",
+    "https://www.boschjapan-brandtopics.jp/",
+    "https://corporate.bosch.co.jp/",
+    "https://corporate.bosch.co.jp/our-company/bosch-group-worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/robert-bosch",
+    "https://bosch-sds.com/customer-success-story/",
+    "https://www.plm.automation.siemens.com/de_de/Images/cs_robert_bosch_en_tcm73-117669.pdf",
+    "https://www.bosch-industrial.com/gb/en/commercial-industrial/solutions/case-studies/",
+    "https://www.audiocodes.com/media/ciub3dk2/bosch-group-case-study.pdf",
+    "https://www.linkedin.com/pulse/case-study-how-robert-bosch-masters-global-business-operations-d-n-jkhxc",
+    "https://www.sciencedirect.com/science/article/pii/S016649722200044X"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.boschautoparts.com/online-partner-program",
+    "https://www.boschtools.com/us/en/authorized-online-reseller-program/reseller-agreement/",
+    "https://www.boschautoparts.com/documents/647135/2227745/02.01.2022_Bosch_AA_Authorized_Internet_Reseller_Agreement_US.pdf/f2aab924-76ba-1682-f15e-da721df25c48?version=1.0&t=1706200711814&download=true",
+    "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.sap.com/partners/partner-program.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. founded funding employees revenue",
+   "results": [
+    "https://www.bosch.com/company/facts-and-figures/",
+    "https://alion.io/company/bosch/financials",
+    "https://compworth.com/company/bosch",
+    "https://pitchbook.com/profiles/company/12694-69",
+    "https://www.bosch.com/company/annual-report/",
+    "https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf",
+    "https://prospeo.io/c/bosch-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Robert Bosch B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/tag/ゴジラ‑0.0",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Robert Bosch B.V.",
+   "results": [
+    "https://x.com/BoschGlobal",
+    "https://x.com/Disarmament_NL",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2123702914153656659",
+    "https://x.com/Robertbv_19",
+    "https://x.com/robertbv_",
+    "https://x.com/Denachtzuster1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Robert Bosch B.V.",
+   "results": [
+    "https://www.linkedin.com/company/bosch",
+    "https://nl.linkedin.com/in/robert-bosch-1655407",
+    "https://www.linkedin.com/company/bosch-the-netherlands",
+    "https://be.linkedin.com/company/bosch-belgium",
+    "https://nl.linkedin.com/in/robertjan-scheffers-√-3517a54",
+    "https://mx.linkedin.com/company/robert-bosch-inc",
+    "https://de.linkedin.com/in/robert-bosch-ab01b473"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Robert Bosch B.V.",
+   "results": [
+    "https://www.facebook.com/public/Robert-Bosch-B-V/",
+    "https://www.facebook.com/Robert-Bosch-BV-457958794302903/",
+    "https://www.facebook.com/Robert-Bosch-BV-144198505723271/",
+    "https://www.facebook.com/BoschGlobal/",
+    "https://www.facebook.com/public/Robert-Bosch/",
+    "https://www.facebook.com/vdBoschBetonbv/",
+    "https://www.facebook.com/BoschCareerBenelux/videos/robert-bosch-packaging-technology-bv-weert/548848018902079/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/ロバート・ボッシュ_(企業)",
+    "https://www.bosch.com/company/leadership/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://jobs.bosch.com/ja/corporate-information/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.boschrexroth.com/ja/jp/company/press/bosch-rexroth-corporation-notice-of-president-and-representative-director-2560.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Robert Bosch B.V. X 投稿",
+   "results": [
+    "https://x.com/BoschGlobal",
+    "https://x.com/BoschJapan",
+    "https://www.bloomberg.com/profile/company/7353418Z:NA",
+    "https://www.bosch.com/company/",
+    "https://www.bosch.com/company/investor-relations/",
+    "https://rb-portal.bosch.com/dxm/",
+    "https://corporate.bosch.co.jp/our-company/bosch-group-worldwide/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

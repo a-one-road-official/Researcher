@@ -1,0 +1,444 @@
+{
+ "name": "Erhardt+Leimer",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T12:59:16.965386+00:00",
+ "official_url": "https://www.erhardt-leimer.com/de/de.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Erhardt+Leimer: Spitzentechnologie für die Produktion an laufenden Bahnen",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "Schluss mit Produkten von der Stange! Wir wissen, wie vielfältig und unterschiedlich die Anforderungen an Produkte zur Bahnlauf- und Bahnkraftregelung sein können. Deshalb bieten wir unseren Kunden mit dem E+L Konfigurator die bestmögliche Unterstützung, um schnell zum maßgeschneiderten Produkt zu gelangen. Frei nach dem Motto",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "sind es bei uns nur wenige Klicks von der Idee über die Vorschau Ihrer maßgeschneiderten Lösung bis hin zur abgeschlossenen Bestellung. Probieren Sie den neuen E+L Konfigurator für Bahnlaufregelungs- und Bahnspannungsprodukte gleich aus.",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "Online- und Offline-Profilmesssysteme",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "Weltweit für die Produktion der Zukunft",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligente Technologien und Produkte in höchster Qualität für die Optimierung der Produktionsprozesse unserer Kunden in aller Welt. Das ist unser Anspruch als international expandierende Erhardt+Leimer Firmengruppe.",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "Durch unsere weltweite Präsenz – von der Entwicklung über die Produktion bis hin zum Service – sind wir immer nah am Kunden. Wir entwickeln kundenspezifische Lösungen und exzellente Produkte, die wir Ihnen genau auf Ihre Anforderungen zugeschnitten zur Verfügung stellen. So setzen wir neue Standards für die Produktion von morgen.",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "MITARBEITER AUS 100 NATIONEN UND 20 SPRACHEN",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUZIERTE KOMPONENTEN IM JAHR",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "Bei der Entwicklung unserer Technologien, bei der Herstellung unserer Produkte und in der Beziehung zu unseren Kunden.",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Michael Proeller,",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   },
+   {
+    "quote": "In the development of our technologies, in the manufacturing of our products, and in our relationships with our customers.",
+    "url": "https://www.erhardt-leimer.com/jp/ja.html",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Michael Proeller,",
+    "url": "https://www.erhardt-leimer.com/jp/ja.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Karriere bei Erhardt+Leimer",
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "In the development of our technologies, in the manufacturing of our products, and in our relationships with our customers.",
+    "url": "https://www.erhardt-leimer.com/jp/ja.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.erhardt-leimer.com/de/de.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erhardt-leimer.com/jp/ja.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erhardt-leimer.com/jp/ja/products/web-guiding-technology/web-width-control-systems-for-tire-manufacturing.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.erhardt-leimer.com/adobe/dynamicmedia/deliver/dm-aid--692621a7-f60a-4ee1-a04f-d77b06f1a7e0/industry-paper-manufacturing.jpg?preferwebp=true&quality=85",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erhardt-leimer.com/adobe/dynamicmedia/deliver/dm-aid--692621a7-f60a-4ee1-a04f-d77b06f1a7e0/industry-paper-manufacturing.jpg?quality=85&preferwebp=true",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.patheos.com/blogs/davearmstrong/2016/04/luthers-views-of-augustine-the-church-fathers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.patheos.com/blogs/jimerwin/2015/04/27/acts-101-48-five-keys-to-making-a-difference/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.patheos.com/blogs/slacktivist/2014/01/02/franklin-graham-racism-misogyny-homophobia-are-biblical-truths-we-stand-for/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.patheos.com/blogs/faith4today/2024/04/jackie-robinson-a-story-of-faith/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.xvideos.red/xvideos-red",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/legaladvice/comments/24mnae/questionable_materials_on_xvideos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/domain/xvideos.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://info.xvideos.red/faq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pacific_Time_Zone",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.timeanddate.com/time/zones/pst",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://time.now/timezones/pst/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://time.is/PST",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://origin.go.skynews.com.au/wp-content/uploads/2025/01/SKY-NEWS-ACHIEVES-RECORD-AUDIENCE-SHARE-ACROSS-ITS-PLATFORMS-IN-2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://origin.go.skynews.com.au/wp-content/uploads/2025/01/SKY-NEWS-IN-2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.skynews.com.au/australia-news/politics/watch-live-crisafulli-government-to-reveal-brisbane-olympics-venues-as-scrutiny-over-2032-games-intensifies/news-story/409ad863bb24e9cccd0d86dd9b4d70d4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stream.skynews.com.au/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Erhardt+Leimer 日本 導入",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Erhardt+Leimer 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Erhardt+Leimer Japan",
+   "results": [
+    "https://www.patheos.com/blogs/davearmstrong/2016/04/luthers-views-of-augustine-the-church-fathers.html",
+    "https://www.patheos.com/blogs/jimerwin/2015/04/27/acts-101-48-five-keys-to-making-a-difference/",
+    "https://www.patheos.com/blogs/slacktivist/2014/01/02/franklin-graham-racism-misogyny-homophobia-are-biblical-truths-we-stand-for/",
+    "https://www.patheos.com/blogs/faith4today/2024/04/jackie-robinson-a-story-of-faith/",
+    "https://www.patheos.com/blogs/deaconsbench/2013/07/did-the-pope-really-say-that/",
+    "https://www.patheos.com/blogs/kermitzarleyblog/2015/08/why-jesus-cant-return-soon/",
+    "https://www.patheos.com/blogs/hindu2/2014/09/swami-vivekananda-quotes-thoughts/",
+    "https://www.patheos.com/blogs/poptheology/2015/10/nfl-quarterbacks-christians/",
+    "https://www.patheos.com/blogs/hindu2/2014/10/250-osho-quotes-on-love-life-and-meditation/",
+    "https://www.patheos.com/blogs/hindu2/2014/10/100-great-bhagavad-gita-quotes-from-krishna/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Erhardt+Leimer manufacturing customer case study",
+   "results": [
+    "https://info.xvideos.red/xvideos-red",
+    "https://www.reddit.com/r/legaladvice/comments/24mnae/questionable_materials_on_xvideos/",
+    "https://www.reddit.com/domain/xvideos.com/",
+    "https://info.xvideos.red/faq",
+    "https://www.reddit.com/r/techsupport/comments/1o0jtq/xvideos_xhamster_tube8_etc_can_you_get_an/",
+    "https://www.reddit.com/r/CreatorsAdvice/comments/1dfwz85/how_much_does_xvideos_pay/",
+    "https://www.reddit.com/r/Virginia/comments/14oe2jz/is_xvideos_staying_up/",
+    "https://www.reddit.com/r/NoStupidQuestions/comments/4gc3p5/why_is_xvideos_so_much_more_popular_than_sites/",
+    "https://www.reddit.com/r/techsupport/comments/1cd9cj/videos_on_specific_websites_wont_load/",
+    "https://www.time.gov/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Erhardt+Leimer white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Pacific_Time_Zone",
+    "https://www.timeanddate.com/time/zones/pst",
+    "https://time.now/timezones/pst/",
+    "https://time.is/PST",
+    "https://24timezones.com/time-zone/pst",
+    "https://www.timeanddate.com/time/zone/@z-us-98047",
+    "https://www.worldtimeserver.com/learn/which-countries-are-in-the-pst-time-zone/",
+    "https://pst.net/pst",
+    "https://time-time.net/times/time-zones/usa-canada/current-pacific-time-pst.php",
+    "https://www.timezone.io/zones/pacific-standard-time"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Erhardt+Leimer founded funding employees revenue",
+   "results": [
+    "https://origin.go.skynews.com.au/wp-content/uploads/2025/01/SKY-NEWS-ACHIEVES-RECORD-AUDIENCE-SHARE-ACROSS-ITS-PLATFORMS-IN-2024.pdf",
+    "https://origin.go.skynews.com.au/wp-content/uploads/2025/01/SKY-NEWS-IN-2025.pdf",
+    "https://www.skynews.com.au/australia-news/politics/watch-live-crisafulli-government-to-reveal-brisbane-olympics-venues-as-scrutiny-over-2032-games-intensifies/news-story/409ad863bb24e9cccd0d86dd9b4d70d4",
+    "https://stream.skynews.com.au/",
+    "https://www.skynews.com.au/lifestyle/trending/channel-ten-defends-the-project-replacement-show-10-news-after-viewers-dramatically-decline-in-first-week-on-air/news-story/c02e6e8fc36e20697db6c2b227c53846",
+    "https://origin.go.skynews.com.au/wp-content/uploads/2024/10/MEDIA-RELEASE-Severe-Weather-Outlook-2024-25.pdf",
+    "https://origin.go.skynews.com.au/wp-content/uploads/2026/03/NATIONAL-NEWS-CONSUMPTION-HABITS-REVEALED-IN-LATEST-SKY-NEWS-AUSTRALIA-AUDIENCE-STUDY-.pdf",
+    "https://origin.go.skynews.com.au/wp-content/uploads/2026/03/MEDIA-RELEASE_SKY-NEWS-AUSTRALIA-TO-BECOME-NEWS24.pdf",
+    "https://origin.go.skynews.com.au/wp-content/uploads/2025/04/SKY-NEWS-THE-DAILY-TELEGRAPH-PEOPLES-FORUM.pdf",
+    "https://www.skynews.com.au/australia-news/cfa-units-strike-over-governments-reckless-renewables-expansion-urging-halt-to-new-renewable-projects-in-victorian-countryside/news-story/ad29e338b005d07cce11b6ea71b558aa"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:note.com Erhardt+Leimer",
+   "results": [
+    "https://www.wikihow.com/Water-Plants-While-You're-Away",
+    "https://shuncy.com/article/how-to-keep-plants-watered-when-out-of-town",
+    "https://www.marthastewart.com/how-to-water-your-plants-while-away-11741477",
+    "https://www.wikihow.com/Keep-Outdoor-Plants-Watered-when-You're-on-Vacation",
+    "https://gardentruth.com/how-to-water-plants-while-on-vacation/",
+    "https://www.thespruce.com/watering-plants-while-on-vacation-1402425",
+    "https://gardeningsoul.com/9-brilliant-ways-to-water-your-plants-while-you-arent-home/",
+    "https://oggardenonline.com/how-to-water-outdoor-plants-when-you-re-not-home.html",
+    "https://shuncy.com/article/how-to-water-plants-when-out-of-town",
+    "https://dontwastethecrumbs.com/how-to-vacation-proof-your-garden/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Erhardt+Leimer",
+   "results": [
+    "https://www.bleepingcomputer.com/download/7-zip-for-windows/",
+    "https://7-zip.org/download.html",
+    "https://sourceforge.net/projects/sevenzip/",
+    "https://sevenzip.sourceforge.io/download.html",
+    "https://www.techspot.com/downloads/757-7-zip.html",
+    "https://www.softpedia.com/get/Compression-tools/7-Zip.shtml",
+    "https://www.majorgeeks.com/files/details/7_zip.html",
+    "https://github.com/ip7z/7zip/releases",
+    "https://www.7-zip.org/",
+    "https://apps.microsoft.com/detail/xpdm3x7fl84x2k?hl=en-US&gl=CN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Erhardt+Leimer",
+   "results": [
+    "https://support.google.com/youtube/threads?hl=en",
+    "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform=Desktop",
+    "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "https://support.google.com/youtube/?hl=pt",
+    "https://www.youtube.com/",
+    "https://support.google.com/youtube/answer/6361049?hl=en",
+    "https://support.google.com/youtube/answer/12014038?hl=en-GB",
+    "https://obsproject.com/forum/resources/youtube-chat-transparent-background-solely-css.486/",
+    "https://support.google.com/youtube/answer/6308278?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/youtube/answer/3227660?hl=en&co=GENIE.Platform=Android"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Erhardt+Leimer",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Erhardt+Leimer note 社長",
+   "results": [
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Erhardt+Leimer X 投稿",
+   "results": [
+    "https://www.eventbrite.com/d/wa--seattle/events/",
+    "https://www.seattlemet.com/arts-and-culture/things-to-do-in-seattle-events/",
+    "https://seattle-wa.events/",
+    "https://www.events12.com/seattle/",
+    "https://www.greaterseattleonthecheap.com/free-and-cheap-things-to-do-in-seattle-this-weekend/",
+    "https://www.eventbrite.com/d/wa--seattle/events--this-weekend/",
+    "https://visitseattle.org/things-to-do/events/",
+    "https://stateofwatourism.com/washington-state-events/",
+    "https://allevents.in/seattle/all",
+    "https://allevents.in/seattle/this-weekend"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部20頁・検索12回）"
+ }
+}

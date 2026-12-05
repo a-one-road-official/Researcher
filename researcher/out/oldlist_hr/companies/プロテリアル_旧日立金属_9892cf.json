@@ -1,0 +1,1484 @@
+{
+ "name": "プロテリアル（旧日立金属）",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T12:34:15.564186+00:00",
+ "official_url": "https://tetsushako.or.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "8月1日付で当工業会賛助会員に入会されました：関西ペイント株式会社",
+    "url": "https://tetsushako.or.jp",
+    "pass": 1
+   },
+   {
+    "quote": "一般社団法人 日本鉄道車輌工業会 𠮷川新会長の挨拶を掲載",
+    "url": "https://tetsushako.or.jp",
+    "pass": 1
+   },
+   {
+    "quote": "PROTERIAL | 株式会社プロテリアル",
+    "url": "https://www.proterial.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本独創の系譜を、",
+    "url": "https://www.proterial.com/",
+    "pass": 3
+   },
+   {
+    "quote": "「SEMICON Japan 2026」出展のお知らせ",
+    "url": "https://www.proterial.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社BCJ-52 100",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内では鉄鋼メーカー売上高において有数の規模であり、かつ高性能材料に特化したニッチトップな製品群を擁する",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和19年）日本初国産ジェットエンジン",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和37年）東京、大阪証券取引所一部上場",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（平成7年）日立フェライト株式会社を吸収合併",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（平成17年）米国アライド社の非晶質金属事業を買収し、日本非晶質金属株式会社を傘下に設立",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（平成19年）株式会社",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "日米ファンド連合が出資する株式会社BCJ-52が株式公開買付けにより当社の全株式を取得",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "主要販売拠点｜拠点情報｜株式会社プロテリアル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "主要製造拠点・研究開発拠点｜拠点情報｜株式会社プロテリアル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "ローソンと日立金属 積極採用「なでしこ銘柄」に聞く - 東京医大問題、働く女性に波紋",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "日本経済新聞 2018年9月4日",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "宮内庁『昭和天皇実録第十』東京書籍、2017年3月30日、552頁",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "日立金属株式会社および日立電線株式会社の合併契約締結に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社（日立金属MMCスーパーアロイ株式会社）の吸収合併（簡易合併・略式合併）に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 BCJ-52 による当社株式に対する公開買付けの結果並びに主要株主及びその他の関係会社の異動に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "『メイド・イン・ジャパン-日本製造業変革への指針-』（",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "1946年設立の日本企業",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "主要製造拠点・研究開発拠点 | PROTERIAL | 株式会社プロテリアル",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "〒135-0061 東京都江東区豊洲五丁目6番36号 豊洲プライムスクエア",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都江東区豊洲五丁目6番36号 豊洲プライムスクエア",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社プロテリアルケーブルソリューションズ",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "〒135-0061 東京都江東区豊洲5-6-36 豊洲プライムスクエア",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "-2025年3月31日現在、株式会社BCJ-52が、同社の株式100％を所有している",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "日立金属工業株式会社設立 (資本金10億円、株式会社日立製作所全額出資)",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社日立製作所より、戸畑、深川、桑名、若松および安来の5工場を含む同社鉄鋼部門の事業を譲り受けて営業開始",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "株式の東京・大阪証券取引所市場第一部指定替え",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "株式の額面および社名変更の目的で日立金属株式会社に合併",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "日立フェライト株式会社と合併し、鳥取工場およびHitachi Ferrite (Thailand) Ltd.を継承",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社NEOMAXと合併し、山崎製作所、熊谷製作所、佐賀製作所および磁性材料研究所を承継",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "東日本支社、中日本支社及び西日本支社を新設",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所の市場区分見直しにより、東京証券取引所の市場第一部からプライム市場に移行",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社BCJ-52による同社普通株式に対する公開買付けが成立",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "「日立金属株式会社」から「株式会社プロテリアル」に社名変更",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社日立製作所からの自己株式取得により、親会社が同社から株式会社BCJ-52に異動",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "2019年 東京モーターショー",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "〒106-0032 東京都港区六本木7-15-9",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "「プロテリアル」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "代理店・取扱店の登録、",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "「プロテリアル」の代理店・取扱店：149件",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "プロテリアル 正規代理店 製品情報、サンプルのお問合せは八洲産業へ！",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒180-0006 東京都武蔵野市中町1-4-1 香月ビル 4F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒101-0021 東京都千代田区外神田2-9-10",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒103-0026 東京都中央区日本橋兜町4-3 兜町ビル",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒101-0021 東京都千代田区外神田2-11-8 富永ビル",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒170-0013 東京都豊島区東池袋2-6-6 ストーク東池袋 2F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒146-0082 東京都大田区池上4-30-10",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0032 東京都中央区八丁堀4-5-8",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0031 東京都中央区京橋2-2-1 京橋エドグラン2701-4",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒101-0025 東京都千代田区神田佐久間町1-14 第二東ビル 206",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒170-0002 東京都豊島区巣鴨1-3-22 アドニスアマノ 1F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒102-0073 東京都千代田区九段北4-3-24 kyoni ビル 3F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒162-0811 東京都新宿区水道町3-9",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒110-0015 東京都台東区東上野3-32-2",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "〒105-0012 東京都港区芝大門2-10-16",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "PROTERIAL | 株式会社プロテリアル",
+    "url": "https://www.proterial.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial, Ltd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（Proterial, Ltd.）に変更",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial America, Ltd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Cable America, Inc.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Europe GmbH",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Hong Kong Limited",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Asia Pacific Pte. Ltd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial (Thailand) Ltd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial (India) Private Limited",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Korea Co. Ltd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Malaysia Sdn. Bhd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Philippines, Inc.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Thai Enamel Wire Co., Ltd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Vietnam Co., Ltd.",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "主要製造拠点・研究開発拠点 | PROTERIAL | 株式会社プロテリアル",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Korea Co., Ltd.",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial (Thailand) Ltd.",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial (India) Private Limited",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Philippines, Inc.",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Cable America, Inc.",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Malaysia Sdn. Bhd.",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Thai Enamel Wire Co., Ltd.",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial Vietnam Co., Ltd.",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Plot CN 6.1-2, Tan Truong Industrial Zone, Cam Giang District, Hai Duong Province, Vietnam",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "「プロテリアル」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | PROTERIAL | 株式会社プロテリアル",
+    "url": "https://www.proterial.com/corp/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proterial, Ltd.",
+    "url": "https://www.proterial.com/corp/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "一方、旧日立金属は2023年に「Proterial（プロテリアル）」へ改称した",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "「Professional」と「Material」を組み合わせた造語で、素材技術の専門性を強調している",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/topinfo/20210128.html",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.hitachi.com/ja-jp/press/articles/2022/10/1026/",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "PROTERIALは「PRO」と「MATERIAL」を組み合わせた名称です",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "PROには、Professional、Progressive、Proactiveという3つの意味を込めたと説明されています",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/backnumber/2022/pdf/20220926jp.pdf",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/backnumber/2022/pdf/20221026ja.pdf",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/corp/highlight/ir_library/pdf/86_3.pdf",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/sustainability/corporate_governance.html",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/2023/",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/backnumber/2014/n0819.html",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/2024/n0202.html",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/sustainability/integrated_report/pdf/2024_all_a4.pdf",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/2024/n0415.html",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/2024/n0724.html",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.proterial.com/press/2025/pdf/20250909jp.pdf",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "1967年3月8日上場",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（昭和37年）東京、大阪証券取引所一部上場",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（平成27年）米国の工具鋼会社Diehl Tool Steel, Inc.を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "（平成28年）米国の医療機器用部品会社HTP-Meds, LLCとHi Tech Machine and Fabrication, LLCを子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "以下の他に国内子会社、海外生産拠点を多数擁している",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社（日立金属MMCスーパーアロイ株式会社）の吸収合併（簡易合併・略式合併）に関するお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "1961年上場の企業",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "プロテリアル(旧・日立金属)は9日、同社と子会社が手掛ける自動車鋳物事業と排出ガス用セラミックフィルター事業を米国の投資会社に譲渡すると発表した",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "投資会社に移管するのは同社の真岡工場(栃木県真岡市)と素材研究所(同)のほか、子会社のプロテリアルマシナリー(同)、九州テクノメタル(福岡県苅田町)、ナムヤン・メタルズ(韓国)、HNVキャスティングス(インド)、エフィンガム・マシニング＆アッセンブリー・コンポーネンツ(米イリノイ州)",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "‐2022年12月29日をもって上場廃止",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツにHitachi Metals Europe GmbH (現・連結子会社) を設立",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "Waupaca Foundry, Inc. (米国) の全株式を保有する Waupaca Foundry Holdings, Inc. (米国 現Hitachi Metals Foundry America, Inc.) の全株式を取得し、両社を連結子会社化",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "日立機材(株)の株式に係る公開買付に応募し、同社の全株式を公開買付者に譲渡(日立機材(株)は連結子会社から除外)",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "日立ツール(株)の発行済株式の51%を三菱マテリアル(株)に譲渡(日立ツール(株)は、三菱日立ツール(株)に社名変更し、連結子会社から除外",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "持分法適用会社であった(株)SHカッパープロダクツの発行済株式のうち住友金属鉱山(株)が保有する全株式を取得し、同社を連結子会社とした",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社である日立金属MMCスーパーアロイ(株)の発行済株式のうち三菱マテリアル(株)が保有する全株式を取得し、同社を完全子会社とする（2018年4月、同社を吸収合併)",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "AAP St.Marys Corp.の全株式を光生アルミニューム工業グループに譲渡し、連結子会社から除外",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "プロテリアルが社内再編 再上場へ組織簡略に、一部事業は子会社化 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "再上場に向けて組織構造を簡素にするといった狙いがある",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "23年1月以来、プロテリアルは特別目的会社「BCJ-52」の完全子会社だった",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "再上場に向けて組織構造をシンプルにするため、BCJ-52をプロテリアルに社名変更した上で、現プロテリアルが持つ事業のうち半導体材料や航空機材料などの主要事業を新プロテリアルに移管する",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "旧日立金属のプロテリアル社長、「再上場」の考え",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "親子上場に狭まる包囲網 上場子会社139社、ピークの3分の1",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "ENEOS、道路舗装のNIPPOを完全子会社に 競争激化で上場方針を転換",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "カナデビア、欧州子会社を武器に海外攻略 英国のごみ焼却で急成長",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "を図るとともに、再上場に向けた取り組みを進めていきます",
+    "url": "https://www.proterial.com/press/2025/pdf/20251215jp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "派手に上場して株価を高騰させるJX金属の裏で、上場廃止を選び、米系巨大ファンドの傘下で牙を研ぎ続けるこの企業の「知られざる生存戦略」を解き明かします",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "8,000億円の買収劇と「再上場」への野望",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "東証プライムに上場し、株価6倍と派手にスポットライトを浴びるJX金属に対し、プロテリアルが置かれている現状は、非常に生々しく、かつエキサイティングなビジネスドラマの中にあります",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "実はプロテリアル（旧日立金属）は、親会社であった日立製作所の「IT・デジタルへの集中戦略」に伴い、2022年末に上場を廃止しています",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "再上場を果たす時、この磨き上げられたターゲット材事業は彼らの時価総額を押し上げる最大の「プラチナチケット」になることは間違いありません",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "自社上場で攻め、AI半導体に賭ける「JX金属」",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "名前だけが変わったようにも見えますが、その前後では、親会社の交代、株式市場からの上場廃止、大規模な事業売却、組織再編が進んでいます",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "・会社は同じ法人として続いていますが、親会社の交代と上場廃止により、経営体制は大きく変わりました",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "日立製作所が進めていた上場子会社整理の一環で、日立金属は日立グループを離れる方向へ進みました",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "🗓️2022年10月〜12月｜TOB成立、そして上場廃止",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "その後、株式併合などの手続きを経て、日立金属株は2022年12月29日に東京証券取引所プライム市場から上場廃止となりました",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "現在の経営は、事業の選択と集中、収益力の改善、将来の再上場を意識した改革として見ることができます",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "🗓️2025年12月｜再上場を目指す方針",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "2025年12月15日の組織改正発表で、プロテリアルは再上場を目指して取り組む方針を明記しました",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "親会社が変わり、上場を廃止し、大型事業を次々に売却し、2026年にはグループを3社へ再編しています",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "今後は、藍紙1号の量産化、藍紙2号を採用する包丁メーカーと職人、実使用での研ぎ味・耐食性・刃持ち、そして再上場に向けた事業再編を追っていきます",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "1/60, Moo 5, Rojana Industrial Park, Tambol Khanharm,",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Circuito El Marques Norte #76 Parque Industrial El Marques, El Marques, Qro.C.P.76246, Mexico",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "Plot CN 6.1-2, Tan Truong Industrial Zone, Cam Giang District, Hai Duong Province, Vietnam",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "米国に管継手製造会社Ward Manufacturing Inc.を設立",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "また、2024年2月1日には米国の配管部品会社Ward ManufacturingをASC Engineered Solutionsへ譲渡しました",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PROTERIAL | 株式会社 プロテリアル — PROTERIAL | 株式会社 プロテリアル 株式会社プロテリアル https://www.proterial.com",
+    "url": "https://www.proterial.com/",
+    "pass": 3
+   },
+   {
+    "quote": "プロテリアル - Wikipedia — プロテリアル - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > プロテリアル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "pass": 3
+   },
+   {
+    "quote": "主要製造拠点・研究開発拠点 | PROTERIAL - プロテリアル — 主要製造拠点・研究開発拠点 | PROTERIAL - プロテリアル 株式会社プロテリアル https://www.proterial.com > 企業情報 > 拠点情報",
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "pass": 3
+   },
+   {
+    "quote": "[生成AI分析] (株) プロテリアル ( 旧 日立金属 (株)) - MarkLines — [生成AI分析] (株) プロテリアル ( 旧 日立金属 (株)) - MarkLines Automotive Industry Portal MarkLines https://www.marklines.com > top500 > proterial",
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "pass": 3
+   },
+   {
+    "quote": "プロテリアル が社内再編 再上場へ組織簡略に、一部事業は ... — プロテリアル が社内再編 再上場へ組織簡略に、一部事業は ... 日本経済新聞 https://www.nikkei.com > ビジネス > 素材",
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "「 プロテリアル 」の 代理店 ・取扱店 - indexPro — 「 プロテリアル 」の 代理店 ・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "pass": 3
+   },
+   {
+    "quote": "「 プロテリアル 」の 代理店 241社 注目ランキング【2026年】 — 「 プロテリアル 」の 代理店 241社 注目ランキング【2026年】 Metoree https://metoree.com > 会社一覧 > 株式会社プロテリアル",
+    "url": "https://metoree.com/companies/708/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | PROTERIAL | 株式会社 プロテリアル — 会社概要 | PROTERIAL | 株式会社 プロテリアル 株式会社プロテリアル https://www.proterial.com > 企業情報",
+    "url": "https://www.proterial.com/corp/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業価値向上に向けた組織再編について - プロテリアル — 企業価値向上に向けた組織再編について - プロテリアル 株式会社プロテリアル PDF https://www.proterial.com > press > pdf",
+    "url": "https://www.proterial.com/press/2025/pdf/20251215jp.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Summary | Proterial, Ltd. — Corporate Summary | Proterial, Ltd. 株式会社プロテリアル https://www.proterial.com > profile",
+    "url": "https://www.proterial.com/e/corp/profile.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "もう一社の怪物。 旧日立金属 「 プロテリアル 」のニッチすぎる ... もう一社の怪物。 旧日立金属 「 プロテリアル 」のニッチすぎる ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "カナデビアと プロテリアル に見る「脱・ 日立 」と日本産業の変化 カナデビアと プロテリアル に見る「脱・ 日立 」と日本産業の変化 note https://note.com > 政治・経済 > ビジネス・経済",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "【特集】 日立金属 は「 プロテリアル 」になってどう変わった？ 【特集】 日立金属 は「 プロテリアル 」になってどう変わった？ note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【第2弾】三菱マテ撤退の焦土を生き残った、もう一社の怪物。旧日立金属「プロテリアル」のニッチすぎる合金戦略｜chisa",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "【第2弾】三菱マテ撤退の焦土を生き残った、もう一社の怪物。旧日立金属「プロテリアル」のニッチすぎる合金戦略",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "前回、中韓の猛烈な低価格攻勢によって国内のターゲットメーカーがほぼ全滅する中、時価総額を爆上げさせながら「世界シェア6割」を独占する怪物企業として",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "「原料から国内で一気通貫で作れる強み」を活かし、最先端のAI半導体領域で大勝ちしたJX金属のストーリーは、多くのビジネスパーソンや投資家から大きな反響をいただきました。",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、この焦土と化した国内市場を生き残り、JX金属とは全く違う「もう一つの武器」で世界のハイテク産業の喉元を握り続けている企業が、日本にはもう一社存在します。",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "と呼ばれていた、旧日立グループ御三家の一角です。",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "JX金属が「半導体」の領域で覇権を握っているとすれば、このプロテリアルが支配しているのは",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "派手に上場して株価を高騰させるJX金属の裏で、上場廃止を選び、米系巨大ファンドの傘下で牙を研ぎ続けるこの企業の「知られざる生存戦略」を解き明かします。",
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "pass": 3
+   },
+   {
+    "quote": "カナデビアとプロテリアルに見る「脱・日立」と日本産業の変化｜NPSV",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "カナデビアとプロテリアルに見る「脱・日立」と日本産業の変化",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "― 企業名変更の裏にある戦略転換を読む ―",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "「日立造船」がカナデビアへ、「日立金属」がプロテリアルへ――。かつて“日立”の冠を掲げていた企業が、相次いでカタカナ名へ改称したことで、「脱・日立なのか」という印象を持つ人は少なくないだろう。",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、この動きは単なるブランド変更ではない。そこには、日立製作所グループそのものの変化、そして日本の重厚長大型産業が直面している構造転換が背景にある。",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "日立グループは「総合電機」から「デジタル・インフラ企業」へ変貌している",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "日立本体の戦略転換に合わせ、グループ企業の位置づけも見直された。",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "カナデビアは造船会社ではなく、環境・エネルギー企業への転身を進めている",
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "pass": 3
+   },
+   {
+    "quote": "【特集】🔪日立金属は「プロテリアル」になってどう変わった？｜売却・事業再編・安来鋼・藍紙まで時系列で追う｜Gluttony",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "【特集】🔪日立金属は「プロテリアル」になってどう変わった？｜売却・事業再編・安来鋼・藍紙まで時系列で追う",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "日立金属株式会社は2023年1月、「株式会社プロテリアル」へ社名を変更しました。",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "名前だけが変わったようにも見えますが、その前後では、親会社の交代、株式市場からの上場廃止、大規模な事業売却、組織再編が進んでいます。一方で、包丁好きにとって重要な安来工場、ヤスキハガネ、青紙・白紙・銀紙といった刃物鋼の系譜は現在も続いています。",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、2020年から2026年までの動きを時系列で整理し、「変わったもの」「残ったもの」「新しく始まったもの」を確認します。",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事は公開資料をもとに作成しています。会社発表、報道、筆者の整理・推測は区別して記載します。",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "・2023年の社名変更は、単なるブランド刷新ではなく、日立グループ離脱後の「第二の独立」を示すものでした。",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   },
+   {
+    "quote": "・会社は同じ法人として続いていますが、親会社の交代と上場廃止により、経営体制は大きく変わりました。",
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "旧日立金属 の プロテリアル が電線事業売却へ、2000億円規模で 旧日立金属 の プロテリアル が電線事業売却へ、2000億円規模で X https://x.com > @BloombergJapan",
+    "url": "https://x.com/BloombergJapan/status/2089918184023306385",
+    "pass": 3
+   },
+   {
+    "quote": "アーバンdev on X: \" プロテリアル （ 旧日立金属 ）は、EV駆動用 ... アーバンdev on X: \" プロテリアル （ 旧日立金属 ）は、EV駆動用 ... X https://x.com > @urbandevelopm17",
+    "url": "https://x.com/urbandevelopm17/status/1947269145344758230",
+    "pass": 3
+   },
+   {
+    "quote": "旧日立金属 の プロテリアル が電線事業売却へ、2000億円規模で 旧日立金属 の プロテリアル が電線事業売却へ、2000億円規模で X https://x.com > @aryarya",
+    "url": "https://x.com/aryarya/status/2089915499278905731",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "板垣 志穂 - 株式会社 プロテリアル （ 旧 日立金属 ） - LinkedIn 板垣 志穂 - 株式会社 プロテリアル （ 旧 日立金属 ） - LinkedIn LinkedIn https://jp.linkedin.com > 志穂-板垣-0a1900346",
+    "url": "https://jp.linkedin.com/in/%E5%BF%97%E7%A9%82-%E6%9D%BF%E5%9E%A3-0a1900346",
+    "pass": 3
+   },
+   {
+    "quote": "後藤 晋 - 株式会社 プロテリアル - Sales Evangelist - LinkedIn 後藤 晋 - 株式会社 プロテリアル - Sales Evangelist - LinkedIn LinkedIn https://jp.linkedin.com > 晋-後藤-9b1619345",
+    "url": "https://jp.linkedin.com/in/%E6%99%8B-%E5%BE%8C%E8%97%A4-9b1619345",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤 達也 - (株) プロテリアル - 品質保証部 | LinkedIn 佐藤 達也 - (株) プロテリアル - 品質保証部 | LinkedIn LinkedIn https://jp.linkedin.com > 達也-佐藤-b7a66a179",
+    "url": "https://jp.linkedin.com/in/%E9%81%94%E4%B9%9F-%E4%BD%90%E8%97%A4-b7a66a179",
+    "pass": 3
+   },
+   {
+    "quote": "南 章雄 - 株式会社 プロテリアル - 広報部門 - LinkedIn 南 章雄 - 株式会社 プロテリアル - 広報部門 - LinkedIn LinkedIn https://jp.linkedin.com > 章雄-南-11525b291",
+    "url": "https://jp.linkedin.com/in/%E7%AB%A0%E9%9B%84-%E5%8D%97-11525b291",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日刊工業新聞 - プロテリアル （ 旧日立金属 ）は強い磁力を ... 日刊工業新聞 - プロテリアル （ 旧日立金属 ）は強い磁力を ... Facebook https://www.facebook.com > nikkan.BusinessLine > photos",
+    "url": "https://www.facebook.com/nikkan.BusinessLine/photos/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E6%97%A7%E6%97%A5%E7%AB%8B%E9%87%91%E5%B1%9E%E3%81%AF%E5%BC%B7%E3%81%84%E7%A3%81%E5%8A%9B%E3%82%92%E5%87%BA%E3%81%9B%E3%82%8B%E8%BB%9F%E7%A3%81%E6%80%A7%E6%9D%90%E6%96%99%E3%83%91%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%81%AE%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E5%90%91%E3%81%91%E8%96%84%E5%9E%8B%E5%93%81%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E7%A9%BA%E9%A3%9B%E3%81%B6%E3%82%AF%E3%83%AB%E3%83%9E%EF%BD%85%EF%BD%96%EF%BD%94%EF%BD%8F%EF%BD%8C%E9%9B%BB%E5%8B%95%E5%9E%82%E7%9B%B4%E9%9B%A2%E7%9D%80%E9%99%B8%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%81%AB%E6%9C%AC%E6%A0%BC%E7%9A%84%E3%81%AB%E5%8F%82%E5%85%A5%E3%81%99%E3%82%8B%E3%83%91%E3%83%BC%E3%83%A1/1308978431232823/",
+    "pass": 3
+   },
+   {
+    "quote": "プロテリアル が新刃物鋼 切れ味・さびにくさ両立 島根の安来 ... プロテリアル が新刃物鋼 切れ味・さびにくさ両立 島根の安来 ... Facebook https://www.facebook.com > chottonya > posts > google...",
+    "url": "https://www.facebook.com/chottonya/posts/google%E3%81%A7%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F%E6%83%85%E5%A0%B1%E3%81%A7%E3%81%99%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%8C%E6%96%B0%E5%88%83%E7%89%A9%E9%8B%BC-%E5%88%87%E3%82%8C%E5%91%B3%E3%81%95%E3%81%B3%E3%81%AB%E3%81%8F%E3%81%95%E4%B8%A1%E7%AB%8B-%E5%B3%B6%E6%A0%B9%E3%81%AE%E5%AE%89%E6%9D%A5%E5%B7%A5%E5%A0%B4%E3%81%A7%E7%94%9F%E7%94%A3-%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E7%89%B9%E6%AE%8A%E9%8B%BC%E3%81%AE%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E6%97%A7%E6%97%A5%E7%AB%8B%E9%87%91%E5%B1%9E%E3%81%AF%E5%88%87%E3%82%8C%E5%91%B3%E3%81%A8%E3%81%95%E3%81%B3%E3%81%AB%E3%81%8F%E3%81%95/1193202909617146/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tetsushako.or.jp",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.proterial.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.proterial.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/708/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proterial.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proterial.com/corp/bases/main_bases.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/en-us/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hitachi-iesa.com/resources",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E961pnkc6sBescIdsYYTZ1rIy2dgoDaxnCZcpk2UDZ8-kY04vfUW5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachivantara.com/en-us/company/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proterial.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proterial.com/press/2025/pdf/20251215jp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.proterial.com/corp/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marklines.com/ja/top500/proterial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proterial.com/e/corp/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/25767-82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theworldfolio.com/company/proterial-ltd/1768/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marklines.com/en/top500/proterial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BloombergJapan/status/2089918184023306385",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/urbandevelopm17/status/1947269145344758230",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aryarya/status/2089915499278905731",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E5%BF%97%E7%A9%82-%E6%9D%BF%E5%9E%A3-0a1900346",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E6%99%8B-%E5%BE%8C%E8%97%A4-9b1619345",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E9%81%94%E4%B9%9F-%E4%BD%90%E8%97%A4-b7a66a179",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E7%AB%A0%E9%9B%84-%E5%8D%97-11525b291",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nikkan.BusinessLine/photos/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E6%97%A7%E6%97%A5%E7%AB%8B%E9%87%91%E5%B1%9E%E3%81%AF%E5%BC%B7%E3%81%84%E7%A3%81%E5%8A%9B%E3%82%92%E5%87%BA%E3%81%9B%E3%82%8B%E8%BB%9F%E7%A3%81%E6%80%A7%E6%9D%90%E6%96%99%E3%83%91%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%81%AE%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E5%90%91%E3%81%91%E8%96%84%E5%9E%8B%E5%93%81%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E7%A9%BA%E9%A3%9B%E3%81%B6%E3%82%AF%E3%83%AB%E3%83%9E%EF%BD%85%EF%BD%96%EF%BD%94%EF%BD%8F%EF%BD%8C%E9%9B%BB%E5%8B%95%E5%9E%82%E7%9B%B4%E9%9B%A2%E7%9D%80%E9%99%B8%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%81%AB%E6%9C%AC%E6%A0%BC%E7%9A%84%E3%81%AB%E5%8F%82%E5%85%A5%E3%81%99%E3%82%8B%E3%83%91%E3%83%BC%E3%83%A1/1308978431232823/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chottonya/posts/google%E3%81%A7%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F%E6%83%85%E5%A0%B1%E3%81%A7%E3%81%99%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%8C%E6%96%B0%E5%88%83%E7%89%A9%E9%8B%BC-%E5%88%87%E3%82%8C%E5%91%B3%E3%81%95%E3%81%B3%E3%81%AB%E3%81%8F%E3%81%95%E4%B8%A1%E7%AB%8B-%E5%B3%B6%E6%A0%B9%E3%81%AE%E5%AE%89%E6%9D%A5%E5%B7%A5%E5%A0%B4%E3%81%A7%E7%94%9F%E7%94%A3-%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E7%89%B9%E6%AE%8A%E9%8B%BC%E3%81%AE%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E6%97%A7%E6%97%A5%E7%AB%8B%E9%87%91%E5%B1%9E%E3%81%AF%E5%88%87%E3%82%8C%E5%91%B3%E3%81%A8%E3%81%95%E3%81%B3%E3%81%AB%E3%81%8F%E3%81%95/1193202909617146/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BloombergJapan/status/2089918184023306385",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "プロテリアル(旧日立金属) 日本 導入",
+   "results": [
+    "https://www.proterial.com/",
+    "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "https://www.proterial.com/corp/bases/main_bases.html",
+    "https://www.marklines.com/ja/top500/proterial",
+    "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "https://www.proterial.com/corp/profile.html",
+    "https://job.mynavi.jp/28/pc/search/corp134/outline.html",
+    "https://www.bloomberg.com/jp/news/articles/2026-08-19/TJY9NRKK3NYB00",
+    "https://www.proterial.com/corp/history.html",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "プロテリアル(旧日立金属) 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1162",
+    "https://www.proterial.com/",
+    "https://metoree.com/companies/708/distributors/",
+    "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "https://www.proterial.com/corp/bases/main_bases.html",
+    "https://www.wirecable-sales.com/makers/view/43",
+    "https://www.bloomberg.com/jp/news/articles/2026-08-19/TJY9NRKK3NYB00",
+    "https://www.proterial.com/corp/history.html",
+    "https://www.marklines.com/ja/top500/proterial",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "プロテリアル(旧日立金属) Japan",
+   "results": [
+    "https://www.proterial.com/",
+    "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "https://www.proterial.com/corp/bases/main_bases.html",
+    "https://www.proterial.com/corp/profile.html",
+    "https://www.marklines.com/ja/top500/proterial",
+    "https://hamada-web.co.jp/products/530/",
+    "https://www.marr.jp/menu/ma_strategy/ma_pefund/entry/41695",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル",
+    "https://dict.asia/jc/プロ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "プロテリアル(旧日立金属) manufacturing customer case study",
+   "results": [
+    "https://www.hitachi.com/en-us/insights/customer-stories/",
+    "http://www.hitachi-iesa.com/resources",
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E961pnkc6sBescIdsYYTZ1rIy2dgoDaxnCZcpk2UDZ8-kY04vfUW5",
+    "https://www.hitachivantara.com/en-us/company/customer-stories",
+    "https://www.hitachi.com/products/it/software/prod/jp1/casestudy/index.html",
+    "https://lumivero.com/resources/case-studies/hitachi-solutions-uses-risk-analysis-in-the-manufacturing-industry-with-the-risk-developer-kit/",
+    "https://www.proterial.com/e/press/backnumber/2022/n1003.html",
+    "https://www.lattice3d.com/knowledge-center/customer-case-studies",
+    "https://aws.amazon.com/solutions/case-studies/hitachi-case-study/",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "プロテリアル(旧日立金属) white label OR reseller OR partner program",
+   "results": [
+    "https://www.proterial.com/",
+    "https://www.proterial.com/press/2025/pdf/20251215jp.pdf",
+    "https://www.proterial.com/corp/profile.html",
+    "https://www.marklines.com/ja/top500/proterial",
+    "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "https://hamada-web.co.jp/products/530/",
+    "https://www.proterial.com/press/2023/",
+    "https://job.mynavi.jp/28/pc/search/corp134/outline.html",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "プロテリアル(旧日立金属) founded funding employees revenue",
+   "results": [
+    "https://www.proterial.com/e/corp/profile.html",
+    "https://pitchbook.com/profiles/company/25767-82",
+    "https://www.theworldfolio.com/company/proterial-ltd/1768/",
+    "https://www.marklines.com/en/top500/proterial",
+    "https://www.bccresearch.com/company-index/profile/hitachi-metals-ltd-now-proterial-ltd?srsltid=AY6E961LPHrTkzSgB9E9RGJ_TwKwYSoG1sKHGSW_lRtriQ6zIMhS2l2o",
+    "https://www.metals.proterial.com/english/technology/company/",
+    "https://www.globaldata.com/company-profile/hitachi-metals-ltd/",
+    "https://www.bbc.com/storyworks/advertiser-content/making-a-material-difference/hitachi-metals-has-now-become-proterial",
+    "https://www.baincapital.com/news/bain-capital-led-consortium-announces-successful-close-tender-offer-hitachi-metals-common",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com プロテリアル(旧日立金属)",
+   "results": [
+    "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "https://note.com/gifted_crocus671/n/nb421f3ea4a5c",
+    "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "https://note.com/tag/%E6%97%A5%E7%AB%8B%E9%87%91%E5%B1%9E",
+    "https://note.com/tmilab/n/n415c994274d3",
+    "https://note.com/sankituushin/n/n7ed1dd3f87ea",
+    "https://note.com/hirokimiyano/n/n823516f71ed9",
+    "https://note.com/tmilab/n/n80cbd733312d",
+    "https://note.com/inqbee/n/n4671b7b4c09e",
+    "https://note.com/crisp_shrew1305/n/nb18cd19147bd"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com プロテリアル(旧日立金属)",
+   "results": [
+    "https://x.com/tomotake94/status/2090223775212269577",
+    "https://x.com/BloombergJapan/status/2089918184023306385",
+    "https://x.com/urbandevelopm17/status/1947269145344758230",
+    "https://x.com/aryarya/status/2089915499278905731",
+    "https://x.com/SaninChuo_/status/2054933983713206690",
+    "https://x.com/Stockpickerfund/status/2089925037696704624",
+    "https://x.com/93kabuo/status/2089916031523602526",
+    "https://x.com/8796n/status/2127404684487041072",
+    "https://x.com/SaninChuo_/status/1793192118728421777",
+    "https://x.com/nomurasyo/status/2089934387148361912"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com プロテリアル(旧日立金属)",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%BF%97%E7%A9%82-%E6%9D%BF%E5%9E%A3-0a1900346",
+    "https://jp.linkedin.com/in/%E6%99%8B-%E5%BE%8C%E8%97%A4-9b1619345",
+    "https://jp.linkedin.com/in/%E9%81%94%E4%B9%9F-%E4%BD%90%E8%97%A4-b7a66a179",
+    "https://jp.linkedin.com/in/%E7%AB%A0%E9%9B%84-%E5%8D%97-11525b291",
+    "https://jp.linkedin.com/posts/shuhei-nishimaki-4676b976_%E3%83%99%E3%82%A4%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%94%E3%82%BF%E3%83%AB-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-activity-7071679308850724865-v-Ge?trk=public_profile_like_view",
+    "https://jp.linkedin.com/company/proterial-ltd",
+    "https://jp.linkedin.com/in/kenji-oyama-8800a862",
+    "https://jp.linkedin.com/posts/coachhub_coachhub-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%81%E3%83%B3%E3%82%B0-%E5%8F%97%E8%AC%9B%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB-activity-7166212497245491200-tUtX",
+    "https://jp.linkedin.com/in/ritamuragishi",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:facebook.com プロテリアル(旧日立金属)",
+   "results": [
+    "https://www.facebook.com/nikkan.BusinessLine/photos/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E6%97%A7%E6%97%A5%E7%AB%8B%E9%87%91%E5%B1%9E%E3%81%AF%E5%BC%B7%E3%81%84%E7%A3%81%E5%8A%9B%E3%82%92%E5%87%BA%E3%81%9B%E3%82%8B%E8%BB%9F%E7%A3%81%E6%80%A7%E6%9D%90%E6%96%99%E3%83%91%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%81%AE%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E5%90%91%E3%81%91%E8%96%84%E5%9E%8B%E5%93%81%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E7%A9%BA%E9%A3%9B%E3%81%B6%E3%82%AF%E3%83%AB%E3%83%9E%EF%BD%85%EF%BD%96%EF%BD%94%EF%BD%8F%EF%BD%8C%E9%9B%BB%E5%8B%95%E5%9E%82%E7%9B%B4%E9%9B%A2%E7%9D%80%E9%99%B8%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%81%AB%E6%9C%AC%E6%A0%BC%E7%9A%84%E3%81%AB%E5%8F%82%E5%85%A5%E3%81%99%E3%82%8B%E3%83%91%E3%83%BC%E3%83%A1/1308978431232823/",
+    "https://www.facebook.com/chottonya/posts/google%E3%81%A7%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F%E6%83%85%E5%A0%B1%E3%81%A7%E3%81%99%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%8C%E6%96%B0%E5%88%83%E7%89%A9%E9%8B%BC-%E5%88%87%E3%82%8C%E5%91%B3%E3%81%95%E3%81%B3%E3%81%AB%E3%81%8F%E3%81%95%E4%B8%A1%E7%AB%8B-%E5%B3%B6%E6%A0%B9%E3%81%AE%E5%AE%89%E6%9D%A5%E5%B7%A5%E5%A0%B4%E3%81%A7%E7%94%9F%E7%94%A3-%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E7%89%B9%E6%AE%8A%E9%8B%BC%E3%81%AE%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E6%97%A7%E6%97%A5%E7%AB%8B%E9%87%91%E5%B1%9E%E3%81%AF%E5%88%87%E3%82%8C%E5%91%B3%E3%81%A8%E3%81%95%E3%81%B3%E3%81%AB%E3%81%8F%E3%81%95/1193202909617146/",
+    "https://www.facebook.com/shun.teramae.5/",
+    "https://www.facebook.com/Kunichika.Kubot/",
+    "https://www.facebook.com/shokunincom/posts/%E9%AE%8E%E5%B7%9D%E7%BE%A9%E4%BB%8B-%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E3%81%BE%E3%81%A1%E3%81%A8%E3%81%97%E3%81%A6%E7%99%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%8D%E3%81%9F%E6%AD%B4%E5%8F%B2%E3%81%AE%E3%81%82%E3%82%8B%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AB%E6%90%BA%E3%82%8F%E3%82%8B%E5%A4%9A%E3%81%8F%E3%81%AE%E6%96%B9%E3%81%AF%E3%81%94%E5%AD%98%E3%81%98%E3%81%8B%E3%82%82%E3%81%97%E3%82%8C%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8C%E6%97%A5%E7%94%A3%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%84%E6%97%A5%E7%AB%8B%E8%A3%BD%E4%BD%9C%E6%89%80%E3%82%92%E6%9D%9F%E3%81%AD%E3%81%9F%E6%97%A5/903375005166463/",
+    "https://www.facebook.com/p/%E4%B9%85%E4%BF%9D%E7%94%B0%E9%82%A6%E8%A6%AA%E7%A0%94%E7%A9%B6%E6%A5%AD%E7%B8%BE-100063694862423/",
+    "https://www.facebook.com/groups/483831375418560/posts/2587794908355519/",
+    "https://www.facebook.com/BestParts.jp/posts/%E7%89%87%E3%82%B5%E3%83%89%E3%83%AB%E3%82%84%E4%B8%A1%E3%82%B5%E3%83%89%E3%83%AB%E3%81%AE%E9%81%B8%E5%AE%9A%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E5%9F%BA%E6%BA%96%E3%81%AF%E3%82%B3%E3%82%B9%E3%83%88%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E6%9D%90%E8%B3%AA%E3%82%84%E6%96%BD%E5%B7%A5%E6%80%A7%E8%89%B2%E5%91%B3%E3%81%AA%E3%81%A9%E3%82%82%E9%87%8D%E8%A6%81%E3%81%AA%E9%81%B8%E5%AE%9A%E5%9F%BA%E6%BA%96%E3%81%A7%E3%81%99-%E3%82%AC%E3%82%B9%E3%83%95%E3%83%AC%E3%82%AD%E7%94%A8%E3%82%B5%E3%83%89%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%9B%BA%E5%AE%9A%E6%96%B9%E6%B3%95%E5%88%A5%E3%81%AB%E4%BB%95%E4%B8%8A%E3%81%8C%E3%82%8A%E3%81%AE%E9%81%95%E3%81%84%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97/1330266167944964/",
+    "https://www.facebook.com/media/set/?set=a.479606852125465.1073741830.463598193726331&type=1&l=13a07c3197",
+    "https://www.facebook.com/61590703169532/posts/%E4%B8%AD%E5%9B%BD%E3%81%8C%E3%83%AC%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%B9%E3%82%92%E6%AD%A2%E3%82%81%E3%81%9F%E3%82%89115%E5%B9%B4%E7%B6%9A%E3%81%8F%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%8C%E3%81%A8%E3%82%93%E3%81%A7%E3%82%82%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F/122113022847356772/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "プロテリアル(旧日立金属) note 社長",
+   "results": [
+    "https://www.nikkei.com/article/DGXZQOUC313YK0R30C23A1000000/",
+    "https://www.proterial.com/corp/profile.html",
+    "https://note.com/magic_impala5319/n/nbdb1c5bfe41f",
+    "https://newswitch.jp/p/35415",
+    "https://note.com/chisa_x/n/n18efd82cdd2a",
+    "https://www.proterial.com/press/2025/pdf/20251215jp.pdf",
+    "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "https://note.com/tmilab/n/n415c994274d3",
+    "https://www.proterial.com/",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "プロテリアル(旧日立金属) X 投稿",
+   "results": [
+    "https://www.proterial.com/",
+    "https://x.com/BloombergJapan/status/2089918184023306385",
+    "https://www.proterial.com/press/2023/",
+    "https://www.nikkei.com/article/DGXZQOUC1568I0V11C25A2000000/",
+    "https://www.proterial.com/brand/history/",
+    "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB",
+    "https://dempa-digital.com/article/393476",
+    "https://ja.wikipedia.org/wiki/プロフェッショナル",
+    "https://dict.asia/jc/プロ",
+    "https://baseball.yahoo.co.jp/npb/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

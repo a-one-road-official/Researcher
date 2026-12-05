@@ -1,0 +1,509 @@
+{
+ "name": "赤阪鐵工所",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T13:10:14.245697+00:00",
+ "official_url": "https://www.akasaka-diesel.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1910年(明治43年)",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1934年(昭和9年)",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒100-0005  東京都千代田区丸の内三丁目4番1号 新国際ビル4階",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "283名 (2026年3月31日現在)",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "83億33百万円(2026年3月期)",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "この度、主機関に当社製新形低速4ストロークディーゼルエンジン「AT33LR」を搭載した豊鶴海運株式会社殿所有の499GT ...",
+    "url": "https://www.akasaka-diesel.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要・事業所一覧 | 株式会社赤阪鐵工所",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "〒100-0005 東京都千代田区丸の内三丁目4番1号 新国際ビル4階",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都千代田区丸の内三丁目4番1号",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "本社 本社営業部 東日本営業所・海外営業課",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都千代田区丸の内三丁目4番1号 新国際ビル4階",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金30万円にて、株式会社赤阪鐵工所を組織",
+    "url": "https://www.akasaka-diesel.jp/company_info/history/",
+    "pass": 1
+   },
+   {
+    "quote": "駿陽鋳造株式会社を合併統合し、赤阪鐵工所の鋳造工場とする",
+    "url": "https://www.akasaka-diesel.jp/company_info/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本で初めて4ストロークエンジンの小型高出力化に成功",
+    "url": "https://www.akasaka-diesel.jp/company_info/history/",
+    "pass": 1
+   },
+   {
+    "quote": "電子制御機関3UEC33LSⅡ-Ecoを東京海洋大学に納入",
+    "url": "https://www.akasaka-diesel.jp/company_info/history/",
+    "pass": 1
+   },
+   {
+    "quote": "オーシャンマリタイムアンドトレーディング株式会社",
+    "url": "https://www.akasaka-diesel.jp/company_info/agency/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ブイ・エル・ケイ マリンコーポレーション",
+    "url": "https://www.akasaka-diesel.jp/company_info/agency/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が取り組むSDGsアクション | 株式会社赤阪鐵工所",
+    "url": "https://www.akasaka-diesel.jp/company_info/sdgs/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "15億1千万円（東証スタンダード市場上場）",
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.akasaka-diesel.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akasaka-diesel.jp/company_info/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akasaka-diesel.jp/company_info/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akasaka-diesel.jp/company_info/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akasaka-diesel.jp/company_info/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akasaka-diesel.jp/company_info/community_contribution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akasaka-diesel.jp/company_info/sdgs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/vindicate",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/vindicate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/vindicate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dictionary.com/browse/vindicate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://owlsports.com/sports/football",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://owlsports.com/sports/mens-track-and-field",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://owlsports.com/sports/2014/5/22/FB_0522142747",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://owlsports.com/sports/womens-fencing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.timeanddate.com/worldclock/uk/london",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.timeinlondon.co.uk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://24timezones.com/London/time",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://timein.london/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-9-games-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nfl.com/news/nfl-week-5-inactives-players-ruled-out-sunday-2026-season",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nfl.com/international/games/london/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "赤阪鐵工所 日本 導入",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "赤阪鐵工所 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.merriam-webster.com/dictionary/vindicate",
+    "https://dictionary.cambridge.org/dictionary/english/vindicate",
+    "https://dictionary.cambridge.org/us/dictionary/english/vindicate",
+    "https://www.dictionary.com/browse/vindicate",
+    "https://www.merriam-webster.com/dictionary/vindication",
+    "https://www.vocabulary.com/dictionary/vindicate",
+    "https://www.definitions.net/definition/vindicate",
+    "https://www.oed.com/dictionary/vindicate_v",
+    "https://www.collinsdictionary.com/dictionary/english/vindicate",
+    "https://www.thefreedictionary.com/vindicate"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "赤阪鐵工所 Japan",
+   "results": [
+    "https://owlsports.com/sports/football",
+    "https://owlsports.com/sports/mens-track-and-field",
+    "https://owlsports.com/sports/2014/5/22/FB_0522142747",
+    "https://owlsports.com/sports/womens-fencing",
+    "https://owlsports.com/sports/mens-soccer/schedule",
+    "https://owlsports.com/sports/mens-crew/",
+    "https://owlsports.com/sports/womens-soccer",
+    "https://owlsports.com/sports/mens-golf",
+    "https://owlsports.com/sports/womens-lacrosse/roster/",
+    "https://owlsports.com/sports/womens-soccer/schedule"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "赤阪鐵工所 manufacturing customer case study",
+   "results": [
+    "https://www.timeanddate.com/worldclock/uk/london",
+    "https://www.timeinlondon.co.uk/",
+    "https://24timezones.com/London/time",
+    "https://timein.london/",
+    "https://onlineclock.app/time/london/",
+    "https://www.exactlocaltime.com/time-in-london.html",
+    "https://www.worldtimeserver.com/current_time_in_GB.aspx?city=london",
+    "https://www.worldtimenow.net/time/london/",
+    "https://timeinuk.co.uk/time/london/",
+    "https://worldtimeset.com/time/london/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "赤阪鐵工所 white label OR reseller OR partner program",
+   "results": [
+    "https://www.nfl.com/news/notable-injuries-news-sunday-week-9-games-2026",
+    "https://www.nfl.com/schedules/2026/by-week/week-17",
+    "https://www.nfl.com/news/nfl-week-5-inactives-players-ruled-out-sunday-2026-season",
+    "https://www.nfl.com/international/games/london/",
+    "https://www.nfl.com/news/nfl-picks-week-7-2026-nfl-season",
+    "https://www.nfl.com/ways-to-watch",
+    "https://www.nfl.com/news/2026-nfl-season-week-9-what-we-learned-from-sunday-s-games",
+    "https://www.nfl.com/videos/channel/game-highlights-vc",
+    "https://www.nfl.com/news/commanders-releasing-cb-marshon-lattimore",
+    "https://www.nfl.com/international/games/munich/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "赤阪鐵工所 founded funding employees revenue",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com 赤阪鐵工所",
+   "results": [
+    "https://indiana.forums.rivals.com/threads/indiana-racks-up-postseason-honors.227432/",
+    "https://indiana.forums.rivals.com/threads/davis-is-a-better-post-defender-than-bryant-going-to-get-bigger-and-better.142657/",
+    "https://indiana.forums.rivals.com/threads/how-does-stripchat-superdome-sound-to-you.198560/",
+    "https://indiana.forums.rivals.com/threads/teams-that-play-physical-defense-against-us-are-the-teams.14112/",
+    "https://indiana.forums.rivals.com/threads/ben-howland-thoughts.17820/",
+    "https://www.microsoft.com/en-us",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://account.microsoft.com/account"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 25
+  },
+  {
+   "query": "site:x.com 赤阪鐵工所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 赤阪鐵工所",
+   "results": [
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 赤阪鐵工所",
+   "results": [
+    "https://es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_de_2026",
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "https://es.wikipedia.org/wiki/Anexo:Calendario_de_la_Copa_Mundial_de_Fútbol_de_2026",
+    "https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/calendario-fixture-mundial-2026-partidos-fechas",
+    "https://vivaelmundial.com/mundial/2026",
+    "https://www.infobae.com/mundial-2026/calendario/",
+    "https://www.infobae.com/mundial-2026/",
+    "https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026 ",
+    "https://www.telemundo.com/deportes/copa-mundial-de-la-fifa-2026",
+    "https://espndeportes.espn.com/futbol/mundial/nota/_/id/16038946/mundial-2026-grupos-calendario-fixture-copa-del-mundo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "赤阪鐵工所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "赤阪鐵工所 X 投稿",
+   "results": [
+    "https://mangadex.org/title/6720481c-c480-44a3-9a3b-208edf0f34a2/the-teachers-effort",
+    "https://manhwato.com/manhwa/the-teachers-efforts",
+    "https://freemanhwa.net/teachers-efforts/",
+    "https://myreadingcomic.com/comic/the-teachers-efforts/",
+    "https://toondex.co/comics/the-teachers-efforts-dqukn3/",
+    "https://manga18fx.com/manga/the-teachers-efforts/chapter-70",
+    "https://manhwaddict.com/manga/the-teachers-efforts/",
+    "https://manhwa18.com/manga/the-teachers-efforts",
+    "https://www.mlb.com/yankees/roster/",
+    "https://www.baseball-reference.com/teams/NYY/2026-roster.shtml"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

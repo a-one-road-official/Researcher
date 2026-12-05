@@ -1,0 +1,365 @@
+{
+ "name": "Brabantia International B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T13:40:55.307670+00:00",
+ "official_url": "https://www.brabantia.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We are running a quick security check to protect this site from bots. This should only take a few seconds.",
+    "url": "https://www.brabantia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "If you have a website and are interested in protecting it in a similar way, you can",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Peter Dijk - Brabantia International bv | LinkedInBRB International B.V. - LinkedInBN International B.V. - LinkedInJos Weijers - Gepensioneerd bij Brabantia International B.V ...Brabantia Results 2024 | Brabantia | B Corp Certified Ervaring: Brabantia International bv · Opleiding: IBO Business School · Locatie: Eindhoven · 500+ connecties op LinkedIn. Bekijk het profiel van Peter Dijk op LinkedIn,",
+    "url": "https://nl.linkedin.com/in/peter-dijk-1892b931",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.brabantia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brabantia.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.brabantiasjapan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.brabantiasjapan.com/b/brabantia/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://brabantia-ec.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phonak.com/ja-jp/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%90%E3%83%B3%E3%82%B7%E3%82%A2",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brabantiasjapan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.brabantiasjapan.com/shop/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/marketplace-amp/case-study/brabantia-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/trendata/case-study/brabantia-builds-stronger-business-cases-for-international-growth-with-trendata",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trendata.io/case-brabantia-international-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jabra.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://universallanguageservice.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/peter-dijk-1892b931",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Brabantia International B.V. 日本 導入",
+   "results": [
+    "https://www.brabantiasjapan.com/",
+    "https://www.brabantiasjapan.com/b/brabantia/",
+    "https://www.brabantia.com/int_en/offices",
+    "https://brabantia-ec.jp/",
+    "https://trepo.jp/select/306648/",
+    "https://brabantia-ec.jp/about",
+    "https://www.atpress.ne.jp/news/572450"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brabantia International B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.phonak.com/ja-jp/global-locations",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.jabra.com/ja-jp/contact",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.bms.com/jp/about-us/key-facts.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brabantia International B.V. Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ブラバンシア",
+    "https://www.brabantiasjapan.com/",
+    "https://www.brabantia.com/int_en/offices",
+    "https://www.brabantiasjapan.com/shop/",
+    "https://brabantia-ec.jp/",
+    "https://www.brabantia.com/int_en/",
+    "https://brabantia-ec.jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brabantia International B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/marketplace-amp/case-study/brabantia-customer-case-study",
+    "https://www.casestudies.com/company/trendata/case-study/brabantia-builds-stronger-business-cases-for-international-growth-with-trendata",
+    "https://trendata.io/case-brabantia-international-growth",
+    "https://www.brabantia.com/int_en/offices",
+    "https://issuu.com/brabantia/docs/impact_report_2025-2026",
+    "https://www.brabantia.com/media/amasty/amfile/attach/d8Zpxo8cpIReZFZjQHMBVWLHR1iAZSXq.pdf",
+    "https://www.theinspiredhomeshow.com/blog/brabantias-long-history-and-recent-success/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brabantia International B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.jabra.com/partners",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://universallanguageservice.com/reseller-program/",
+    "https://www.broadcom.com/how-to-buy/partner-distributor-lookup",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brabantia International B.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Brabantia International B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/keigosakatsume",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Brabantia International B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Brabantia International B.V.",
+   "results": [
+    "https://www.linkedin.com/company/brabantia",
+    "https://uk.linkedin.com/company/brabantia",
+    "https://nl.linkedin.com/in/peter-dijk-1892b931",
+    "https://nl.linkedin.com/company/brb-international-bv",
+    "https://www.linkedin.com/company/bn-international-b.v.",
+    "https://be.linkedin.com/in/jos-weijers-502347124",
+    "https://pe.linkedin.com/posts/brabantia_brabantia-results-2024-activity-7312499721665703937-7wIO"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Brabantia International B.V.",
+   "results": [
+    "https://www.facebook.com/Brabantia/",
+    "https://www.facebook.com/Brabantia-International-bv-109454405750260/",
+    "https://www.facebook.com/BrabantiaES/",
+    "https://www.facebook.com/Brabantia-BV-118578144851904/",
+    "https://www.facebook.com/brabantiamy/",
+    "https://www.facebook.com/BrabantiaPhilippines/",
+    "https://www.facebook.com/BrabantiaFR/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brabantia International B.V. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Brabantia",
+    "https://www.brabantia.com/int_en/offices",
+    "https://www.brabantia.com/int_en/legal-notice",
+    "https://rocketreach.co/brabantia-management_b5c667c0f42e0c92",
+    "https://www.businesswise.nl/leiderschap/brabantia-ceo-tijn-van-elderen-samenwerkingen-groei~dc4d373",
+    "https://nl.linkedin.com/posts/vnoncwbrabantzeeland_meet-the-president-tijn-van-elderen-ceo-activity-6992855959626727424-xScF",
+    "https://in.kompass.com/c/brabantia-international-b-v/nl1094386/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brabantia International B.V. X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Brabantia",
+    "https://x.com/Brabantia",
+    "https://www.brabantia.com/int_en/offices",
+    "https://www.brabantia.com/int_en/",
+    "https://trendset.de/en/aussteller/brabantia-international-bv/",
+    "https://www.creditsafe.com/business-index/en-gb/company/brabantia-international-bv-be00441678",
+    "https://www.instagram.com/brabantia/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

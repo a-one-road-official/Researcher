@@ -1,0 +1,588 @@
+{
+ "name": "Berghof",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T12:51:55.123938+00:00",
+ "official_url": "https://www.berghof.com/de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ". Jedes einzelne steht für die Entwicklung und Produktion innovativer Produkte und Dienstleistungen in Kooperation mit seinen Kunden – und das für die unterschiedlichsten Branchen. Die Expertisen unserer Unternehmen bündeln sich in sechs",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere flexiblen und leistungsstarken Automationslösungen basierend auf CODESYS setzen Maßstäbe in der industriellen Automation. Mit innovativen Membranen und maßgeschneiderten PTFE-Lösungen optimieren wir die Filtration, Separation und Sicherheit in verschiedenen Industrien. Präzise Messtechnologie unterstützt die LED-Herstellung und sorgt für höchste Effizienz.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzise Technik die überzeugt.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere hochwertigen Lösungen für Laboratorien ermöglichen die Probenvorbereitungen für präzise Spurenanalytik und die Hochdruck-Reaktortechnologie chemische Reaktionen bis 300°C und 200bar.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bieten ein umfassendes Spektrum an Service- und Dienstleistungen, die auf langjährige Partnerschaften ausgerichtet sind. Unsere Teams stehen Ihnen mit Fachkompetenz und individueller Beratung zur Seite, von der Abwicklung komplexer Projekte bis hin zu Kalibrierung und technischem Support. Nachhaltige Lösungen und langfristige Kundenzufriedenheit sind unser Antrieb.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Berghof Gruppe vereint sieben spezialisierte Tochterunerhmen, die mit Leidenschaft und Expertise zukunftsweisende Lösungen für unterschiedlichste Branchen entwickeln. Von Automatisierungstechnik über Fluoroplastik-Produkte bis hin zu Membransystemen für die Wasseraufbereitung – jede Einheit trägt dazu bei, die Welt von morgen nachhaltig und innovativ zu gestalten.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Entwickler von Membransystemen zur Filtration und Separation von Prozess- und Abwässern.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Systemanbieter von Automatisierungstechnik für anspruchsvolle Steuerungsaufgaben, Entwickler von intelligenten Prüftechnologien für die Automobilindustrie.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Spezialist für überzeugende und zukunftsweisende Produkte aus PTFE.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Berghof Products + Instruments GmbH",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Berghof Process Control & Logistics GmbH",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Systeme von Berghof Process Control & Logistics sorgen weltweit dafür, dass alles im Fluss bleibt. Schnell. Effizient. Verlässlich. Und kinderleicht zu bedienen.",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing und Statistik",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "_gat_gtag_{Property ID}",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://policies.google.com/privacy?hl=de",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.salesforce.com/de/company/legal/privacy/",
+    "url": "https://www.berghof.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Service & Dienstleistungen bei Berghof – Technischer Support, Kalibrierung & Projektbegleitung | Berghof",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "unterstützt OEM-Partner durch Dienstleistungen wie das B-CARE® Programm, B-SMART® und UF-Pilotanlagen von der Pilot- und Engineeringphase bis hin zur Betriebsüberwachung.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "bietet umfassende Kalibrierdienstleistungen für ISO 17025 rückführbare Referenzlampen, Detektoren und Reflektoren an. Das hauseigene Kalibrierungslabor gewährleistet präzise und zuverlässige Kalibrierungen, die für die Anpassung von Sensoren und Messgeräten für Licht und optische Strahlung unerlässlich sind.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Hersteller von Ultrafiltrationsmembranen und Membranmodulen zur Filtration und Separation von industriellen Abwässer und Prozessströmen.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Das Team der Berghof Automation steht bei allen Fragen rund um Automatisierungs- sowie Test- und Prüftechnik mit Rat und Tat zur Seite.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Effektives Projektmanagement im Bereich Umweltengineering - Altlastensanierung, Bodenschutz, Gebäuderückbau und Flächenrecycling.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Die Anlagen sind anschlussfertig und überbrücken die Lücke zwischen Laborversuchen und Produktion.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Projektmanagement Umweltengineering",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Termingerechte Abwicklung von umfangreichen Projekten in den Themen Altlastensanierung, Bodenschutz, Gebäuderückbau und Flächenrecycling, Arbeitsschutz/SiGeKo, Bau- und Fachbauleitung.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Gigahertz Optik bietet umfassende ISO 17025 akkreditierte sowie rückführbare Werkskalibrierungen für Messgeräte, Systeme sowie Kalibrierlampen an. Das hauseigenes Kalibrierungslabor gewährleistet hier seit Jahrzenten hierbei präzise und zuverlässige Kalibrierungen ganz dem Motto „enabling accuracy“.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Das akkreditierte Prüf- und Kalibrierlabor von Gigahertz Optik ist seit 1993 in Betrieb und bildet eine wesentliche Grundlage des Unternehmens.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Erstklassige Produkte verdienen auch einen erstklassigen Service. Deshalb steht Ihnen das Team der Berghof Automation bei allen Fragen rund um Automatisierungs- sowie Test- und Prüftechnik mit Rat und Tat zur Seite.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Von der Produktauswahl über die Projektierung bis zur Inbetriebnahme. Guter Service garantiert.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing und Statistik",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "_gat_gtag_{Property ID}",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "https://policies.google.com/privacy?hl=de",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.salesforce.com/de/company/legal/privacy/",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "unterstützt OEM-Partner durch Dienstleistungen wie das B-CARE® Programm, B-SMART® und UF-Pilotanlagen von der Pilot- und Engineeringphase bis hin zur Betriebsüberwachung.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "Umfassende Dienstleistungen für OEM Partner von der Pilot- und Entwicklungsphase bis hin zur Überwachung der Systeme im Betrieb.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   },
+   {
+    "quote": "B-SMART® ist ein speziell für OEM-Partner entwickeltes externes modulares Filtrationssystem, inklusive einer intelligenten Software für die Verbesserung der Effizienz und Wartung der Anlage.",
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.berghof.com/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.berghof.com/de/kompetenzen/service-dienstleistungen",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.walmart.com/blocked?url=L3N0b3JlLWZpbmRlcg==&uuid=b3665d11-f0aa-11f1-8e2f-68e187689ef7&vid=&g=b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/search?find_desc=walmart&find_loc=Bellflower,+CA+90706",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yellowpages.com/bellflower-ca/walmart",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yellowpages.com/bellflower-ca/walmart-supercenter",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hub.sync.logitech.com/support/post/logitech-brio-webcams-series-comparison-table-ZuH5fy2U5wgPVFt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digitalcameraworld.com/reviews/logitech-brio-100-review",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2ILuILZwwd0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/shop/p/brio-100-webcam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howtogeek.com/746203/how-to-set-your-default-apps-on-windows-11/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/chrome/answer/95417?hl=en&co=GENIE.Platform=Desktop",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/chrome/answer/16737609?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/amazon/comments/4y3voj/returning_amazon_shoes_worn_for_4_hours/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/funny/comments/1n70k0/review_on_amazon_of_veet_hair_removal_cream/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/AmazonAU/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/amazonluna/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.microsoft.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Berghof 日本 導入",
+   "results": [
+    "https://www.walmart.com/store-finder",
+    "https://www.yelp.com/search?find_desc=walmart&find_loc=Bellflower,+CA+90706",
+    "https://www.yellowpages.com/bellflower-ca/walmart",
+    "https://www.yellowpages.com/bellflower-ca/walmart-supercenter",
+    "https://www.storeshours.com/walmart/store-locator",
+    "https://storelocatortool.com/v3/walmart-locations/search.php?store=WALMART&city=Bellflower&region=CA&country=USA&lat=33.882.210&lon=-118.117.981",
+    "https://www.yelp.com/search?find_desc=walmart&find_loc=13770+Clark+Ave,+Bellflower,+CA+90706",
+    "https://mapdoor.com/us/ca/bellflower/walmart",
+    "https://www.superpages.com/bellflower-ca/walmart-supercenter",
+    "https://www.storeopeninghours.com/walmart-lakewood-boulevard-paramount-ca"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Berghof 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Berghof Japan",
+   "results": [
+    "https://hub.sync.logitech.com/support/post/logitech-brio-webcams-series-comparison-table-ZuH5fy2U5wgPVFt",
+    "https://www.digitalcameraworld.com/reviews/logitech-brio-100-review",
+    "https://www.youtube.com/watch?v=2ILuILZwwd0",
+    "https://www.logitech.com/en-us/shop/p/brio-100-webcam",
+    "https://www.amazon.com/Logitech-resolution-auto-light-balance-privacy/dp/B0BXGFFSL1",
+    "https://www.amazon.com/Logitech-Meetings-Streaming-Auto-Light-Microsoft/dp/B0BXGCRRLW",
+    "https://www.topcrate.com/reviews/logitech-brio-101",
+    "https://www.youtube.com/watch?v=4a8BYWbXhvU",
+    "https://www.bestbuy.com/product/logitech-brio-100-1080p-full-hd-webcam-for-meetings-and-streaming-graphite/J7H7ZYGJW6",
+    "https://networkgearreview.com/logitech-brio-101-full-hd-1080p-webcam-tested-and-reviewed/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Berghof manufacturing customer case study",
+   "results": [
+    "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows",
+    "https://www.howtogeek.com/746203/how-to-set-your-default-apps-on-windows-11/",
+    "https://support.google.com/chrome/answer/95417?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/chrome/answer/16737609?hl=en",
+    "https://techdows.com/how-to-set-or-change-default-programs-in-windows-1110.html",
+    "https://learn.microsoft.com/en-us/answers/questions/3984744/how-to-reset-system-settings-in-windows-settings-a",
+    "https://www.w3schools.com/python/ref_dictionary_setdefault.asp",
+    "https://www.geeksforgeeks.org/techtips/change-the-default-web-browser-on-win/",
+    "https://learn.microsoft.com/en-us/answers/questions/3944920/how-do-i-set-default-folders-in-file-manager-in-wi",
+    "https://helpdeskgeek.com/reset-default-apps-windows-11/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Berghof white label OR reseller OR partner program",
+   "results": [
+    "https://www.reddit.com/r/amazon/comments/4y3voj/returning_amazon_shoes_worn_for_4_hours/",
+    "https://www.reddit.com/r/funny/comments/1n70k0/review_on_amazon_of_veet_hair_removal_cream/",
+    "https://www.reddit.com/r/AmazonAU/",
+    "https://www.reddit.com/r/amazonluna/",
+    "https://www.reddit.com/r/PokemonTCG/comments/17aych4/have_you_ever_bought_pokémon_cards_off_of_amazon/",
+    "https://www.reddit.com/r/amazon/comments/4p4rxa/unknown_gift_card_applied_to_my_account/",
+    "https://www.reddit.com/r/AmazonMusic/comments/yszabd/how_do_i_play_an_album_in_order_on_amazon_prime/",
+    "https://www.reddit.com/r/buildapc/comments/w2zf40/is_it_safe_to_buy_a_gpu_from_amazon/",
+    "https://www.reddit.com/r/amazonemployees/",
+    "https://www.reddit.com/r/2007scape/comments/8yvq9d/can_i_use_the_amazon_fire_hd_tablet_for_osrs/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Berghof founded funding employees revenue",
+   "results": [
+    "https://www.microsoft.com/en-us",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/",
+    "https://myapplications.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Berghof",
+   "results": [
+    "https://www.reddit.com/r/2007scape/comments/82kpgi/dying_on_phase_3_of_abyssal_sire_help/",
+    "https://www.reddit.com/r/2007scape/comments/167tr38/fang_vs_arclight/",
+    "https://www.reddit.com/r/2007scape/comments/ab0ooi/abyssal_sire_damage/",
+    "https://www.reddit.com/r/2007scape/comments/q3mvxi/is_abyssal_sire_worth_doing_on_a_main/",
+    "https://www.reddit.com/r/2007scape/comments/3xbzx2/abyssal_sire_guide_1520_kills_per_trip/",
+    "https://www.reddit.com/r/2007scape/comments/t4dkmb/abyssal_sire_spawns/",
+    "https://www.reddit.com/r/2007scape/comments/d1ky68/abyssal_sire_help/",
+    "https://www.reddit.com/r/2007scape/comments/ecrjfu/abyssal_sire_question/",
+    "https://www.reddit.com/r/2007scape/comments/fn6o4y/why_do_i_take_so_much_damage_in_the_final_phase/",
+    "https://www.reddit.com/r/2007scape/comments/ah9vnd/abyssal_demons_in_the_abyss_area_task_from_konar/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com Berghof",
+   "results": [
+    "https://www.complaintsboard.com/truist-bank-formerly-bbt-bank-b110848/contacts",
+    "https://gethuman.com/phone-number/Truist-Bank",
+    "https://es.truist.com/contact",
+    "https://www.truist.com/contact",
+    "https://www.truist.com/contact/products-and-services-directory",
+    "https://truist-financial.pissedconsumer.com/customer-service.html",
+    "https://bank.truist.com/",
+    "https://www.19pine.ai/customer-service/banks/how-to-contact-truist-bank-customer-service",
+    "https://developer.truist.com/contact-us",
+    "https://calendarhours.com/truist-customer-service-hours/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Berghof",
+   "results": [
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com Berghof",
+   "results": [
+    "https://www.microsoft.com/en-us",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/ ",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/",
+    "https://myapplications.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Berghof note 社長",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/login",
+    "https://myaccount.microsoft.com/",
+    "https://outlook.cloud.microsoft/mail/",
+    "https://account.microsoft.com/account-checkup",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Berghof X 投稿",
+   "results": [
+    "https://www.tainstruments.com/rs-dsc/",
+    "https://www.instrumenthive.com/products/ta-instruments-rs-dsc-rapid-screening-differential-scanning-calorimeter/",
+    "https://www.tainstruments.com.cn/rs-dsc/?lang=en",
+    "https://www.tainstruments.com.cn/rs-dsc-the-ultimate-high-throughput-dsc-for-rapid-screening/?lang=en",
+    "https://www.news-medical.net/whitepaper/20241010/High-throughput-thermal-stability-screening-of-biologic-drugs-with-RS-DSC-technology.aspx",
+    "https://tainstruments.co/rs-dsc/",
+    "http://www.tainstruments.co/pdf/brochure/TA-Instruments-RSDSC-DSC-ITC-Brochure-EN.pdf",
+    "https://pr.mono.ipros.com/en/tainstruments/product/detail/2001365306/",
+    "https://www.biospace.com/waters-new-rapid-screening-dsc-enables-up-to-24x-faster-thermal-stability-testing-at-ultra-low-sample-volumes-for-antibody-drugs",
+    "https://www.directindustry.com/prod/ta-instruments/product-38477-2717105.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

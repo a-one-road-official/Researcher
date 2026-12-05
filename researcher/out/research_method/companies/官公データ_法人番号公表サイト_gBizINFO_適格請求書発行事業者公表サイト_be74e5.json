@@ -8,154 +8,8 @@
  ],
  "context": "名寄せ",
  "kind": "market",
- "researched_at": "2026-12-02T23:14:02.253723+00:00",
+ "researched_at": "2026-12-05T12:28:17.319218+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "展示会や過去の問い合わせなどで集まった会社の一覧に法人番号を付けておけば、gBizINFOの補助金情報や、他の名簿と法人番号で突き合わせやすくなります",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "両方とも法人番号を持っているので、法人番号公表サイトで作った地域の一覧に、gBizINFOの活動情報を法人番号で突き合わせて足す、という組み合わせ方ができます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "補助金情報や届出認定情報のCSVを、法人番号を鍵にして表計算ソフトの検索の関数などで突き合わせ、補助金名や認定名、日付の列を足します",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "手持ちの顧客名簿と合わせる場合は、法人番号付与ツールで名簿に法人番号を付けてから突き合わせる方法もあります",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ダウンロードしたCSVの法人番号とgBizINFOの一覧を突き合わせ、電話番号や問い合わせフォーム、推奨アプローチチャネルなどの列を足します",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "地域の土台は法人番号公表サイト、営業の手がかりはgBizINFO、連絡先は公式ホームページや企業データベースで補い、法人番号で突き合わせる",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "それぞれ対応する統計データ側の地域コードと突き合わせて使う設計です",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "都道府県・年度を指定してCSV形式でダウンロードし、住所文字列と緯度経度を突き合わせるジオコーディング用の参照データとして使います",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "防災情報XML電文やアメダス観測データのCSV、数値予報のGPVサンプル、GISで使えるシェープファイル、多言語辞書のExcelデータなど、開発者が実装検証に使えるサンプルデータや仕様書がまとめて置いてあるので、実装の下調べにちょうどいいです",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ポータル上のカテゴリー（防災情報、観測データ、予報データなど）からフォーマット仕様書とサンプルファイルを閲覧・ダウンロードして、自社システムでのパース処理やAPI連携を検証できます",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "情報種別ごとにXMLスキーマ（XSD）が定義されているので、技術資料ページからスキーマファイルやサンプル電文を入手して実装検証ができます",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "住所入力フォームの自動補完、物流・配送システムでの住所照合、地理空間データとの結合による地域分析まで、用途はほんとに幅広いです",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "住所と地図上の位置を対応付けるジオコーディングの基礎データとして、防災システムや、住所情報の整備・検証作業に使われています",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "学校基本調査など他統計のデータと突き合わせる際のキー項目として活用するのが本来の役割です",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "速報性重視の「四半期別GDP速報（QE）」、より包括的な「国民経済計算年次推計」、そして「民間企業資本ストック」の3系統で構成されていて、e-Stat上では1万件超のファイルが公開されています",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "e-Statのファイル検索画面（toukei=00100409）から、四半期別GDP速報・年次推計・資本ストックのいずれかを選び、年度・四半期・系列を指定してCSV/Excel/データベース形式でダウンロードします",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "手元の顧客リストと官公データを名前で突き合わせると、表記ゆれと同名他社で破綻します",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Excel の台帳を Notion へ移す進め方｜全件の照合までの手順",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Excel の台帳を Notion へ移すには、表の形とキーを決め、型を決めてリレーションと一緒に取り込み、数式と集計を作り直してから、件数・キー・値・先頭のゼロ・空の値・リレーション・計算の結果の7つで照合します",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Notion の公式ヘルプと API の文書の決まりと、弊社が管理表の約2千明細を移し、Notion で計算した残が移したすべてのロットで元の表と一致した照合の手順でまとめます",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Notion AI で書類を作り、照合する進め方｜指示書とコードの分け方の実例",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Notion AI に書類を作らせて照合するときは、手順を Notion AI への指示書、読めば決まる処理を添付のコード、1回ごとの結果を記録のデータベースに分けます",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "数千件の個別照合や差分の自動取り込みはAPI向きです",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "実例": [
    {
     "quote": "gBizINFOのヘルプ「検索機能・表示機能のマニュアル」をもとに、検索のしかたと結果の見方を紹介します",
@@ -901,196 +755,188 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "展示会や過去の問い合わせなどで集まった会社の一覧に法人番号を付けておけば、gBizINFOの補助金情報や、他の名簿と法人番号で突き合わせやすくなります",
+    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "両方とも法人番号を持っているので、法人番号公表サイトで作った地域の一覧に、gBizINFOの活動情報を法人番号で突き合わせて足す、という組み合わせ方ができます",
+    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "補助金情報や届出認定情報のCSVを、法人番号を鍵にして表計算ソフトの検索の関数などで突き合わせ、補助金名や認定名、日付の列を足します",
+    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "手持ちの顧客名簿と合わせる場合は、法人番号付与ツールで名簿に法人番号を付けてから突き合わせる方法もあります",
+    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ダウンロードしたCSVの法人番号とgBizINFOの一覧を突き合わせ、電話番号や問い合わせフォーム、推奨アプローチチャネルなどの列を足します",
+    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域の土台は法人番号公表サイト、営業の手がかりはgBizINFO、連絡先は公式ホームページや企業データベースで補い、法人番号で突き合わせる",
+    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "それぞれ対応する統計データ側の地域コードと突き合わせて使う設計です",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "都道府県・年度を指定してCSV形式でダウンロードし、住所文字列と緯度経度を突き合わせるジオコーディング用の参照データとして使います",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "防災情報XML電文やアメダス観測データのCSV、数値予報のGPVサンプル、GISで使えるシェープファイル、多言語辞書のExcelデータなど、開発者が実装検証に使えるサンプルデータや仕様書がまとめて置いてあるので、実装の下調べにちょうどいいです",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ポータル上のカテゴリー（防災情報、観測データ、予報データなど）からフォーマット仕様書とサンプルファイルを閲覧・ダウンロードして、自社システムでのパース処理やAPI連携を検証できます",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "情報種別ごとにXMLスキーマ（XSD）が定義されているので、技術資料ページからスキーマファイルやサンプル電文を入手して実装検証ができます",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "住所入力フォームの自動補完、物流・配送システムでの住所照合、地理空間データとの結合による地域分析まで、用途はほんとに幅広いです",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "住所と地図上の位置を対応付けるジオコーディングの基礎データとして、防災システムや、住所情報の整備・検証作業に使われています",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "学校基本調査など他統計のデータと突き合わせる際のキー項目として活用するのが本来の役割です",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "速報性重視の「四半期別GDP速報（QE）」、より包括的な「国民経済計算年次推計」、そして「民間企業資本ストック」の3系統で構成されていて、e-Stat上では1万件超のファイルが公開されています",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "e-Statのファイル検索画面（toukei=00100409）から、四半期別GDP速報・年次推計・資本ストックのいずれかを選び、年度・四半期・系列を指定してCSV/Excel/データベース形式でダウンロードします",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "手元の顧客リストと官公データを名前で突き合わせると、表記ゆれと同名他社で破綻します",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Excel の台帳を Notion へ移す進め方｜全件の照合までの手順",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Excel の台帳を Notion へ移すには、表の形とキーを決め、型を決めてリレーションと一緒に取り込み、数式と集計を作り直してから、件数・キー・値・先頭のゼロ・空の値・リレーション・計算の結果の7つで照合します",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Notion の公式ヘルプと API の文書の決まりと、弊社が管理表の約2千明細を移し、Notion で計算した残が移したすべてのロットで元の表と一致した照合の手順でまとめます",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Notion AI で書類を作り、照合する進め方｜指示書とコードの分け方の実例",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Notion AI に書類を作らせて照合するときは、手順を Notion AI への指示書、読めば決まる処理を添付のコード、1回ごとの結果を記録のデータベースに分けます",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "数千件の個別照合や差分の自動取り込みはAPI向きです",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
  "checked": {
-  "pass3": [
-   {
-    "url": "https://www.invoice-kohyo.nta.go.jp/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://disclosure2.edinet-fsa.go.jp/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.smartocr.jp/invoice-id/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/search/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://gomumari.com/download/public-data-company-list-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lemreveal.com/data/japan",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://regbase.jp/en/guides/gbizinfo-japanese-company-profile",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://companiesdata.cloud/open-company-data-japan.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://codigital.co.jp/en/posts/how-to-search-company-registry-in-japan/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://infoguides.gmu.edu/govdata/data",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
+  "pass3": []
  },
  "search_log": [
   {
    "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 site:note.com",
-   "results": [
-    "https://www.invoice-kohyo.nta.go.jp/",
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://www.smartocr.jp/invoice-id/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://www.fsa.go.jp/search/",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 note",
-   "results": [
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 2
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 やり方",
-   "results": [
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://gomumari.com/download/public-data-company-list-guide/",
-    "https://www.fsa.go.jp/search/",
-    "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
-    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
-    "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 事例",
-   "results": [
-    "https://www.invoice-kohyo.nta.go.jp/",
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://www.smartocr.jp/invoice-id/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://www.fsa.go.jp/search/",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup",
-   "results": [
-    "https://lemreveal.com/data/japan",
-    "https://regbase.jp/en/guides/gbizinfo-japanese-company-profile",
-    "https://www.houjin-bangou.nta.go.jp/en/index.html",
-    "https://companiesdata.cloud/open-company-data-japan.html",
-    "https://codigital.co.jp/en/posts/how-to-search-company-registry-in-japan",
-    "https://infoguides.gmu.edu/govdata/data",
-    "https://www.businessdataguide.com/blog/jurisdictions/japan-company-search-guide",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548308/",
-    "https://www.digital.go.jp/en/resources/govdashboard/gbiz-id"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:note.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
@@ -1118,59 +964,35 @@
   },
   {
    "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 note 社長",
-   "results": [
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://gomumari.com/download/public-data-company-list-guide/",
-    "https://www.fsa.go.jp/search/",
-    "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
-    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
-    "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 X 投稿",
-   "results": [
-    "https://www.invoice-kohyo.nta.go.jp/",
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://www.fsa.go.jp/search/",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
-    "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup site:linkedin.com",
    "results": [
     "https://www.linkedin.com/company/houjin-bangou",
-    "https://www.linkedin.com/posts/gary-johal_governmentframeworks-duplication-digitaltransformation-activity-7428234030640451584-7neM",
-    "https://in.linkedin.com/directory/companies",
+    "https://www.linkedin.com/company/opencorporates",
     "https://sg.linkedin.com/company/opengovsg",
-    "https://bd.linkedin.com/company/cleanup-bangladesh",
     "https://sg.linkedin.com/jobs/cellivate-technologies-acquired-by-closed-shut-down-liquidation-receivership-ceased-trading-headquarters-relocated-2025-2026-company-jobs",
-    "https://uk.linkedin.com/in/man-hon-tsang-2794351b5"
+    "https://uk.linkedin.com/in/man-hon-tsang-2794351b5",
+    "https://hk.linkedin.com/posts/cybermann_government-servers-not-relocated-despite-activity-7052329759963254784-c8WS",
+    "https://pe.linkedin.com/pulse/20140425011459-5020153-the-open-data-500-putting-research-into-action"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 11,
+ "runs": 12,
  "first_researched_at": "2026-11-07T06:02:13.529796+00:00"
 }

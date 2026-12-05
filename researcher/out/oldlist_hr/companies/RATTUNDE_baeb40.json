@@ -1,0 +1,473 @@
+{
+ "name": "RATTUNDE",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T12:35:16.409988+00:00",
+ "official_url": "http://www.rattunde-co.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "High Tech Production Systems.",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "Profitieren Sie von unserem Knowhow und der langjährigen Erfahrung unserer Spezialisten.",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "In unsere vollautomatischen ACS Fertigungssysteme stecken wir all unser Knowhow. Wir bieten Ihnen nicht nur Standardmaschinen, sondern vor allem Sondermaschinen mit innovativer und zukunftsorientierter Automatisierungstechnik. Gemeinsam mit Ihnen finden wir das Bearbeitungskonzept das zu Ihnen und ihren Produktanforderungen passt. Unsere Philosophie „Geht nicht, gibt es nicht“, leben wir!",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "Leistungsstark produzieren von Anfang an!",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzisionsanlage für die komplexe Anarbeitung",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "Effizient produzieren!",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "28. April 2026",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "Erfahrungsaustausch und effektive Produkteinrichtung",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir von der RATTUNDE AG in Deutschland, bilden zusammen mit unseren 3 Niederlassungen in Amerika, Mexiko und Japan ein starkes Team. Global sind wir für unsere Kunden vor Ort und jeder Zeit erreichbar. Mit unserem Produktionsstandort in Ludwigslust, sind wir fest verankert.",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie haben Fragen zu einem Produkt oder benötigen eine persönliche Beratung?",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   },
+   {
+    "quote": "High Tech Production Systems. Simply ahead.",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Wir von der RATTUNDE AG in Deutschland, bilden zusammen mit unseren 3 Niederlassungen in Amerika, Mexiko und Japan ein starkes Team. Global sind wir für unsere Kunden vor Ort und jeder Zeit erreichbar. Mit unserem Produktionsstandort in Ludwigslust, sind wir fest verankert.",
+    "url": "https://rattunde.one/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rattunde.one/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://rattunde.one/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://rattunde.one/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://allevents.in/toronto/this-weekend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.todocanada.ca/things-to-do-in-toronto-this-weekend/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torontotourism.org/things-to-do-in-toronto-this-weekend/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seatgeek.com/cities/toronto/this-weekend",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/cheese-and-spinach-puff-pastry-pockets-recipe-1943740",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foodnetwork.com/recipes/trisha-yearwood/chicken-spinach-lasagna-3592183",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foodnetwork.com/fnk/recipes/classic-creamed-spinach-7544771",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foodnetwork.com/recipes/spinach-and-strawberry-salad-with-warm-bacon-vinaigrette-3343858",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nytimes.com/2026/11/25/nyregion/thanksgiving-parade-new-york-postponed.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/nation/2026/11/27/macys-thanksgiving-day-parade-rescheduling/92978969007/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://people.com/macys-thanksgiving-day-parade-2026-full-recap-12277326",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ew.com/macys-thanksgiving-day-parade-best-moments-2026-12284830",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tiava.com/ja/category/in-indonesian",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lumbertycoon2.wiki/events/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lumber-tycoon-2.fandom.com/wiki/Christmas_Events",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VJTSjWxIM4M",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ninjaone.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RATTUNDE 日本 導入",
+   "results": [
+    "https://allevents.in/toronto/this-weekend",
+    "https://www.todocanada.ca/things-to-do-in-toronto-this-weekend/",
+    "https://www.torontotourism.org/things-to-do-in-toronto-this-weekend/",
+    "https://seatgeek.com/cities/toronto/this-weekend",
+    "https://www.eventbrite.ca/d/canada--toronto/events--this-weekend/",
+    "https://seatgeek.ca/cities/toronto/this-weekend",
+    "https://www.songkick.com/metro-areas/27396-canada-toronto/this-weekend",
+    "https://secrettoronto.co/things-to-do-in-toronto-this-weekend/",
+    "https://eventstoronto.ca/weekend",
+    "https://www.blogto.com/radar/2026/11/15-things-do-toronto-weekend-nov7/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "RATTUNDE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.foodnetwork.com/recipes/giada-de-laurentiis/cheese-and-spinach-puff-pastry-pockets-recipe-1943740",
+    "https://www.foodnetwork.com/recipes/trisha-yearwood/chicken-spinach-lasagna-3592183",
+    "https://www.foodnetwork.com/fnk/recipes/classic-creamed-spinach-7544771",
+    "https://www.foodnetwork.com/recipes/spinach-and-strawberry-salad-with-warm-bacon-vinaigrette-3343858",
+    "https://www.foodnetwork.com/recipes/italian-sausage-spinach-and-ricotta-cannelloni-1960419",
+    "https://www.foodnetwork.com/recipes/photos/giadas-pasta-recipes",
+    "https://www.foodnetwork.com/recipes/ree-drummond/mustard-herb-chicken-cutlets-and-garlic-spinach-7290092",
+    "https://www.foodnetwork.com/recipes/spinach-and-mushroom-vegetable-enchiladas-22109918",
+    "https://www.foodnetwork.com/recipes/giada-de-laurentiis/turkey-and-spinach-taquitos-recipe-2127600",
+    "https://www.foodnetwork.com/recipes/claire-robinson/claires-spinach-carbonara-recipe-2014354"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "RATTUNDE Japan",
+   "results": [
+    "https://www.nytimes.com/2026/11/25/nyregion/thanksgiving-parade-new-york-postponed.html",
+    "https://www.usatoday.com/story/news/nation/2026/11/27/macys-thanksgiving-day-parade-rescheduling/92978969007/",
+    "https://people.com/macys-thanksgiving-day-parade-2026-full-recap-12277326",
+    "https://ew.com/macys-thanksgiving-day-parade-best-moments-2026-12284830",
+    "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/27/macys-thanksgiving-day-parade-additions-performers/92984810007/",
+    "https://www.livenowfox.com/news/watch-live-macys-thanksgiving-parade",
+    "https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/",
+    "https://en.m.wikipedia.org/wiki/Central_Time_Zone",
+    "https://www.timeanddate.com/worldclock/usa/chicago",
+    "https://www.timeanddate.com/time/zone/usa/chicago"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "RATTUNDE manufacturing customer case study",
+   "results": [
+    "https://www.tiava.com/category/in-indonesian",
+    "https://lumbertycoon2.wiki/events/",
+    "https://lumber-tycoon-2.fandom.com/wiki/Christmas_Events",
+    "https://www.youtube.com/watch?v=VJTSjWxIM4M",
+    "https://www.youtube.com/watch?v=HmjQb7eb63w",
+    "https://lumber-tycoon-2.fandom.com/wiki/Wobbly_Gift_of_Snow_and_Ice",
+    "https://fchq.io/map/1987-1432-2641/lumber-tycoon-worlds-christmas-event-now",
+    "https://lumber-tycoon-2.wiki/en/events/",
+    "https://lt2tracker.com/items",
+    "https://fortnite.gg/island/6655-0928-7627"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "RATTUNDE white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.servicenow.com/partners.html",
+    "https://www.ninjaone.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://resellersparadise.co.uk/",
+    "https://partners.spectrum.com/",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RATTUNDE founded funding employees revenue",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:note.com RATTUNDE",
+   "results": [
+    "https://onlinebanking.usbank.com/Auth/Login/?redirect=login",
+    "https://www.ubs.com/us/en.html",
+    "https://www.ubs.com/global/en.html",
+    "https://www.access.usbank.com/",
+    "https://secure.mybankusb.com/",
+    "https://www.usbank.com/index.html",
+    "https://www.usb1.com/",
+    "https://www.usbank.com/online-mobile-banking.html",
+    "https://usavingsbank.com/personal-banking/",
+    "https://www.unitedsouthernbank.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com RATTUNDE",
+   "results": [
+    "https://www.realtor.com/realestateandhomes-detail/1928-26th-Ave-E_Seattle_WA_98112_M19152-96492",
+    "https://www.homes.com/property/1928-26th-ave-e-seattle-wa/zlzxrjb80q0bw/",
+    "https://www.redfin.com/WA/Seattle/1928-26th-Ave-E-98112/home/137993",
+    "https://www.windermere.com/listing/WA/Seattle/1928-26th-Ave-E-98112/17480230",
+    "https://www.zillow.com/homedetails/1928-26th-Ave-E-Seattle-WA-98112/49098248_zpid/",
+    "https://property.whitepages.com/property/wa/seattle/1928-26th-ave-e/70726f2d524e7a6241583032766d77",
+    "https://www.countyoffice.org/property-record-1928-26th-ave-e-seattle-wa-98112-1a6/",
+    "https://www.jamesedition.com/real_estate/seattle-wa-usa/charming-1928-home-with-modern-luxury-upgrades-19411492",
+    "https://www.spokeo.com/WA/Seattle/1928-26th-Ave-E",
+    "https://www.trulia.com/home/1928-26th-ave-e-seattle-wa-98112-49098248"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com RATTUNDE",
+   "results": [
+    "https://translate.google.com/intl/tr/about/",
+    "https://translate.google.com/details?hl=ar&sl=en&tl=ar&op=translate",
+    "https://translate.google.com/intl/zh-CN/about/",
+    "https://translate.google.com/intl/sk/about/",
+    "https://translate.google.com/intl/lt/about/",
+    "https://translate.google.com/intl/el/about/",
+    "https://translate.google.com/intl/uk/about/",
+    "https://translate.google.com/intl/bg/about/",
+    "https://translate.google.com/intl/az/about/",
+    "https://translate.google.com/?hl=sv&langpair=sv|en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com RATTUNDE",
+   "results": [
+    "https://www.reddit.com/domain/old.reddit.com/",
+    "https://www.reddit.com/",
+    "https://www.reddit.com/r/all+/",
+    "https://ads.reddit.com/register",
+    "https://www.reddit.com/r/reddit/wiki/index/",
+    "https://www.reddit.com/r/ROBLOXExploiting/",
+    "https://www.reddit.com/r/GIJOEClassifiedSeries/",
+    "https://www.reddit.com/r/pinoybigbrother/",
+    "https://www.reddit.com/r/opendirectories/comments/6haqbq/every_ps2_game_iso_ever/",
+    "https://www.reddit.com/r/OneyPlays/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "RATTUNDE note 社長",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/login",
+    "https://myaccount.microsoft.com/",
+    "https://account.microsoft.com/account-checkup",
+    "https://outlook.cloud.microsoft/mail/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "RATTUNDE X 投稿",
+   "results": [
+    "https://accounts.google.com/",
+    "https://account.microsoft.com/account",
+    "https://www.google.com/accounts/Login",
+    "https://myaccount.microsoft.com/",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.google.com/intro/security",
+    "https://support.google.com/mail/answer/8494?hl=en&co=genie.platform=desktop",
+    "https://support.google.com/accounts/answer/27441?hl=en&co=GENIE.Platform=Desktop",
+    "https://www.microsoft.com/en-us/microsoft-365/outlook/log-in",
+    "https://myaccount.google.com/intro/personal-info"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）"
+ }
+}

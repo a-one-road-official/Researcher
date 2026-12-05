@@ -1,0 +1,440 @@
+{
+ "name": "Rusch Crane Repair B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T13:10:32.437074+00:00",
+ "official_url": "https://www.ruschcranes.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Watch Crane Repair Projects.",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Offshore Projects.",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Inspections Projects.",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Cranes & Trailers Projects.",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Demolition Machines Projects.",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, I agree with the storage and processing of my data by Rusch Cranes in accordance with the",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Crane Repair Projects.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Offshore Projects.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Inspections Projects.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Cranes & Trailers Projects.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch Demolition Machines Projects.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "While a lot of our work consists of repairing damaged crane booms, Rusch is also specialised in the area of prevention. Our inspections division is dedicated to the testing and certification of crane blocks, hooks and chains. We also carry out NEN 3140 i and deliver diverse products in the field of lifting equipment, including chains and slings.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "With Rusch Offshore Services, we are one of the few independent maintenance and service companies for offshore cranes. We routinely inspect and modify offshore cranes, such as those that are used on oil and production platforms on the continental shelf.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Rusch Worldwide Welding delivers our service anywhere in the world. Through on-going communication before, during, and after the project, we make sure to provide you with the most satisfactory solution.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, I agree with the storage and processing of my data by Rusch Cranes in accordance with the",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please fill in the information below and we will send you the brochure of the RS 4500 to the given email address",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Please fill in the information below and we will send you the brochure of the RS 6000 to the given email address",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Please fill in the information below and we will send you the brochure of the RS 7500 to the given email address",
+    "url": "https://www.ruschcranes.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Please fill in the information below and we will send you the brochure of the RS 4500 to the given email address",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Please fill in the information below and we will send you the brochure of the RS 6000 to the given email address",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Please fill in the information below and we will send you the brochure of the RS 7500 to the given email address",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Rusch Worldwide Welding delivers our service anywhere in the world. Through on-going communication before, during, and after the project, we make sure to provide you with the most satisfactory solution.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "While a lot of our work consists of repairing damaged crane booms, Rusch is also specialised in the area of prevention. Our inspections division is dedicated to the testing and certification of crane blocks, hooks and chains. We also carry out NEN 3140 i and deliver diverse products in the field of lifting equipment, including chains and slings.",
+    "url": "https://www.ruschcranes.com/about-us/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ruschcranes.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruschcranes.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/rusch-cranes",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.altradsparrows.com/news-and-updates/altrad-sparrows-acquires-rusch-crane-repair-and-offshore-services-businesses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.brinks.com/local-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parker.com/jp/ja/home.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/rusch-cranes",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ensun.io/company/rusch-bv-or-crane-repair-or-safety-inspections-or-demolition-machines-66213b9be2955af140588fdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/smart-technologies/case-study/rusch-zwaag-the-netherlands-award-winning-crane-builders-revamp-meetings-presentations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/smart-technologies_rusch_11744.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rubrik.com/partners/resellers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.cloud.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sketchup.trimble.com/en/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/rusch-crane-services-profile_b455cd06fc8b51cf",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/rusch-crane-repair-b-v",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1241972-29",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Rusch Crane Repair B.V. 日本 導入",
+   "results": [
+    "https://www.ruschcranes.com/",
+    "https://www.ruschcranes.com/crane-repair/",
+    "https://jp.linkedin.com/company/rusch-cranes",
+    "https://www.altradsparrows.com/news-and-updates/altrad-sparrows-acquires-rusch-crane-repair-and-offshore-services-businesses",
+    "https://theorg.com/org/rusch-bv-crane-repair-safety-inspections-demolition-machines",
+    "https://deglaengineering.com/rusch/",
+    "https://ensun.io/company/rusch-bv-or-crane-repair-or-safety-inspections-or-demolition-machines-66213b9be2955af140588fdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rusch Crane Repair B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://jp.brinks.com/local-overview",
+    "https://www.parker.com/jp/ja/home.html",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.dsm-firmenich.com/ja-jp/home.html",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rusch Crane Repair B.V. Japan",
+   "results": [
+    "https://www.ruschcranes.com/",
+    "https://www.ruschcranes.com/crane-repair/",
+    "https://jp.linkedin.com/company/rusch-cranes",
+    "https://ensun.io/company/rusch-bv-or-crane-repair-or-safety-inspections-or-demolition-machines-66213b9be2955af140588fdf",
+    "https://theorg.com/org/rusch-bv-crane-repair-safety-inspections-demolition-machines",
+    "https://rocketreach.co/rusch-bv-crane-repair-safety-inspections-demolition-machines-management_b7a83333c53b9f45",
+    "https://deglaengineering.com/rusch/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rusch Crane Repair B.V. manufacturing customer case study",
+   "results": [
+    "https://www.ruschcranes.com/",
+    "https://www.casestudies.com/company/smart-technologies/case-study/rusch-zwaag-the-netherlands-award-winning-crane-builders-revamp-meetings-presentations",
+    "https://www.ruschcranes.com/crane-repair/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/smart-technologies_rusch_11744.pdf",
+    "https://www.linkedin.com/company/rusch-cranes",
+    "https://www.rusch.co.za/",
+    "https://www.altradsparrows.com/news-and-updates/altrad-sparrows-acquires-rusch-crane-repair-and-offshore-services-businesses"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rusch Crane Repair B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.rubrik.com/partners/resellers",
+    "https://partners.cloud.google.com/",
+    "https://sketchup.trimble.com/en/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.carahsoft.com/partners",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.ekahau.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rusch Crane Repair B.V. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/rusch-crane-services-profile_b455cd06fc8b51cf",
+    "https://www.ruschcranes.com/",
+    "https://www.crunchbase.com/organization/rusch-crane-repair-b-v",
+    "https://pitchbook.com/profiles/company/1241972-29",
+    "https://www.zoominfo.com/c/rusch-cranes/452503509",
+    "https://www.ruschcranes.com/crane-repair/",
+    "https://www.linkedin.com/company/rusch-cranes"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Rusch Crane Repair B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/brave_raven4464",
+    "https://note.com/maxmatsuura",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/mounting_p/n/nf67b085fd09c",
+    "https://note.com/kino9988/n/n6087948e9699"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Rusch Crane Repair B.V.",
+   "results": [
+    "https://x.com/B__Rusch",
+    "https://x.com/bertavezaat",
+    "https://jf.x.com/images/media-preview/2105156982781129141",
+    "https://x.com/CranesforYou",
+    "https://x.com/CraneRepair",
+    "https://x.com/VEMACRANEROB",
+    "https://x.com/ChrisCotillo/status/2127945178929643538"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Rusch Crane Repair B.V.",
+   "results": [
+    "https://www.linkedin.com/company/rusch-cranes",
+    "https://nl.linkedin.com/in/ruudschreijer",
+    "https://nl.linkedin.com/in/ruudschreijer/en",
+    "https://za.linkedin.com/in/rusch-sa-86044033b",
+    "https://sa.linkedin.com/in/raymond-van-der-hulst-08711115",
+    "https://www.linkedin.com/posts/rusch-cranes_rusch-activity-6598617013600473088-pP2Z",
+    "https://www.linkedin.com/posts/rusch-cranes_after-18-months-of-dedication-engineering-activity-7300474887784022016-CHOH"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Rusch Crane Repair B.V.",
+   "results": [
+    "https://www.facebook.com/Rusch-Crane-Repair-Offshore-Cranes-and-Inspections-104104352454556/",
+    "https://www.facebook.com/Rusch-Crane-Repair-Cranes-and-Inspections-106044525492873/",
+    "https://www.facebook.com/RuschCranes/",
+    "https://www.facebook.com/p/Rusch-SA-61567237574638/",
+    "https://www.facebook.com/Rusch-Cranes-and-Inspections-101934595911707/",
+    "https://www.facebook.com/people/Rusch-SA/61567237574638/",
+    "https://www.facebook.com/Rusch-Cranes-Medemblik-Netherlands-106402775146446/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rusch Crane Repair B.V. note 社長",
+   "results": [
+    "https://www.ruschcranes.com/",
+    "https://www.ruschcranes.com/crane-repair/",
+    "https://www.linkedin.com/company/rusch-cranes",
+    "https://www.altradsparrows.com/news-and-updates/altrad-sparrows-acquires-rusch-crane-repair-and-offshore-services-businesses",
+    "https://nl.linkedin.com/in/ruud-schreijer-571b37298",
+    "https://theorg.com/org/rusch-bv-crane-repair-safety-inspections-demolition-machines",
+    "https://nl.linkedin.com/in/ruudschreijer/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rusch Crane Repair B.V. X 投稿",
+   "results": [
+    "https://www.ruschcranes.com/",
+    "https://www.ruschcranes.com/crane-repair/",
+    "https://www.ruschcranes.com/inspections/",
+    "https://www.ruschcranes.com/contact/",
+    "https://www.ruschcranes.com/about-us/",
+    "https://www.linkedin.com/company/rusch-cranes",
+    "https://www.ruschcranes.com/offshore/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

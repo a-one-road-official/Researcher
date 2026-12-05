@@ -1,0 +1,443 @@
+{
+ "name": "DMT DREHMASCHINEN",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T13:30:16.797198+00:00",
+ "official_url": "https://www.dmt-kern.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "PRÄZISE – INNOVATIV – LEISTUNGSSTARK",
+    "url": "https://www.dmt-kern.de/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DMT-Drehmaschinen — DMT Drehmaschinen GmbH & Co KG, located in Lörrach in the border triangle region between D/F/CH, manufactured high-quality CNC, cycle and conventional lathes until March 2025.",
+    "url": "https://www.dmt-kern.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "DMT Drehmaschinen - Crunchbase Company Profile & Funding — DMT Drehmaschinen specializes in manufacturing conventional lathes, controlled cycles, and CNC lathes.",
+    "url": "https://www.crunchbase.com/organization/dmt-drehmaschinen",
+    "pass": 3
+   },
+   {
+    "quote": "DMT Drehmaschinen GmbH & Co. KG, Lörrach, Germany — Annual report for the year ending 30/06/2013 · Balance sheet for 30/06/2013 · Earnings statement for 30/06/2013 · 2 Shareholdings: Beteiligungen, DMT Drehmaschinen Verwaltungs-GmbH",
+    "url": "https://www.northdata.com/DMT+Drehmaschinen+GmbH+&+Co·+KG,+Lörrach/Amtsgericht+Freiburg+HRA+411547",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DMT Drehmaschinen GmbH & Co. KG - LinkedIn Der Einsatz von DMT Drehmaschinen wird besonders dort bevorzugt, wo Einzelteile und Kleinserien - auch mit komplizierten Konturen - ohne großen Programmieraufwand, schnell gefertigt werden...",
+    "url": "https://www.linkedin.com/company/dmt-drehmaschinen-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "DMT Drehmaschinen GmbH & Co. KG auf LinkedIn: #dmt # ... Vielen Dank an dieser Stelle an unseren Partner CNC Island ehf für die tolle Zusammenarbeit. #dmt #drehmaschinen #madeingermany #präzise #innovativ #leistungsstark",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7090621965857632257/",
+    "pass": 3
+   },
+   {
+    "quote": "Artem Heilemann – Kaufm. Leiter bei DMT Drehmaschinen GmbH ...Matthias Schreiber – Serviceleiter bei DMT Drehmaschinen GmbH ...Tradition, Geschichte, Zukunft | DMT Drehmaschinen GmbH & Co. KGDMT GROUP - LinkedIn Leiter bei DMT Drehmaschinen GmbH & Co.KG · Berufserfahrung: DMT Drehmaschinen GmbH & Co. KG · Ausbildung: Albert-Ludwigs-Universität Freiburg im Breisgau · Standort: Freiburg und Umgebung",
+    "url": "https://de.linkedin.com/in/artem-heilemann-8a42141a3",
+    "pass": 3
+   },
+   {
+    "quote": "Matthias Schreiber – Serviceleiter bei DMT Drehmaschinen GmbH ... Serviceleiter bei DMT Drehmaschinen GmbH & Co. KG · Berufserfahrung: DMT Drehmaschinen GmbH & Co. KG · Ausbildung: TA Bildungszentrum GmbH · Standort: Lörrach · 57 Kontakte auf LinkedIn.",
+    "url": "https://de.linkedin.com/in/matthias-schreiber-680013218",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DMT Drehmaschinen GmbH & Co.KG | Lörrach - Facebook Sep 12, 2023 · DMT Drehmaschinen GmbH & Co.KG, Lörrach. 29 followers. Industrial Company",
+    "url": "https://www.facebook.com/p/DMT-Drehmaschinen-GmbH-CoKG-61550907011800/",
+    "pass": 3
+   },
+   {
+    "quote": "DMT Drehmaschinen - Facebook DMT Drehmaschinen",
+    "url": "https://www.facebook.com/DMT-Drehmaschinen-186140544762924/",
+    "pass": 3
+   },
+   {
+    "quote": "DMT stellt den Neubau von Drehmaschinen ein. Der Grund: die ... Dec 11, 2024 · DMT stellt den Neubau von Drehmaschinen ein. Der Grund: die wirtschaftliche Lage. Rund 35 Mitarbeitende sind betroffen. Den Service und die Wartung...",
+    "url": "https://www.facebook.com/bz.loerrach/posts/dmt-stellt-den-neubau-von-drehmaschinen-ein-der-grund-die-wirtschaftliche-lage-r/923209050016946/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dmt-kern.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmt-kern.de/wp-content/uploads/2022/05/DMT_Drehmaschinen_01_Detail_600x600.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dmt-kern.de/wp-content/uploads/2022/05/DMT_Drehmaschinen_02_CD820_Detail_600x600.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dmt-kern.de/wp-content/uploads/2022/05/DMT_Drehmaschinen_03_Detail_600x600.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dmt-kern.de/wp-content/uploads/2022/05/DMT_Drehmaschinen_04_CD820_Detail_600x600.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/DMT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dmt-msa.co.jp/english/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dmt-winches.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dmt.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmt.co.jp/en/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mouser.com/pdfDocs/EAO_CS_Machinery_HMIS_DMT-Kern_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/proshop_diversified-manufacturing-technologies_257322.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/proshop/case-study/dmt-eyes-the-future-with-a-modern-paperless-operation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/DMT_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dmt-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/dmt-drehmaschinen",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dmt-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/dmt-drehmaschinen-gmbh-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7090621965857632257/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/artem-heilemann-8a42141a3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/matthias-schreiber-680013218",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/DMT-Drehmaschinen-GmbH-CoKG-61550907011800/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DMT-Drehmaschinen-186140544762924/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bz.loerrach/posts/dmt-stellt-den-neubau-von-drehmaschinen-ein-der-grund-die-wirtschaftliche-lage-r/923209050016946/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DMT DREHMASCHINEN 日本 導入",
+   "results": [
+    "https://www.yusaki.ne.jp/ブランド/DMT",
+    "https://www.dmt-kern.de/",
+    "https://dmt-msa.co.jp/english/company.html",
+    "https://www.dmt-kern.de/en/",
+    "https://bowejapan.com/information/news/UnLNBlJ_",
+    "http://www.dmt-msa.co.jp/english/",
+    "https://dmt.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMT DREHMASCHINEN 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dmt-winches.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.kbrasch.co.jp/",
+    "https://japanesedistributors.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMT DREHMASCHINEN Japan",
+   "results": [
+    "https://dmt.co.jp/en/",
+    "https://www.dmt.co.jp/en/company/profile.html",
+    "https://www.dmt-kern.de/en/machines/",
+    "https://www.dmt-kern.de/",
+    "http://www.dmt-msa.co.jp/english/company.html",
+    "http://www.dmt-msa.co.jp/english/",
+    "https://www.dmt-winches.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMT DREHMASCHINEN manufacturing customer case study",
+   "results": [
+    "https://www.mouser.com/pdfDocs/EAO_CS_Machinery_HMIS_DMT-Kern_EN.pdf",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/proshop_diversified-manufacturing-technologies_257322.pdf",
+    "https://www.casestudies.com/company/proshop/case-study/dmt-eyes-the-future-with-a-modern-paperless-operation",
+    "https://www.dmt-kern.de/",
+    "https://proshoperp.com/case-studies/dmt-adopts-cloud-erp-for-machine-shop/",
+    "https://www.dmt-kern.de/en/",
+    "https://dmtcnc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMT DREHMASCHINEN white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.seoreseller.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://opensrs.com/campaigns/become-a-domain-reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMT DREHMASCHINEN founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/DMT_(company)",
+    "https://prospeo.io/c/dmt-group-revenue",
+    "https://www.crunchbase.com/organization/dmt-drehmaschinen",
+    "https://prospeo.io/c/dmt-revenue",
+    "https://www.northdata.com/DMT+Drehmaschinen+GmbH+&+Co·+KG,+Lörrach/Amtsgericht+Freiburg+HRA+411547",
+    "https://tracxn.com/d/companies/dmtgroup/__m-HFqJLY7SHXMGvvSccH9AsI5ZqvoVhLWcJSKVltcho",
+    "https://www.thecompanycheck.com/company/b/dmt-group/mfa9j2bev705art82"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DMT DREHMASCHINEN",
+   "results": [
+    "https://note.com/diparururun",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/humble_impala934/n/n3421b3e69c59"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DMT DREHMASCHINEN",
+   "results": [
+    "https://x.com/DMT_MARINE_EQ",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/duchess_salty",
+    "https://x.com/ChrisCotillo/status/2127945178929643538",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/NickiJhabvala/status/2127129414702190677"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DMT DREHMASCHINEN",
+   "results": [
+    "https://www.linkedin.com/company/dmt-drehmaschinen-gmbh-co-kg",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7090621965857632257/",
+    "https://de.linkedin.com/in/artem-heilemann-8a42141a3",
+    "https://de.linkedin.com/in/matthias-schreiber-680013218",
+    "https://ca.linkedin.com/company/dmt_3",
+    "https://at.linkedin.com/posts/dmt-drehmaschinen-gmbh-co-kg_dmt-drehmaschinen-madeingermany-activity-7051831716444790784-wW7N",
+    "https://at.linkedin.com/posts/dmt-drehmaschinen-gmbh-co-kg_dmt-drehmaschinen-activity-6900360322226413568-soT2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DMT DREHMASCHINEN",
+   "results": [
+    "https://www.facebook.com/p/DMT-Drehmaschinen-GmbH-CoKG-61550907011800/",
+    "https://www.facebook.com/DMT-Drehmaschinen-186140544762924/",
+    "https://www.facebook.com/bz.loerrach/posts/dmt-stellt-den-neubau-von-drehmaschinen-ein-der-grund-die-wirtschaftliche-lage-r/923209050016946/",
+    "https://www.facebook.com/dmt.essen/",
+    "https://www.facebook.com/dmtcycling/",
+    "https://www.facebook.com/DMTmusic/",
+    "https://www.facebook.com/dmtonlineshop.de/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMT DREHMASCHINEN note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.dmt-kern.de/",
+    "https://www.dmt-kern.de/en/",
+    "https://rocketreach.co/dmt-drehmaschinen-gmbh-co-kg-management_b7fbc034c2536063",
+    "https://www.dmt-msa.co.jp/company/",
+    "https://www.marketscreener.com/insider/JOHANN-PICHLMEIER-A2N11B/relations/",
+    "https://www.marketscreener.com/insider/LUDWIG-AUGUSTIN-A2N11D/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMT DREHMASCHINEN X 投稿",
+   "results": [
+    "https://www.dmt-kern.de/",
+    "https://www.dmt-kern.de/en/",
+    "https://www.spindeldoctor.com/spindeldoctor/dmt-drehmaschinen-gmbh-co-kg/",
+    "https://www.fertigung.de/branchen-news-trends/dmt-manuelle-drehmaschine-mit-dezentraler-antriebstechnik/2358382",
+    "https://www.linkedin.com/company/dmt-drehmaschinen-gmbh-co-kg",
+    "https://x.com/josikinz/status/2056072259681333589",
+    "https://x.com/syuga_dmt/status/2083495752647750024"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}
