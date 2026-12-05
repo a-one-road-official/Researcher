@@ -8,8 +8,214 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-03T02:45:30.873432+00:00",
+ "researched_at": "2026-12-05T20:49:01.952908+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "また、よくある誤解として注意すべき点ですが、",
+    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここにある2つのいずれも、分析者のバイアスには対処できないため",
+    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "よくある失敗パターンは、3つの異なるデータを収集し、それぞれを別々に分析し、互いに全く対話のない3つの連続したセクションで報告する研究です",
+    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "cies and biases that come from any single method. In other words,",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "important for decreasing bias in gathering, reporting and/or analys-",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "their approaches, biases and findings to be directly compared and",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "A key strength of investigator triangulation is the reduction of bias",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "that having multiple investigators not only reduces bias but can also",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "While a reduction in bias is a strength of investigator triangulation,",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the data? What are the biases in the data? Were the data collec-",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• Are there important biases or limitations in the available data?",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and sample size, determine if there is any bias and evaluate the data",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What are the biases in the data? Bias is common in data sets of",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "all types. However, it is important to understand the bias before us-",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ing data in triangulation. There are several different types of bias,",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "but observer, confounding and selection bias are three of the most",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• Observer bias is when the investigator’s subjective perspective",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• Confounding bias occurs when the dependent variable of inter-",
+    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": methods disagree. Your survey says users love the new feature; your interviews say users find it confusing. This is not a failure of triangulation — it is the most valuable outcome, because it tells you something is going on that one method is missing. Common causes: social desirability bias in surveys, unrepresentative interview samples, or two methods actually measuring different things.",
+    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The mistake new researchers make is treating divergence as a problem to be hidden. Experienced researchers treat it as a finding to be investigated.",
+    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Common triangulation mistakes",
+    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "— biases that triangulation helps surface and correct",
+    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Research Bias: The Complete Guide to Cognitive Biases That Corrupt User Research",
+    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A comprehensive guide to the 9 most damaging cognitive biases in user research — from confirmation bias to social desirability bias — with practical strategies to detect and eliminate them before they corrupt your findings.",
+    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この記事では、トライアンギュレーションの意味、デンジンによる4つの種類、目的、具体例、混合研究法との関係、注意点までを、研究法の標準的な文献にもとづいて整理します",
+    "url": "https://scholarcompass.net/columns/184",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし注意点として、「トライアンギュレーション」という言葉は、デンジンが提唱した",
+    "url": "https://scholarcompass.net/columns/184",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "トライアンギュレーションのメリットと注意点",
+    "url": "https://scholarcompass.net/columns/184",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "それぞれの方法が同じ弱点（バイアス）を共有していれば、いくつ重ねても偏りは補正されません",
+    "url": "https://scholarcompass.net/columns/184",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：方法を増やすこと自体が目的化しないよう注意が必要です",
+    "url": "https://scholarcompass.net/columns/184",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "食い違いは失敗ではなく、重要な手がかりです",
+    "url": "https://scholarcompass.net/columns/184",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "多くの学生は、意見の不一致（対立）を「失敗」と捉えがちです",
+    "url": "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "しかしそれは失敗ではなく、適切に対処するための認められた語彙が存在します",
+    "url": "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Moreover, each class of data generated -interviews, questionnaires, observation and physical evidence- is potentially biased and its specificity may be threatened. Ideally, data should converge,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the greatest goal of triangulation is to control the personal bias of researchers and cover the intrinsic deficiencies of a single researcher or a unique theory, or the same method of study and, thus, increase the validity of the results",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "実例": [
    {
     "quote": "「これはデータの収集方法による人為的な結果（アーティファクト）なのではないか」",
@@ -279,6 +485,84 @@
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "：異なるデータ・方法が、それぞれ別の側面を照らし、現象の理解が豊かになる",
+    "url": "https://scholarcompass.net/columns/184",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "xamining data produced from multiple methods, such as combining one-to-one interview data with",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Method triangulation in mixed-method studies",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "mixed-method qualitative and quantitative study",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "where very different methods are triangulated. This may take the form of a",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "inter-rater reliability is not always congruent with qualitative methodologies",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to do triangulation in qualitative research",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "It’s worth bearing in mind that triangulation and multiple methods isn’t an easy way to make better research. You still need to do all different sources justice: make sure data from each method is being fully analysed, and iteratively coded (if appropriate). You should also keep going back and forth,",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "analysing data from alternate methods in a loop",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "you can create levels, groups and clusters to keep different analysis stages together, with quick ways to do subset analysis on data from just one method. Check out the",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "mixed-method analysis with Quirkos",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Methodological triangulation: an approach to understanding data",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The Research Act: A Theoretical Introduction to Sociological Methods",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説",
     "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
@@ -822,6 +1106,66 @@
   ],
   "突き合わせ・推定": [
    {
+    "quote": "Method triangulation in mixed-method studies",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "In ‘theoretical triangulation’, a variety of different theories are used to interpret the data, such as",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Finally there is ‘investigator triangulation’, where different researchers each conduct separate analyses of the data, and their different interpretations are reconciled or compared. People sometimes use this form of triangulation as a form of 'inter-rater reliability' to enhance the validity of your analysis and results, but we suggest caution when doing this:",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". In participatory analysis it’s also possible to have a kind of respondent triangulation, where a researcher is trying to compare their own interpretations of data with that of their respondents.",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "How to do triangulation in qualitative research",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "While there is a lot written about the theory of triangulation, there is not as much about actually doing it (",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "the triangulation: different data sources tend to be difficult to mesh together, and will have very different discourses and interpretations. If you are seeing ‘anger’ and ‘dissatisfaction’ in interviews with a mental health service, it will be difficult to triangulate such emotions with the formal language of a policy document on service delivery.",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "In general the qualitative literature cautions against seeing triangulation as a way to improve the validity and reliability of research, since this tends to imply a rather positivist agenda in which there is an absolute truth which triangulation gets us closer to. However, there are plenty that suggest that the quality of qualitative research can be improved in this way, such as",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "It’s worth bearing in mind that triangulation and multiple methods isn’t an easy way to make better research. You still need to do all different sources justice: make sure data from each method is being fully analysed, and iteratively coded (if appropriate). You should also keep going back and forth,",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Software for qualitative triangulation",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
     "quote": "データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説",
     "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
     "pass": 3,
@@ -1361,217 +1705,16 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "また、よくある誤解として注意すべき点ですが、",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "ここにある2つのいずれも、分析者のバイアスには対処できないため",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "よくある失敗パターンは、3つの異なるデータを収集し、それぞれを別々に分析し、互いに全く対話のない3つの連続したセクションで報告する研究です",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "cies and biases that come from any single method. In other words,",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "important for decreasing bias in gathering, reporting and/or analys-",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "their approaches, biases and findings to be directly compared and",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "A key strength of investigator triangulation is the reduction of bias",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "that having multiple investigators not only reduces bias but can also",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "While a reduction in bias is a strength of investigator triangulation,",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the data? What are the biases in the data? Were the data collec-",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• Are there important biases or limitations in the available data?",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and sample size, determine if there is any bias and evaluate the data",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What are the biases in the data? Bias is common in data sets of",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "all types. However, it is important to understand the bias before us-",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ing data in triangulation. There are several different types of bias,",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "but observer, confounding and selection bias are three of the most",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• Observer bias is when the investigator’s subjective perspective",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• Confounding bias occurs when the dependent variable of inter-",
-    "url": "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": methods disagree. Your survey says users love the new feature; your interviews say users find it confusing. This is not a failure of triangulation — it is the most valuable outcome, because it tells you something is going on that one method is missing. Common causes: social desirability bias in surveys, unrepresentative interview samples, or two methods actually measuring different things.",
-    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The mistake new researchers make is treating divergence as a problem to be hidden. Experienced researchers treat it as a finding to be investigated.",
-    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Common triangulation mistakes",
-    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "— biases that triangulation helps surface and correct",
-    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Research Bias: The Complete Guide to Cognitive Biases That Corrupt User Research",
-    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A comprehensive guide to the 9 most damaging cognitive biases in user research — from confirmation bias to social desirability bias — with practical strategies to detect and eliminate them before they corrupt your findings.",
-    "url": "https://www.koji.so/docs/triangulation-in-research-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この記事では、トライアンギュレーションの意味、デンジンによる4つの種類、目的、具体例、混合研究法との関係、注意点までを、研究法の標準的な文献にもとづいて整理します",
-    "url": "https://scholarcompass.net/columns/184",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし注意点として、「トライアンギュレーション」という言葉は、デンジンが提唱した",
-    "url": "https://scholarcompass.net/columns/184",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "トライアンギュレーションのメリットと注意点",
-    "url": "https://scholarcompass.net/columns/184",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それぞれの方法が同じ弱点（バイアス）を共有していれば、いくつ重ねても偏りは補正されません",
-    "url": "https://scholarcompass.net/columns/184",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：方法を増やすこと自体が目的化しないよう注意が必要です",
-    "url": "https://scholarcompass.net/columns/184",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "食い違いは失敗ではなく、重要な手がかりです",
-    "url": "https://scholarcompass.net/columns/184",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "多くの学生は、意見の不一致（対立）を「失敗」と捉えがちです",
-    "url": "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "しかしそれは失敗ではなく、適切に対処するための認められた語彙が存在します",
-    "url": "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Moreover, each class of data generated -interviews, questionnaires, observation and physical evidence- is potentially biased and its specificity may be threatened. Ideally, data should converge,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the greatest goal of triangulation is to control the personal bias of researchers and cover the intrinsic deficiencies of a single researcher or a unique theory, or the same method of study and, thus, increase the validity of the results",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/api/v2/attachments/download/bfffc07da543b8617130b66f421563b6",
+    "status": "ok",
+    "method": "pdf"
+   },
    {
     "url": "https://note.com/kasano/n/n5300393c2f30",
     "status": "ok",
@@ -1598,14 +1741,34 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/mind_glitch_jp/n/n2e0e4550b0b1",
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://researchmap.jp/overhiro/presentations/47548501/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/92194/1/MATSUYAMA_Shiina.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "status": "http_406",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tsuji.ac.jp/report/cat669/post-59.html?training=&2011%2C03%2C01=&2010%2C02%2C09=",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://jasr.or.jp/wp/asr/asrpdf/asr11/asr11_020.pdf",
-    "status": "network_error:ConnectTimeout",
-    "method": "pdf"
+    "url": "https://webview.isho.jp/journal/detail/pdf/10.69291/pt52060891",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://scholarcompass.net/columns/184",
@@ -1613,22 +1776,7 @@
     "method": "http"
    },
    {
-    "url": "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ritsumei.ac.jp/file.jsp?id=254534",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://clitama.human-relation.net/triangulation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.u.tsukuba.ac.jp/~hirai.akiyo.ft/forstudents/ibunka2017/hazimete5kou.htm",
     "status": "ok",
     "method": "http"
    },
@@ -1638,27 +1786,32 @@
     "method": "http"
    },
    {
-    "url": "https://unipa.fit.ac.jp/uprx/up/pk/pky001/Pky00102.xhtml",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://researchmap.jp/munemasa/presentations/48785626/attachment_file.pdf",
+    "url": "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
     "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "url": "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048514200700121383",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400736/1377264.url",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://shizuoka.repo.nii.ac.jp/record/14446/files/R04-0101.pdf",
     "status": "http_406",
     "method": "pdf"
    },
    {
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "status": "ok",
-    "method": "http"
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400820/1377348.url",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.202",
+    "url": "https://oist.repo.nii.ac.jp/records/2645",
     "status": "ok",
     "method": "browser"
    },
@@ -1678,17 +1831,17 @@
     "method": "http"
    },
    {
+    "url": "https://ijcrt.org/blog_research/triangulation-in-research.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://nsuworks.nova.edu/cgi/viewcontent.cgi?article=6071&context=tqr",
     "status": "http_403",
     "method": "http"
    },
    {
     "url": "https://www.jstor.org/stable/2392366",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
     "status": "ok",
     "method": "http"
    }
@@ -1698,65 +1851,64 @@
   {
    "query": "トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法） site:note.com",
    "results": [
+    "https://note.com/api/v2/attachments/download/bfffc07da543b8617130b66f421563b6",
     "https://note.com/kasano/n/n5300393c2f30",
     "https://note.com/saito_lab/n/n554cd436c4ae",
     "https://note.com/toshiyassk/n/n9c35c395a27d",
     "https://note.com/goldmist1959/n/nb892f5128ad2",
     "https://note.com/tomokikurosawa/n/nd32deefb9c94",
-    "https://note.com/mind_glitch_jp/n/n2e0e4550b0b1",
-    "https://note.com/kasano/n/n7b5909b6492c"
+    "https://note.com/kasano/n/n7b5909b6492c",
+    "https://note.com/saito_lab/n/n1c8a7d0eac6e"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法） note",
    "results": [
-    "https://note.com/goldmist1959/n/nb892f5128ad2",
-    "https://jasr.or.jp/wp/asr/asrpdf/asr11/asr11_020.pdf",
-    "https://scholarcompass.net/columns/184",
-    "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
-    "https://www.ritsumei.ac.jp/file.jsp?id=254534",
-    "https://clitama.human-relation.net/triangulation/",
-    "https://www.u.tsukuba.ac.jp/~hirai.akiyo.ft/forstudents/ibunka2017/hazimete5kou.htm",
-    "https://www.igaku-shoin.co.jp/paper/archive/old/old_article/n2000dir/n2374dir/n2374_03.htm"
+    "https://doi.org/10.15017/7183617",
+    "https://researchmap.jp/overhiro/presentations/47548501/attachment_file.pdf",
+    "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/92194/1/MATSUYAMA_Shiina.pdf",
+    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "https://note.com/api/v2/attachments/download/bfffc07da543b8617130b66f421563b6",
+    "https://www.tsuji.ac.jp/report/cat669/post-59.html?training=&2011%2C03%2C01=&2010%2C02%2C09=",
+    "https://webview.isho.jp/journal/detail/pdf/10.69291/pt52060891",
+    "https://www.chukyo-u.ac.jp/information/pdf/activity/gakubu/dp/dp10-4-26.pdf",
+    "https://jlt.ac/home/article/view/23/23"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 9
   },
   {
    "query": "トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法） やり方",
    "results": [
     "https://scholarcompass.net/columns/184",
-    "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
     "https://note.com/goldmist1959/n/nb892f5128ad2",
     "https://clitama.human-relation.net/triangulation/",
-    "https://navymule9.sakura.ne.jp/16_triangulation_Social_SCience.html",
-    "https://unipa.fit.ac.jp/uprx/up/pk/pky001/Pky00102.xhtml",
-    "https://researchmap.jp/munemasa/presentations/48785626/attachment_file.pdf",
-    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf"
+    "https://navymule9.sakura.ne.jp/16_triangulation_Social_SCience.html"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 4
   },
   {
    "query": "トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法） 事例",
    "results": [
-    "https://jasr.or.jp/wp/asr/asrpdf/asr11/asr11_020.pdf",
-    "https://scholarcompass.net/columns/184",
-    "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
-    "https://note.com/goldmist1959/n/nb892f5128ad2",
-    "https://www.ritsumei.ac.jp/file.jsp?id=254534",
-    "https://jenni.ai/ja/blog/data-triangulation-vs-methodological-triangulation",
-    "https://clitama.human-relation.net/triangulation/",
-    "https://navymule9.sakura.ne.jp/16_triangulation_Social_SCience.html",
-    "https://rde.ac/DOIx.php?id=10.5395/rde.202"
+    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048514200700121383",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400736/1377264.url",
+    "https://shizuoka.repo.nii.ac.jp/record/14446/files/R04-0101.pdf",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400820/1377348.url",
+    "https://oist.repo.nii.ac.jp/records/2645",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7400794/1377322.url",
+    "https://kindai.repo.nii.ac.jp/records/23828"
    ],
    "engines": [
     "yahoo_jp"
@@ -1769,16 +1921,16 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/",
     "https://scholarworks.waldenu.edu/cgi/viewcontent.cgi?article=1187&context=jsc",
     "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "https://ijcrt.org/blog_research/triangulation-in-research.html",
     "https://nsuworks.nova.edu/cgi/viewcontent.cgi?article=6071&context=tqr",
     "https://www.jstor.org/stable/2392366",
     "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "https://methods.sagepub.com/book/edvol/advances-in-mixed-methods-research/chpt/2-troubles-with-triangulation",
     "https://casrai.org/guides/triangulation-in-research",
-    "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf",
-    "https://qualpage.com/2018/01/18/triangulation-in-qualitative-research/",
-    "https://www.scribd.com/document/878645704/R2-Triangulation"
+    "https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -1786,8 +1938,9 @@
   {
    "query": "site:note.com トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）",
    "results": [
-    "https://note.com/saito_lab/n/n554cd436c4ae",
+    "https://note.com/api/v2/attachments/download/bfffc07da543b8617130b66f421563b6",
     "https://note.com/toshiyassk/n/n9c35c395a27d",
+    "https://note.com/saito_lab/n/n554cd436c4ae",
     "https://note.com/tomokikurosawa/n/nd32deefb9c94",
     "https://note.com/goldmist1959/n/nb892f5128ad2",
     "https://note.com/kasano/n/n5300393c2f30",
@@ -1795,40 +1948,43 @@
     "https://note.com/saito_lab/n/n1c8a7d0eac6e"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:x.com トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）",
    "results": [
+    "https://marketing.x.com/ja/insights/how-the-worlds-largest-fast-food-brands-use-data-to-keep-customers",
     "https://x.com/ruka_identity_/status/2114484866326900800",
-    "https://x.com/IUTTOfSM1969/status/2117560849460264970",
-    "https://x.com/hsbs_bz/status/2125509642575040878",
     "https://x.com/hatto525/status/2076215575458750626",
-    "https://x.com/mozu113930/status/2098147380021604378",
-    "https://x.com/KuwaharaTabito/status/2042479494456615343"
+    "https://x.com/hsbs_bz/status/2125509642575040878",
+    "https://x.com/IUTTOfSM1969/status/2117560849460264970",
+    "https://x.com/mozu113930/status/2098147380021604378"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 6
   },
   {
    "query": "site:linkedin.com トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）",
    "results": [
+    "https://jp.linkedin.com/pulse/confused-research-methods-heres-simple-guide-mixed-approaches-aleem-bklof?tl=ja",
+    "https://jp.linkedin.com/pulse/from-theory-practice-data-driven-decision-making-hamad-ali-alawadhi?tl=ja",
     "https://jp.linkedin.com/pulse/key-ai-innovation-embracing-alternative-data-game-diego-lgidf?tl=ja",
     "https://jp.linkedin.com/",
-    "https://jp.linkedin.com/pulse/from-theory-practice-data-driven-decision-making-hamad-ali-alawadhi?tl=ja",
     "https://www.linkedin.com/pulse/リサーチデザイン-経営知識創造の基本技術-昌幸-増田",
-    "https://jp.linkedin.com/posts/haposoftjp_haposoft-eコマース-オンライン詐欺-activity-7232604258213195776-fzNb",
-    "https://jp.linkedin.com/pulse/why-interpretative-theory-matters-when-understanding-aruna-dharmapala-9ea0f?tl=ja",
-    "https://www.linkedin.com/posts/takeuchinobuo_久々に図にしてみたファクトを捉える重要性がよく語られているが僕はむしろ解釈の-activity-7333899719691120641-yPCE"
+    "https://jp.linkedin.com/pulse/operation-triangulation-most-sophisticated-attack-chain-türker-1txzf?tl=ja",
+    "https://www.linkedin.com/posts/finelabcoach_fine理論的事実と解釈-私たちは目の前で起きた事実にそのまま反応しているわけではありません-activity-7502938939314561024-BZLU",
+    "https://jp.linkedin.com/posts/haposoftjp_haposoft-eコマース-オンライン詐欺-activity-7232604258213195776-fzNb"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）",
@@ -1836,10 +1992,10 @@
     "https://www.facebook.com/WasedaU/videos/理論とデータで導く世界平和️早稲田大学-ではポッドキャスト-博士一歩前を配信中vol5では政治経済学術院の多湖教授をゲストに国際政治を科学する理論とデータで導く/1293414318393426/",
     "https://www.facebook.com/sociorium/videos/244民主的理性６規範的アプローチエレーヌランデモア民主的理性勁草書房シュンペーター主義-参加理論-熟議理論-認識的民主主義エレーヌランドモア民主的理性第2章を/2037393396930867/",
     "https://www.facebook.com/hiroaki.miyata.169/videos/人類が二千年以上向き合ってきた生きることの解けない問いにbetter-co-beingの視点から正しさをめぐって誰かと本気で意見が食い違ったことはありませんかど/2379431899208101/",
-    "https://www.facebook.com/groups/2354748741306929/posts/24222056084149547/",
+    "https://www.facebook.com/churaku/videos/痛いところを思わず手でさするぶつけたときも肩がつらいときも無意識にやっていませんか実はこれ単なる癖ではありません触れる刺激は脳や神経が痛みを処理する仕組みに影響/1032485843135324/",
     "https://www.facebook.com/takafumi744/videos/手放し方のヒント楽しい物に出会うたびつい手が伸びるノリで手に入れたもの笑えるものイベントの記念品ひとつずつ手に取って今も心が躍るか確かめてみてください記念品は物/1591278476019133/",
-    "https://www.facebook.com/Naouske/videos/競馬データ分析オッズオン方式で馬券生活者になれるか/696444668462780/",
-    "https://www.facebook.com/tmlibrary/photos/司書のおすすめ本-第34回トランヴェールジェイアール東日本企画編-東日本旅客鉄道都立多摩図書館請求記号-ﾄﾗﾝｳｴﾙ12地域日-旅に出かけるとき旅行のガイドブッ/1214087325272751/"
+    "https://www.facebook.com/groups/2354748741306929/posts/24222056084149547/",
+    "https://www.facebook.com/kamatani.golf.academy/videos/手を返してはいけないという言葉に縛られていませんか️️実は初心者中級者の方こそ積極的にフェースターンを行うべきなんです最近のゴルフ理論ではフェースターンを抑える/1950619838924098/"
    ],
    "engines": [
     "ddgs:google"
@@ -1849,15 +2005,15 @@
   {
    "query": "トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法） note 社長",
    "results": [
-    "https://doi.org/10.15017/7183617",
-    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
-    "https://note.com/api/v2/attachments/download/bfffc07da543b8617130b66f421563b6",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
-    "https://repository.kulib.kyoto-u.ac.jp/handle/2433/24405",
-    "https://www.shizuoka.ac.jp/cms/files/shizudai/icsucms/0200/GseMEinz.pdf",
-    "https://www.tsuji.ac.jp/report/cat670/post-60.html?training=&2008%2C12%2C11=",
-    "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048514200700121374"
+    "https://note.com/goldmist1959/n/nb892f5128ad2",
+    "https://scholarcompass.net/columns/184",
+    "https://jasr.or.jp/wp/asr/asrpdf/asr11/asr11_020.pdf",
+    "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
+    "https://www.ritsumei.ac.jp/file.jsp?id=254534",
+    "https://clitama.human-relation.net/triangulation/",
+    "https://www.u.tsukuba.ac.jp/~hirai.akiyo.ft/forstudents/ibunka2017/hazimete5kou.htm",
+    "https://jlta2016.sakura.ne.jp/tutorial/Qualitative%20Methods/contents/page_032.html",
+    "https://www.igaku-shoin.co.jp/paper/archive/old/old_article/n2000dir/n2374dir/n2374_03.htm"
    ],
    "engines": [
     "yahoo_jp"
@@ -1885,16 +2041,16 @@
   {
    "query": "Denzin triangulation types between-method within-method divergent findings interpretation site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/triangulation-dead-kien-nguyen-trung-phd-3exbc",
     "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%9B%F0%9D%97%BC%F0%9D%98%84-%F0%9D%97%A7%F0%9D%97%BC-%F0%9D%97%A8%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%A7%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B4%F0%9D%98%82%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6-activity-7424064131541991425-3SMR",
-    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A4%F0%9D%98%82%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%98%83%F0%9D%97%B2-%F0%9D%98%83%F0%9D%98%80-%F0%9D%97%A4%F0%9D%98%82%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B6-activity-7518622710261010432-71uJ",
-    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A4%F0%9D%98%82%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%98%83%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%96%F0%9D%97%B5%F0%9D%97%B2%F0%9D%97%B0%F0%9D%97%B8%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%81-activity-7381285607140114432-rzrb",
+    "https://www.linkedin.com/pulse/triangulation-dead-kien-nguyen-trung-phd-3exbc",
     "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A5%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%B5-%F0%9D%97%A0%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%BC%F0%9D%97%B4%F0%9D%98%86-%F0%9D%97%A7%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2-activity-7460299976611573760-DKtB",
+    "https://www.linkedin.com/top-content/science/research-methods/triangulation-methods-in-research/",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A4%F0%9D%98%82%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%98%83%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%96%F0%9D%97%B5%F0%9D%97%B2%F0%9D%97%B0%F0%9D%97%B8%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%81-activity-7381285607140114432-rzrb",
     "https://www.linkedin.com/posts/peter-munene-9ab033b8_%3F%3F%3F%3F%3F-%3F%3F-%3F%3F%3F%3F-%3F%3F%3F%3F%3F%3F%3F%3F-activity-7456268795007963136-cNjf",
     "https://www.linkedin.com/posts/peter-munene-9ab033b8_phd-thesis-masters-activity-7503338456383844352-9Kya",
-    "https://www.linkedin.com/posts/pejman-peykani_title-a-data-driven-scientific-mapping-of-activity-7497889318514978816-xeMG",
-    "https://www.linkedin.com/pulse/how-approach-writing-phenomenon-based-case-study-research-bimtech",
-    "https://www.linkedin.com/pulse/differentiate-between-four-4-types-data-triangulation-claassen"
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A6%F0%9D%97%B6%F0%9D%98%85-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BD%F0%9D%98%80-%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%B0-%F0%9D%97%94%F0%9D%97%BB%F0%9D%97%AE%F0%9D%97%B9%F0%9D%98%86%F0%9D%98%80%F0%9D%97%B6%F0%9D%98%80-activity-7416068954223185920-RTtJ",
+    "https://www.linkedin.com/posts/assignment-help-ukusaustraliacanada-7a14bb267_%F0%9D%97%A7%F0%9D%98%86%F0%9D%97%BD%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%A7%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B4%F0%9D%98%82%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB-activity-7380564353164541952-w-om",
+    "https://www.linkedin.com/posts/assignment-help-ukusaustraliacanada-7a14bb267_%F0%9D%9F%B1-%F0%9D%97%A7%F0%9D%98%86%F0%9D%97%BD%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%A7%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B4%F0%9D%98%82%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6-activity-7519335258211893248-3LSS"
    ],
    "engines": [
     "ddgs:google",
@@ -1905,237 +2061,149 @@
  ],
  "missing": {},
  "new_this_run": {
-  "実例": [
-   {
-    "quote": "「これはデータの収集方法による人為的な結果（アーティファクト）なのではないか」",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "もしある結果が1つの施設でのみ見られた場合、それは現象そのものではなく、その施設に関する何かを学んだことになります",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "例えば、同じインタビューガイドの中で2つの異なる質問形式を用いたり、クローズド質問とオープンエンドの自由記述の両方を含むアンケートを実施したりすることです",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "これを適切に行うということは、調査結果を「一致」、「部分的一致」、「沈黙（一方にしか現れない）」、そして「不協和（不一致）」に分類することを意味し、これは最後に書く数行のパラグラフではなく、真に分析的な作業です",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
   "手順・やり方": [
    {
-    "quote": "データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "：異なるデータ・方法が、それぞれ別の側面を照らし、現象の理解が豊かになる",
+    "url": "https://scholarcompass.net/columns/184",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "どちらもノーマン・デンジンのオリジナルの類型論に由来しており、どちらにもほとんどのガイドブックが言及しないサブタイプが存在します",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "xamining data produced from multiple methods, such as combining one-to-one interview data with",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "ここでは、その決定方法を説明します",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "Method triangulation in mixed-method studies",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Jenni helps you draft methods sections that say exactly what you did and why",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "mixed-method qualitative and quantitative study",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "「これはデータの収集方法による人為的な結果（アーティファクト）なのではないか」",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "where very different methods are triangulated. This may take the form of a",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "なぜなら、共通する手法が収集するすべてのデータに対して依然として独自の方法論的限界を課すからです",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "inter-rater reliability is not always congruent with qualitative methodologies",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "異種手法間（Between-method）",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "How to do triangulation in qualitative research",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "これがより強力な形式である理由は、まさにそれぞれの方法が互いに関連のない形で限界を持つためです",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "It’s worth bearing in mind that triangulation and multiple methods isn’t an easy way to make better research. You still need to do all different sources justice: make sure data from each method is being fully analysed, and iteratively coded (if appropriate). You should also keep going back and forth,",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "analysing data from alternate methods in a loop",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "you can create levels, groups and clusters to keep different analysis stages together, with quick ways to do subset analysis on data from just one method. Check out the",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "手配が最も簡単な方法から始めるのではなく、最も懸念している脅威から逆算して進めましょう",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "mixed-method analysis with Quirkos",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "自分自身のフレームワークをデータに押し付けている可能性があること",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "Methodological triangulation: an approach to understanding data",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "メソッド（方法論）セクションにどちらかを記述する方法",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "The Research Act: A Theoretical Introduction to Sociological Methods",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "「この研究では三角測量を用いた」ではなく、「3つの参加者グループを用いた、人の枠組みにおけるデータの三角測量」または「半構造化インタビュー、非参加型観察、および文書分析を組み合わせた異種手法間の三角測量」と記述します",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "つまり、「間違った人々に聞いてしまったこと」を心配しているのか、それとも「間違った方法で聞いてしまったこと」を心配しているのか、ということです",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    }
   ],
   "突き合わせ・推定": [
    {
-    "quote": "データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "Method triangulation in mixed-method studies",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "データの三角測量（トライアンギュレーション）は、データのソースである",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "In ‘theoretical triangulation’, a variety of different theories are used to interpret the data, such as",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "手法の三角測量は、データを収集する",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "Finally there is ‘investigator triangulation’, where different researchers each conduct separate analyses of the data, and their different interpretations are reconciled or compared. People sometimes use this form of triangulation as a form of 'inter-rater reliability' to enhance the validity of your analysis and results, but we suggest caution when doing this:",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "手法を一定に保ちソースを変化させるのが「データの三角測量」です",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": ". In participatory analysis it’s also possible to have a kind of respondent triangulation, where a researcher is trying to compare their own interpretations of data with that of their respondents.",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "ソースを一定に保ち手法を変化させるのが「手法の三角測量」です",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "How to do triangulation in qualitative research",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "データの三角測量は、",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "While there is a lot written about the theory of triangulation, there is not as much about actually doing it (",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "手法の三角測量は、",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "the triangulation: different data sources tend to be difficult to mesh together, and will have very different discourses and interpretations. If you are seeing ‘anger’ and ‘dissatisfaction’ in interviews with a mental health service, it will be difficult to triangulate such emotions with the formal language of a policy document on service delivery.",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "デンジンはデータの三角測量を3つのサブタイプに分類しました",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "In general the qualitative literature cautions against seeing triangulation as a way to improve the validity and reliability of research, since this tends to imply a rather positivist agenda in which there is an absolute truth which triangulation gets us closer to. However, there are plenty that suggest that the quality of qualitative research can be improved in this way, such as",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "使用したサブタイプを具体的に命名することで、曖昧な主張を検証可能な主張へと変えることができます",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "It’s worth bearing in mind that triangulation and multiple methods isn’t an easy way to make better research. You still need to do all different sources justice: make sure data from each method is being fully analysed, and iteratively coded (if appropriate). You should also keep going back and forth,",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "』の2018年のレビューには、データの三角測量には、",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "quote": "Software for qualitative triangulation",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "それは、手法の三角測量には、",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "手法の三角測量は「混合研究法（ミックスメソッド）」と同じではありません",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "手法の三角測量はより狭いアプローチであり、完全に質的研究の内部だけで完結させることができます",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "また、よくある誤解として注意すべき点ですが、",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "ここにある2つのいずれも、分析者のバイアスには対処できないため",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "よくある失敗パターンは、3つの異なるデータを収集し、それぞれを別々に分析し、互いに全く対話のない3つの連続したセクションで報告する研究です",
-    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 15,
+ "runs": 16,
  "first_researched_at": "2026-11-06T13:04:12.994472+00:00"
 }

@@ -1,0 +1,793 @@
+{
+ "name": "KANEFUSA CORPORATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-05T20:46:17.598348+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "Japan | Worldwide :: KANEFUSA ::",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "3-11-4, Rokuban, Atsuta-ku, Nagoya, Aichi-ken, 456-0058, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "1-485, Higashi-Onari-cho, Kita-ku, Saitama, Saitama-ken, 331-0814, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "4-3-1, Sakuragawa, Naniwa-ku, Osaka, Osaka-fu,556-0022, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "3-5-15, Kikusui7jyou, Shiroishi-ku, Sapporo, Hokkaido, 003-0807, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "35-15, Shirahagimachi, Wakabayashi-ku, Sendai, Miyagi-ken, 984-0048, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "1-10-4, Kokutaijimachi, Nakaku, Hiroshima, Hiroshima-ken,730-0042, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "4-6-4, Fukuoka-cho, Takamatsu, Kagawa-ken, 760-0066, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "1-19-22, Shiobaru, Minami-ku, Fukuoka, Fukuoka-ken, 815-0032, Japan",
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "1-1 Nakaoguchi Ohguchi-cho Niwa-gun Aichi-ken, 480-0192 Japan",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Stock Exchange, 2nd Board (Listed in March 2006)",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kanefusa had revenue of 5.91B JPY in the quarter ending September 30, 2026, with 20.80% growth. This brings the company's total for the last twelve months to 22.80B, up 14.33% year-over-year. In the fiscal year ending March 31, 2026, Kanefusa had annual revenue of 20.95B with 3.54% growth. That makes Kanefusa the 20,078th largest company in the world by revenue and 2,164th in Japan.",
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA CORPORATION is a Japan-based company engaged in the manufacture and sale of industrial cutting tools and related products. The Company offers flat-blade knives, cutters, circular saw blades and other products. The flat-blade knives include plywood knives, finishing planes, substitute edge-style planes, electrical planes, veneer lathes, slicer knives, chippers and cutting blades, and other",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "cutting knives and machine parts. The cutter products include chamfer cutters, substitute edge-style cutters, router bits, as well as diamond products, among others. The circular saw blades include chip saws and metal cutting circular saws. The Company operates in Japan, Indonesia, the United States, the Europe, China and others.",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Data as of Dec 04 2026. Currency figures normalised to Kanefusa Corp's reporting currency: Japanese Yen JPY",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Kanefusa supplies knives and circular sawblades for wood processing, Cold sawblade for metal processing, Diamond sawblade for ceramic industry and other cutting tools for various materials that customer would like to cut.",
+    "url": "http://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Company introduction video has been renewed",
+    "url": "http://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "New!! \"Ultra\" high-efficient process & Easy setting Small-diameter & fine pitch facemill for cutting aluminum",
+    "url": "http://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "New!! For cutting aluminum billets / profiles \"MA-Stable Saw\"",
+    "url": "http://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kanefusa supplies knives and circular sawblades for wood processing, Cold sawblade for metal processing, Diamond sawblade for ceramic industry and other cutting tools for various materials that customer would like to cut.",
+    "url": "https://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Company introduction video has been renewed",
+    "url": "https://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "New!! \"Ultra\" high-efficient process & Easy setting Small-diameter & fine pitch facemill for cutting aluminum",
+    "url": "https://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "New!! For cutting aluminum billets / profiles \"MA-Stable Saw\"",
+    "url": "https://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Profile | About Us :: KANEFUSA ::",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nagoya Stock Exchange, 2nd Board (Listed in April 1995)",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA INDIA PRIVATE LIMITED",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is JPY",
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kanefusa Corp, 5984:TYO profile - FT.com",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Profile data is unavailable for this security.",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA CORPORATION is a Japan-based company engaged in the manufacture and sale of industrial cutting tools and related products. The Company offers flat-blade knives, cutters, circular saw blades and other products. The flat-blade knives include plywood knives, finishing planes, substitute edge-style planes, electrical planes, veneer lathes, slicer knives, chippers and cutting blades, and other",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "cutting knives and machine parts. The cutter products include chamfer cutters, substitute edge-style cutters, router bits, as well as diamond products, among others. The circular saw blades include chip saws and metal cutting circular saws. The Company operates in Japan, Indonesia, the United States, the Europe, China and others.",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Price/book value (MRQ)",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Price/cash flow (TTM)",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Net profit margin (TTM)",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Data Provided by LSEG",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "All content on FT.com is for your general information and use only and is not intended to address your particular requirements. In particular, the content does not constitute any form of advice, recommendation, representation, endorsement or arrangement by FT and is not intended to be relied upon by users in making (or refraining from making) any specific investment or other decisions.",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Any information that you receive via FT.com is at best delayed intraday data and not \"real time\". Share price information may be rounded up/down and therefore not entirely accurate. FT is not responsible for any use of content by you outside its scope as stated in the",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Cutting tool manufacturer such as circular sawblades, cold sawblades, router bits etc. . :: KANEFUSA CORPORATION ::",
+    "url": "http://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cutting tool manufacturer such as circular sawblades, cold sawblades, router bits etc. . :: KANEFUSA CORPORATION ::",
+    "url": "https://www.kanefusa.net/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and sales of industrial & machine knives, sawblades, tools and machinery parts",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA VIETNAM MANUFACTURING CO., LTD.",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Engineering",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA CORPORATION is a Japan-based company engaged in the manufacture and sale of industrial cutting tools and related products. The Company offers flat-blade knives, cutters, circular saw blades and other products. The flat-blade knives include plywood knives, finishing planes, substitute edge-style planes, electrical planes, veneer lathes, slicer knives, chippers and cutting blades, and other",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Kanefusa Corporation: Shareholders Board Members Managers and ... — 2 days ago · KANEFUSA CORPORATION is a Japan-based company engaged in the manufacture and sale of industrial cutting tools and related products. The Company offers flat-blade knives, cutters, circular saw blades and other products.",
+    "url": "https://www.marketscreener.com/quote/stock/KANEFUSA-CORPORATION-6494470/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA CORPORATION: verified company record | Source From Japan — Search it by name, in English, romaji, kana or kanji, with our company verification tool, and follow the checks in how to verify a Japanese company before you send money.",
+    "url": "https://sourcefromjapan.com/company/kanefusa/",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA CORPORATION (5984) — Company information | ENVALITH ... — Kanefusa Corporation, founded in 1948, is a specialist manufacturer of industrial machine blades, with Flat Blades, Precision Cutting Tools, and Circular Saws as its three core product categories.",
+    "url": "https://envalith.com/en/companies/5984/overview",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA — Company Profile | The Company Check — Kanefusa Corporation has been recognized for the production of cutting tools, including circular sawblades and router bits, since 1896. These tools are utilized in sectors such as wood processing, metal processing, and ceramics, with a global presence in Japan, Asia, Europe, and the Americas.",
+    "url": "https://www.thecompanycheck.com/company/b/kanefusa/wuehalxhv8dn2o0lp",
+    "pass": 3
+   },
+   {
+    "quote": "Kanefusa (TYO:5984) Revenue - Stock Analysis — 1 day ago · Current and historical revenue information for Kanefusa Corporation (TYO:5984) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "KANEFUSA CORPORATION Financials | D&B Directory — View revenue and company financials for KANEFUSA CORPORATION. Explore key business data and insights from the D&B Business Directory.",
+    "url": "https://www-stgaka.dnb.com/business-directory/company-profiles/kanefusa-corporation.437d81cf611a49689acfeffe542b7545/financial-data",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Tokyo Stock Exchange, 2nd Board (Listed in March 2006)",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nagoya Stock Exchange, 2nd Board (Listed in April 1995)",
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kanefusa (TYO:5984) Revenue",
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kanefusa had revenue of 5.91B JPY in the quarter ending September 30, 2026, with 20.80% growth. This brings the company's total for the last twelve months to 22.80B, up 14.33% year-over-year. In the fiscal year ending March 31, 2026, Kanefusa had annual revenue of 20.95B with 3.54% growth. That makes Kanefusa the 20,078th largest company in the world by revenue and 2,164th in Japan.",
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue per share (TTM)",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "Revenues per employee (TTM)",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   },
+   {
+    "quote": "All content on FT.com is for your general information and use only and is not intended to address your particular requirements. In particular, the content does not constitute any form of advice, recommendation, representation, endorsement or arrangement by FT and is not intended to be relied upon by users in making (or refraining from making) any specific investment or other decisions.",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Gotaro Yoshino - Kanefusa Corporation - Marketing Manager ...Kanefusa Europe B.V. - LinkedInYuki Sonobe - Kanefusa supplies knives and circular sawblades ...兼房 システム - Kanefusa Corp - システムエンジニア | LinkedInIrving Anibal Rivera Solis - Kanefusa Corp | LinkedInVishwajit Singh - Account Executive at Kanefusa Corp | LinkedInSatrio Junior - PIC at kanefusa corporation | LinkedIn Kanefusa Corporation - Mar",
+    "url": "https://www.linkedin.com/in/gotaro-yoshino-49b8a160",
+    "pass": 3
+   },
+   {
+    "quote": "兼房 システム - Kanefusa Corp - システムエンジニア | LinkedInIrving Anibal Rivera Solis - Kanefusa Corp | LinkedInVishwajit Singh - Account Executive at Kanefusa Corp | LinkedInSatrio Junior - PIC at kanefusa corporation | LinkedIn Kanefusa Corp - システムエンジニア · 職歴: Kanefusa Corp · 場所: 愛知県。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで兼房 システムさんのプロフィールを閲覧しましょう。 Experiencia: Kanefusa Corp · Ubicación: Guanajuato. Ver el p",
+    "url": "https://jp.linkedin.com/in/システム-兼房-4b5078238",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kanefusa Corporation Profiles | Facebook View the profiles of people named Kanefusa Corporation. Join Facebook to connect with Kanefusa Corporation and others you may know. Facebook gives people...",
+    "url": "https://www.facebook.com/public/Kanefusa-Corporation/",
+    "pass": 3
+   },
+   {
+    "quote": "Kanefusa Corporation - Facebook Kanefusa Corporation",
+    "url": "https://www.facebook.com/Kanefusa-Corporation-1798185950289596/",
+    "pass": 3
+   },
+   {
+    "quote": "PT.KANEFUSA CORPORATION - Facebook PT.KANEFUSA CORPORATION",
+    "url": "https://www.facebook.com/PTKANEFUSA-CORPORATION-178350042224684/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kanefusa.net/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanefusa.net/en/ir/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanefusa.co.jp/about_us/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kanefusa.net/en/worldwide/japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kanefusa.net/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketscreener.com/quote/stock/KANEFUSA-CORPORATION-6494470/company/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kaneka.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanefusa.net/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanefusa.net/en/ir/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/275974026_KAIZEN_-_A_case_study",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/kanefusa/wuehalxhv8dn2o0lp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/gotaro-yoshino-49b8a160",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/システム-兼房-4b5078238",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Kanefusa-Corporation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Kanefusa-Corporation-1798185950289596/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PTKANEFUSA-CORPORATION-178350042224684/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KANEFUSA CORPORATION",
+   "results": [
+    "http://www.kanefusa.net/en/index.html",
+    "http://www.kanefusa.net/en/about_us/profile/",
+    "https://www.kanefusa.co.jp/about_us/outline/",
+    "https://www.marketscreener.com/quote/stock/KANEFUSA-CORPORATION-6494470/company/",
+    "https://www.bloomberg.com/profile/company/5984:JP",
+    "https://www.investing.com/equities/kanefusa-corp",
+    "https://www.kanefusa.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社KANEFUSA CORPORATION",
+   "results": [
+    "https://www.kanefusa.co.jp/",
+    "https://www.kanefusa.net/en/about_us/profile/",
+    "https://www.kanefusa.net/en/index.html",
+    "https://www.kanefusa.co.jp/about_us/outline/",
+    "https://www.kanefusa.net/en/about_us/index.html",
+    "https://www.kanefusa.co.jp/about_us/",
+    "https://www.kanefusa.co.jp/ir/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION 株式会社",
+   "results": [
+    "https://www.kanefusa.co.jp/",
+    "https://www.kanefusa.net/en/about_us/profile/",
+    "https://www.kanefusa.net/en/index.html",
+    "https://www.kanefusa.net/en/about_us/index.html",
+    "https://www.kanefusa.co.jp/about_us/outline/",
+    "https://www.kanefusa.co.jp/about_us/",
+    "https://www.kanefusa.co.jp/about_us/network-global/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＫＡＮＥＦＵＳＡ　ＣＯＲＰＯＲＡＴＩＯＮ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/兼房",
+    "http://www.kanefusa.net/en/index.html",
+    "https://www.kanefusa.net/en/products/index.html",
+    "https://www.kanefusa.co.jp/",
+    "https://www.kanefusa.co.jp/about_us/network-global/",
+    "https://www.youtube.com/channel/UCyX8BDH37Jmgd5yEmmw7y5w",
+    "https://www.bloomberg.com/profile/company/5984:JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSACORPORATION",
+   "results": [
+    "https://de.wikipedia.org/wiki/Kanefusa",
+    "http://www.kanefusa.net/en/index.html",
+    "http://www.kanefusa.net/en/about_us/profile/",
+    "http://kanefusa.co.jp/",
+    "https://www.thefabricator.com/directory/showroom/kanefusa-corporation",
+    "https://www.investing.com/equities/kanefusa-corp-company-profile",
+    "https://www.bloomberg.com/profile/company/5984:JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION Japan",
+   "results": [
+    "http://www.kanefusa.net/en/worldwide/japan.html",
+    "http://www.kanefusa.net/en/index.html",
+    "https://www.marketscreener.com/quote/stock/KANEFUSA-CORPORATION-6494470/company/",
+    "https://www.kaneka.co.jp/en/",
+    "https://sourcefromjapan.com/company/kanefusa/",
+    "https://www.kanefusa.co.jp/",
+    "https://www.kanefusa.co.jp/about_us/network-global/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/兼房",
+    "http://www.kanefusa.net/en/worldwide/japan.html",
+    "http://www.kanefusa.net/en/about_us/profile/",
+    "https://sourcefromjapan.com/company/kanefusa/",
+    "https://kanefusa-inc.co.jp/",
+    "http://kanefusa.co.jp/",
+    "https://www.reuters.com/jp/markets/companies/5984.NG/profile"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION K.K.",
+   "results": [
+    "http://www.kanefusa.net/en/index.html",
+    "https://www.dnb.com/business-directory/company-profiles.kanefusa_kk.f05fdd43849b41a65e181281152fdcdb.html",
+    "https://sourcefromjapan.com/company/kanefusa/",
+    "https://www.thecompanycheck.com/company/b/kanefusa/wuehalxhv8dn2o0lp",
+    "https://www.bizapedia.com/ky/kanefusa-corporation.html",
+    "https://www.bloomberg.com/profile/company/5984:JP",
+    "https://www.kanefusa.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION 日本 導入",
+   "results": [
+    "http://www.kanefusa.net/en/worldwide/japan.html",
+    "http://www.kanefusa.net/en/index.html",
+    "https://www.kanefusa.net/en/ir/",
+    "http://kanefusa.co.jp/about_us/business/",
+    "https://www.kanefusa.co.jp/about_us/network-global/",
+    "http://kanefusa.co.jp/",
+    "http://kanefusa.co.jp/about_us/history/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KANEFUSA CORPORATION Japan",
+   "results": [
+    "http://www.kanefusa.net/en/worldwide/japan.html",
+    "http://www.kanefusa.net/en/index.html",
+    "https://www.marketscreener.com/quote/stock/KANEFUSA-CORPORATION-6494470/company/",
+    "https://www.kaneka.co.jp/en/",
+    "https://sourcefromjapan.com/company/kanefusa/",
+    "https://www.kanefusa.co.jp/",
+    "https://www.kanefusa.co.jp/about_us/network-global/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION manufacturing customer case study",
+   "results": [
+    "https://www.kanefusa.net/en/index.html",
+    "https://www.kanefusa.net/en/ir/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.researchgate.net/publication/275974026_KAIZEN_-_A_case_study",
+    "https://envalith.com/en/companies/5984/overview",
+    "https://link.springer.com/chapter/10.1057/978-1-137-49738-3_4",
+    "https://www.researchgate.net/publication/377901025_Kaizen_Improving_Productivity_and_Reducing_Waste_in_a_Manufacturing_Company_a_Practical_Case_Study"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.seoreseller.com/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.sap.com/partners/partner-program",
+    "https://neubox.com/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION founded funding employees revenue",
+   "results": [
+    "https://www.kanefusa.net/en/about_us/profile/index.html",
+    "https://www.thecompanycheck.com/company/b/kanefusa/wuehalxhv8dn2o0lp",
+    "https://stockanalysis.com/quote/tyo/5984/revenue/",
+    "https://markets.ft.com/data/equities/tearsheet/profile?s=5984:TYO",
+    "https://www-stgaka.dnb.com/business-directory/company-profiles/kanefusa-corporation.437d81cf611a49689acfeffe542b7545/financial-data",
+    "https://www.crunchbase.com/organization/kanefusa/financial_details",
+    "https://www.kanefusa.net/en/ir/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KANEFUSA CORPORATION",
+   "results": [
+    "https://note.com/katana_case_shi/n/n4f5632d60cd6?hl=en",
+    "https://note.com/matsu_kikou_kobe/n/n3f8ec928392d?hl=en",
+    "https://note.com/",
+    "https://note.com/seigo77",
+    "https://note.com/chomchomy/n/n04c1ca2617a5",
+    "https://note.com/chomchomy/n/n04c1ca2617a5?hl=en",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KANEFUSA CORPORATION",
+   "results": [
+    "https://x.com/kanefusa_ina",
+    "https://x.com/h_kanefusa",
+    "https://x.com/",
+    "https://x.com/CacheThatCheque/status/2042412356110860680",
+    "https://x.com/janicept",
+    "https://x.com/h_kanefusa/status/2128008927485014108",
+    "https://x.com/h_kanefusa/status/2079428977752777082"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KANEFUSA CORPORATION",
+   "results": [
+    "https://www.linkedin.com/in/gotaro-yoshino-49b8a160",
+    "https://www.linkedin.com/company/kanefusa-europe-b-v",
+    "https://jp.linkedin.com/in/yuki-sonobe-9a2528373/en",
+    "https://jp.linkedin.com/in/システム-兼房-4b5078238",
+    "https://mx.linkedin.com/in/irving-anibal-rivera-solis-285593267",
+    "https://in.linkedin.com/in/vishwajit-singh-177591377",
+    "https://id.linkedin.com/in/satrio-junior-b430816b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KANEFUSA CORPORATION",
+   "results": [
+    "https://www.facebook.com/public/Kanefusa-Corporation/",
+    "https://www.facebook.com/kanefusa.kanefusa/",
+    "https://www.facebook.com/Kanefusa-Corporation-1798185950289596/",
+    "https://www.facebook.com/PTKANEFUSA-CORPORATION-178350042224684/",
+    "https://www.facebook.com/Kanefusa-Knife-Corporation-1481858985436426/",
+    "https://www.facebook.com/PTkanefusa-corporation-japan-517168748365162/",
+    "https://www.facebook.com/Kanefusa-USA-173791832657417/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.kanefusa.net/en/ir/",
+    "https://www.theofficialboard.com/org-chart/kanefusa",
+    "https://www.marketscreener.com/quote/stock/KANEFUSA-CORPORATION-6494470/company/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://kanefusa.co.jp/about_us/outline/",
+    "https://www.kanefusa.co.jp/about_us/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KANEFUSA CORPORATION X 投稿",
+   "results": [
+    "https://x.com/h_kanefusa",
+    "http://www.kanefusa.net/en/index.html",
+    "https://www.kanefusa.co.jp/",
+    "https://www.kanefusa.co.jp/ir/",
+    "https://x.com/h_kanefusa/status/2095745246957388070",
+    "https://x.com/h_kanefusa/status/2104760390274200029",
+    "https://x.com/h_kanefusa/status/1143712401088344064"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

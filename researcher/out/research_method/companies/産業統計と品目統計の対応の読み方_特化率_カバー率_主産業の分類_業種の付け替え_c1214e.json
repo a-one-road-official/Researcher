@@ -9,23 +9,99 @@
  ],
  "context": "探し先",
  "kind": "market",
- "researched_at": "2026-12-03T00:57:36.823004+00:00",
+ "researched_at": "2026-12-05T20:57:38.397622+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "手順・やり方": [
    {
-    "quote": "placements by demographic group have the potential to lead to bias in coeﬃcient estimates ( Bond et al. ,",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "quote": "なお、SNA産業連関表（SNA-IO）は当該方法で作成している",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Card et al. (2024) provide biased-corrected estimates of industry pay premiums purged of",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "quote": "毎月、一定の統計上の抽出方法に基づき選定された全国約9千世帯の方々を対象として家計の収入・支出,貯蓄・負債などを調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "季節的、社会制度による1年を周期として繰り返される変動（5月に大型連休で工場の操業日数が減って生産が減る、決算対策のために年度末に生産が増える等の周期的変動）の影響を取り除くこと",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "金属熱処理加工業に関する生産の動向を加工方法別、用途別に把握し、金属プレス加工業に関する販売の動向を用途別、原材料別に把握し、金属熱処理加工業及び金属プレス加工業の振興を図るための行政施策の企画・立案の基礎資料を得ることを目的とする毎月の調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "標本となる抽出単位について、枠内における位置関係に規則性を持たせるような抽出方法",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "地球規模の国際地域（または国）間産業連関表であり、「非競争輸入型」で作成されており、二国間表と多国間表がある",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "試験調査により、調査事項とその定義、調査の単位、調査票の設計、調査方法、調査員の訓練方法、等が適当であるか検討、改善を図れる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "毎月「商業販売統計速報（確報）」にて、販売額とあわせて業種別商業販売額指数、大型小売店業態別・商品別販売額指数が公表されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、それぞれの指数がカバーする範囲や推計方法の違いなどから、国内総生産（GDP）とは必ずしも一致しない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "に分け、各層から必要な標本数を無作為に抽出する方法",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "統計結果の公表の方法として、一般的に調査結果の基本的な結果数字を「速報」として一旦公表し、その後、詳細な集計を行い、調査項目全体を「確報」として公表するという形を採ることが多い",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "分布の形が単峰型になっている場合、そのピークの位置に対応する値",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "作成方法は全国の鉱工業指数に準拠しているが、地域の特性を反映させるために採用品目やウェイトは地域独自のものが設定されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "調査対象に統計調査員が訪問し、調査票を配布・留置し、調査対象者が記入（自計）後、統計調査員が取集（回収）する調査のやり方",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "系統抽出法のうち最も基本的なものであり、各抽出単位に一連番号を与え抽出の出発点となる位置（抽出用一連番号）を無作為に決め、それから一定間隔毎に標本を抽出し、所定数の標本を得る方法",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "estimating methods, and reflect changes in industry classifications as",
     "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
@@ -387,7 +463,567 @@
     "first_seen": "2026-11-08"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "用語の解説 - 経済産業統計まる分かり（METI/経済産業省）",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "生産動態統計調査などをもとに、月々の鉱業・製造工業の生産、出荷、在庫、在庫率動向、生産能力、稼働率、生産予測等を2020年平均を基準（=100）として指数化したもので、鉱工業全体の動きを示す代表的な指標",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国内あるいは地域内においてある特定の期間（通常1年間）における財・サービスの流れ（経済循環）を、産業部門相互間及び産業と家計や海外との取引関係を、タテ、ヨコの行列（マトリックス）形式で表したマクロ経済統計である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "特定の活動（財、サービス、品目別生産等）に着目した統計で、事業所がいずれの産業分類に格付けされるかを問わず、当該活動のすべてを調査する統計",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "特定サービス産業動態統計調査、生産動態統計調査等が代表的であり、産業連関表の推計には不可欠な情報である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "平成20年4月から運用を開始した政府統計共同利用システムの一機能で、政府統計ポータルサイト「政府統計の総合窓口」の呼称",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "構造統計（工業統計調査など）や動態統計（生産動態統計調査など）は一次統計である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "新統計法に基づき行政機関が行う統計調査のうち、基幹統計調査以外のもの",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "関税率表の基礎のみならず、貿易統計、生産統計及び輸送統計の各分野での利用のために、世界関税機構（WCO）によって作成された品目表",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国連により提唱された一国の経済のストックとフローを体系的、統一的に記録する包括的かつ詳細な仕組みと定義づけられたマクロ的経済統計システムのこと",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "統計関係者の士気の高揚と統計知識の普及に寄与することを目的として、我が国の統計改善・発達に貢献した者を顕彰する賞",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "元統計委員会委員長である大内兵衛博士の業績を記念するために1953年（昭和28年）に設けられた",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "毎年、全国統計大会の席上で表彰式が行われる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "経済産業省大臣官房調査統計グループ 構造・企業統計室所管",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "平成13年度以降は、「産業経済動向調査」（承認統計調査）を統合して実施",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "This PDF is a selection from a published volume from the National",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "例えば「3ヶ月移動平均」であれば、ある年の4月については3月〜5月の、5月については4月〜6月の平均値というように、1ヶ月ずつずらした各Xヶ月の平均値を期間の中心月の値としたもの",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "旧統計法では、第16条により、指定統計調査の結果は原則として速やかに公表すべきものとされていた",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、日本にある外資系企業の生産活動は含まれるが、海外にある日系企業の生産活動は含まれない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "JIPデータは、各部門別に全要素生産性（TFP）を推計するために必要な、資本サービス投入指数と資本コスト、質を考慮した労働投入指数と労働コスト、名目および実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果、などの年次データから構成されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "事業所・企業統計の調査結果を活用する場合が多いが、同調査の業種の格付けは事業者の自主申告であるという問題あり",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "主に商業動態統計調査（2または3年周期で実施される商業統計調査を母集団とした標本調査）において、商業統計調査結果が公表された時点で、前回の商業統計調査時点までさかのぼって業種別販売額を商業統計調査の結果と一致させるように数値の改訂を行うこと",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば「相関係数が0.2と0.4であることから、後者は前者より2倍の相関がある」などと言うことはできない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "統計結果の公表の方法として、一般的に調査結果の基本的な結果数字を「速報」として一旦公表し、その後、詳細な集計を行い、調査項目全体を「確報」として公表するという形を採ることが多い",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "集計に時間がかかる調査では、数回に分けて結果を公表することもある",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ある変数Xが1%変化した時に、その結果として他の変数Yが何%変化するかを示す指標値",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一定の条件（時間・空間・標識）で定められた集団について調べた（あるいは集めた）結果を、集計・加工して得られた数値",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "米国では内国歳入庁（IRS）、社会保障庁（SSA）及び労働統計局（BLS）の行政情報を基とし、企業組織調査（COS）等の結果がフィードバックされている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えばある試験で、クラス全員が同じ点数であった場合（全員が平均値であった場合）のデータは、ばらつきがないので、標準偏差や分散は0となる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "調査対象全体の中から一部を抽出し、この抽出した部分だけを調査し、その結果から全体についての値を推計しようとする方法（サンプル調査、一部調査と同義）",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "典型又は代表の選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証がない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "In the case of multiunit companies, the manufacturer was requested to report the value of products transferred to",
+    "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2016-0243-0450/content.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "of output vary over time. Such variations may occur, for example,",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "may not, because of imperfections, for example, in the data for price",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(or, in a few cases, material inputs) are used to estimate output,",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "data inconsistencies. For example, comparisons between columns 3",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "caused shifts in the unit cost of materials. For example, the value added",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "example, the 1947—64 average annual rates for the FRB indexes re-",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "from the FRB measures. For example, the higher OBE growth rate",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "movements occur, such as during 1949—51. For example, the year-to-",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "annual variations. For example, during the Korean conflict substantial",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "because they contain examples of the major causes of differences be-",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "example, larger changes in quantity of value added than in total output",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "totals. For example, the 1955 figure for IVA raised the GPO total for",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "also been a significant shift of product mix. For example, metal house-",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "production and may include, as in the case of ferrous castings, the",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "current-dollar series. For example, the 1963 gap between the two in-",
+    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "workers populate low-premium manufacturing industries. However, this is not the case. As",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "aging channel regardless of their actual employment status, sector, or location in that year. For example,",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ethnicity groups, this is not the case for non-manufacturing gains. Both white and Black",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "of Figure 8 indicate that the opposite is the case. As shown in Panel B, almost the entirety of",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "smaller, for example, than the contribution of declining cross-CZ inﬂows of workers",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Hansberg, 2017; Redding, 2020).40 In the case of the China trade shock to U.S. labor",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "indicates that this is not the case. Rather, this trend is entirely driven by diﬀerential entry of",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "tend to be overrepresented. As documented in Figure 15, however, it is not the case that",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "industries. Table 1 shows an example of the type of",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "another. There are a few “special cases,” that is,",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(“Statistical Matching”) In this case, 70 percen t of t he plan t’s s hipments i n",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "this method. For all cases where we cannot assign",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "of special cases is negligible.",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Step 5: Special Cases",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "this example we set the weights (/g1081 to /g1085) equal, but",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "example, in 1992, 17.9 percent of all manufacturing",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "extent that, for example, statistical assignment",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "for the statistical matching cases, it is still fairly",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "in predictable ways. For example, the SIC industry",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "consistency of these cases is reassuring to us that",
+    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2 For example, the Bureau of Economic Analysis (BEA) incorporated R&D expenditures as investment in the National Income",
+    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "process. In this case, sales receipts are used (BEA, 2013).",
+    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "series become gradually larger. The largest differences are observed from 2002 forward. For example,",
+    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "trade adjustment in recent years. For example, in 2008 about 15 percent of the firms reassigned from",
+    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "第1回 機械屋にもわかる経済統計の読み方 | 日本機械学会誌製造業、卸小売業、鉱業の生産物分類への対応について工業統計表（産業編、品目編）経済産業省生産動態統計と 工業統計の概念差について機械屋にもわかる経済統計の読み方 - J-STAGE — 2018年12月、勤労統計不正で世の中が大きく揺れた。経済統計に従来以上の注目が向けられ、統計の精度の低下が心配されている。 経済統計には「報告」「作成」「利用」の三つの側面があるが、「報告」の側面については語られることが少なく、議論されることはほとんどない。経済統計の解説書も「作成者」（=政府・法人等の作成機関）または「利用者」（=行政・研究者等）によって大半が書かれている。統計について精度が低いと声を大にして叫ぶのは「利用者」であり、それとは反対に企業の報告者は黙々と官庁等に統計数値を記載した調査票を送付している。 ほとんど注目されていない統計",
+    "url": "https://www.jsme.or.jp/kaisi/1214-50/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "把握漏れ、回答の誤り等の調査誤差や符号附け誤り、計算誤り等の集計誤差など調査全体の仕組みから来る誤差",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "あくまで指数水準を修正しただけなので基準改定による品目の入れ替えやウェイトの違い等は考慮されておらず、長期間に渡る比較の際には注意が必要",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公表物の「利用上の注意」の「記号及び注記」の欄で、「秘匿値:x」の意味について説明している",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "placements by demographic group have the potential to lead to bias in coeﬃcient estimates ( Bond et al. ,",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Card et al. (2024) provide biased-corrected estimates of industry pay premiums purged of",
+    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "特定サービス産業動態統計調査、生産動態統計調査等が代表的であり、産業連関表の推計には不可欠な情報である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全国基本表をベンチマークとして最新の情報を駆使して取り込んで推計した各年毎の産業連関表",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Quarterly Estimates of GDP",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公表時期及び推計データの違いによる1次QE、2次QEが存在する",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "建設業等に対する建設機械の販売台数等を調査し、国内における建設機械保有台数の現況、流通現況の実態を明らかにし、建設機械保有台数の現況並びに流通現況の実態を明らかにし、建設機械需要の予測、災害復旧の対応能力の推定等、経済産業行政及び国土交通行政の基礎資料を得ることを目的とする２年周期の調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "主要鉱工業製品の生産費用構成（原価構成）を把握し、産業連関表作成のための投入構造推計の基礎資料を得ることを目的として調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一般に家計消費は国民概念で推計されており、日本の家計消費には海外で行った日本の居住者の消費が含まれ、1年未満の外国人居住者の消費は含まれない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国民所得勘定では、一定期間内に新しく生産された財貨・サービスの価値額（国民所得）が生産・分配・支出という三つの異なる側面から推計される",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "それぞれの推計値は概念的には一致すべきものであり、これを「三面等価の原則」という",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "動態統計の場合は、指数などの加工統計に活用するため、一次統計により報告された数値そのもの（報告値）だけでなく、未報告事業所分等の推計データを含んだものとなる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "JIPデータは、各部門別に全要素生産性（TFP）を推計するために必要な、資本サービス投入指数と資本コスト、質を考慮した労働投入指数と労働コスト、名目および実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果、などの年次データから構成されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "産業連関表を作成する過程で必要となる各産業部門間の「財」の取引に伴う商業マージンの推計に関する基礎資料を得ることを目的とする調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "地域産業連関表の交易（移出入）を推計するための基礎調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、それぞれの指数がカバーする範囲や推計方法の違いなどから、国内総生産（GDP）とは必ずしも一致しない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "多段抽出法では抽出段階を増やすことにより推定精度が落ちるのを補う意味もある",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "The Basic Industry Product Estimates",
     "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
@@ -670,271 +1306,23 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "実例": [
-   {
-    "quote": "In the case of multiunit companies, the manufacturer was requested to report the value of products transferred to",
-    "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2016-0243-0450/content.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "of output vary over time. Such variations may occur, for example,",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "may not, because of imperfections, for example, in the data for price",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(or, in a few cases, material inputs) are used to estimate output,",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "data inconsistencies. For example, comparisons between columns 3",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "caused shifts in the unit cost of materials. For example, the value added",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "example, the 1947—64 average annual rates for the FRB indexes re-",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "from the FRB measures. For example, the higher OBE growth rate",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "movements occur, such as during 1949—51. For example, the year-to-",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "annual variations. For example, during the Korean conflict substantial",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "because they contain examples of the major causes of differences be-",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "example, larger changes in quantity of value added than in total output",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "totals. For example, the 1955 figure for IVA raised the GPO total for",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "also been a significant shift of product mix. For example, metal house-",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "production and may include, as in the case of ferrous castings, the",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "current-dollar series. For example, the 1963 gap between the two in-",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "workers populate low-premium manufacturing industries. However, this is not the case. As",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "aging channel regardless of their actual employment status, sector, or location in that year. For example,",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ethnicity groups, this is not the case for non-manufacturing gains. Both white and Black",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "of Figure 8 indicate that the opposite is the case. As shown in Panel B, almost the entirety of",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "smaller, for example, than the contribution of declining cross-CZ inﬂows of workers",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Hansberg, 2017; Redding, 2020).40 In the case of the China trade shock to U.S. labor",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "indicates that this is not the case. Rather, this trend is entirely driven by diﬀerential entry of",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "tend to be overrepresented. As documented in Figure 15, however, it is not the case that",
-    "url": "https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "industries. Table 1 shows an example of the type of",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "another. There are a few “special cases,” that is,",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(“Statistical Matching”) In this case, 70 percen t of t he plan t’s s hipments i n",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "this method. For all cases where we cannot assign",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "of special cases is negligible.",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Step 5: Special Cases",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "this example we set the weights (/g1081 to /g1085) equal, but",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "example, in 1992, 17.9 percent of all manufacturing",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "extent that, for example, statistical assignment",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "for the statistical matching cases, it is still fairly",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "in predictable ways. For example, the SIC industry",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "consistency of these cases is reassuring to us that",
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2 For example, the Bureau of Economic Analysis (BEA) incorporated R&D expenditures as investment in the National Income",
-    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "process. In this case, sales receipts are used (BEA, 2013).",
-    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "series become gradually larger. The largest differences are observed from 2002 forward. For example,",
-    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "trade adjustment in recent years. For example, in 2008 about 15 percent of the firms reassigned from",
-    "url": "https://bea.gov/sites/default/files/papers/WP2014-12.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "This PDF is a selection from a published volume from the National",
-    "url": "https://www.nber.org/system/files/chapters/c1142/c1142.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "第1回 機械屋にもわかる経済統計の読み方 | 日本機械学会誌製造業、卸小売業、鉱業の生産物分類への対応について工業統計表（産業編、品目編）経済産業省生産動態統計と 工業統計の概念差について機械屋にもわかる経済統計の読み方 - J-STAGE — 2018年12月、勤労統計不正で世の中が大きく揺れた。経済統計に従来以上の注目が向けられ、統計の精度の低下が心配されている。 経済統計には「報告」「作成」「利用」の三つの側面があるが、「報告」の側面については語られることが少なく、議論されることはほとんどない。経済統計の解説書も「作成者」（=政府・法人等の作成機関）または「利用者」（=行政・研究者等）によって大半が書かれている。統計について精度が低いと声を大にして叫ぶのは「利用者」であり、それとは反対に企業の報告者は黙々と官庁等に統計数値を記載した調査票を送付している。 ほとんど注目されていない統計",
-    "url": "https://www.jsme.or.jp/kaisi/1214-50/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/aosakasakas/n/ne17b609067f4",
+    "url": "https://note.com/yajirushi_works/n/n93360ad7b5b2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/study_room358/n/n63aeb2cdb96b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/e_dao/n/nabf2c1631fbe",
     "status": "ok",
     "method": "http"
    },
@@ -949,24 +1337,79 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/dreamy_frog725/n/n6a68fd12d0f7",
+    "url": "https://note.com/wish11_11/n/n7ff1b3ec8dfd",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tos1609/n/nb72b254f5ee0",
+    "url": "https://note.com/keisemi/n/naf14ab3c9062",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kojituma/n/n4b059aa9b939",
+    "url": "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/__name___/n/n227de0cc7694",
+    "url": "https://note.com/seita21/n/n8a7c8b680ecf",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/library/faq/faq03/faq03a13.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.customs.go.jp/toukei/srch/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/yunyuhin/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/toukei_toukatsu/data/io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/blog/9468/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.customs.go.jp/yusyutu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/2008wg/wg4/wg4_4/siryou_4.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.jsme.or.jp/kaisi/1214-50/",
@@ -974,69 +1417,49 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0402-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dictionary2024.jlia.or.jp/detail.php?id=611",
+    "url": "https://www.meti.go.jp/statistics/pr/pr.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000580152.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/article/jsmemag/123/1214/123_50/_pdf/-char/en",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo/chosahyo/2025kinyuyoryo/kikaikigu.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0605.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/sangyou_37/siryou_1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www2.census.gov/econ2007/Reference_materials/htm+files/31ccorcppct.htm",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://www.census.gov/topics/business-economy/manufacturing/data.html",
+    "url": "https://www.e-stat.go.jp/classifications/terms",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.census.gov/data/experimental-data-products/trade-by-industry-and-product-statistics.html",
+    "url": "http://www.library.pref.tottori.jp/business/cat1/post-8.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://guides.loc.gov/industry-research/census-bureau",
+    "url": "https://www.census.gov/data/tables/2012/econ/census/manufacturing-reports.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2016-0243-0450/content.pdf",
+    "url": "https://guides.lib.unc.edu/industry/census-ratios",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.federalreserve.gov/releases/g17/current/default.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.libraries.uc.edu/c.php?g=222117&p=1470466",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nber.org/system/files/working_papers/t0205/t0205.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
+    "url": "https://guides.library.columbia.edu/businessresearch/ratios",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -1044,207 +1467,630 @@
   {
    "query": "産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113） site:note.com",
    "results": [
-    "https://note.com/aosakasakas/n/ne17b609067f4",
+    "https://note.com/yajirushi_works/n/n93360ad7b5b2",
+    "https://note.com/study_room358/n/n63aeb2cdb96b",
+    "https://note.com/e_dao/n/nabf2c1631fbe",
     "https://note.com/engawa_koushi/n/nc835437a1504",
     "https://note.com/tatsuya_sabato/n/n76a547c39dd9",
-    "https://note.com/dreamy_frog725/n/n6a68fd12d0f7",
-    "https://note.com/tos1609/n/nb72b254f5ee0",
-    "https://note.com/kojituma/n/n4b059aa9b939",
-    "https://note.com/kishida0912/n/n91c8c251c0d8"
+    "https://note.com/wish11_11/n/n7ff1b3ec8dfd",
+    "https://note.com/kougai_sui/n/n32b671288bc5",
+    "https://note.com/yajirushi_works/n/nfadc215c8c8c",
+    "https://note.com/stats47",
+    "https://note.com/hirokimiyano/n/n7a3d09685940"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113） note",
    "results": [
-    "https://note.com/engawa_koushi/n/nc835437a1504",
-    "https://note.com/__name___/n/n227de0cc7694",
-    "https://www.jsme.or.jp/kaisi/1214-50/",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0402-1.pdf",
-    "https://dictionary2024.jlia.or.jp/detail.php?id=611",
-    "https://www.soumu.go.jp/main_content/000580152.pdf",
-    "https://www.jstage.jst.go.jp/article/jsmemag/123/1214/123_50/_pdf/-char/en",
-    "https://www.customs.go.jp/yusyutu/"
+    "https://note.com/keisemi/n/naf14ab3c9062",
+    "https://note.com/yajirushi_works/n/n93360ad7b5b2",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/sangyo/",
+    "https://note.com/seita21/n/n8a7c8b680ecf",
+    "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
+    "https://www.stat.go.jp/library/faq/faq03/faq03a13.html",
+    "https://note.com/tatsuya_sabato/n/n76a547c39dd9",
+    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "https://www.rieti.go.jp/jp/publications/dp/downloadfiles/m41104-1.pdf",
+    "https://note.com/engawa_koushi/n/nc835437a1504"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 16
   },
   {
    "query": "産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.customs.go.jp/toukei/srch/index.htm",
+    "https://www.meti.go.jp/statistics/tyo/yunyuhin/gaiyo.html",
+    "https://www.stat.go.jp/",
+    "https://www.soumu.go.jp/toukei_toukatsu/data/io/",
+    "https://eigyo-mfg.com/blog/9468/",
+    "https://www.e-stat.go.jp/",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/suikei/070705/shiryou8.pdf",
+    "https://www.mhlw.go.jp/toukei/list/chinginkouzou_b.html",
+    "https://www.issoh.co.jp/column/details/20143/",
+    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo/chosahyo/2025kinyuyoryo/kikaikigu.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113） 事例",
    "results": [
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0402-1.pdf",
-    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo/chosahyo/2025kinyuyoryo/kikaikigu.pdf",
-    "https://www.soumu.go.jp/main_content/000580152.pdf",
+    "https://www.customs.go.jp/yusyutu/",
+    "https://www.soumu.go.jp/main_sosiki/singi/toukei/2008wg/wg4/wg4_4/siryou_4.pdf",
+    "https://eigyo-mfg.com/blog/9468/",
     "https://www.jsme.or.jp/kaisi/1214-50/",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0605.pdf",
-    "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/sangyou_37/siryou_1.pdf",
-    "https://www.jstage.jst.go.jp/article/jsmemag/123/1214/123_50/_pdf/-char/en"
+    "https://www.stat.go.jp/library/faq/faq03/faq03a13.html",
+    "https://www.meti.go.jp/statistics/pr/pr.html",
+    "https://www.e-stat.go.jp/classifications/terms",
+    "http://www.library.pref.tottori.jp/business/cat1/post-8.html",
+    "https://www.jpo.go.jp/resources/statistics/chizai_katudo/h19/tyuui.html",
+    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo/chosahyo/2025kinyuyoryo/kikaikigu.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "industry statistics vs product statistics specialization ratio coverage ratio census manufacturing methodology reclassification",
    "results": [
-    "https://www2.census.gov/econ2007/Reference_materials/htm+files/31ccorcppct.htm",
-    "https://www.census.gov/topics/business-economy/manufacturing/data.html",
-    "https://www.census.gov/data/experimental-data-products/trade-by-industry-and-product-statistics.html",
+    "https://www.census.gov/data/tables/2012/econ/census/manufacturing-reports.html",
+    "https://guides.lib.unc.edu/industry/census-ratios",
+    "https://www.federalreserve.gov/releases/g17/current/default.htm",
+    "https://guides.libraries.uc.edu/c.php?g=222117&p=1470466",
+    "https://www.nber.org/system/files/working_papers/t0205/t0205.pdf",
+    "https://guides.library.columbia.edu/businessresearch/ratios",
     "https://guides.loc.gov/industry-research/census-bureau",
-    "https://downloads.regulations.gov/EPA-HQ-OAR-2016-0243-0450/content.pdf",
-    "https://www.federalreserve.gov/releases/g17/reformat_wpic.pdf",
-    "https://data.census.gov/"
+    "https://guides.library.georgetown.edu/c.php?g=75621&p=487531",
+    "https://library.morgan.edu/c.php?g=885876&p=10764694",
+    "https://www2.census.gov/econ2007/Reference_materials/htm+files/31ccorcppct.htm"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）",
    "results": [
-    "https://note.com/tatsuya_sabato/n/n76a547c39dd9",
-    "https://note.com/aosakasakas/n/ne17b609067f4",
+    "https://note.com/tsujike/n/nc349561cc3ae",
+    "https://note.com/keisemi/n/naf14ab3c9062",
     "https://note.com/engawa_koushi/n/nc835437a1504",
-    "https://note.com/dreamy_frog725/n/n6a68fd12d0f7",
-    "https://note.com/tos1609/n/nb72b254f5ee0",
-    "https://note.com/kojituma/n/n4b059aa9b939",
-    "https://note.com/kishida0912/n/n91c8c251c0d8"
+    "https://note.com/tatsuya_sabato/n/n76a547c39dd9",
+    "https://note.com/karsm/n/n4243b34bc1f4",
+    "https://note.com/hirokimiyano/n/n7a3d09685940",
+    "https://note.com/stats47",
+    "https://note.com/aosakasakas/n/ne17b609067f4",
+    "https://note.com/pure_shrew4975/n/n99bdf47ec4ae",
+    "https://note.com/stats47/n/n2ced199ed715"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:x.com 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）",
    "results": [
     "https://x.com/aimatv_jp/status/2118234767670083801",
-    "https://x.com/kanemonfin/status/2097180639393095936",
-    "https://x.com/kigyoukeizai/status/2127319230639214866",
-    "https://x.com/marikomabuchi/status/2057244749145522432",
-    "https://x.com/kozo1028/status/2113091407363842381",
-    "https://x.com/white26fukurou/status/2123205028026732832",
-    "https://x.com/abcabcabc999666/status/2119013791354716380"
+    "https://x.com/KagawaTomo/status/2094335718952747143",
+    "https://x.com/ReportOcean_JP/all",
+    "https://x.com/KagawaTomo/status/2126218995150069966",
+    "https://x.com/kumagai_chiba",
+    "https://x.com/tsurezure_lab/article/2092974256254824749",
+    "https://x.com/KagawaTomo/status/2110523688902873223",
+    "https://x.com/luigi_jpn/article/2066658370912915520",
+    "https://x.com/KagawaTomo/status/2128245827676311771",
+    "https://x.com/KagawaTomo/status/2128044548412895289"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:linkedin.com 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）",
    "results": [
+    "https://www.linkedin.com/help/linkedin/answer/a598383?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a563537?lang=ja",
+    "https://www.linkedin.com/help/linkedin/topic/a184022?lang=ja-JP",
+    "https://jp.linkedin.com/pulse/reflections-from-fresh-biostatistics-phd-navigating-job-haolin-li-pxnac?tl=ja",
+    "https://jp.linkedin.com/posts/juliuslillyjapan_%E6%97%A5%E6%9C%AC-%E8%BC%B8%E5%87%BA-%E8%A3%BD%E9%80%A0%E6%A5%AD-activity-7517963198713528320-IH1c",
+    "https://jp.linkedin.com/posts/uchidamizuki_rstats-ai-activity-7492423728614739968-PKEK",
+    "https://jp.linkedin.com/in/kotaro-muramoto-jobsjapan",
+    "https://www.linkedin.com/in/arunulag",
     "https://za.linkedin.com/in/advocate-mpati-qofa-lebakeng-88342921",
-    "https://jp.linkedin.com/learning/",
-    "https://www.linkedin.com/pulse/品目元帳-敏敬-冨田-ifr0c/",
-    "https://www.linkedin.com/posts/skillup-ai_統計検定3級対応-統計分析入門講座-スキルアップai-ai人材育成開発組織-activity-6943467729085431808-V2zj",
-    "https://jp.linkedin.com/pulse/mastering-inventory-management-aggregate-vs-item-level-gipe-sela-3aftc?tl=ja",
-    "https://jp.linkedin.com/pulse/comprehensive-roadmap-learning-statistics-from-basics-abd-ur-rahman-dalff?tl=ja",
-    "https://jp.linkedin.com/pulse/real-time-engineering-applications-statistics-methods-k-palanivel-qzwyc?tl=ja"
+    "https://uk.linkedin.com/in/frankie-swords-a0077a263"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:facebook.com 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）",
    "results": [
+    "https://www.facebook.com/ntvnews24/videos/%E7%89%9B%E4%B8%BC%E3%81%AB%E3%82%82%E6%B7%B1%E5%A4%9C%E6%96%99%E9%87%91%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%83%83%E3%82%AF%E3%83%97%E3%83%A9%E3%82%A4%E3%82%B7%E3%83%B3%E3%82%B0%E5%BA%83%E3%81%8C%E3%82%8B%E3%83%AF%E3%82%B1-%E6%B7%B7%E9%9B%91%E7%B7%A9%E5%92%8C%E3%81%AE%E5%8A%B9%E6%9E%9C%E3%82%82-%E8%B3%A2%E3%81%84%E5%88%A9%E7%94%A8%E6%B3%95%E3%81%AF%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E3%82%AE%E3%83%A2%E3%83%B3/829678079108950/",
     "https://www.facebook.com/ibaraki.tokei/",
     "https://www.facebook.com/globalbizgate/photos/貿易よもやま話-通関士検定試験対策編品目表金の統計細分の新設-輸出申告輸入申告の際に用いられる品目番号は必要に応じて改正が行われます令和8年4月1日改正の1つと/1243974517882723/",
-    "https://www.facebook.com/rinyajapan/posts/資料木材輸入実績グラフを2023年版に更新しました-本資料は財務省が公表している貿易統計のうち最新の年別の木材の輸入額及び輸入量をとりまとめたものです木材全体の/810856181083283/",
     "https://www.facebook.com/GuitarShelter/posts/輸入時の通関に使う申請書に輸入統計品目統計番号ってのが必要なんですがたとえばギターで調べると鍵盤以外の弦楽器弓で弾くもの以外ギターってなりますでもこれとは別のと/1836394936451903/",
-    "https://www.facebook.com/stat.japan/posts/キッズすたっと探そう統計データに使い方動画を掲載小中学生向け統計データ検索サイトキッズすたっと探そう統計データに使い方を分かりやすく説明した動画を掲載しました是/2078323622247124/",
-    "https://www.facebook.com/nobuhiro.suzuki.353/photos/1028-日農-今よみ①統計の読み方が理解できていない②集約化は解決策ではない③また生産を絞り込んだら元の木阿弥④ピントのずれた植物工場とお米券でなく安心して増/24879142405081185/",
-    "https://www.facebook.com/groups/109994265800907/posts/3839884649478498/"
+    "https://www.facebook.com/rinyajapan/posts/資料木材輸入実績グラフを2023年版に更新しました-本資料は財務省が公表している貿易統計のうち最新の年別の木材の輸入額及び輸入量をとりまとめたものです木材全体の/810856181083283/",
+    "https://www.facebook.com/groups/109994265800907/posts/3839884649478498/",
+    "https://www.facebook.com/kazunori.shiomi.7/videos/米が足りないその一言の前に私たちは何を見ればよいのでしょうか10月18日は統計の日明治時代の府県物産表には米や麦だけでなく木蝋など地域の暮らしや産業を支えた品目/2788499724884875/",
+    "https://www.facebook.com/100048889824064/posts/youtubeとか見ていてaiのナレーションが方を-ほうと読むのが大嫌いで気になってしょうがないのでchatgptきいてみたとても良いご指摘です方という漢字は文/1231068861866096/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113） note 社長",
    "results": [
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0402-1.pdf",
-    "https://note.com/kishida0912/n/n91c8c251c0d8",
-    "https://note.com/__name___/n/n227de0cc7694",
-    "https://www.soumu.go.jp/main_content/000580152.pdf",
-    "https://www.meti.go.jp/statistics/tyo/entyoio/result/handbook/handbook2021ver6.pdf",
-    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo/chosahyo/2025kinyuyoryo/kikaikigu.pdf",
+    "https://note.com/keisemi/n/naf14ab3c9062",
+    "https://note.com/tsujike/n/nc349561cc3ae",
+    "https://note.com/tatsuya_sabato/n/n76a547c39dd9",
+    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "https://www.customs.go.jp/toukei/sankou/howto/faq.htm",
+    "https://note.com/ressenti_man/n/n60cca527c38a",
+    "https://www.soumu.go.jp/main_content/000491052.pdf",
+    "https://www.jstat.or.jp/toukei_y24/2024contents/",
     "https://www.jsme.or.jp/kaisi/1214-50/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113） X 投稿",
    "results": [
-    "https://dictionary2024.jlia.or.jp/detail.php?id=611",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0402-1.pdf",
-    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
-    "https://www.jsme.or.jp/kaisi/1214-50/",
-    "https://www.meti.go.jp/statistics/tyo/seidou/gaiyo/chosahyo/2025kinyuyoryo/kikaikigu.pdf",
-    "https://www.soumu.go.jp/main_content/000580152.pdf",
-    "https://www.jstage.jst.go.jp/article/jsmemag/123/1214/123_50/_pdf/-char/en"
+    "https://journal.meti.go.jp/kaitaishinsho/19056/",
+    "https://www.nikkei.com/article/DGXZQOGN207K50Q6A120C2000000/",
+    "https://careerconsultant-study.com/shokgyou-classification/",
+    "https://www.ipa.go.jp/digital/data/ug65p90000001lp7-att/000089404.pdf",
+    "https://www.chuo-u.ac.jp/uploads/2025/04/campuslife_learning_space_writinglab_01.pdf?1745366400097",
+    "https://www.rieti.go.jp/jp/publications/nts/20e092.html",
+    "https://global-scm.com/hscf/archives/2169",
+    "https://flexpenser.com/good/332830165",
+    "https://www.mizuhobank.co.jp/corporate/industry/sangyou/index.html",
+    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0402-1.pdf"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "industry statistics vs product statistics specialization ratio coverage ratio census manufacturing methodology reclassification site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/growth-through-new-product-development-comparing-vs-kay-devlin",
-    "https://www.linkedin.com/pulse/future-us-machinery-sector-market-consolidation-vs-foske",
-    "https://pe.linkedin.com/pulse/strategic-sourcing-industry-vs-government-explained-jon-johnson",
-    "https://pe.linkedin.com/posts/theeran-a-4b2433191_optimising-the-man-to-machine-ratio-industry-activity-7274341227787948033-NoL2",
-    "https://www.linkedin.com/pulse/how-specialization-drives-efficiency-quality-srimathy-rajagopalan-jddoc",
-    "https://www.linkedin.com/pulse/product-aggregation-vs-specialization-john-satti-axwxc",
-    "https://www.linkedin.com/top-content/business-strategy/investment-considerations/investing-in-scale-vs-specialization-in-manufacturing/"
+    "https://www.linkedin.com/posts/ron-jarmin-8083a85_source-data-innovation-at-the-census-bureau-activity-7364362033363918851-UPbd",
+    "https://www.linkedin.com/pulse/industry-classification-naics-codes-building-business-latoya-wzbpc",
+    "https://www.linkedin.com/posts/us-census-bureau_censusecondata-dataviz-americacounts-activity-7493675317711073280-rKET",
+    "https://www.linkedin.com/top-content/business-strategy/strategic-industry-analysis/industry-benchmarking-studies/",
+    "https://www.linkedin.com/pulse/full-list-industries-linkedin-unlocking-success-mollie-powell-gajxf",
+    "https://www.linkedin.com/top-content/business-strategy/business-case-writing/comprehensive-industry-analysis/",
+    "https://www.linkedin.com/top-content/business-strategy/industry-analysis-techniques/industry-benchmarking-techniques-that-matter/",
+    "https://www.linkedin.com/posts/bruceratner_statistics-the-basics-explained-activity-7185659928655667200-qjPt",
+    "https://www.linkedin.com/pulse/linkedin-industry-list-2023-part-02-sebestian-ong",
+    "https://www.linkedin.com/posts/susan-jobando-a03677a8_statisticsthursday-statisticsthursday-activity-7341376569329750018-YQ20"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {
-  "実例": [
+  "手順・やり方": [
    {
-    "quote": "In the case of multiunit companies, the manufacturer was requested to report the value of products transferred to",
-    "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2016-0243-0450/content.pdf",
+    "quote": "なお、SNA産業連関表（SNA-IO）は当該方法で作成している",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "毎月、一定の統計上の抽出方法に基づき選定された全国約9千世帯の方々を対象として家計の収入・支出,貯蓄・負債などを調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "季節的、社会制度による1年を周期として繰り返される変動（5月に大型連休で工場の操業日数が減って生産が減る、決算対策のために年度末に生産が増える等の周期的変動）の影響を取り除くこと",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "金属熱処理加工業に関する生産の動向を加工方法別、用途別に把握し、金属プレス加工業に関する販売の動向を用途別、原材料別に把握し、金属熱処理加工業及び金属プレス加工業の振興を図るための行政施策の企画・立案の基礎資料を得ることを目的とする毎月の調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "標本となる抽出単位について、枠内における位置関係に規則性を持たせるような抽出方法",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "地球規模の国際地域（または国）間産業連関表であり、「非競争輸入型」で作成されており、二国間表と多国間表がある",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "試験調査により、調査事項とその定義、調査の単位、調査票の設計、調査方法、調査員の訓練方法、等が適当であるか検討、改善を図れる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "毎月「商業販売統計速報（確報）」にて、販売額とあわせて業種別商業販売額指数、大型小売店業態別・商品別販売額指数が公表されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、それぞれの指数がカバーする範囲や推計方法の違いなどから、国内総生産（GDP）とは必ずしも一致しない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "に分け、各層から必要な標本数を無作為に抽出する方法",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "統計結果の公表の方法として、一般的に調査結果の基本的な結果数字を「速報」として一旦公表し、その後、詳細な集計を行い、調査項目全体を「確報」として公表するという形を採ることが多い",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "分布の形が単峰型になっている場合、そのピークの位置に対応する値",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "作成方法は全国の鉱工業指数に準拠しているが、地域の特性を反映させるために採用品目やウェイトは地域独自のものが設定されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "調査対象に統計調査員が訪問し、調査票を配布・留置し、調査対象者が記入（自計）後、統計調査員が取集（回収）する調査のやり方",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "系統抽出法のうち最も基本的なものであり、各抽出単位に一連番号を与え抽出の出発点となる位置（抽出用一連番号）を無作為に決め、それから一定間隔毎に標本を抽出し、所定数の標本を得る方法",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
-  "検索結果の抜粋": [
+  "一次情報の探し方": [
    {
-    "quote": "第1回 機械屋にもわかる経済統計の読み方 | 日本機械学会誌製造業、卸小売業、鉱業の生産物分類への対応について工業統計表（産業編、品目編）経済産業省生産動態統計と 工業統計の概念差について機械屋にもわかる経済統計の読み方 - J-STAGE — 2018年12月、勤労統計不正で世の中が大きく揺れた。経済統計に従来以上の注目が向けられ、統計の精度の低下が心配されている。 経済統計には「報告」「作成」「利用」の三つの側面があるが、「報告」の側面については語られることが少なく、議論されることはほとんどない。経済統計の解説書も「作成者」（=政府・法人等の作成機関）または「利用者」（=行政・研究者等）によって大半が書かれている。統計について精度が低いと声を大にして叫ぶのは「利用者」であり、それとは反対に企業の報告者は黙々と官庁等に統計数値を記載した調査票を送付している。 ほとんど注目されていない統計",
-    "url": "https://www.jsme.or.jp/kaisi/1214-50/",
+    "quote": "用語の解説 - 経済産業統計まる分かり（METI/経済産業省）",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "生産動態統計調査などをもとに、月々の鉱業・製造工業の生産、出荷、在庫、在庫率動向、生産能力、稼働率、生産予測等を2020年平均を基準（=100）として指数化したもので、鉱工業全体の動きを示す代表的な指標",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国内あるいは地域内においてある特定の期間（通常1年間）における財・サービスの流れ（経済循環）を、産業部門相互間及び産業と家計や海外との取引関係を、タテ、ヨコの行列（マトリックス）形式で表したマクロ経済統計である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "特定の活動（財、サービス、品目別生産等）に着目した統計で、事業所がいずれの産業分類に格付けされるかを問わず、当該活動のすべてを調査する統計",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "特定サービス産業動態統計調査、生産動態統計調査等が代表的であり、産業連関表の推計には不可欠な情報である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "平成20年4月から運用を開始した政府統計共同利用システムの一機能で、政府統計ポータルサイト「政府統計の総合窓口」の呼称",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "構造統計（工業統計調査など）や動態統計（生産動態統計調査など）は一次統計である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "新統計法に基づき行政機関が行う統計調査のうち、基幹統計調査以外のもの",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "関税率表の基礎のみならず、貿易統計、生産統計及び輸送統計の各分野での利用のために、世界関税機構（WCO）によって作成された品目表",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国連により提唱された一国の経済のストックとフローを体系的、統一的に記録する包括的かつ詳細な仕組みと定義づけられたマクロ的経済統計システムのこと",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "統計関係者の士気の高揚と統計知識の普及に寄与することを目的として、我が国の統計改善・発達に貢献した者を顕彰する賞",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "元統計委員会委員長である大内兵衛博士の業績を記念するために1953年（昭和28年）に設けられた",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "毎年、全国統計大会の席上で表彰式が行われる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "経済産業省大臣官房調査統計グループ 構造・企業統計室所管",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "平成13年度以降は、「産業経済動向調査」（承認統計調査）を統合して実施",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "例えば「3ヶ月移動平均」であれば、ある年の4月については3月〜5月の、5月については4月〜6月の平均値というように、1ヶ月ずつずらした各Xヶ月の平均値を期間の中心月の値としたもの",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "旧統計法では、第16条により、指定統計調査の結果は原則として速やかに公表すべきものとされていた",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、日本にある外資系企業の生産活動は含まれるが、海外にある日系企業の生産活動は含まれない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "JIPデータは、各部門別に全要素生産性（TFP）を推計するために必要な、資本サービス投入指数と資本コスト、質を考慮した労働投入指数と労働コスト、名目および実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果、などの年次データから構成されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "事業所・企業統計の調査結果を活用する場合が多いが、同調査の業種の格付けは事業者の自主申告であるという問題あり",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "主に商業動態統計調査（2または3年周期で実施される商業統計調査を母集団とした標本調査）において、商業統計調査結果が公表された時点で、前回の商業統計調査時点までさかのぼって業種別販売額を商業統計調査の結果と一致させるように数値の改訂を行うこと",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば「相関係数が0.2と0.4であることから、後者は前者より2倍の相関がある」などと言うことはできない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "統計結果の公表の方法として、一般的に調査結果の基本的な結果数字を「速報」として一旦公表し、その後、詳細な集計を行い、調査項目全体を「確報」として公表するという形を採ることが多い",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "集計に時間がかかる調査では、数回に分けて結果を公表することもある",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ある変数Xが1%変化した時に、その結果として他の変数Yが何%変化するかを示す指標値",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一定の条件（時間・空間・標識）で定められた集団について調べた（あるいは集めた）結果を、集計・加工して得られた数値",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "米国では内国歳入庁（IRS）、社会保障庁（SSA）及び労働統計局（BLS）の行政情報を基とし、企業組織調査（COS）等の結果がフィードバックされている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えばある試験で、クラス全員が同じ点数であった場合（全員が平均値であった場合）のデータは、ばらつきがないので、標準偏差や分散は0となる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "調査対象全体の中から一部を抽出し、この抽出した部分だけを調査し、その結果から全体についての値を推計しようとする方法（サンプル調査、一部調査と同義）",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "典型又は代表の選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証がない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "把握漏れ、回答の誤り等の調査誤差や符号附け誤り、計算誤り等の集計誤差など調査全体の仕組みから来る誤差",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "あくまで指数水準を修正しただけなので基準改定による品目の入れ替えやウェイトの違い等は考慮されておらず、長期間に渡る比較の際には注意が必要",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公表物の「利用上の注意」の「記号及び注記」の欄で、「秘匿値:x」の意味について説明している",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "特定サービス産業動態統計調査、生産動態統計調査等が代表的であり、産業連関表の推計には不可欠な情報である",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全国基本表をベンチマークとして最新の情報を駆使して取り込んで推計した各年毎の産業連関表",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Quarterly Estimates of GDP",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公表時期及び推計データの違いによる1次QE、2次QEが存在する",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "建設業等に対する建設機械の販売台数等を調査し、国内における建設機械保有台数の現況、流通現況の実態を明らかにし、建設機械保有台数の現況並びに流通現況の実態を明らかにし、建設機械需要の予測、災害復旧の対応能力の推定等、経済産業行政及び国土交通行政の基礎資料を得ることを目的とする２年周期の調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "主要鉱工業製品の生産費用構成（原価構成）を把握し、産業連関表作成のための投入構造推計の基礎資料を得ることを目的として調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一般に家計消費は国民概念で推計されており、日本の家計消費には海外で行った日本の居住者の消費が含まれ、1年未満の外国人居住者の消費は含まれない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国民所得勘定では、一定期間内に新しく生産された財貨・サービスの価値額（国民所得）が生産・分配・支出という三つの異なる側面から推計される",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "それぞれの推計値は概念的には一致すべきものであり、これを「三面等価の原則」という",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "動態統計の場合は、指数などの加工統計に活用するため、一次統計により報告された数値そのもの（報告値）だけでなく、未報告事業所分等の推計データを含んだものとなる",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "JIPデータは、各部門別に全要素生産性（TFP）を推計するために必要な、資本サービス投入指数と資本コスト、質を考慮した労働投入指数と労働コスト、名目および実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果、などの年次データから構成されている",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "産業連関表を作成する過程で必要となる各産業部門間の「財」の取引に伴う商業マージンの推計に関する基礎資料を得ることを目的とする調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "地域産業連関表の交易（移出入）を推計するための基礎調査",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、それぞれの指数がカバーする範囲や推計方法の違いなどから、国内総生産（GDP）とは必ずしも一致しない",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "多段抽出法では抽出段階を増やすことにより推定精度が落ちるのを補う意味もある",
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T20:50:54.823010+00:00"
 }

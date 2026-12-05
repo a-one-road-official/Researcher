@@ -1,0 +1,789 @@
+{
+ "name": "Häcker Automation",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-05T21:25:44.312642+00:00",
+ "official_url": "https://kurtz-ersa-smart-production.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AUTOMATION FOR YOUR MICRO PRODUCTS",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Production automation",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient. Prime. Trendsetting.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Kurtz Ersa expands product range in the semiconductor & microelectronics sector",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Following the takeover of the business operations of the former ATV Technologie GmbH by Kurtz Ersa Semicon GmbH on September 1, 2025, Kurtz Ersa is now taking the next step in process technologies for microelectronics and microoptics with the takeover of Häcker Automation GmbH by Kurtz Ersa Smart Production GmbH on December 1, 2025. All employees will be retained.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Constant support and transparency in the realization of your projects right from the start. – That is what we offer you as a solution partner.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "No matter in which phase of your project you address a topic to us, our team guarantees you comprehensive support and always the right answers to your questions.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "about the possibilities of our cooperation and benefit from extensive materials about your machine project.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "How can rising production costs be reduced while simultaneously meeting strict environmental targets?",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In modern electronics manufacturing, discarding defective printed circuit boards and motherboards is no longer a viable option. Expensive components, complex multilayer boards, and sensitive supply chains demand a strategy that conserves resources and eases the burden on budgets. The answer lies in intelligent, automated rework.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "There is no alternative to the Häcker Automation’s high-precision machines from when it comes to automating complex and multi-layered processes. A perfectly tailored model is available for every phase of your process.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The open and modular machine platform is the perfect tool for realising your extensive processes.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrical, mechanical and software interfaces enable easy connection of processing heads and modules.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "From component feeding to the inspected final product: Explore our comprehensive portfolio of technologies and core competencies.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Be developer, designer and innovator. Benefit not only from high precision, but from unlimited openness.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Common knowledge increases quality, creates an inexhaustible variety of products and offers many opportunities for adding value.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Find everything for your efficient automation in our micro assembly shop. A large portfolio of machines and modules is available for your production.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "is the modular solution for developing your micro-assembly processes.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The desktop machine OurPlant D1 is the basis for the seamless transition of your products",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "into series production.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The modular design of the OurPlant XTec guarantees adaptation to individual and rapidly changing process requirements.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "© 2025 Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "production automation",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Seite wurde nicht gefunden. | Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsautomatisierung",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "© 2025 Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "produktionsautomatisierung",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "Kontakt | Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsautomatisierung",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Für Fragen und Unterstützung findest du hier den richtigen Ansprechpartner.",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Realisiere deine herausfordernden Prozesse mit einem Team, das dich stets unterstützt. – Ganz gleich ob du noch ganz am Anfang deiner Idee stehst oder schon ein konkretes Konzept für die Automatisierung an der Hand hast. Wir bieten dir nicht nur die Produktionslösung, sondern auch den Raum zum konstruktiven Austausch und Mitentwickeln.",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Fragen zu unseren Produkten sowie zum Thema Verkauf und Angebotserstellung beantwortet Dir gern unser technischer Vertrieb.",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "© 2025 Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "produktionsautomatisierung",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "HMS | Kurtz Ersa Smart Production GmbH",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionsautomatisierung",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzisionsteile & Gerätebau aus einer Hand.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "EMS. PRÄZISIONSTEILE. GERÄTEBAU.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit 30 Jahren Erfahrung im Bau von komplexen Mikromontageanlagen und Vorrichtungen für die Hightechbranche, besitzt unser Team ein tiefes Verständnis für die Herausforderungen bei der Herstellung von präziser Mechanik, zuverlässiger Mikroelektronik und mechanischen Baugruppen.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Musterbau, Präzisionsfrästeile,",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Als produzierendes Unternehmen, das seit 30 Jahren Maschinen herstellt, die in vielen Industrien Anwendung finden, wissen wir um die Herausforderungen ein effizientes, qualitativ hochwertiges und langlebiges Produkt herzustellen.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Garant für ein zuverlässig arbeitendes Produkt.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Stabile Rahmen, Schweissbaugruppen und Gehäuse als Basis für hochwertige mechanische Produkte.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir wissen aus eigener Erfahrung, dass die Wahl des richtigen Materials und der passenden Technologie entscheidend für den Erfolg eines Projekts ist. Mit einer fundierten Beratung, auch zu Maschinenrichtlinien und CE-Kennzeichnungen möchten wir helfen, die besten Optionen zu identifizieren, die sowohl die Leistung als auch die Kosten berücksichtigen.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Bau von Funktionsmustern für unsere Kunden, soll ihnen die Möglichkeit geben, ihre Konzepte zu testen und zu validieren, bevor die Massenproduktion beginnt. Dies ist ein wichtiger Schritt, um sicherzustellen, dass das Endprodukt den Anforderungen entspricht und potenzielle Probleme frühzeitig erkannt werden.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Entwicklung und Herstellung von produktionsnahen Speziallösungen sowie Komplettgeräten für deine Fertigung",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Unser Team begleitet dich ab dem ersten Entwurf und fertigt deine Systembaugruppen und Komplettgeräte individuell und in absoluter Güte. Neben der Herstellung von Teilsystemen und komplexem Produktionsequipment gehört die Beratung hinsichtlich Materialauswahl und -beschaffung zu unserem Service.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototypen, Funktionsmuster und Kleinserien",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "VDE-Prüfung, DGUV V3 Prüfung",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Von Leiterplattendesign bis Bestückung: alles für präzise und zuverlässige Elektronik",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Leiterplattenbestückung, gerade in kleinen und mittleren Stückzahlen ist in der aktuellen Marktsituation von entscheidender Bedeutung. Für bestmögliche Unterstützung und Lösungen stellen wir dir ein erfahrenes Expertenteam an die Seite, das auf Leiterplattendesign, Leiterplattenproduktion sowie auf die Verarbeitung komplexer Baugruppen spezialisiert ist.",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Ofen- und Lötprozesse",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "In modern electronics manufacturing, discarding defective printed circuit boards and motherboards is no longer a viable option. Expensive components, complex multilayer boards, and sensitive supply chains demand a strategy that conserves resources and eases the burden on budgets. The answer lies in intelligent, automated rework.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The modular micro-assembly platform OurPlant perfectly combines environmental responsibility with measurable economic benefits.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "OUR CONCEPT FOR MACHINES AND MANUFACTURING PLANTS.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "OURPLANT D1",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The desktop machine OurPlant D1 is the basis for the seamless transition of your products",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The modular design of the OurPlant XTec guarantees adaptation to individual and rapidly changing process requirements.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "OURPLANT X3",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Like all micro assembly machines of OurPlant, the OurPlant X3 blue is based on a modular design.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Services",
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Services",
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Services",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING SERVICEs",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   },
+   {
+    "quote": "Häcker Manufacturing Service",
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Following the takeover of the business operations of the former ATV Technologie GmbH by Kurtz Ersa Semicon GmbH on September 1, 2025, Kurtz Ersa is now taking the next step in process technologies for microelectronics and microoptics with the takeover of Häcker Automation GmbH by Kurtz Ersa Smart Production GmbH on December 1, 2025. All employees will be retained.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "INTERESTING FOR YOU? - CONTACT US.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you need information on a specific topic? Or do you have an individual question? Then do not hesitate to contact us.",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "contact@haecker-automation.com",
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Häcker Automation (@_haecker) / Posts / X Jan 18, 2010 · Häcker Automation GmbH is a medium-sized company based in Schwarzhausen. For more than 24 years, the family-owned Company with focus on microsystems technology.",
+    "url": "https://x.com/_haecker",
+    "pass": 3
+   },
+   {
+    "quote": "Johannes Koch (@JoJoKoch) / Posts / X Jun 8, 2010 · Neues von Häcker Automation GmbH: Häcker Automation GmbH auf der productronica - xing.com/r/WAF2e",
+    "url": "https://x.com/JoJoKoch",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kurtz-ersa-smart-production.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/wp-content/plugins/phastpress/phast.php/c2VydmljZT1pbWFnZXMmc3JjPWh0dHBzJTNBJTJGJTJGa3VydHotZXJzYS1zbWFydC1wcm9kdWN0aW9uLmNvbSUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyNSUyRjEyJTJGR3J1cHBlbmJpbGQtS0VfSEEuanBnJmNhY2hlTWFya2VyPTE3NzkwOTA0ODMtMjA5MDQ2JnRva2VuPTYyMzMzYzQ5NGNkMmQ0NDA.q.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/mikromontage-maschinen-open-source/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/kontakt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/hms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/wp-content/plugins/phastpress/phast.php/c2VydmljZT1pbWFnZXMmc3JjPWh0dHBzJTNBJTJGJTJGa3VydHotZXJzYS1zbWFydC1wcm9kdWN0aW9uLmNvbSUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyNCUyRjAzJTJGRnJvbnRfRmlybWVuZ2ViYWV1ZGVfbmV1LmpwZyZjYWNoZU1hcmtlcj0xNzc5MDkwNDgzLTYxMTQ0OSZ0b2tlbj1mMDNhNDAzZmZiNTc3ZDQ0.q.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/wp-content/plugins/phastpress/phast.php/c2VydmljZT1pbWFnZXMmc3JjPWh0dHBzJTNBJTJGJTJGa3VydHotZXJzYS1zbWFydC1wcm9kdWN0aW9uLmNvbSUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyNSUyRjA1JTJGaGVhZGVyLWdlcmFldGViYXUuanBnJmNhY2hlTWFya2VyPTE3NzkwOTA0ODMtNjY2MTgmdG9rZW49ZWQ4MWFjNzc2Y2RmZmRhOQ.q.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/wp-content/plugins/phastpress/phast.php/c2VydmljZT1pbWFnZXMmc3JjPWh0dHBzJTNBJTJGJTJGa3VydHotZXJzYS1zbWFydC1wcm9kdWN0aW9uLmNvbSUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyNSUyRjA1JTJGaGFlbmRlLXVlYmVyZ2FiZS0xLmpwZyZjYWNoZU1hcmtlcj0xNzc5MDkwNDgzLTQwOTM5JnRva2VuPTVlOGY5NjE3NzhjN2E5MGY.q.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kurtz-ersa-smart-production.com/wp-content/plugins/phastpress/phast.php/c2VydmljZT1pbWFnZ/XMmc3JjPWh0dHBzJTNBJTJGJTJGa3VydHotZXJzYS1zbWFydC1wcm9kdWN0aW9uLmNvbSUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyNSUyRjA0JTJGaGFlY2tlci1hdXRvbWF0aW9uLW1hbnVmYWN0dXJpbmctc2VydmljZXMuanBnJmNhY2hlTWFya2VyPTE3NzkwOTA0ODMtNTY3NDEmdG9rZW49YWFjOTA5MDU5ODUxY2NjNg.q.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hiddenitaly.co/neive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://italyplanner.com/neive-guide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thegramjournal.com/en/neive-a-gem-nestled-in-the-langhe-hills/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://spritzience.com/neive-beautiful-wine-town-in-piedmont/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://support.google.com/docs/answer/9142593?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/drive/answer/37603?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/docs/answer/7068618?hl=en-GB&co=GENIE.Platform=iOS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/mail/thread/4863312/receiving-tons-of-sexual-emails-from-various-sources-going-directly-to-my-spam-folder-any-way-to-stop-these-permanently?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/accounts/thread/97264249/my-husband-said-he-wasn-t-on-these-sites-but-google-history-say-he-was-i-need-to-speak-with-someone?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/answer/16251068?hl=en",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/families/answer/7184159?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/_haecker",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JoJoKoch",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_haecker",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JoJoKoch",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Häcker Automation 日本 導入",
+   "results": [
+    "https://www.hiddenitaly.co/neive",
+    "https://italyplanner.com/neive-guide.html",
+    "https://thegramjournal.com/en/neive-a-gem-nestled-in-the-langhe-hills/",
+    "https://spritzience.com/neive-beautiful-wine-town-in-piedmont/",
+    "https://www.italyreview.com/neive.html",
+    "https://piemontetourism.com/en/the-langhe/neive",
+    "https://langhe.net/en/town/neive-piedmont/",
+    "https://usignola.com/villages/italy/neive/",
+    "https://www.initaly.it/en/articolo/neive-il-borgo-vitivinicolo-nelle-langhe-1598",
+    "https://www.bellitalie.org/en/destination/piedmont/the-langhe/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Häcker Automation 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Häcker Automation Japan",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.microsoft.com/ ->",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Häcker Automation manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Häcker Automation white label OR reseller OR partner program",
+   "results": [
+    "https://docs.google.com/",
+    "https://support.google.com/docs/answer/9142593?hl=en",
+    "https://support.google.com/drive/answer/37603?hl=en",
+    "https://support.google.com/docs/answer/7068618?hl=en-GB&co=GENIE.Platform=iOS",
+    "https://support.google.com/docs/answer/12315692?hl=en",
+    "https://support.google.com/docs/answer/16722399?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/docs/?hl=en",
+    "https://support.google.com/docs/answer/9085334?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/docs/answer/6239515?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/docs/answer/143346?hl=en&co=GENIE.Platform=Desktop"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Häcker Automation founded funding employees revenue",
+   "results": [
+    "https://support.google.com/mail/thread/4863312/receiving-tons-of-sexual-emails-from-various-sources-going-directly-to-my-spam-folder-any-way-to-stop-these-permanently?hl=en",
+    "https://support.google.com/accounts/thread/97264249/my-husband-said-he-wasn-t-on-these-sites-but-google-history-say-he-was-i-need-to-speak-with-someone?hl=en",
+    "https://www.support.google.com/googlenest/answer/16251068?hl=en",
+    "https://support.google.com/families/answer/7184159?hl=en",
+    "https://support.google.com/websearch/answer/16305143?hl=en",
+    "https://support.google.com/pixelphone/answer/3388218?hl=en-GB",
+    "https://support.google.com/google-ads/supporthub?hl=en-GB",
+    "https://www.dell.com/en-us",
+    "https://www.dell.com/support/home/en-us",
+    "https://www.dell.com/support/home/en-us?app=drivers"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com Häcker Automation",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/ ->",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/ ",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com Häcker Automation",
+   "results": [
+    "https://www.espn.com/",
+    "https://www.reddit.com/r/fantasybaseball/comments/4iyid2/espn_commissioners_is_my_commish_cheating/",
+    "https://www.reddit.com/r/Fitness/comments/4rgvvu/espn_body_issue_2016/",
+    "https://www.reddit.com/r/CFB/comments/3u86sf/can_anyone_explain_espn_fpi/",
+    "https://www.reddit.com/r/fantasyfootball/comments/2qjzby/does_anyone_know_how_to_change_the_time_zone/",
+    "https://www.reddit.com/r/ESPN/comments/16drgvq/pat_mcafee_sucks/",
+    "https://www.reddit.com/r/fantasyfootball/comments/6rpnsd/how_to_switch_to_decimal_scoring_on_espn/",
+    "https://www.reddit.com/r/fantasybball/comments/9iq5ne/import_predraft_order_into_espn/",
+    "https://www.reddit.com/r/fantasyfootball/comments/5i75h8/how_do_waiver_priorities_work_for_multiple_claims/",
+    "https://www.reddit.com/r/fantasyfootball/comments/14lx7v/espn_keeper_league_question_how_does_it_work/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com Häcker Automation",
+   "results": [
+    "https://x.com/_haecker",
+    "https://x.com/TschaeckerHarly",
+    "https://x.com/hkgermanmade",
+    "https://x.com/JoJoKoch",
+    "https://x.com/OC3dSolidDesign",
+    "https://x.com/",
+    "https://x.com/haeckermc",
+    "https://x.com/jhaecker",
+    "https://x.com/HaeckerJulie",
+    "https://x.com/RyanHaecker/status/2108251081373282741"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Häcker Automation",
+   "results": [
+    "https://x.com/_haecker",
+    "https://x.com/TschaeckerHarly",
+    "https://x.com/hkgermanmade",
+    "https://x.com/JoJoKoch",
+    "https://x.com/OC3dSolidDesign",
+    "https://x.com/",
+    "https://x.com/haeckermc",
+    "https://x.com/jhaecker",
+    "https://x.com/HaeckerJulie",
+    "https://x.com/RyanHaecker/status/2108251081373282741"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Häcker Automation note 社長",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.microsoft.com/ ->",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "Häcker Automation X 投稿",
+   "results": [
+    "https://www.nowa.com.au/",
+    "https://www.walker.com/dealer/au/nowa-power-products",
+    "https://www.nowa.com.au/contact",
+    "https://www.curseforge.com/minecraft/texture-packs/sharpness-500k-pack",
+    "https://www.planetminecraft.com/texture-pack/sharpness-500k-pack/",
+    "https://www.planetminecraft.com/texture-pack/sharpness-300k-texture-pack-for-pvp/",
+    "https://packsmc.com/pack/sharpness-500k-pack-78520538",
+    "https://www.youtube.com/watch?v=B0z8PbxmB5o",
+    "https://packsmc.com/pack/sharpness-300k-db9930d0",
+    "https://modrinth.com/resourcepack/sharpless-pvp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

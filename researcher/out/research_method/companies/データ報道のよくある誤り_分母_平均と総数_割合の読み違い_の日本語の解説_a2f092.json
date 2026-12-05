@@ -8,7 +8,7 @@
  ],
  "context": "失敗",
  "kind": "market",
- "researched_at": "2026-12-03T02:53:27.224774+00:00",
+ "researched_at": "2026-12-05T20:40:21.390449+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
@@ -19,17 +19,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/naruhiko_007/n/ndcf3dfc64fda",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/reading_monkey/n/n071245058836",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/epolicy_actvst/n/nb3cb56078b4b",
+    "url": "https://note.com/naruhiko_007/n/ndcf3dfc64fda",
     "status": "ok",
     "method": "http"
    },
@@ -39,7 +34,12 @@
     "method": "browser"
    },
    {
-    "url": "https://note.com/hirokimiyano/n/n1abc1cc4581a",
+    "url": "https://note.com/epolicy_actvst/n/nb3cb56078b4b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/reading_monkey/n/ndbbb97e3580a",
     "status": "ok",
     "method": "http"
    },
@@ -74,9 +74,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://www.acams.org/ja/training/webinars/afc-in-practice-tbml-101-reading-trade-documents-for-red-flags",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://metricgate.com/blogs/ja/teaching-descriptive-statistics/",
@@ -84,19 +84,9 @@
     "method": "http"
    },
    {
-    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.ipa.go.jp/digital/data/tbl5kb0000009rf0-att/data_literacy_guidebook_lesson_2-2.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.musasinokobetu.com/14943/hsj-28-exam-info-strategy/",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://blog.truestar.co.jp/exploratory/20210827/47128/",
@@ -104,34 +94,44 @@
     "method": "http"
    },
    {
-    "url": "http://www.chokkan.org/publication/okazaki_ieice2016_datajournalism.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.ohmae.ac.jp/mbaswitch/news-sources-comparison/",
+    "url": "https://wakara.co.jp/mathlog/20260304",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jams.media/wp/wp-content/uploads/2022/04/2022spr_yoshisyu.pdf",
+    "url": "https://www.software-plaza.com/column/%E8%AA%A4%E7%94%A8%E3%81%95%E3%82%8C%E3%81%8C%E3%81%A1%E3%81%AA%E7%B5%B1%E8%A8%88%E7%94%A8%E8%AA%9E/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/66-1-all.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=2740986",
-    "status": "ok",
-    "method": "browser"
+    "url": "https://kisuki-e.esnet.ed.jp/json/blogs/saveLikeJson/1/67/3701",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://repository.kulib.kyoto-u.ac.jp/bitstreams/d8a6a6e8-3a99-40e7-a4cb-f55f5a7bc7c6/download",
+    "url": "https://www.soumu.go.jp/main_content/000607858.pdf",
     "status": "ok",
-    "method": "browser"
+    "method": "pdf"
+   },
+   {
+    "url": "https://stat-agent.com/blog/15.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eternalstudent.jp/entry/2025/11/29/120736",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amed.go.jp/content/000034153.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
@@ -139,12 +139,12 @@
     "method": "http"
    },
    {
-    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "url": "https://bookdown.org/profrobwells/bookdown-demo/introduction-to-data-analysis.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://bookdown.org/profrobwells/bookdown-demo/introduction-to-data-analysis.html",
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "status": "ok",
     "method": "http"
    },
@@ -154,13 +154,13 @@
     "method": "http"
    },
    {
-    "url": "https://www.researchgate.net/publication/279998503_The_state_of_data_and_statistics_in_journalism_and_journalism_education_Issues_and_debates",
-    "status": "http_403",
+    "url": "https://onlinejournalismblog.com/2014/03/13/i-dont-do-maths-how-j-schools-teach-statistics-to-journalists/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://americanpressinstitute.org/data-reporting-common-mistakes/",
-    "status": "ok",
+    "url": "https://www.researchgate.net/publication/279998503_The_state_of_data_and_statistics_in_journalism_and_journalism_education_Issues_and_debates",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -170,18 +170,18 @@
    "query": "データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説 site:note.com",
    "results": [
     "https://note.com/kubinashi_ai/n/na2e7ad97504a",
-    "https://note.com/naruhiko_007/n/ndcf3dfc64fda",
     "https://note.com/reading_monkey/n/n071245058836",
-    "https://note.com/epolicy_actvst/n/nb3cb56078b4b",
+    "https://note.com/naruhiko_007/n/ndcf3dfc64fda",
     "https://note.com/jack4manastalk/n/n962f66558c55",
-    "https://note.com/hirokimiyano/n/n1abc1cc4581a",
+    "https://note.com/epolicy_actvst/n/nb3cb56078b4b",
+    "https://note.com/reading_monkey/n/ndbbb97e3580a",
+    "https://note.com/mototchen/n/n3f7bb0989f47",
     "https://note.com/kagawatomo/n/n2fff224e04cb",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://note.com/kagawatomo/n/nea012c18f305",
-    "https://note.com/bactelia19/n/n34cbd56ec6db"
+    "https://note.com/reading_monkey/n/n05cf007de03d",
+    "https://note.com/hirokimiyano/n/n1abc1cc4581a"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -197,11 +197,11 @@
     "https://www.software-plaza.com/column/%E8%AA%A4%E7%94%A8%E3%81%95%E3%82%8C%E3%81%8C%E3%81%A1%E3%81%AA%E7%B5%B1%E8%A8%88%E7%94%A8%E8%AA%9E/",
     "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
     "https://www.ipa.go.jp/digital/data/tbl5kb0000009rf0-att/data_literacy_guidebook_lesson_2-2.pdf",
-    "https://note.com/shiny_oxalis335/n/n9e02ee8daecc",
+    "https://note.com/kact_okinawa/n/n53e7da01b988",
     "https://note.com/yri_healthtech/n/n4f15ac549754"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -209,56 +209,16 @@
   {
    "query": "データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説 やり方",
    "results": [
-    "https://www.youtube.com/watch?v=2EUBcSHpeqE",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
     "https://data.wingarc.com/statistical-terms-31007",
+    "https://www.acams.org/ja/training/webinars/afc-in-practice-tbml-101-reading-trade-documents-for-red-flags",
     "https://metricgate.com/blogs/ja/teaching-descriptive-statistics/",
     "https://note.com/celestia1212/n/n55edf5b61cf8",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://www.ipa.go.jp/digital/data/tbl5kb0000009rf0-att/data_literacy_guidebook_lesson_2-2.pdf",
     "https://www.youtube.com/watch?v=kZbckHob50g",
-    "https://www.musasinokobetu.com/14943/hsj-28-exam-info-strategy/",
-    "https://blog.truestar.co.jp/exploratory/20210827/47128/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説 事例",
-   "results": [
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "http://www.chokkan.org/publication/okazaki_ieice2016_datajournalism.pdf",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://www.ohmae.ac.jp/mbaswitch/news-sources-comparison/",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://www.jams.media/wp/wp-content/uploads/2022/04/2022spr_yoshisyu.pdf",
-    "https://doi.org/10.15017/2740986",
-    "https://www.software-plaza.com/column/%E8%AA%A4%E7%94%A8%E3%81%95%E3%82%8C%E3%81%8C%E3%81%A1%E3%81%AA%E7%B5%B1%E8%A8%88%E7%94%A8%E8%AA%9E/",
-    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/d8a6a6e8-3a99-40e7-a4cb-f55f5a7bc7c6/download",
-    "https://blog.truestar.co.jp/exploratory/20210827/47128/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "common data journalism mistakes averages totals denominators",
-   "results": [
-    "https://gijn.org/stories/10-common-mistakes-data-journalism/",
-    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
-    "https://bookdown.org/profrobwells/bookdown-demo/introduction-to-data-analysis.html",
-    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
-    "https://www.researchgate.net/publication/279998503_The_state_of_data_and_statistics_in_journalism_and_journalism_education_Issues_and_debates",
-    "https://americanpressinstitute.org/data-reporting-common-mistakes/",
-    "https://carmen-aguilar-garcia.medium.com/statistics-for-journalists-what-experts-think-we-should-learn-to-work-with-numbers-a3d6a2e8b562",
-    "https://mediahelpingmedia.org/advanced/data-journalism-glossary/",
-    "https://www.reddit.com/r/Journalism/comments/wf2mcz/how_common_are_such_rudimentary_math_errors_in/",
-    "https://statisticsfundamentals.com/blog/study-tips/common-statistics-mistakes/"
+    "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
+    "https://www.ipa.go.jp/digital/data/tbl5kb0000009rf0-att/data_literacy_guidebook_lesson_2-2.pdf",
+    "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
+    "https://blog.truestar.co.jp/exploratory/20210827/47128/",
+    "https://wakara.co.jp/mathlog/20260304"
    ],
    "engines": [
     "ddgs:google",
@@ -267,21 +227,61 @@
    "n_hits": 14
   },
   {
+   "query": "データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説 事例",
+   "results": [
+    "https://data.wingarc.com/statistical-terms-31007",
+    "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
+    "https://www.software-plaza.com/column/%E8%AA%A4%E7%94%A8%E3%81%95%E3%82%8C%E3%81%8C%E3%81%A1%E3%81%AA%E7%B5%B1%E8%A8%88%E7%94%A8%E8%AA%9E/",
+    "https://note.com/celestia1212/n/n55edf5b61cf8",
+    "https://www.ipa.go.jp/digital/data/tbl5kb0000009rf0-att/data_literacy_guidebook_lesson_2-2.pdf",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/66-1-all.pdf",
+    "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
+    "https://kisuki-e.esnet.ed.jp/json/blogs/saveLikeJson/1/67/3701",
+    "https://www.soumu.go.jp/main_content/000607858.pdf",
+    "https://blog.truestar.co.jp/exploratory/20210827/47128/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "common data journalism mistakes averages totals denominators",
+   "results": [
+    "https://gijn.org/stories/10-common-mistakes-data-journalism/",
+    "https://bookdown.org/profrobwells/bookdown-demo/introduction-to-data-analysis.html",
+    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
+    "https://onlinejournalismblog.com/2014/03/13/i-dont-do-maths-how-j-schools-teach-statistics-to-journalists/",
+    "https://www.researchgate.net/publication/279998503_The_state_of_data_and_statistics_in_journalism_and_journalism_education_Issues_and_debates",
+    "https://www.reddit.com/r/Journalism/comments/wf2mcz/how_common_are_such_rudimentary_math_errors_in/",
+    "https://libguides.csun.edu/journalism/statistics",
+    "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
+    "https://statisticsbyjim.com/basics/when-the-mean-misleads-statistics/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "site:note.com データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説",
    "results": [
+    "https://note.com/kubinashi_ai/n/na2e7ad97504a",
     "https://note.com/reading_monkey/n/n071245058836",
     "https://note.com/naruhiko_007/n/ndcf3dfc64fda",
     "https://note.com/kagawatomo/n/n2458806c89fa",
     "https://note.com/kagawatomo/n/nef810f30ed2d",
     "https://note.com/bizgram/n/n9a587c22ec50",
+    "https://note.com/kagawatomo/n/n802f5e82b9d1",
     "https://note.com/reading_monkey/n/n25d5d0905a6c",
     "https://note.com/hidetoshi_h_/n/n11c759a9ea2b",
-    "https://note.com/kagawatomo/n/n802f5e82b9d1",
-    "https://note.com/hirokimiyano/n/n37d476019521",
     "https://note.com/kagawatomo/n/n91a5d2782c98"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -289,104 +289,118 @@
   {
    "query": "site:x.com データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説",
    "results": [
+    "https://x.com/BuckeyeTechDoc/status/1993972179239882935",
     "https://x.com/KagawaTomo/article/2112667220111401391",
     "https://x.com/i/status/2097808992601014755",
+    "https://x.com/BotKmgi/status/1298938367346794496",
     "https://x.com/covidacc",
     "https://x.com/takumi_deveblog/status/2111343954419417174",
     "https://x.com/takashi_hatai/status/2090066374265831904",
-    "https://x.com/cractyo/status/2109762250424885269",
     "https://x.com/TORicky_JPN/status/2062739825392758992",
-    "https://x.com/tak_ru_mon55/status/2109854628510880179",
-    "https://x.com/twins_eclipse/status/2124347764096242064",
+    "https://x.com/cractyo/status/2109762250424885269",
     "https://x.com/triangle_chain/status/2123198748801278448"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 12
   },
   {
    "query": "site:linkedin.com データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説",
    "results": [
-    "https://www.facebook.com/yumehome/posts/よくニュースなどで出てくる数字基本的に分母と比較が無い数字って何の意味もない見てる人をある一定の方向に誘導したい場合分母や比較は絶対にしませんバレるから笑新型コ/4795976150415724/",
-    "https://www.facebook.com/imakarasuugaku/videos/この動画では代表値①-平均と中央値統計学をやさしく解説の内容を-notebooklm-を使ってわかりやすくダイジェストでご紹介しますaiはたまに日本語を間違える/1391052656003206/",
-    "https://www.facebook.com/AYMDS.JP/posts/第25報の投稿において一部集計値の誤りが御座いましたお詫びして訂正させて頂きます今回の調査では医師のメンタルヘルスの状態について日本版精神健康調査票genera/697342731061348/",
-    "https://www.facebook.com/NewsweekJAPAN/posts/現代的なデータ報道のニュース体験は読むから体験するに変わっていく-by-荻原和樹google-news-lab-ティーチングフェロー-新型コロナ禍で普及したデー/930843602377647/",
-    "https://www.facebook.com/JMPjpn/videos/jp_1pager_0205mp4/492948474950207/",
-    "https://www.facebook.com/otonasutore/videos/計算をするとき分子と分母にそれぞれどっちの数を入れればよいか分からなくなることありますか動画で紹介しているように基準とする数を分母にして対象とする数を分子に置く/874150167410187/",
-    "https://www.facebook.com/best.biostatistics/posts/論文でよく見る最小二乗平均-lsmeanこれただの平均値と何が違うか説明できますか-実はこれ交絡因子の影響を消し去りグループ間の真の差を暴く魔法の指標なんですそ/1369404434643192/"
+    "https://jp.linkedin.com/pulse/quest-denominators-peter-worthington-eyre-dmymc?tl=ja",
+    "https://jp.linkedin.com/posts/dhbr_データの読解力を高めるたった一つの方法-分母に注目するだけで意思決定の質が変-activity-7361139755545190401-yCAa",
+    "https://www.linkedin.com/posts/toshiyuki-shimono-17a90323_一昨日東京都庁展望台で集団接種を受けたときにもらった紙書いてある割合のパーセント-activity-6956535054000947200-prUk",
+    "https://www.linkedin.com/posts/thibault-fondere_平均値は真実を語るのか-平均するとです-データ分析ではよく聞くフレーズ-activity-7313387269292232704-ByG_",
+    "https://jp.linkedin.com/pulse/分布データが示す平均値という幻想-michio-okazaki-k3w2c",
+    "https://jp.linkedin.com/posts/宏徳-高木-69a109108_分析してだけでは平均と件数しか返ってこない-売上やアンケートのデータを-activity-7503604175545577472-ZRpn",
+    "https://jp.linkedin.com/posts/尊-河合-6b73aa1a5_テレアポで間違えがちなのがコール数を分母においてしまうこと-たとえば2000-activity-7496791857515913216-v-Z3"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
-   "query": "データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説 note 社長",
+   "query": "site:facebook.com データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説",
    "results": [
-    "https://note.com/kubinashi_ai/n/na2e7ad97504a",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://note.com/kazukio/n/n6d006d6486c3",
-    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://note.com/strategy_shimura/n/n384ba5bc5984",
-    "https://note.com/yanabo/n/nb5b0e736eeb1",
-    "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/features/06-1-2/",
-    "https://www.soumu.go.jp/main_content/000951293.pdf",
-    "https://www.ohmae.ac.jp/mbaswitch/news-sources-comparison/",
-    "https://note.com/yri_healthtech/n/n4f15ac549754"
+    "https://www.facebook.com/media/set/?set=a.786294468113156.1073741842.265511016858173&type=3",
+    "https://www.facebook.com/groups/datajournalism.jp/",
+    "https://www.facebook.com/HORIJUN/posts/%E3%81%8B%E3%81%AA%E3%82%8A%E8%AA%AD%E3%81%BE%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E6%B5%B7%E5%A4%96%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%AF%E7%89%B9%E3%81%AB%E6%96%AD%E7%89%87%E7%9A%84%E3%81%AA%E6%83%85%E5%A0%B1%E5%8F%97%E4%BF%A1%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%8C%E3%81%A1%E6%99%82%E7%B3%BB%E5%88%97%E3%81%AB%E6%B2%BF%E3%81%A3%E3%81%A6%E4%BC%9A%E8%A6%8B%E3%81%A7%E3%81%AE%E7%99%BA%E8%A8%80%E3%82%92%E6%95%B4%E7%90%86%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E8%A8%80%E8%91%89%E3%81%AE%E4%B8%80%E3%81%A4%E4%B8%80%E3%81%A4%E3%82%92%E6%8B%BE%E3%81%86%E3%81%A8%E8%A6%8B%E3%81%88%E3%81%A6%E3%81%8F%E3%82%8B%E3%82%82%E3%81%AE%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E5%94%AF%E4%B8%80%E3%81%AE%E5%90%8C/10234729948649365/",
+    "https://www.facebook.com/groups/677453900734174/posts/1566753031804252/",
+    "https://www.facebook.com/gaku.hashimoto.3/posts/5%E6%9C%8810%E6%97%A5%E5%A4%95%E6%96%B9%E8%BF%BD%E8%A8%98-%E3%81%93%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AB%E9%96%A2%E3%81%97%E4%B8%8A%E8%A5%BF%E5%85%85%E5%AD%90%E6%95%99%E6%8E%88%E3%82%88%E3%82%8A%E4%B8%8B%E8%A8%98%E7%AD%89%E3%81%AE%E3%83%84%E3%82%A4%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A6%E3%81%94%E6%8C%87%E6%91%98%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%82%8C%E3%82%92%E5%8F%97%E3%81%91%E8%A9%B2%E5%BD%93%E3%81%99%E3%82%8B%E9%83%A8%E5%88%86%E3%81%AB%E5%86%85%E3%81%AE%E6%96%87%E7%AB%A0%E3%82%92%E8%BF%BD%E8%A8%98%E3%81%99%E3%82%8B%E5%BD%A2%E3%81%A7%E8%A8%82%E6%AD%A3%E3%82%92%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%B8%8A/1944583782282857/",
+    "https://www.facebook.com/100093347984806/posts/%E9%96%93%E9%81%95%E3%81%84%E3%81%AA%E3%81%84/1026550773799846/",
+    "https://www.facebook.com/groups/1476167192667519/posts/4646355092315364/",
+    "https://www.facebook.com/yumehome/posts/よくニュースなどで出てくる数字基本的に分母と比較が無い数字って何の意味もない見てる人をある一定の方向に誘導したい場合分母や比較は絶対にしませんバレるから笑新型コ/4795976150415724/",
+    "https://www.facebook.com/imakarasuugaku/videos/この動画では代表値①-平均と中央値統計学をやさしく解説の内容を-notebooklm-を使ってわかりやすくダイジェストでご紹介しますaiはたまに日本語を間違える/1391052656003206/",
+    "https://www.facebook.com/AYMDS.JP/posts/第25報の投稿において一部集計値の誤りが御座いましたお詫びして訂正させて頂きます今回の調査では医師のメンタルヘルスの状態について日本版精神健康調査票genera/697342731061348/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 13
+  },
+  {
+   "query": "データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説 note 社長",
+   "results": [
+    "https://note.com/kubinashi_ai/n/na2e7ad97504a",
+    "https://note.com/strategy_shimura/n/n384ba5bc5984",
+    "https://note.com/yanabo/n/nb5b0e736eeb1",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://note.com/holy_raven5740/n/n15818dac422d",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://www.soumu.go.jp/main_content/000951293.pdf",
+    "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/features/06-1-2/",
+    "https://note.com/yri_healthtech/n/n4f15ac549754",
+    "https://data.wingarc.com/statistical-terms-31007"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説 X 投稿",
    "results": [
-    "https://x.com/ikedanoriyuki/status/1915062790659924393",
-    "https://www.gixo.jp/blog/12335/",
-    "https://data.wingarc.com/statistical-terms-31007",
-    "https://www.youtube.com/watch?v=3WPUgvA8x3I",
-    "https://note.com/celestia1212/n/n55edf5b61cf8",
-    "https://wakara.co.jp/mathlog/20201121",
-    "https://www.qualtrics.com/ja/node/358151/",
+    "https://jp.weforum.org/stories/industries-in-depth/seven-myths-of-the-social-media-age",
+    "https://www.ohmae.ac.jp/mbaswitch/news-sources-comparison/",
+    "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2023/data/html/program/pdf/E-004.pdf",
+    "https://zenn.dev/canly/articles/cbb0d3d9cc6072",
+    "https://www.nikkei.com/article/DGXMZO27869300Y8A300C1CR8000/",
+    "https://www.t.u-tokyo.ac.jp/press/pr2023-10-27-001",
+    "https://note.com/shioshio38/n/n75e61c87f7cd",
+    "https://x.com/masurakusuo/status/1997061870013030632",
     "https://blog.truestar.co.jp/exploratory/20210827/47128/",
-    "https://wakara.co.jp/mathlog/20260304",
     "https://www.software-plaza.com/column/誤用されがちな統計用語/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 15
   },
   {
    "query": "common data journalism mistakes averages totals denominators site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/average-youre-using-wrong-geometric-harmonic-means-data-mcnichol",
-    "https://www.linkedin.com/in/yuexin-zhang-yxz04",
-    "https://www.linkedin.com/in/leahbecerra",
-    "https://www.linkedin.com/in/matt-calder-11778b19",
-    "https://www.linkedin.com/top-content/science/science-journalism-insights/fact-checking-scientific-claims/",
-    "https://www.linkedin.com/in/meena-maharjan-aa6b34150",
-    "https://www.linkedin.com/in/tyler-layne-b085603",
-    "https://www.linkedin.com/in/xiang-li-3662531b3",
-    "https://in.linkedin.com/in/abhishekaswal",
-    "https://www.linkedin.com/in/raj--rishav"
+    "https://www.linkedin.com/top-content/writing/writing-annual-reports/common-reporting-mistakes/",
+    "https://www.linkedin.com/posts/sumonigupta_10-common-data-problems-and-how-to-fix-them-activity-7518663829136846848-F0lr",
+    "https://www.linkedin.com/top-content/technology/common-data-collection-mistakes/",
+    "https://www.linkedin.com/top-content/employee-experience/avoiding-common-professional-pitfalls/common-data-pitfalls-to-avoid/",
+    "https://www.linkedin.com/top-content/technology/common-data-collection-mistakes/common-data-literacy-mistakes-in-tech/",
+    "https://www.linkedin.com/pulse/5-common-data-storytelling-mistakes-leon-gordon-tlnzf",
+    "https://www.linkedin.com/advice/3/what-most-common-data-journalism-pitfalls-avoid-skills-journalism-vmswc",
+    "https://www.linkedin.com/posts/ellenclegg_lessons-learned-10-common-mistakes-in-data-activity-7192541676035264513-yMuV",
+    "https://www.linkedin.com/top-content/design/data-visualization-tips/mistakes-to-avoid-in-data-graph-projects/",
+    "https://www.linkedin.com/posts/poornachandra-kongara_data-analysis-explains-the-past-data-analytics-activity-7503423364263358464-XGZt"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {
@@ -397,6 +411,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 18,
+ "runs": 19,
  "first_researched_at": "2026-11-05T21:41:56.514499+00:00"
 }

@@ -1081,7 +1081,7 @@
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：13件／数字のある品目 14件（93%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - www.neo-career.co.jp と achievehr.jp：品目の重なり 2/3（67%）
   - marugotoinc.jp と www.three-count.jp：品目の重なり 2/3（67%）
-  - achievehr.jp と www.three-count.jp：品目の重なり 1/3（33%）
+  - www.three-count.jp と achievehr.jp：品目の重なり 1/3（33%）
   - www.neo-career.co.jp と www.three-count.jp：品目の重なり 1/4（25%）
   - marugotoinc.jp と achievehr.jp：品目の重なり 1/4（25%）
 

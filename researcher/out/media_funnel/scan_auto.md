@@ -864,8 +864,8 @@
   - note.com と 調査会社：品目の重なり 5/11（45%）
   - note.com と www.youtube.com：品目の重なり 3/12（25%）
   - 調査会社 と www.shopowner-support.net：品目の重なり 2/9（22%）
-  - www.youtube.com と shachomeikan.jp：品目の重なり 1/6（17%）
-  - www.shopowner-support.net と shachomeikan.jp：品目の重なり 1/6（17%）
+  - note.com と ja.wikipedia.org：品目の重なり 2/10（20%）
+  - www.youtube.com と ja.wikipedia.org：品目の重なり 1/6（17%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - AI-SCHOLAR｜規模［不明］

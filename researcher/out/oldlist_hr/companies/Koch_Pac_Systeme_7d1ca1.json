@@ -1,0 +1,842 @@
+{
+ "name": "Koch Pac-Systeme",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T20:52:24.263514+00:00",
+ "official_url": "https://www.koch-pac-systeme.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Packaging Solutions for Consumer Products",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Product & Packaging Competence Center (PCC)",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated Turnkey Solutions along your entire process chain.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "KOCH is your partner when requirements need to become reliable and holistic solutions. We combine product and packaging development with consulting, engineering, and the implementation of complete turnkey lines, enabling assembly, filling, packaging, and logistics to be aligned as seamlessly as possible.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "This way, an idea becomes a consistent and feasible process chain designed for current production requirements and adaptable to new demands through modular extensions. Supplemented by Service and Digital Solutions, we support availability, transparency, and the ongoing development of your production.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Products, materials and processes vary from market to market. KOCH develops machine and line concepts tailored to these requirements.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible packaging solutions for different products, formats and materials.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise packaging processes for sensitive products and demanding applications.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Technologies based on standardized machines – supporting rapid implementation and efficient processes.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging, assembly, and process modules that are precisely tailored to your line and support a high degree of flexibility.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Individually developed machines and complete process modules – for special requirements, formats, and products.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "From the requirement to a reliable concept, clearly structured and practically implementable.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital support and global service capabilities supporting transparency, availability, and process optimization.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Team Lead Tool Design Healthcare Products",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We support precise, GMP-compliant processes for your healthcare products. Use the form – we are happy to assist you.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Internationally operating machine manufacturer and consulting partner for turnkey solutions, from assembly to filling to packaging, in the consumer products, healthcare, and contact lens industries.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "to climate protection",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "KOCH Product and Packaging Competence Center (PCC)",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Development of a plastic-free packaging solution with an exceptionally slim pack profile (<10 mm including inlay)",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "very good, we have repeatedly implemented great projects together, and the latest project will further deepen our collaboration and usher in a transformation in the packaging of oral hygiene products.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "HP Multi Jet Fusionテ ク ノ ロ ジーの詳細は こ ち らhp.com/go/3DPrint",
+    "url": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/printers/3d-printers/casestudy/tmb_koch_pac_systeme.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Air Freshener Production and Packaging",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Your product in the best hands",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Air fresheners are no longer just traditional consumer products. Fragrance, design, and evolving packaging requirements are becoming increasingly important, alongside new technologies.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH considers the product, packaging and production process together and develops solutions that operate reliably, are scalable and leave room for future product generations.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "increasing product and packaging variety",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "high demands on dosing accuracy and process reliability",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "New product concepts are changing the requirements placed on materials, processes and packaging. It is therefore essential to align all process steps at an early stage.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH takes a holistic approach to supporting your product. From the first product and packaging concept through assembly and filling to primary, secondary and tertiary packaging, we consider the entire process chain as one connected system.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Different product variants, sales channels and retail and e-commerce requirements are included in the planning process. The result is a solution that operates reliably in daily production, is scalable and leaves room for future developments.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Tailored solutions to support efficient production",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "How is the global air freshener market evolving? What requirements must products, design, manufacturing and packaging meet?",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We analyze your requirements and develop the optimal solution for your product. By harmonizing product, packaging, and production, we create efficient, scalable, flexible, and future-ready concepts.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "1. Product and packaging development",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We evaluate product and packaging designs, test materials and develop prototypes tailored to your product and designed for efficient machine processing.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Product and packaging analysis",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Prototype development",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "2. Product assembly and filling",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We develop flexible automation solutions for assembly and filling. Precise process control, integrated inspection and reliable labeling create the basis for reproducible quality.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precise dosing and filling",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Product packaging and logistics",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We implement complete packaging processes from primary to tertiary packaging. Product protection, user experience, product variety and the requirements of different sales channels are considered throughout the process.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The air freshener market demands intelligent production solutions. New regulations, increasing product diversity, the shift toward e-commerce, ATEX requirements and the growing trend toward electric diffusers and refill systems present manufacturers with complex challenges.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our modular turnkey lines combine format flexibility, precise dosing technology and energy-efficient processes into a fully integrated production system. From assembly and filling through to packaging.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Air freshener production requirements differ depending on the product, format and market. Selected projects show the results that can be achieved with tailored concepts.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A modular high-speed line processes up to 360 refill bottles per minute and supports fast format changeovers.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Production Routings from 3D CAD Models",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Project Cost Controlling",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Carbon Footprint",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "classmate PLAN, for example, automatically generates the work sequences for subsequent production from CAD models",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "and assigns costs to them: “We can prepare more accurate quotations, run through different material or design variants and estimate the expected manufacturing or procurement costs more accurately,” explains Hartmut Kalmbach, Head of Procurement. “This has allowed us to make significant progress towards leaner, more flexible and efficient product development.”",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "“simus systems had the mechanical engineering expertise we were looking for, a wealth of experience in classification projects and finally a template so that we didn’t have to start from scratch with the structuring,”",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Marc Oesterle – Member of the Business Processes and Applications team",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Professional classification and data preparation",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "“With a batch size of one, which is frequent in the specialised machinery sector, calculating component costs is especially difficult. classmate PLAN gives us a very accurate view of what a component costs us and at what price we can sell it,”",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.simus-systems.com/wp-content/uploads/2023/10/KOCH-Pac-Systeme-Corporate-Headquarters.jpg",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.simus-systems.com/wp-content/uploads/2025/12/LOGO-simus-systems-SVG_.svg",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Production Routings from CAD Models",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Individual privacy preferences",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "History of your privacy settings",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Internationally operating machine manufacturer and consulting partner for turnkey solutions, from assembly to filling to packaging, in the consumer products, healthcare, and contact lens industries.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "What manufacturers need to address:",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "How is the global air freshener market evolving? What requirements must products, design, manufacturing and packaging meet?",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The air freshener market demands intelligent production solutions. New regulations, increasing product diversity, the shift toward e-commerce, ATEX requirements and the growing trend toward electric diffusers and refill systems present manufacturers with complex challenges.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A targeted upgrade increased the output of an existing production line to up to 180 packages per minute, without the need to invest in a new machine.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Why are the requirements for manufacturing and packaging air freshener products becoming increasingly complex?",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "How does KOCH support manufacturers in meeting the PPWR and other sustainability goals?",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Why is flexibility important in the manufacturing and packaging of air freshener products?",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Success Story KOCH Pac-Systeme: Data empowerment in machinery manufacturing",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "and assigns costs to them: “We can prepare more accurate quotations, run through different material or design variants and estimate the expected manufacturing or procurement costs more accurately,” explains Hartmut Kalmbach, Head of Procurement. “This has allowed us to make significant progress towards leaner, more flexible and efficient product development.”",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "says Marc Oesterle. Marc Oesterle relies gladly on the expertise and communication skills of simus systems consultants when it comes to classification or manufacturing costs: “We have a strong relationship based on partnership and have no hesitation in recommending simus systems without reservation”.",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "400 employees",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Around one in seven of the company’s some 450 employees work in development and design, and have long been supported by modern IT systems. In addition to the Solid Works 3D CAD system and a PLM solution, modules from the simus classmate software suite from simus systems have also been integrated since 2014.",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "HP 3Dプ リ ン テ ィ ン グお客様導入事例 | KOCH Pac-Systeme",
+    "url": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/printers/3d-printers/casestudy/tmb_koch_pac_systeme.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KOCH Pac-Systeme – Turnkey packaging solutions — KOCH Pac-Systeme develops integrated turnkey packaging lines for consumer goods, healthcare, and contact lenses. With over 50 years of experience in blister packaging machines, modular lines, and comprehensive process chain consulting.",
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme HPの3Dプリンティング技術を活用しカスタマイズ機械... — KOCH Pac-Systeme HPの3Dプリンティング技術を活用し カスタマイズ機械の製造を革新 KOCH Pac-Systemは、ブリスターマシン、カートナー、包装ライン製造の世界的リーダーです。HP Multi Jet Fusionテクノロジーを活用し、従来の製造方法よりも軽量でコスト効率が高く、より複雑な3Dプリント部品を製造して ...",
+    "url": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/printers/3d-printers/casestudy/tmb_koch_pac_systeme.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme – Turnkey-Verpackungslösungen — KOCH Pac-Systeme entwickelt integrierte Turnkey-Verpackungslinien für Konsumgüter, Healthcare und Kontaktlinsen. Über 50 Jahre Erfahrung in Blistermaschinen, modularen Linien und ganzheitlicher Prozesskettenberatung.",
+    "url": "https://www.koch-pac-systeme.com/",
+    "pass": 3
+   },
+   {
+    "quote": "産業機械でのHP Jet Fusion活用事例 ( KOCH Pac-Systeme )（株式会社... — 産業機械でのHP Jet Fusion活用事例 ( KOCH Pac-Systeme )（株式会社日本HP）のカタログ無料ダウンロードページです。 ｜HP Jet Fusion 3Dプリンターの導入により、KOCH Pac-Systemeは設計の自由度と創造性が向上し、生産上の制限を大幅に軽減しました。",
+    "url": "https://www.aperza.com/catalog/page/10012508/80917/",
+    "pass": 3
+   },
+   {
+    "quote": "Air Freshener Production and Packaging — KOCH Pac-Systeme provides customized solutions covering the entire process chain for air freshener products. Its portfolio ranges from filling and assembly to final packaging. Depending on customer requirements, KOCH delivers either individual machines or complete turnkey production lines from a single source.",
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme GmbH | LinkedIn — KOCH Pac-Systeme is a strong brand and a proud member of the Uhlmann Group. Together with Uhlmann Pac-Systeme, Cremer Speciaalmachines, Wonder Packing Machinery, Goldfuß and Axito, we combine expertise in machinery, automation, services and digital solutions.",
+    "url": "https://jp.linkedin.com/company/koch-pac-systeme-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "References & Customer Projects – Packaging Solutions Worldwide — Reference projects from KOCH Pac-Systeme: Successful packaging solutions for renowned customers in consumer goods, healthcare, and contact lenses worldwide.",
+    "url": "https://www.koch-pac-systeme.com/en/references/all-references-at-a-glance/",
+    "pass": 3
+   },
+   {
+    "quote": "Success Story KOCH Pac-Systeme: Data empowerment in machinery ... — Oct 26, 2023 · As a manufacturer of special machines, KOCH Pac-Systeme is a leader in know-how when it comes to the development and implementation of modular customised blister machines and packaging lines. The company from the Black Forest in Germany relies on simus systems in order to achieve excellence in business processes aro",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Four times packaging competence: KOCH Pac-Systeme - interpack — Four times packaging competence: KOCH Pac-Systeme “Competent solutions for complex tasks“ – is the slogan of KOCH Pac-Systeme for interpack 2014. Versatile, individual, medical compliant, personal: these four core competencies are included in the offer of the special machine manufacturer for processing reliable packaging into rigid bl",
+    "url": "https://www.interpack.com/en/Media_News/Four_times_packaging_competence_KOCH_Pac-Systeme",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme - Crunchbase Company Profile & FundingKOCH Pac-Systeme - Overview, News & Similar companies ...KOCH Pac-Systeme GmbH Information - RocketReachKoch 2026 Company Profile: Valuation, Funding & Investors ...KOCH Pac-Systeme – Turnkey packaging solutionsKOCH Pac-Systeme Analysis & Market Share Overview | SimilarwebAbout KOCH Pac-Systeme – Packaging Expert for Over 50 Years ... — KOCH P",
+    "url": "https://www.crunchbase.com/organization/koch-pac-systeme",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme - Overview, News & Similar companies ... — View KOCH Pac-Systeme (www.koch-pac-systeme.com) location in Baden-Wuerttemberg, Germany , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/koch-pac-systeme-gmbh/353623884",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme GmbH Information - RocketReachKoch 2026 Company Profile: Valuation, Funding & Investors ...KOCH Pac-Systeme – Turnkey packaging solutionsKOCH Pac-Systeme Analysis & Market Share Overview | SimilarwebAbout KOCH Pac-Systeme – Packaging Expert for Over 50 Years ... — KOCH Pac-Systeme GmbH is an Industrial Machinery Manufacturing, Industrial Machinery & Equipment, and Blister packagin",
+    "url": "https://rocketreach.co/koch-pac-systeme-gmbh-profile_b5580b34f6730041",
+    "pass": 3
+   },
+   {
+    "quote": "Koch 2026 Company Profile: Valuation, Funding & Investors ...KOCH Pac-Systeme – Turnkey packaging solutionsKOCH Pac-Systeme Analysis & Market Share Overview | SimilarwebAbout KOCH Pac-Systeme – Packaging Expert for Over 50 Years ... — Mar 13, 2026 · Information on valuation, funding, cap tables, investors, and executives for Koch. Use the PitchBook Platform to explore the full profile. KOCH Pac-Sy",
+    "url": "https://pitchbook.com/profiles/company/64110-07",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@simus-systems.com",
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KOCH Pac-Systeme GmbH | LinkedIn KOCH Pac-Systeme is a strong brand and a proud member of the Uhlmann Group. Together with Uhlmann Pac-Systeme, Cremer Speciaalmachines, Wonder Packing Machinery, Goldfuß and Axito, we combine expertise in machinery, automation, services and digital solutions.",
+    "url": "https://in.linkedin.com/company/koch-pac-systeme-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme GmbH - LinkedIn KOCH Pac-Systeme GmbH | 11,443 followers on LinkedIn. For more than 50 years, KOCH Pac-Systeme has been developing innovative packaging and automation solutions for a wide range of industries. As ...",
+    "url": "https://www.linkedin.com/company/koch-pac-systeme-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme GmbH - 领英 KOCH Pac-Systeme GmbH | 在领英上有 11,449 位关注者。For more than 50 years, KOCH Pac-Systeme has been developing innovative packaging and automation solutions for a wide range of industries. As an internationally active machine manufacturer and turnkey partner, we support customers in the consumer goods, healthcare and contact lens industries with solutions precisely tailored to .",
+    "url": "https://cn.linkedin.com/company/koch-pac-systeme-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "KOCH Pac-Systeme GmbH: Jobs | LinkedIn KOCH Pac-Systeme GmbH | 11,307 followers on LinkedIn. For more than 50 years, KOCH Pac-Systeme has been developing innovative packaging and automation solutions for a wide range of industries. As an internationally active machine manufacturer and turnkey partner, we support customers in the consumer goods, healthcare and contact lens industries with solutions",
+    "url": "https://in.linkedin.com/company/koch-pac-systeme-gmbh/jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "KOCH Pac-Systeme GmbH | Pfalzgrafenweiler - Facebook55 years of engineering expertise... - KOCH Pac-Systeme GmbH ...The first trade show of the year... - KOCH Pac-Systeme GmbH ...Medical Technology Ireland 2026... - KOCH Pac-Systeme GmbH ...FACHPACK 2025 | Ready for PPWR?... - KOCH Pac-Systeme GmbH ...The modular machine KMO is a real showstopper ... - FacebookTechnological leadership in machine b",
+    "url": "https://www.facebook.com/KOCHPacSysteme/",
+    "pass": 3
+   },
+   {
+    "quote": "55 years of engineering expertise... - KOCH Pac-Systeme GmbH ... Jul 14, 2026 · 55 years of engineering expertise – shaping solutions for today’s challenges. KOCH’s journey reflects a clear evolution: From standalone machines to fully integrated turnkey solutions. With over...",
+    "url": "https://www.facebook.com/KOCHPacSysteme/posts/55-years-of-engineering-expertise-shaping-solutions-for-todays-challengeskochs-j/1717367803157380/",
+    "pass": 3
+   },
+   {
+    "quote": "The first trade show of the year... - KOCH Pac-Systeme GmbH ... Jan 21, 2026 · The first trade show of the year is here! We’re excited to reconnect with familiar faces and meet new contacts 🤝 📍 Visit us and Uhlmann Pac-Systemeover the next two days at Pharmapack Europe in Paris – hall 4, booth 4K40 Discover our sealing inspection KSI, ensuring top quality and safety by checking every seal precisel",
+    "url": "https://www.facebook.com/KOCHPacSysteme/posts/-the-first-trade-show-of-the-year-is-herewere-excited-to-reconnect-with-familiar/1552676106293218/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Technology Ireland 2026... - KOCH Pac-Systeme GmbH ... Sep 23, 2026 · KOCH Pac-Systeme GmbH 5d · Public 𝗧𝗵𝗮𝗻𝗸 𝘆𝗼𝘂, 𝗜𝗻𝗱𝗶𝗮, 𝗳𝗼𝗿 𝗮 𝗴𝗿𝗲𝗮𝘁 𝗲𝗻𝗱 𝘁𝗼 𝗼𝘂𝗿 𝟮𝟬𝟮𝟲 𝘁𝗿𝗮𝗱𝗲 𝘀𝗵𝗼𝘄 𝘀𝗲𝗮𝘀𝗼𝗻. CPHI & PMEC India in Greater Noida was the final stop of the KMO’s world premiere season.",
+    "url": "https://www.facebook.com/KOCHPacSysteme/posts/-medical-technology-ireland-2026-has-officially-begunour-team-is-on-site-in-galw/1788205142740312/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.koch-pac-systeme.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/printers/3d-printers/casestudy/tmb_koch_pac_systeme.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.aperza.com/catalog/page/10012508/80917/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-hub.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kochpac.com/sso/?relay_state_url=https%3A%2F%2Fkochpac.com%2F",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://air-freshener.koch-pac-systeme.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.interpack.com/en/Media_News/Four_times_packaging_competence_KOCH_Pac-Systeme",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exagrid.com/reseller-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/koch-pac-systeme",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/koch-pac-systeme-gmbh/353623884",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/koch-pac-systeme-gmbh-profile_b5580b34f6730041",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/64110-07",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://in.linkedin.com/company/koch-pac-systeme-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/koch-pac-systeme-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/koch-pac-systeme-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/koch-pac-systeme-gmbh/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KOCHPacSysteme/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KOCHPacSysteme/posts/55-years-of-engineering-expertise-shaping-solutions-for-todays-challengeskochs-j/1717367803157380/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KOCHPacSysteme/posts/-the-first-trade-show-of-the-year-is-herewere-excited-to-reconnect-with-familiar/1552676106293218/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KOCHPacSysteme/posts/-medical-technology-ireland-2026-has-officially-begunour-team-is-on-site-in-galw/1788205142740312/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Koch Pac-Systeme 日本 導入",
+   "results": [
+    "https://www.koch-pac-systeme.com/en/",
+    "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/printers/3d-printers/casestudy/tmb_koch_pac_systeme.pdf",
+    "https://www.koch-pac-systeme.com/",
+    "https://www.aperza.com/catalog/page/10012508/80917/",
+    "http://www.kochpac.com/",
+    "https://www.beckhoff.com/ja-jp/company/news/compact-machine-module-delivers-quick-software-supported-product-changeovers.html",
+    "http://imtcorp.co.jp/Koch+product.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koch Pac-Systeme 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://d-hub.jp/",
+    "https://www.msh-systems.com/partners/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koch Pac-Systeme Japan",
+   "results": [
+    "https://www.koch-pac-systeme.com/en/",
+    "https://www.koch-pac-systeme.com/",
+    "http://www.kochpac.com/",
+    "https://air-freshener.koch-pac-systeme.com/en/",
+    "https://jp.linkedin.com/company/koch-pac-systeme-gmbh",
+    "https://www.zahoransky.com/products/koch",
+    "http://imtcorp.co.jp/Koch+product.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koch Pac-Systeme manufacturing customer case study",
+   "results": [
+    "https://www.koch-pac-systeme.com/en/references/all-references-at-a-glance/",
+    "https://www.koch-pac-systeme.com/en/",
+    "https://www.simus-systems.com/en/2023/10/koch-pac-systeme-data-power-machinery-manufacturers/",
+    "https://www.interpack.com/en/Media_News/Four_times_packaging_competence_KOCH_Pac-Systeme",
+    "https://air-freshener.koch-pac-systeme.com/en/",
+    "https://www.compamed-tradefair.com/en/media-news/spheres-of-compamed-magazine/materials/packaging-machines-develop-and-build-customized-machines",
+    "https://www.linkedin.com/pulse/complete-process-built-around-product-koch-pac-systeme-gmbh-r5aae"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koch Pac-Systeme white label OR reseller OR partner program",
+   "results": [
+    "https://www.exagrid.com/reseller-partner-program/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.kodakalaris.com/en/partners",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partners.cloud.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koch Pac-Systeme founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/koch-pac-systeme",
+    "https://www.zoominfo.com/c/koch-pac-systeme-gmbh/353623884",
+    "https://rocketreach.co/koch-pac-systeme-gmbh-profile_b5580b34f6730041",
+    "https://pitchbook.com/profiles/company/64110-07",
+    "https://www.koch-pac-systeme.com/en/",
+    "https://www.similarweb.com/company/koch-pac-systeme.com/",
+    "https://www.koch-pac-systeme.com/en/company/about-koch/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Koch Pac-Systeme",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/gobonoto",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/46kyouko/n/n429c31a15ead",
+    "https://note.com/papasneo/n/nea1d1ab480c6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Koch Pac-Systeme",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Koch Pac-Systeme",
+   "results": [
+    "https://in.linkedin.com/company/koch-pac-systeme-gmbh",
+    "https://www.linkedin.com/company/koch-pac-systeme-gmbh",
+    "https://cn.linkedin.com/company/koch-pac-systeme-gmbh",
+    "https://in.linkedin.com/company/koch-pac-systeme-gmbh/jobs",
+    "https://www.linkedin.com/in/larry-eagan-484a6618",
+    "https://sg.linkedin.com/company/koch-pac-systeme-gmbh/jobs",
+    "https://de.linkedin.com/company/koch-pac-systeme-gmbh/jobs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Koch Pac-Systeme",
+   "results": [
+    "https://www.facebook.com/KOCHPacSysteme/",
+    "https://www.facebook.com/KOCHPacSysteme/posts/55-years-of-engineering-expertise-shaping-solutions-for-todays-challengeskochs-j/1717367803157380/",
+    "https://www.facebook.com/KOCHPacSysteme/posts/-the-first-trade-show-of-the-year-is-herewere-excited-to-reconnect-with-familiar/1552676106293218/",
+    "https://www.facebook.com/KOCHPacSysteme/posts/-medical-technology-ireland-2026-has-officially-begunour-team-is-on-site-in-galw/1788205142740312/",
+    "https://www.facebook.com/KOCHPacSysteme/posts/fachpack-2025-ready-for-ppwrjoin-koch-pac-systeme-gmbh-at-fachpack-in-nuremberg-/1383228616571302/",
+    "https://www.facebook.com/KOCHPacSysteme/videos/-the-modular-machine-kmo-is-a-real-showstopperat-our-trade-shows-we-are-currentl/1016249184599319/",
+    "https://www.facebook.com/KOCHPacSysteme/videos/technological-leadership-in-machine-building-at-koch-we-rely-on-innovation-and-p/940112028553182/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koch Pac-Systeme note 社長",
+   "results": [
+    "https://www.koch-pac-systeme.com/en/",
+    "https://www.koch-pac-systeme.com/en/imprint",
+    "https://www.theofficialboard.com/org-chart/koch-pac-systeme",
+    "http://www.kochpac.com/",
+    "https://de.linkedin.com/in/thomas-winkler-663776222",
+    "https://www.theofficialboard.com/biography/thomas-winkler-65gg6",
+    "https://jp.linkedin.com/company/koch-pac-systeme-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Koch Pac-Systeme X 投稿",
+   "results": [
+    "https://www.koch-pac-systeme.com/en/",
+    "https://www.koch-pac-systeme.com/",
+    "http://www.kochpac.com/",
+    "https://www.instagram.com/koch4future/",
+    "https://www.zahoransky.com/products/koch",
+    "https://www.wittenstein-group.com/int-en/success-stories/koch-pac-systeme",
+    "https://www.interpack.com/en/Media_News/Four_times_packaging_competence_KOCH_Pac-Systeme"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

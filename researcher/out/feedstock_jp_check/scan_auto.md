@@ -272,7 +272,7 @@
 - 延べ・二重計上・重複に触れた引用のある品目：0件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：11件／数字のある品目 21件（52%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - www.hubspot.jp と www.aspicjapan.org：品目の重なり 1/1（100%）
-  - www.hubspot.jp と ferret-one.com：品目の重なり 1/1（100%）
+  - ferret-one.com と www.hubspot.jp：品目の重なり 1/1（100%）
   - ferret-one.com と www.aspicjapan.org：品目の重なり 1/1（100%）
   - www.voxelmatters.com と www.hubspot.jp：品目の重なり 0/3（0%）
   - www.voxelmatters.com と www.aspicjapan.org：品目の重なり 0/3（0%）

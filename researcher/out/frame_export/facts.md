@@ -3873,6 +3873,9 @@
   - 「などの開発をリードする企業や、原料であるヨウ素を扱う」（https://www.eco-hatsu.com/faq/56/）
   - 「2025年の事業化を目指す企業もあり、2030年代には本格的な普及が期待される」（https://www.eco-hatsu.com/faq/56/）
 - 顧客の顧客（発注元が求めること）：
+  - 「同時に、まずは耐久性の要求が比較的低いモバイル機器の電源や、特定の建築材料と組み合わせた形での限定的な市場投入が始まる可能性もあります」（https://panerou.com/helpful_information/news/20874/）
+  - 「特に、ZEB（ネット・ゼロ・エネルギー・ビル）の普及や工場の脱炭素化ニーズの高まりが、市場拡大の大きな追い風となります」（https://panerou.com/helpful_information/news/20874/）
+  - 「経済安全保障上のリスクが少ない脱炭素電源として期待が大きい」（https://www.yomiuri.co.jp/economy/20261007-GYT1T00361/）
   - 「脱炭素電源が日本の経済成長や産業競争力を左右、経済産業省」（https://sgforum.impress.co.jp/article/5857）
   - 「日本発の脱炭素技術であり、再生可能エネルギー拡大の切り札として注目を浴びている技術がある」（https://www.mri.co.jp/knowledge/column/20260316.html）
   - 「太陽光発電を中心とした再生可能エネルギー分野において、政策提言から民間企業の脱炭素ビジネスに係るコンサルティングまで幅広く対応しています」（https://www.mri.co.jp/knowledge/column/20260316.html）
@@ -3885,25 +3888,22 @@
   - 「福岡市との「脱炭素社会の実現に向けた連携協定」の締結について」（https://www.sekisuichemical.com/news/psc/）
   - 「「持続可能な取り組みに関する表彰（脱炭素部門）」で表彰されました」（https://www.sekisuichemical.com/news/psc/）
   - 「例えば、自治体が所有する建物の屋根に太陽光発電を設置し、地域の電力需要に対応したり、工場の壁面やEVバスの屋根に設置して事業の脱炭素化を促進したりするなど、活用の幅がより広がって来るでしょう」（https://www.mitsui.com/solution/contents/solutions/469）
-  - 「脱炭素・カーボンニュートラル担当者必読の最新記事やイベント情報を毎月1〜2回お届けしています」（https://www.mitsui.com/solution/contents/solutions/469）
-  - 「本ガイドラインでは、ペロブスカイト太陽電池、カルコパイライト太陽電池（CIS太陽電池）、薄型結晶シリコン太陽電池などのフレキシブル太陽電池について、安全・信頼性を考慮した上で導入を進める観点から、太陽光発電設備の構造や電気に関する設計・施工の要求事項について、建築、電気などの各分野で注意すべき事項を文献などから取りまとめました」（https://www.nedo.go.jp/news/press/AA5_101922.html）
-  - 「さらに、2022年2月のロシアによるウクライナ侵略以降、エネルギー安定供給の確保が世界的に大きな課題となる中、GX（グリーントランスフォーメーション）を通じて脱炭素、エネルギー安定供給、経済成長の三つを同時に実現するべく、2023年2月に「GX実現に向けた基本方針」が閣議決定され、改めて再生可能エネルギーの重要性が強調されています」（https://www.nedo.go.jp/news/press/AA5_101922.html）
 - 顧客の競合（奪いに来る側）：
+  - 「ホンダやデンソーが挑む、走行中給電は勝ち筋か EVの中国依存に風穴」（https://www.nikkei.com/article/DGXZQOUA23AGY0T21C26A0000000/）
+  - 「カナデビア、欧州子会社を武器に海外攻略 英国のごみ焼却で急成長」（https://www.nikkei.com/article/DGXZQOUA23AGY0T21C26A0000000/）
+  - 「また、主原料であるヨウ素や鉛は、シリコン系で使われる希少金属に比べて資源量が豊富で安価に入手できるため、資源の制約を受けにくい点も将来的な大量生産に向けた強みとなります」（https://panerou.com/helpful_information/news/20874/）
+  - 「しかし近年、実用化・量産化のフェーズでは、国家的な支援を受けた中国企業などが猛追しています」（https://panerou.com/helpful_information/news/20874/）
+  - 「このような国際競争の中で日本企業が勝ち抜くためには、単なる価格競争に陥るのではなく、技術的な優位性を活かす戦略が求められます」（https://panerou.com/helpful_information/news/20874/）
+  - 「ホンダやデンソーが挑む、走行中給電は勝ち筋か EVの中国依存に風穴」（https://www.nikkei.com/article/DGXZQOUA1779L0X10C26A2000000/）
+  - 「カナデビア、欧州子会社を武器に海外攻略 英国のごみ焼却で急成長」（https://www.nikkei.com/article/DGXZQOUA1779L0X10C26A2000000/）
+  - 「向、一部市場が競合する薄型シリコン太陽電池の動向など、政策支援を実施する前提となる状況を絶えず注視し、目標や」（https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/009_00_03.pdf）
+  - 「に、主な原料であるヨウ素は、我が国が世界シェアの約30%を占めるなど、再エネ導入拡大や強靱なエネルギー供給構造の実現にもつ」（https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/009_00_03.pdf）
+  - 「(中国) 2端子 34.6% 1cm2 ペロブスカイト/シリコンのタンデム型で世界最高効率を達成」（https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/009_00_03.pdf）
   - 「当初の価格は高価かもしれませんが、大量生産が進むにつれてシリコン系太陽電池よりも安価になると期待されています」（https://www.eco-hatsu.com/faq/56/）
   - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUA23AGY0T21C26A0000000/）
   - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUA23AGY0T21C26A0000000/）
   - 「また、海外との競合についてはどうか」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
   - 「中国メーカーなどがかなり出てきていると思うが、海外に展開した時には勝負になるのか」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「（加藤）日本でも経済安全保障の観点から、ヨウ素が原料であるペロブスカイトの重要性は増しているが、海外においても、中国製のシリコンパネルが市場を独占しているのを阻止したい、特に欧米での関心は非常に高いであろうと認識している」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「有機ELと類似のチャレンジであるとして、現在、材料費が圧倒的に安価であるはずの有機ELパネルがあまり普及していないのは、RtoRの真空プロセスを扱うことの難易度が高く、コストダウンが困難であるからと理解している」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「（加藤）一番の違いは、シリコン型太陽電池は原料の大半を中国に依存していたというところ」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「原料を輸入する必要があり、原料を持っている中国の圧倒的なコスト競争力に劣後したというのが大きい」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「11月の米国雇用統計、就業者数6千人減 市場予想を大きく下回る」（https://www.asahi.com/articles/ASV8X20RCV8XUTFL00NM.html）
-  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUA1779L0X10C26A2000000/）
-  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUA1779L0X10C26A2000000/）
-  - 「ＲＳ Ｔｅｃｈｎｏｌｏｇｉｅｓ中国子会社、主に株式でウェーハメーカー2社完全子会社化の条件決議」（https://tokyobrief.com/jp/articles/nedo-perovskite-solar-training-course-rato-university-of-tokyo）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC299P00Z20C26A9000000/）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUA1779L0X10C26A2000000/）
 - 自社の競合（商社・代理店・仲介）：
   - 「バフェット氏死去、伊藤忠が「経営の師」と悼む商社投資の遺産と課題」（https://research.nicoxz.com/articles/china-perovskite-solar-cell-mass-production）
   - 「バークシャーが日本の5大商社を長期保有した理由、円建て調達が生んだ投資構造、東京海上との提携、グレッグ・アベル体制で変わる点を整理し、日本企業に残した資本配分と統治の課題、今後の後継経営の焦点を詳細に読み解く」（https://research.nicoxz.com/articles/china-perovskite-solar-cell-mass-production）
@@ -3921,6 +3921,10 @@
   - 「既存のシリコン型に発電層を重ねるタンデム型などのGCL製品を輸入販売するコシダテック（東京）には、国内から、シリコン型との比較で優位性を探るなどの問い合わせが相次いだ」（https://japan-forward.com/ja/race-flexible-perovskite-solar-cells-mass-production/）
   - 「販売会社や商社も、結晶シリコンとペロブスカイトを用途に応じて組み合わせる提案力が競争力になるだろう」（https://solarjournal.jp/news/67839/）
 - 政治（法・予算・規制）：
+  - 「ただ、ユーザーに対する政府の補助がある程度期待できると想定しており、それを利用しながら、シリコンと同等程度の価格で、ペロブスカイトの質の高さで選択していただけるかたちをつくっていくのが、28年のイメージととらえている」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
+  - 「（上脇）導入の初期、政府によるユーザー補助をある程度期待しながらになると、公共施設や、防衛拠点などが一つのターゲットになってくる」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
+  - 「経済産業書の補助でも装置に対する補助金などがついていると思うが、外から購入してくるものはどういうものがメインとして大きいのか」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
+  - 「（加藤）日本でも経済安全保障の観点から、ヨウ素が原料であるペロブスカイトの重要性は増しているが、海外においても、中国製のシリコンパネルが市場を独占しているのを阻止したい、特に欧米での関心は非常に高いであろうと認識している」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
   - 「政府が描く普及ロードマップ（2030年～2040年）」（https://www.eco-hatsu.com/faq/56/）
   - 「日本政府もこの次世代技術に大きな期待を寄せています」（https://www.eco-hatsu.com/faq/56/）
   - 「Q2. 補助金は利用できますか？」（https://www.eco-hatsu.com/faq/56/）
@@ -3932,11 +3936,13 @@
   - 「杉並区に太陽光発電の補助金はある？東京都の補助金の仕組みと設置業者3選も紹介」（https://www.eco-hatsu.com/faq/56/）
   - 「【2026年最新】電気代補助金が1月から再開！冬の高騰に備える方法を解説」（https://www.eco-hatsu.com/faq/56/）
   - 「【2026年】全国の太陽光(蓄電池)の補助金はいくら？対象・申請方法を解説」（https://www.eco-hatsu.com/faq/56/）
-  - 「まだ広く市場に流通している段階ではありませんが、日本政府も国家戦略に位置づけて支援を強化しており、近い将来の実用化に向けた動きが加速しています」（https://enetech.co.jp/guide/perovskite-solar-cells/）
-  - 「クボタ、400億円枠の自社株買いを300億円で終了 米関税還付の不透明性を理由に」（https://tokyobrief.com/jp/articles/nedo-perovskite-solar-training-course-rato-university-of-tokyo）
-  - 「2023年11月現在はLNGなどの輸入価格が下落傾向にあり、政府も「電気・ガス価格激変緩和対策事業」として補助しているため落ち着いていますが、電気料金の上昇は今後も予想されます」（https://www.mitsui.com/solution/contents/solutions/469）
-  - 「太陽光発電システム単体での補助金は現在打ち切られていますが、蓄電池は補助金が継続されているなど、国や地方自治体のバックアップも利用できます」（https://www.mitsui.com/solution/contents/solutions/469）
 - 経済（規模・価格・為替）：
+  - 「ペロブスカイト太陽電池 2040年度には数百億円規模に｜実用化の時期・課題・将来性を解説 | ソエルク」（https://panerou.com/helpful_information/news/20874/）
+  - 「> ペロブスカイト太陽電池 2040年度には数百億円規模に｜実用化の時期・課題・将来性を解説」（https://panerou.com/helpful_information/news/20874/）
+  - 「ペロブスカイト太陽電池 2040年度には数百億円規模に｜実用化の時期・課題・将来性を解説」（https://panerou.com/helpful_information/news/20874/）
+  - 「2040年には国内で数百億円規模の市場へ成長する見込み」（https://panerou.com/helpful_information/news/20874/）
+  - 「複数の調査会社の予測を総合すると、ペロブスカイト太陽電池の国内市場は、2040年度には数百億円規模にまで成長する可能性があります」（https://panerou.com/helpful_information/news/20874/）
+  - 「IEAの2025年報告は、中国の太陽光発電業界における供給過剰と価格下落を指摘した」（https://arches-global.com/articles/archives/2135）
   - 「Q1. 家庭用はいつから導入できますか？価格は？」（https://www.eco-hatsu.com/faq/56/）
   - 「バルテス・ホールディングス、Lifebookを8億3330万円で買収で合意 業績連動で最大1億2000万円追加」（https://tokyobrief.com/jp/articles/nedo-perovskite-solar-training-course-rato-university-of-tokyo）
   - 「クオンタムソリューションズ、AI計算サービスの購入代金20％を支払完了も残額112億1000万円の資金手当ては未定」（https://tokyobrief.com/jp/articles/nedo-perovskite-solar-training-course-rato-university-of-tokyo）
@@ -3946,13 +3952,8 @@
   - 「生産ラインの今後の計画について、第1生産ライン100MWの投資額900億円から、第2ラインで430億円に減るのはなぜか」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
   - 「更に第3ラインでは600～800MWが、本当に1,800億円で済むのか」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
   - 「3,100億円超の投資額の内訳について補足をお願いしたい」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「（上脇）第1期には、建物の約250億円が入っている」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「第2ラインから第3ラインになるときに、生産能力増分と同様に投資額が第2ラインの430億円かける6とか、かける8とかにならないのはなぜか」（https://www.sekisuichemical.com/ir/event/other/2013192_50701.html）
-  - 「自治体側に4.4億円支払い命令 敦賀ごみ処分、差し戻し控訴審判決」（https://www.asahi.com/articles/ASV8X20RCV8XUTFL00NM.html）
-  - 「ペロブスカイト太陽電池について顧客から受けた質問・相談については「設置後の発電量の見込み」（53.8％）、「費用を回収できる年数」（51.9％）、「価格や工事にかかる費用」（48.1％）が多かった」（https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06201/?ST=msb）
-  - 「「全く示せなかった」「あまり示せなかった」「ある程度示せた」の回答者に示せなかった理由を聞いたところ「発電量を見込む前提値がないから」（50.7％）、「メーカーの資料が足りないから」（50.7％）、「製品の価格が定まっていないから」（43.8％）が上位に挙げられた」（https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06201/?ST=msb）
-  - 「ペロブスカイト太陽電池の提案を進めるのに必要と思うものについては「電気代削減額と回収年数の試算」（44.3％）、「今の太陽光との比較資料」（42.5％）、「製品の価格や工事費の相場情報」（35.8％）が挙げられた（」（https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06201/?ST=msb）
 - 社会（人・担い手）：
+  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUA23AGY0T21C26A0000000/）
   - 「11月の米国雇用統計、就業者数6千人減 市場予想を大きく下回る」（https://www.asahi.com/articles/ASV8X20RCV8XUTFL00NM.html）
   - 「奈良の山中に残る江戸時代の「おん祭」 後継者難で消えゆく神事相撲」（https://www.asahi.com/articles/ASV8X20RCV8XUTFL00NM.html）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC299P00Z20C26A9000000/）
@@ -3967,7 +3968,6 @@
   - 「電力が様々な市場で取引され、制度設計や監視の難易度が上がっており、専門性の高い外部人材の登用を求める声が出ている」（https://www.nikkei.com/article/DGXZQOUC291J80Z21C25A2000000/）
   - 「戦後復興を見据え建設業で注目のウクライナ留学生 語学力と高い専門性、雇用創出にも期待」（https://japan-forward.com/ja/race-flexible-perovskite-solar-cells-mass-production/）
   - 「施工の担い手育成を産業振興策として描けます」（https://digital-supporter.net/mirai-ai/17invest/perovskite.html）
-  - 「・人材：研究開発・設置施工に関わる人材不足」（https://digital-supporter.net/mirai-ai/17invest/perovskite.html）
 - 技術（新しい技術・実証）：
   - 「それが、次世代エネルギーの主役として世界中から注目を集める」（https://www.eco-hatsu.com/faq/56/）
   - 「であり、現在、国内外の多くの企業や研究機関が実用化に向けて開発競争を繰り広げています」（https://www.eco-hatsu.com/faq/56/）
@@ -3985,6 +3985,7 @@
   - 「といった大手企業がそれぞれの強みを活かして開発に取り組んでいます」（https://www.eco-hatsu.com/faq/56/）
   - 「などの開発をリードする企業や、原料であるヨウ素を扱う」（https://www.eco-hatsu.com/faq/56/）
 - 検索結果の抜粋：
+  - 「ペロブスカイト太陽電池 分科会 （ 2026 年度） — ペロブスカイト太陽電池 分科会 （ 2026 年度） 日本太陽光発電学会 https://j-pvs.jp > perovskite > perovskite2026」（https://j-pvs.jp/subcommittee/perovskite/perovskite2026.html）
   - 「ペロブスカイト太陽電池 とは？2025年実用化へ！メリット ... — ペロブスカイト太陽電池 とは？2025年実用化へ！メリット ... エコ発 https://www.eco-hatsu.com > ... > 太陽光発電の購入・設置」（https://www.eco-hatsu.com/faq/56/）
   - 「フィルム型 ペロブスカイト太陽電池 の新仕様 実証 実験開始 ... — フィルム型 ペロブスカイト太陽電池 の新仕様 実証 実験開始 ... sekisuichemical.com https://www.sekisuichemical.com > news > 2026」（https://www.sekisuichemical.com/news/2026/2013034_50671.html）
   - 「51％が「1年以内に ペロブスカイト太陽電池 を提案」と回答 — 51％が「1年以内に ペロブスカイト太陽電池 を提案」と回答 日経BP https://project.nikkeibp.co.jp > atcl > news」（https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06201/?ST=msb）
@@ -3999,7 +4000,6 @@
   - 「ペロブスカイト太陽電池 の社会実装に向けた動向 — ペロブスカイト太陽電池 の社会実装に向けた動向 一般財団法人新エネルギー財団 https://www.nef.or.jp > keyword > 20260930」（https://www.nef.or.jp/keyword/20260930.html）
   - 「Perovskite Solar Cells 2026 : Flexible PV and Scale-Up — Perovskite Solar Cells 2026 : Flexible PV and Scale-Up energyresourcesinsights.com https://www.energyresourcesinsights.com > ...」（https://www.energyresourcesinsights.com/energy-power-insights/perovskite-solar-cells-flexible-modules-commercialization-2026）
   - 「ペロブスカイト を3年待つと最大52万5000円の機会損失 ... - note — ペロブスカイト を3年待つと最大52万5000円の機会損失 ... - note note https://note.com > ビジネス > 収益化」（https://note.com/rikenenergy/n/n0809db2922de）
-  - 「蓄電所ビジネスや ペロブスカイト太陽電池 開発が活況 GX2026 ... — 蓄電所ビジネスや ペロブスカイト太陽電池 開発が活況 GX2026 ... 日本経済新聞 https://www.nikkei.com > article」（https://www.nikkei.com/article/DGXZQOUC291J80Z21C25A2000000/）
 
 ## 水電解装置（water electrolyzer）
 - 文脈：12 GX ②水素等
@@ -4020,54 +4020,57 @@
   - 「そうした中、多くのモラルハザードも生まれましたし、返済猶予後の倒産企業が生まれたように、必要以上な措置というのは決して企業のためになるとは言えないし、血税を投じているにかかわらず、中小企業施策が政府の目的とずれた方向に進んではいけないなというふうに思っています」（https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm）
   - 「維新は、産業構造の変化に対応するため、一定、企業の倒産とか撤退を許容した上で、再チャレンジとか被雇用者のリスキリングとか、そういう社会のセーフティーネットを整備しつつ雇用の流動化を高めていくということを重視する立場です」（https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm）
 - 顧客（金を払う側）：
-  - 「また、再生可能エネルギーの導入拡大に伴う電力の余剰問題を解決するため、P2G（Power-to-Gas）用途での水素需要が顕在化している」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「本調査レポートでは、水電解技術に係る研究成果や研究開発のトレンド、装置・部材メーカーの事業戦略を徹底調査するとともに、2035年までの水電解装置・部材市場の成長性を予測する」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「：本調査レポートでは、水電解技術・部材の開発トレンドや普及に向けた課題、参入企業の事業戦略を分析するとともに、2035 年までの世界市場規模を予測する」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「水電解装置の世界累積導入容量は2035年に300GWを超える見通し」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「水電解装置の方式別導入量推移、エリア別・用途別シェア」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「水電解装置・部材メーカーの動向（生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等）」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ｑ：水電解装置について、本資料ではどの期間の導入量の予測が掲載されていますか？」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ａ：方式別では2025年実績、2026～2030年予測、2035年予測の導入量（容量ベース）を掲載しています」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ａ：北米、欧州、中国、中東、インド、その他の区分で水電槽装置の導入量シェアを確認いただけます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ｑ：競合メーカーの情報はどの程度詳しく掲載されていますか？」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ａ：日本、米国、欧州を中心にとした主要メーカーの生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等を掲載しています」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「「第1章 水電解技術・部材市場の将来展望」では、水電解技術の本格的な社会実装に向けて必要となる参入メーカー等の取り組みを把握することができます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「「第3章 水電解技術・部材市場の動向」では、水電解技術および部材に係る研究開発・市場動向を理解でき、かつ欧米の主要水電解装置メーカーの事業概要や採用プロジェクト等の情報が得られます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「「第4章 水電解装置・部材メーカーの動向」では、水電解装置および部材メーカーの事業概要、製品ポートフォリオや研究開発動向等の詳細を確認でき、競合比較や自社の戦略立案に役立ちます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「（表）IRA Section 45Vにおける電力調達に関する3つの柱」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
+  - 「また、再生可能エネルギーの導入拡大に伴う電力の余剰問題を解決するため、P2G（Power-to-Gas）用途での水素需要が顕在化している」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「本調査レポートでは、水電解技術に係る研究成果や研究開発のトレンド、装置・部材メーカーの事業戦略を徹底調査するとともに、2035年までの水電解装置・部材市場の成長性を予測する」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「：本調査レポートでは、水電解技術・部材の開発トレンドや普及に向けた課題、参入企業の事業戦略を分析するとともに、2035 年までの世界市場規模を予測する」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「水電解装置の世界累積導入容量は2035年に300GWを超える見通し」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「水電解装置の方式別導入量推移、エリア別・用途別シェア」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「水電解装置・部材メーカーの動向（生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等）」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ｑ：水電解装置について、本資料ではどの期間の導入量の予測が掲載されていますか？」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ａ：方式別では2025年実績、2026～2030年予測、2035年予測の導入量（容量ベース）を掲載しています」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ａ：北米、欧州、中国、中東、インド、その他の区分で水電槽装置の導入量シェアを確認いただけます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ｑ：競合メーカーの情報はどの程度詳しく掲載されていますか？」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ａ：日本、米国、欧州を中心にとした主要メーカーの生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等を掲載しています」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「「第1章 水電解技術・部材市場の将来展望」では、水電解技術の本格的な社会実装に向けて必要となる参入メーカー等の取り組みを把握することができます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「「第3章 水電解技術・部材市場の動向」では、水電解技術および部材に係る研究開発・市場動向を理解でき、かつ欧米の主要水電解装置メーカーの事業概要や採用プロジェクト等の情報が得られます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「「第4章 水電解装置・部材メーカーの動向」では、水電解装置および部材メーカーの事業概要、製品ポートフォリオや研究開発動向等の詳細を確認でき、競合比較や自社の戦略立案に役立ちます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「（表）IRA Section 45Vにおける電力調達に関する3つの柱」（https://www.yano.co.jp/market_reports/C68103400）
 - 顧客の顧客（発注元が求めること）：
-  - 「水素需要は従来、石油精製や化学分野に依存してきたが、脱炭素化の進展により鉄鋼、モビリティ、発電分野などへの拡張が期待されている」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「・脱炭素化を目的にグリーン水素の利活用を検討している事業者、自治体関係者」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「水電解技術は脱炭素化を目指した野心的なシナリオから」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「システム導入～運用を支えるワンストップソリューションのサプライヤーとして」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「福島県田村市のグリーン水素プロジェクトで半導体産業の脱炭素化に貢献」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「排熱のあるプラントとSOECを組み合わせた大規模脱炭素化実証をスタートさせる」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「2026年版 カーボンニュートラル燃料（脱炭素燃料）マーケット ～足元で拡大するモビリティ用途のバイオ燃料の現状と中長期展望～」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「◆ 脱炭素化時代に向けたインダストリアル・パートナーとして同社の事業拡大を支援」（https://www.mhi.com/jp/news/201014.html）
-  - 「脱炭素化時代に向けた持続可能な社会の実現に貢献すべく、中核技術となる水電解装置の技術を持つ同社との戦略的パートナシップを構築し、当社としては水素製造プラントの供給に取り組んでいきます」（https://www.mhi.com/jp/news/201014.html）
-  - 「三菱重工グループは、脱炭素社会の実現、社会の持続可能な発展に貢献するとともに、それらの事業活動を通じて企業として成長してまいります」（https://www.mhi.com/jp/news/201014.html）
-  - 「Tags: 脱炭素,グリーン水素,グリーンアンモニア」（https://www.mhi.com/jp/news/201014.html）
-  - 「グリーン水素は利用時のみならず製造時においてもCO2 の排出がなく、長期の貯蔵も可能であることから脱炭素社会実現の柱として本格活用が期待される次世代エネルギーである」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
-  - 「世界的な脱炭素化の流れを受け、水電解装置市場は、グリーン水素の着実な普及に伴い拡大基調にある」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
-  - 「水電解装置市場は、「脱炭素」をゴールとして設定し、そこから逆算した野心的なシナリオが頓挫し、経済合理性を重視する現実的な事業化への段階へと移行している」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
-  - 「ただし、グリーン水素は製造時のCO2排出を抑えつつ、化学、鉄鋼など電化が難しい産業分野の脱炭素化や再生可能エネルギーの天候によって急変する発電量を水電解装置の電力として利用することによる余剰電力の有効活用に資する」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
+  - 「水素需要は従来、石油精製や化学分野に依存してきたが、脱炭素化の進展により鉄鋼、モビリティ、発電分野などへの拡張が期待されている」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「・脱炭素化を目的にグリーン水素の利活用を検討している事業者、自治体関係者」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「水電解技術は脱炭素化を目指した野心的なシナリオから」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「システム導入～運用を支えるワンストップソリューションのサプライヤーとして」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「福島県田村市のグリーン水素プロジェクトで半導体産業の脱炭素化に貢献」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「排熱のあるプラントとSOECを組み合わせた大規模脱炭素化実証をスタートさせる」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「2026年版 カーボンニュートラル燃料（脱炭素燃料）マーケット ～足元で拡大するモビリティ用途のバイオ燃料の現状と中長期展望～」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「セス等の脱炭素化に向けた事業モデルを検討し、東レが水電解装置の核となる大型化やモジュール化・効率向」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「研究開発内容〔3〕 熱需要や産業プロセス等の脱炭素化実証」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「社会に向けて電源の脱炭素化と電力需要以外は電化と水素化の推」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「③ 熱需要や産業プロセス等の脱炭素化実証【（2/3→1/2 補助）+（1/10 インセンティブ）】」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「電化が困難な熱需要や、基礎化学品の製造を含む化学分野等、脱炭素化のハードルが高い分野では、水素の利活用が見込まれる」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「水素を消費する場合は、そのモデル性を重視し、熱の脱炭素化や基礎化学品等の製造過程で水素の過半を燃料・原料として活用するものを実証対象とする」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「に設置し、当該施設内で製造した水素を消費する場合は、そのモデル性を重視し、熱の脱炭素化や基礎化学品等の製造過程で水素の過半を燃料・原料として活用するものを実証対象とする」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「脱炭素化を両立するエネルギー転換システムを水素の需要家と緊」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「水電解装置の方式別導入量推移、エリア別・用途別シェア」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「また、エリア別と用途別では2025年実績、および2030年予測のシェア（容量ベース）を掲載しています」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ａ：北米、欧州、中国、中東、インド、その他の区分で水電槽装置の導入量シェアを確認いただけます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「また、日本、EU、ドイツ、米国、中国、韓国の水素関連政策を整理しています」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ｑ：競合メーカーの情報はどの程度詳しく掲載されていますか？」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ａ：日本、米国、欧州を中心にとした主要メーカーの生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等を掲載しています」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「「第2章 主要国の水素関連政策」では、日本、EU、ドイツ、米国、中国、韓国の水素政策の流れ、具体的な数位目標等の必要な情報が得られます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「「第4章 水電解装置・部材メーカーの動向」では、水電解装置および部材メーカーの事業概要、製品ポートフォリオや研究開発動向等の詳細を確認でき、競合比較や自社の戦略立案に役立ちます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「2-4.米国の水素関連政策」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「（図）米国で水素ハブに選定された7つの地域」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「2-5.中国の水素関連政策」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「2-6.韓国の水素関連政策」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「（図）水電解装置累積導入容量のエリア別シェア（左：2025年／右：2030年予測）」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「（図）水電解装置累積導入容量の用途別シェア（左：2025年／右：2030年予測）」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「欧州水素銀行を通して2026年2月までに3回の競争入札を実施しており、30以上のグリーン水素製造プロジェクトに対して総額28億ユーロ超の財政支援を決定している」（https://www.twobirds.com/ja/insights/2026/hydrogen-2026---japanese-summary）
+  - 「水電解装置の方式別導入量推移、エリア別・用途別シェア」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「また、エリア別と用途別では2025年実績、および2030年予測のシェア（容量ベース）を掲載しています」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ａ：北米、欧州、中国、中東、インド、その他の区分で水電槽装置の導入量シェアを確認いただけます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「また、日本、EU、ドイツ、米国、中国、韓国の水素関連政策を整理しています」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ｑ：競合メーカーの情報はどの程度詳しく掲載されていますか？」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ａ：日本、米国、欧州を中心にとした主要メーカーの生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等を掲載しています」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「「第2章 主要国の水素関連政策」では、日本、EU、ドイツ、米国、中国、韓国の水素政策の流れ、具体的な数位目標等の必要な情報が得られます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「「第4章 水電解装置・部材メーカーの動向」では、水電解装置および部材メーカーの事業概要、製品ポートフォリオや研究開発動向等の詳細を確認でき、競合比較や自社の戦略立案に役立ちます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「2-4.米国の水素関連政策」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「（図）米国で水素ハブに選定された7つの地域」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「2-5.中国の水素関連政策」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「2-6.韓国の水素関連政策」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「（図）水電解装置累積導入容量のエリア別シェア（左：2025年／右：2030年予測）」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「（図）水電解装置累積導入容量の用途別シェア（左：2025年／右：2030年予測）」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「特に欧州では風力発電の低価格化が進展し、」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
 - 自社の競合（商社・代理店・仲介）：
+  - 「開発、実証を推進、欧州委員会（European Commission）とHydrogen Council, Hydrogen Council Researchより構成される」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「（出所）European Commissionウェブサイト他、関連公開資料より当社作成」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「This is a paid press release. Contact the press release distributor directly with any inquiries.」（https://finance.yahoo.com/economy/policy/articles/asahi-kasei-capacity-expansion-water-123000821.html）
   - 「その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます」（https://www.gminsights.com/ja/industry-analysis/electrolyzer-market）
   - 「ハイケム グリーン水素関連で中国社と販売代理店契約 – 日刊ケミカルニュース」（https://chemical-news.com/2023/12/07/%E3%83%8F%E3%82%A4%E3%82%B1%E3%83%A0%E3%80%80%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E6%B0%B4%E7%B4%A0%E9%96%A2%E9%80%A3%E3%81%A7%E4%B8%AD%E5%9B%BD%E7%A4%BE%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86/）
   - 「ハイケムはこのほど、グリーン水素を製造するアルカリ水電解装置向け主要部材を開発・提供する中国の気候テック企業、炭能科技（北京）有限公司との間で販売代理契約を締結したと発表した」（https://chemical-news.com/2023/12/07/%E3%83%8F%E3%82%A4%E3%82%B1%E3%83%A0%E3%80%80%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E6%B0%B4%E7%B4%A0%E9%96%A2%E9%80%A3%E3%81%A7%E4%B8%AD%E5%9B%BD%E7%A4%BE%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86/）
@@ -4080,74 +4083,72 @@
   - 「 カリフォルニア州公共事業委員会（California Public Utility Commission: CPUC）は、ネット・エネルギー・メータリン」（https://www.meti.go.jp/meti_lib/report/2021FY/000336.pdf）
   - 「（Offshore Petroleum Regulator for Environment & Decommissioning: OPRED）も検査権限を有する」（https://www.meti.go.jp/meti_lib/report/2021FY/000336.pdf）
   - 「【出所】European Commission” Factsheet: Net Zero Industry Act”に基づき当社作成 【出所】DOE ウェブサイト等に基づき当社作成」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2025/03/Lecture9.pdf）
-  - 「Electrolyte solution used with specialized electrolyzer to clean stainless steel surfaces (Liquid metal surface cleaning agent) 026053 STAINBRITE NB-F (4L/CAN), 100% new」（https://en.52wmb.com/cs-japan/electrolyzer）
-  - 「資料でもお示しいただいておりますように、私ども、このインボイスの問題については、免税事業者に対して、課税事業者にならないと取引価格を引き下げるなどと一方的に通告をした場合には、独占禁止法上、優越的地位の濫用に該当するおそれがある、そういう問題がありますよということは、インボイスのＱアンドＡを公表してお示しをしているわけですけれども、今御指摘がありました優越的地位の濫用に該当するかどうかという点に関しては、信託取引であるとか仲介取引であるとか、そういうことをもって独占禁止法上の取引から外れるということはないというふうに私ども考えております」（https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm）
-  - 「商社も含めて、税金もばんばん、法人税を納めてもらえる」（https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm）
 - 政治（法・予算・規制）：
-  - 「（図）水素に係る国家戦略・方針・法律の策定状況」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「日本ではGI基金事業でPFASフリー電解質膜を用いた10MWモデルの開発を推進」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「2026年2月にNEDOのGI基金事業に採択」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「知」では、FCV 購入補助金を廃止し、かわりに水素・FCV サプライチェーン構築を目指す「FCv」（https://www.dir.co.jp/report/consulting/sustainability/20240517_024398.pdf）
-  - 「政府主導で急成長が期待される水素・燃料電池自動車産業 (2021 年 10 月 29 日)」 照」（https://www.dir.co.jp/report/consulting/sustainability/20240517_024398.pdf）
-  - 「（図）水素に係る国家戦略・方針・法律の策定状況」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E9622cfrO2EDJ9_fZxuq8MaDes1hM43jPVAwWSlpwlnoHxoRxN5dB）
-  - 「日本ではGI基金事業でPFASフリー電解質膜を用いた10MWモデルの開発を推進」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E9622cfrO2EDJ9_fZxuq8MaDes1hM43jPVAwWSlpwlnoHxoRxN5dB）
-  - 「2026年2月にNEDOのGI基金事業に採択」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E9622cfrO2EDJ9_fZxuq8MaDes1hM43jPVAwWSlpwlnoHxoRxN5dB）
-  - 「（図）水素に係る国家戦略・方針・法律の策定状況」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E963jYnfdUKyUhJTlaY7rp3at4Q6_38BadwIs5-4Km2lVZxbdGBbd）
-  - 「日本ではGI基金事業でPFASフリー電解質膜を用いた10MWモデルの開発を推進」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E963jYnfdUKyUhJTlaY7rp3at4Q6_38BadwIs5-4Km2lVZxbdGBbd）
-  - 「2026年2月にNEDOのGI基金事業に採択」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E963jYnfdUKyUhJTlaY7rp3at4Q6_38BadwIs5-4Km2lVZxbdGBbd）
-  - 「カンボジアへの政府開発援助（ODA）の円借款資金協力案件」（https://www.kobelco-eco.co.jp/product/hhog/）
-  - 「～環境省「二酸化炭素排出抑制対策事業費等補助金 脱炭素社会を支えるプラスチック等資源循環システム構築実証事業」に採択～」（https://www.kobelco-eco.co.jp/product/hhog/）
-  - 「“子育てサポート企業”として「プラチナくるみん」認定を取得」（https://www.kobelco-eco.co.jp/product/hhog/）
-  - 「水電解装置市場の成長を支える最大要因は、各国政府による水素戦略の強化である」（https://newscast.jp/smart/news/2710991）
+  - 「（図）水素に係る国家戦略・方針・法律の策定状況」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「日本ではGI基金事業でPFASフリー電解質膜を用いた10MWモデルの開発を推進」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「2026年2月にNEDOのGI基金事業に採択」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「この申請7社によって「山梨ハイドロジェンエネルギーソサエティ」と称する基金事業コンソーシアムを組成する」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「• IEA「Net Zero by 2050」、政府の「2050年カーボンニュートラルに」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「３.GI基金事業では、66kV系システムのモジュール連結モデルを創造」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「（1.既存事業、2.国内事業、3.GI基金事業、4.海外事業）」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「ギーの知見を有していることから、基金事業」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「• 北杜市や山梨県の規制監督者との認識合わせを」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「• GI基金事業のみならず、他の助成事業等も検討」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「• 基金事業にてモジュール式の構成を習得し、」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「欧州水素銀行の補助金制度など、EU政府の支援を受けた調達入札により、加盟国全体でPEMシステムへの大規模な直接契約需要が顕在化する」（https://www.gminsights.com/ja/industry-analysis/pem-electrolyzer-market）
+  - 「そのため、両者のコスト差により、プロジェクトの採算性は補助金の支援を受ける場合やプレミアム価格での引き取りが見込める場合に限られ、自発的な需要の創出が制約される」（https://www.gminsights.com/ja/industry-analysis/pem-electrolyzer-market）
+  - 「補助金に依存しない有意な需要が顕在化するのは、製造規模の拡大によってスタックコストが目標水準に近づいてからに限られる」（https://www.gminsights.com/ja/industry-analysis/pem-electrolyzer-market）
+  - 「触媒の低担持量化設計によってこの制約を緩和できる可能性はあるものの、商用化に向けた認定では、耐久性、製造可能性、スタック性能の一貫性を実証する必要がある」（https://www.gminsights.com/ja/industry-analysis/pem-electrolyzer-market）
 - 経済（規模・価格・為替）：
-  - 「：本調査レポートでは、水電解技術・部材の開発トレンドや普及に向けた課題、参入企業の事業戦略を分析するとともに、2035 年までの世界市場規模を予測する」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ａ：2025年の実績、2026～2030年、2035年の市場規模（面積ベース、あるいは重量ベース）予測を掲載しています」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「2025年における水電解装置の世界市場規模は新規導入容量（消費電力）ベースで2.6GW、累積導入容量（同）ベースで4.2GWと推計する」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
-  - 「この結果、2035年における水電解装置の世界市場規模は累積導入容量（消費電力）ベースで300GWを超えるものと予測する」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
-  - 「220,000円 （本体価格 200,000円）」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
-  - 「1,980円 （本体価格 1,800円）」（https://www.yano.co.jp/press-release/show/press_id/4190?srsltid=AY6E960WQhLSeazt1rqkz26NFMBGaTZ6DgmqlsSotGaNNjdhsEcwtKAW）
-  - 「弱酸性可溶性リン酸肥料の世界市場（2026年～2032年）、市場規模（カルシウム・マグネシウムリン酸肥料、脱フッ素リン酸肥料、製鋼スラグリン酸肥料、その他）・分析レポートを発表」（https://newscast.jp/smart/news/2710991）
-  - 「工業用布ダクトテープの世界市場（2026年～2032年）、市場規模（ポリエステル（PET）布ダクトテープ、ポリエチレン（PE）布ダクトテープ、綿布ダクトテープ、その他）・分析レポートを発表」（https://newscast.jp/smart/news/2710991）
-  - 「ダイレクトレーザー彫刻機の世界市場（2026年～2032年）、市場規模（プレートへの直接レーザー彫刻、ローラーへの直接レーザー彫刻）・分析レポートを発表」（https://newscast.jp/smart/news/2710991）
-  - 「⚫ 「2032年までにSOECの設備コストを6.8万円/kWより下げることを見通せる技術の実現」を目標として、以下」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf）
-  - 「費目 金額（億円）補助率2/3 金額（億円）補助率1/2 合計」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf）
-  - 「（国費負担額：上限721.5億円→上限1070.5億円）」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf）
-  - 「⚫ SOECに関する研究開発の事業費総額を457.8億円、国費負担額は349億円に設定」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf）
-  - 「⚫ プロジェクト全体の予算額を上限721.5億円→上限1070.5億円に増額」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf）
-  - 「置コストを2030年までに5.2万円/kWまで引き下げることを目指す」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf）
+  - 「：本調査レポートでは、水電解技術・部材の開発トレンドや普及に向けた課題、参入企業の事業戦略を分析するとともに、2035 年までの世界市場規模を予測する」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ａ：2025年の実績、2026～2030年、2035年の市場規模（面積ベース、あるいは重量ベース）予測を掲載しています」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「（資本 2億円 山梨県50%」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「 2025年にて1,050千円/Nm3/h (25万円/kW)、2030年で量産コスト290千円/Nm3/h（6.5万円/kW）を見通す」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「•2030年価格目標の30」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「売上高 - - ・・・ - ・・・ 20億円 ・・・ 114億円 327億円 4,357億円 ・26年には、まずは国内市場での導入を図り、30年度には560MW程度、その後2050において15GWの導入を想定」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「事業全体の資金需要 0.5億円 5.6億円 ・・・ 0.4億円 ・・・ 181億円 ・・・ 1,200億円 8,700億円」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「うち研究開発投資 0.5億円 5.6億円 ・・・ 0.4億円 ・・・ 0億円 ・・・ 0億円 11億円」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「（委託又は補助） 0.3億円 3.7億円 ・・・ 0.3億円 ・・・」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「・・・ - 100億円」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「（A＋B） 0.2億円 1.9億円 ・・・ 0.1億円 ・・・ ・・・ - 6.5億円」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「A：自己資金 0.2億円 1.9億円 ・・・ 0.1億円 ・・・ ・・・ - 6.5億円」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「8,600億円」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「国の支援に加えて、10億円規模の自己負担を予定」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
+  - 「➢目標：2030 年までにアルカリ型水電解装置の設備コスト5.2 万円/kW、PEM 型水電解装置の設備コスト6.5 万円/kW を見通せる技術の実現」（https://green-innovation.nedo.go.jp/resources/pdf/hydrogen-production-water-electrolysis-utilizing/item-001/vision-tepco-003.pdf）
 - 社会（人・担い手）：
+  - 「◼ CN社会を実現するためにクリーンエネルギーとインフラへの投資を通じて経済成長と雇用を促進 、2035年までに電力脱炭素」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「◼ 水素製造コストは2030年頃までに1ドル/kgを目指し（2025年までに2ドル/kg）、2022年2月、インフラ投資・雇用法（超党派イン」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「産体制の確立、1,000人の新規雇用創出」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「：④ 人材育成＆オープンイノベーション・コンソーシアム」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「国・地域 研究開発人材※ 研究開発費※ 傾向・方向性など」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「長線では到達が容易ではなく、「ゲームチェンジ」を限られた資源（人材・資金・時間）で達成する必要」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「◼ 材料ゲノム・プロセス革新プラットフォームの構築 、総合型革新人材の育成 、産業界への応用をコアとし 、「デジタル試行錯誤」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「術へ貢献できる人材育成の学際的なカリキュラム（Texas A&M大学）」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
+  - 「有、人材育成が重要 、DX活用ツールである計算科学も AI・機械学習活用による高度化が」（https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2023/04/d300ea450064504e2e031296d017ac57.pdf）
   - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
   - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E962mmmi74tMxaDMT2WsvuKsT4-lSOyY8PTkI9t9LroRgGLZbfhcN）
   - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E9622cfrO2EDJ9_fZxuq8MaDes1hM43jPVAwWSlpwlnoHxoRxN5dB）
   - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E963jYnfdUKyUhJTlaY7rp3at4Q6_38BadwIs5-4Km2lVZxbdGBbd）
   - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960WEfIZpS_SSwzESvLIz_VA1smYvJiwOb3BV7IyUilba29M6f3K）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC05AG00V01C21A0000000/）
-  - 「全国：「NEDOプロジェクトを核とした人材育成、産学連携等の総合的展開／研究開発型スタートアップ支援人材の養成に係る特別講座（NEDO SSA、2026年度（11期））」の受講生募集」（https://biz.stayway.jp/hojyo_detail/48413/）
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUC05AG00V01C21A0000000/）
-  - 「新規雇用は28人、将来的に拡大していく予定です」（https://mono.ipros.com/cg2/%E6%B0%B4%E7%B4%A0%E8%A3%BD%E9%80%A0%E8%A3%85%E7%BD%AE/）
-  - 「■新規雇用：28人 将来的に拡大」（https://mono.ipros.com/cg2/%E6%B0%B4%E7%B4%A0%E8%A3%BD%E9%80%A0%E8%A3%85%E7%BD%AE/）
-  - 「アリング、人材教育等の必要性理解）」（https://www.meti.go.jp/shingikai/energy_environment/2050_carbon_neutral/pdf/001_04_00.pdf）
-  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960WIcL3YFjLbmYYIwHfuASFOR3-X3d_0pKxKiBcET9b5goulcow）
-  - 「ブルームエナジー社は2001年に米国での製造を開始し、現在では1,500人を超える米国のクリーンエネルギー関連の雇用を支えています」（https://note.com/kutsumakura/n/nbd47626bed79）
-  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960nVuli6ij53QqOs7eQkdkDEVIgaiFha0YEUgwo5sIjn4IkvPL9）
-  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E961ukvuIubYVTKgNr1rjZlPob0EdwVATDTJeGGKRyImhs83ckJtf）
 - 技術（新しい技術・実証）：
-  - 「水電解装置の大型化技術等の開発、Power-to-X 大規模実証」（https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/）
-  - 「水電解装置の低コスト化を見通せる技術を実現するために、量産可能かつスケーラブルな特徴を備えた水電解装置の大型化・モジュール化に係る技術の開発、膜や触媒等の重要な部素材を水電解装置に実装する技術の開発、水電解装置を用いた産業プロセス等における化石燃料・原料等を水素で代替する最も効率的なシステム運用方法の開発を行います」（https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/）
-  - 「アルカリ型、PEM型、SOECを対象とし、様々な運転条件下（再エネを模擬した出力変動、高圧運転）においてスタックの性能（効率、耐久性等）を評価する技術の開発を行います」（https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/）
-  - 「このうち、アルカリとPEMは商用化フェーズ、SOECとAEMは実証から商用化に移行しつつある」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「本調査レポートでは、水電解技術に係る研究成果や研究開発のトレンド、装置・部材メーカーの事業戦略を徹底調査するとともに、2035年までの水電解装置・部材市場の成長性を予測する」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「：本調査レポートでは、水電解技術・部材の開発トレンドや普及に向けた課題、参入企業の事業戦略を分析するとともに、2035 年までの世界市場規模を予測する」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「水電解装置・部材メーカーの動向（生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等）」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「Ａ：日本、米国、欧州を中心にとした主要メーカーの生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等を掲載しています」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「「第3章 水電解技術・部材市場の動向」では、水電解技術および部材に係る研究開発・市場動向を理解でき、かつ欧米の主要水電解装置メーカーの事業概要や採用プロジェクト等の情報が得られます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「「第4章 水電解装置・部材メーカーの動向」では、水電解装置および部材メーカーの事業概要、製品ポートフォリオや研究開発動向等の詳細を確認でき、競合比較や自社の戦略立案に役立ちます」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「（表）水素エネルギー総合利用に関する実証事業の枠組み」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「日本ではGI基金事業でPFASフリー電解質膜を用いた10MWモデルの開発を推進」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「16MW級水電解装置を導入した大規模P2Gシステムの実証が順調に進む」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「酸素発生反応とガス再結合反応の2元機能を有する新規電極触媒の開発に成功」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
-  - 「京都大学と共同で確立した固溶ナノ合金の量産化技術を発展させ」（https://www.yano.co.jp/market_reports/C68103400?srsltid=AY6E960cXwKjKmARo3HffBsSSr4weRicM6U4FOEwRB9dE2tXYVtcUNCe）
+  - 「このうち、アルカリとPEMは商用化フェーズ、SOECとAEMは実証から商用化に移行しつつある」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「本調査レポートでは、水電解技術に係る研究成果や研究開発のトレンド、装置・部材メーカーの事業戦略を徹底調査するとともに、2035年までの水電解装置・部材市場の成長性を予測する」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「：本調査レポートでは、水電解技術・部材の開発トレンドや普及に向けた課題、参入企業の事業戦略を分析するとともに、2035 年までの世界市場規模を予測する」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「水電解装置・部材メーカーの動向（生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等）」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ａ：日本、米国、欧州を中心にとした主要メーカーの生産体制、製品ポートフォリオ、研究開発動向、採用プロジェクト等を掲載しています」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「「第3章 水電解技術・部材市場の動向」では、水電解技術および部材に係る研究開発・市場動向を理解でき、かつ欧米の主要水電解装置メーカーの事業概要や採用プロジェクト等の情報が得られます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「「第4章 水電解装置・部材メーカーの動向」では、水電解装置および部材メーカーの事業概要、製品ポートフォリオや研究開発動向等の詳細を確認でき、競合比較や自社の戦略立案に役立ちます」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「（表）水素エネルギー総合利用に関する実証事業の枠組み」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「日本ではGI基金事業でPFASフリー電解質膜を用いた10MWモデルの開発を推進」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「16MW級水電解装置を導入した大規模P2Gシステムの実証が順調に進む」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「酸素発生反応とガス再結合反応の2元機能を有する新規電極触媒の開発に成功」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「京都大学と共同で確立した固溶ナノ合金の量産化技術を発展させ」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「Ir使用量を極限まで低減する高活性・高耐久性触媒の開発を加速」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「PEM型水電解の普及に向け、革新をもたらす新材料開発に取り組む」（https://www.yano.co.jp/market_reports/C68103400）
+  - 「NEDO事業「水素製造水電解用アニオン交換膜及び量産プロセス技術の研究開発」が始動」（https://www.yano.co.jp/market_reports/C68103400）
 - 検索結果の抜粋：
+  - 「PEM 水電解装置 市場規模・予測レポート（ 2026 〜2035年） — PEM 水電解装置 市場規模・予測レポート（ 2026 〜2035年） Global Market Insights Inc. https://www.gminsights.com > pem-electrolyzer-market」（https://www.gminsights.com/ja/industry-analysis/pem-electrolyzer-market）
   - 「電解 槽 市場規模 ・予測レポート 2026 〜2035年 — 電解 槽 市場規模 ・予測レポート 2026 〜2035年 Global Market Insights Inc. https://www.gminsights.com > electrolyzer-market」（https://www.gminsights.com/ja/industry-analysis/electrolyzer-market）
   - 「令和7年度 系統用蓄電池・ 水電解装置 導入支援事業 - SII — 令和7年度 系統用蓄電池・ 水電解装置 導入支援事業 - SII SII：一般社団法人 環境共創イニシアチブ https://sii.or.jp > chikudenchi07」（https://sii.or.jp/chikudenchi07/）
   - 「電解 槽 市場 規模・予測レポート 2026〜2035年 — 電解 槽 市場 規模・予測レポート 2026〜2035年 Global Market Insights Inc. https://www.gminsights.com > electrolyzer-market」（https://www.gminsights.com/ja/industry-analysis/electrolyzer-market）
@@ -4162,7 +4163,6 @@
   - 「PEM 水電解装置市場 規模・予測レポート（2026〜2035年） — PEM 水電解装置市場 規模・予測レポート（2026〜2035年） Global Market Insights Inc. https://www.gminsights.com > pem-electrolyzer-market」（https://www.gminsights.com/ja/industry-analysis/pem-electrolyzer-market）
   - 「グリーン水素製造 装置 、 中国 勢コスト圧倒 欧州の4分の1 — グリーン水素製造 装置 、 中国 勢コスト圧倒 欧州の4分の1 日本経済新聞 https://www.nikkei.com > prime > article」（https://www.nikkei.com/prime/gx/article/DGXZQOUC281TI0Y5A320C2000000）
   - 「ハイケム グリーン水素関連で中国社と販売 代理店 契約 — ハイケム グリーン水素関連で中国社と販売 代理店 契約 日刊ケミカルニュース https://chemical-news.com > 2023/12/07 > ハイケム　グ...」（https://chemical-news.com/2023/12/07/%E3%83%8F%E3%82%A4%E3%82%B1%E3%83%A0%E3%80%80%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E6%B0%B4%E7%B4%A0%E9%96%A2%E9%80%A3%E3%81%A7%E4%B8%AD%E5%9B%BD%E7%A4%BE%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86/）
-  - 「PEM 水電解装置市場規模 ・予測レポート（ 2026 〜2035年） — PEM 水電解装置市場規模 ・予測レポート（ 2026 〜2035年） Global Market Insights Inc. https://www.gminsights.com > pem-electrolyzer-market」（https://www.gminsights.com/ja/industry-analysis/pem-electrolyzer-market）
 
 ## グリーンアンモニア（green ammonia）
 - 文脈：12 GX ②水素等

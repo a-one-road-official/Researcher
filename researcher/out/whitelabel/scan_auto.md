@@ -650,10 +650,10 @@
 - 延べ・二重計上・重複に触れた引用のある品目：0件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：29件／数字のある品目 41件（71%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - dairitenboshu.com と cano-pus.com：品目の重なり 2/2（100%）
+  - www.ipros.com と dairitenboshu.com：品目の重なり 1/3（33%）
+  - www.ipros.com と cano-pus.com：品目の重なり 1/3（33%）
   - www.ipros.com と b-seeds.com：品目の重なり 1/3（33%）
-  - dairitenboshu.com と www.ipros.com：品目の重なり 1/3（33%）
   - dairitenboshu.com と b-seeds.com：品目の重なり 1/3（33%）
-  - cano-pus.com と www.ipros.com：品目の重なり 1/3（33%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - OEM提供SaaS（日本の提供会社）｜価格［単価・料金］

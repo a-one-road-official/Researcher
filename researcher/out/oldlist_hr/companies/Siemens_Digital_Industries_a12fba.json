@@ -1,0 +1,1399 @@
+{
+ "name": "Siemens Digital Industries",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T21:25:00.047706+00:00",
+ "official_url": "https://www.siemens.com/en-us/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The challenges of tomorrow demand an upgrade today. We power your ideas with artificial intelligence, simulation and smart technologies, moving you from digital blueprint to real-world impact.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover products and services",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore a wide range of modular and interoperable products, services and solutions to scale your business’s innovation and fuel your digital transformation.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Create, edit and evaluate finite element models of complex products and systems using advanced computer-aided engineering (CAE) pre- and postprocessors to model components, assemblies or systems.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate and secure the energy transition in a sustainable and profitable way.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve end-to-end traceability with our powerful serialization software, automating serial number management and streamlining your manufacturing processes to ensure compliance and build a robust supply chain.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Designcenter X for design software helps designers and manufacturers deliver better products faster using powerful, integrated computer-aided design (CAD) and computer-aided manufacturing (CAM) solutions that realize the full value of the digital twin.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The ultimate product lifecycle management (PLM) add-on module for Siemens Teamcenter, specifically designed for medical technology companies.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "A network of problem solvers",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The Siemens ecosystem represents a vast collection of partner products, services and solutions to address your most critical business challenges.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Software Improvement Group",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlocking manufacturing productivity directly in NX CAM",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering enterprise-wide digital transformation",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Deep in the Amazon rainforest, the Moiru project helps a small-scale producer of essential oils to work smarter. In the framework of a proof of concept, it shows how",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "A traditional process goes digital",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": ". The model reveals how steam moves through the plant material, where pressure drops occur, and how temperature is distributed inside the vessel – all factors that directly influence the efficiency and reproducibility of the extraction.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "Gaining deeper knowledge and better control over the extraction processes is fundamental for improving efficiency and generating higher‑quality raw materials.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "All of the data created in the process is logged locally by Industrial Edge, which is essential in areas where connectivity can be limited. The data can then be analyzed with different applications.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "Measurable improvements",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "The results from the CFD simulation revealed that pressure levels for extracting essential oil could be up to 50% lower than those originally used. This means greater energy efficiency in the boiler, lower biomass and water consumption, and, consequently, a reduction in operating costs and in the carbon footprint. More stable pressure conditions ensure that the process is now safer.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "Now that the Moiru project has successfully gone through a proof of concept, the next steps include exploring new applications, such as AI‑based optimization. Furthermore, the approach serves as a blueprint for other agroindustries.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "April 2026",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "The Tech4Amazonia initiative connects startups, scientific institutions and local communities to co-create sustainable solutions. Through active listening and collaboration, these Proofs of Concept represent the diversity of the Amazon bioeconomy – and offer complementary solutions that strengthen the region's innovation ecosystem.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "The project takes its name from “moiru,” a word from the Tupi language meaning “mutual help.” This reflects the project’s core idea of cooperation between Natura, Siemens, and the Amazonian community to combine socio‑biodiversity with advanced digital technologies.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology accelerates customer transformations with industrial AI, boosting efficiency in factories, enhancing city livability and promoting sustainable transport solutions.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Of environmentally relevant sites have a biodiversity conservation program",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Demonstrating responsible business practices",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize sustainability in our supply chain and promotes environmental and social responsibility as well as responsible sourcing.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity & data privacy",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that data protection is an integral part of responsible business conduct. Our primary objective is to maintain strong data protection and a high level of cybersecurity for the company and all our stakeholders.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We succeed when our people succeed. That’s why we support our people through various programs and initiatives, no matter what position they are in or what their level of expertise looks like.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "With our corporate citizenship initiatives we aim to empower people and societies. Our approach focuses primarily on giving back to the societies what locally matters the most.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Programs & initiatives",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Siemens Arts Program.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens Direct Sourcing program is a contingent workforce talent community managed by HireGenics that connects temporary workers to temporary assignments across Siemens US and Canada.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Contingent opportunities only - managed by HireGenics.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn about our application process, our guidelines for the use of AI in applications, and get access to useful tips that can guide you through the various steps.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how to create your individual growth journey through programs, initiatives and lifelong learning.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens Graduate Program",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "In an international 2-year entry-level program with three assignments you build up in-depth knowledge and experience.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Upload your CV to create a smart profile that matches your skills with the most relevant opportunities at Siemens.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "The name, physical address, telephone number, and e-mail address of the Work claimant, along with the same information for you if you are acting as an authorized representative;",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "A statement under penalty of perjury that the information provided by you to SISW in your DMCA submission to SISW is accurate and that you are the owner of the Work or are authorized to act on behalf of the Work owner.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "You must provide any necessary information in plain text. An electronic signature is acceptable.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "If Work you uploaded has been removed by SISW in response to its receipt of a DMCA Notice as outlined above, and you believe the removal was inappropriate, you may submit a DMCA Counter Notice to SISW using the email address or physical address shown above.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "address, along with the same information for you if you are acting as an authorized representative; and",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "A statement that you consent to the jurisdiction of the Federal District Court for the judicial district in which your address is located (or the Eastern District of Texas if you reside outside of the United States) and that you will accept service of process from the person who submitted the DMCA Notice or an agent of such person.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "SISW reserves the right to terminate the account(s) of repeat infringers at its sole discretion. Users whose content is restored as a result of a DMCA Counter-Notice will not have the original DMCA Notice counted as a “strike” against them for repeat infringer purposes.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "The information above is provided for general informational purposes only and is not intended as legal advice. If you have any questions about this information or your specific situation or rights, please seek legal advice from a legal professional.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "The Eigen Engineering Agent shows what happens when Industrial AI stops advising and starts doing. Here's what that looks like in practice.",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "2. It understands your project, not just your prompt",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "By now most people that have used an Large Language Model (LLM) like ChatGPT know how much time it can take to even get the prompt right. This is because most AI tools work from general knowledge. The Eigen Engineering Agent doesn’t. It works from specific knowledge directly in your",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "project (Function Blocks, User Defined Data Types, HMI screens and their relationships) and generates output grounded in that specific context. You will find yourself spending less time on prompting, rework and fewer mismatches.",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "4. It turns a plain-language machine description into a ready-to-use project",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "HMI work can be where projects fall behind schedule. This is one of the most time-consuming parts of automation engineering, and one of the most repetitive. Automating it saves that time. The Eigen Engineering Agent generates and integrates JavaScript for dynamic HMI behavior in WinCC Unified, supports the transition of classic VB scripts and enables fast, consistent setup of dynamic tag behavior.",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "6. It configures drives, hardware and networks from a spreadsheet",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Hardware configuration is error-prone because it is repetitive. With The Eigen Engineering Agent, drive configuration, device setup and PROFINET topology can all be handled by the agent – including bulk imports from spreadsheets. Instead of manually entering device lists one by one, engineers upload a file and let the agent configure everything consistently.",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We’ve launched the Eigen Engineering Agent, purpose-built AI for industrial automation engineering. It moves AI beyond generating suggestions to executing engineering tasks end-to-end. Now available for more than 600,000 TIA Portal users.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "E-book: Industrial AI across the value chain",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve end-to-end traceability with our powerful serialization software, automating serial number management and streamlining your manufacturing processes to ensure compliance and build a robust supply chain.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Designcenter X for design software helps designers and manufacturers deliver better products faster using powerful, integrated computer-aided design (CAD) and computer-aided manufacturing (CAM) solutions that realize the full value of the digital twin.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Cutting-edge solutions across the industrial lifecycle",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlocking manufacturing productivity directly in NX CAM",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Toolpath software for modern manufacturing",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering the future of industrial automation",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Bringing physical AI to the factory floor",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We're partnering with Humanoid to deploy the HMND 01 Alpha robot in our Erlangen factory. Built on the NVIDIA physical AI stack, it completes autonomous logistics tasks across a full shift.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The latest evolution of our Gridscale X platform brings AI-powered, agentic capabilities to PSS®E transmission planning to accelerate studies and expand team capacity for grid operators.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 1
+   },
+   {
+    "quote": "– can make a difference far from the factory floor",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": ". The model reveals how steam moves through the plant material, where pressure drops occur, and how temperature is distributed inside the vessel – all factors that directly influence the efficiency and reproducibility of the extraction.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "All of the data created in the process is logged locally by Industrial Edge, which is essential in areas where connectivity can be limited. The data can then be analyzed with different applications.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology accelerates customer transformations with industrial AI, boosting efficiency in factories, enhancing city livability and promoting sustainable transport solutions.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We create technology to transform the everyday, for everyone. From smart factories to sustainable cities, through digital transformation, automation and electrification, we turn everyday moments into extraordinary possibilities.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We combine global standards with local market expertise. In over 200 countries. Those include regional headquarters, innovation hubs, and manufacturing facilities in Europe, Americas, Asia-Pacific, as well as Middle East & Africa.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens is one of the top 10 software companies, #1 in industrial software",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "How industrial AI is reshaping automation engineering | Siemens",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "10 ways Industrial AI is changing how engineers work",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "The Eigen Engineering Agent shows what happens when Industrial AI stops advising and starts doing. Here's what that looks like in practice.",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "10. This is what Industrial AI looks like when it leaves the screen",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Most conversations about AI still center on text and images. The Eigen Engineering Agent is Industrial AI that acts in the physical world: it helps build the machines, factories and infrastructure that keep everyday life running. As Peter Koerte, our Chief Technology Officer and Chief Strategy Officer, put it:",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "It makes companies up to 50% more efficient in complex engineering work, while making the results more reliable. That's what it takes to build the machines, factories, and infrastructure that keep everyday life running - and it's what real value from AI in the physical world looks like”",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens launches the Eigen Engineering Agent, bringing purpose-built AI to industrial automation engineering",
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "for monitoring plant health and ripeness",
+    "url": "https://www.siemens.com/en-us/company/insights/rajecek-fravebot-agriculture-monitoring-harvesting/",
+    "pass": 1
+   },
+   {
+    "quote": "Using the digital twin of plants and fruits in the NVIDIA Omniverse the robots are able to detect diseases and pests is the real world. The interface between real and digital world comes from the open digital business platform Siemens Xcelerator.",
+    "url": "https://www.siemens.com/en-us/company/insights/rajecek-fravebot-agriculture-monitoring-harvesting/",
+    "pass": 1
+   },
+   {
+    "quote": "\"I think that is the main path to follow: not to focus merely on the robotic part but also analytics and the user interface for plant growers,\" emphasises Matěj Sklenář, co-owner of Ráječek farm and Chief Agronomist of Hydroponic Cultivation.",
+    "url": "https://www.siemens.com/en-us/company/insights/rajecek-fravebot-agriculture-monitoring-harvesting/",
+    "pass": 1
+   },
+   {
+    "quote": "monitors plant health and ripeness.",
+    "url": "https://www.siemens.com/en-us/company/insights/rajecek-fravebot-agriculture-monitoring-harvesting/",
+    "pass": 1
+   },
+   {
+    "quote": "The team of Siemens, Ráječek farm and Fravebot have revolutionized plant monitoring and harvesting (from left): Radek Hofírek, Product Manager, Siemens Digital Industries, Czech Republic; Matěj Sklenář, Co-owner of Ráječek Farm and Chief Agronomist of Hydroponic Cultivation; and Vratislav Beneš, Founder and CEO of Fravebot.",
+    "url": "https://www.siemens.com/en-us/company/insights/rajecek-fravebot-agriculture-monitoring-harvesting/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial artificial intelligence",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "We're accelerating the industrial AI era",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI is AI purpose-built for the real world — for the factories, grids, buildings and transportation systems where reliability, safety, and precision aren't optional.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "At Hannover Messe, Siemens unveiled the Eigen Engineering Agent – moving industrial AI from assistance to autonomous execution.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "We combine decades of industrial data, deep domain expertise and advanced AI to help customers move faster across the entire lifecycle — from engineering and design to operations. Through Siemens Xcelerator, we make trusted industrial AI accessible to all.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Simulate with AI. Anything from factories, to products and processes, using high-fidelity virtual models built on NVIDIA Omniverse",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-enabled fleet management for rail operators, achieving 99%+ service availability with predictive analytics",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "AI system that inspects quality visually and autonomously directly on the production line",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "What is industrial AI?",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI is AI purpose-built for the real world: The factories, buildings, trains, power grids, and hospitals that keep our economies running. Unlike consumer AI, industrial AI must work in environments where reliability, safety, and precision are critical priorities.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI and sustainability",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "This new report explores how AI is helping organizations realize their sustainability goals. It provides an in-depth analysis of the current and projected impact of industrial AI accelerating transformative change.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Through technology, partnerships, and customer stories across manufacturing, buildings, transportation, grids, and AI infrastructure, we'll show how Siemens is accelerating Industrial AI and delivering real-world impact with customers and partners.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced manual engineering for hydrogen plants",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "For hydrogen plants. Streamline plant design and engineering using generative AI. Reduce project timelines from months to weeks, enabling you to scale up green hydrogen production faster and more efficiently.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "More on hydrogen plants",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI in practice",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Across manufacturing, energy, and buildings, Siemens industrial AI is generating measurable results in throughput, efficiency, cost, and uptime. These are deployed systems, in operating facilities, with outcomes that can be counted.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "PepsiCo deployed Siemens Digital Twin Composer to simulate and optimize production line changes before any physical modifications. This led to a 20% increase in throughput at a Gatorade facility within three months, while reducing capital expenditure by 10–15% by uncovering hidden capacity.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "The new AI-powered robotized picking system is the result of a solid partnership between Mecalux and Siemens, combining knowledge and experience from both companies in industrial AI technology.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-supported maintenance enables high plant efficiency",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Sachsenmilch, one of the largest dairies in Europe, uses Senseye Predictive Maintenance in its heterogeneous production-plant infrastructure.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Athina Liatsa, global marketing manager for industrial apps at Siemens, dispels five myths surrounding AI-based visual inspection.",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Guarding the plant: Robot dogs for safety & reliability",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling industrial AI to ease skilled labor shortages",
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/en-us/ecosystem/engineering-group/",
+    "pass": 1
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/en-us/ecosystem/engineering-group/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Today, our technologies are everywhere—empowering customers, inspiring employees, and shaping the world we want to live in.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Of our revenue is EU taxonomy aligned",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that data protection is an integral part of responsible business conduct. Our primary objective is to maintain strong data protection and a high level of cybersecurity for the company and all our stakeholders.",
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that technology with purpose has the potential to solve the greatest challenges of our time. Our international team sets that work in motion, and as a part of it, you can unlock your own impactful future career.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "2 to 3 days per week of mobile working is set as worldwide standard - for about 112,000 employees at 125 locations in 43 countries.",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees that drive innovation",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens turned its sights systematically to growth fields – a new corporate orientation and structure, carefully selected acquisitions and new innovation methods were to make the company fit for the future.",
+    "url": "https://www.siemens.com/en-us/company/history-heritage/",
+    "pass": 1
+   },
+   {
+    "quote": "Corporate citizenship has been an integral part of Siemens from the very beginning. We strive to contribute to the sustainable development of the regions, in which we operate.",
+    "url": "https://www.siemens.com/en-us/company/about/partnerships/",
+    "pass": 1
+   },
+   {
+    "quote": "The portraits are part of",
+    "url": "https://www.siemens.com/en-us/company/about/partnerships/arts-program/",
+    "pass": 1
+   },
+   {
+    "quote": "of Fortune 500 companies use our software",
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "シーメンスデジタルインダストリーズソフトウェアは、システムの提供形態をクラウドに転換しつつあり、「クラウドのARR（Annual Recurring Revenue：年間経常収益、サブスクリプションによって定期的に得られる収益）は年間2倍以上の伸び」（グローバルセールス・カスタマーサクセス担当上級副社長のロバート・ジョーンズ氏）という",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスデジタルインダストリーズソフトウェア全体のARRは2022年1～3月期（Siemensの2022会計年度第2四半期）からの1年間で14％、次の1年間で15％伸び、その中でクラウドが占める割合も2022年1～3月期には9％だったが、2024年1～3月期には37％になった",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "The name, physical address, telephone number, and e-mail address of the Work claimant, along with the same information for you if you are acting as an authorized representative;",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Once SISW receives your DMCA notice, you will receive an automated email acknowledging receipt of your notice. If SISW has questions about your notice, we will email you requesting more information. Once SISW receives the additional information from you, it will investigate your claim.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "If Work you uploaded has been removed by SISW in response to its receipt of a DMCA Notice as outlined above, and you believe the removal was inappropriate, you may submit a DMCA Counter Notice to SISW using the email address or physical address shown above.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Your contact information, including name, physical address, telephone number, and email",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us for support",
+    "url": "https://www.siemens.com/en-us/company/about/partnerships/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "米Siemens Digital Industries Software（シーメンスデジタルインダストリーズソフトウェア）は2024年7月30日、同社によるクラウドベースのPLM（製品ライフサイクル管理）ツールをパナソニック（パナソニック株式会社）が大規模に導入すると発表した",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス（日本法人、東京・品川）代表取締役社長兼CEOの堀田邦彦氏は「（シーメンスグループにとって）SaaSでの数千ユーザー規模の導入は世界で初めてのケース」と述べた",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "日本がロボットで米中に勝つための4つの秘策",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "大規模言語モデルはロボットをどう変えるか 「日本の逆襲」編",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋梁",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス（東京・品川）は製造業DX（デジタルトランスフォーメーション）の実現に向けたソリューションを「デジタルツイン」「デジタルスレッド」「AI」の3段階で提供する",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "「第32回 日本国際工作機械見本市（JIMTOF2024）」（東京ビッグサイト、2024年11月5～10日）には、ドイツSiemens（シーメンス）グループのDX部隊である米Siemens Digital Industries Softwareの副社長ラフール・ガーグ（Rahul Garg）氏が来日して説明した",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "日本がロボットで米中に勝つための4つの秘策",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "大規模言語モデルはロボットをどう変えるか 「日本の逆襲」編",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋梁",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "デジタルインダストリーズ - Siemens — Digital Industries についてもっと学びましょう Digital Industries ポッドキャスト Talking Digital Industriesでは、工業企業がデジタル企業になるための原動力となるテクノロジーとトレンドを探ります。",
+    "url": "https://www.siemens.com/ja-jp/company/about/businesses/digital-industries/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスのPLM部門、「パナソニックによる導入は世界で初のケース」... — Aug 6, 2024 · 米Siemens Digital Industries Software（シーメンスデジタルインダストリーズソフトウェア）は2024年7月30日、同社によるクラウドベースのPLM（製品ライフサイクル管理）ツールをパナソニック（パナソニック株式会社）が大規模に導入すると発表した。",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス「まずデジタルツインが先」、AIまで段階を踏んだDX実現策 ... — Nov 12, 2024 · 「第32回 日本国際工作機械見本市（JIMTOF2024）」（東京ビッグサイト、2024年11月5～10日）には、ドイツSiemens（シーメンス）グループのDX部隊である米Siemens Digital Industries Softwareの副社長ラフール・ガーグ（Rahul Garg）氏が来日して説明した。",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "pass": 3
+   },
+   {
+    "quote": "エヌビディア、シーメンス、ロックウェルの株式：産業オートメーショ... — 3 days ago · NVIDIA、Rockwell Automation、Siemensなどの産業オートメーションおよびAIプラットフォームプロバイダーは、2026年第4四半期にデジタルツインと製造AIの導入を拡大しました。Siemens Digital Industriesは、売上高が55億9,400万ユーロ（前年同期比11％増）、ソフ",
+    "url": "https://www.gate.com/ja/news/detail/nvidia-siemens-rockwell-stocks-digital-twin-and-ai-integration-in-26017969",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industry Software Japan Seller Profile | AWS ... — Welcome to Siemens Digital Industries Software. Our Xcelerator portfolio ignites digital transformation, empowering companies of all sizes to embrace complexity and leverage it to enhance productivity and gain a competitive advantage. Your digital future starts now.",
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=seller-t5hsb56gcp43q",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software Japan (@siemensSW_JP) / X — Siemens Digital Industries Software Japanは、シーメンスデジタルファクトリー事業本部のビジネスユニットで、PLM（製品ライフサイクル管理）とMOM（製造オペレーション管理）のソフトウェア、システムおよび関連サービスにおいて世界をリードするグローバル・プロバイダーです。",
+    "url": "https://x.com/siemensSW_JP",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Siemens Digital Industries (DI) Uses ... — Explore case studies featuring Siemens Digital Industries (DI) as the customer — learn how vendors and partners helped Siemens Digital Industries (DI) solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/siemens-digital-industries-di",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software - Wikipedia — Siemens Digital Industries Software (formerly UGS and then Siemens PLM Software) is an American computer software company specializing in 3D & 2D Product Lifecycle Management (PLM) software. The company is a business unit of Siemens, operates under the legal name of Siemens Industry Software Inc, and is headquartered in Plano, Texas.",
+    "url": "https://en.wikipedia.org/wiki/Siemens_Digital_Industries_Software",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software – Company Profile & Market… — Discover Siemens Digital Industries Software's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/siemens-digital-industries-software",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "FA業界の勢力図を塗り替える「デジタルOS」の衝撃—シーメンスが描く、... Feb 21, 2026 · 2026年現在、シーメンスは「Digital Industries（デジタルインダストリーズ）」部門を核に、インダストリアルAI、デジタルツイン、そしてオープンなビジネスプラットフォーム「Siemens Xcelerator」を武器として、製造業のゲームチェンジを主導しています。 1.",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "FA業界の勢力図を塗り替える「デジタルOS」の衝撃—シーメンスが描く、AIと自律型工場の未来2026｜FA業界研究くん@業界NO.1のnote",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   },
+   {
+    "quote": "FA業界の勢力図を塗り替える「デジタルOS」の衝撃—シーメンスが描く、AIと自律型工場の未来2026",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。こんばんは。FA業界研究くんです。本日はFA界の世界チャンピオンである",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   },
+   {
+    "quote": "社について取り上げます。世界の製造現場が物理的な「機械の制御」から、AIとデータを主役とした「知能化」へと舵を切る中、シーメンスはその変革の急先鋒として圧倒的な存在感を放っています。2026年現在、同社はハードウェアの信頼性と最先端ソフトウェアを融合させ、工場のあり方を根本から再定義しています。本noteでは、製造業のデジタルOSへと進化したシーメンスの多角的な戦略と、その驚異的な技術的優位性の正体に迫ります。",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   },
+   {
+    "quote": "本NOTEがGOODと思っていただいたら、スキ、フォロー、高評価お願いします",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   },
+   {
+    "quote": "メンバーシップ会員様ならお得に複数の記事を読めます",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス（Siemens AG）は、FA（ファクトリーオートメーション）業界において、単なるハードウェアメーカーの枠を超え、「リアルとデジタルの融合」を体現する世界最大のテクノロジー企業として君臨しています。",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   },
+   {
+    "quote": "2026年現在、シーメンスは「Digital Industries（デジタルインダストリーズ）」部門を核に、インダストリアルAI、デジタルツイン、そしてオープンなビジネスプラットフォーム「Siemens Xcelerator」を武器として、製造業のゲームチェンジを主導しています。",
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Siemens Digital Industries Software (@siemenssoftware) / X 1 6 350 Siemens Digital Industries Software @siemenssoftware Nov 30 Leading sanitary ware and fittings manufacturer PT Surya Toto Indonesia boosts efficiency, collaboration, accuracy and visibility across design, engineering and manufacturing with a PLM system built with Designcenter X software and Teamcenter X software: sie.ag/77b2ku",
+    "url": "https://x.com/siemenssoftware",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software India (@SiemensSW_IN ... Feb 24, 2011 · All the latest news, product and industry updates from Siemens Digital Industries Software India.",
+    "url": "https://x.com/SiemensSW_IN",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software APAC (@SiemensSW_AP) / X All the latest news, product and industry updates from Siemens Digital Industries Software APAC.",
+    "url": "https://x.com/SiemensSW_AP",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software (@siemenssoftware) / X Siemens Digital Industries Software @siemenssoftware Nov 30 Leading sanitary ware and fittings manufacturer PT Surya Toto Indonesia boosts efficiency, collaboration, accuracy and visibility across design, engineering and manufacturing with a PLM system built with Designcenter X software and Teamcenter X software: sie.ag/77b2ku ALT 2 6",
+    "url": "https://x.com/siemenssoftware",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens (@Siemens) / X #AI, automation, sustainability and digital transformation. This year's Werner von Siemens Awards winners have tackled challenges across industries and communities.",
+    "url": "https://x.com/Siemens",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Siemens Digital Industries Software - LinkedIn Siemens Digital Industries Software | 995,386 followers on LinkedIn. We help organizations of all sizes digitally transform using software, hardware and services from the Siemens Xcelerator ...",
+    "url": "https://www.linkedin.com/company/siemenssoftware",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software Jobs in United States ... Today’s top 6,000+ Siemens Digital Industries Software jobs in United States. Leverage your professional network, and get hired. New Siemens Digital Industries Software jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/siemens-digital-industries-software-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Guido Feind – Managing Director Digital Industries Siemens ...Siemens Digital Industries Software Jobs in Solihull (1,000 ...Son Tong - Siemens Digital Industries Software | LinkedInMathew Thomas - Siemens Digital Industries Software | LinkedInKlaus Löckel – Go to bed with a dream and wake up with a ... Managing Director Digital Industries Siemens Germany bei Siemens · Als Teil des #TeamSiemensDeu",
+    "url": "https://de.linkedin.com/in/guidofeind",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software Jobs in Solihull (1,000 ... Oct 10, 2026 · Today’s top 1,000+ Siemens Digital Industries Software jobs in Solihull. Leverage your professional network, and get hired. New Siemens Digital Industries Software jobs added daily.",
+    "url": "https://uk.linkedin.com/jobs/siemens-digital-industries-software-jobs-solihull",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Siemens Digital Industries Software - FacebookSiemens Digital Industries Software MENA Region | CairoSiemens Digital Industry AlgérieSiemens - FacebookSiemens | Munich - FacebookAI is changing what's possible. What could that mean for your ...Meet some of the faces behind Siemens EDA. Siemens EDA ... 2 days ago · Siemens Digital Industries Software. 23,999 followers · 722 talking about this. Sieme",
+    "url": "https://www.facebook.com/SiemensDISoftware/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software MENA Region | CairoSiemens Digital Industry AlgérieSiemens - FacebookSiemens | Munich - FacebookAI is changing what's possible. What could that mean for your ...Meet some of the faces behind Siemens EDA. Siemens EDA ... Sep 15, 2026 · Siemens Digital Industries Software MENA Region, Cairo. 22,105 followers · 84 talking about this · 108 were here. Siemens Digital",
+    "url": "https://www.facebook.com/SiemensDISWMENA/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industry AlgérieSiemens - FacebookSiemens | Munich - FacebookAI is changing what's possible. What could that mean for your ...Meet some of the faces behind Siemens EDA. Siemens EDA ... Aug 4, 2026 · Siemens Digital Industry Algérie, Algiers. 5,228 followers · 7 talking about this · 223 were here. la Division Digital Automation commercialise les produits destinés aux industries: PLC",
+    "url": "https://www.facebook.com/Siemens.DI.Algeria/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.siemens.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/insights/rajecek-fravebot-agriculture-monitoring-harvesting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/artificial-intelligence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/ecosystem/engineering-group/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/ecosystem/avasis/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/ecosystem/productive-machines/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/ecosystem/moduleworks/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/insights/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/history-heritage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/partnerships/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/partnerships/arts-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/insights/us-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/businesses/smart-infrastructure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/jobs/how-to-apply/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/1AoOFNQy98qIhQVSQuTTum/en-US/industrial-ai-busting-myths-on-ai-based-visual-inspection-card-640x360.jpg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/SqBcRcT3P3jMc49yDtAwP/en-US/us-manufacturing-1-billion-story--twitter-1200x600.jpg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://assets.new.siemens.com/dam-asset/31d79d7d-b294-4d8b-ab42-b2dc896a0d7f/Growth-Summit-2026-banner-image.jpeg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://assets.new.siemens.com/dam-asset/16e92695-9afa-4fbc-a22e-4ff0ae037736/Industrial-AI-in-manufacturing-banner-image.jpeg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dex.siemens.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=seller-t5hsb56gcp43q",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/siemensSW_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://community.xcelerator.siemens.com/public/blogs/forrester-case-study-how-siemens-reinvented-its-business-model-for-the-digital-age-2025-09-11",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Siemens_Digital_Industries_Software",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/siemens-digital-industries-software",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/siemens/6kqxfd9uxp1u6cw8h",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/siemenssoftware",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SiemensSW_IN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SiemensSW_AP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/siemenssoftware",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/siemens-digital-industries-software-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/guidofeind",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/jobs/siemens-digital-industries-software-jobs-solihull",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SiemensDISoftware/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SiemensDISWMENA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Siemens.DI.Algeria/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siemenssoftware",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Siemens Digital Industries 日本 導入",
+   "results": [
+    "https://www.siemens.com/ja-jp/company/about/businesses/digital-industries/",
+    "https://www.siemens.com/ja-jp/",
+    "https://xtech.nikkei.com/atcl/nxt/news/24/01309/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/02959/110800023/",
+    "https://www.gate.com/ja/news/detail/nvidia-siemens-rockwell-stocks-digital-twin-and-ai-integration-in-26017969",
+    "https://press.siemens.com/jp/ja/pressrelease/pr-20260106-1",
+    "https://press.siemens.com/jp/ja/pressrelease/pr-20260416"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens Digital Industries 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーメンス",
+    "https://www.siemens.com/en-us/partners/finder/",
+    "https://www.dex.siemens.com/",
+    "https://www.siemens.com/ja-jp/partners/software/find-a-partner/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://shiima.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens Digital Industries Japan",
+   "results": [
+    "https://www.siemens.com/ja-jp/company/about/businesses/digital-industries/",
+    "https://www.siemens.com/ja-jp/",
+    "https://aws.amazon.com/marketplace/seller-profile?id=seller-t5hsb56gcp43q",
+    "https://x.com/siemensSW_JP",
+    "https://events.sw.siemens.com/en-US/",
+    "https://metoree.com/companies/14608/",
+    "https://blogs.sw.siemens.com/employee-spotlight/2023/06/26/kuni-horita/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens Digital Industries manufacturing customer case study",
+   "results": [
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "https://community.xcelerator.siemens.com/public/blogs/forrester-case-study-how-siemens-reinvented-its-business-model-for-the-digital-age-2025-09-11",
+    "https://www.casestudies.com/customer/siemens-digital-industries-di",
+    "https://resources.sw.siemens.com/en-US/video-digital-twin-manufacturing-case-study/",
+    "https://blogs.sw.siemens.com/nx-manufacturing/category/customer-success-story/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens Digital Industries white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Siemens Digital Industries founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Siemens_Digital_Industries_Software",
+    "https://www.siemens.com/en-us/company/investor-relations/financial-results/",
+    "https://compworth.com/company/siemens-digital-industries-software",
+    "https://www.thecompanycheck.com/company/b/siemens/6kqxfd9uxp1u6cw8h",
+    "https://www.siemens.com/en-us/company/investor-relations/annual-reports/",
+    "https://incfact.com/company/siemensdigitalindustriessoftware-plano-tx/",
+    "https://growjo.com/company/Siemens_Digital_Industries_Software"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Siemens Digital Industries",
+   "results": [
+    "https://note.com/daiki_aiwork/n/n4fb9e85abbd3?hl=en",
+    "https://note.com/yuta56/n/n650c316eb712",
+    "https://note.com/sato_hiro_dx/n/n5a71528434a9?hl=en",
+    "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "https://note.com/guaran/n/n95f74f0275d7",
+    "https://note.com/hayato_kumemura/n/ncac5dc6eceab",
+    "https://note.com/kmoriyama/n/n9179dfe9d3fe"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Siemens Digital Industries",
+   "results": [
+    "https://x.com/siemenssoftware",
+    "https://x.com/SiemensSW_IN",
+    "https://x.com/Siemens",
+    "https://x.com/SiemensSW_AP",
+    "https://x.com/siemenspartners/",
+    "https://x.com/siemenssoftware/status/2125952718548152487",
+    "https://x.com/siemenssoftware/status/2128129561988608508"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Siemens Digital Industries",
+   "results": [
+    "https://www.linkedin.com/company/siemenssoftware",
+    "https://www.linkedin.com/jobs/siemens-digital-industries-software-jobs",
+    "https://de.linkedin.com/in/guidofeind",
+    "https://uk.linkedin.com/jobs/siemens-digital-industries-software-jobs-solihull",
+    "https://be.linkedin.com/in/tongduyson",
+    "https://in.linkedin.com/in/mthomasind",
+    "https://de.linkedin.com/in/klaus-löckel-b7b08561"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Siemens Digital Industries",
+   "results": [
+    "https://www.facebook.com/SiemensDISoftware/",
+    "https://www.facebook.com/SiemensDISWMENA/",
+    "https://www.facebook.com/Siemens.DI.Algeria/",
+    "https://www.facebook.com/siemensusa/",
+    "https://www.facebook.com/Siemens/",
+    "https://www.facebook.com/SiemensDISoftware/videos/siemens-eda/152261019972440/",
+    "https://www.facebook.com/SiemensDISoftware/videos/first-access-for-realize-live-2027/1850004859747510/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens Digital Industries note 社長",
+   "results": [
+    "https://www.siemens.com/en-us/company/about/businesses/digital-industries/",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:7b0e2d43-bb71-4ddf-959a-d5ad5bb9384c/211021-cv-neikecedrik-e.pdf",
+    "https://www.siemens.com/ja-jp/company/leadership/",
+    "https://news.siemens.com/en-us/chris-stevens-president-digital-industries-us/",
+    "https://www.siemensgovt.com/company/bod-tony-hemmelgarn/",
+    "https://blogs.sw.siemens.com/employee-spotlight/2023/06/26/kuni-horita/",
+    "https://blog.siemens.com/2026/09/tony-hemmelgarn-at-realize-live-2026-industrial-intelligence-delivered/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens Digital Industries X 投稿",
+   "results": [
+    "https://x.com/siemenssoftware",
+    "https://x.com/Siemens",
+    "https://www.siemens.com/en-us/company/about/businesses/digital-industries/",
+    "https://www.siemens.com/ja-jp/company/about/businesses/digital-industries/",
+    "https://community.sw.siemens.com/s/",
+    "https://blog.siemens.com/2026/11/from-chip-to-grid-the-siemens-digital-twin-for-nvidia-dsx-ai-factories/",
+    "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529451"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）"
+ }
+}

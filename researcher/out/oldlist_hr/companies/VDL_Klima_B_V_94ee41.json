@@ -1,0 +1,393 @@
+{
+ "name": "VDL Klima B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T21:20:18.124513+00:00",
+ "official_url": "https://www.vdlklima.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Battolyser Systems and VDL Hydrogen Systems to proceed together as Alquion",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Start of military equipment production at VDL in Born",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "VDL Bus Group presents new coach at Busworld in Brussels",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "VDL Klima is part of the VDL group and focuses on designing, manufacturing and supplying a wide range of thermodynamic systems. We develop heat and cooling exchangers for a variety of industries, such as agriculture, shipping and maritime, energy, food and the high-tech semiconductor industry.",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Renewi and VDL bring recycled plastics to the automotive industry",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With the acquisition of Limoco, VDL strengthens its position in industrial air technology",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "VDL Klima is part of the VDL group and focuses on designing, manufacturing and supplying a wide range of thermodynamic systems. We develop heat and cooling exchangers for a variety of industries, such as agriculture, shipping and maritime, energy, food and the high-tech semiconductor industry.",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "VDL Groep revenue slightly decreased, results expected to recover in 2025",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With the acquisition of Limoco, VDL strengthens its position in industrial air technology",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "VDL strengthens position in electronics through acquisition of Sintecs",
+    "url": "https://www.vdlklima.com/en",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Anthony Voets - VDL Klima BV | LinkedInVDL Klima Belgium - LinkedInLuud Martens - project engineer at VDL Klima BV | LinkedInDenis van Aelst - VDL Klima | LinkedInLuud Martens - Technical specialist at VDL Klima B.V. | LinkedIn Ervaring: VDL Klima BV · Locatie: Eindhoven · 473 connecties op LinkedIn. Bekijk het profiel van Anthony Voets op LinkedIn, een professionele community van 1 miljard leden.",
+    "url": "https://nl.linkedin.com/in/anthonyvoets",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "VDL Klima - FacebookVDL Klima B.V. - FacebookVDL Klima - FacebookVDL Klima Warmtetechniek nv - FacebookVDL Klima Belgium - FacebookVDL Groep - FacebookVDL Klima - Facebook May 10, 2016 · VDL Klima. 104 followers. VDL Klima, part of VDL Groep, develops and manufactures ventilation systems and heat exchangers. VDL Klima B.V. VDL Klima - Facebook ... VDL Klima VDL Klima Warmtetechniek nv Facebook is ",
+    "url": "https://www.facebook.com/VdlKlima/",
+    "pass": 3
+   },
+   {
+    "quote": "VDL Klima B.V. - Facebook VDL Klima B.V.",
+    "url": "https://www.facebook.com/pages/VDL-Klima-BV/1827563864031256/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.vdlklima.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.vdldelmas.com/en/about-vdl-delmas/branches-of-the-vdl-heat-exchangers-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdlgroep.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Anthropic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.signify.com/global/case-studies/vdl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdlgroep.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.assets.signify.com/is/content/Signify/Assets/signify/singapore/20260119-vdl-case-study-etg-singapore-v1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/vdl-klima",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/vdl-klima-profile_b5c06a69f42e081f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/VDL_Klima",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/vdl-klima-bv/353464745",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/anthonyvoets",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/VdlKlima/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/VDL-Klima-BV/1827563864031256/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VDL Klima B.V. 日本 導入",
+   "results": [
+    "https://www.vdlklima.com/en",
+    "https://www.vdlklima.com/nl",
+    "https://www.vdldelmas.com/en/about-vdl-delmas/branches-of-the-vdl-heat-exchangers-group",
+    "https://www.vdlgroep.com/en",
+    "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-5096a22a-a0c0-4e8c-9232-d144e6e26586/897625de-db51-47b2-b2d2-3b9318326aef.pdf",
+    "https://www.linkedin.com/company/vdl-klima-bv",
+    "https://www.shipsmachinery.com/vdl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VDL Klima B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Anthropic",
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.siemens.com/ja-jp/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VDL Klima B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VDL Klima B.V. manufacturing customer case study",
+   "results": [
+    "https://www.vdlklima.com/en",
+    "https://www.signify.com/global/case-studies/vdl",
+    "https://www.vdlgroep.com/en",
+    "https://www.assets.signify.com/is/content/Signify/Assets/signify/singapore/20260119-vdl-case-study-etg-singapore-v1.pdf",
+    "https://www.casestudies.com/company/veeam/case-study/vdl-groep-moves-towards-247-global-manufacturing-with-service-continuity-from-veeam",
+    "https://www.vdlklima.com/nl",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/veeam_vdl-groep_806026.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VDL Klima B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "https://www.google.com/",
+    "https://maps.google.com/",
+    "https://open.spotify.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VDL Klima B.V. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/vdl-klima",
+    "https://rocketreach.co/vdl-klima-profile_b5c06a69f42e081f",
+    "https://growjo.com/company/VDL_Klima",
+    "https://www.zoominfo.com/c/vdl-klima-bv/353464745",
+    "https://www.vdlklima.com/en",
+    "https://www.crunchbase.com/organization/vdl-klima",
+    "https://www.idonis.ai/en/company/0450348927-vdl-klima-belgium"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com VDL Klima B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/MAGI-2",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/petitsozaiya/n/n5e97c3a29a46",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/wasabilv8/n/n33b88077be18"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VDL Klima B.V.",
+   "results": [
+    "https://x.com/VDL_Groep",
+    "https://x.com/VDL_BusCoach",
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://x.com/Seth_VdL",
+    "https://x.com/vdlagrotech",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VDL Klima B.V.",
+   "results": [
+    "https://be.linkedin.com/company/vdl-klima-bv",
+    "https://www.linkedin.com/company/vdl-klima-bv",
+    "https://nl.linkedin.com/in/anthonyvoets",
+    "https://www.linkedin.com/company/vdl-klima-belgium",
+    "https://nl.linkedin.com/in/luud-martens-638a3220",
+    "https://be.linkedin.com/in/denis-van-aelst-0b20574b",
+    "https://nl.linkedin.com/in/luud-martens-88994a155"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com VDL Klima B.V.",
+   "results": [
+    "https://www.facebook.com/VdlKlima/",
+    "https://www.facebook.com/pages/VDL-Klima-BV/1827563864031256/",
+    "https://www.facebook.com/VDL-Klima-369155766549342/",
+    "https://www.facebook.com/VDL-Klima-Warmtetechniek-nv-583616118365461/",
+    "https://www.facebook.com/VDL-Klima-Belgium-233935414022795/",
+    "https://www.facebook.com/VDLGroep/",
+    "https://www.facebook.com/VdlKlima/posts/697875256943447/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VDL Klima B.V. note 社長",
+   "results": [
+    "https://www.vdlklima.com/en",
+    "https://www.vdlklima.com/en/agents",
+    "https://www.vdlgroep.com/en/vdl-groep/management",
+    "https://www.linkedin.com/company/vdl-klima-bv",
+    "https://rocketreach.co/vdl-klima-profile_b5c06a69f42e081f",
+    "https://www.vdldelmas.com/en/about-vdl-delmas/branches-of-the-vdl-heat-exchangers-group",
+    "https://www.vdlklimafrance.com/entreprise/profil"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VDL Klima B.V. X 投稿",
+   "results": [
+    "https://www.vdlklima.com/en",
+    "https://www.vdlklima.com/nl",
+    "https://www.vdlgroep.com/en",
+    "https://www.linkedin.com/company/vdl-klima-bv",
+    "https://www.shipsmachinery.com/vdl/",
+    "https://www.werkenbijvdl.nl/en/vdl-klima",
+    "http://klima.equip4ship.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

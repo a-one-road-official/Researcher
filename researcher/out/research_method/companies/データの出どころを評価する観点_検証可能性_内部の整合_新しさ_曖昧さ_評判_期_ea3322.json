@@ -8,192 +8,8 @@
  ],
  "context": "出典の評価",
  "kind": "market",
- "researched_at": "2026-12-03T00:53:38.506554+00:00",
+ "researched_at": "2026-12-05T20:54:48.995943+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "採用などの選別アルゴリズムは、排除された人が機会を得ないため誤りの信号を残さず、提供企業は99.9%の精度を主張できるとも指摘した",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ピンカーは知能を万能の力ではなく情報処理の「ガジェット」とみなし、人間とチンパンジーの関係をAIと人間に当てはめる類推や、道具的収束（どの目標にも自己保存や権力獲得が役立つとする議論）を誤りとした",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一方、GPT-3.5以降の性能を受け、ニューラルネットワークでは人間並みの知能に届かないとした過去の見解は誤りだったと認めた",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "攻撃的投稿の常習者に注意を促す機能は、承認審査で出席者が「50セントが揶揄したらどうする」と懸念したことが判断を左右したと語る",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "FBI報道官は「誤り」と否定し、防諜タスクフォースを1,500人超に拡充したと述べた",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "イスラエルは2023年10月7日のハマス攻撃から3年を迎え、3週間後の総選挙では史上最悪の安全保障上の失敗に対するネタニヤフ首相の責任が中心的な争点になる",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: 安全保障上の失敗を治安機関の裏切りに帰す陰謀論が政権側から流布され、不利な報道には訴訟で応じる構図は、選挙の争点そのものが国内アクターによる物語操作の対象となる例であり、外国からの干渉と並んで国内発の情報操作を観察対象に含める必要を示す",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: AIの将来像は文章では伝わらず実物を見せる必要があるとする同氏の主張は、AIの脅威認識が実演に左右されやすいことを示しており、能力の誇示や誇張された実演が世論や規制の議論を動かす経路になりうる点に注意が要る",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "恩赦法は2017年の独立の試みの失敗後の緊張緩和を目的とし、独立運動関係者約400人が恩赦を受けたが、住民投票の組織に公金を使ったとして横領に問われたプッチダモン氏は除外されていた",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ある関係者は「縮小版の予備選」で「最初の失敗」だと語った",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ICEは「注意をそらし、事態を沈静化する装置」と説明する",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "学習データを持たない採用AIにも及ぶEU AI規則のバイアス検査義務と実データの必要性",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "AI監査企業BABL AIのシェイ・ブラウン氏らは、EUのAI規則（AI Act）が求めるバイアス検査を論じた",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The EU AI Act and Bias Testing",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://algorithmicbiaslab.substack.com/p/the-eu-ai-act-and-bias-testing",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Claudeのコメント: 広告収入目的の集団と国家系の工作という動機の異なる主体が同じ社会不安に便乗し、結果として当局への不信を強める方向の物語を増幅しており、拡散の量から意図や帰属を推定することの難しさを示している",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "同氏はさらに、移民税関捜査局（ICE）の投票所出動を否定しない政府側の発言、ジョージア州フルトン郡での2020年の投票用紙の押収などを列挙し、一連の動きを選挙結果を覆す準備として論じている",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: 業界が資金を出した推計が政党の公約の根拠として流通する事例であり、政策論争に影響する数値の出典の系譜をたどる検証が、影響力行使の分析でも欠かせないことを示す",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "WHO contacts Russia after reports of second suspected pneumonic plague case",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www.rapporteur.com/news/who-contacts-russia-after-reports-of-second-suspected-pneumonic-plague-case/",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: 主要国の代表団が棄権に傾く割れ方は、欧州の不一致を強調する分断の物語の材料になりやすく、採決結果そのものより票の内訳がどう発信されるかが情報面での焦点となる",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: 国際法廷の判決への反発が街頭動員と議会の駆け引きを経て法廷の権限縮小に結びついた事例であり、EUの資金と条件付けをめぐる正統性の争いは、外部の主体が「主権対EU」の物語を増幅する足場になりうる",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: 政権交代後も集会参加者を顔認識で特定できる法的基盤が残る点は、市民空間を萎縮させる監視手段が制度として持ち越されることを意味し、EUのAI法が加盟国の権威主義的統制の遺産をどこまで是正できるかを測る事例となる",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "OpenAIは調査の結果、同氏のプロンプトは影響し得なかったと述べた",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: 事実を偽らずに語彙の選択だけで脅威認識と立法の方向を動かす点は、技術事案のフレーミング（認識の枠組み設定）が政策形成に作用する経路として、影響工作の分析でも注視すべき事例である",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Russia warns against spreading 'false information' as reports emerge of second plague case",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://www.france24.com/en/europe/20261007-russia-warns-against-spreading-false-information-reports-emerge-second-plague-case",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: アウラキとの接触は、国外の過激派の宣伝がオンライン経由で軍の内部者に届いた初期の事例であり、軍の内部脅威対策が情報空間での働きかけの把握と切り離せないことを改めて示している",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Claudeのコメント: 2025年のレアアース輸出規制が残した報復への恐れが、EUの関税判断と加盟国の足並みを先回りで縛っており、経済的威圧は発動しなくても抑止として働き続けることを示す事例である",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "サンフランシスコ郡上位裁判所は2026年2月、OpenAIへの12件の訴訟を「In re: ChatGPT Product Liability Cases」に併合した",
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "採用などの選別アルゴリズムは、排除された人が機会を得ないため誤りの信号を残さず、提供企業は99.9%の精度を主張できるとも指摘した",
@@ -378,6 +194,98 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "実例": [
+   {
+    "quote": "Claudeのコメント: 広告収入目的の集団と国家系の工作という動機の異なる主体が同じ社会不安に便乗し、結果として当局への不信を強める方向の物語を増幅しており、拡散の量から意図や帰属を推定することの難しさを示している",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "同氏はさらに、移民税関捜査局（ICE）の投票所出動を否定しない政府側の発言、ジョージア州フルトン郡での2020年の投票用紙の押収などを列挙し、一連の動きを選挙結果を覆す準備として論じている",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: 業界が資金を出した推計が政党の公約の根拠として流通する事例であり、政策論争に影響する数値の出典の系譜をたどる検証が、影響力行使の分析でも欠かせないことを示す",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "WHO contacts Russia after reports of second suspected pneumonic plague case",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www.rapporteur.com/news/who-contacts-russia-after-reports-of-second-suspected-pneumonic-plague-case/",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: 主要国の代表団が棄権に傾く割れ方は、欧州の不一致を強調する分断の物語の材料になりやすく、採決結果そのものより票の内訳がどう発信されるかが情報面での焦点となる",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: 国際法廷の判決への反発が街頭動員と議会の駆け引きを経て法廷の権限縮小に結びついた事例であり、EUの資金と条件付けをめぐる正統性の争いは、外部の主体が「主権対EU」の物語を増幅する足場になりうる",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: 政権交代後も集会参加者を顔認識で特定できる法的基盤が残る点は、市民空間を萎縮させる監視手段が制度として持ち越されることを意味し、EUのAI法が加盟国の権威主義的統制の遺産をどこまで是正できるかを測る事例となる",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "OpenAIは調査の結果、同氏のプロンプトは影響し得なかったと述べた",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: 事実を偽らずに語彙の選択だけで脅威認識と立法の方向を動かす点は、技術事案のフレーミング（認識の枠組み設定）が政策形成に作用する経路として、影響工作の分析でも注視すべき事例である",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Russia warns against spreading 'false information' as reports emerge of second plague case",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://www.france24.com/en/europe/20261007-russia-warns-against-spreading-false-information-reports-emerge-second-plague-case",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: アウラキとの接触は、国外の過激派の宣伝がオンライン経由で軍の内部者に届いた初期の事例であり、軍の内部脅威対策が情報空間での働きかけの把握と切り離せないことを改めて示している",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: 2025年のレアアース輸出規制が残した報復への恐れが、EUの関税判断と加盟国の足並みを先回りで縛っており、経済的威圧は発動しなくても抑止として働き続けることを示す事例である",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "サンフランシスコ郡上位裁判所は2026年2月、OpenAIへの12件の訴訟を「In re: ChatGPT Product Liability Cases」に併合した",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "Claudeのコメント: 広告収入目的の集団と国家系の工作という動機の異なる主体が同じ社会不安に便乗し、結果として当局への不信を強める方向の物語を増幅しており、拡散の量から意図や帰属を推定することの難しさを示している",
@@ -469,18 +377,125 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "採用などの選別アルゴリズムは、排除された人が機会を得ないため誤りの信号を残さず、提供企業は99.9%の精度を主張できるとも指摘した",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ピンカーは知能を万能の力ではなく情報処理の「ガジェット」とみなし、人間とチンパンジーの関係をAIと人間に当てはめる類推や、道具的収束（どの目標にも自己保存や権力獲得が役立つとする議論）を誤りとした",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "一方、GPT-3.5以降の性能を受け、ニューラルネットワークでは人間並みの知能に届かないとした過去の見解は誤りだったと認めた",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "攻撃的投稿の常習者に注意を促す機能は、承認審査で出席者が「50セントが揶揄したらどうする」と懸念したことが判断を左右したと語る",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "FBI報道官は「誤り」と否定し、防諜タスクフォースを1,500人超に拡充したと述べた",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "イスラエルは2023年10月7日のハマス攻撃から3年を迎え、3週間後の総選挙では史上最悪の安全保障上の失敗に対するネタニヤフ首相の責任が中心的な争点になる",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: 安全保障上の失敗を治安機関の裏切りに帰す陰謀論が政権側から流布され、不利な報道には訴訟で応じる構図は、選挙の争点そのものが国内アクターによる物語操作の対象となる例であり、外国からの干渉と並んで国内発の情報操作を観察対象に含める必要を示す",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Claudeのコメント: AIの将来像は文章では伝わらず実物を見せる必要があるとする同氏の主張は、AIの脅威認識が実演に左右されやすいことを示しており、能力の誇示や誇張された実演が世論や規制の議論を動かす経路になりうる点に注意が要る",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "恩赦法は2017年の独立の試みの失敗後の緊張緩和を目的とし、独立運動関係者約400人が恩赦を受けたが、住民投票の組織に公金を使ったとして横領に問われたプッチダモン氏は除外されていた",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ある関係者は「縮小版の予備選」で「最初の失敗」だと語った",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ICEは「注意をそらし、事態を沈静化する装置」と説明する",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "学習データを持たない採用AIにも及ぶEU AI規則のバイアス検査義務と実データの必要性",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "AI監査企業BABL AIのシェイ・ブラウン氏らは、EUのAI規則（AI Act）が求めるバイアス検査を論じた",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The EU AI Act and Bias Testing",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://algorithmicbiaslab.substack.com/p/the-eu-ai-act-and-bias-testing",
+    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/reading_monkey/n/n9010c821e570",
+    "url": "https://note.com/qualityi/n/n51cba1fc5db1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
+    "url": "https://note.com/hiroshi_gomi/n/nea352d495329",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/suhahide/n/neb129f884854",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiroshi_gomi/n/n57d3d2d82243",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/reading_monkey/n/n9010c821e570",
     "status": "ok",
     "method": "http"
    },
@@ -490,17 +505,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/gtminami/n/nbb26e3733d78",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ichi_twnovel/n/n882ed4255064",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
+    "url": "https://note.com/hiroshi_gomi/n/n59e9d450ead6",
     "status": "ok",
     "method": "http"
    },
@@ -510,7 +515,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://buildersbox.corp-sansan.com/entry/2025/09/30/160000",
+    "url": "https://journal.ntt.co.jp/article/41205",
     "status": "ok",
     "method": "http"
    },
@@ -525,12 +530,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/19c125e9-35c5-48ba-a63f-f817bce95715/e03a8092/20240510_resources_ai_r5mainresults.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://netwrix.com/jp/resources/guides/data-security-best-practices/",
+    "url": "https://buildersbox.corp-sansan.com/entry/2025/09/30/160000",
     "status": "ok",
     "method": "http"
    },
@@ -540,17 +540,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.ipa.go.jp/archive/publish/qv6pgp000000103w-att/000005149.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.juse.or.jp/sqip/workshop/report/attachs/2021/4_seikabutsu_furoku.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
+    "url": "https://www.ipa.go.jp/archive/publish/qv6pgp000000103w-att/000005149.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://magicpod.com/blog/what-is-system-testing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.skygroup.jp/service/quality/article/03/",
     "status": "ok",
     "method": "http"
    },
@@ -565,34 +570,29 @@
     "method": "http"
    },
    {
-    "url": "https://www.ipa.go.jp/archive/publish/qv6pgp0000000xvu-att/000030719.pdf",
+    "url": "https://service.valtes.co.jp/s-test/blog/testing-perspective_vol76/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://genz.jp/service/systems-testing/test-design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisi.go.jp/assets/pdf/260514_Data_quality_management_guidebook_jp.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.nedo.go.jp/content/100953486.pdf",
+    "url": "https://book.st-hakky.com/purpose/data-quality-evaluation-axis",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.verizon.com/business/resources/ja/reports/2025-dbir-data-breach-investigations-report.pdf",
+    "url": "https://data.bfts.co.jp/blog/data-quality-what-is",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fisc.or.jp/document/public/file/379_1.pdf",
-    "status": "http_404",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000955126.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://sucra.repo.nii.ac.jp/records/2000568",
-    "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://crl.acrl.org/index.php/crl/article/view/24514/32348",
@@ -605,22 +605,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.rtdna.org/evaluating-sources",
+    "url": "https://guides.law.stanford.edu/c.php?g=1255722&p=9200578",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.quora.com/Why-is-it-important-to-evaluate-sources-for-credibility-reliability-and-bias",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2831188",
-    "status": "http_403",
+    "url": "https://libguides.law.ucdavis.edu/c.php?g=1035998&p=10361056",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://guides.law.stanford.edu/c.php?g=1255722&p=9200578",
+    "url": "https://www.nature.com/articles/s41599-025-06216-6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.purdueglobal.edu/blog/online-learning/credible-academic-sources/",
     "status": "ok",
     "method": "http"
    }
@@ -630,16 +630,16 @@
   {
    "query": "データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合） site:note.com",
    "results": [
+    "https://note.com/qualityi/n/n51cba1fc5db1",
+    "https://note.com/hiroshi_gomi/n/nea352d495329",
+    "https://note.com/suhahide/n/neb129f884854",
+    "https://note.com/hiroshi_gomi/n/n57d3d2d82243",
     "https://note.com/reading_monkey/n/n9010c821e570",
-    "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
     "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
     "https://note.com/gtminami/n/nbb26e3733d78",
     "https://note.com/ichi_twnovel/n/n882ed4255064",
-    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
-    "https://note.com/reading_monkey/n/n90dc6591607b",
-    "https://note.com/jack4manastalk/n/nf93aed11e4b9",
-    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68",
-    "https://note.com/ichi_twnovel/n/nf3812ef43dcb"
+    "https://note.com/ichi_twnovel/n/n40d2bf551f0f"
    ],
    "engines": [
     "ddgs:google",
@@ -650,32 +650,34 @@
   {
    "query": "データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合） note",
    "results": [
+    "https://note.com/hiroshi_gomi/n/n59e9d450ead6",
     "https://www.ipa.go.jp/disc/committee/eid2eo00000036bq-att/software-modernization-comittee-20250331-report.pdf",
-    "https://buildersbox.corp-sansan.com/entry/2025/09/30/160000",
+    "https://journal.ntt.co.jp/article/41205",
     "https://www.juse.jp/sqip/library/shousai/?id=K2023-G2Be",
     "https://www.nttd-mse.com/techsquare/tech-003/",
+    "https://buildersbox.corp-sansan.com/entry/2025/09/30/160000",
     "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/19c125e9-35c5-48ba-a63f-f817bce95715/e03a8092/20240510_resources_ai_r5mainresults.pdf",
     "https://netwrix.com/jp/resources/guides/data-security-best-practices/",
-    "https://journal.ntt.co.jp/wp-content/uploads/2025/08/JN202509.pdf",
     "https://group.ntt/jp/topics/2025/11/14/ase2025.html",
-    "https://ken.ieice.org/ken/index/ieice-techrep-125-115.html"
+    "https://note.com/zono_data/n/n620b48d2b49f"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合） やり方",
    "results": [
     "https://service.shiftinc.jp/column/3650/",
-    "https://www.ipa.go.jp/archive/publish/qv6pgp000000103w-att/000005149.pdf",
     "https://www.juse.or.jp/sqip/workshop/report/attachs/2021/4_seikabutsu_furoku.pdf",
+    "https://www.ipa.go.jp/archive/publish/qv6pgp000000103w-att/000005149.pdf",
     "https://magicpod.com/blog/what-is-system-testing/",
+    "https://www.skygroup.jp/service/quality/article/03/",
     "https://www.veriserve.co.jp/helloqualityworld/media/20260916001/",
     "https://shiftasia.com/ja/column/2020071412000001-2/",
     "https://service.valtes.co.jp/s-test/blog/testing-perspective_vol76/",
-    "https://www.skygroup.jp/service/quality/article/03/",
     "https://qiita.com/taumax/items/b70e29ef525b2e561568",
     "https://aisi.go.jp/assets/pdf/260514_Data_quality_management_guidebook_jp.pdf"
    ],
@@ -688,15 +690,15 @@
   {
    "query": "データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合） 事例",
    "results": [
-    "https://www.ipa.go.jp/archive/publish/qv6pgp0000000xvu-att/000030719.pdf",
-    "https://www.nedo.go.jp/content/100953486.pdf",
-    "https://www.verizon.com/business/resources/ja/reports/2025-dbir-data-breach-investigations-report.pdf",
-    "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/19c125e9-35c5-48ba-a63f-f817bce95715/e03a8092/20240510_resources_ai_r5mainresults.pdf",
-    "https://netwrix.com/jp/resources/guides/data-security-best-practices/",
-    "https://www.fisc.or.jp/document/public/file/379_1.pdf",
-    "https://www.soumu.go.jp/main_content/000955126.pdf",
-    "https://sucra.repo.nii.ac.jp/records/2000568",
-    "https://www.fsa.go.jp/policy/bgin/ResearchPaper_Reference_NRI_ja.pdf",
+    "https://service.shiftinc.jp/column/3650/",
+    "https://www.ipa.go.jp/archive/publish/qv6pgp000000103w-att/000005149.pdf",
+    "https://magicpod.com/blog/what-is-system-testing/",
+    "https://www.juse.or.jp/sqip/workshop/report/attachs/2021/4_seikabutsu_furoku.pdf",
+    "https://shiftasia.com/ja/column/2020071412000001-2/",
+    "https://www.skygroup.jp/service/quality/article/03/",
+    "https://service.valtes.co.jp/s-test/blog/testing-perspective_vol76/",
+    "https://www.veriserve.co.jp/helloqualityworld/media/20260916001/",
+    "https://genz.jp/service/systems-testing/test-design/",
     "https://aisi.go.jp/assets/pdf/260514_Data_quality_management_guidebook_jp.pdf"
    ],
    "engines": [
@@ -710,51 +712,67 @@
    "results": [
     "https://crl.acrl.org/index.php/crl/article/view/24514/32348",
     "https://libguides.rtc.edu/researching_and_writing/Reliability",
-    "https://www.rtdna.org/evaluating-sources",
-    "https://www.quora.com/Why-is-it-important-to-evaluate-sources-for-credibility-reliability-and-bias",
-    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2831188",
     "https://guides.law.stanford.edu/c.php?g=1255722&p=9200578",
-    "https://www.poynter.org/reporting-editing/2002/a-guide-for-evaluating-sources/",
-    "https://libguides.csun.edu/journalism/verification-and-digital-reporting",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516811/",
-    "https://www.scribbr.com/working-with-sources/evaluating-sources/"
+    "https://libguides.law.ucdavis.edu/c.php?g=1035998&p=10361056",
+    "https://www.nature.com/articles/s41599-025-06216-6",
+    "https://www.purdueglobal.edu/blog/online-learning/credible-academic-sources/",
+    "https://maag.guides.ysu.edu/c.php?g=629496&p=4393747",
+    "https://ethics.journalists.org/topics/sources-reliability-and-attribution/",
+    "https://usingsources.fas.harvard.edu/evaluating-sources-0",
+    "https://dds.rodrigozamith.com/finding-data/evaluating-data-sources/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "site:note.com データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合）",
    "results": [
+    "https://note.com/qualityi/n/n51cba1fc5db1",
+    "https://note.com/hiroshi_gomi/n/nea352d495329",
+    "https://note.com/suhahide/n/neb129f884854",
+    "https://note.com/hiroshi_gomi/n/n57d3d2d82243",
     "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68",
     "https://note.com/ichi_twnovel/n/nc49098104ba2",
     "https://note.com/tatsuya_sabato/n/ne6231483ebc7",
+    "https://note.com/ichi_twnovel/n/n52d8be583fcb",
     "https://note.com/hiro_k295/n/n64f9603eab9d",
-    "https://note.com/zono_data/n/n620b48d2b49f",
-    "https://note.com/rokuji/n/n3c7491812ff2",
-    "https://note.com/makotokam2/n/nb07f508af05f",
-    "https://note.com/qy_research/n/n4af135c4eaa1",
-    "https://note.com/makotokam2/n/nb9af6c3724dd",
-    "https://note.com/datamanagement/n/ne199fc96ae0f"
+    "https://note.com/zono_data/n/n620b48d2b49f"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 15
   },
   {
    "query": "site:x.com データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合）",
    "results": [
-    "https://jf.x.com/images/media-preview/2097921020040794131",
-    "https://jf.x.com/images/media-preview/2100343441343332356",
+    "https://jf.x.com/images/media-preview/2093936260205228348",
+    "https://jf.x.com/images/media-preview/2102941343941070871",
+    "https://x.com/nagise/status/2090074414474047539",
     "https://x.com/doctor_soba/status/2047906203217330428",
     "https://x.com/Il_mio_cavallo/status/2083356503713677471",
-    "https://x.com/t_nihonmatsu/status/2127337644158021927",
-    "https://x.com/tsuntsun2914/status/2065335458033516717",
-    "https://x.com/mMEDICI_Inc/status/2032029768926019847"
+    "https://x.com/mMEDICI_Inc/status/2032029768926019847",
+    "https://x.com/tsuntsun2914/status/2065335458033516717"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合）",
+   "results": [
+    "https://jp.linkedin.com/pulse/verifiability-line-ahmed-faris-baloğlu-2kf1f?tl=ja",
+    "https://jp.linkedin.com/pulse/building-data-led-internal-audit-department-yalcin-wi9ce?tl=ja",
+    "https://jp.linkedin.com/pulse/from-chaos-confidence-power-data-validation-migration-muraleedhara-luirc?tl=ja",
+    "https://jp.linkedin.com/pulse/data-provenance-hidden-backbone-every-ai-supply-chain-navar-blair-dulee?tl=ja",
+    "https://jp.linkedin.com/pulse/how-gather-internal-allies-better-data-quality-plauti-b-v--qrosc?tl=ja",
+    "https://jp.linkedin.com/pulse/5-steps-ensuring-accuracy-integrity-accessibility-bernie-samarasinghe?tl=ja",
+    "https://jp.linkedin.com/pulse/simple-techniques-remove-inconsistencies-from-your-datasets-lwmgc?tl=ja"
    ],
    "engines": [
     "ddgs:bing"
@@ -762,31 +780,15 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合）",
-   "results": [
-    "https://jp.linkedin.com/pulse/verifiability-engineering-ai-native-approach-theory-pablo-m-salcedo-winee?tl=ja",
-    "https://jp.linkedin.com/pulse/building-data-led-internal-audit-department-yalcin-wi9ce?tl=ja",
-    "https://jp.linkedin.com/pulse/from-chaos-confidence-power-data-validation-migration-muraleedhara-luirc?tl=ja",
-    "https://jp.linkedin.com/pulse/how-gather-internal-allies-better-data-quality-plauti-b-v--qrosc?tl=ja",
-    "https://jp.linkedin.com/pulse/5-steps-ensuring-accuracy-integrity-accessibility-bernie-samarasinghe?tl=ja",
-    "https://jp.linkedin.com/pulse/data-provenance-hidden-backbone-every-ai-supply-chain-navar-blair-dulee?tl=ja",
-    "https://jp.linkedin.com/pulse/simple-techniques-remove-inconsistencies-from-your-datasets-lwmgc?tl=ja"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
-  },
-  {
    "query": "site:facebook.com データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合）",
    "results": [
-    "https://www.facebook.com/senseiconnect/photos/主体的に学習に取り組む態度はどう扱うのがよいのか迷いが出やすいところですよね次期の方向性としては評定に含める観点を2観点知識技能思考判断表現に整理し主体的に学習/1567137098749439/",
+    "https://www.facebook.com/PwCJapan/posts/マネロンリスク評価の重要性金融機関に求められるamlcft対応の強化の中でリスク評価書の作成がより重要性を増しています本稿では有効性検証の論点に基づくリスクの特/1147165114106497/",
     "https://www.facebook.com/BureauVeritasJapan/posts/ウェビナーサステナビリティデータの第三者検証ssbj非財務情報の開示検証やgx-etsの準備としてサステナビリティ情報開示としてssbjsustainabili/122119550325165034/",
+    "https://www.facebook.com/yujihirano.arc/photos/子どもの権利の評価検証をどう進めるか国内外の取り組みから考える3月7日-以下の研究会で報告します報告内容はまだ煮詰めていないのですが子どもの権利の評価検証のため/2290304681464721/",
     "https://www.facebook.com/teikyoSPH/posts/当研究科の学生教員が改訂したデータヘルス計画の中間評価マニュアルを公開しました本マニュアルは主に国民健康保険を対象にしたデータヘルス計画の中間評価のために作成さ/1261621717505824/",
     "https://www.facebook.com/senseiconnect/posts/観点別評価って単元目標とどう結び付けるのが正解と感じることありませんか観点別学習状況の評価は各教科科目の目標や内容に照らして生徒の学習状況を観点ごとに分析的に捉/1563896532406829/",
-    "https://www.facebook.com/kyobun/posts/シリーズ次期学習指導要領-私の提言評価の観点はさらに整理統合を-西岡京都大教授に聞く各教科の評価の観点に主体的に学習に取り組む態度は必要何でも学力評価学習評価に/1079006297559989/",
-    "https://www.facebook.com/PwCJapan/posts/マネロンリスク評価の重要性金融機関に求められるamlcft対応の強化の中でリスク評価書の作成がより重要性を増しています本稿では有効性検証の論点に基づくリスクの特/1147165114106497/",
-    "https://www.facebook.com/yujihirano.arc/photos/子どもの権利の評価検証をどう進めるか国内外の取り組みから考える3月7日-以下の研究会で報告します報告内容はまだ煮詰めていないのですが子どもの権利の評価検証のため/2290304681464721/"
+    "https://www.facebook.com/senseiconnect/photos/主体的に学習に取り組む態度はどう扱うのがよいのか迷いが出やすいところですよね次期の方向性としては評定に含める観点を2観点知識技能思考判断表現に整理し主体的に学習/1567137098749439/",
+    "https://www.facebook.com/minnanokaigo/videos/リハビリ実施計画書にも掲載のある機能的度評価法fimその見方と自立度向上との関係/665125914214060/"
    ],
    "engines": [
     "ddgs:google"
@@ -796,15 +798,15 @@
   {
    "query": "データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合） note 社長",
    "results": [
-    "https://note.com/ndb_evangelist/n/na3e711705c81",
-    "https://www.juse.jp/sqip/symposium/detail/day2/",
-    "https://doi.org/10.15017/7183617",
-    "https://www.veriserve.co.jp/helloqualityworld/media/20250827001/",
-    "https://note.com/timetree_inc/n/na1cc1fe1c9e1",
-    "https://www.ipa.go.jp/archive/files/000064508.pdf",
-    "https://journal.ntt.co.jp/article/17191",
-    "https://www.nttdata.com/global/ja/news/information/2014/121501/",
-    "https://www.jasst.jp/symposium/jasst16tokyo/details.html"
+    "https://shiftasia.com/ja/column/2020071412000001-2/",
+    "https://service.shiftinc.jp/column/4740/",
+    "https://www.vamp.jp/archives/1081",
+    "https://www.ipa.go.jp/archive/publish/qv6pgp0000000zlp-att/000005144.pdf",
+    "https://www.skygroup.jp/service/quality/article/03/",
+    "https://magicpod.com/blog/what-is-system-testing/",
+    "https://service.valtes.co.jp/s-test/blog/testing-perspective_vol76/",
+    "https://www.service.ptw.inc/blog/2025-09-30_3/",
+    "https://stelaq.co.jp/column/1300"
    ],
    "engines": [
     "yahoo_jp"
@@ -814,19 +816,19 @@
   {
    "query": "データの出どころを評価する観点（検証可能性・内部の整合・新しさ・曖昧さ・評判・期待される件数との照合） X 投稿",
    "results": [
-    "https://www.nttdata.com/jp/ja/trends/data-insight/2021/0204/",
-    "https://www.ipa.go.jp/digital/software-survey/metrics/hjuojm000000c6it-att/000102171.pdf",
-    "https://shiftasia.com/ja/column/2020071412000001-2/",
-    "https://service.valtes.co.jp/s-test/blog/testing-perspective_vol76/",
-    "https://www.meti.go.jp/policy/it_policy/softseibi/metrics/process_metrics_appendix.pdf",
-    "https://service.shiftinc.jp/column/5029/",
-    "https://qiita.com/_mi/items/28619f24a6fa74ad427f",
-    "https://stelaq.co.jp/column/1300",
-    "https://www.keyence.co.jp/ss/general/embedded-software/test-quality/test-design-review-basics.jsp",
+    "https://dxpo.jp/college/front/x-algorithm.html",
+    "https://tatap.jp/knowledge/x-algorithm-update-2026-10/",
+    "https://www.cl.ecei.tohoku.ac.jp/resources/twitter_target_review/",
+    "https://blog.x.com/ja_jp/topics/company/2022/transparency-20-analysis",
+    "https://www.ipa.go.jp/disc/committee/dx-it-data-assessment.html",
+    "https://qiita.com/f_uto/items/5464a85647f8765fbddb",
+    "https://que.dailyshincho.jp/node/9427/",
+    "https://finance.biggo.jp/news/JkS7w54Ba6InF0jo_NJC",
+    "https://www.anlp.jp/proceedings/annual_meeting/2018/pdf_dir/D2-4.pdf",
     "https://aisi.go.jp/assets/pdf/260514_Data_quality_management_guidebook_jp.pdf"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -834,26 +836,26 @@
   {
    "query": "evaluating data sources verifiability internal consistency recency journalism site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/data-science-approaches-quality-from-raw-dataset-yair-rajwan-ms-dsc",
-    "https://www.linkedin.com/posts/jzhang-ai_how-knowledge-graphs-are-really-built-5-activity-7416146905585684481-0E_-",
+    "https://www.linkedin.com/top-content/technology/evaluation-of-technology-solutions/assessing-reliability-of-tech-journalism/",
+    "https://www.linkedin.com/top-content/science/science-journalism-insights/evaluating-sources-in-science-reporting/",
+    "https://www.linkedin.com/pulse/essential-strategies-verifying-data-accuracy-nokuthaba-h-z-mathema-btwvf",
     "https://www.linkedin.com/top-content/technology/best-practices-in-technology/best-practices-for-data-validation-methods/",
-    "https://www.linkedin.com/pulse/issue-6-evaluation-how-trust-agent-without-fooling-elaine-fdkze",
-    "https://www.linkedin.com/pulse/copy-unstructured-data-untapped-goldmine-sabotaging-your-tkmwe",
-    "https://www.linkedin.com/in/michael-lowe-09023611b",
-    "https://www.linkedin.com/top-content/artificial-intelligence/ai-in-journalism/journalism-s-role-in-ai-citations/",
-    "https://www.linkedin.com/posts/aidiahmi_bibliospy-bibliometrics-sciencemapping-activity-7519548860667428865-30k9",
-    "https://www.linkedin.com/in/nitika-bhatia-analyst",
-    "https://www.linkedin.com/in/erikabarker"
+    "https://www.linkedin.com/pulse/data-science-approaches-quality-from-raw-dataset-yair-rajwan-ms-dsc",
+    "https://www.linkedin.com/posts/naveedmanzoor_news-verification-for-writers-journalists-activity-7487737229818257408-fRef",
+    "https://www.linkedin.com/posts/jzhang-ai_how-knowledge-graphs-are-really-built-5-activity-7416146905585684481-0E_-",
+    "https://www.linkedin.com/learning/developing-a-critical-thinking-mindset/determining-the-reliability-of-evidence",
+    "https://www.linkedin.com/top-content/technology/data-analysis-and-decision-making/interpreting-disagreeing-data-sources/",
+    "https://www.linkedin.com/advice/1/how-do-you-assess-information-quality-different-contexts"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-09T04:52:12.570655+00:00"
 }

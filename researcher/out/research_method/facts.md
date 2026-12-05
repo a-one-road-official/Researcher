@@ -8122,37 +8122,37 @@
 ## トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）（Denzin triangulation types between-method within-method divergent findings interpretation）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「：異なるデータ・方法が、それぞれ別の側面を照らし、現象の理解が豊かになる」（https://scholarcompass.net/columns/184）
+  - 「xamining data produced from multiple methods, such as combining one-to-one interview data with」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「Method triangulation in mixed-method studies」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「mixed-method qualitative and quantitative study」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「where very different methods are triangulated. This may take the form of a」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「inter-rater reliability is not always congruent with qualitative methodologies」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「How to do triangulation in qualitative research」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「It’s worth bearing in mind that triangulation and multiple methods isn’t an easy way to make better research. You still need to do all different sources justice: make sure data from each method is being fully analysed, and iteratively coded (if appropriate). You should also keep going back and forth,」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「analysing data from alternate methods in a loop」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「you can create levels, groups and clusters to keep different analysis stages together, with quick ways to do subset analysis on data from just one method. Check out the」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「mixed-method analysis with Quirkos」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「Methodological triangulation: an approach to understanding data」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「The Research Act: A Theoretical Introduction to Sociological Methods」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
   - 「データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
   - 「どちらもノーマン・デンジンのオリジナルの類型論に由来しており、どちらにもほとんどのガイドブックが言及しないサブタイプが存在します」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「ここでは、その決定方法を説明します」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「Jenni helps you draft methods sections that say exactly what you did and why」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「「これはデータの収集方法による人為的な結果（アーティファクト）なのではないか」」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「なぜなら、共通する手法が収集するすべてのデータに対して依然として独自の方法論的限界を課すからです」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「異種手法間（Between-method）」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「これがより強力な形式である理由は、まさにそれぞれの方法が互いに関連のない形で限界を持つためです」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「手配が最も簡単な方法から始めるのではなく、最も懸念している脅威から逆算して進めましょう」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「自分自身のフレームワークをデータに押し付けている可能性があること」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「メソッド（方法論）セクションにどちらかを記述する方法」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「「この研究では三角測量を用いた」ではなく、「3つの参加者グループを用いた、人の枠組みにおけるデータの三角測量」または「半構造化インタビュー、非参加型観察、および文書分析を組み合わせた異種手法間の三角測量」と記述します」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「つまり、「間違った人々に聞いてしまったこと」を心配しているのか、それとも「間違った方法で聞いてしまったこと」を心配しているのか、ということです」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
 - 突き合わせ・推定：
+  - 「Method triangulation in mixed-method studies」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「In ‘theoretical triangulation’, a variety of different theories are used to interpret the data, such as」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「Finally there is ‘investigator triangulation’, where different researchers each conduct separate analyses of the data, and their different interpretations are reconciled or compared. People sometimes use this form of triangulation as a form of 'inter-rater reliability' to enhance the validity of your analysis and results, but we suggest caution when doing this:」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「. In participatory analysis it’s also possible to have a kind of respondent triangulation, where a researcher is trying to compare their own interpretations of data with that of their respondents.」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「How to do triangulation in qualitative research」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「While there is a lot written about the theory of triangulation, there is not as much about actually doing it (」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「the triangulation: different data sources tend to be difficult to mesh together, and will have very different discourses and interpretations. If you are seeing ‘anger’ and ‘dissatisfaction’ in interviews with a mental health service, it will be difficult to triangulate such emotions with the formal language of a policy document on service delivery.」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「In general the qualitative literature cautions against seeing triangulation as a way to improve the validity and reliability of research, since this tends to imply a rather positivist agenda in which there is an absolute truth which triangulation gets us closer to. However, there are plenty that suggest that the quality of qualitative research can be improved in this way, such as」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「It’s worth bearing in mind that triangulation and multiple methods isn’t an easy way to make better research. You still need to do all different sources justice: make sure data from each method is being fully analysed, and iteratively coded (if appropriate). You should also keep going back and forth,」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
+  - 「Software for qualitative triangulation」（https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/）
   - 「データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
   - 「データの三角測量（トライアンギュレーション）は、データのソースである」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
   - 「手法の三角測量は、データを収集する」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
   - 「手法を一定に保ちソースを変化させるのが「データの三角測量」です」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
   - 「ソースを一定に保ち手法を変化させるのが「手法の三角測量」です」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「データの三角測量は、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「手法の三角測量は、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「デンジンはデータの三角測量を3つのサブタイプに分類しました」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「使用したサブタイプを具体的に命名することで、曖昧な主張を検証可能な主張へと変えることができます」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「』の2018年のレビューには、データの三角測量には、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「それは、手法の三角測量には、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「手法の三角測量は「混合研究法（ミックスメソッド）」と同じではありません」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「手法の三角測量はより狭いアプローチであり、完全に質的研究の内部だけで完結させることができます」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
-  - 「Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
 - 一次情報の探し方：
   - 「terim_guidelines_15may2007_en.pdf」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「三角測量によって結果の妥当性が確立されたと書く場合、あなたは「確認」としての解釈を採用したことになり、構成主義の試験官から「検証されるべき単一の固定された説明が存在するという前提」を擁護するよう求められるかもしれません」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
@@ -9572,38 +9572,40 @@
 ## 統計の改訂を「生産の周期の中の直し」と「方法の改善」で分け、時期ごとに改訂の大きさを測る方法（national statistics revisions analysis vintages methodological change period uncertainty）
 - 文脈：推定
 - 手順・やり方：
-  - 「また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「後半はゼロアップクロス法の定義と、有義波の求め方の手順です」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「プロジェクトの最初に必ず行う自然条件調査（波浪、気象、潮位、流況、漂砂、深浅測量、地盤調査、水理模型実験）について、次の4点を項目ごとに整理しておくと、技術者として長く役立ちます」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：たとえば波浪観測は、港湾計画（港内静穏度の評価）、構造物の設計（波力の評価）、施工計画（施工方法と稼働率の算定）、供用時の管理（船舶の安全）に使う」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「港湾部門でも令和2年度に「波浪の観測機器2種類の概要と、データの利活用方法」が出題されています」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「（2）業務を進める手順について述べよ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「手順は箇条書きで明確に示すと伝わりやすくなります」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「「海岸管理者は、その管理する海岸保全施設を良好な状態に保つように維持し、修繕し、もって海岸の防護に支障を及ぼさないように努めなければならない」と規定され、技術上の基準の省令で点検の方法・頻度が定められた」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「長寿命化計画（個別施設計画）の策定手順を提示」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「2. 予防保全型の維持管理」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「従来の「事後保全型」は、壊れてから修繕・更新するため、ライフサイクルで見ると費用が大きくなります」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「「予防保全型」は、健全度が大きく下がる前に小規模な補修を重ねて施設を長く使い、安全・安心の水準を下げずにライフサイクルコスト（LCC）を縮減する考え方です」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「（図：予防保全型維持管理のイメージと累積費用の比較〔」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：修繕・更新の方法の案ごとに、50年程度の期間のライフサイクルコストを算定して比べる」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「Annual Updates to the Data and Methodology Used to Produce Population Estimates」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Through it all, staff in the U.S. Census Bureau’s Population Estimates Program (PEP) produce annual estimates of the population that reflect year-to-year changes. We ensure the estimates account for the various factors influencing the population by incorporating the most current data and refined methods.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「With the release of each new vintage, the full time series is revised to include the latest data and method updates, so the most recent vintage supersedes the prior vintages.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「To produce the population estimates each year, we adhere to what we call the population estimates life cycle (Figure 1). These are the main steps in the life cycle:」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Exploring new datasets or pursuing improvements to the current methodology. Not all research can be completed in one cycle, and big research projects often take more than one vintage to fully implement.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Testing new data or methodologies in the estimates before we implement a change.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「In both cases, this can include new or revised input data or changes to the methodology. When we make changes to the methodology, we typically use the new methods for the full time series, which means that the estimates for prior years could change.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「The base population is the starting point for the estimates and is typically developed from the most recent census, featuring only minimal updates to data or methodology over the course of the decade.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「This innovative approach introduced the need for annual research into the inputs and mechanics of the base population, particularly as more detail from the 2020 Census became available to us. Furthermore, it ushered in a new era in which method updates to the base population are possible when there is strong evidence to suggest an improvement could, and should, be made.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「The most common population estimate changes from one vintage to the next are revisions to the components of change. These changes come from using new or more current input data as well as from methodological changes to improve the accuracy of the estimated components.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「When we’re working with lagged data, our methodology features assumptions used to project the data forward to cover the gap. This is significant because it represents a mechanism to reflect current trends in the components that otherwise may not be picked up by the inputs.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「At the start of the COVID-19 pandemic, the NCHS deaths data did not capture the increase in deaths. A combination of new/more current files from the agency and a methodological adjustment to the deaths component improved the accuracy of the estimates.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「, and the methods used to produce these estimates require numerous assumptions.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「To help data users keep track of these changes, all vintage-to-vintage updates will be highlighted in the Vintage 2025 Release Notes, as well as in the updated methodology statement.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「We also introduce major methodological improvements during the annual Blue Book process to ensure that」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
 - 突き合わせ・推定：
-  - 「設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：砕波帯の内側では波高が砕波で減衰し、沖波の推定に使いにくい」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：①既往台風の記録（中心気圧・経路）と潮位・波浪の観測記録（想定台風の設定と計算の検証）、②陸域・海域の地形と建物のデータ（計算モデルの作成）、③海岸堤防・水門・河川堤防の諸元と構造（決壊条件の設定）、④河川の流量と異常潮位の記録（外力の重なりの評価）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：想定台風と経路の設定 → 地形・施設モデルの作成 → 再現計算による検証 → 複数経路での計算と最大包絡 → 浸水区域・浸水深・浸水継続時間の図化 → 公表と周知」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「Ⅲ-2 巨大地震時の被災状況把握（事前想定・即時推定・センシング）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「地震発生 → 津波の発生予測 → 事前想定と即時推定で被災を想定 → 施設のリアルタイム監視（カメラ・センサー）とSNSの情報で状況を把握 → 重点地域にTEC-FORCEを派遣 → 昼間・天候を見て航空機・UAVで上空から把握 → 人工衛星の精度の高い情報で広い範囲を把握」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「プレート境界の震源域直上の観測波形から、地震の震源過程や波源を推定せずに、直接津波の数値計算を行う手法が開発されています」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：揺れの分布を即時に把握（推計震度分布）／被害そのものは分からない」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：観測波形から数分で浸水範囲を推定／計算の不確実性の扱い」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：①事前想定の観点（施設の地震被災を組み込んだ最悪想定が不十分）、②即時推定の観点（沖合の観測網と即時予測の活用手法が発展途上）、③情報統合の観点（衛星・航空・CCTV・SNSの情報が別々に扱われ、組み合わせて判断する仕組みが不十分）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
+  - 「Annual Updates to the Data and Methodology Used to Produce Population Estimates」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Eric Jensen, Senior Research Scientist for Population Estimates and Coverage Measurement, Population Division; Christine Hartley, Assistant Division Chief for Estimates and Projections, Population Division」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Estimated reading time: 9 minutes」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Through it all, staff in the U.S. Census Bureau’s Population Estimates Program (PEP) produce annual estimates of the population that reflect year-to-year changes. We ensure the estimates account for the various factors influencing the population by incorporating the most current data and refined methods.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「In this blog, we take a deeper dive into the process for developing the annual estimates. Before getting into the specifics, we cover some basics that provide essential context.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Population Estimates 101」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「As noted, each year, PEP produces population and housing unit estimates that reflect demographic and housing change since the date of the most recent census. Each set of estimates features a time series of data from that census date to July 1 of the current year and is known as a “vintage.”」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Population estimates by age, sex, race and Hispanic origin.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Housing unit estimates.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「We also produce population totals for cities and towns. Any of the estimates produced for counties can be aggregated into metropolitan and micropolitan areas, which are built from one or more counties.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Population Estimates Life Cycle」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「To produce the population estimates each year, we adhere to what we call the population estimates life cycle (Figure 1). These are the main steps in the life cycle:」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Testing new data or methodologies in the estimates before we implement a change.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「— Carefully ensuring that all estimates are as accurate as possible, consistent and demographically plausible. We review at each stage of the population estimates life cycle.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Processing of the population estimates. Production starts in the fall after we receive the input data needed for the new vintage.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
 - 一次情報の探し方：
+  - 「We receive administrative records on births and deaths from the National Center for Health Statistics (NCHS), tax filing records from the Internal Revenue Service (IRS), and Medicare enrollment records from the Center for Medicare and Medicaid Services (CMS), among other inputs.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「.and key partner countries update (PDF, 5.2MB)」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
   - 「統計的にはおおむね有義波高の1.6〜2.0倍）、1/10最大波高 $H_{1/10}$（上位1/10の平均、有義波高の約1.27倍）、平均波高（有義波高の約0.63倍）です」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
   - 「設計波の設定（確率波の統計解析）、波浪推算モデルの検証、施設の被災原因の分析、沿岸漂砂・海浜変形の解析、気候変動による波浪の変化のモニタリングに使われます」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
   - 「開発は進んでいるが適用例が少なく、公共工事で積極的に採用する仕組みが必要」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
@@ -9617,9 +9619,8 @@
   - 「統計や機械学習の基礎は知っているが、ベイズは避けてきた方」（https://anagraft.com/column/articleID=964/）
   - 「e-Stat APIによる政府統計データの取得」（https://anagraft.com/column/articleID=964/）
   - 「ベイズ統計の歴史は古く、その中核であるベイズの定理は18世紀に生まれています」（https://anagraft.com/column/articleID=964/）
-  - 「ベイズ統計は長らく「理屈は美しいが計算できない」統計学でした」（https://anagraft.com/column/articleID=964/）
-  - 「深層学習を含む多くの機械学習手法は大量のデータを前提としますが、ベイズ統計は少ないデータと事前知識を組み合わせて、その時点で言える最善の推定を出す枠組みです」（https://anagraft.com/column/articleID=964/）
 - 失敗・落とし穴：
+  - 「magnitude of revisions, the statistical tests do not provide evidence of a consistent upward or downward bias in」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
   - 「遠方で発生したうねりが到達する海域もあるので、波向の季節変化に注意する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
   - 「設置と運用の面では、海底面の平坦性（岩礁を避ける）、砂地盤の洗掘・埋没や軟弱地盤への沈下、記録容量と回収頻度、航路・漁場との調整、観測期間中の構造物建設による反射波の影響などにも注意します」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
   - 「南海トラフでは、震源域の一部で大きな地震が起きた後に残りの領域でも起きる可能性があるとして、「南海トラフ地震臨時情報（巨大地震警戒・巨大地震注意）」の運用が令和元年から始まり、令和6年8月に初めて巨大地震注意が出されました」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
@@ -9634,24 +9635,24 @@
   - 「無情報という言葉を「中立で安全」と読むと、判断を誤ります」（https://anagraft.com/column/articleID=964/）
   - 「頻度論の枠組みでは、有意差が出るまで毎日結果を覗いて、出た時点で打ち切る運用は誤りを増やします」（https://anagraft.com/column/articleID=964/）
   - 「棄却を「失敗だから記録しない」と扱うと、密度の高い場所に長く留まるという性質が失われ、分布の形が歪みます」（https://anagraft.com/column/articleID=964/）
-  - 「ここで注意すべきなのは、事前分布の広さが変数の単位に依存する点です」（https://anagraft.com/column/articleID=964/）
 - 実例：
-  - 「また、波浪観測の結果からゼロアップクロス法によって有義波高と有義波周期を求める方法を説明せよ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「観測結果は波浪変形計算で対象地点の波に変換する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：健全度の将来の推移を予測する（マニュアルの劣化曲線、過去の点検結果の比較）」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：点検結果を反映し、PDCAサイクルで計画を更新する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：点検結果には、点検者による判断のばらつきや誤認の可能性がある」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：点検の方法、点検結果からの計画の評価、改善の実施の時期を、あらかじめ計画に組み込む」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「経路は対象地点ごとに複数設定し、最悪となる経路を通る条件の結果から区域図を作ります」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：海岸堤防・水門・河川堤防の決壊条件は浸水結果を大きく左右するため適切に設定する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「近年の地震災害及びその教訓を踏まえ、的確な緊急時対応に向け、事前想定及び即時推定の結果に基づいて、様々なセンシング情報の活用を図っていく必要がある」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「（1）地震及び津波による、水防災対策施設の被災状況把握のため、事前想定及び即時推定の結果に基づいて、多様なセンシング情報を効果的に組み合わせていくことが必要と考えられる取り組みについて、技術者としての立場で多面的な課題を3つ抽出し、それぞれの課題について内容を示せ」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：地震の規模・震源の即時推定や、沖合での津波の観測結果を使って、地震発生直後に行う津波浸水の予測」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「気象庁の津波予報は、事前に計算しておいた多数の結果から地震の規模と位置に合うものを選ぶ方式が基本で、さらに沖合の観測網のデータで精度を上げる技術が進んでいる」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「：沖合の観測網の充実と、即時推定の結果を「被災状況の把握地点の絞り込み」に活用する手法の確立が課題」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「事前想定・即時推定の結果で「被害が大きいと推定される区域」をまず地図に示し、そこにCCTV・UAV・TEC-FORCEを優先配置する」（https://note.com/quirky_slug9760/n/n4b239b1c3ca4）
-  - 「階層ベイズ、対戦データからの強さ推定、感染症モデル、状態空間モデル、ベイズ深層学習という実例を通し、最後に「いつベイズを使い、いつ使わないか」という実務判断で締めます」（https://anagraft.com/column/articleID=964/）
+  - 「For example, economic uncertainty can affect attitudes toward fertility and mobility, a global pandemic can cause mortality to spike, and policy changes can shape the number of people moving in or out of the country.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Importantly, we are always seeking to improve the population estimates; therefore, in theory, each aspect of the life cycle could be improved from one vintage to another. However, not all improvements can be fully developed in a single cycle. In those cases, we strive to implement continual, incremental enhancements from year to year.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「In both cases, this can include new or revised input data or changes to the methodology. When we make changes to the methodology, we typically use the new methods for the full time series, which means that the estimates for prior years could change.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「For all data, we strive to utilize the most current version possible in the population estimates. However, in some cases, the other agencies’ data lag by a year or two relative to the vintage we are processing because of the time they need to produce them.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「For example, final, full birth and death records are two years behind, meaning that for Vintage 2025, we will use data from 2023 for much of the processing. In the cases of these vital records, NCHS is able to make other provisional data — national birth and death totals as current as of June 2025 — available to us.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「Below are examples of recent changes to the components:」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「These are just some examples of revisions to the components of population change since 2020. They represent how PEP staff must remain aware of real-time changes to the population and be ready to seek reliable and empirical sources of data to confirm changes or patterns in the components and integrate these changes into the estimates.」（https://www.census.gov/newsroom/blogs/random-samplings/2026/01/updates-data-methodology-population-estimates.html）
+  - 「the end of 2026. An example of the application of smoothed estimates is available from the Australian Bureau of」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
+  - 「available in that publication. For example, the Blue Book 2026 revisions reflect those between the August」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
+  - 「early estimates (for example, the coronavirus (COVID-19) pandemic) and/or where methodological and data」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
+  - 「Two examples of years that have seen larger annual GDP revisions over a number of subsequent Blue Books are」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
+  - 「For example, Blue Book 2014 involved the first supply and use table (SUT) revisions back to 2012, which also」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
+  - 「have tended to come much later in the process. For example, Figure 4 shows that there was some stability in the」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
+  - 「2021 led to a revision from 1.7% to 2.1%. Another example is in where the revision was brought Blue Book 2023」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
+  - 「These case studies show how revisions not only reflect data revisions within the production cycle, but also」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
 - 検索結果の抜粋：
+  - 「GDP revisions in Blue Book: 2026 - Office for National Statistics — GDP revisions in Blue Book: 2026 - Office for National Statistics Office for National Statistics PDF https://www.ons.gov.uk > economy > articles > pdf」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026/pdf）
   - 「GDP revisions in Blue Book: 2026 - Office for National Statistics — GDP revisions in Blue Book: 2026 - Office for National Statistics Office for National Statistics https://www.ons.gov.uk > articles > g...」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026）
   - 「GDP revisions in Blue Book - Office for National Statistics — Oct 31, 2025 · We maintain a transparent approach in showing revisions to UK gross domestic product (GDP) estimates by publishing real-time estimates of GDP, alongside our data vintages, and by providing a...」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025）
   - 「GDP revisions in Blue Book - Office for National Statistics — Oct 31, 2025 · The T plus 3-month revision is actually more negative than the T plus 36-month vintage, but this is influenced by a couple of important periods during the pandemic period, when there were some large negative revisions in the early estimates, which were subsequently revised up when the more detailed data became available b」（https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2025）
@@ -13482,38 +13483,39 @@
 ## 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）（business survey unit response rate vs quantity response rate imputation share large units）
 - 文脈：失敗・落とし穴
 - 手順・やり方：
-  - 「staff members must consult with an appropriate staff member in Applied Research and Methods」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「for which data are not collected from every item surveyed. The paper discusses how to calculate」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「with staff from Applied Research and Methods (ARM) or other specialists to consider potential」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「from ARM typically consider the options and their implications and jointly decide how to define」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「and identify out-of-scope elements. Steps such as the following are typically taken to identify the」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「cases this information might be included in the report’s objectives, scope, and methodology」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「The report should describe the steps that were taken to evaluate the response rate and the risk of」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「Surveys” for more information on how to report the results of nonresponse bias analyses and」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「demonstrate how to use these metrics to understand and monitor the response process via」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「statistical process control methods adapted for usage with complex survey data.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「discussion of work in progress. Any views expressed on statistical, methodological, or operational」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「process control framework. In particular, they advocate analyzing response rates over」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「The statistical process control framework generally assumes a large number of」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「Section 4 presents two case studies that demonstrate how to analyze the different」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「(Methodology and Statistics Council, 2012) defines a respondent as an eligible unit for」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
+  - 「The first step of the data editing process was classification. To assign a valid kind-of-business or industry classification code to the establishment, computer programs subjected the respondents’ responses to pre-specified items of a series of data edit programs. The specific items used for classification depended on the census report forms and included:」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「The primary methods for imputing missing basic data items (such as receipts, sales, payroll, and employment) were:」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「ASM estimates are benchmarked to the Economic Censuses by setting the ASM annual estimates equal to the census benchmarks in census years. The procedure then minimizes revisions to the original ASM estimates for years between the census benchmark years. The benchmarking methodology is as follows.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「benchmarking methodology is an iterative procedure that attempts to minimize revisions to the year-to-year change while adjusting the annual levels, by finding a local minimum for the following function f and two constraints.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「https://www.census.gov/programs-surveys/economic-census/technical-documentation/methodology/disclosure.html」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「Some estimates from the 2021 ABS may not be directly comparable to prior ABS results due to changes in survey methodology. Sources of possible incomparability include changes to questionnaire wording and instructions, changes to data editing and tabulation, and changes to imputation and nonresponse adjustments.」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「. For additional information about the application process, including how to initiate a project, please contact the administrator at the primary site where the research will be conducted. Per the Federal Cybersecurity Enhancement Act of 2015, the data are protected from cybersecurity risks through screening of the systems that transmit the data.」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「Data Collection and Processing Methods」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「Changes in imputation methods」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「Changes in collection methods」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「Business process includes the following: (1) methods for producing goods or providing services, (2) distribution and logistics, (3) marketing and sales, (4) information and communication systems, (5) administration and management activities, and (6) product and business process development (including activities to identify, develop, or adapt products or a firm’s processes).」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「. A method of disclosure avoidance in which values are perturbed prior to tabulation by applying a random noise multiplier to the magnitude data, such as the sales and receipts for all firms. Disclosure protection is accomplished in a manner that causes the vast majority of cell values to be perturbed by, at most, a few percentage points.」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「creation of new software based on known methods and applications;」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「Mathematical and statistical techniques were provided by the Economic Statistical Methods Division under the direction of James Hunt, Assistant Division Chief. This work was performed under the supervision of Roberta Kurec, assisted by Sandra Peterson, and Dhanapati Khatiwoda, with staff support from Taylor Beebe, Alexandra Abzún Cadenas, Charles Champion, and Daniel Cordes.」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「For additional information about this survey or the methodology, contact」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
 - 突き合わせ・推定：
-  - 「The total quantity response rate (TQRR) is defined as the percentage of the estimated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
-  - 「item-level indicator of the “quality” of each estimate. In contrast to the URR, these weighted」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
-  - 「the TQRR for a particular estimate, it is necessary to determine the source of the final tabulated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
-  - 「An estimate with a coefficient of variation (CV) greater than 30 percent, with a total quantity」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
-  - 「suppressed from publication, unless the estimate has consistently been published for prior」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
-  - 「years and the CV and TQRR are acceptably close to the thresholds. A suppressed estimate and」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
-  - 「response rates is that they can lead to biased estimates if survey respondents and nonrespondents」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「quantity response rate or the total quantity response rate for surveys that primarily estimate dollar」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「estimate the response rate and the size of the survey population.1 Job team analysts and staff」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「1 On the basis of such information, the estimate of the population size and nonresponse may then be adjusted」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「E = estimated proportion of cases of unknown eligibility that are eligible」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「noncontacts may provide a satisfactory estimate of the percentage of out-of-scope elements.」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「of elements that can be expected to be out of scope. The basis for the estimate should be」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「As noted in the Sample Design section, data for establishments included in the nonmail stratum were estimated using information obtained from the administrative records of the IRS and SSA; and were included in the published ASM estimates.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「Difference Estimate = Census value + weight (Current value - Census value)」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「Difference Estimate = weight(Current value) + (1-weight)Census value」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「Estimates for the capital expenditures variables were not generated using the difference estimator because the year-to-year correlations were considerably weaker. The standard linear estimator was used for these variables.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「Corresponding estimates for the mail and nonmail components were combined to produce the estimates included in this publication.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「The Census Bureau recommends that individuals using these estimates incorporate sampling error information into their analyses, as this could affect the conclusions drawn from the estimates.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「An inference that the comparable, complete-survey result would be within the indicated ranges would be correct in approximately the relative frequencies shown. Those proportions, therefore, may be interpreted as defining the confidence that the estimates from a particular sample would differ from complete-coverage results by as much as one, two, or three standard errors, respectively.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「The sample estimate and an estimate of its standard error allow us to construct interval estimates with prescribed confidence that the interval includes the average result of all possible samples with the same size and design. To illustrate, if all possible samples were surveyed under essentially the same conditions, and an estimate and its standard error were calculated from each sample, then:」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「1. Approximately 68 percent of the intervals from one standard error below the estimate to one standard error above the estimate would include the average estimate derived from all possible samples.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「2. Approximately 90 percent of the intervals from 1.645 standard errors below the estimate to 1.645 standard errors above the estimate would include the average estimate derived from all possible samples.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「In the example above, the margin of error (MOE) associated with the 90 percent confidence interval is the product of 1.645 and the estimated standard error.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「For example, the Number of Employees for Dog and Cat Food Manufacturing for 2018 was estimated by the」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「to be 23,995, with an estimated RSE of 1%. Multiplying 23,995 by 1/100 produces an estimated SE of 240 employees. The lower bound of the confidence interval is 23,995 - 1.645*240 = 23,600 employees, and the upper bound of the confidence interval is 23.995 + 1.645*240 = 24,390 employees. Therefore, we are 90% confident that the Number of Employees for Dog and Cat Food Manufacturing for 2018 for the」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「is in the interval [23,600, 24,390], if this sampling process were repeated many times. It is important to note that the standard error and the relative standard error only measure sampling error. They do not measure any systematic nonsampling error in the estimates.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「The Census Bureau recommends that individuals using these estimates factor in this information when assessing their analyses of these data, as nonsampling error could affect the conclusions drawn from the estimates.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
 - 一次情報の探し方：
+  - 「The ABS is the primary source of information on research and development among for-profit businesses operating in the United States with one to nine employees. The ABS also collects data on innovation, technology, intellectual property, and financing from U.S.-based companies of all sizes.」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
   - 「times of the year , which makes them less likely to respond . Other factors such as filing」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「requirements (e.g., tax filings) may also contribute to the lower response. Although this」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「annual reports, trade association statistics, or Securities and Exchange Commission filings.」（https://ww2.amstat.org/meetings/proceedings/2020/data/assets/pdf/1505446.pdf）
@@ -13536,6 +13538,11 @@
   - 「collection, data review), or of the potential level of nonresponse bias (Peytcheva and」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
   - 「Both numerator and denominator cases are weighted by “unbiased” weights, which」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
 - 実例：
+  - 「In the example above, the margin of error (MOE) associated with the 90 percent confidence interval is the product of 1.645 and the estimated standard error.」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「For example, the Number of Employees for Dog and Cat Food Manufacturing for 2018 was estimated by the」（https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html）
+  - 「8,000 with receipts above the stratum cutoff. (Note that payroll cutoffs are applied first so cases above both cutoffs appear in payroll count.)」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「The remaining 254,000 noncertainty cases were selected using the systematic stratified random sample selection. The maximum sample weight was 40.」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
+  - 「Use of touchscreens/ kiosks for customer interface (examples: self-checkout, self-check-in, touchscreen ordering) technology, by industry: 2020」（https://ncses.nsf.gov/surveys/annual-business-survey/2021）
   - 「constructed units. Examples of survey units for different economic programs include」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
   - 「or other entity type. For example, a large, diverse company in a company-based collection may」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
   - 「A tabulation unit houses the data used for estimation (or tabulation, in the case of a census).」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
@@ -13546,11 +13553,6 @@
   - 「only partially completed questionnaires. For example, criteria might be: more than half of all」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
   - 「The survey process itself can also help identify out-of-scope elements. For example, we may」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
   - 「example, if membership in the survey population depends on the operation of a business at a」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「cases this information might be included in the report’s objectives, scope, and methodology」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「example, response rates could be reported by strata in separate columns if they differ」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「For calculating survey response rates, survey cases can be divided into four main groups:」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「2. eligible cases that are not interviewed (nonrespondents),」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
-  - 「3. cases of unknown eligibility, and」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
 
 ## 統計の速報から確報への直しを最初の値の大きさと並べて読む（相対の平均絶対改訂・時点ごとの版の比較・調査報道の書き手）（relative mean absolute revision first estimate vintage comparison statistics journalism）
 - 文脈：失敗・落とし穴
@@ -16161,8 +16163,8 @@
   - 「coverage across all economic sectors . It may indeed be the case that these data are being」（https://www.apec.org/docs/default-source/publications/2020/4/overview-of-the-sme-sector-in-the-apec-region---key-issues-on-market-access-and-internationalization/220_psu_sme-market-access-and-internalization.pdf?sfvrsn=2758bd1_1）
   - 「Please give a precise definition. For example, if small-sized enterprises are differentiated」（https://www.apec.org/docs/default-source/publications/2020/4/overview-of-the-sme-sector-in-the-apec-region---key-issues-on-market-access-and-internationalization/220_psu_sme-market-access-and-internalization.pdf?sfvrsn=2758bd1_1）
   - 「possible (for example, if the data are disaggregated by firm size or by economic sector).」（https://www.apec.org/docs/default-source/publications/2020/4/overview-of-the-sme-sector-in-the-apec-region---key-issues-on-market-access-and-internationalization/220_psu_sme-market-access-and-internalization.pdf?sfvrsn=2758bd1_1）
-- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ22頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113）（Getstats number hygiene rules explained in full Royal Statistical Society journalists）
 - 文脈：検証
@@ -16176,58 +16178,75 @@
 ## 産業統計と品目統計の対応の読み方（特化率・カバー率・主産業の分類・業種の付け替えで年次の増減が出る問題・センサスの方法論の付録・4-113）（industry statistics vs product statistics specialization ratio coverage ratio census manufacturing methodology reclassification）
 - 文脈：探し先
 - 手順・やり方：
-  - 「estimating methods, and reflect changes in industry classifications as」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「respect to concepts and methods of measurement.」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「Where the deflation method is used by FRB, the shortcomings of the」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「6SeeGNP by Major Industry, Methods and Concepts, p. 3.」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「For further explanation and procedures which vary with the method of in-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「Statistical Framework for Analysis」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「methods used to measure output for the component manufacturing」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「The statistical framework for analyzing the relationship between」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「To measure differences between the two methods, the detailed FRB」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「reflected by the FRB methodology. Changes in technology have also」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「methodology and data sources.」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「been based on less detailed methods than employed for the preceding」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「a gross product price index calculated by the double deflation method.5」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「unpublished document, "GNP by Major Industry; Concepts and Methods," and」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「Methods,"current-dollar figures are compiled by summing the appro-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「なお、SNA産業連関表（SNA-IO）は当該方法で作成している」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「毎月、一定の統計上の抽出方法に基づき選定された全国約9千世帯の方々を対象として家計の収入・支出,貯蓄・負債などを調査」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「季節的、社会制度による1年を周期として繰り返される変動（5月に大型連休で工場の操業日数が減って生産が減る、決算対策のために年度末に生産が増える等の周期的変動）の影響を取り除くこと」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「金属熱処理加工業に関する生産の動向を加工方法別、用途別に把握し、金属プレス加工業に関する販売の動向を用途別、原材料別に把握し、金属熱処理加工業及び金属プレス加工業の振興を図るための行政施策の企画・立案の基礎資料を得ることを目的とする毎月の調査」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「標本となる抽出単位について、枠内における位置関係に規則性を持たせるような抽出方法」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「地球規模の国際地域（または国）間産業連関表であり、「非競争輸入型」で作成されており、二国間表と多国間表がある」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「試験調査により、調査事項とその定義、調査の単位、調査票の設計、調査方法、調査員の訓練方法、等が適当であるか検討、改善を図れる」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「毎月「商業販売統計速報（確報）」にて、販売額とあわせて業種別商業販売額指数、大型小売店業態別・商品別販売額指数が公表されている」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「ただし、それぞれの指数がカバーする範囲や推計方法の違いなどから、国内総生産（GDP）とは必ずしも一致しない」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「に分け、各層から必要な標本数を無作為に抽出する方法」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「統計結果の公表の方法として、一般的に調査結果の基本的な結果数字を「速報」として一旦公表し、その後、詳細な集計を行い、調査項目全体を「確報」として公表するという形を採ることが多い」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「分布の形が単峰型になっている場合、そのピークの位置に対応する値」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「作成方法は全国の鉱工業指数に準拠しているが、地域の特性を反映させるために採用品目やウェイトは地域独自のものが設定されている」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「調査対象に統計調査員が訪問し、調査票を配布・留置し、調査対象者が記入（自計）後、統計調査員が取集（回収）する調査のやり方」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「系統抽出法のうち最も基本的なものであり、各抽出単位に一連番号を与え抽出の出発点となる位置（抽出用一連番号）を無作為に決め、それから一定間隔毎に標本を抽出し、所定数の標本を得る方法」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
 - 突き合わせ・推定：
-  - 「The Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「Annual estimates of gross product originating in manufacturing in-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「226Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「228Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「(or, in a few cases, material inputs) are used to estimate output,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「industries, a man-hour or employment series adjusted for estimated」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「estimates used with man-hour or employment figures are derived from」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「230Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「234Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「or employment series adjusted for estimated changes in productivity」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「236Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「240Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「242BasicIndustry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「244Basic Industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「246Basic industry Product Estimates」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「特定サービス産業動態統計調査、生産動態統計調査等が代表的であり、産業連関表の推計には不可欠な情報である」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「全国基本表をベンチマークとして最新の情報を駆使して取り込んで推計した各年毎の産業連関表」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「Quarterly Estimates of GDP」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「公表時期及び推計データの違いによる1次QE、2次QEが存在する」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「建設業等に対する建設機械の販売台数等を調査し、国内における建設機械保有台数の現況、流通現況の実態を明らかにし、建設機械保有台数の現況並びに流通現況の実態を明らかにし、建設機械需要の予測、災害復旧の対応能力の推定等、経済産業行政及び国土交通行政の基礎資料を得ることを目的とする２年周期の調査」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「主要鉱工業製品の生産費用構成（原価構成）を把握し、産業連関表作成のための投入構造推計の基礎資料を得ることを目的として調査」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「一般に家計消費は国民概念で推計されており、日本の家計消費には海外で行った日本の居住者の消費が含まれ、1年未満の外国人居住者の消費は含まれない」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「国民所得勘定では、一定期間内に新しく生産された財貨・サービスの価値額（国民所得）が生産・分配・支出という三つの異なる側面から推計される」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「それぞれの推計値は概念的には一致すべきものであり、これを「三面等価の原則」という」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「動態統計の場合は、指数などの加工統計に活用するため、一次統計により報告された数値そのもの（報告値）だけでなく、未報告事業所分等の推計データを含んだものとなる」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「JIPデータは、各部門別に全要素生産性（TFP）を推計するために必要な、資本サービス投入指数と資本コスト、質を考慮した労働投入指数と労働コスト、名目および実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果、などの年次データから構成されている」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「産業連関表を作成する過程で必要となる各産業部門間の「財」の取引に伴う商業マージンの推計に関する基礎資料を得ることを目的とする調査」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「地域産業連関表の交易（移出入）を推計するための基礎調査」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「ただし、それぞれの指数がカバーする範囲や推計方法の違いなどから、国内総生産（GDP）とは必ずしも一致しない」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「多段抽出法では抽出段階を増やすことにより推定精度が落ちるのを補う意味もある」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
 - 一次情報の探し方：
-  - 「This PDF is a selection from a published volume from the National」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「用語の解説 - 経済産業統計まる分かり（METI/経済産業省）」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「生産動態統計調査などをもとに、月々の鉱業・製造工業の生産、出荷、在庫、在庫率動向、生産能力、稼働率、生産予測等を2020年平均を基準（=100）として指数化したもので、鉱工業全体の動きを示す代表的な指標」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「国内あるいは地域内においてある特定の期間（通常1年間）における財・サービスの流れ（経済循環）を、産業部門相互間及び産業と家計や海外との取引関係を、タテ、ヨコの行列（マトリックス）形式で表したマクロ経済統計である」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「特定の活動（財、サービス、品目別生産等）に着目した統計で、事業所がいずれの産業分類に格付けされるかを問わず、当該活動のすべてを調査する統計」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「特定サービス産業動態統計調査、生産動態統計調査等が代表的であり、産業連関表の推計には不可欠な情報である」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「平成20年4月から運用を開始した政府統計共同利用システムの一機能で、政府統計ポータルサイト「政府統計の総合窓口」の呼称」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「構造統計（工業統計調査など）や動態統計（生産動態統計調査など）は一次統計である」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「新統計法に基づき行政機関が行う統計調査のうち、基幹統計調査以外のもの」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「関税率表の基礎のみならず、貿易統計、生産統計及び輸送統計の各分野での利用のために、世界関税機構（WCO）によって作成された品目表」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「国連により提唱された一国の経済のストックとフローを体系的、統一的に記録する包括的かつ詳細な仕組みと定義づけられたマクロ的経済統計システムのこと」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「統計関係者の士気の高揚と統計知識の普及に寄与することを目的として、我が国の統計改善・発達に貢献した者を顕彰する賞」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「元統計委員会委員長である大内兵衛博士の業績を記念するために1953年（昭和28年）に設けられた」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「毎年、全国統計大会の席上で表彰式が行われる」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「経済産業省大臣官房調査統計グループ 構造・企業統計室所管」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「平成13年度以降は、「産業経済動向調査」（承認統計調査）を統合して実施」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
 - 失敗・落とし穴：
+  - 「把握漏れ、回答の誤り等の調査誤差や符号附け誤り、計算誤り等の集計誤差など調査全体の仕組みから来る誤差」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「あくまで指数水準を修正しただけなので基準改定による品目の入れ替えやウェイトの違い等は考慮されておらず、長期間に渡る比較の際には注意が必要」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「公表物の「利用上の注意」の「記号及び注記」の欄で、「秘匿値:x」の意味について説明している」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
   - 「placements by demographic group have the potential to lead to bias in coeﬃcient estimates ( Bond et al. ,」（https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf）
   - 「Card et al. (2024) provide biased-corrected estimates of industry pay premiums purged of」（https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf）
 - 実例：
-  - 「In the case of multiunit companies, the manufacturer was requested to report the value of products transferred to」（https://downloads.regulations.gov/EPA-HQ-OAR-2016-0243-0450/content.pdf）
-  - 「of output vary over time. Such variations may occur, for example,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「may not, because of imperfections, for example, in the data for price」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「(or, in a few cases, material inputs) are used to estimate output,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「data inconsistencies. For example, comparisons between columns 3」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「caused shifts in the unit cost of materials. For example, the value added」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「example, the 1947—64 average annual rates for the FRB indexes re-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「from the FRB measures. For example, the higher OBE growth rate」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「movements occur, such as during 1949—51. For example, the year-to-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「annual variations. For example, during the Korean conflict substantial」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「because they contain examples of the major causes of differences be-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「example, larger changes in quantity of value added than in total output」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「totals. For example, the 1955 figure for IVA raised the GPO total for」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「also been a significant shift of product mix. For example, metal house-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「production and may include, as in the case of ferrous castings, the」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+  - 「例えば「3ヶ月移動平均」であれば、ある年の4月については3月〜5月の、5月については4月〜6月の平均値というように、1ヶ月ずつずらした各Xヶ月の平均値を期間の中心月の値としたもの」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「旧統計法では、第16条により、指定統計調査の結果は原則として速やかに公表すべきものとされていた」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「例えば、日本にある外資系企業の生産活動は含まれるが、海外にある日系企業の生産活動は含まれない」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「JIPデータは、各部門別に全要素生産性（TFP）を推計するために必要な、資本サービス投入指数と資本コスト、質を考慮した労働投入指数と労働コスト、名目および実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果、などの年次データから構成されている」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「事業所・企業統計の調査結果を活用する場合が多いが、同調査の業種の格付けは事業者の自主申告であるという問題あり」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「主に商業動態統計調査（2または3年周期で実施される商業統計調査を母集団とした標本調査）において、商業統計調査結果が公表された時点で、前回の商業統計調査時点までさかのぼって業種別販売額を商業統計調査の結果と一致させるように数値の改訂を行うこと」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「例えば「相関係数が0.2と0.4であることから、後者は前者より2倍の相関がある」などと言うことはできない」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「統計結果の公表の方法として、一般的に調査結果の基本的な結果数字を「速報」として一旦公表し、その後、詳細な集計を行い、調査項目全体を「確報」として公表するという形を採ることが多い」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「集計に時間がかかる調査では、数回に分けて結果を公表することもある」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「ある変数Xが1%変化した時に、その結果として他の変数Yが何%変化するかを示す指標値」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「一定の条件（時間・空間・標識）で定められた集団について調べた（あるいは集めた）結果を、集計・加工して得られた数値」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「米国では内国歳入庁（IRS）、社会保障庁（SSA）及び労働統計局（BLS）の行政情報を基とし、企業組織調査（COS）等の結果がフィードバックされている」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「例えばある試験で、クラス全員が同じ点数であった場合（全員が平均値であった場合）のデータは、ばらつきがないので、標準偏差や分散は0となる」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「調査対象全体の中から一部を抽出し、この抽出した部分だけを調査し、その結果から全体についての値を推計しようとする方法（サンプル調査、一部調査と同義）」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
+  - 「典型又は代表の選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証がない」（https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html）
 - 検索結果の抜粋：
   - 「第1回 機械屋にもわかる経済統計の読み方 | 日本機械学会誌製造業、卸小売業、鉱業の生産物分類への対応について工業統計表（産業編、品目編）経済産業省生産動態統計と 工業統計の概念差について機械屋にもわかる経済統計の読み方 - J-STAGE — 2018年12月、勤労統計不正で世の中が大きく揺れた。経済統計に従来以上の注目が向けられ、統計の精度の低下が心配されている。 経済統計には「報告」「作成」「利用」の三つの側面があるが、「報告」の側面については語られることが少なく、議論されることはほとんどない。経済統計の解説書も「作成者」（=政府・法人等の作成機関）または「利用者」（=行政・研究者等）によって大半が書かれている。統計について精度が低いと声を大にして叫ぶのは「利用者」であり、それとは反対に企業の報告者は黙々と官庁等に統計数値を記載した調査票を送付している。 ほとんど注目されていない統計」（https://www.jsme.or.jp/kaisi/1214-50/）
 
@@ -16874,11 +16893,11 @@
 
 ## 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）（CJR The Audit reporting estimates private company numbers attribution）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ24頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+- 実例：記載なし（読んだ24頁・検索12回）
 
 ## 毎月勤労統計の標本交替・ベンチマーク更新の断層の読み方（1月分の段差・ギャップの要因の分け方・統計委員会の評価・4-120）（Monthly Labour Survey Japan sample rotation benchmark revision gap）
 - 文脈：統計の版

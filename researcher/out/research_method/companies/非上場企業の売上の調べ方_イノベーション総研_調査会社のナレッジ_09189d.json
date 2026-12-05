@@ -8,8 +8,58 @@
  ],
  "context": "探し先",
  "kind": "market",
- "researched_at": "2026-12-03T02:51:28.896597+00:00",
+ "researched_at": "2026-12-05T20:55:20.014097+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "ただし、ページに更新日があっても、売上の対象年度が新しいとは限らない点に注意してください",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗への懸念を伝え、軌道修正につながったと回答した材料",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新規事業の失敗・撤退（4）",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新規事業の失敗要因を6つの軸で診断",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "競合シェアの調べ方｜情報源・計算方法と比較の注意点",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "市場調査会社8社を比較｜新規事業で失敗しない選び方と依頼例",
+    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新規事業の失敗・撤退（4）",
+    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新規事業の失敗要因を6つの軸で診断",
+    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "実例": [
    {
     "quote": "「もう少し顧客に聞く」ではなく、「予算を持つ人へ、試行結果を示して検討条件を確認する」と具体化してください",
@@ -886,6 +936,26 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "検索結果の抜粋": [
+   {
+    "quote": "非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 非上場企業の売上の調べ方を、無料の5ステップと有料データベースで解説。 決算公告に売上がない理由、単体・連結の違い、推定の計算例も紹介します。 888名の独自調査を踏まえ、競合の売上を新規事業の判断に使う記録例まで整理しました。",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 本記事では、無料で探す5ステップ、有料サービスの選び方、売上が不明なときの推定方法を解説します。 イノベーション総研の888名調査と実務向けの記録例も使い、調べた数字を参入判断や次の顧客検証へつなげる方法まで整理します。",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 非上場企業の売上の調べ方を、無料の5ステップと有料データベースで解説。決算公告に売上がない理由、単体・連結の違い、推定の計算例も紹介します。888名の独自調査を踏まえ、競合の売上を新規事業の判断に使う記録例まで整理しました。",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "市場規模の調べ方｜公開統計とフェルミ推定の6ステップ",
@@ -1169,158 +1239,13 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "ただし、ページに更新日があっても、売上の対象年度が新しいとは限らない点に注意してください",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗への懸念を伝え、軌道修正につながったと回答した材料",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新規事業の失敗・撤退（4）",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新規事業の失敗要因を6つの軸で診断",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "競合シェアの調べ方｜情報源・計算方法と比較の注意点",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "市場調査会社8社を比較｜新規事業で失敗しない選び方と依頼例",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新規事業の失敗・撤退（4）",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新規事業の失敗要因を6つの軸で診断",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 非上場企業の売上の調べ方を、無料の5ステップと有料データベースで解説。 決算公告に売上がない理由、単体・連結の違い、推定の計算例も紹介します。 888名の独自調査を踏まえ、競合の売上を新規事業の判断に使う記録例まで整理しました。",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 本記事では、無料で探す5ステップ、有料サービスの選び方、売上が不明なときの推定方法を解説します。 イノベーション総研の888名調査と実務向けの記録例も使い、調べた数字を参入判断や次の顧客検証へつなげる方法まで整理します。",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 非上場企業の売上の調べ方を、無料の5ステップと有料データベースで解説。決算公告に売上がない理由、単体・連結の違い、推定の計算例も紹介します。888名の独自調査を踏まえ、競合の売上を新規事業の判断に使う記録例まで整理しました。",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kiyo_ai_note/n/n0a9ac673d208",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kagawatomo/n/ncff94edf550c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/xoperation/n/n93109494872d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kabuberry_/n/n061c7c0622d5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tck/n/n95812964bcbb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/buysell/n/ne8ef49ae775a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ritsumei.ac.jp/lib/pub/d08/010/12_companysearch.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://service.g-search.jp/2024/12/20/01062.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tasty_yarrow630/n/n2151fcfbffcf",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.spglobal.com/market-intelligence/jp/solutions/products/private-company-data",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://irshukatsu.com/guide/ir-joho-hijojo",
+    "url": "https://note.com/isa99999/n/n7aadf977f2e7",
     "status": "ok",
     "method": "http"
    },
@@ -1330,53 +1255,58 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/irshukatsu/n/n9fd752118742",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/irshukatsu/n/n764660c71144",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/s_o_0517/n/n51e06bbe1aed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://service.g-search.jp/2024/12/20/01062.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://jo-katsu.com/campus/4396/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shijo-kibo-shirabekata/",
-    "status": "ok",
+    "url": "https://www.crunchbase.com/",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://prtimes.jp/main/html/rd/p/000000067.000163568.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.daiwa-grp.jp/activities/assets/pdf/455f4f461a9a09a7eed12878eca6b9f2_1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mri.co.jp/knowledge/column/20251216.html",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/csrreports30report.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.privco.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bizminer.com/private-company-valuation-data/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://inex.one/blog/japanese-expert-networks",
-    "status": "ok",
+    "url": "https://www.spglobal.com/market-intelligence/en/solutions/products/private-company-data",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -1385,13 +1315,18 @@
     "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/pulse/how-find-private-company-information-databases-big-data-sourcescrub-2inre",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://sites.uw.edu/uwtacomalibrary/2019/05/28/become-privy-to-private-company-research/",
+    "url": "https://easynihon.com/blog/japan-company-search-meti-gbizinfo-guide-2026",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/platform-data/financials",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -1400,314 +1335,178 @@
   {
    "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） site:note.com",
    "results": [
-    "https://note.com/kiyo_ai_note/n/n0a9ac673d208",
-    "https://note.com/kagawatomo/n/ncff94edf550c",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/kabuberry_/n/n061c7c0622d5",
-    "https://note.com/tck/n/n95812964bcbb",
-    "https://note.com/buysell/n/ne8ef49ae775a",
-    "https://note.com/kvaluation/n/n7b6303bafca3",
-    "https://note.com/diggle/n/nf18d4b8e0a8c",
-    "https://note.com/suzukiyuto/n/n4b49fca9f975",
-    "https://note.com/hr_sol_evangel/n/n55f519df39ed"
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://note.com/irshukatsu/n/n9fd752118742",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/irshukatsu/n/n764660c71144",
+    "https://note.com/s_o_0517/n/n51e06bbe1aed",
+    "https://note.com/bostoncareer/n/n851ecafa45ab"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） note",
    "results": [
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://www.ritsumei.ac.jp/lib/pub/d08/010/12_companysearch.pdf",
-    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "https://note.com/zaimani_com/n/n55c23417fd36",
-    "https://note.com/tasty_yarrow630/n/n2151fcfbffcf",
-    "https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/",
-    "https://irshukatsu.com/guide/ir-joho-hijojo",
     "https://note.com/irshukatsu/n/n9fd752118742",
-    "https://note.com/sk_kasou/n/n5f399867efe8"
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
+    "https://jo-katsu.com/campus/4396/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 12
+   "n_hits": 7
   },
   {
    "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） やり方",
-   "results": [
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://www.ritsumei.ac.jp/lib/pub/d08/010/12_companysearch.pdf",
-    "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "https://service.g-search.jp/2024/12/20/01062.html",
-    "https://www.youtube.com/watch?v=Lkugw2q8Sew",
-    "https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/",
-    "https://www.spglobal.com/market-intelligence/jp/solutions/products/private-company-data",
-    "https://irshukatsu.com/guide/ir-joho-hijojo",
-    "https://note.com/sk_kasou/n/n5f399867efe8"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） 事例",
-   "results": [
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://iri-group.jp/knowledge/knowhow/plan/shijo-kibo-shirabekata/",
-    "https://prtimes.jp/main/html/rd/p/000000067.000163568.html",
-    "https://www.daiwa-grp.jp/activities/assets/pdf/455f4f461a9a09a7eed12878eca6b9f2_1.pdf",
-    "https://www.mri.co.jp/knowledge/column/20251216.html",
-    "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/csrreports30report.pdf",
-    "https://www.hitachi-hri.com/research/researchreport/introductionresearch/is004.html",
-    "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "https://service.g-search.jp/2024/12/20/01062.html"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "how to find private company revenue Japan consulting knowledge base",
-   "results": [
-    "https://www.privco.com/",
-    "https://bizminer.com/private-company-valuation-data/",
-    "https://inex.one/blog/japanese-expert-networks",
-    "https://about.crunchbase.com/blog/private-company-data",
-    "https://www.linkedin.com/pulse/how-find-private-company-information-databases-big-data-sourcescrub-2inre",
-    "https://sites.uw.edu/uwtacomalibrary/2019/05/28/become-privy-to-private-company-research/",
-    "https://libguides.lmu.edu/c.php?g=323523&p=2174185",
-    "https://veridion.com/insights/articles/how-to-find-a-private-companys-revenue",
-    "https://www.moodys.com/web/en/us/capabilities/company-reference-data/orbis.html",
-    "https://www.factset.com/marketplace/catalog/product/factset-private-company-financials"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
-   "results": [
-    "https://note.com/kiyo_ai_note/n/n0a9ac673d208",
-    "https://note.com/kagawatomo/n/ncff94edf550c",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/kabuberry_/n/n061c7c0622d5",
-    "https://note.com/tck/n/n95812964bcbb",
-    "https://note.com/buysell/n/ne8ef49ae775a",
-    "https://note.com/diggle/n/nf18d4b8e0a8c",
-    "https://note.com/suzukiyuto/n/n4b49fca9f975",
-    "https://note.com/kvaluation/n/n7b6303bafca3",
-    "https://note.com/hr_sol_evangel/n/n55f519df39ed"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
-   "results": [
-    "https://x.com/luigi_jpn/article/2095766103033282864",
-    "https://x.com/hiroaki_naberun",
-    "https://jf.x.com/images/media-preview/2111642165734412728",
-    "https://x.com/kazumono_com/status/2105595576888991769",
-    "https://x.com/zenmizo/status/2067530235437072458",
-    "https://x.com/zenmizo/status/2048906876252020800",
-    "https://x.com/fujitaka_biz/status/2031837829157032184",
-    "https://x.com/TANANY_VC/status/2056630768051568931",
-    "https://x.com/F_kokutiyou/status/1261129182949462017"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:linkedin.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
-   "results": [
-    "https://jp.linkedin.com/in/%E5%B4%87%E4%B9%8B-%E5%90%8D%E5%80%89-335967102",
-    "https://jp.linkedin.com/company/innovationengine",
-    "https://jp.linkedin.com/in/kohei-nagao-iri",
-    "https://www.linkedin.com/posts/燎汰-青柳-291aab242_非上場株価の調べ方非上場株式の評価方法と計算方法を解説part2-activity-6976445317634306049-oc8e",
-    "https://www.linkedin.com/posts/株式会社ccイノベーション_市場調査レポート-株式会社ccイノベーション-activity-7090562599494287360-cbjB",
-    "https://jp.linkedin.com/pulse/navigating-complexities-fair-value-measurements-unlisted-dace-lace-ee2lf?tl=ja",
-    "https://jp.linkedin.com/posts/goshin-mizuno-32746910_35木jpx総研主催上場会社向けイベントjpxイノベーションフォーラム-activity-7422908905606950913-k5TW",
-    "https://jp.linkedin.com/posts/naka-cpa_非上場のファイナンスにあたって株式投資の勉強をするとめちゃくちゃ親和性が高い-activity-7429812132159873024-Bxfk"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "site:facebook.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
    "results": [],
    "engines": [],
    "n_hits": 0
   },
   {
-   "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） note 社長",
+   "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） 事例",
    "results": [
-    "https://note.com/tasty_yarrow630/n/n2151fcfbffcf",
-    "https://note.com/note_ir/n/n54b3758e7431",
-    "https://note.com/nec_iise/n/n399a0c91614b",
-    "https://www.youtube.com/watch?v=qSYON8hZzjo",
-    "https://keiei-note.wizbiz.jp/",
-    "https://irnote.com/",
-    "https://note.com/mute_holly6220/n/n013f9f042b28",
-    "https://www.nistep.go.jp/activities/sti-horizon%E8%AA%8C/vol-08no-04/stih00318/",
-    "https://robo.japanstep.jp/learn/2025/03/1000/",
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/"
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
+    "https://jo-katsu.com/campus/4396/",
+    "https://note.com/irshukatsu/n/n9fd752118742"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
+  },
+  {
+   "query": "how to find private company revenue Japan consulting knowledge base",
+   "results": [
+    "https://www.crunchbase.com/",
+    "https://www.spglobal.com/market-intelligence/en/solutions/products/private-company-data",
+    "https://about.crunchbase.com/blog/private-company-data",
+    "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "https://easynihon.com/blog/japan-company-search-meti-gbizinfo-guide-2026",
+    "https://pitchbook.com/platform-data/financials",
+    "https://waseda-jp.libguides.com/research-navi/find_kigyo/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
+   "results": [
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://note.com/irshukatsu/n/n9fd752118742",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/irshukatsu/n/n764660c71144",
+    "https://note.com/bostoncareer/n/n851ecafa45ab",
+    "https://note.com/s_o_0517/n/n51e06bbe1aed"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
+   "results": [
+    "https://jp.linkedin.com/company/innovationengine",
+    "https://jp.linkedin.com/in/kohei-nagao-iri",
+    "https://www.linkedin.com/posts/燎汰-青柳-291aab242_非上場株価の調べ方非上場株式の評価方法と計算方法を解説part2-activity-6976445317634306049-oc8e",
+    "https://www.linkedin.com/pulse/なぜ医療機器の巨人は何も変えないという決断で売上を3倍にできたのか破壊的ではなく進化させるイノベーション-shin-yamamoto-0szgf",
+    "https://jp.linkedin.com/pulse/navigating-complexities-fair-value-measurements-unlisted-dace-lace-ee2lf?tl=ja",
+    "https://jp.linkedin.com/posts/goshin-mizuno-32746910_35木jpx総研主催上場会社向けイベントjpxイノベーションフォーラム-activity-7422908905606950913-k5TW",
+    "https://jp.linkedin.com/posts/naka-cpa_非上場のファイナンスにあたって株式投資の勉強をするとめちゃくちゃ親和性が高い-activity-7429812132159873024-Bxfk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）",
+   "results": [
+    "https://www.facebook.com/groups/SECISpiralUP/",
+    "https://www.facebook.com/nistep.japan/posts/全国イノベーション調査2024年調査統計報告nistep-report-no207を公表しました917科学技術学術政策研究所nistepでは科学技術イノベーショ/1258429316329132/",
+    "https://www.facebook.com/funaisoken/videos/100億企業に導く10の羅針盤-無料ダウンロード/1710574886645525/",
+    "https://www.facebook.com/HiroshimaCamps/videos/camps-イノベーションweek-day321日から始まりましたcampsイノベーションweek3日目の最終日はツネイシキャピタルパートナーズ代表の津幡-靖久/1650493578656446/",
+    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー中国の産業補助金と上場企業のイノベーション活動ミクロデータ分析張-紅詠上席研究員を掲載いたしましたhttpswwwrietigojpjpp/4644940378931117/",
+    "https://www.facebook.com/nishinippon.news/posts/東京商工リサーチ福岡支社が発表した2024年度の九州沖縄の企業調査によると売上高が100億円を超えた企業は前年度より20社増え売上総額も51増となりましたいずれ/1326681236138620/",
+    "https://www.facebook.com/nistep.japan/posts/地域イノベーションと大学の地域貢献に関するアンケート調査報告調査資料-347を公表66-本報告書では地域イノベーションシステムの状況を明らかにするため地域のステ/1166358058869592/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） note 社長",
+   "results": [
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://note.com/irshukatsu/n/n9fd752118742",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
+    "https://jo-katsu.com/campus/4396/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ） X 投稿",
    "results": [
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://www.ritsumei.ac.jp/lib/pub/d08/010/12_companysearch.pdf",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
     "https://service.g-search.jp/2024/12/20/01062.html",
-    "https://www.spglobal.com/market-intelligence/jp/solutions/products/private-company-data",
-    "https://yuki-blog.com/archives/2206",
-    "https://irshukatsu.com/guide/ir-joho-hijojo",
-    "https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/",
-    "https://www.youtube.com/watch?v=Lkugw2q8Sew",
-    "https://note.com/sk_kasou/n/n5f399867efe8"
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://jo-katsu.com/campus/4396/",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
+    "https://note.com/irshukatsu/n/n9fd752118742"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 13
+   "n_hits": 7
   },
   {
    "query": "how to find private company revenue Japan consulting knowledge base site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/company/mckinsey",
-    "https://uk.linkedin.com/company/acuityanalytics",
-    "https://www.linkedin.com/company/hewlett-packard-enterprise",
-    "https://www.linkedin.com/company/oracle",
-    "https://www.linkedin.com/company/exl-service",
-    "https://www.linkedin.com/company/genpact",
-    "https://www.linkedin.com/company/spglobal",
-    "https://uk.linkedin.com/company/jman-group",
-    "https://in.linkedin.com/company/marketsandmarkets",
-    "https://in.linkedin.com/company/tcfindia"
+    "https://www.linkedin.com/posts/coresignal_find-companies-by-revenue-with-coresignal-activity-7430214744982315008-9sJT",
+    "https://www.linkedin.com/pulse/how-check-revenue-any-company-vishal-jain-7oxue",
+    "https://in.linkedin.com/company/akira-consulting-japan",
+    "https://in.linkedin.com/company/ayum-japan-consulting-co-ltd",
+    "https://vn.linkedin.com/company/tokyo-consulting-co-ltd-vietnam",
+    "https://gp.linkedin.com/company/japan-consulting-office",
+    "https://je.linkedin.com/company/pwc-japan-グループ"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "「もう少し顧客に聞く」ではなく、「予算を持つ人へ、試行結果を示して検討条件を確認する」と具体化してください",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "担当者、費用・作業時間の上限、結果を判断する日を一緒に決め、上限に達したら自動延長しません",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "実在の支援事例ではなく、調査前の仮説から結果の使い方までをつなぐための記入例です",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "対象の条件：業種、地域、工場の規模、現在の記録方法、確認する担当者",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "利用者へ、最近探した記録と、そのときの手順・時間を聞く",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "今の方法で十分なら、機能追加より対象の見直しを考える",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "自社で記録を整理する、既存ソフトを使う、担当者の経験で対応する、当面は何も変えないといった方法も比較対象になります",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "点検記録サービスなら、似たクラウドサービスの機能だけでなく、現在のExcel管理にかかる作業、紙の記録を探す手間、今の方法を続ける理由を調べます",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "「競合より機能が多い」より、「顧客が今の方法から変える理由があるか」の方が、初期の判断に直結する場合があります",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "市場規模の調べ方｜公開統計とフェルミ推定の6ステップ",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "フェルミ推定で市場規模を計算する方法｜具体例と仮定の確かめ方",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "イノベーション総研の支援事例｜市場の反応から検証する用途を選んだ例",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "市場調査を次の判断へつなげるには、調べた件数に加え、どの仮説を選び、次に何を試したかを残します",
-    "url": "https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ]
- },
- "runs": 27,
+ "new_this_run": {},
+ "runs": 28,
  "first_researched_at": "2026-11-05T02:57:36.864891+00:00"
 }

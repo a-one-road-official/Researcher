@@ -1,0 +1,557 @@
+{
+ "name": "HURON GRAFFENSTADEN S.A.S.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T20:35:36.346598+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "As a company on a human scale, HURON offers a variety of jobs and career development opportunities. Our know-how is legendary due to the experience, commitment, versatility and reliability of our employees. The quality of our products is the result of continuous training and the skills and know-how of each trade.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "pass": 3
+   },
+   {
+    "quote": "Turning centre multi-Axis High precision multitasking machine",
+    "url": "https://huron.fr/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Start typing and press Enter to search",
+    "url": "https://huron.fr/contact-us/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As a company on a human scale, HURON offers a variety of jobs and career development opportunities. Our know-how is legendary due to the experience, commitment, versatility and reliability of our employees. The quality of our products is the result of continuous training and the skills and know-how of each trade.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "huron graffenstaden s.a.s. - MAKTEK Eurasia 2026 — huron graffenstaden s.a.s. - MAKTEK Eurasia 2026 MAKTEK Avrasya Fuarı https://www.maktekfuari.com > brand",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact Us - HURON GRAFFENSTADEN",
+    "url": "https://huron.fr/contact-us/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://huron.fr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jyoti.co.in/investors/financial-reports-returns-and-notices/huron-graffenstanden-sas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitedprecisionservices.com/wp-content/uploads/2023/04/Huron-Catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://huron.fr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jyoti.co.in/about-us/our-subsidiary/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huron.fr/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?app=desktop&v=5JAaczeDjUw&pp=0gcJCSQMAYcqIYzv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://huron.fr/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jyoti.co.in/investors/financial-reports-returns-and-notices/huron-graffenstanden-sas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fergusonindustrial.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huron.fr/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitedprecisionservices.com/wp-content/uploads/2023/04/Huron-Catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://jyoti.co.in/investors/financial-reports-returns-and-notices/huron-graffenstanden-sas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.owler.com/company/sas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/sas-institute-careers-37623/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sas/__4G6XdpFsEZoYg83bR7pkoxDR15xODU43bFB3FXLmQls",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S.",
+   "results": [
+    "https://huron.fr/",
+    "https://www.bloomberg.com/profile/company/7434412Z:FP",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://www.global-industrie.com/en/exhibitor/RXhoaWJpdG9yXzI1NzczNDM=",
+    "https://www.youtube.com/user/hurongraffenstaden",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "株式会社HURON GRAFFENSTADEN S.A.S.",
+   "results": [
+    "https://huron.fr/",
+    "https://huron.fr/huron/",
+    "https://www.instagram.com/huron_graffenstaden/",
+    "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://www.youtube.com/user/hurongraffenstaden",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "https://huron.fr/huron/locations/",
+    "https://www.youtube.com/watch?v=FBI91xeDjFs",
+    "https://www.bloomberg.com/profile/company/7434412Z:FP"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. 株式会社",
+   "results": [
+    "https://huron.fr/",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://huron.fr/contact-us/",
+    "https://www.youtube.com/watch?v=UbeMaz3LkUM",
+    "https://www.youtube.com/watch?v=msIbbbqQ2Bs",
+    "https://huronmachine.com/",
+    "https://www.youtube.com/watch?v=ewxT35ZsPsY",
+    "https://www.hurco.com/",
+    "https://huron.fr/huron/locations/",
+    "https://huron.fr/huron/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＨＵＲＯＮ　ＧＲＡＦＦＥＮＳＴＡＤＥＮ　Ｓ．Ａ．Ｓ．",
+   "results": [
+    "https://huron.fr/",
+    "https://www.bloomberg.com/profile/company/7434412Z:FP",
+    "https://huron.fr/huron/locations/",
+    "https://www.linkedin.com/company/huron-graffenstaden-sas",
+    "https://www.global-industrie.com/en/exhibitor/RXhoaWJpdG9yXzI1NzczNDM=",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "https://huron.fr/huron/",
+    "https://pitchbook.com/profiles/company/127196-56",
+    "https://en.industryarena.com/huron-graffenstaden"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HURONGRAFFENSTADENS.A.S.",
+   "results": [
+    "https://www.youtube.com/user/hurongraffenstaden",
+    "https://www.youtube.com/watch?v=yALvf0RVeP8",
+    "https://www.linkedin.com/posts/themachinemaker_imts2026-jyoticnc-jyoticncautomation-activity-7504492630928556032-TUZ-",
+    "https://www.youtube.com/watch?v=tDo9X-WLT5o",
+    "https://www.slideshare.net/HuronGraffenstaden",
+    "https://www.youtube.com/watch?v=vvRPD_DTRoQ",
+    "https://www.youtube.com/watch?v=SbwCvPbgGkQ",
+    "https://jyoti.co.in/2025/11/19/huron-week-begins-huron-graffenstaden-opens-eschau-ii-facility/",
+    "https://huron.fr/",
+    "https://huron.fr/huron/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. Japan",
+   "results": [
+    "https://huron.fr/",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://www.resellcnc.com/brand/huron-cnc/",
+    "https://www.mmindia.co.in/article/3285/nearly-two-centuries-one-forward-vision",
+    "https://www.youtube.com/watch?v=GzZqDzPL5oo",
+    "https://huron.fr/news/",
+    "https://in.linkedin.com/in/mihir-baxi-25412a32",
+    "https://www.youtube.com/watch?v=ewxT35ZsPsY",
+    "https://www.bloomberg.com/profile/company/7434412Z:FP"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. 日本",
+   "results": [
+    "https://huron.fr/",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "https://www.resellcnc.com/brand/huron-cnc/",
+    "https://www.mmindia.co.in/article/3285/nearly-two-centuries-one-forward-vision",
+    "https://www.youtube.com/watch?v=GzZqDzPL5oo",
+    "https://huron.fr/contact-us/",
+    "https://in.linkedin.com/in/mihir-baxi-25412a32",
+    "https://digitalmag.theceomagazine.com/advertorial-jyoti-cnc-automation/",
+    "https://huron.fr/huron/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. K.K.",
+   "results": [
+    "https://huron.fr/",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "https://www.vente-machine-outil.com/en/manufacturers/huron/",
+    "https://www.resellcnc.com/brand/huron-cnc/",
+    "https://pitchbook.com/profiles/company/127196-56",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "https://cncmachinetoolrepair.co.uk/blog/a-quick-history-of-huron-machine-tools",
+    "https://huron.fr/huron/",
+    "https://en.industryarena.com/huron-graffenstaden"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. 日本 導入",
+   "results": [
+    "https://huron.fr/",
+    "https://jyoti.co.in/investors/financial-reports-returns-and-notices/huron-graffenstanden-sas/",
+    "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "https://www.unitedprecisionservices.com/wp-content/uploads/2023/04/Huron-Catalog.pdf",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "https://www.resellcnc.com/brand/huron-cnc/",
+    "https://www.vente-machine-outil.com/en/manufacturers/huron/",
+    "https://www.youtube.com/watch?v=uNyYjrObuz8",
+    "https://www.mmindia.co.in/article/3285/nearly-two-centuries-one-forward-vision",
+    "https://huron.fr/huron/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://huron.fr/",
+    "https://jyoti.co.in/about-us/our-subsidiary/",
+    "https://huron.fr/contact-us/",
+    "https://m.youtube.com/watch?v=5JAaczeDjUw&pp=0gcJCSQMAYcqIYzv",
+    "https://huron.fr/huron/locations/",
+    "https://marukausa.com/%E6%97%A5%E7%B3%BB%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9/",
+    "https://honeston.co.jp/english/company/facility/",
+    "https://smd.co.jp/dealers/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. Japan",
+   "results": [
+    "https://huron.fr/news/",
+    "https://www.facebook.com/JyotiHuron/posts/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917771469006/",
+    "https://jyoti.co.in/investors/financial-reports-returns-and-notices/huron-graffenstanden-sas/",
+    "https://www.maktekfuari.com/en/product-detail/brand/huron-graffenstaden-sas",
+    "https://www.unitedprecisionservices.com/wp-content/uploads/2023/04/Huron-Catalog.pdf",
+    "https://www.mmindia.co.in/article/3285/nearly-two-centuries-one-forward-vision",
+    "https://www.resellcnc.com/brand/huron-cnc/",
+    "https://www.vente-machine-outil.com/en/manufacturers/huron/",
+    "https://www.youtube.com/watch?v=GzZqDzPL5oo",
+    "https://huron.fr/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. manufacturing customer case study",
+   "results": [
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.hubs.com/case-studies/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://huron.fr/huron/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. white label OR reseller OR partner program",
+   "results": [
+    "https://huron.fr/news/",
+    "https://www.unitedprecisionservices.com/wp-content/uploads/2023/04/Huron-Catalog.pdf",
+    "https://jyoti.co.in/investors/financial-reports-returns-and-notices/huron-graffenstanden-sas/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://pitchbook.com/profiles/company/127196-56",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.mmindia.co.in/article/3285/nearly-two-centuries-one-forward-vision",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.reachma.com/transactions/jyoti-cnc-has-acquired-huron-graffenstaden",
+    "https://www.godaddy.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/sas",
+    "https://www.zippia.com/sas-institute-careers-37623/revenue/",
+    "https://bullfincher.io/",
+    "https://tracxn.com/d/companies/sas/__4G6XdpFsEZoYg83bR7pkoxDR15xODU43bFB3FXLmQls",
+    "https://pitchbook.com/profiles/company/61081-03",
+    "https://huron.fr/",
+    "https://jyoti.co.in/wp-content/uploads/2023/10/huron-news-2023-english.pdf",
+    "https://m.youtube.com/watch?v=5JAaczeDjUw&pp=0gcJCSQMAYcqIYzv",
+    "https://gaps.com/finance/",
+    "https://pitchbook.com/profiles/company/127196-56"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com HURON GRAFFENSTADEN S.A.S.",
+   "results": [
+    "https://note.com/trend",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/dashboard",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HURON GRAFFENSTADEN S.A.S.",
+   "results": [
+    "https://x.com/Gerashchenko_en/status/2043296974900723905",
+    "https://x.com/REDBOXINDIA/status/2043505883175628853"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:linkedin.com HURON GRAFFENSTADEN S.A.S.",
+   "results": [
+    "https://www.linkedin.com/company/huron-graffenstaden-sas",
+    "https://fr.linkedin.com/in/hurongraffenstaden",
+    "https://www.linkedin.com/company/huron-graffenstaden",
+    "https://fr.linkedin.com/in/claude-jung-huron-b5499a74",
+    "https://de.linkedin.com/in/heinz-martinschledde-1194abb0",
+    "https://www.linkedin.com/posts/huron-graffenstaden_huron-graffenstaden-brings-centuries-of-precision-activity-7371188963119882241-zMPJ",
+    "https://www.linkedin.com/posts/hurongraffenstaden_huron-mx-eschau-activity-6455407672098328576-gEVS"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HURON GRAFFENSTADEN S.A.S.",
+   "results": [
+    "https://www.facebook.com/HuronGraffenstadenSAS/",
+    "https://www.facebook.com/Huron-Graffenstaden-570140916356951/",
+    "https://www.facebook.com/HuronGraffenstadenSAS/videos/huron-graffenstaden/10151874366736951/",
+    "https://www.facebook.com/JyotiHuron/photos/huron-graffenstaden-sas-is-a-164-years-old-french-machine-tool-giant-located-at-/4618917674802349/",
+    "https://www.facebook.com/Huron.In.Motion/",
+    "https://www.facebook.com/HuronGraffenstadenSAS/photos/voici-une-photo-de-la-participation-de-huron-graffenstaden-à-lamb-en-2006-que-le/772685328281056/",
+    "https://www.facebook.com/HuronGraffenstadenSAS/photos/global-industrie-2025rejoignez-nous-sur-le-stand-3a116-au-salon-global-industrie/903863208496600/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. note 社長",
+   "results": [
+    "https://huron.fr/wp-content/uploads/2026/05/Communique-2-VEN.pdf",
+    "https://huron.fr/wp-content/uploads/2026/05/Communique-2-VFR.pdf",
+    "https://www.bloomberg.com/profile/company/7434412Z:FP",
+    "https://www.ec-compliance.com/en/strategic-exports-and-judicial-scrutiny-the-huron-graffenstaden-case/",
+    "https://fr.linkedin.com/posts/huron-graffenstaden_communiqué-officiel-activity-7455571697019195392-HTGL",
+    "https://www.laprovence.com/article/faits-divers-justice/8234383558294314/le-directeur-general-dune-societe-mis-en-examen-pour-avoir-exporte-vers-la-russie-des-machines-outils",
+    "https://emo-hannover.com/person/marc-troia"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HURON GRAFFENSTADEN S.A.S. X 投稿",
+   "results": [
+    "https://huron.fr/",
+    "https://huron.fr/huron/",
+    "https://www.instagram.com/huron_graffenstaden/",
+    "https://en.industryarena.com/huron-graffenstaden",
+    "https://www.youtube.com/hurongraffenstaden",
+    "https://x.com/Gerashchenko_en/status/2043296974900723905",
+    "https://x.com/REDBOXINDIA/status/2043505883175628853"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

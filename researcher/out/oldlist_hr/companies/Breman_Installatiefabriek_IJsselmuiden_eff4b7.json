@@ -1,0 +1,422 @@
+{
+ "name": "Breman Installatiefabriek IJsselmuiden",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T21:20:00.114168+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "23611 - Vervaardiging van producten van beton voor de bouw",
+    "url": "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "pass": 3
+   },
+   {
+    "quote": "Handelsregister producten",
+    "url": "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "pass": 3
+   },
+   {
+    "quote": "Voor meer nieuws, start een proefabonnement.",
+    "url": "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "pass": 3
+   },
+   {
+    "quote": "This profile has not been claimed by the business owner or representative.",
+    "url": "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "pass": 3
+   },
+   {
+    "quote": "Share business profile",
+    "url": "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Standaard jaarrekeningen",
+    "url": "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Need help? Contact us.",
+    "url": "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Breman Installatiefabriek IJsselmuiden | Company.info — Bekijk bedrijfsinformatie over Breman Installatiefabriek IJsselmuiden (05046974-000019109199) in IJsselmuiden, sector 25110 - Vervaardiging van metalen constructiewerken en delen daarvan.",
+    "url": "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "pass": 3
+   },
+   {
+    "quote": "Breman Installatiefabriek IJsselmuiden - 13 Reviews - Other ... — Read 13 customer reviews of Breman Installatiefabriek IJsselmuiden, one of the best Other businesses at Ondernemersstraat 3, Bedrijventerrein Spoorlanden, 8271 RS IJsselmuiden, Netherlands, IJsselmuiden 8271 RS Netherlands.. Find reviews, ratings, directions, business hours, and book appointments online.",
+    "url": "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "pass": 3
+   },
+   {
+    "quote": "Einbert Bekendam - Breman Installatiefabriek IJsselmuiden B.V ... — Breman Installatiefabriek IJsselmuiden B.V. · Ervaring: Breman Installatiegroep · Opleiding: NHA Cursussen en opleidingen · Locatie: Hasselt · 237 connecties op LinkedIn. Bekijk het profiel van Einbert Bekendam op LinkedIn, een professionele community van 1 miljard leden.",
+    "url": "https://nl.linkedin.com/in/einbert-bekendam-4b5a12215",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Breman installatiefabriek ijsselmuiden BV - Facebook Breman installatiefabriek ijsselmuiden BV",
+    "url": "https://www.facebook.com/Breman-installatiefabriek-ijsselmuiden-BV-113858481201750/",
+    "pass": 3
+   },
+   {
+    "quote": "Breman Installatiegroep - FacebookInstallatiebedrijf T. Breman | Genemuiden - FacebookBreman Installatiefabriek - FacebookBreman Schoorsteentechniek... - Installatie en Bouw NederlandBreman Shipping Installation | Genemuiden - FacebookHartman Installatie IJsselmuiden | IJsselmuiden - Facebook Sep 10, 2026 · Bij Breman hebben wij ruim 1600 installatiehelden en daar kan iedereen er één van worden! M",
+    "url": "https://www.facebook.com/breman.nl/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/breman-installatiefabriek",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/Breman-installatiefabriek-ijsselmuiden-BV-113858481201750/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/breman.nl/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/",
+    "https://www.cylex.nl/bedrijf/breman-schoorsteentechniek-10616038.html",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "https://www.creditsafe.com/business-index/en-gb/company/breman-installatiefabriek-ijsselmuiden-bv-nl00211725",
+    "https://www.infobel.com/nl/netherlands/breman_installatiefabriek_ijsselmuiden/ijsselmuiden/NL100388201-0383327799/businessdetails.aspx",
+    "https://zoeken-mijn.s-bb.nl/Home/Details?leerbedrijfId=100308654&modal=False"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Breman Installatiefabriek IJsselmuiden",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/welkom/",
+    "https://www.creditsafe.com/business-index/en-gb/company/breman-installatiefabriek-ijsselmuiden-bv-nl00211725",
+    "https://www.bloomberg.com/profile/company/2380961D:NA",
+    "https://www.linkedin.com/showcase/breman-installatiefabriek",
+    "https://www.cylex.nl/bedrijf/breman-schoorsteentechniek-10616038.html",
+    "https://www.fme.nl/onze-leden/breman-installatiefabriek-ijsselmuiden"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden 株式会社",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/welkom/",
+    "https://www.creditsafe.com/business-index/en-gb/company/breman-installatiefabriek-ijsselmuiden-bv-nl00211725",
+    "https://www.bloomberg.com/profile/company/2380961D:NA",
+    "https://www.breman-machinery.com/en",
+    "https://www.fme.nl/onze-leden/breman-installatiefabriek-ijsselmuiden",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｂｒｅｍａｎ　Ｉｎｓｔａｌｌａｔｉｅｆａｂｒｉｅｋ　ＩＪｓｓｅｌｍｕｉｄｅｎ",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/",
+    "https://www.nti-group.com/nl/diensten/referenties/breman/",
+    "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "https://www.infobel.com/nl/netherlands/breman_installatiefabriek_ijsselmuiden/ijsselmuiden/NL100388201-0383327799/businessdetails.aspx",
+    "https://www.youtube.com/watch?v=Ac3PjtbZgag",
+    "https://www.creditsafe.com/business-index/en-gb/company/breman-installatiefabriek-ijsselmuiden-bv-nl00211725"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BremanInstallatiefabriekIJsselmuiden",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/particulier/contact/",
+    "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "https://www.fme.nl/onze-leden/breman-installatiefabriek-ijsselmuiden",
+    "https://www.cylex.nl/bedrijf/breman-schoorsteentechniek-10616038.html",
+    "https://www.bloomberg.com/profile/company/2380961D:NA",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden Japan",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/zakelijk/nieuws/breman-ijsselmuiden-heet-vanaf-nu-breman-schoorsteentechniek-bv",
+    "https://www.linkedin.com/showcase/breman-installatiefabriek",
+    "https://www.creditsafe.com/business-index/en-gb/company/breman-installatiefabriek-ijsselmuiden-bv-nl00211725",
+    "https://www.bloomberg.com/profile/company/2380961D:NA",
+    "https://www.fme.nl/onze-leden/breman-installatiefabriek-ijsselmuiden",
+    "https://www.breman-machinery.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden 日本",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/welkom/",
+    "https://www.linkedin.com/showcase/breman-installatiefabriek",
+    "https://www.bloomberg.com/profile/company/2380961D:NA",
+    "https://www.creditsafe.com/business-index/en-gb/company/breman-installatiefabriek-ijsselmuiden-bv-nl00211725",
+    "https://www.breman-machinery.com/en",
+    "https://www.fme.nl/onze-leden/breman-installatiefabriek-ijsselmuiden"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden K.K.",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/welkom/",
+    "https://www.creditsafe.com/business-index/en-gb/company/breman-installatiefabriek-ijsselmuiden-bv-nl00211725",
+    "https://www.fme.nl/onze-leden/breman-installatiefabriek-ijsselmuiden",
+    "https://www.bloomberg.com/profile/company/2380961D:NA",
+    "https://www.cylex.nl/bedrijf/breman-schoorsteentechniek-10616038.html",
+    "https://www.infobel.com/nl/netherlands/breman_installatiefabriek_ijsselmuiden/ijsselmuiden/NL100388201-0383327799/businessdetails.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.linkedin.com/showcase/breman-installatiefabriek",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "https://reviews.birdeye.com/breman-installatiefabriek-ijsselmuiden-179319229890864",
+    "https://nl.linkedin.com/in/einbert-bekendam-4b5a12215",
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/welkom/",
+    "https://www.boschman.nl/",
+    "https://www.bmn.nl/vestigingen"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.qualys.com/partners",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Breman Installatiefabriek IJsselmuiden",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/seigo77",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/akira_umapro",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/zito_0528/n/n027b96d949da"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Breman Installatiefabriek IJsselmuiden",
+   "results": [
+    "https://x.com/Breman_NL",
+    "https://x.com/BremanZwolle",
+    "https://x.com/netflix/status/2125982919294398833",
+    "https://x.com/JoshDubowAP/status/2128207812199342457",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Breman Installatiefabriek IJsselmuiden",
+   "results": [
+    "https://nl.linkedin.com/showcase/breman-installatiefabriek/",
+    "https://nl.linkedin.com/company/breman-installatiegroep",
+    "https://www.linkedin.com/company/breman-installatiegroep/life",
+    "https://www.linkedin.com/jobs/breman-installatiegroep-jobs-ijsselmuiden",
+    "https://in.linkedin.com/company/breman-shipping-installation",
+    "https://nl.linkedin.com/in/einbert-bekendam-4b5a12215",
+    "https://nl.linkedin.com/company/breman-fabriek-bv"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Breman Installatiefabriek IJsselmuiden",
+   "results": [
+    "https://www.facebook.com/Breman-installatiefabriek-ijsselmuiden-BV-113858481201750/",
+    "https://www.facebook.com/breman.nl/",
+    "https://www.facebook.com/installatiebedrijfbremant/",
+    "https://www.facebook.com/Breman-Installatiefabriek-101879638944480/",
+    "https://www.facebook.com/Installatieenbouwnl/posts/breman-schoorsteentechniek-voorheen-breman-ijsselmuiden-is-toonaangevend-in-de-i/4981682991903179/",
+    "https://www.facebook.com/BremanShipping/",
+    "https://www.facebook.com/Bos.Installatietechniek/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Breman Installatiefabriek IJsselmuiden X 投稿",
+   "results": [
+    "https://www.breman.nl/zakelijk/expertises/installatiefabriek/",
+    "https://www.breman.nl/",
+    "https://www.linkedin.com/showcase/breman-installatiefabriek",
+    "https://www.nti-group.com/nl/diensten/referenties/breman/",
+    "https://companyinfo.nl/organisatieprofiel/vervaardiging-van-metalen-constructiewerken-en-delen-daarvan/breman-installatiefabriek-ijsselmuiden-ijsselmuiden-05046974-000019109199",
+    "https://www.fme.nl/onze-leden/breman-installatiefabriek-ijsselmuiden",
+    "https://www.installatie.nl/nieuws/fabriek-voor-prefab-installatiedelen/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索20回）"
+ }
+}

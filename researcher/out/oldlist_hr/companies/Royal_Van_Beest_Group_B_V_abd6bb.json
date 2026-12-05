@@ -1,0 +1,578 @@
+{
+ "name": "Royal Van Beest Group B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T20:41:18.320501+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "“We are thrilled to welcome Enduro Softslings into the Royal Van Beest family. Their spirit of innovation and dedication to excellence perfectly align with our own values. Together, we see a tremendous opportunity to bring even more high-quality, creative products to our customers worldwide.”",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": "“This partnership opens incredible new growth opportunities for Enduro Softslings. We’re proud of what we’ve built and thrilled to join forces with a company that shares our values and commitment to excellence.”",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": "The partnership represents a strategic milestone in the Royal Van Beest Group’s ongoing effort to advance innovation and enhance its range of reliable, technology-driven lifting products, while seamlessly complementing its existing HMPE product line, Green Pin Tycan",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": ". Enduro Softslings will continue to operate as an independent entity within the Royal Van Beest Group. Sytse van der Molen will remain Managing Director of Enduro Softslings, continuing to guide the company with the same entrepreneurial spirit that made it a success.",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1922, the Royal Van Beest Group is the leading manufacturer of premium quality components for lifting, lashing and mooring applications. The company offers customers unparalleled service by having the Green Pin",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": ", Irizar Forge, Heuer Hebetechnik and Sling Supply Intl. brands under one roof. The Royal Van Beest Group has 300 employees and branches in the Netherlands (head office), Germany, France, Spain, Brazil and the USA. Its products are available in more than 100 countries worldwide. For more information, please visit",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": "Pre Sales Advice and Training",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": "Certificeringen Blockchain en Proofloading",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": "I agree the terms of Privacy",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy | Disclaimer |",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Founded in 1922, the Royal Van Beest Group is the leading manufacturer of premium quality components for lifting, lashing and mooring applications. The company offers customers unparalleled service by having the Green Pin",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ", Irizar Forge, Heuer Hebetechnik and Sling Supply Intl. brands under one roof. The Royal Van Beest Group has 300 employees and branches in the Netherlands (head office), Germany, France, Spain, Brazil and the USA. Its products are available in more than 100 countries worldwide. For more information, please visit",
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hendrik Kok - President of the Board of Directors (CEO) bij ...Royal Van Beest (Green Pin®) Management Team | Org ChartVan Beest Group Granted Royal Title on 100th AnniversaryRoyal Van Beest Group B.V. – KVK number 24388824 | Overit ...Van Beest Group granted the Royal title upon its 100th ... Sling Supply International S.A. is delighted to announce that it has been acquired by the Royal Van Beest",
+    "url": "https://nl.linkedin.com/in/hendrik-kok-32830152",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.vanbeest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/invest/newsroom/2024/c717619a3e2c6eb6.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/van-beest-b-v-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es.linkedin.com/company/van-beest-b-v-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vanbeest.com/en/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://methologic.eu/cases/royal-van-beest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://issuu.com/proactivepublications/docs/royal_van",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/en/proud-share-royal-van-beests-story-global-craftsmanship",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/en/memberships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vanbeest.com/en/new-customer-portal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/van-beest-bv/346495509",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/van-beest-bv/346495509",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greenpin.com/en/news/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vanbeest.com/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/van-beest-b-v-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/in/hendrik-kok-32830152",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Royal Van Beest Group B.V.",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.linkedin.com/company/van-beest-b-v-",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://vanbeestbv.recruitee.com/l/en",
+    "https://www.vanbeest.com/en/about-us",
+    "https://www.greenpin.com/en/office/royal-van-beest-group",
+    "https://vanbeestbv.recruitee.com/l/en/onze-merken",
+    "https://cms.vanbeest.com/en/home",
+    "https://cms.vanbeest.com/en/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社Royal Van Beest Group B.V.",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/about-us",
+    "https://nl.linkedin.com/company/van-beest-b-v-",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://shipbuilding.com/companies/royal-van-beest",
+    "https://vanbeestbv.recruitee.com/l/en",
+    "https://www.facebook.com/VanBeestInternational/",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.vanbeest.com/en/memberships"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Royal Van Beest Group B.V. 株式会社",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/about-us",
+    "https://nl.linkedin.com/company/van-beest-b-v-",
+    "https://vanbeestbv.recruitee.com/l/en",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://www.facebook.com/VanBeestInternational/",
+    "https://www.vanbeest.com/contact/our-offices",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.greenpin.com/en/news/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "https://www.greenpin.com/en/office/royal-van-beest-group"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ｒｏｙａｌ　Ｖａｎ　Ｂｅｅｓｔ　Ｇｒｏｕｐ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.linkedin.com/company/van-beest-b-v-",
+    "https://www.vanbeest.com/en/about-us",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://vanbeestbv.recruitee.com/l/en",
+    "https://leadiq.com/c/royal-van-beest-green-pin/5a1d9b9c23000054008b11ce",
+    "https://www.slingsintt.com/royal-van-beest-group-acquires-sling-supply-international-s-a/",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://www.greenpin.com/en/contact",
+    "https://www.greenpin.com/en/office/royal-van-beest-group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "RoyalVanBeestGroupB.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Royal Van Beest Group B.V. Japan",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "https://es.linkedin.com/company/van-beest-b-v-",
+    "https://www.vanbeest.com/en/about-us",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.facebook.com/VanBeestInternational/",
+    "https://www.greenpin.com/en/complementaryproducts",
+    "https://vanbeestbv.recruitee.com/l/en",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://cms.vanbeest.com/en/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Royal Van Beest Group B.V. 日本",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.linkedin.com/company/van-beest-b-v-",
+    "https://www.vanbeest.com/en/about-us",
+    "https://vanbeestbv.recruitee.com/l/en",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.greenpin.com/en/news/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "https://www.facebook.com/VanBeestInternational/",
+    "https://issuu.com/proactivepublications/docs/royal_van",
+    "https://shipbuilding.com/companies/royal-van-beest",
+    "https://jp.linkedin.com/company/van-beest-b-v-"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Royal Van Beest Group B.V. K.K.",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/about-us",
+    "https://www.linkedin.com/company/van-beest-b-v-",
+    "https://www.greenpin.com/en/news/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "https://vanbeestbv.recruitee.com/l/en",
+    "https://www.vanbeest.com/en/products-brands",
+    "https://shipbuilding.com/companies/royal-van-beest",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://www.facebook.com/VanBeestInternational/",
+    "https://overit.nl/en/company/royal-van-beest-group-b-v-24388824/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Royal Van Beest Group B.V. 日本 導入",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/about-us",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://www.jetro.go.jp/invest/newsroom/2024/c717619a3e2c6eb6.html",
+    "https://www.vanbeest.com/en/production-logistics",
+    "https://iyakutsushinsha.com/2026/10/07/vasomune%E3%81%A8%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA%E4%B8%AD%E3%81%AE%E3%80%8Ctie2%E5%8F%97%E5%AE%B9%E4%BD%93%E3%82%A2%E3%82%B4%E3%83%8B%E3%82%B9%E3%83%88%E3%80%8D%E3%80%80%E7%9A%AE%E4%B8%8B/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000155652.html",
+    "https://www.vestas.co.jp/ja-jp/news/20221/20230630_vestas-secures-55-mw-order-in-japan",
+    "https://jp.linkedin.com/company/van-beest-b-v-",
+    "https://www.greenpin.com/en/office/royal-van-beest-group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Royal Van Beest Group B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.linkedin.com/company/van-beest-b-v-",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://www.vanbeest.com/en/about-us",
+    "https://www.vanbeest.com/contact/our-offices",
+    "https://www.vanbeest.com/en/memberships",
+    "https://www.vanbeest.com/en/production-logistics",
+    "https://www.vanbeest.com/nl/over-ons",
+    "https://www.vanbeest.com/nl/home",
+    "https://www.msh-systems.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Royal Van Beest Group B.V. Japan",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/about-us",
+    "https://es.linkedin.com/company/van-beest-b-v-",
+    "https://www.vanbeest.com/en/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "https://www.greenpin.com/en/complementaryproducts",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.facebook.com/VanBeestInternational/",
+    "https://www.heavyliftnews.com/company-profiles/van-beest/",
+    "https://iandisling.com/suppliers/van-beest/",
+    "https://cms.vanbeest.com/en/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Royal Van Beest Group B.V. manufacturing customer case study",
+   "results": [
+    "https://methologic.eu/cases/royal-van-beest/",
+    "https://issuu.com/proactivepublications/docs/royal_van",
+    "https://www.vanbeest.com/en/proud-share-royal-van-beests-story-global-craftsmanship",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.linkedin.com/company/van-beest-b-v-",
+    "https://www.vanbeest.com/en/production-logistics",
+    "https://buyco.co/resources/case-studies/",
+    "https://www.zoominfo.com/c/van-beest-bv/346495509",
+    "https://www.orvynest.com/customer-stories",
+    "https://www.vanbeest.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Royal Van Beest Group B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/memberships",
+    "https://www.vanbeest.com/en/new-customer-portal",
+    "https://www.zoominfo.com/c/van-beest-bv/346495509",
+    "https://ind.nl/en/public-register-recognised-sponsors/public-register-work",
+    "https://www.vanbeest.com/en/trade-shows",
+    "https://www.vanbeest.com/en/production-logistics",
+    "https://www.vanbeest.com/en/contact",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.greatpartners.net/reseller-channel/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Royal Van Beest Group B.V. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/van-beest-bv/346495509",
+    "https://www.greenpin.com/en/news/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "https://www.vanbeest.com/en/about-us",
+    "https://www.linkedin.com/company/van-beest-b-v-",
+    "https://www.softslings.com/en/stories/royal-van-beest-group-acquires-enduro-softslings/",
+    "https://www.bloomberg.com/profile/company/1154561D:NA",
+    "https://www.vanbeest.com/en/proud-share-royal-van-beests-story-global-craftsmanship",
+    "https://pitchbook.com/profiles/company/300299-50",
+    "https://prospeo.io/c/royal-van-beest-green-pin-revenue",
+    "https://rocketreach.co/royal-van-beest-green-pinr-profile_b5cb2b06f42e1478"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Royal Van Beest Group B.V.",
+   "results": [
+    "https://note.com/tag/ChatGPT+Images+2.5",
+    "https://note.com/tag/ヴァイスシュヴァルツ",
+    "https://note.com/uq0820",
+    "https://note.com/kakumitsu/n/n046911e3f647",
+    "https://note.com/ai__worker/n/n2c30ee488677",
+    "https://note.com/hirorohi03/n/n085c66f9f7fc",
+    "https://note.com/tsukubauniv_lib/n/na22e87f529cd"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Royal Van Beest Group B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Royal Van Beest Group B.V.",
+   "results": [
+    "https://www.linkedin.com/company/van-beest-b-v-/",
+    "https://nl.linkedin.com/company/van-beest-b-v-",
+    "https://es.linkedin.com/company/van-beest-b-v-",
+    "https://br.linkedin.com/company/van-beest-b-v-",
+    "https://fr.linkedin.com/company/van-beest-b-v-",
+    "https://www.linkedin.com/posts/van-beest-b-v-_royal-van-beest-group-activity-6948569786947665920-DZ_P",
+    "https://nl.linkedin.com/in/mervyn-kool-b840ab10"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Royal Van Beest Group B.V.",
+   "results": [
+    "https://www.facebook.com/VanBeestInternational/",
+    "https://www.facebook.com/Royal-Van-Beest-Group-105413692239252/",
+    "https://www.facebook.com/VanBeestInternational/posts/𝗖𝗼𝗻𝗳𝗶𝗱𝗲𝗻𝗰𝗲-𝗶𝗻-𝗲𝘃𝗲𝗿𝘆-𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝘁𝗶𝗼𝗻since-september-2025-a-group-of-14-workshop-empl/1570767664849792/",
+    "https://www.facebook.com/VanBeestInternational/photos/1541935447733014/",
+    "https://www.facebook.com/VanBeestInternational/posts/royal-van-beest-group-is-pleased-to-announce-the-acquisition-of-enduro-softsling/1346802297246331/",
+    "https://www.facebook.com/VanBeestInternational/posts/𝗟𝗼𝗼𝗸𝗶𝗻𝗴-𝗯𝗮𝗰𝗸-𝗼𝗻-𝗔𝗪𝗥𝗙-𝗣𝗜𝗘our-team-had-the-pleasure-of-connecting-with-many-indust/1476303197629573/",
+    "https://www.facebook.com/VanBeestInternational/posts/𝗦𝘂𝘀𝘁𝗮𝗶𝗻𝗮𝗯𝗶𝗹𝗶𝘁𝘆-𝗶𝘀-𝗮𝗯𝗼𝘂𝘁-𝘁𝗮𝗸𝗶𝗻𝗴-𝗿𝗲𝘀𝗽𝗼𝗻𝘀𝗶𝗯𝗶𝗹𝗶𝘁𝘆with-over-25-years-at-sling-supply-/1570759348183957/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Royal Van Beest Group B.V. note 社長",
+   "results": [
+    "https://www.vanbeest.com/en/loving-memory-cees-boer-1958-2026",
+    "https://www.vanbeest.com/",
+    "https://nl.linkedin.com/in/hendrik-kok-32830152",
+    "https://rocketreach.co/royal-van-beest-green-pinr-management_b5cb2b06f42e1478",
+    "https://www.greenpin.com/en/news/van-beest-group-granted-royal-title-upon-its-100th-anniversary",
+    "https://overit.nl/en/company/royal-van-beest-group-b-v-24388824/",
+    "https://www.greenpin.com/de/news/van-beest-group-granted-royal-title-upon-its-100th-anniversary"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Royal Van Beest Group B.V. X 投稿",
+   "results": [
+    "https://x.com/vanbeestbv",
+    "https://www.vanbeest.com/",
+    "https://www.vanbeest.com/en/contact",
+    "https://patents.justia.com/assignee/royal-van-beest-group-b-v",
+    "https://www.greenpin.com/en/office/royal-van-beest-group",
+    "https://cms.vanbeest.com/en/home",
+    "https://cms.vanbeest.com/en/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

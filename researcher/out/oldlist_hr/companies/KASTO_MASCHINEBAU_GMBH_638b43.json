@@ -1,0 +1,534 @@
+{
+ "name": "KASTO MASCHINEBAU GMBH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T21:01:37.421798+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kasto.com/en/kasto-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newequipment.com/home/contact/22061315/kasto-maschinenbau-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kasto",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasto.com/en/kasto-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/ja/prod/kasto-maschinenbau-gmbh-co-kg-5234.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kasto",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasto.com/en/imprint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasto.com/en/kasto-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kasto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kasto.com/en/kasto-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glassdoor.com/Overview/Working-at-KASTO-Maschinenbau-EI_IE932951.11,29.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasto.com/en/company/locations/achern",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/kasto-maschinenbau/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pressebox.com/pressrelease/kasto-maschinenbau-gmbh-co-kg/kasto-maschinenbau-sawing-storage-and-more/boxid/1237268",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasto.com/en/kasto-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kasto-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=6bGKCphQZxo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.lakshmilife.com/automation-division/machine-tooling/machine-tools/kasto/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/kasto-maschinenbau/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kasto.com/en/kasto-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/kasto-inc/41306135",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kasto",
+    "status": "http_429",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KASTO MASCHINEBAU GMBH",
+   "results": [
+    "https://www.kasto.com/",
+    "https://www.linkedin.com/company/kasto",
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://www.kununu.com/de/kasto-maschinenbau",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.kasto.com/en/",
+    "https://www.kastoshop.com/",
+    "https://www.directindustry.com/soc/kasto-maschinenbau-gmbh-co-kg-5234.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "株式会社KASTO MASCHINEBAU GMBH",
+   "results": [
+    "https://www.kasto.com/jp/",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.linkedin.com/company/kasto",
+    "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "https://www.directindustry.com/ja/prod/kasto-maschinenbau-gmbh-co-kg-5234.html",
+    "https://www.pressebox.com/pressrelease/kasto-maschinenbau-gmbh-co-kg/kasto-maschinenbau-sawing-storage-and-more/boxid/1237268",
+    "https://www.youtube.com/user/KASTOGmbH",
+    "https://www.kasto.com/en/company/locations/achern",
+    "https://www.machinetools.com/en/companies/53218-kasto-maschinenbau-gmbh-and-co-kg/models?type=1208",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH 株式会社",
+   "results": [
+    "https://www.kasto.com/jp/",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.directindustry.com/ja/prod/kasto-maschinenbau-gmbh-co-kg-5234.html",
+    "https://www.kasto.com/en/company/about-us",
+    "https://www.youtube.com/user/KASTOGmbH",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=6",
+    "https://www.machinetools.com/en/companies/53218-kasto-maschinenbau-gmbh-and-co-kg/models",
+    "https://cncmachines.com/kasto/l?srsltid=AY6E961KaHvvH_umpYrNlQFF7jNxVDZFbbwyQYrSB2XEQG9Mmyfam1na",
+    "https://www.kasto.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ＫＡＳＴＯ　ＭＡＳＣＨＩＮＥＢＡＵ　ＧＭＢＨ",
+   "results": [
+    "https://www.kasto.com/",
+    "https://www.linkedin.com/company/kasto",
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://www.metalsandmetalworkingsearch.com/companies/4783",
+    "https://www.kununu.com/de/kasto-maschinenbau",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.kasto.com/en/",
+    "https://web2.cylex.de/firma-home/kasto-maschinenbau-gmbh-_-co-kg-1736794.html",
+    "https://www.companyhouse.de/en/KASTO-Maschinenbau-GmbH-CoKG-Achern",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "KASTOMASCHINEBAUGMBH",
+   "results": [
+    "https://www.kasto.com/",
+    "https://www.kasto.com/lager/langgutlager/detail/kastocenter",
+    "https://www.kastoshop.com/products/kastopsb-4-edition-more-economy",
+    "https://www.kasto.com/saegen/bandsaegen/detail/kastowin-amc",
+    "https://www.youtube.com/watch?v=Ja216f-j5Cw",
+    "https://www.kasto.com/saegen/bandsaegen/detail/kastowin-a-36",
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.kasto.com/en/",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH Japan",
+   "results": [
+    "https://www.kasto.com/en/",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.kasto.com/",
+    "https://www.glassdoor.com/Overview/Working-at-KASTO-Maschinenbau-EI_IE932951.11,29.htm",
+    "https://www.metalsandmetalworkingsearch.com/companies/4783",
+    "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR",
+    "https://www.cbinsights.com/company/kasto-maschinenbau-co",
+    "https://www.fujita-shoji.co.jp/ourbusiness/machine_sales/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH 日本",
+   "results": [
+    "https://www.kasto.com/jp/",
+    "https://www.fujita-shoji.co.jp/ourbusiness/machine_sales/",
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=6",
+    "https://www.directindustry.com/ja/prod/kasto-maschinenbau-gmbh-co-kg-5234.html",
+    "https://www.kasto.com/en/",
+    "https://www.fujita-shoji.co.jp/_wp/wp-content/themes/fujita-shoji/img/machine_sales/kasto2017.pdf",
+    "https://mono.ipros.com/product/detail/2000499054/",
+    "https://www.jmtia.gr.jp/directory/member/search_item1.php?classno=146&countryid=0&classid=1",
+    "https://fsmdirect.com/ja/block-busters/",
+    "https://en.wikipedia.org/wiki/Kasto"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH K.K.",
+   "results": [
+    "https://www.kasto.com/",
+    "https://www.linkedin.com/company/kasto",
+    "https://himalayas.app/companies/kasto-maschinenbau-gmbh-co-kg",
+    "https://www.metalsandmetalworkingsearch.com/companies/4783",
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://www.pressebox.com/pressrelease/kasto-maschinenbau-gmbh-co-kg/precise-sawing-and-storing-of-tubes-guaranteed-reliability-in-every-cut/boxid/1237283",
+    "https://www.kasto.com/kontakt/ansprechpartner",
+    "https://www.newequipment.com/home/company/21148270/kasto-inc",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR",
+    "https://www.kasto.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH 日本 導入",
+   "results": [
+    "https://www.kasto.com/en/",
+    "https://www.newequipment.com/home/contact/22061315/kasto-maschinenbau-gmbh",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.youtube.com/watch?v=6bGKCphQZxo",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR",
+    "https://www.machinetools.com/en/companies/53218-kasto-maschinenbau-gmbh-and-co-kg",
+    "https://www.ien.eu/directory/company/kasto-maschinenbau-gmbh/",
+    "https://www.kasto.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.kasto.com/en/",
+    "https://www.directindustry.com/ja/prod/kasto-maschinenbau-gmbh-co-kg-5234.html",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.kasto.com/en/imprint",
+    "https://cncmachines.com/kasto/l?srsltid=AY6E961cDTF-f95c2hKAva9bQfyHVTV1hfJ2alpSgjX37A-8fsJs1Td5",
+    "https://www.jmtia.gr.jp/directory/member/search_item1.php?classno=146&countryid=0&classid=1",
+    "https://kastoshop.asia/",
+    "https://www.fujita-shoji.co.jp/ourbusiness/machine_sales/",
+    "https://www.kasto.com/en/company/locations/schalkau",
+    "https://www.kostal.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH Japan",
+   "results": [
+    "https://www.kasto.com/en/",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.kasto.com/",
+    "https://www.glassdoor.com/Overview/Working-at-KASTO-Maschinenbau-EI_IE932951.11,29.htm",
+    "https://www.metalsandmetalworkingsearch.com/companies/4783",
+    "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR",
+    "https://www.cbinsights.com/company/kasto-maschinenbau-co",
+    "https://www.fujita-shoji.co.jp/ourbusiness/machine_sales/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH manufacturing customer case study",
+   "results": [
+    "https://www.kasto.com/en/company/locations/achern",
+    "https://www.reveliolabs.com/companies/kasto-maschinenbau/employees",
+    "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "https://www.pressebox.com/pressrelease/kasto-maschinenbau-gmbh-co-kg/kasto-maschinenbau-sawing-storage-and-more/boxid/1237268",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.youtube.com/user/KASTOGmbH",
+    "https://himalayas.app/companies/kasto-maschinenbau-gmbh-co-kg",
+    "https://www.youtube.com/watch?v=6bGKCphQZxo",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.casestudies.com/company/hexagon/case-study/kasto-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH white label OR reseller OR partner program",
+   "results": [
+    "https://www.kasto.com/en/kasto-inc",
+    "https://www.linkedin.com/company/kasto-inc.",
+    "https://www.youtube.com/watch?v=6bGKCphQZxo",
+    "https://www.lakshmilife.com/automation-division/machine-tooling/machine-tools/kasto/",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://en.industryarena.com/kasto-maschinenbau/imprint",
+    "https://www.kasto.com/en/contact/exhibitions-and-conferences",
+    "https://www.scribd.com/document/970970454/Telefon-Blatt",
+    "https://www.etmm-online.com/kasto-cnc-sawing-automation-southern-manufacturing-electronics-a-e456a09640faf2924f1c16818ed1f567/",
+    "https://en.wikipedia.org/wiki/Value-added_reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/kasto-maschinenbau/employees",
+    "https://www.kasto.com/en/kasto-inc",
+    "https://www.zoominfo.com/c/kasto-inc/41306135",
+    "https://en.wikipedia.org/wiki/Kasto",
+    "https://www.pressebox.com/pressrelease/kasto-maschinenbau-gmbh-co-kg/kasto-maschinenbau-sawing-storage-and-more/boxid/1237268",
+    "https://himalayas.app/companies/kasto-maschinenbau-gmbh-co-kg",
+    "https://industrialmachinerydigest.com/tag/kasto-maschinenbau-gmbh-co-kg",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.zeliq.com/company/germany/manufacturing/machinery-manufacturing/kaltenbach",
+    "https://prospeo.io/c/kasto-maschinenbau-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com KASTO MASCHINEBAU GMBH",
+   "results": [
+    "https://note.com/qy_research/n/n3366f0b8fe60",
+    "https://note.com/qy_research/n/n3366f0b8fe60?hl=ko",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com KASTO MASCHINEBAU GMBH",
+   "results": [
+    "https://x.com/KASTOGmbH",
+    "https://x.com/KastoLtd",
+    "https://x.com/kastoofficial",
+    "https://x.com/Kastomere",
+    "https://x.com/",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/humilliatedTina"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KASTO MASCHINEBAU GMBH",
+   "results": [
+    "https://www.linkedin.com/company/kasto",
+    "https://www.linkedin.com/company/kasto-ltd",
+    "https://vc.linkedin.com/company/kasto-inc.",
+    "https://fr.linkedin.com/company/kasto-france",
+    "https://de.linkedin.com/jobs/view/ausbildung-zum-industriemechaniker-m-w-d-at-kasto-maschinenbau-gmbh-co-kg-4487381745",
+    "https://www.linkedin.com/posts/kasto_das-mehr-an-kasto-mehr-tradition-erfahrung-activity-7171454874918838272-Z87s",
+    "https://de.linkedin.com/posts/kasto_kasto-vdma-maschinenbau-activity-7534195293764890625-hAPP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KASTO MASCHINEBAU GMBH",
+   "results": [
+    "https://www.facebook.com/KASTOGmbH/",
+    "https://www.facebook.com/KASTO-Maschinenbau-GmbHCo-KG-145470739439888/",
+    "https://www.facebook.com/KASTO-Maschinenbau-GmbH-Schalkau-1423614227873581/",
+    "https://www.facebook.com/Kasto-Maschinenbau-125823620801462/",
+    "https://www.facebook.com/KASTOGmbH/posts/happy-birthday-vorletztes-jahr-feierten-wir-180-jahre-kasto-heute-feiern-wir-70-/1341756284424157/",
+    "https://www.facebook.com/kastinomachine/",
+    "https://www.facebook.com/kastinomachine/posts/meet-the-kas-eco-max-9000-from-kastino-machineintroducing-our-new-high-speed-pet/122209569392935747/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://www.kasto.com/en/",
+    "https://www.kasto.com/",
+    "https://www.xing.com/pages/kastomaschinenbaugmbh-co-kg/employees",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.bloomberg.com/profile/company/6446187Z:GR",
+    "https://www.linkedin.com/company/kasto-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KASTO MASCHINEBAU GMBH X 投稿",
+   "results": [
+    "https://de.wikipedia.org/wiki/Kasto",
+    "https://x.com/KASTOGmbH",
+    "https://www.kasto.com/",
+    "https://www.kasto.com/en/",
+    "https://www.youtube.com/@KASTOMaschinenbau",
+    "https://www.linkedin.com/company/kasto",
+    "https://www.kastoshop.com/",
+    "https://x.com/KASTO_jx"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

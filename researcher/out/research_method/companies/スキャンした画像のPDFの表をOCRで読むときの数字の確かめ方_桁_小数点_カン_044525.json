@@ -8,185 +8,137 @@
  ],
  "context": "統計",
  "kind": "market",
- "researched_at": "2026-12-03T02:49:11.784840+00:00",
+ "researched_at": "2026-12-05T20:52:11.677323+00:00",
  "evidence": {
-  "突き合わせ・推定": [
+  "失敗・落とし穴": [
    {
-    "quote": "OCRの精度を高めるには、「読み取り画像を整える」「帳票に合ったOCRを選ぶ」「読み取り結果を検証する」という3つの視点が重要です",
+    "quote": "文字の置換・欠落・追加などの誤りを文字単位で評価する",
     "url": "https://rpahack.com/ocr-accuracy",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "7．実際の帳票で精度を検証し、人による確認基準を決める",
+    "quote": "スマートフォンで撮影した画像では、台形状に歪むこともあるため注意が必要です",
     "url": "https://rpahack.com/ocr-accuracy",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "OCRの精度を上げるうえで重要なのが、実際に業務で使用する帳票による検証です",
+    "quote": "特に金額や顧客番号など、1文字の誤りでも後続業務へ大きな影響を与える項目は重点的に確認します",
     "url": "https://rpahack.com/ocr-accuracy",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "BUSINESS HACKでは、生成AIをOCRとして使用し、活字や手書き文字の読み取り精度を検証しています",
+    "quote": "活字データでは全体として多くの文字を読み取れた一方、郵便番号など一部の数字で誤りが確認されました",
     "url": "https://rpahack.com/ocr-accuracy",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "この検証からも、",
+    "quote": "見た目として高精度に読み取れていても、数字や項目位置など業務上重要な部分で誤りが生じる可能性がある",
     "url": "https://rpahack.com/ocr-accuracy",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "【GPT-4o】RPAと連携して業務に活用しよう！【OCR精度検証：手書きの日本語も読める？】",
+    "quote": "【2026年最新】無料で使えるAI-OCR10選｜無料範囲・選び方・注意点を比較",
     "url": "https://rpahack.com/ocr-accuracy",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "OCRの製品選定では、機能一覧やベンダーが公表する認識率だけでなく、実際の業務を想定して検証することが重要です",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "実際の帳票で精度を検証し、人による確認基準を決める",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "実際の記入者と帳票を使って認識精度を検証する",
+    "quote": "処理件数が増えるほど、入力時間だけでなく、読み間違いや転記ミス、確認作業も負担になります",
     "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "従来型OCRは、人が設計した文字の特徴やルールと照合して文字を判別します",
+    "quote": "金額、口座番号、氏名など誤りの影響が大きい項目や、読み取り結果の確信度が低い項目を優先します",
     "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "サービス名や公表精度だけで判断せず、実際に扱う帳票で検証することが重要です",
-    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "通常の帳票だけでなく、くせ字、訂正、かすれなどがある帳票も含めて認識精度を検証しましょう",
-    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "全角・半角、ハイフンの有無、年月日の形式などを統一し、必要に応じてマスターデータとの照合や補正を行います",
-    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ただし、文字の省略、続け字、枠への接触、かすれなどによって精度は変わるため、実際の帳票で検証してください",
-    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "GoogleドキュメントのOCRの精度がスゴい！無料のおすすめ文字読み取り機能［画像・PDF・手書き文字で検証］ | 校正視点｜校正・校閲の専門サイト",
+    "quote": "は、体裁的な間違いです",
     "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "GoogleドキュメントのOCRの精度がスゴい！無料のおすすめ文字読み取り機能［画像・PDF・手書き文字で検証］",
+    "quote": "以上のことから、記号・符号類は、特に注意すべき点ということがわかります",
     "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "GoogleドキュメントのOCRの精度がスゴい［画像・PDF・手書きで検証］",
+    "quote": "改行の校正記号（横書き・縦書き・改行をやめる）：使い方とよくある間違い",
     "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "2. 画像① キャプチャ画像で検証",
+    "quote": "意外と気づかない？校正で見落としやすい小さなミス［一度知ると気になる誤り］",
     "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "3. 画像② スマホで撮った画像で検証",
+    "quote": "すぐに役立つ！校正で失敗しない3つの視点「鳥の目・虫の目・魚の目」",
     "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "4. 画像③ スマホで撮った画像で検証",
+    "quote": "罫線（ケイ線）の種類・注意点・赤字の入れ方［校正記号の使い方］",
     "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "5. PDF① 文字情報がメインのページで検証",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "6. PDF② イラスト・表組みありのページで検証",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "7. 手書き① 手書き風フォントで検証",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "8. 手書き② 手書きの看板で検証",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "9. 縦書き文字で検証",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この記事では、文字の読み取り方法をはじめ、画像やPDF、手書き文字などでの読み取り精度の検証を紹介しています",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "あくまで仮説ですが、Googleドキュメントで、画像の中で文字のようなものを認識できたけどもそれが何かわからなかったので、あえて一番上に表示させているかもしれません",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この記事内の検証では、文字の誤認識はほぼゼロに近い状態です",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "総務省が公表した令和7年度の自治体のAI・RPA活用に関する資料では、AI-OCRを税金の消込（入金と請求の照合）作業に導入した人口3.9万人の自治体で、年間1,200時間（60%）の作業時間を削減した例が報告されています",
+    "quote": "この流れのどこで読み取りを誤りやすいかを知っておくと、手元の書類がOCRに向いているかを判断しやすくなります",
     "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "RPA（定型作業を自動化するツール）と組み合わせれば、読み取り・入力・照合を一連の流れで自動化することも可能です",
+    "quote": "文字の間隔が詰まっていたり、隣の文字と接していたりすると、この段階で区切りを誤りやすくなります",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "さらに単語辞書で前後のつながりを確かめ、数字のゼロと英字のオーのような形の似た文字の誤りを補正する製品もあります",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人が転記する工程が減るぶん、数字の打ち間違いや項目の入れ違いといった転記ミスも起きにくくなります",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし読み取り結果には誤りが混ざることがあるため、自動化しても人による確認の工程は残ります",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "手書き文字が多く、誤りが診療に影響しうる分野なので、手書きに強いAI-OCRを使い、読み取り後に医療従事者が内容を確認する運用と組み合わせるのが基本です",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "OCRの読み取り結果には、一定の割合で誤りが含まれる前提で業務を組み立てる必要があります",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "現実的なのは、誤りをゼロにすることより、誤りを見つけて直す仕組みを用意することです",
     "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
     "pass": 3,
     "first_seen": "2026-12-01"
@@ -198,121 +150,127 @@
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "従来のOCRは登録された文字の見本と照合して判定し、AI-OCRは大量のデータから文字の特徴を学習して判定します",
+    "quote": "：読む順番を誤り、文章のつながりが崩れる",
     "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "入庫時に消費期限と商品データを紐づけたり、現品と在庫データを照合したりといった作業が目視チェックと手入力の場合、日々の業務において大きな負担となります",
+    "quote": "オフショア開発とは？意味やメリット、失敗しない進め方を紹介",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "意味・メリット・デメリットや導入時の重要な注意点を分かりやすく解説します",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "OCRソフトを選ぶ際は、以下の点を確認すると失敗しにくくなります",
+    "url": "https://note.com/tenorsharejp/n/n4c89a16b2bf5",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "文字や数字の読み違い、入力時の書き間違いやタイピング入力時のミスといったポカミスを100％防止することは困難です",
     "url": "https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "現品票の2次元コードと現品のコンテナなどに表示された文字列を素早く照合できます",
-    "url": "https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "指示書との照合や、工程の記録を素早く正確に実行することができます",
-    "url": "https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "AIでPDFの表が読めない・数字が違う？OCRと照合の手順",
+    "quote": "原本と加工後を同じ名前で保存すると、誤りが見つかった際にどの段階で変わったか追えません",
     "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "抽出と計算を一度に任せず、出典ページ付きの表を作り、原本と照合してから集計に進むのが基本です",
+    "quote": "数字の誤りを探すときは、合計だけでなく桁と記号を見ます",
     "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "小さい表から読み取りを試し、行・列を照合",
+    "quote": "OCRを使えばAIの読み間違いはなくなりますか？",
     "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "原本の確認、抽出結果の照合、集計を分ける編集部の確認手順",
+    "quote": "文字認識の誤りと、行列・単位・注記の取り違えを別に確認します",
     "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "スキャンPDFは、OCRの結果も原本と照合する",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "小数点が抜ける、マイナスが消える、数字と英字を取り違える、注記の番号が金額へ混ざる、といった箇所を原本と一対一で照合します",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "AIには、抽出・照合・計算を分けて依頼する",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "原本と照合し、読めない箇所や不一致を解消する",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "変更箇所をAIで抽出しても、その一覧を原本の新旧両方と照合し、確認した版を記録し直してください",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば「採用した12行の値と単位を原本で照合済み",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この文章は記録方法の例で、実際に検証した資料を示すものではありません",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "画像だけにすると原本の注記や別ページの条件を失う場合もあるため、表全体と必要な条件を含めて照合します",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "帳票全体や切り出した画像と読み取り結果を照合しながら確認・訂正でき、明細行は1行ずつ確認が可能です",
+    "quote": "この記事では、AI-OCRを使い始める担当者に向けて、準備から設定、確認、データ連携までの手順と注意点を解説します",
     "url": "https://it-trend.jp/ai_ocr/article/813-10534",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "発注データと納品書を自動突合・照合するAIエージェント機能",
+    "quote": "読み取りの誤りが多いと確認・修正の手間が増えるため、スキャンや撮影の設定、帳票そのものの状態を事前に整えておくことが大切です",
     "url": "https://it-trend.jp/ai_ocr/article/813-10534",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "発注データと納品書の突合や自社マスタとの照合までを自動化でき、API連携で基幹システムにデータを渡せます",
+    "quote": "帳票が傾いた状態で取り込まれたり、汚れや折り目、ホチキスの跡が文字に重なったりすると、読み取りの誤りにつながる場合があります",
     "url": "https://it-trend.jp/ai_ocr/article/813-10534",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "2種類のOCRエンジンの認識結果を照合し、不一致の項目だけを確認対象にするベリファイOCR機能で、確認・修正の時間を減らせます",
+    "quote": "取り込む前に、ホチキスを外して帳票の向きをそろえておくと、こうした誤りを減らせます",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "自動で補正できる範囲と、取り込み時に人が注意すべき点を分けて把握しておきましょう",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【最新版】無料で使えるAI-OCR12選！制限や注意点も解説",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "設定を終えたら、実際の帳票を数十枚ほど読み取って結果を確かめ、誤りの多い項目があれば範囲や文字の種類の指定を見直しましょう",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "AI-OCRの読み取り結果には、誤りが含まれる可能性があります",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "金額や口座番号など、誤りの影響が大きい項目は、自信度にかかわらず元の画像と見比べて確認するルールにしておくと安心です",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "製品によっては、修正の履歴や担当者を記録できるため、誤りが起きた際に原因をたどる材料として使えます",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "出力の形式や連携の方法を決めておくと、手入力の作業を減らせるだけでなく、転記の誤りも防ぎやすくなります",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "OCRアプリとは？無料アプリの選び方やスマホ・PCでの使い方・注意点を解説",
     "url": "https://it-trend.jp/ai_ocr/article/813-10534",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -729,272 +687,6 @@
    },
    {
     "quote": "AI-OCRの使い方は、帳票を取り込み、読み取る項目を設定し、結果を確認・修正してからデータを出力するという流れが基本です",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "文字の置換・欠落・追加などの誤りを文字単位で評価する",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "スマートフォンで撮影した画像では、台形状に歪むこともあるため注意が必要です",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "特に金額や顧客番号など、1文字の誤りでも後続業務へ大きな影響を与える項目は重点的に確認します",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "活字データでは全体として多くの文字を読み取れた一方、郵便番号など一部の数字で誤りが確認されました",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "見た目として高精度に読み取れていても、数字や項目位置など業務上重要な部分で誤りが生じる可能性がある",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【2026年最新】無料で使えるAI-OCR10選｜無料範囲・選び方・注意点を比較",
-    "url": "https://rpahack.com/ocr-accuracy",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "処理件数が増えるほど、入力時間だけでなく、読み間違いや転記ミス、確認作業も負担になります",
-    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "金額、口座番号、氏名など誤りの影響が大きい項目や、読み取り結果の確信度が低い項目を優先します",
-    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "は、体裁的な間違いです",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "以上のことから、記号・符号類は、特に注意すべき点ということがわかります",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "改行の校正記号（横書き・縦書き・改行をやめる）：使い方とよくある間違い",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "意外と気づかない？校正で見落としやすい小さなミス［一度知ると気になる誤り］",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "すぐに役立つ！校正で失敗しない3つの視点「鳥の目・虫の目・魚の目」",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "罫線（ケイ線）の種類・注意点・赤字の入れ方［校正記号の使い方］",
-    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この流れのどこで読み取りを誤りやすいかを知っておくと、手元の書類がOCRに向いているかを判断しやすくなります",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "文字の間隔が詰まっていたり、隣の文字と接していたりすると、この段階で区切りを誤りやすくなります",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "さらに単語辞書で前後のつながりを確かめ、数字のゼロと英字のオーのような形の似た文字の誤りを補正する製品もあります",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "人が転記する工程が減るぶん、数字の打ち間違いや項目の入れ違いといった転記ミスも起きにくくなります",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ただし読み取り結果には誤りが混ざることがあるため、自動化しても人による確認の工程は残ります",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "手書き文字が多く、誤りが診療に影響しうる分野なので、手書きに強いAI-OCRを使い、読み取り後に医療従事者が内容を確認する運用と組み合わせるのが基本です",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "OCRの読み取り結果には、一定の割合で誤りが含まれる前提で業務を組み立てる必要があります",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "現実的なのは、誤りをゼロにすることより、誤りを見つけて直す仕組みを用意することです",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "金額や口座番号など間違いが許されない項目だけは人が照合する、OCRが読み取りに迷った文字を画面上で強調表示するツールを選ぶといった工夫で、確認の手間を最小限に抑えられます",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "：読む順番を誤り、文章のつながりが崩れる",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "オフショア開発とは？意味やメリット、失敗しない進め方を紹介",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "意味・メリット・デメリットや導入時の重要な注意点を分かりやすく解説します",
-    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "OCRソフトを選ぶ際は、以下の点を確認すると失敗しにくくなります",
-    "url": "https://note.com/tenorsharejp/n/n4c89a16b2bf5",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "文字や数字の読み違い、入力時の書き間違いやタイピング入力時のミスといったポカミスを100％防止することは困難です",
-    "url": "https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "原本と加工後を同じ名前で保存すると、誤りが見つかった際にどの段階で変わったか追えません",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "数字の誤りを探すときは、合計だけでなく桁と記号を見ます",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "OCRを使えばAIの読み間違いはなくなりますか？",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "文字認識の誤りと、行列・単位・注記の取り違えを別に確認します",
-    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この記事では、AI-OCRを使い始める担当者に向けて、準備から設定、確認、データ連携までの手順と注意点を解説します",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "読み取りの誤りが多いと確認・修正の手間が増えるため、スキャンや撮影の設定、帳票そのものの状態を事前に整えておくことが大切です",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "帳票が傾いた状態で取り込まれたり、汚れや折り目、ホチキスの跡が文字に重なったりすると、読み取りの誤りにつながる場合があります",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "取り込む前に、ホチキスを外して帳票の向きをそろえておくと、こうした誤りを減らせます",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "自動で補正できる範囲と、取り込み時に人が注意すべき点を分けて把握しておきましょう",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【最新版】無料で使えるAI-OCR12選！制限や注意点も解説",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "設定を終えたら、実際の帳票を数十枚ほど読み取って結果を確かめ、誤りの多い項目があれば範囲や文字の種類の指定を見直しましょう",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "AI-OCRの読み取り結果には、誤りが含まれる可能性があります",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "金額や口座番号など、誤りの影響が大きい項目は、自信度にかかわらず元の画像と見比べて確認するルールにしておくと安心です",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "製品によっては、修正の履歴や担当者を記録できるため、誤りが起きた際に原因をたどる材料として使えます",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "出力の形式や連携の方法を決めておくと、手入力の作業を減らせるだけでなく、転記の誤りも防ぎやすくなります",
-    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "OCRアプリとは？無料アプリの選び方やスマホ・PCでの使い方・注意点を解説",
     "url": "https://it-trend.jp/ai_ocr/article/813-10534",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -2119,6 +1811,314 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "OCRの精度を高めるには、「読み取り画像を整える」「帳票に合ったOCRを選ぶ」「読み取り結果を検証する」という3つの視点が重要です",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7．実際の帳票で精度を検証し、人による確認基準を決める",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "OCRの精度を上げるうえで重要なのが、実際に業務で使用する帳票による検証です",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "BUSINESS HACKでは、生成AIをOCRとして使用し、活字や手書き文字の読み取り精度を検証しています",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この検証からも、",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【GPT-4o】RPAと連携して業務に活用しよう！【OCR精度検証：手書きの日本語も読める？】",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "OCRの製品選定では、機能一覧やベンダーが公表する認識率だけでなく、実際の業務を想定して検証することが重要です",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実際の帳票で精度を検証し、人による確認基準を決める",
+    "url": "https://rpahack.com/ocr-accuracy",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実際の記入者と帳票を使って認識精度を検証する",
+    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "従来型OCRは、人が設計した文字の特徴やルールと照合して文字を判別します",
+    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サービス名や公表精度だけで判断せず、実際に扱う帳票で検証することが重要です",
+    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "通常の帳票だけでなく、くせ字、訂正、かすれなどがある帳票も含めて認識精度を検証しましょう",
+    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "全角・半角、ハイフンの有無、年月日の形式などを統一し、必要に応じてマスターデータとの照合や補正を行います",
+    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、文字の省略、続け字、枠への接触、かすれなどによって精度は変わるため、実際の帳票で検証してください",
+    "url": "https://ekyc.showcase-tv.com/handwriting-ocr/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "GoogleドキュメントのOCRの精度がスゴい！無料のおすすめ文字読み取り機能［画像・PDF・手書き文字で検証］ | 校正視点｜校正・校閲の専門サイト",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "GoogleドキュメントのOCRの精度がスゴい！無料のおすすめ文字読み取り機能［画像・PDF・手書き文字で検証］",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "GoogleドキュメントのOCRの精度がスゴい［画像・PDF・手書きで検証］",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2. 画像① キャプチャ画像で検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. 画像② スマホで撮った画像で検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "4. 画像③ スマホで撮った画像で検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "5. PDF① 文字情報がメインのページで検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "6. PDF② イラスト・表組みありのページで検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7. 手書き① 手書き風フォントで検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "8. 手書き② 手書きの看板で検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "9. 縦書き文字で検証",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事では、文字の読み取り方法をはじめ、画像やPDF、手書き文字などでの読み取り精度の検証を紹介しています",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "あくまで仮説ですが、Googleドキュメントで、画像の中で文字のようなものを認識できたけどもそれが何かわからなかったので、あえて一番上に表示させているかもしれません",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事内の検証では、文字の誤認識はほぼゼロに近い状態です",
+    "url": "https://kousei.club/google%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AEocr%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%81%8B%E3%82%82%EF%BC%BB%E7%94%BB%E5%83%8F%E3%83%BBpdf/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "総務省が公表した令和7年度の自治体のAI・RPA活用に関する資料では、AI-OCRを税金の消込（入金と請求の照合）作業に導入した人口3.9万人の自治体で、年間1,200時間（60%）の作業時間を削減した例が報告されています",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "RPA（定型作業を自動化するツール）と組み合わせれば、読み取り・入力・照合を一連の流れで自動化することも可能です",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "金額や口座番号など間違いが許されない項目だけは人が照合する、OCRが読み取りに迷った文字を画面上で強調表示するツールを選ぶといった工夫で、確認の手間を最小限に抑えられます",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "従来のOCRは登録された文字の見本と照合して判定し、AI-OCRは大量のデータから文字の特徴を学習して判定します",
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入庫時に消費期限と商品データを紐づけたり、現品と在庫データを照合したりといった作業が目視チェックと手入力の場合、日々の業務において大きな負担となります",
+    "url": "https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "現品票の2次元コードと現品のコンテナなどに表示された文字列を素早く照合できます",
+    "url": "https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "指示書との照合や、工程の記録を素早く正確に実行することができます",
+    "url": "https://www.keyence.co.jp/ss/general/manufacture-tips/ocr.jsp",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "AIでPDFの表が読めない・数字が違う？OCRと照合の手順",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "抽出と計算を一度に任せず、出典ページ付きの表を作り、原本と照合してから集計に進むのが基本です",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "小さい表から読み取りを試し、行・列を照合",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "原本の確認、抽出結果の照合、集計を分ける編集部の確認手順",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "スキャンPDFは、OCRの結果も原本と照合する",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "小数点が抜ける、マイナスが消える、数字と英字を取り違える、注記の番号が金額へ混ざる、といった箇所を原本と一対一で照合します",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "AIには、抽出・照合・計算を分けて依頼する",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "原本と照合し、読めない箇所や不一致を解消する",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "変更箇所をAIで抽出しても、その一覧を原本の新旧両方と照合し、確認した版を記録し直してください",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば「採用した12行の値と単位を原本で照合済み",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この文章は記録方法の例で、実際に検証した資料を示すものではありません",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "画像だけにすると原本の注記や別ページの条件を失う場合もあるため、表全体と必要な条件を含めて照合します",
+    "url": "https://lifexrees.com/ai-technology/ai-pdf-table-reading-check/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "帳票全体や切り出した画像と読み取り結果を照合しながら確認・訂正でき、明細行は1行ずつ確認が可能です",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "発注データと納品書を自動突合・照合するAIエージェント機能",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "発注データと納品書の突合や自社マスタとの照合までを自動化でき、API連携で基幹システムにデータを渡せます",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "2種類のOCRエンジンの認識結果を照合し、不一致の項目だけを確認対象にするベリファイOCR機能で、確認・修正の時間を減らせます",
+    "url": "https://it-trend.jp/ai_ocr/article/813-10534",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
@@ -2127,6 +2127,31 @@
    {
     "url": "https://www.adobe.com/jp/acrobat/roc/blog/pdf-ocr.html",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.too.com/adobe/blog/pdf_ocr.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rpahack.com/ocr-accuracy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smartocr.jp/technology/ocr.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -2140,22 +2165,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://oip.manual.canon/USRMA-4747-zz-CS-6700-jaJP/contents/devu-scan-useful-ocr.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.too.com/adobe/blog/pdf_ocr.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.smartocr.jp/technology/ocr.html",
+    "url": "https://oip.manual.canon/USRMA-2639-zz-CS-356-jaJP/contents/devu-scan-useful-ocr.html",
     "status": "ok",
     "method": "http"
    },
@@ -2165,9 +2175,19 @@
     "method": "http"
    },
    {
-    "url": "https://www.gentables.com/tools/",
+    "url": "https://docsapi.co/resources/blogs/understanding-ocr-accuracy-metrics-challenges-and-improvement-strategies",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
+   },
+   {
+    "url": "https://e-doc.ltd/blog/why-ocr-makes-mistakes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gentables.com/tools/validate-ocr-results",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.docsumo.com/blog/ocr-data-extraction",
@@ -2183,16 +2203,6 @@
     "url": "https://www.gennai.io/blog/common-ocr-errors-fix-them",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://texttopdf.net/blog/why-ocr-results-are-wrong",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148068/",
-    "status": "ok",
-    "method": "http"
    }
   ]
  },
@@ -2201,15 +2211,15 @@
    "query": "スキャンした画像のPDFの表をOCRで読むときの数字の確かめ方（桁・小数点・カンマの取り違え・合計との突き合わせ・行数の照合）を書く書き手と媒体（IJNet・Tabula の使い方の事例の続き） site:note.com",
    "results": [
     "https://www.adobe.com/jp/acrobat/roc/blog/pdf-ocr.html",
-    "https://waic.jp/translations/WCAG21/Techniques/pdf/PDF7",
-    "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
     "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
-    "https://oip.manual.canon/USRMA-4747-zz-CS-6700-jaJP/contents/devu-scan-useful-ocr.html",
+    "https://www.youtube.com/watch?v=JWth3sW1QBE",
     "https://www.too.com/adobe/blog/pdf_ocr.html",
+    "https://rpahack.com/ocr-accuracy",
     "https://www.smartocr.jp/technology/ocr.html",
-    "https://www.youtube.com/watch?v=y5eOriGh4Mk",
-    "https://help-dxsuite.inside.ai/hc/ja/articles/34202809306905-%E5%B0%8F%E6%95%B0%E7%82%B9%E3%81%8C%E3%82%AB%E3%83%B3%E3%83%9E%E3%81%AB%E8%AA%A4%E8%AA%AD%E3%81%95%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86",
-    "https://note.com/ratchetlabo/n/nf8a71af5da89"
+    "https://kaopiz.com/ja-news-ocr-process-functions-advantages-disadvantages/",
+    "https://netsmile.jp/aiscanrobo_faq/howto/post-20.shtml",
+    "https://dx.nsw.co.jp/column/8275/",
+    "https://note.com/pdnob_japan/n/n2ee67ddcd709"
    ],
    "engines": [
     "ddgs:google",
@@ -2224,10 +2234,10 @@
     "https://waic.jp/translations/WCAG21/Techniques/pdf/PDF7",
     "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
     "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
-    "https://oip.manual.canon/USRMA-4747-zz-CS-6700-jaJP/contents/devu-scan-useful-ocr.html",
+    "https://oip.manual.canon/USRMA-2639-zz-CS-356-jaJP/contents/devu-scan-useful-ocr.html",
     "https://www.smartocr.jp/technology/ocr.html",
+    "https://www.youtube.com/watch?v=UwrG9wKJr0s",
     "https://www.too.com/adobe/blog/pdf_ocr.html",
-    "https://www.youtube.com/watch?v=y5eOriGh4Mk",
     "https://help-dxsuite.inside.ai/hc/ja/articles/34202809306905-%E5%B0%8F%E6%95%B0%E7%82%B9%E3%81%8C%E3%82%AB%E3%83%B3%E3%83%9E%E3%81%AB%E8%AA%A4%E8%AA%AD%E3%81%95%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86"
    ],
    "engines": [
@@ -2240,12 +2250,12 @@
    "results": [
     "https://www.adobe.com/jp/acrobat/roc/blog/pdf-ocr.html",
     "https://waic.jp/translations/WCAG21/Techniques/pdf/PDF7",
-    "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
     "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
-    "https://oip.manual.canon/USRMA-4747-zz-CS-6700-jaJP/contents/devu-scan-useful-ocr.html",
+    "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
+    "https://oip.manual.canon/USRMA-2639-zz-CS-356-jaJP/contents/devu-scan-useful-ocr.html",
     "https://www.smartocr.jp/technology/ocr.html",
-    "https://www.youtube.com/watch?v=y5eOriGh4Mk",
     "https://www.too.com/adobe/blog/pdf_ocr.html",
+    "https://www.youtube.com/watch?v=y5eOriGh4Mk",
     "https://help-dxsuite.inside.ai/hc/ja/articles/34202809306905-%E5%B0%8F%E6%95%B0%E7%82%B9%E3%81%8C%E3%82%AB%E3%83%B3%E3%83%9E%E3%81%AB%E8%AA%A4%E8%AA%AD%E3%81%95%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86"
    ],
    "engines": [
@@ -2260,10 +2270,10 @@
     "https://waic.jp/translations/WCAG21/Techniques/pdf/PDF7",
     "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
     "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
-    "https://oip.manual.canon/USRMA-4747-zz-CS-6700-jaJP/contents/devu-scan-useful-ocr.html",
+    "https://oip.manual.canon/USRMA-2639-zz-CS-356-jaJP/contents/devu-scan-useful-ocr.html",
     "https://www.smartocr.jp/technology/ocr.html",
+    "https://www.youtube.com/watch?v=UwrG9wKJr0s",
     "https://www.too.com/adobe/blog/pdf_ocr.html",
-    "https://www.youtube.com/watch?v=y5eOriGh4Mk",
     "https://help-dxsuite.inside.ai/hc/ja/articles/34202809306905-%E5%B0%8F%E6%95%B0%E7%82%B9%E3%81%8C%E3%82%AB%E3%83%B3%E3%83%9E%E3%81%AB%E8%AA%A4%E8%AA%AD%E3%81%95%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86"
    ],
    "engines": [
@@ -2274,19 +2284,19 @@
   {
    "query": "verify numbers OCR scanned PDF tables journalism totals check digits errors",
    "results": [
+    "https://docsapi.co/resources/blogs/understanding-ocr-accuracy-metrics-challenges-and-improvement-strategies",
+    "https://e-doc.ltd/blog/why-ocr-makes-mistakes/",
     "https://www.gentables.com/tools/validate-ocr-results",
     "https://www.docsumo.com/blog/ocr-data-extraction",
     "https://www.relyservices.com/blog/ocr-errors-and-solutions",
+    "https://www.youtube.com/watch?v=GHTBZ5JLnh4",
     "https://www.gennai.io/blog/common-ocr-errors-fix-them",
-    "https://texttopdf.net/blog/why-ocr-results-are-wrong",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148068/",
     "http://ncrtm.ed.gov/job-aids/use-scan-and-ocr-tools-in-pdf-documents",
-    "https://scispace.com/guides/the-ocr-trap-why-scanned-pdfs-break-your-ai-and-how-to-fix-them",
-    "https://pdf.ai/resources/how-to-improve-ocr-accuracy",
     "https://www.adobe.com/acrobat/resources/how-to-extract-data-from-pdf.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -2294,18 +2304,16 @@
   {
    "query": "site:note.com スキャンした画像のPDFの表をOCRで読むときの数字の確かめ方（桁・小数点・カンマの取り違え・合計との突き合わせ・行数の照合）を書く書き手と媒体（IJNet・Tabula の使い方の事例の続き）",
    "results": [
+    "https://note.com/hijirinlog08/n/n394f759eb84c",
     "https://note.com/ratchetlabo/n/nf8a71af5da89",
-    "https://note.com/shigoto_jissen/n/n23672be52760",
-    "https://note.com/pdnob_japan/n/n2ee67ddcd709",
-    "https://note.com/navitime_tech/n/nd534691a45b5",
-    "https://note.com/tenorsharejp/n/n4c89a16b2bf5",
-    "https://note.com/tenorsharejp/n/n45489a280485",
-    "https://note.com/pdnob_japan/n/ne82658f71363"
+    "https://note.com/civil_eng_sew/n/n88dfbb7523d7",
+    "https://note.com/sorara_studio/n/nc6509c78f36f",
+    "https://note.com/96yuri/n/nb0bb2735c2ab"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 5
   },
   {
    "query": "site:x.com スキャンした画像のPDFの表をOCRで読むときの数字の確かめ方（桁・小数点・カンマの取り違え・合計との突き合わせ・行数の照合）を書く書き手と媒体（IJNet・Tabula の使い方の事例の続き）",
@@ -2313,10 +2321,10 @@
     "https://x.com/AI846304068762/status/2037680682856821230",
     "https://x.com/so_ainsight/status/2071763213419790695",
     "https://x.com/L_go_mrk/status/2042197330011562000",
-    "https://x.com/PDFMARIN/status/2104217786713047482",
-    "https://x.com/nullpodesu/status/2121602339119489108",
     "https://x.com/ai_jitan/status/2042815486162014392",
-    "https://x.com/engineer_num1/article/2080133763099488701"
+    "https://x.com/nullpodesu/status/2121602339119489108",
+    "https://x.com/PDFMARIN/status/2104217786713047482",
+    "https://x.com/ot_sakana_free/status/2124090901568086262"
    ],
    "engines": [
     "ddgs:google"
@@ -2326,16 +2334,17 @@
   {
    "query": "site:linkedin.com スキャンした画像のPDFの表をOCRで読むときの数字の確かめ方（桁・小数点・カンマの取り違え・合計との突き合わせ・行数の照合）を書く書き手と媒体（IJNet・Tabula の使い方の事例の続き）",
    "results": [
+    "https://jp.linkedin.com/learning/learning-acrobat-dc/528059",
     "https://www.linkedin.com/pulse/pdf-screenshot-ocr-analysis-google-gemini-pro-evgenios-skitsanos-htapf",
     "https://www.linkedin.com/pulse/definitive-guide-ocr-accuracy-benchmarks-best-practices-sanjeev-bora-i4agc",
     "https://jp.linkedin.com/pulse/definitive-guide-ocr-accuracy-benchmarks-best-practices-sanjeev-bora-i4agc?tl=ja",
-    "https://jp.linkedin.com/learning/learning-acrobat-dc/528059",
     "https://jp.linkedin.com/pulse/紙をスキャンしたpdfファイルから完璧な文字起こし-昇-早川-fxync",
     "https://jp.linkedin.com/pulse/pdf-screenshot-ocr-analysis-google-gemini-pro-evgenios-skitsanos-htapf?tl=ja",
-    "https://jp.linkedin.com/learning/office-apps-for-mobile-essential-training/2885101"
+    "https://jp.linkedin.com/posts/updf-in-japan_pdfをexcelに変換する方法4選無料ocr表崩れ対策まで解説-activity-7462067037549543424-6cdq"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
    "n_hits": 7
   },
@@ -2343,15 +2352,15 @@
    "query": "site:facebook.com スキャンした画像のPDFの表をOCRで読むときの数字の確かめ方（桁・小数点・カンマの取り違え・合計との突き合わせ・行数の照合）を書く書き手と媒体（IJNet・Tabula の使い方の事例の続き）",
    "results": [
     "https://www.facebook.com/AdobeDocumentCloudJapan/photos/スキャナで取り込んだ文書を編集したい必要な部分を検索したいこんなときadobe-acrobatのocr光学式文字認識が活躍しますocrは日本語だけでなく英語や韓/249405388502679/",
-    "https://www.facebook.com/INTELLIZ/videos/ai-ocr-製品案内-intelliz-印字刻印文字を認識するintocrと画面計器の文脈を理解するvlm搭載intcloud-ocr-手書き文字や薄い刻印も/4525329764345185/",
     "https://www.facebook.com/groups/193897990776143/posts/2969627793203135/",
-    "https://www.facebook.com/sourcenext/videos/pdf作成ソフトいきなりpdf-from-スキャナスキャナで読み込んだデータを画像ではなく透明テキスト付きpdfに変換検索はもちろんコピーもできるようになります/892239432755154/",
-    "https://www.facebook.com/aiinside/videos/ai-ocrほぼ100の読取精度の事例あり/1052139467804816/",
     "https://www.facebook.com/sourcenext/videos/ocr文字認識ソフト読取革命-ver17-文字画像をテキスト化元の配置のままoffice形式pdfにしますaiが文字化けも修正要約翻訳モバイルpdf作成やスマホ/489039680530937/",
-    "https://www.facebook.com/otsukashokaiworkstyleinnovation/videos/スキャンをもっと便利にquickスキャン-ai/1184571766584736/"
+    "https://www.facebook.com/INTELLIZ/videos/ai-ocr-製品案内-intelliz-印字刻印文字を認識するintocrと画面計器の文脈を理解するvlm搭載intcloud-ocr-手書き文字や薄い刻印も/4525329764345185/",
+    "https://www.facebook.com/otsukashokaiworkstyleinnovation/videos/スキャンをもっと便利にquickスキャン-ai/1184571766584736/",
+    "https://www.facebook.com/WindowsJapan/photos/画像内の文字をコピーするhttpmsftit6189sucqssnipping-tool-の-ocr-機能を使えばキャプチャした画像内の文字をテキスト-データと/1137122535110039/",
+    "https://www.facebook.com/sourcenext/videos/pdf作成ソフトいきなりpdf-from-スキャナスキャナで読み込んだデータを画像ではなく透明テキスト付きpdfに変換検索はもちろんコピーもできるようになります/892239432755154/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -2362,10 +2371,10 @@
     "https://waic.jp/translations/WCAG21/Techniques/pdf/PDF7",
     "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
     "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
-    "https://oip.manual.canon/USRMA-4747-zz-CS-6700-jaJP/contents/devu-scan-useful-ocr.html",
+    "https://oip.manual.canon/USRMA-2639-zz-CS-356-jaJP/contents/devu-scan-useful-ocr.html",
     "https://www.smartocr.jp/technology/ocr.html",
+    "https://www.youtube.com/watch?v=UwrG9wKJr0s",
     "https://www.too.com/adobe/blog/pdf_ocr.html",
-    "https://www.youtube.com/watch?v=y5eOriGh4Mk",
     "https://help-dxsuite.inside.ai/hc/ja/articles/34202809306905-%E5%B0%8F%E6%95%B0%E7%82%B9%E3%81%8C%E3%82%AB%E3%83%B3%E3%83%9E%E3%81%AB%E8%AA%A4%E8%AA%AD%E3%81%95%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86"
    ],
    "engines": [
@@ -2378,9 +2387,9 @@
    "results": [
     "https://www.adobe.com/jp/acrobat/roc/blog/pdf-ocr.html",
     "https://waic.jp/translations/WCAG21/Techniques/pdf/PDF7",
-    "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
     "https://www.pfu.ricoh.com/fi/digitarakuru/tips-0001.html",
-    "https://oip.manual.canon/USRMA-4747-zz-CS-6700-jaJP/contents/devu-scan-useful-ocr.html",
+    "https://ekyc.showcase-tv.com/pdf-ocr-batch-processing/",
+    "https://oip.manual.canon/USRMA-2639-zz-CS-356-jaJP/contents/devu-scan-useful-ocr.html",
     "https://www.smartocr.jp/technology/ocr.html",
     "https://www.too.com/adobe/blog/pdf_ocr.html",
     "https://www.youtube.com/watch?v=y5eOriGh4Mk",
@@ -2394,19 +2403,19 @@
   {
    "query": "verify numbers OCR scanned PDF tables journalism totals check digits errors site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/evgenij-ivaniv_ocr-documentprocessing-dataquality-activity-7511493223286984705-wQaP",
     "https://www.linkedin.com/pulse/traditional-ocr-vs-modern-document-data-understanding-sayantan-datta-clalc",
     "https://www.linkedin.com/in/antoniojimeno",
     "https://in.linkedin.com/in/ddsb01",
-    "https://www.linkedin.com/in/thenirenshah",
     "https://kz.linkedin.com/in/alisher-beisembekov",
+    "https://www.linkedin.com/in/thenirenshah",
     "https://in.linkedin.com/in/sudhpatil",
-    "https://www.linkedin.com/in/nikhil-nigam-31131b12a",
-    "https://in.linkedin.com/in/yash-saraswat-3105",
     "https://in.linkedin.com/in/tanneeru-vijay-krishna",
+    "https://www.linkedin.com/in/nikhil-nigam-31131b12a",
     "https://www.linkedin.com/pulse/claude-opus-46-full-system-prompt-pratosh-dwivedi-jtfwe"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -2414,6 +2423,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T12:08:47.575659+00:00"
 }

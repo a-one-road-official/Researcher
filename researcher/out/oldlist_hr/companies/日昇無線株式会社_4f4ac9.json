@@ -1,0 +1,333 @@
+{
+ "name": "日昇無線株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T21:09:21.669896+00:00",
+ "official_url": "https://nissho-radio.jp/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "トップページ | 日昇無線株式会社 — グループ企業においては、携帯電話基地局通信機器の設置・調整・メンテナンス、光ファイバー布設・LAN配線工事を行っております。 私たちは、アナログからデジタルまで幅広い技術を用いて、日本のモノづくりを支えています。",
+    "url": "https://nissho-radio.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - 日昇無線株式会社導入事例｜JRC 日本無線株式会社導入事例 | 日昇ホーム｜JRC 日本無線株式会社日昭無線株式会社 -Nissay - 日征通信株式会社 — 工場における電力インフラ、有線・無線LAN環境、構内PHS通信システム、携帯電話基地局などの通信インフラの構築と管理運営を行っています。 製造装置自動化のためのPLC (シーケンサ）によるプログラム制御装置の開発と製造も行っています。 お客様のさまざまな課題を解決した当社の製品・システムの導入事例をご紹介します。 ドローンシミュ―レーター 導入事例〈立正大学 熊谷キャンパス 様〉 ドローンシミュレータ―で教育現場におけるドローン活用を支援 AI-sCare+ 介護見守り画像解析システム 夜間巡回や居室確認の負担が大きく、異常の兆候を早く把握しながら、プライバシーと記録管理にも配慮する必要がありました。 Nov 9, 2",
+    "url": "https://nissho-radio.jp/publics/index/33/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 日昇無線株式会社日昇株式会社日昭無線株式会社 -Nissay - 日征通信株式会社日本無線 - Wikipedia — 日昇無線株式会社の会社案内です Sep 14, 2026 · 2024.09.27 News 第17回浙江省輸出商品（大阪）交易会に出展しました 2024.03.04 News ホームページ公開のお知らせ 日昇株式会社 住所 : 〒416-0939 静岡県富士市川成島60-1 : 0545-50-9268 : 0545-50-9268 Home 事業内容 会社概要 製品カタログ 製品ライナップ お問い合わせ ショップ 日昭無線株式会社は、コーセルの特約店（正規代理店）です。幅広く在庫ご用意しております。その他、多数メーカーの ... 導入事例 サポート 事業紹介 業務用無線機 IP無線システム 無線機レンタル 運行管理システム IPソリューション セキュリテ",
+    "url": "https://nissho-radio.jp/publics/index/3/",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ | 日昇無線株式会社 — 私たちは、アナログからデジタルまで幅広い技術を用いて、 日本のモノづくりを支えています。 弊社は、昭和35年 (1960年)に船舶無線通信機器を整備する企業として、創業致しました。",
+    "url": "https://nissho-radio.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nissho-radio.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jrc.co.jp/casestudy/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dragonwake.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/LS%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mapion.co.jp/phonebook/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tele.soumu.go.jp/musen/SearchServlet?pageID=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%84%A1%E7%B7%9A",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jrc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ni.com/content/dam/web/pdfs/512950_EMR_NI_Wireless_CustomerStories_Ltr_en_WR_Spreads.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://global.fujitsu/en-global/customer-stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.fujitsu/en-us/customer-stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/lightmatter.co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/qualcomm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/wyze/__OHI_OIGcZKUsBe9ymw9ASVd9TwijzX-dmj3qLLlvXug",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/day-wireless",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日昇無線 日本 導入",
+   "results": [
+    "https://nissho-radio.jp/",
+    "https://nissho-radio.jp/publics/index/33/",
+    "https://www.jrc.co.jp/casestudy/case",
+    "https://www.dragonwake.com/case-studies/",
+    "https://www.jrc.co.jp/",
+    "https://www.nmk.co.jp/",
+    "https://www.nissay.fm/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日昇無線 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/LSグループ",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.mapion.co.jp/phonebook/",
+    "https://www.tele.soumu.go.jp/musen/SearchServlet?pageID=1",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.nokia.com/ja_jp/about-us/data/",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日昇無線 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本無線",
+    "https://nissho-radio.jp/publics/index/3/",
+    "https://nissho-radio.jp/",
+    "https://www.jrc.co.jp/",
+    "http://www.nisshogroup.co.jp/",
+    "https://www.nmk.co.jp/",
+    "https://www.nissay.fm/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日昇無線 manufacturing customer case study",
+   "results": [
+    "https://www.ni.com/content/dam/web/pdfs/512950_EMR_NI_Wireless_CustomerStories_Ltr_en_WR_Spreads.pdf",
+    "https://global.fujitsu/en-global/customer-stories",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://global.fujitsu/en-us/customer-stories",
+    "https://www.hitachi.com/products/it/case/index.html",
+    "https://mkt-oceania.global.fujitsu.com/au/2025/mlt/explore-fujitsu-customer-case-studies",
+    "https://vgqezpzqhugtcntt.public.blob.vercel-storage.com/resources/avatier-case-study-cabot.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日昇無線 white label OR reseller OR partner program",
+   "results": [
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.ekahau.com/partners/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日昇無線 founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/lightmatter.co",
+    "https://corpdigest.com/company/qualcomm",
+    "https://tracxn.com/d/companies/wyze/__OHI_OIGcZKUsBe9ymw9ASVd9TwijzX-dmj3qLLlvXug",
+    "https://compworth.com/company/day-wireless",
+    "https://www.hiwinmikro.tw/en/investor/financial",
+    "https://www.joyson.com/en/web/index.php/investor.html",
+    "https://www.jaywing.com/investors/annual-reports/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日昇無線",
+   "results": [
+    "https://note.com/nissyo",
+    "https://note.com/nissyo/n/nfbe5d3b5c2ff",
+    "https://note.com/jazzy_llama5993/n/n32463480cf54",
+    "https://note.com/nissyo/n/nb6d320e48896",
+    "https://note.com/kinny2021/n/n1b918c4baf68",
+    "https://note.com/nissyo/n/n649bbd973f64",
+    "https://note.com/nissyo/n/nb4897ad51293"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日昇無線",
+   "results": [
+    "https://x.com/nishoukougyo",
+    "https://x.com/noboru_yama",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/nikko_enmusubi",
+    "https://x.com/hinoryu_manga",
+    "https://x.com/ganso_nisshodo",
+    "https://x.com/YURUMONnisshod1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 日昇無線",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 日昇無線",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "日昇無線 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://nissho-radio.jp/publics/index/3/",
+    "https://jp.linkedin.com/in/hidenori-takahashi-620874103",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://nissho-radio.jp/",
+    "https://note.com/nissyo/n/nfbe5d3b5c2ff",
+    "https://www.nmk.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日昇無線 X 投稿",
+   "results": [
+    "https://nissho-radio.jp/publics/index/3/",
+    "https://nissho-radio.jp/",
+    "https://www.instagram.com/reel/DfUGrJ1AhJa/",
+    "https://x.com/hinobori_asa/status/2125516735625470407",
+    "https://x.com/hinobori_asa/status/2122554870561685788",
+    "https://search.yahoo.co.jp/realtime/search/日昇堂/",
+    "https://digital-dxer.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

@@ -1,0 +1,480 @@
+{
+ "name": "NANJING PRASTEEL INDUSTRIAL CO. LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-05T21:43:39.388268+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "NANJING PRASTEEL INDUSTRIAL CO. LTD",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Nanjing Prasteel Industrial Co., Ltd., handles both manufacturing and trading.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Our products cover machine frame, turret, tool magazine (ATC), chuck, and sourcing service for ball screw, rail, gearbox, coupling, etc.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "NANJING PRASTEEL INDUSTRIAL CO. LTD",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Nanjing Prasteel Industrial Co., Ltd., handles both manufacturing and trading.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NANJING PRASTEEL INDUSTRIAL CO. LTD - maktekfuari.com — Inherit more than 50 years experience of manufacturing machine tools from Nanjing No. 1 Machine Tool works, Nanjing Prasteel Industrial Co., Ltd. Is a scientific and technological enterprise integrating research, production, sales and service together.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.prasteel.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.made-in-china.com/co_rogerchen/product-group/vertical-chuck_hyreygnig_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/nanjing-prasteel-industrial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rogerchen.en.made-in-china.com/contact-info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prasteel.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prasteel.com/inquire.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prasteel.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prasteel.com/We-Participated-In-EMO-In-2019-id42100747.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trademo.com/companies/nanjing-prasteel-industrial-co-ltd/26539478",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://musicpartners.apple.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/nanjing-prasteel-industrial-co-ltd/479357621",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prasteel.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://en.industryarena.com/nanjing-prasteel-industrial",
+    "https://www.prasteel.com/productcategory.html",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://prasteel.en.made-in-china.com/",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社NANJING PRASTEEL INDUSTRIAL CO. LTD",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://prasteel.en.made-in-china.com/",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382459",
+    "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "https://en.industryarena.com/nanjing-prasteel-industrial"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD 株式会社",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://prasteel.en.made-in-china.com/",
+    "https://www.prasteel.com/inquire.html",
+    "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＮＡＮＪＩＮＧ　ＰＲＡＳＴＥＥＬ　ＩＮＤＵＳＴＲＩＡＬ　ＣＯ．　ＬＴＤ",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://prasteel.en.made-in-china.com/",
+    "https://en.industryarena.com/nanjing-prasteel-industrial",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372399?stand=12C79",
+    "https://rogerchen.en.made-in-china.com/",
+    "https://rogerchen.en.made-in-china.com/contact-info.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJINGPRASTEELINDUSTRIALCO.LTD",
+   "results": [
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://rogerchen.en.made-in-china.com/contact-info.html",
+    "https://www.prasteel.com/",
+    "https://en.industryarena.com/nanjing-prasteel-industrial",
+    "https://www.prasteel.com/inquire.html",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD Japan",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://www.prasteel.com/inquire.html",
+    "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://prasteel.en.made-in-china.com/",
+    "https://jp.made-in-china.com/co_rogerchen/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD 日本",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://jp.made-in-china.com/co_rogerchen/",
+    "https://jp.made-in-china.com/co_rogerchen/company_info.html",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://www.prasteel.com/inquire.html",
+    "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD 日本 導入",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "https://jp.made-in-china.com/co_rogerchen/product-group/vertical-chuck_hyreygnig_1.html",
+    "https://jp.made-in-china.com/co_rogerchen/",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html",
+    "https://meco.jp/aboutus-2-2-2/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "https://en.industryarena.com/nanjing-prasteel-industrial",
+    "https://rogerchen.en.made-in-china.com/contact-info.html",
+    "https://rogerchen.en.made-in-china.com/company-Nanjing-Prasteel-Industrial-Co-Ltd-.html",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.prasteel.com/",
+    "https://prasteel.en.made-in-china.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD Japan",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://www.prasteel.com/inquire.html",
+    "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://prasteel.en.made-in-china.com/",
+    "https://jp.made-in-china.com/co_rogerchen/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD manufacturing customer case study",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd",
+    "https://www.prasteel.com/We-Participated-In-EMO-In-2019-id42100747.html",
+    "https://panjiva.com/Nanjing-Prasteel-Industrial-Co-Ltd/178049648",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD white label OR reseller OR partner program",
+   "results": [
+    "https://www.trademo.com/companies/nanjing-prasteel-industrial-co-ltd/26539478",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://musicpartners.apple.com/",
+    "https://www.logicmonitor.com/partners",
+    "https://www.tradingview.com/partner-program/",
+    "https://www.prasteel.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/nanjing-prasteel-industrial-co-ltd/479357621",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.prasteel.com/",
+    "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "https://www.emis.com/php/company-profile/CN/Nanjing_Iron___Steel_CoLtd__南京钢铁股份有限公司___南京钢铁股份有限公司__Nanjing_Iron___Steel_CoLtd___en_1735721.html",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NANJING PRASTEEL INDUSTRIAL CO. LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com NANJING PRASTEEL INDUSTRIAL CO. LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com NANJING PRASTEEL INDUSTRIAL CO. LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com NANJING PRASTEEL INDUSTRIAL CO. LTD",
+   "results": [
+    "https://www.facebook.com/people/NanJing-Exito-Industrial-Co-Ltd/100083279453447/",
+    "https://www.facebook.com/hengsteel/",
+    "https://www.facebook.com/p/Nanjing-Kejin-Industrial-Co-Ltd-61595229884115/",
+    "https://www.facebook.com/p/Nanjing-Metalli-Industrial-Co-Limited-100070681431811/",
+    "https://www.facebook.com/KJTElectric/",
+    "https://www.facebook.com/celiachen1989/",
+    "https://www.facebook.com/profile.php/?id=61588698774716"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD note 社長",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html",
+    "https://www.qcc.com/firm/d84f68ce09352ea2e94b127e13dce1fb.html",
+    "https://aiqicha.baidu.com/company_detail_42001538006623",
+    "https://www.maktekfuari.com/en/product-detail/brand/nanjing-prasteel-industrial-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NANJING PRASTEEL INDUSTRIAL CO. LTD X 投稿",
+   "results": [
+    "https://www.prasteel.com/",
+    "https://www.sourceready.com/supplier/detail/nanjing-prasteel-industrial-co-ltd",
+    "https://www.prasteel.com/inquire.html",
+    "https://prasteel.en.made-in-china.com/",
+    "https://www.cnverify.com/company/Nanjing-Prasteel-Industrial-Co-Ltd",
+    "https://www.volza.com/company-profile/nanjing-prasteel-industrial-co-ltd-1040918/",
+    "https://www.qcc.com/firm/a03346b327a6ca4d83a998e2a2a4aed4.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

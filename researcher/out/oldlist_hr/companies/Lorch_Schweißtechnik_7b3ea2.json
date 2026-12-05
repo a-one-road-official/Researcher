@@ -1,0 +1,1029 @@
+{
+ "name": "Lorch Schweißtechnik",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信失敗",
+ "researched_at": "2026-12-05T20:58:18.949952+00:00",
+ "official_url": "https://www.lorch.eu/de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Sie suchen ein Schweißgerät, das zu Ihren Anforderungen passt? Der praktische Lorch Produktfinder liefert garantiert ein passendes Lorch Produkt.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Maximale Sicherheit bei höchster Produktivität – Roboter-Schweißzellen verbinden alle gängigen Vorteile des Roboterschweißens mit noch mehr Sicherheit.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Verbinden. Schweißen. Klarsehen. Die Cloud-Lösung Lorch Connect ermöglicht Ihnen nie dagewesene Transparenz und Qualitätssicherung im Schweißprozess.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "APR 900 PLUS",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Diese Schweißgeräte passen sich Ihren Bedürfnissen perfekt an, überdies vereinen die MIG-MAG Speed-Prozesse höchste Effizienz und Qualität.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der MicorMIG Pulse-Serie spritzerarm schweißen, dank stabilem und beherrschbarem Puls-Lichtbogen. Adieu Übergangslichtbogen.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Mit diesen modernen und kostengünstigen Schweißgeräten bleiben Sie flexibel: upgradebar und kompatibel mit den innovativen MIG-MAG Speed-Prozessen.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Die MicorMIG mobile vereint die bewährte Technologie der MicorMIG-Serie mit der Flexibilität einer mobilen und kompakten Lösung. Ob auf Baustellen, bei der Montage oder als flexible Lösung in der Inselfertigung – die MicorMIG mobile überzeugt durch platzsparendes Design und hohe Leistungsfähigkeit und liefert jederzeit und überall präzise Schweißnähte in höchster Qualität.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Genau die richtige kompakte Schweißanlage für den harten Praxiseinsatz: Ein robustes Gehäuse gepaart mit smarter Invertertechnologie bringt MIG-MAG-Perfektion nach Industriestandards in Ihre Werkstatt. Die R-Serie ist der ideale Partner für sämtliche Schweißaufgaben in Werkstatt und Montage.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Die T-Pro-Serie: Die perfekte WIG-Stromquelle für Ihre Werkstatt – dank einem robusten, kompakten Gehäuse.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der TF-Pro schweißen Sie bis zu 3-mal schneller bei perfekter Nahtoptik: dank dem einzigartigen integrierten, vollautomatischen Kaltdrahtvorschub.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Volle Power egal wo: Ob an der Steckdose oder am Akku – die Lorch Schweißgeräte der MicorTIG Serie machen hochpräzises WIG-Schweißen jetzt mobil.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Mit nur 6,5 kg Gewicht ist das HandyTIG 180 DC Schweißgerät von Lorch Ihr leichtester Einstieg in die Profi-Klasse des WIG-Schweißens.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Lorch Feed ist der automatische Drahtvorschub für Ihr WIG-Schweißgerät: Für höchste Qualität und beste Ergebnisse beim WIG-Schweißen – ohne Spritzer!",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "MicorBoost, robuste Bauweise und Steignaht- und Pulsfunktion machen die X-Serie von Lorch zum idealen Begleiter für anspruchsvolle Schweißaufgaben.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "S-RoboMIG XT von Lorch: Automatisiertes Schweißen von Edelstahl, Aluminium und Stahl für höchste Ansprüche und Qualität.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Die Robo-MicorMIG Serie bietet einen preisgünstigen Einstieg ins Roboterschweißen und eine Vielzahl an Funktionen für robuste Schweißperformance.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Mehr Transparenz, bessere Prozesse: Der Lorch Q-Data-Rekorder sowie sein Zubehör ermöglichen Ihnen smarte und simple Schweißdatendokumentation",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Die Lorch APR 900 PLUS Helme sind durchdacht und bieten Schweißern in jeder Lage maximale Sicherheit bei hohem Komfort.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Der neue Vollschutz-Vorschubkoffer MF-10 für die MicorMIG-Serie überzeugt mit der perfekten Ausstattung für anspruchsvolle Anwendungen. Geringes Gewicht, optimale Größe und Fallschutz sind nur der Anfang.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Der neue Vollschutz-Vorschubkoffer MF-10 für die S-Serie überzeugt mit der perfekten Ausstattung für anspruchsvolle Anwendungen. Geringes Gewicht, optimale Größe und Fallschutz sind nur der Anfang.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Der Vollschutz-Vorschubkoffer MF-08 von Lorch überzeugt mit kompakten Maßen, geringem Gewicht sowie einer praktischen Innenbeleuchtung.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Der RF-06 Roboter-Vorschubkoffer von Lorch ist kompakt, leicht und präzise und so der perfekte Drahtvorschubkoffer für Standard- und Hohlarm-Roboter.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecken Sie smarte und praxistaugliche Schweißinnovationen von Lorch – entwickelt für Kunden aus Handwerk, Mittelstand und Industrie.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Produktivität und Qualität erhöhen: Schweiß- und Automatisierungsexpertise für die direkte und sichere Automatisierung Ihrer Schweißfertigung.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Pražská 410/11",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "5 Apprentice Close",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "01239 Dresden-Prohlis",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Blumenbecker Prag s.r.o.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "108 03 Praha 10",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Provinciale Baan 136",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "49027 Dnepro",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Pražská 355",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Env-Pro Tech Engineering Pte Ltd",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Sprottauerstr. 29",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Express Cutting & Welding Services",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "PR5 8BG Preston",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Express Weldcare Services Ltd",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Unit B3 Empress Park, Empress Road",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Auprès du Moulin d'Écalles",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Pražská 2006",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "G4 Welding Products C.C.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Via XXV Aprile 15",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "GERYCH - PRVNÍ SVÁŘECÍ S.R.O.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Lorch Welding Products Pvt Ltd.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "10000 Prishtina",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Rayex Promet d.o.o. Zenica",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Popradská 60",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "ul. Przemyslowa 7",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Dopravní 500/9",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Sie suchen ein Schweißgerät, das zu Ihren Anforderungen passt? Der praktische Lorch Produktfinder liefert garantiert ein passendes Lorch Produkt.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Maximale Sicherheit bei höchster Produktivität – Roboter-Schweißzellen verbinden alle gängigen Vorteile des Roboterschweißens mit noch mehr Sicherheit.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Verbinden. Schweißen. Klarsehen. Die Cloud-Lösung Lorch Connect ermöglicht Ihnen nie dagewesene Transparenz und Qualitätssicherung im Schweißprozess.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "APR 900 PLUS",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Diese Schweißgeräte passen sich Ihren Bedürfnissen perfekt an, überdies vereinen die MIG-MAG Speed-Prozesse höchste Effizienz und Qualität.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der MicorMIG Pulse-Serie spritzerarm schweißen, dank stabilem und beherrschbarem Puls-Lichtbogen. Adieu Übergangslichtbogen.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Mit diesen modernen und kostengünstigen Schweißgeräten bleiben Sie flexibel: upgradebar und kompatibel mit den innovativen MIG-MAG Speed-Prozessen.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Die MicorMIG mobile vereint die bewährte Technologie der MicorMIG-Serie mit der Flexibilität einer mobilen und kompakten Lösung. Ob auf Baustellen, bei der Montage oder als flexible Lösung in der Inselfertigung – die MicorMIG mobile überzeugt durch platzsparendes Design und hohe Leistungsfähigkeit und liefert jederzeit und überall präzise Schweißnähte in höchster Qualität.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Genau die richtige kompakte Schweißanlage für den harten Praxiseinsatz: Ein robustes Gehäuse gepaart mit smarter Invertertechnologie bringt MIG-MAG-Perfektion nach Industriestandards in Ihre Werkstatt. Die R-Serie ist der ideale Partner für sämtliche Schweißaufgaben in Werkstatt und Montage.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Die T-Pro-Serie: Die perfekte WIG-Stromquelle für Ihre Werkstatt – dank einem robusten, kompakten Gehäuse.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "Schweißtraktoren: der Problemlöser für längere Nähte bei GIPO.",
+    "url": "https://www.lorch.eu/de",
+    "pass": 1
+   },
+   {
+    "quote": "28 Harrington Street",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "4172 Murarrie",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/service/kontakt",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-werden",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/loesungen/referenzen/case-hp-kaysser",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15107/Electrotechnical_Solutions_GmbH",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15070/JP_Stroje_s.r.o.",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15055/Laspartners_Multiweld_BV",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_407316/Refrigeration_%26_Oxygen_Company_Ltd",
+    "pass": 1
+   },
+   {
+    "quote": "Das Karriereportal von Lorch - alle offenen Stellen auf einen Blick. Jetzt bewerben und Ihre Zukunft bei Lorch starten.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15068/Technical_Industries_Innovation",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ダイヘンはドイツ国内シェア2位の溶接機メーカLorch Schweißtechnik GmbH(以下、ローヒ社)を完全子会社化し、欧州での溶接機･アーク溶接ロボット事業を大幅に強化する",
+    "url": "https://www.daihen.co.jp/newinfo_2023/news_230830.html",
+    "pass": 3
+   },
+   {
+    "quote": "German welding machine maker (est. 1957, Auenwald); acquired by DAIHEN Japan in 2024; Speed pulse MIG/MAG and cobot welding systems.",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Following its acquisition by DAIHEN, Lorch is positioned to integrate OTC industrial robot arms from the DAIHEN Group with its welding power sources, enabling turnkey robotic welding cell packages for European and global customers. The company employs between 200 and 499 people. Its registered address is Im Anwänder 24–26, 71549 Auenwald, Germany.",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Leaderobot Raises HK$449.9 Million in Hong Kong IPO as Industrial Physical AI Expands",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Elche Parque Industrial, 5",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "No. 5-6 Lytech Industrial Park; Blo",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Denmore Industrial Estate",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "Suministros industriales Masohe",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "The Cobot Factory B.V.",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "20140 Parque Industrial del Valle",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "66633 Regio Parque Industrial",
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "pass": 1
+   },
+   {
+    "quote": "・当社が持つ最先端の溶接プロセス技術・インバータ技術とローヒ社の欧州市場にフィットしたデザイン、およびIndustrial4.0に対応したネットワーク・インターフェイス技術を融合させたグローバルスタンダード溶接機を共同開発し、欧州市場での展開のみならずグローバル市場で販売拡大を図る",
+    "url": "https://www.daihen.co.jp/newinfo_2023/news_230830.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Physical AI",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Following its acquisition by DAIHEN, Lorch is positioned to integrate OTC industrial robot arms from the DAIHEN Group with its welding power sources, enabling turnkey robotic welding cell packages for European and global customers. The company employs between 200 and 499 people. Its registered address is Im Anwänder 24–26, 71549 Auenwald, Germany.",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Professional MIG/MAG welding power source with Speed pulse process for semi-automatic and robotic welding in industrial environments.",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Jobs Fell by 6,000 in November as Experienced Engineers Continue to Retire",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Chery Enters Humanoid Robot Manufacturing, Building on Existing Robotics Business",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "CESMII Forum Signals Shift to an Interoperable Industrial Technology Stack Built for AI",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Machina Plans Huntsville AI Robotics Factory, With Two More Facilities Expected Next Year",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Leaderobot Raises HK$449.9 Million in Hong Kong IPO as Industrial Physical AI Expands",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "PIA Automation and Siemens Test I-Bot 2.0 on Amberg Production Line",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Figure AI Completes 11-Month BMW Factory Pilot, Handling More Than 90,000 Sheet Metal Parts",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Changzhou Holds 2026 Industrial Embodied AI Innovation Conference and Industry Matchmaking Event",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Pimcore is a seamless platform trusted by over 118,000 companies for managing data and digital experiences, driving digital transformation, and creating personalized omni-channel experiences.",
+    "url": "https://pimcore.com/en/customers/lorch-schwei%C3%9Ftechnik-gmbh_c209486",
+    "pass": 3
+   },
+   {
+    "quote": "For more than 60 years, Lorch has been developing and manufacturing high-quality welding solutions for industry and trade in one of the most modern production facilities for welding systems in the world today.",
+    "url": "https://pimcore.com/en/customers/lorch-schwei%C3%9Ftechnik-gmbh_c209486",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Schreiben uns eine E-Mail an",
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/kollaborierendes-schweissen%20ALT/cobot-welding-world",
+    "pass": 1
+   },
+   {
+    "quote": "info@lorch.eu · www.lorch.eu",
+    "url": "https://www.lorch.eu/downloads-public/broschueren-flyer-kataloge/820.0099.0-DE-Lorch-Cobot-BRO-2021.pdf",
+    "pass": 2
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ニュースリリース・お知らせ | 株式会社ダイヘン",
+    "url": "https://www.daihen.co.jp/newinfo_2023/news_230830.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ダイヘンはドイツ国内シェア2位の溶接機メーカLorch Schweißtechnik GmbH(以下、ローヒ社)を完全子会社化し、欧州での溶接機･アーク溶接ロボット事業を大幅に強化する",
+    "url": "https://www.daihen.co.jp/newinfo_2023/news_230830.html",
+    "pass": 3
+   },
+   {
+    "quote": "German welding machine maker (est. 1957, Auenwald); acquired by DAIHEN Japan in 2024; Speed pulse MIG/MAG and cobot welding systems.",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ニュースリリース・お知らせ | 株式会社ダイヘンLorch | 日本 - yusaki.ne.jpダイヘン、ドイツ溶接機大手ローヒ社を買収！欧州事業拡大へ - M&A HA...ドイツ溶接機メーカ大手LORCH社を買収 -欧州溶接機・アーク溶接ロボッ...WINTERGERST assists the sale of Lorch Schweißtechnik GmbH to ... — Aug 30, 2023 · 要旨 株式会社ダイヘンはドイツ国内シェア2位の溶接機メーカLorch Schweißtechnik GmbH (以下、ローヒ社)を完全子会社化し、欧州での溶接機･アーク溶接ロボット事業を大幅に強化する。これにより欧州市場でのトップシェアを獲得し、2026年度までに欧州での売上高を現状比約3倍の200億円超にまで ... Lorch製品は日本にてユサキ・オートメーション合同会社が",
+    "url": "https://www.daihen.co.jp/newinfo_2023/news_230830.html",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツ溶接機メーカ大手LORCH社を買収 -欧州溶接機・アーク溶接ロボッ... — 要 旨 株式会社ダイヘンはドイツ国内シェア 2 位の溶接機メーカ Lorch Schweißtechnik GmbH(以下、ローヒ社)を完全子会社化し、欧州での溶接機・アーク溶接口ボット事業を大幅に強化する。これにより欧州市場でのトップシェアを獲得し、2026 年度までに欧州での売上高を現状比約 3 倍の 200 億円超に ...",
+    "url": "https://www.daihen.co.jp/newinfo_2023/pdf/230830.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch Schweisstechnik GmbH - RobotToday — Lorch Schweißtechnik GmbH is a German premium manufacturer of arc welding systems headquartered in Auenwald, Baden-Württemberg. The company was founded in 1957 by Bruno Lorch in Fellbach, near Stuttgart. Leadership later passed to Helmut Grüb and his son Wolfgang Grüb, who expanded the company into the largest employer in Auenwald.",
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch Schweißtechnik GmbH | LinkedIn — Lorch Schweißtechnik GmbH | LinkedInのフォロワー数8,737人。Smart Welding / Official LinkedIn Page of Lorch Schweißtechnik GmbH | Die Lorch Schweißtechnik GmbH ist einer der führenden Hersteller von Lichtbogen-Schweißanlagen für industrielle Anwendungen, Metallhandwerk, teilautomatisierte Lösungen und Automation mit Robotern. Seit 65 Jahren werden Lorch Qualitätsanlage",
+    "url": "https://jp.linkedin.com/company/lorch-schweißtechnik-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "WINTERGERST assists the sale of Lorch Schweißtechnik GmbH to ... — Aug 31, 2023 · Lorch Schweißtechnik GmbH based in Auenwald becomes part of the publicly-listed DAIHEN Corporation based in Osaka, Japan. In the course of resolving its succession issues Lorch has found the sought-for strategic partner for its continued long-term expansion.",
+    "url": "https://www.wintergerst.com/en/news/article/wintergerst-assists-the-sale-of-lorch-schweisstechnik-gmbh-to-the-japanese-daihen-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: LORCH Schweißtechnik GmbH simplifies digital ... — LORCH Schweißtechnik GmbH (Automation Machinery Manufacturing) partnered with cidaas (IT Services and IT Consulting) to solve key challenges. \"Swabian mechanical engineer takes a pioneering role In the industry and integrates cidaas into its online portals\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/cidaas/case-study/swabian-mechanical-engineer-takes-a-pioneering-role-in-the-industry-and-integrates-cidaas-into-its-online-portals",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch Schweißtechnik GmbH - pimcore.com — For more than 60 years, Lorch has been developing and manufacturing high-quality welding solutions for industry and trade in one of the most modern production facilities for welding systems in the world today. Lorch thus combines tradition and a vision of the future of welding. The result: reliable and innovative welding technology.",
+    "url": "https://pimcore.com/en/customers/lorch-schweißtechnik-gmbh_c209486",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Lorch Schweißtechnik Uses Software ... — Explore case studies featuring Lorch Schweißtechnik as the customer — learn how vendors and partners helped Lorch Schweißtechnik solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/lorch-schweisstechnik",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY. HOW LORCH’S PRODUCTS DRIVE PRODUCTIVITY AND ... — Jul 27, 2021 · For all these solutions, Lorch additionally offers integration into the cloud-based system Lorch Connect. This enables customers to easily get started with Industry 4.0 and connectivity. Interview with Jonas Kappel, Head of Product Management & Marketing at Lorch Schweißtechnik GmbH.",
+    "url": "https://fineeng.eu/case-study-how-lorchs-products-drive-productivity-and-efficiency-to-clients/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study – Lorch Schweißtechnik and DEG in India - develoPPP — The model is based on the dual system in Germany and forms the foundation for long-term vocational training. For Lorch Schweißtechnik GmbH, the commitment promotes sales, because the demand for its own products increases almost automatically in the course of the training.",
+    "url": "https://www.developpp.de/en/projects-success-stories/family-business-trains-young-people-as-welders",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch SchweißTechnik 2026 Company Profile: Valuation ...Lorch — Company Profile | The Company CheckLorch Schweißtechnik - over 60 years of company history.Lorch Schweißtechnik GmbH Information - RocketReachLorch Schweißtechnik - Crunchbase Company Profile & FundingLorch Schweitechnik - Overview, News & Similar companies ...Lorch Schweißtechnik GmbH, Auenwald, Germany - North Data — Information on ",
+    "url": "https://pitchbook.com/profiles/company/534858-31",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch — Company Profile | The Company Check — Lorch Schweißtechnik was established in 1957 in Auenwald, Germany, where welding machines and equipment are produced for multiple sectors. Operations encompass the analysis, monitoring, and documentation of welding processes.",
+    "url": "https://www.thecompanycheck.com/company/b/lorch/jdgg2wyz6l59xgl24",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch Schweißtechnik - over 60 years of company history. — Lorch company history: A lot has happened since the company was founded in 1957. But there is one thing we have always lived by: looking ahead!",
+    "url": "https://www.lorch.eu/en/company/history",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch Schweißtechnik GmbH Information - RocketReachLorch Schweißtechnik - Crunchbase Company Profile & FundingLorch Schweitechnik - Overview, News & Similar companies ...Lorch Schweißtechnik GmbH, Auenwald, Germany - North Data — Lorch Schweißtechnik GmbH is an Industrial Machinery Manufacturing, Industrial Machinery & Equipment, and Manufacturing company located in Auenwald, Baden-Württemberg wit",
+    "url": "https://rocketreach.co/lorch-schweisstechnik-gmbh-profile_b5400f2df708c81b",
+    "pass": 3
+   },
+   {
+    "quote": "Lorch Schweißtechnik - Crunchbase Company Profile & FundingLorch Schweitechnik - Overview, News & Similar companies ...Lorch Schweißtechnik GmbH, Auenwald, Germany - North Data — Lorch Schweißtechnik specializes in manufacturing, analyzing, monitoring, and documenting welding data of automatic equipment. View Lorch Schweitechnik (www.lorch.eu) location in Baden-Wuerttemberg, Germany , revenue, ind",
+    "url": "https://www.crunchbase.com/organization/lorch-schweißtechnik",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.lorch.eu/de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/roboter-schweisszellen/cube-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-werden",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/Innovationen/Yaskawa/Bilder/LORCH_Yaskawa-Roboter_0194.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/de/loesungen/referenzen/case-hp-kaysser",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15107/Electrotechnical_Solutions_GmbH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15070/JP_Stroje_s.r.o.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15055/Laspartners_Multiweld_BV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_407316/Refrigeration_%26_Oxygen_Company_Ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/service/kontakt/partner-finden/partner_15068/Technical_Industries_Innovation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/fr/solutions/references/case-hp-kaysser",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/de/produkte/automatisiertes-schweissen/kollaborierendes-schweissen%20ALT/cobot-welding-world",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lorch.eu/solutions-references/Jorado_Cobot%20e-Serie/Anwendungsbilder/LORCH_e-Series_Werkstueck-1_Jorado_0269.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/solutions-references/Jorado_Cobot%20e-Serie/Anwendungsbilder/LORCH_e-Series_Werkstueck-3_Jorado_1505.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/solutions-references/Jorado_Cobot%20e-Serie/Anwendungsbilder/LORCH_e-Series_Werkstueck-1_Jorado_0163.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/solutions-references/Jorado_Cobot%20e-Serie/Anwendungsbilder/LORCH_e-Series_Imagemotiv_Jorado_1560.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/solutions-references/Hodapp_Cobot%20MIG-MAG/Anwendungsbilder/Lorch-Cobot-Welding-Package-MIG-MAG-Anwendung-Hodapp-15.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/cobot/Digitale%20Cobot%20Demo/LORCH_Cobot-MOVE_Mehrfachbelichtung_0666-680-Kopie.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.lorch.eu/downloads-public/broschueren-flyer-kataloge/820.0099.0-DE-Lorch-Cobot-BRO-2021.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.lorch.eu/downloads-public/technische-datenblaetter/Lorch-Datenblatt-Cobot-Welding-Package-MIG-MAG-DE.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.lorch.eu/logos/corporate-logos/lorch-claim.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/logos/Signets/2038/image-thumb__2038__nav-image-alpha/Made-in-Germany-black.de71739c.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/company/Geb%C3%A4ude%20und%20Produktion/1979/image-thumb__1979__nav-image-alpha/270_LORCH_161010.073ceead.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lorch.eu/partners/Partnersystem/4586/image-thumb__4586__nav-image/Bergsteiger.ee49ad6f.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.daihen.co.jp/newinfo_2023/news_230830.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/Lorch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lorch-gruppe.com/bosch-vertragsgrosshaendler-automotive-hausgeraete-albstadt.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lathes.co.uk/lorch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rorze.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/lorch-schweißtechnik-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/cidaas/case-study/swabian-mechanical-engineer-takes-a-pioneering-role-in-the-industry-and-integrates-cidaas-into-its-online-portals",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pimcore.com/en/customers/lorch-schwei%C3%9Ftechnik-gmbh_c209486",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/lorch-schweisstechnik",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fineeng.eu/case-study-how-lorchs-products-drive-productivity-and-efficiency-to-clients/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/534858-31",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/lorch/jdgg2wyz6l59xgl24",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/lorch-schweisstechnik-gmbh-profile_b5400f2df708c81b",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Lorch Schweißtechnik 日本 導入",
+   "results": [
+    "https://www.lorch.eu/en",
+    "https://www.lorch.eu/",
+    "https://www.daihen.co.jp/newinfo_2023/news_230830.html",
+    "https://www.yusaki.ne.jp/ブランド/Lorch",
+    "https://www.daihen.co.jp/newinfo_2023/pdf/230830.pdf",
+    "https://www.wintergerst.com/en/news/article/wintergerst-assists-the-sale-of-lorch-schweisstechnik-gmbh-to-the-japanese-daihen-corporation",
+    "https://sfs-inc.jp/ma/10157/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lorch Schweißtechnik 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://lorch-gruppe.com/",
+    "https://www.lathes.co.uk/lorch/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.rorze.com/en/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lorch Schweißtechnik Japan",
+   "results": [
+    "https://www.lorch.eu/",
+    "https://www.lorch.eu/en",
+    "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "https://jp.linkedin.com/company/lorch-schweißtechnik-gmbh",
+    "https://www.wintergerst.com/en/news/article/wintergerst-assists-the-sale-of-lorch-schweisstechnik-gmbh-to-the-japanese-daihen-corporation",
+    "https://www.lorch-industry.com/en",
+    "https://www.daihen.co.jp/newinfo_2023/news_230830.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lorch Schweißtechnik manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/cidaas/case-study/swabian-mechanical-engineer-takes-a-pioneering-role-in-the-industry-and-integrates-cidaas-into-its-online-portals",
+    "https://pimcore.com/en/customers/lorch-schweißtechnik-gmbh_c209486",
+    "https://www.casestudies.com/customer/lorch-schweisstechnik",
+    "https://fineeng.eu/case-study-how-lorchs-products-drive-productivity-and-efficiency-to-clients/",
+    "https://www.developpp.de/en/projects-success-stories/family-business-trains-young-people-as-welders",
+    "https://www.linkedin.com/showcase/lorch-schweißtechnik-gmbh-international",
+    "https://www.lorch.eu/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lorch Schweißtechnik white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "http://partnerportal.fortinet.com/English/",
+    "https://www.minecraft.net/en-us/partner"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lorch Schweißtechnik founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/534858-31",
+    "https://www.thecompanycheck.com/company/b/lorch/jdgg2wyz6l59xgl24",
+    "https://www.lorch.eu/en/company/history",
+    "https://rocketreach.co/lorch-schweisstechnik-gmbh-profile_b5400f2df708c81b",
+    "https://www.crunchbase.com/organization/lorch-schweißtechnik",
+    "https://www.zoominfo.com/c/lorch-schweitechnik-gmbh/372610626",
+    "https://www.northdata.com/Lorch+Schweißtechnik+GmbH,+Auenwald/Amtsgericht+Stuttgart+HRB+270786"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Lorch Schweißtechnik",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/winracingclub",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/silverwolf1000/n/n2a9176974f1c",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Lorch Schweißtechnik",
+   "results": [
+    "https://x.com/AITCofficial/status/2040669805980659816",
+    "https://x.com/Barchart/status/2113465123016765637",
+    "https://x.com/ChrisAalberts/status/2124094227176980672",
+    "https://x.com/SaskiaBelleman/status/2117983819076940055",
+    "https://x.com/Metropoles/status/2124285464769425917",
+    "https://x.com/financialjuice/status/2118766217683247129",
+    "https://x.com/RoelSchrein/status/2121900109923336462"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Lorch Schweißtechnik",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Lorch Schweißtechnik",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Lorch Schweißtechnik note 社長",
+   "results": [
+    "https://www.lorch.eu/impressum",
+    "https://umformtechnik.net/blech/Inhalte/Aus-der-Branche/Lorch-Schweisstechnik-mit-neuer-Geschaeftsfuehrung",
+    "https://www.lorch.eu/en/company/history",
+    "https://robottoday.com/suppliers-discovery/lorch-schweisstechnik-gmbh",
+    "https://www.linkedin.com/company/lorch-schweißtechnik-gmbh",
+    "https://automationspraxis.industrie.de/robotik/lorch-schweisstechnik-wolfgang-grueb-uebergibt-geschaeftsfuehrung-an-jens-gauder-und-norihito-takahashi/",
+    "https://rocketreach.co/lorch-schweisstechnik-gmbh-management_b5400f2df708c81b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lorch Schweißtechnik X 投稿",
+   "results": [
+    "https://www.lorch.eu/",
+    "https://www.lorch.eu/en",
+    "https://www.instagram.com/lorch_welding/",
+    "https://www.manualslib.com/manual/1848738/Lorch-X-Series.html",
+    "https://www.youtube.com/playlist?list=UUhG68rWvnOU_QUMlbUskmCg",
+    "https://www.youtube.com/watch?v=4IL4q2aY4zQ",
+    "https://www.lorch-industry.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部19頁・検索12回）"
+ }
+}

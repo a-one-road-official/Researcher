@@ -1,0 +1,939 @@
+{
+ "name": "HOWA MACHINERY, LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-05T21:47:08.194265+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "豊和工業 - Wikipedia — 豊和工業 ... 豊和工業株式会社 （ほうわこうぎょう、 英: Howa Machinery, Ltd.）は、 愛知県 清須市 に本社を置く機械メーカー。 東京証券取引所 スタンダード市場上場。 工作機械 、油圧機器、特殊車両、 防音サッシ や銃器などを製造。",
+    "url": "https://ja.wikipedia.org/wiki/豊和工業",
+    "pass": 3
+   },
+   {
+    "quote": "Howa - Wikipedia — Howa Machinery, Ltd. (豊和工業株式会社, Hōwa Kōgyō Kabushiki-gaisha) (/ ˈhoʊwɑː / HO-wah) is a Japanese machinery manufacturer known internationally for their production of military and civilian firearms. [4] They also manufacture products such as machine tools, sweeping vehicles, windows and doors. [3]",
+    "url": "https://en.wikipedia.org/wiki/Howa",
+    "pass": 3
+   },
+   {
+    "quote": "丰和工业 - 维基百科，自由的百科全书 — 丰和工业股份公司 （日語： 豊和工業株式会社，英語： Howa Machinery, Ltd.）是 日本 一家机械制造商，為 東京證券交易所 上市公司，总部位于 爱知县 清须市。 丰和工业以生产军用和民用 枪械 著名 [4]，同时也生产 机床 、 重型机械 、清道车、门窗等产品 [3]。",
+    "url": "https://zh.wikipedia.org/wiki/丰和工业",
+    "pass": 3
+   },
+   {
+    "quote": "豊和工業 - Wikipedia — 豊和工業株式会社 （ほうわこうぎょう、 英: Howa Machinery, Ltd.）は、 愛知県 清須市 に本社を置く機械メーカー。 東京証券取引所 スタンダード市場上場。 工作機械 、油圧機器、特殊車両、 防音サッシ や銃器などを製造。 自動小銃 や 迫撃砲 をはじめとする 自衛隊 の装備も製造している ...",
+    "url": "https://ja.wikipedia.org/wiki/豊和工業",
+    "pass": 3
+   },
+   {
+    "quote": "Howa History - Howa USA — HISTORY OF HOWA DECADES OF PRECISION & QUALITY “We will continue to aim at becoming a globally recognized rifle taking advantage of skills and experiences which have been cultivated for more than 50 years.” 1907 Inside of Toyoda Loom Works Factory Howa Machinery, Ltd. was established in February under the name of Toyoda Loom Works, […]",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa Machinery, Ltd. — Delivering products underpinned by solid technologies that are paving the way for the future Satisfying expectations for new technologies, while offering the best-available products in the field of mechanical engineering Providing a host of novel technologies based on distinctive equipment manufacturing Contributing to a cleaner, more comfortable, people-friendly environment",
+    "url": "https://www.howa.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa Machinery , Ltd . — Howa Machinery , Ltd . 豊和工業株式会社 https://www.howa.co.jp > ...",
+    "url": "https://www.howa.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa Machinery , Ltd . (6203.T) - Yahoo Finance — Howa Machinery , Ltd . (6203.T) - Yahoo Finance Yahoo Finance https://finance.yahoo.com > quote",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "TSE:6203 — TradingView - Howa Machinery , Ltd . — TSE:6203 — TradingView - Howa Machinery , Ltd . TradingView https://www.tradingview.com > ... > Industrial Machinery",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "History | About us | Howa Machinery , Ltd . — History | About us | Howa Machinery , Ltd . 豊和工業株式会社 https://www.howa.co.jp > history",
+    "url": "https://www.howa.co.jp/en/corporate/history.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "DECADES OF PRECISION & QUALITY",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa Machinery, Ltd. was established in February under the name of Toyoda Loom Works, Ltd. with the purpose of domestically mass-producing textile machines which were imported at that time.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Toyoda Loom Works, Ltd accepted the initial order of weapons from the Japanese army arsenal in Nagoya and began manufacturing their first product, the hand grenade.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Showa Heavy Industries, Ltd was established and started producing rifles, cannonballs, and parts for airplanes.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Initially, producing weapons was prohibited in accordance with Potsdam Orders. However, due to the outbreak of the Korean War, Potsdam Order was amended and resulted in the production of weapons.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Permission was obtained from the Japanese Government and orders were accepted for hand grenades (type MK2), 81mm mortars, and parts for airplane bombs from the U.S. Military procurement section.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa began producing 12.7 mm spotting rifles for a 106 mm recoil-less gun.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa produced the Model 300 carbine (semi-auto rifle). This was the first mass produced Japanese hunting rifle.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Thai Police adopted Model 300’s improved version as official law enforcement equipment. 10,000 rifles were exported to Thailand until 1966.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa presented the Golden Bear Bolt Action Rifle at the Chicago Shot Show in 1967. Approximately 3,000 Golden Bear Rifles were exported to the US. After the introduction of the rifle, Howa gained notoriety in the US market.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Improving the design of the Model 300 and development of a New Model 300 which was tougher and more practical.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa Machinery Ltd. is dedicated to continuing innovation and design to remain the leader in precision rifles and barreled actions.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa Machinery, Ltd. (6203.T) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Value/Revenue",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Value/EBITDA",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Profitability and Income Statement",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "6203 Stock Price and Chart — TSE:6203 — TradingView",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "Price to earnings Ratio (TTM)",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "Producer Manufacturing",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "Displays a symbol's price movements over previous years to identify recurring trends.",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "PBR Improvement over 1x ETF",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Key event: Earnings often drive significant price moves",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Volatility spike: Price swings can increase before and after the release",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Monitor price reaction and volume on",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Volatility: Shows how much the price fluctuates over time",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "'s stock price growing?",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "stock performance, it's worth checking price changes for various periods to get the full picture:",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "), and its highest price is",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": ", representing the total value of all its outstanding shares (price × shares outstanding).",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– It changes constantly with stock price movements",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Price vs shares: Changes can come from",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "first — it lets you practice strategies in real market conditions without risking funds.",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Operational footprint: Higher headcount often indicates broader product lines, retail presence, or services",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Trend signal: Changes over time can reflect hiring growth, restructuring, or efficiency improvements",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "% in the previous period.",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Dividend yield: Income potential relative to price",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Earnings strength: Dividends are more reliable when supported by stable profits",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Total return: Combines dividends with stock price performance",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Profitability: Margins, return on equity, and cash flow",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": ", its primary exchange,",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Always check the exchange prefix to avoid confusion",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Inside of Toyoda Loom Works Factory",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Toyoda Loom Works, Ltd accepted the initial order of weapons from the Japanese army arsenal in Nagoya and began manufacturing their first product, the hand grenade.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "During WWII, Howa Heavy Industries, Ltd had been manufacturing Arisaka Rifles (Type 99), parts of infantry rifles (Type 38), artillery, machine guns, bullets and parts for airplanes.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Renamed Howa Machinery, Ltd after WWII. Howa began manufacturing textile machinery.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "To further manufacturing of sporting arms, Howa entered the US hunting rifle market and obtained permission for manufacturing hunting rifles from the Governor of Aichi.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Firearm Factory when newly completed",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa established a state of the art firearm factory with ammunition storage and ancillary facilities such as heat and surface treatment.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa’s firearms department began with manufacturing weapons and has been successful in both weapon and hunting rifles.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Specialty Industrial Machinery / Industrials",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Specialty Industrial Machinery",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Producer Manufacturing",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Toyoda Loom Works, Ltd accepted the initial order of weapons from the Japanese army arsenal in Nagoya and began manufacturing their first product, the hand grenade.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Permission was obtained from the Japanese Government and orders were accepted for hand grenades (type MK2), 81mm mortars, and parts for airplane bombs from the U.S. Military procurement section.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan’s first tunnel type target shooting range was then built.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Howa produced the Model 300 carbine (semi-auto rifle). This was the first mass produced Japanese hunting rifle.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "From its compact and light design the rifle was well-received by Japanese fans.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1956, as a result of technology and development efforts, the type 64 rifle was adopted as official equipment by the Japan Defense Agency (currently Ministry of Defense).",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo - Delayed Quote",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Power Fastening Co.,Ltd.",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Howa Machinery Ltd. is dedicated to continuing innovation and design to remain the leader in precision rifles and barreled actions.",
+    "url": "https://howausa.com/gallery-1-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Value/Revenue",
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue / Employee (1Y)",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Market expectations: Traders watch revenue, EPS, and guidance vs forecasts",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Business fundamentals: Revenue, earnings, and growth trends",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "stock ticker depends on the exchange where it’s listed. On the",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "revenue for the last quarter?",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": ". In the next quarter revenue is expected to reach",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Compare actual vs estimates: Revenue beats or misses can move the stock",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Revenue: Overall business growth",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   },
+   {
+    "quote": "– Revenue growth: Shows whether the business is expanding",
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ricardo C Torres on X: \" Howa Machinery , Ltd . - HOWA Type ... Ricardo C Torres on X: \" Howa Machinery , Ltd . - HOWA Type ... X https://x.com > @Kaco_CTorres",
+    "url": "https://x.com/Kaco_CTorres/status/2094946725022613621",
+    "pass": 3
+   },
+   {
+    "quote": "増井 on X: \"6203 豊和 工業 Howa Machinery , Ltd . 2026-09-07 ... 増井 on X: \"6203 豊和 工業 Howa Machinery , Ltd . 2026-09-07 ... X https://x.com > @miraclemasui",
+    "url": "https://x.com/miraclemasui/status/2096780707590984084",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Howa",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%B0%E5%92%8C%E5%B7%A5%E4%B8%9A",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://howagrp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Howa",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://howagrp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://howausa.com/gallery-1-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howa.co.jp/en/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Howa",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://howagrp.com/english/company/network.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.metoree.com/companies/621/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.okuma.co.jp/english/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E962-td1t4_QfnKVmkmUYts5cJuFXejaPDjM71Nd5FLb4hmCiIBqz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phillipscorp.com/india/case-study/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howa.co.jp/en/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ciwebgroup.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://howagrp.com/english/company/network.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/houwa-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/6203.T/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/165412-18",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tradingview.com/symbols/TSE-6203/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.howa.co.jp/en/corporate/history.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Kaco_CTorres/status/2094946725022613621",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/miraclemasui/status/2096780707590984084",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HOWA MACHINERY, LTD.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://www.howa.co.jp/en/corporate/about.html",
+    "https://stockanalysis.com/quote/tyo/6203/company/",
+    "https://www.dnb.com/business-directory/company-profiles.howa_machineryltd.dccaf21ec76d469d93ae0c27f5ae9062.html",
+    "https://markets.ft.com/data/equities/tearsheet/profile?s=6203:TYO",
+    "https://www.bloomberg.com/profile/company/6203:JP",
+    "https://www.howa.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HOWA MACHINERY, LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://ja.wikipedia.org/wiki/豊和工業",
+    "http://howagrp.com/",
+    "https://www.howa.co.jp/",
+    "https://howagrp.com/company/",
+    "https://stockanalysis.com/quote/tyo/6203/company/",
+    "https://www.howa.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨＯＷＡ　ＭＡＣＨＩＮＥＲＹ，　ＬＴＤ．",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://zh.wikipedia.org/wiki/丰和工业",
+    "https://ja.wikipedia.org/wiki/豊和工業",
+    "https://www.howa.co.jp/en/",
+    "https://www.howa.co.jp/en/products/machine_tool/",
+    "https://finance.yahoo.com/quote/6203.T/?fr=sycsrp_catchall",
+    "https://howausa.com/gallery-1-2/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HOWAMACHINERY,LTD.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://www.howa.co.jp/en/",
+    "https://www.howa.co.jp/en/corporate/about.html",
+    "https://finance.yahoo.com/quote/6203.T/?fr=sycsrp_catchall",
+    "https://www.dnb.com/business-directory/company-profiles.howa_machineryltd.dccaf21ec76d469d93ae0c27f5ae9062.html",
+    "https://howausa.com/gallery-1-2/",
+    "https://www.legacysports.com/about-us/howa-history/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://www.howa.co.jp/en/",
+    "https://www.howa.co.jp/en/corporate/about.html",
+    "http://howagrp.com/",
+    "https://baike.baidu.com/en/item/Howa+Machinery,+Ltd./2573186",
+    "https://www.machinetools.com/en/companies/1914-howa-machinery-ltd",
+    "https://howagrp.com/english/company/profile.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. 日本",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://ja.wikipedia.org/wiki/豊和工業",
+    "https://zh.wikipedia.org/wiki/丰和工业",
+    "http://howagrp.com/",
+    "https://howagrp.com/english/company/profile.html",
+    "https://www.howa.co.jp/en/",
+    "https://www.howa.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://www.howa.co.jp/en/corporate/about.html",
+    "http://howagrp.com/",
+    "https://baike.baidu.com/en/item/Howa+Machinery,+Ltd./2573186",
+    "https://www.dnb.com/business-directory/company-profiles.howa_machineryltd.dccaf21ec76d469d93ae0c27f5ae9062.html",
+    "https://www.howa.co.jp/en/",
+    "https://howagrp.com/english/company/profile.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/豊和工業",
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://zh.wikipedia.org/wiki/丰和工业",
+    "http://howagrp.com/",
+    "https://howagrp.com/english/company/profile.html",
+    "https://www.howa.co.jp/en/",
+    "https://www.howa.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://ja.wikipedia.org/wiki/豊和工業",
+    "http://howagrp.com/",
+    "https://howausa.com/gallery-1-2/",
+    "https://www.howa.co.jp/en/",
+    "https://www.howa.co.jp/en/products/",
+    "https://baike.baidu.com/item/丰和工业株式会社/68083457"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. Japan",
+   "results": [
+    "https://www.howa.co.jp/en/",
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://howagrp.com/english/company/network.html",
+    "https://us.metoree.com/companies/621/",
+    "https://www.linkedin.com/company/houwa-co-ltd",
+    "https://www.legacysports.com/about-us/howa-history/",
+    "https://www.howa.co.jp/en/corporate/about.html",
+    "http://howagrp.com/",
+    "https://baike.baidu.com/en/item/Howa+Machinery,+Ltd./2573186",
+    "https://www.machinetools.com/en/companies/1914-howa-machinery-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. manufacturing customer case study",
+   "results": [
+    "https://www.okuma.co.jp/english/case/",
+    "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E962-td1t4_QfnKVmkmUYts5cJuFXejaPDjM71Nd5FLb4hmCiIBqz",
+    "https://www.phillipscorp.com/india/case-study/",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://highqa.com/case-studies/",
+    "https://www.howa.co.jp/en/products/",
+    "https://www.shopfloorautomations.com/about-us/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.howa.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.howa.co.jp/en/",
+    "https://ciwebgroup.com/white-label",
+    "https://howagrp.com/english/company/network.html",
+    "https://www.linkedin.com/company/houwa-co-ltd",
+    "https://wolfbot.ai/partners",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.youtube.com/watch?v=YOCCmndzWW8",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. founded funding employees revenue",
+   "results": [
+    "https://finance.yahoo.com/quote/6203.T/",
+    "https://pitchbook.com/profiles/company/165412-18",
+    "https://www.tradingview.com/symbols/TSE-6203/",
+    "https://www.howa.co.jp/en/corporate/history.html",
+    "https://www.marketwatch.com/story/howa-machinery-1h-net-y754-00m-vs-net-y106-00m-dceeee27",
+    "https://en.wikipedia.org/wiki/Howa",
+    "https://www.digrin.com/stocks/detail/6203.T/financials",
+    "https://finance.biggo.com/news/JP_6203.T_2026-05-26",
+    "https://www.investing.com/equities/howa-machinery-ltd",
+    "https://stockanalysis.com/quote/tyo/6203/revenue/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com HOWA MACHINERY, LTD.",
+   "results": [
+    "https://note.com/kakuka0904/n/ned1df38e656a?hl=en",
+    "https://note.com/gunbaka/n/nd4f4c7e61ef0?hl=en",
+    "https://note.com/kykip/n/nc4dac6055fda",
+    "https://note.com/tsunezo_works/n/n9a9d5b1929cf?hl=en",
+    "https://note.com/tatsuya_sabato/n/n36e7b7424e69?hl=en",
+    "https://note.com/tosho_datamatrix/n/n3f0063278aa6?hl=en",
+    "https://note.com/mochi_markets/n/nd0a931bf85e3?hl=en",
+    "https://note.com/asahiinryo100yg/n/n485b4f5e7ecb?hl=en",
+    "https://note.com/38_nw/n/nbaa6872ed27f?hl=en",
+    "https://note.com/careercompass_c/n/ncd3c6b5fa3f4?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com HOWA MACHINERY, LTD.",
+   "results": [
+    "https://x.com/Kaco_CTorres/status/2094946725022613621",
+    "https://x.com/miraclemasui/status/2096780707590984084",
+    "https://x.com/duke_nara/status/2115387829744550148",
+    "https://x.com/NAMELESS_JSDF/status/1698051541620404497",
+    "https://x.com/affiliage_ltd/status/2129086903919976712",
+    "https://x.com/MIZGUARD/status/2113510741802090662/photo/2",
+    "https://x.com/vv__official/status/1628681329041891334",
+    "https://x.com/hataramuneworld/status/2126583987191857663",
+    "https://x.com/chibaken_saigai/status/2128751602928640373",
+    "https://x.com/Kaco_CTorres/status/2094945229501595681"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com HOWA MACHINERY, LTD.",
+   "results": [
+    "https://www.linkedin.com/company/houwa-co-ltd",
+    "https://jp.linkedin.com/in/natsuko-horai-4105352b",
+    "https://jp.linkedin.com/in/hiromitsu-ishihara-a8102110a",
+    "https://www.linkedin.com/in/makoto-itoh-5070b625",
+    "https://www.linkedin.com/company/american-howa-kentucky-inc",
+    "https://www.linkedin.com/company/howatramico",
+    "https://jp.linkedin.com/in/akira-kawai-7b93b9a1",
+    "https://jp.linkedin.com/in/daikyo-kengo-4355b012a",
+    "https://www.linkedin.com/company/haas-automation",
+    "https://sg.linkedin.com/in/roy-lee-819b0835"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com HOWA MACHINERY, LTD.",
+   "results": [
+    "https://www.facebook.com/61594032217253/videos/the-howa-1500-has-been-part-of-the-sporting-rifle-world-since-1979-made-in-japan/28611662088460417/",
+    "https://www.facebook.com/jggtraders/videos/okuma-howa-act-3/1229904727981924/",
+    "https://www.facebook.com/media/set/?set=a.1196404470498110&type=3",
+    "https://www.facebook.com/100089879705870/posts/working-video-make-howa-sangyo-japan-model-strong-860-working-size-450-x-860-mm/646545715018080/",
+    "https://www.facebook.com/HowaM1500/",
+    "https://www.facebook.com/worldwar3thegame/posts/explore-tokyo-with-your-new-buddy-the-type-89-rifle-this-ar-is-effective-at-rang/1884445485253309/",
+    "https://www.facebook.com/NextGenerationWeapons/posts/japans-ministry-of-defense-publicly-unveiled-the-newest-howa-type-20-assault-rif/2972497762785703/",
+    "https://www.facebook.com/luckyusedmachines/posts/howa-sangyo-milling-made-in-japancontact-us-918800098432/942853591179440/",
+    "https://www.facebook.com/VOGGunRoom/videos/243-howa-mdt-precision-rifle-build/523775729055342/",
+    "https://www.facebook.com/100063629078133/videos/toyoda-machinery-se-asia-coltd/316669672905542/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. note 社長",
+   "results": [
+    "https://www.howa.co.jp/en/contact/",
+    "https://note.com/kakuka0904/n/ned1df38e656a?hl=en",
+    "https://nihonkoku-shoukan.fandom.com/wiki/Howa_Machinery,_Ltd.",
+    "https://envalith.com/en/companies/6203/company-data",
+    "https://howa-recruiting.jp/newgraduates/glance/about_us.html",
+    "https://www.recallrtr.com/Howa/",
+    "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "https://howagrp.com/english/",
+    "https://www.howa.co.jp/en/corporate/officer.html",
+    "https://ja.wikipedia.org/wiki/豊和工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HOWA MACHINERY, LTD. X 投稿",
+   "results": [
+    "https://x.com/MIZGUARD/status/1942728084517708207",
+    "https://www.howa.co.jp/en/products/",
+    "https://www.youtube.com/channel/UC0CvW-5T41Ycef2ZM7aesNQ",
+    "https://www.instagram.com/howa_japan/",
+    "https://x.com/MIZGUARD/status/2077950164292268292",
+    "https://www.deviantart.com/rt0rres/art/Howa-Machinery-Ltd-HOWA-Type-20-1375795950",
+    "https://www.youtube.com/shorts/NwxnoGyO_-I",
+    "https://nihonkoku-shoukan.fandom.com/wiki/Howa_Machinery,_Ltd.",
+    "https://www.howa.co.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

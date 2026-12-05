@@ -1,0 +1,526 @@
+{
+ "name": "Wafios",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜日本進出済",
+ "researched_at": "2026-12-05T21:02:54.222969+00:00",
+ "official_url": "https://www.wafios.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Mit attraktiven Servicelösungen stehen wir unseren Kunden von der Beschaffung von Ersatzteilen und Werkzeugen in unserem Webshop, bis zur vollständigen Digitalisierung ihrer Produktion als leistungsstarker Partner zur Seite.",
+    "url": "https://www.wafios.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit WAFIOS-Ersatzteilen profitieren Sie vom jahrzehntelangen Know-how des Originalherstellers.",
+    "url": "https://www.wafios.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dieser Artikel erschien ursprünglich in der…",
+    "url": "https://www.wafios.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In einem wirtschaftlich anspruchsvollen Umfeld erreicht WAFIOS ein deutlich positives Jahresergebnis",
+    "url": "https://www.wafios.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Trainingsformate",
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Download Schulungsprospekte",
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Laden von Videos von externen Servern",
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Ermöglicht das Speichern von Daten mit Bezug zur Personalisierung, z. B. Videoempfehlungen",
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Ermöglicht das Speichern von Daten, die die Funktion der Website oder App unterstützen, z. B. die Spracheinstellungen",
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Ermöglicht das Speichern von sicherheitsbezogenen Daten, z. B. für Authentifizierungsfunktionen, Betrugsprävention und andere Schutzmechanismen für Nutzer",
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Trainingsformate",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Download Schulungsprospekte",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "ESF – European Spring Federation",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Chicago Association of Spring Manufacturers",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "www.casmi-springworld.org",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Manufacturers Institute, Inc.",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Laden von Videos von externen Servern",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Ermöglicht das Speichern von Daten mit Bezug zur Personalisierung, z. B. Videoempfehlungen",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Ermöglicht das Speichern von Daten, die die Funktion der Website oder App unterstützen, z. B. die Spracheinstellungen",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Ermöglicht das Speichern von sicherheitsbezogenen Daten, z. B. für Authentifizierungsfunktionen, Betrugsprävention und andere Schutzmechanismen für Nutzer",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Ermöglicht das Speichern von Daten mit Bezug zur Personalisierung, z. B. Videoempfehlungen",
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Ermöglicht das Speichern von Daten mit Bezug zur Personalisierung, z. B. Videoempfehlungen",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Chicago Association of Spring Manufacturers",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Manufacturers Institute, Inc.",
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wafios.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wafios.com/kontakt-ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wafios.com/fileadmin/user_upload/Maschinen-Anlagenverwaltung.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wafios.com/ueber-wafios/partner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://search.google/ways-to-search/lens/#homework",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://search.google/ways-to-search/lens/#homework",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://search.google/ways-to-search/lens/#homework",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://search.google/ways-to-search/lens/#homework",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tahoebagelco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renotahoebagelco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renotahoebagelco.com/menu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/gender",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bricorama.fr/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bricorama.fr/m/bricorama",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bricomarche.com/m/bricorama",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://corporate.walmart.com/about/international/markets/china",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.walmart.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.walmart.com/blocked?url=L3N0b3JlLzIxMzMtYXVzdGluLXR4&uuid=909ce00b-f0ef-11f1-8db8-68e187689ef7&vid=&g=b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seller.walmart.com/blocked?url=L2F1cm9yYS92MS9hdXJvcmFTY0NvcmVTZXJ2aWNlL3Jlc3QvbG9naW4vc3NvP3JlZkNhbGxiYWNrPSUyRmhvbWUmeC1zYy1ob3N0PWh0dHBzJTNBJTJGJTJGc2VsbGVyLndhbG1hcnQuY29t&uuid=911c0ff1-f0ef-11f1-be3e-c27323085fa0&vid=&g=b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forum.gon.com/threads/effective-range-of-a-44-mag.463254/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forum.gon.com/threads/winchester-power-point-versus-extreme-point.855468/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forum.gon.com/threads/22lr-that-loads-in-the-side-of-the-stock.466821/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forum.gon.com/threads/loading-311-or-312-inch-bullets-in-308-caliber-guns.498835/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Wafios 日本 導入",
+   "results": [
+    "https://socratic.org/questions/58e675127c014939ad5ef8d7",
+    "https://socratic.org/questions/574a0d5b7c014906b2f69fa4",
+    "https://socratic.org/questions/does-a-n-1-n-converge-1",
+    "https://socratic.org/questions/what-is-difference-between-hydrogenation-and-hydrogenolysis",
+    "https://socratic.org/questions/5a7055517c014912316aee22",
+    "https://socratic.org/questions/circle-a-has-a-center-at-1-3-and-a-radius-of-1-circle-b-has-a-center-at-2-5-and-",
+    "https://socratic.org/questions/58c9a09db72cff4e69d086cf",
+    "https://socratic.org/questions/an-object-is-thrown-upward-with-a-speed-of-8m-s-from-the-roof-of-a-building-10m-",
+    "https://socratic.org/questions/an-object-with-a-mass-of-5-kg-is-pushed-along-a-linear-path-with-a-kinetic-frict-7",
+    "https://socratic.org/questions/i-m-really-stuck-how-to-graph-x-y-5-on-the-coordinate-system-below-showing-the-g"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Wafios 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tahoebagelco.com/",
+    "https://www.renotahoebagelco.com/",
+    "https://www.renotahoebagelco.com/menu",
+    "https://www.who.int/teams/immunization-vaccines-and-biologicals/gender",
+    "https://www.who.int/publications/i/item/gender-equity-in-the-health-workforce-analysis-of-104-countries",
+    "https://www.who.int/activities/ensuring-gender-responsive-health-systems",
+    "https://www.who.int/news/item/06-03-2025-building-a-healthier-world-by-women-and-for-women-is-key-to-achieving-gender-equality",
+    "https://www.who.int/fr/news-room/fact-sheets/detail/gender",
+    "https://www.who.int/activities/advancing-gender-equity-and-human-rights-through-programmes-and-policies/gender",
+    "https://www.who.int/activities/closing-data-gaps-in-gender"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Wafios Japan",
+   "results": [
+    "https://www.bricorama.fr/",
+    "https://www.bricorama.fr/m/bricorama",
+    "https://www.bricomarche.com/m/bricorama"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "Wafios manufacturing customer case study",
+   "results": [
+    "https://corporate.walmart.com/about/international/markets/china",
+    "https://www.walmart.com/",
+    "https://www.walmart.com/store/2133-austin-tx",
+    "https://seller.walmart.com/home",
+    "https://photos3.walmart.com/about/calendars",
+    "https://photos3.walmart.com/about/cards-invitations",
+    "https://gscope.walmart.com/login",
+    "https://careers.walmart.com/us/en/sams-home",
+    "https://one.walmart.com/content/uswire/en_us.html",
+    "https://corporate.walmart.com/about/international/markets/canada"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "Wafios white label OR reseller OR partner program",
+   "results": [
+    "https://forum.gon.com/threads/effective-range-of-a-44-mag.463254/",
+    "https://forum.gon.com/threads/winchester-power-point-versus-extreme-point.855468/",
+    "https://forum.gon.com/threads/22lr-that-loads-in-the-side-of-the-stock.466821/",
+    "https://forum.gon.com/threads/loading-311-or-312-inch-bullets-in-308-caliber-guns.498835/",
+    "https://forum.gon.com/threads/3-1-2-buckshot-anyone-use-it-for-deer.779540/",
+    "https://forum.gon.com/threads/pool-salt-for-salt-licks.694643/",
+    "https://forum.gon.com/threads/remington-model-742-woodmaster-question.598777/",
+    "https://forum.gon.com/threads/allatoona-wma-boundaries.532946/",
+    "https://forum.gon.com/threads/traditions-deerhunter-percussion-help.715364/",
+    "https://forum.gon.com/threads/327-federal-mag-for-hunting-deer-and-bear.904131/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Wafios founded funding employees revenue",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.microsoft.com/ ->",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:note.com Wafios",
+   "results": [
+    "https://www.upr.org/npr-news/2026-11-10/how-word-of-mouth-is-helping-an-amish-communitys-fight-against-measles",
+    "https://spectrumnews1.com/wi/milwaukee/news/2026/11/05/wisconsin-measles-outbreak-amish-mennonite",
+    "https://amishamerica.com/is-measles-spreading-in-amish-communities/",
+    "https://apnews.com/article/measles-amish-mennonites-pennsylvania-takeaways-572ab76d9742ccc9284f5971ce978f7e",
+    "https://buckscountybeacon.com/2026/10/as-a-historic-measles-outbreak-hits-pennsylvania-amish-country-more-show-openness-to-vaccines/",
+    "https://www.statecollege.com/articles/associated-press/as-a-historic-measles-outbreak-hits-pennsylvania-amish-country-more-show-openness-to-vaccines/",
+    "https://www.audacy.com/kmbz/news/national/measles-outbreak-vaccination-amish-mennonite-pennsylvania-8f4fcd6e089e09a94c61a41d0ea474f4",
+    "https://www.theguardian.com/us-news/2026/nov/22/measles-amish-outbreak",
+    "https://www.newser.com/story/399089/amid-measles-surge-amish-country-opens-up-to-vaccines.html",
+    "https://radio.wpsu.org/2026-10-30/historic-measles-outbreak-hits-pennsylvania-amish-country-more-show-openness-to-vaccines"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:x.com Wafios",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "https://www.messistat.com/en",
+    "https://www.espn.com/soccer/player/stats/_/id/45843/lionel-messi",
+    "https://www.fotmob.com/players/30981/lionel-messi",
+    "https://www.sofascore.com/football/player/lionel-messi/12994",
+    "https://fbref.com/en/players/d70ce98e/Lionel-Messi",
+    "https://www.transfermarkt.com/lionel-messi/leistungsdaten/spieler/28003",
+    "https://footystats.org/players/argentina/lionel-messi",
+    "https://www.transfermarkt.us/lionel-messi/leistungsdaten/spieler/28003/saison/ges/plus/0",
+    "https://www.messistats.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Wafios",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Amazon_(company)",
+    "https://www.facebook.com/Amazon/",
+    "https://www.amazon.com/",
+    "https://www.amazon.com/stores/Homepage/page/1C97BE5A-7354-49E3-828D-1A49B8513E5E",
+    "https://hiring.amazon.com/",
+    "https://amc.amazon.com/",
+    "https://music.amazon.com/",
+    "https://pharmacy.amazon.com/",
+    "https://www.amazon.jobs/",
+    "https://hiring.amazon.com/locations"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com Wafios",
+   "results": [
+    "https://www.thesaurus.com/browse/happy",
+    "https://www.merriam-webster.com/thesaurus/happy",
+    "https://www.merriam-webster.com/thesaurus/happiness",
+    "https://www.wordhippo.com/what-is/another-word-for/happy.html",
+    "https://dictionary.cambridge.org/thesaurus/happy",
+    "https://idiom101.com/ways-to-say-happy/",
+    "https://www.englishgrammar.org/words-happy/",
+    "https://wordopedia.org/synonym-for-happy",
+    "https://www.collinsdictionary.com/us/dictionary/english-thesaurus/happy",
+    "https://www.wordhippo.com/what-is/another-word-for/be_happy.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Wafios note 社長",
+   "results": [
+    "http://www.fairfaxunderground.com/forum/read.php?2,262194,262492,quote=1",
+    "http://www.fairfaxunderground.com/forum/read/2/305593.html",
+    "http://www.fairfaxunderground.com/forum/read/2/91784.html",
+    "http://www.fairfaxunderground.com/forum/read.php?2,307944,308268,quote=1",
+    "http://www.fairfaxunderground.com/forum/read.php?40,50270,50270,quote=1",
+    "http://www.fairfaxunderground.com/forum/read.php?2,27716,33577,quote=1",
+    "http://www.fairfaxunderground.com/arrests/new.html",
+    "http://www.fairfaxunderground.com/forum/index.php?42",
+    "http://www.fairfaxunderground.com/forum/read.php?2,256289,256289,quote=1",
+    "http://www.fairfaxunderground.com/forum/login.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Wafios X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/List_of_United_States_Representatives_from_North_Dakota",
+    "https://en.wikipedia.org/wiki/North_Dakota's_congressional_delegations",
+    "https://www.congresscountdown.com/states/north-dakota",
+    "https://www.nd.gov/government/federal-government",
+    "https://ballotpedia.org/List_of_United_States_Representatives_from_North_Dakota",
+    "https://ballotpedia.org/United_States_congressional_delegations_from_North_Dakota",
+    "https://newspaperjoint.com/congress/north-dakota/",
+    "https://www.locatecongress.com/states/north-dakota",
+    "https://fedorchak.house.gov/",
+    "https://www.congresscountdown.com/info/us-representatives"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

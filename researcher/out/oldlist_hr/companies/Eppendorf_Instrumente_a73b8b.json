@@ -1,0 +1,421 @@
+{
+ "name": "Eppendorf Instrumente",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T21:21:43.093325+00:00",
+ "official_url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Premium-Tarife verfügbar ab",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "ist ein Feature des North Data Premium Service.",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Unternehmensinformationen als praktisches PDF",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Premium + Ownership & Flags Add-on",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Geschäftsführer: Alexander K. Papra, Bernd Petersen · Nicht mehr Geschäftsführer: Wilhelm Plüster · Nicht mehr Prokura (2 Personen)",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Prokura: Alexander K. Papra, Bernd Petersen",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Geschäftsführer: Wilhelm Plüster · Nicht mehr Geschäftsführer: Alexander K. Papra, Bernd Petersen",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Geschäftsführer: Alexander K. Papra, Rainer H. Treptow",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Geschäftsführer: Rainer Treptow · Nicht mehr Geschäftsführer (1 Person) · Nicht mehr Prokura (1 Person) · Übernahme: Eppendorf Liquid Handling GmbH · Spaltung: Eppendorf Liquid Handling GmbH",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Prokura (1 Person)",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "Die Druck-Funktion ist nur im Rahmen des North Data Premium Service",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   },
+   {
+    "quote": "auf ein oder mehrere Länder an, indem du die entsprechenden",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   },
+   {
+    "quote": "Sh. Bashkëveprim Reciprok",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   },
+   {
+    "quote": "Premium-Tarife verfügbar ab",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   },
+   {
+    "quote": "Anzahl Förderungen pro Jahr",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   },
+   {
+    "quote": "Gesamtfördersumme pro Jahr",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   },
+   {
+    "quote": "Personalaufwand pro Mitarbeiter",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   },
+   {
+    "quote": "Umsatz pro Mitarbeiter",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   },
+   {
+    "quote": "Die Produkte von North Data werden erfolgreich eingesetzt bei führenden deutschen Wirtschaftsauskunfteien, Versicherungen, Strafverfolgungsbehörden, Fintech Startups, E-Commerce-Unternehmen und vielen anderen. Eine Auswahl davon stellen wir auf der Seite",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail-Benachrichtigung über neue Veröffentlichungen,",
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "International Standard Industrial Classification (Standardklassifikation der UNO) (",
+    "url": "https://www.northdata.de/_about",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.northdata.de/Eppendorf+Instrumente+GmbH,+Hamburg/HRB69077",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.de/_about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Eppendorf Instrumente 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Eppendorf Instrumente 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Eppendorf Instrumente Japan",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Eppendorf Instrumente manufacturing customer case study",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Eppendorf Instrumente white label OR reseller OR partner program",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Eppendorf Instrumente founded funding employees revenue",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Eppendorf Instrumente",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Eppendorf Instrumente",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Eppendorf Instrumente",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Eppendorf Instrumente",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Eppendorf Instrumente note 社長",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Eppendorf Instrumente X 投稿",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://en.m.wikipedia.org/wiki/Eppendorf",
+    "https://www.eppendorf.com/us-en/",
+    "https://www.eppendorf.com/us-en/Products-c-WebP-H-635425",
+    "https://www.fishersci.com/us/en/brands/I9C8LVGA/eppendorf-north-america.html",
+    "https://serviceportal.eppendorf.com/en-US/",
+    "https://www.eppendorf.com/us-en/service-support/support-center/",
+    "https://www.eppendorf.com/us-en/service-support/",
+    "https://www.eppendorf.com/us-en/company-careers/about-us/",
+    "https://www.eppendorf.com/us-en/Products/Liquid-Handling/Mechanical-Pipettes-c-WebPSub-H-12612078"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

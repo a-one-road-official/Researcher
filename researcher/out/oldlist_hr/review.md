@@ -3957,8 +3957,19 @@
 ## JINAN INSTITUTE OF METALLURGICAL SCIENCE CO., LTD.（http://www.jimscarbide.com/）
 - 「Products are exported to the United States, Canada, Germany, Japan and Europe, the Middle East, South America, Southeast Asia and other countries and regions」（http://www.jimscarbide.com/）
 
+## JSWAY CNC Machine Tool Co., Ltd.（https://jswaycnclathe.en.made-in-china.com/）
+- 「Most of the major standard parts of CNC lathe machine use Taiwan brands, Japanese brands, and domestic brands. Such as screw guide HIWIN, PMI, THK. NSK for bearings, YASKAWA for servo motors, and Inovance. Control system uses SYNTEC, LNC, KND.」（https://www.jsway-cnc.com/）
+- 「JSWAY purchases large-scale high-precision machine tools from Japan, Europe, and the United States and domestic machine tool companies every year to strengthen machining capability of machining workshops' self-made parts, such as CNC gantry machine tools and gantry heptahedron machining center machi」（https://www.jsway-cnc.com/）
+- 「The company hopes to cooperate with well-known brand machine tool companies in Japan, Europe, and the United States. Welcome to contact us and discuss cooperation matters.」（https://www.jsway-cnc.com/）
+
 ## JYOTI CNC AUTOMATION LTD（https://jyoticnc.in/）
 - 「Global CNC players (Japanese/European) and domestic peers compete on technology, reliability and lifecycle cost. Jyoti must sustain R&D and service quality to maintain its positioning. (」（https://cniinfoxchange.com/answer/732/jyoti-cnc-automation-ltd-case-study-research-report-pdf）
+
+## KANEFUSA CORPORATION（）
+- 「Japan | Worldwide :: KANEFUSA ::」（http://www.kanefusa.net/en/worldwide/japan.html）
+- 「3-11-4, Rokuban, Atsuta-ku, Nagoya, Aichi-ken, 456-0058, Japan」（http://www.kanefusa.net/en/worldwide/japan.html）
+- 「1-485, Higashi-Onari-cho, Kita-ku, Saitama, Saitama-ken, 331-0814, Japan」（http://www.kanefusa.net/en/worldwide/japan.html）
+- 「Tokyo Stock Exchange, 2nd Board (Listed in March 2006)」（https://www.kanefusa.net/en/about_us/profile/index.html）
 
 ## KIRA（https://www.kira-learning.com/）
 - 「長島・大野・常松法律事務所（「NO&T」）は、本年1月より、Kira Systemsが提供するAI文書解析プラットフォームであるKiraを日本の大手法律事務所として初めて導入し、英文関連業務における利用を開始しましたので、以下のとおりお知らせいたします」（https://www.nagashima.com/topics/topic21760/）
@@ -4005,6 +4016,14 @@
 - 「South America, Southeast Asia/ Mideast, East Asia(Japan/ South Korea)」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html）
 - 「Japanese Mitsui thread machine」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html）
 - 「South America, Southeast Asia/ Mideast, East Asia(Japan/ South Korea)」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html?selectedDiyCategoryId=xmnxQmJjeEyQ&selectedItemId=xmQExQndGJUQ&itemName=THE-11TH-CHINA-SHENZHEN-INTERNATIONAL-MACHINERY-MANUFACTURING-EXHIBITION&isNewShowroomUrl=1&xcase=diyItemDetail）
+
+## Neidlein（https://www.neidlein.de/）
+- 「For Japanase customer」（https://www.neidlein.de/jp/sales-partner/）
+
+## NGL Cleaning Technology SA（https://oldwebsite.chemacasia.com/）
+- 「Today, their business has expanded beyond Japan into North America, South America, Europe, China, as well as other Asian countries. They aim to bring state-of-the-art metal surface treatment technology to the world.」（https://oldwebsite.chemacasia.com/join/partners/distributorship/nippon-hyomen-kagaku.html）
+- 「He obtained the Colombo Plan Scholarship for training in Surface Finishing and Water Treatment in Japan.」（https://oldwebsite.chemacasia.com/about/the-c-m-story.html）
+- 「Upon his return, Mr. Kwan joined Singapore’s Economic Development Board (EDB) as a Senior Officer in charge of the Prototype Production and Training Centre (a Japanese Government-aided Project).」（https://oldwebsite.chemacasia.com/about/the-c-m-story.html）
 
 ## OSG TURKEY KESİCİ TAKIMLAR SAN. İÇ VE DIŞ TİC.A.Ş（）
 - 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/katilimci-listesi/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas-126693-2991）
@@ -4187,6 +4206,11 @@
 - 「KANZAKI KOKYUKOKI MFG. CO., LTD. | Japan Machine Tool Builders' Association」（https://www.jmtba.or.jp/english/memberlists/kanzaki-kokyukoki-mfg-co-ltd/）
 - 「Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan」（https://www.jmtba.or.jp/english/memberlists/kanzaki-kokyukoki-mfg-co-ltd/）
 
+## KIWA MACHINERY CO., LTD.（）
+- 「KIWA MACHINERY CO., LTD. is well received by domestic and overseas customers as Japanese machine tool builder. We are aiming at contribution to the good of society by developing and producing Machine Tools, with flexible views and stances corresponding to various needs of the customers.」（https://www.kiwa-mc.co.jp/en/）
+- 「KIWA MACHINERY CO., LTD. is well received by domestic and overseas customers as Japanese machine tool builder. We are aiming at contribution to the good of society by developing and producing Machine Tools, with flexible views and stances corresponding to various needs of the customers.」（https://www.kiwa-mc.co.jp/category/horizontal-machining-center-en/）
+- 「KIWA MACHINERY CO., LTD. is a machine tool builder in Japan and started to export our products to the USA, Canada, UK, France, Sweden, Germany etc. in 1981.」（https://www.machinetools.com/en/companies/220169-kiwa-machinery-co-ltd）
+
 ## KOMATSU NTC LTD.（）
 - 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
 - 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
@@ -4231,6 +4255,11 @@
 - 「Filmtech Japan 2027」（https://www.brueckner-maschinenbau.com/en）
 - 「Makuhari Messe, Japan」（https://www.brueckner-maschinenbau.com/en）
 
+## Harter（https://harter.de）
+- 「新しいHYBRID デュアル18” サブウーファーとそのお披露目 | Martin Audio Japan」（https://martin-audio-japan.com/3152/）
+- 「"Ikigai - The Japanese Secret to a Long, Happy Life" by Walter Dixon, et al. (ep. 012) - Justin Harter」（https://justinharter.com/ikigai-the-japanese-secret-to-a-long-happy-life-by-walter-dixon-et-al-ep-012/）
+- 「“Ikigai – The Japanese Secret to a Long, Happy Life” by Walter Dixon, et al. (ep. 012)」（https://justinharter.com/ikigai-the-japanese-secret-to-a-long-happy-life-by-walter-dixon-et-al-ep-012/）
+
 ## ima Klessmann（https://www.num.com/references/ima-klessmann-gmbh/）
 - 「Japan (+81)」（https://toolzon.com/ima）
 
@@ -4252,6 +4281,10 @@
 - 「Japanese description: A majestic horse girl with waist-length brown hair featuring a white streak. A teal crystal earring with a silver frame at the base of her right horse ear (only one), wearing a deep green military-style jacket with a gold sash and seven medals. Depict the Emperor's bearing unde」（https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en）
 - 「Hikami Sake Brewery's "Nanakanba" × Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo Pre-orders Open | 30% Polishing Ratio, 720 ml for 11,000 Yen｜おふじ🍶日本酒レビュー・ニュース発信！」（https://note.com/sake_bibo/n/nc749b96825cd?hl=en）
 
+## Tente（https://www.tente.com/en-jp/）
+- 「家具や家電、AV機器、キッチンツールなど、すべてが様々なデザインで彩られている中、日本人の生活の必需品であり、必ずひと部屋にひとつは準備されている「ティシューペーパーボックス」は、その進化に取り残されているかのようでした」（https://www.hemings.co.jp/brand/tente.html）
+- 「We are a family-owned, medium-sized and international company with more than 1,580 employees at 30 different locations. Given our wide-ranging positioning, we are always on the lookout for bright and motivated minds to join us in taking wheels, castors and mobility solutions to the next level.」（https://www.tente.com/en-jp/about-us）
+
 ## Weidmüller（https://weidmuller.io）
 - 「日本語の資料はこちらからダウンロードいただけます」（https://www.weidmuller.co.jp/ja/index.jsp）
 - 「WEIDMULLER distributor | Farnell Japan」（https://jp.farnell.com/en-JP/b/weidmuller?srsltid=AY6E961THNFO-D_d4nxe9aTSA7UTX8gp4Nw8BqVLLvkEyXeu7gLcjCi3）
@@ -4262,6 +4295,11 @@
 - 「Japan Address: 5F Ginza Wall Building, 6-13-16 Ginza, Chuo-ku, Tokyo 104-0061」（https://note.com/qy_research/n/n19a0aec398e1?hl=en）
 - 「TEL: 050-5893-6232 (Japan); 0081-5058936232 (Global)」（https://note.com/qy_research/n/n19a0aec398e1?hl=en）
 - 「WEGMANN automotive is the global market leader in wheel balancing weights and battery bushings. Part of a globally operating group of companies, it supplies tire service products to all major automotive manufacturers and leading aftermarket organizations worldwide. WEGMANN automotive is part of the 」（https://www.contact-software.com/en/news/2026/09/wegmann-automotive-accelerates-digital-transformation-with-contact-elements/）
+
+## Caldic（https://www.caldic.com/）
+- 「Welcome to Caldic in Japan | Caldic」（https://www.caldic.com/en-jp）
+- 「With roots dating back to 1947, Caldic Japan brings over 70 years of chemical distribution excellence to the Japanese market. Our team of more than 30 dedicated professionals combines deep local knowledge with global expertise to deliver specialized solutions tailored to Japan’s high standards and i」（https://www.caldic.com/en-jp）
+- 「Welcome to Caldic in Japan」（https://www.caldic.com/en-jp）
 
 ## Pfaudler Germany（https://www.gmmpfaudler.com/）
 - 「※グラスライニング本来の機能である耐食性以外の機能を有したグラス（機能性グラス）を製品化している日本、欧州のグラスライニングメーカーのホームページ情報に基づく神鋼環境ソリューション調べ」（https://www.kobelco-eco.co.jp/product/process/glasslining/）
@@ -4323,6 +4361,14 @@
 
 ## Aalberts Surface Treatment Beuningen（https://www.aalberts-st.com/locations/beuningen/）
 - 「Comprehensive Japanese Company Reports」（https://databasesets.com/national-company/id/126181742）
+
+## Mannesmann Precision Tubes Netherlands B.V.（https://www.mannesmann.com/）
+- 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/mannesmann-precision-tubes-netherlands-bv-nl00767707）
+- 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/mannesmann-precision-tubes-netherlands-bv-nl00767707）
+
+## IntVeen Tank Container Repair B.V.（）
+- 「Are you visiting us from outside Japan?」（https://www.creditsafe.com/business-index/ja-jp/company/intveen-tank-container-repair-bv-nl01356882）
+- 「Continue visiting Japan site」（https://www.creditsafe.com/business-index/ja-jp/company/intveen-tank-container-repair-bv-nl01356882）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

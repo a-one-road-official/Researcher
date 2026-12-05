@@ -1,0 +1,545 @@
+{
+ "name": "GEA Process Engineering Nederland B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T20:36:17.818167+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Marco Huiskes - GEA Process Engineering Nederland B.V. Marco Huiskes - GEA Process Engineering Nederland B.V. LinkedIn https://nl.linkedin.com > ...",
+    "url": "https://nl.linkedin.com/in/marco-huiskes-05b05368",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.gea.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/gea-pe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/21869/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gea.com/en/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/21869/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/gea-pe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fooma.or.jp/eng/introduce/gea-process-engineering-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7804416Z:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/insights/customer-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/customer-cases/continuous-granulation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://welotec.com/en-us/blogs/case-studies/gea-group-digitalization?srsltid=AY6E9630RNF933iyNQzZVLGG-dbz8mJkIt0gR8F9JMONcbYV2dn0WL2r",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/gea",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/campaigns/gea-partner-programs/flow-components/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/campaigns/gea-partner-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/pl/campaigns/gea-partner-programs/flow-components/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/ja/campaigns/gea-partner-programs/flow-components/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/11637-28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/gea-group-profile_b5c3e8bbf42e0ff8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/GEA_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/marco-huiskes-05b05368",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GEA Process Engineering Nederland B.V.",
+   "results": [
+    "https://www.gea.com/",
+    "https://www.linkedin.com/company/geagroup",
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://sentometrics.com/companies/nl/08044193/gea-process-engineering-nederland-b-v",
+    "https://www.fme.nl/onze-leden/gea-process-engineering-nederland-bv",
+    "https://www.youtube.com/watch?v=EZbPB9mTY34",
+    "https://www.gea.com/nl/netherlands/",
+    "https://www.gea.com/nl/",
+    "https://www.beverage-world.com/en/company/gea-process-engineering-nederland-bv-deventer-2709732",
+    "https://www.cylex.nl/bedrijf/gea-process-engineering-nederland-bv-11021800.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社GEA Process Engineering Nederland B.V.",
+   "results": [
+    "https://www.gea.com/",
+    "https://www.gea.com/en//",
+    "https://www.linkedin.com/company/geagroup",
+    "https://www.gevernova.com/software/industrial-partners/gea-process-engineering-sa",
+    "https://www.foodnavigator.com/Suppliers/GEA-Process-Engineering-Inc/",
+    "https://www.bloomberg.com/profile/company/4683777Z:FP",
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/about-us/",
+    "https://www.beverage-world.com/en/company/gea-process-engineering-nederland-bv-deventer-2709732",
+    "https://www.liza.nl/en/08044193/gea-process-engineering-nederland"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. 株式会社",
+   "results": [
+    "https://www.gea.com/",
+    "https://www.gea.com/en//",
+    "https://video.gea.com/gea-in-the-netherlands",
+    "https://www.youtube.com/watch?v=EZbPB9mTY34",
+    "https://www.linkedin.com/company/geagroup",
+    "https://kjcbiz.net/company/20190530gea/",
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.fooma.or.jp/eng/introduce/gea-process-engineering-ltd/",
+    "https://www.foodnavigator.com/Suppliers/GEA-Process-Engineering-Inc/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ＧＥＡ　Ｐｒｏｃｅｓｓ　Ｅｎｇｉｎｅｅｒｉｎｇ　Ｎｅｄｅｒｌａｎｄ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.gea.com/",
+    "https://de.linkedin.com/company/geagroup",
+    "https://sentometrics.com/companies/nl/08044193/gea-process-engineering-nederland-b-v",
+    "https://www.youtube.com/watch?v=EZbPB9mTY34",
+    "https://www.fme.nl/onze-leden/gea-process-engineering-nederland-bv",
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/nl/netherlands/",
+    "https://www.cylex.nl/bedrijf/gea-process-engineering-nederland-bv-11021800.html",
+    "https://www.beverage-world.com/en/company/gea-process-engineering-nederland-bv-deventer-2709732",
+    "https://www.gea.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "GEAProcessEngineeringNederlandB.V.",
+   "results": [
+    "https://www.fme.nl/onze-leden/gea-process-engineering-nederland-bv",
+    "https://www.youtube.com/user/GEAPEnl",
+    "https://scholargps.com/institutions/52475356683135/general-engineering-netherlands-bv",
+    "https://pr.maptons.com/p/10423795318",
+    "https://drimble.nl/bedrijf/deventer/20116284/gea-process-engineering-nederland-bv.html",
+    "https://www.cylex.nl/bedrijf/gea-process-engineering-nederland-bv-11021800.html",
+    "https://www.beverage-world.com/en/company/gea-process-engineering-nederland-bv-deventer-2709732",
+    "https://www.gea.com/nl/netherlands/",
+    "https://rocketreach.co/gea-process-engineering-nederland-b-v-profile_b460a12ffc5de8d8",
+    "https://www.liza.nl/nl/08044193/gea-process-engineering-nederland"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. Japan",
+   "results": [
+    "https://www.gea.com/",
+    "https://www.gea.com/en/japan/",
+    "https://www.fooma.or.jp/eng/introduce/gea-process-engineering-ltd/",
+    "https://www.bloomberg.com/profile/company/7804416Z:JP",
+    "https://www.gea.com/en//",
+    "https://video.gea.com/gea-in-the-netherlands",
+    "https://www.linkedin.com/company/geagroup",
+    "https://mono.ipros.com/en/company/detail/2045025/category/59067/",
+    "https://bbs.fobshanghai.com/company/z161k9qxd446096.html",
+    "https://www.gea.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. 日本",
+   "results": [
+    "https://www.gea.com/",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/gea-in-the-netherlands",
+    "https://www.gea.com/en/japan/",
+    "https://www.fooma.or.jp/eng/introduce/gea-process-engineering-ltd/",
+    "https://bbs.fobshanghai.com/company/z161k9qxd446096.html",
+    "https://pr.mono.ipros.com/gea-pe/",
+    "https://in.kompass.com/c/gea-process-engineering-nederland-b-v/nl220811/",
+    "https://www.machevo.nl/?bedrijf=gea-westfalia-separator-nederland-b-v",
+    "https://www.gea.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. K.K.",
+   "results": [
+    "https://www.gea.com/",
+    "https://www.gea.com/en//",
+    "https://video.gea.com/gea-in-the-netherlands",
+    "https://www.youtube.com/watch?v=EZbPB9mTY34",
+    "https://www.linkedin.com/company/geagroup",
+    "https://www.fme.nl/onze-leden/gea-process-engineering-nederland-bv",
+    "https://www.bloomberg.com/profile/company/3968580Z:DC",
+    "https://tn.kompass.com/c/gea-process-engineering-nederland-b-v/nl220811/",
+    "https://www.foodnavigator.com/Suppliers/GEA-Process-Engineering-Inc/",
+    "https://www.gea.com/nl/netherlands/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. 日本 導入",
+   "results": [
+    "https://www.gea.com/ja/",
+    "https://pr.mono.ipros.com/gea-pe/",
+    "https://metoree.com/companies/21869/",
+    "https://www.gea.com/en/japan/",
+    "https://www.enshinbunriki.com/about/",
+    "https://www.fooma.or.jp/introduce/gea%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://www.nihon-netsugen-systems.com/company/partners.html",
+    "https://ja.wikipedia.org/wiki/GEA%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "https://www.ows.jp/company/",
+    "https://www.fooma.or.jp/eng/introduce/gea-process-engineering-ltd/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.gea.com/en/japan/",
+    "https://metoree.com/companies/21869/distributors/",
+    "https://pr.mono.ipros.com/gea-pe/",
+    "https://www.gea.com/ja/",
+    "https://www.fooma.or.jp/eng/introduce/gea-process-engineering-ltd/",
+    "https://metoree.com/companies/21869/",
+    "https://www.gea.com/",
+    "https://www.gminsights.com/ja/industry-analysis/europe-industrial-heat-pump-market",
+    "https://www.jetro.go.jp/world/reports/2026/03/5e0fc55fa6dcbc00.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. Japan",
+   "results": [
+    "https://www.gea.com/",
+    "https://www.gea.com/en/japan/",
+    "https://www.fooma.or.jp/eng/introduce/gea-process-engineering-ltd/",
+    "https://www.bloomberg.com/profile/company/7804416Z:JP",
+    "https://www.gea.com/en//",
+    "https://video.gea.com/gea-in-the-netherlands",
+    "https://www.linkedin.com/company/geagroup",
+    "https://mono.ipros.com/en/company/detail/2045025/category/59067/",
+    "https://bbs.fobshanghai.com/company/z161k9qxd446096.html",
+    "https://www.gea.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. manufacturing customer case study",
+   "results": [
+    "https://www.gea.com/en/insights/customer-cases/",
+    "https://www.gea.com/en/customer-cases/continuous-granulation/",
+    "https://welotec.com/blogs/case-studies/gea-group-digitalization?srsltid=AY6E9630RNF933iyNQzZVLGG-dbz8mJkIt0gR8F9JMONcbYV2dn0WL2r",
+    "https://www.autodesk.com/customer-stories/gea",
+    "https://www.3ds.com/assets/invest/2020-09/gea-case-study-en-web-2020.pdf",
+    "https://www.gea.com/assets/294362/",
+    "https://crankd.com/case-studies/gea",
+    "https://faes.nl/en/customer-case-studies/gea-engineering-for-a-better-world/",
+    "https://cadison.com/pdf/case-study/GEA.pdf",
+    "https://www.casestudies.com/company/popcomms/case-study/gea-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.gea.com/en/campaigns/gea-partner-programs/flow-components/",
+    "https://www.gea.com/campaigns/gea-partner-programs/",
+    "https://www.gea.com/pl/campaigns/gea-partner-programs/flow-components/",
+    "https://www.gea.com/ja/campaigns/gea-partner-programs/flow-components/",
+    "https://www.gea.com/",
+    "https://www.gea.com/en/service/",
+    "https://www.gea.com/en/about-us/suppliers/",
+    "https://farmview.gea.com/login",
+    "https://www.gea.com/en/products/digital-solutions/insightpartner/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/11637-28",
+    "https://www.gea.com/en/about-us/",
+    "https://rocketreach.co/gea-group-profile_b5c3e8bbf42e0ff8",
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.companieshistory.com/gea-group/",
+    "https://www.zoominfo.com/c/gea-group/22431061",
+    "https://cdn.gea.com/-/media/investors/annual-report/2025/annual-report-2025-en.pdf",
+    "https://www.globaldata.com/company-profile/gea-group-ag/",
+    "https://www.reveliolabs.com/companies/gea-group/employees",
+    "https://www.gea.com/en/company/investor-relations/annual-report/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com GEA Process Engineering Nederland B.V.",
+   "results": [
+    "https://note.com/tag/ヤニねこ",
+    "https://note.com/kii_genai/n/nb75f7bba1ee5",
+    "https://note.com/holy_rail3486/n/n8e03c5bf7412",
+    "https://note.com/dandori_money/n/n9a8362b1861d",
+    "https://note.com/yankeiori/n/n09bb9f1a8ca9",
+    "https://note.com/moyuri/n/n85843141b3dc",
+    "https://note.com/royalcreative_/n/na81d71411e42"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GEA Process Engineering Nederland B.V.",
+   "results": [
+    "https://x.com/thegeagroup"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:linkedin.com GEA Process Engineering Nederland B.V.",
+   "results": [
+    "https://www.linkedin.com/company/geagroup",
+    "https://de.linkedin.com/in/henning-wolter-2953a824",
+    "https://nl.linkedin.com/in/marco-huiskes-05b05368",
+    "https://nl.linkedin.com/in/gerben-stegeman-46768112",
+    "https://nl.linkedin.com/in/jonathan-van-casteren-19855918",
+    "https://nl.linkedin.com/in/suzanne-albers-klein-schiphorst-33068a12",
+    "https://nl.linkedin.com/in/jan-henk-straaten-van-8796a120",
+    "https://nl.linkedin.com/in/jelle-bergsma-1a9826164",
+    "https://nl.linkedin.com/in/jochem-prins",
+    "https://nl.linkedin.com/in/hans-steenbergen-bb25b727"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com GEA Process Engineering Nederland B.V.",
+   "results": [
+    "https://www.facebook.com/geagroup/",
+    "https://www.facebook.com/geagroup/?locale=ar_AR",
+    "https://www.facebook.com/GEAFarmingNL/",
+    "https://www.facebook.com/geagroup/mentions/",
+    "https://www.facebook.com/geafood/videos/helping-to-feed-the-world-gea-food-solutions/1387087425048753/",
+    "https://www.facebook.com/GEAFarming/",
+    "https://www.facebook.com/GEAFarmingNL/videos/",
+    "https://www.facebook.com/geafood/",
+    "https://www.facebook.com/geafood/mentions/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. note 社長",
+   "results": [
+    "https://www.gea.com/en/company/about-us/our-organization/executive-board/",
+    "https://www.gea.com/fr/about-us/our-organization/executive-board/",
+    "https://dk.linkedin.com/in/morten-unn-hansen-5195a08",
+    "https://finance.yahoo.com/markets/stocks/articles/leadership-change-gea-klaus-stojentin-230220682.html",
+    "https://nl.linkedin.com/in/gerben-stegeman-46768112",
+    "https://www.theofficialboard.com/org-chart/gea",
+    "https://bakingbiscuit.com/gea-ceo-tenure-extended-management-restructured/",
+    "https://www.youtube.com/watch?v=EZbPB9mTY34",
+    "https://www.northdata.com/GEA%20Process%20Engineering%20N%C2%B7V%C2%B7,%20Halle/KBO%200400.888.924",
+    "https://nl.linkedin.com/in/paul-kuipers-002b8a27"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GEA Process Engineering Nederland B.V. X 投稿",
+   "results": [
+    "https://www.gea.com/",
+    "https://video.gea.com/gea-in-the-netherlands",
+    "https://x.com/thegeagroup",
+    "https://www.youtube.com/watch?v=EZbPB9mTY34",
+    "https://video.gea.com/we-are-gea-2",
+    "https://video.gea.com/gea-process-test-center-the-heart",
+    "https://laborama360.be/exhibitors/gea-process-engineering-n-v",
+    "https://video.gea.com/gea-better-pharma-journey",
+    "https://video.gea.com/gea-in-your-daily-life",
+    "https://www.gea.com/nl/netherlands/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

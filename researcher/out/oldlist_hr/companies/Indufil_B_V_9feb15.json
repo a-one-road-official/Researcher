@@ -1,0 +1,497 @@
+{
+ "name": "Indufil B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T20:52:00.700697+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Indufil B.V. - Crunchbase Company Profile & Funding10 Manufacturing Case Studies [Detailed Review] [2026]John Crane expands with filtration acquisition - ScienceDirect — Indufil B.V. produces products for the rotating equipment industry. The company offers single and duplex filters, and valves in various materials. It also provides demisters, coalescers, separators, stator water cooling filters, s",
+    "url": "https://www.crunchbase.com/organization/indufil-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Indufil 2026 Company Profile: Valuation, Funding & Investors ...Indufil B.V. - Crunchbase Company Profile & FundingIndofil - 2026 Company Profile, Funding & Investors | The ...Indufil B.V. — Company ProfileiDelft BV Revenue, Funding & ValuationIndufil B.V. | Company.infoIndufil B.V. Information - RocketReach — Information on valuation, funding, acquisitions, investors, and executives for Indufil. ",
+    "url": "https://pitchbook.com/profiles/company/13161-52",
+    "pass": 3
+   },
+   {
+    "quote": "Indufil B.V. - Crunchbase Company Profile & FundingIndofil - 2026 Company Profile, Funding & Investors | The ...Indufil B.V. — Company ProfileiDelft BV Revenue, Funding & ValuationIndufil B.V. | Company.infoIndufil B.V. Information - RocketReach — Indufil B.V. produces products for the rotating equipment industry. The company offers single and duplex filters, and valves in various materials. It al",
+    "url": "https://www.crunchbase.com/organization/indufil-b-v",
+    "pass": 3
+   },
+   {
+    "quote": "Indufil B.V. — Company Profile — Indufil B.V. company profile with HQ in Duiven, The Netherlands, founded 1990. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/indufil-bv",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Indufil B.V. - LinkedIn Indufil B.V. | 76 followers on LinkedIn. Indufil B.V. is a machinery company based out of Duiven, Gelderland, Netherlands.",
+    "url": "https://www.linkedin.com/company/indufil-b-v-",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://industrial-filtration.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.johncrane.com/en/products/filtration/double-3-way-and-6-way-transfer-valves",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S1350478908702988",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digima-japan.com/knowhow/indonesia/d-globalbusiness-250312.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000173549.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.cnet.com/release/31132633/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2739076Z:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://industrial-filtration.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://indifil.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://industrial-filtration.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/indufil-b-v",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifyr.com/atlas/partner-types",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boostability.com/partners/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/13161-52",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/indufil-b-v",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/indofil/x2zg3jjc4qpgch35l",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/indufil-bv",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/indufil-b-v-",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Indufil B.V.",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://www.linkedin.com/company/indufil-b-v-",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://www.smiths.com/news-and-insights/news/2008/smiths-completes-acquisition-of-indufil-bv",
+    "https://www.johncrane.com/en/products/filtration/double-3-way-and-6-way-transfer-valves",
+    "https://indifil.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Indufil B.V.",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://indifil.com/about-us/",
+    "https://www.linkedin.com/company/indufil-b-v-",
+    "https://www.bloomberg.com/profile/company/2739076Z:NA",
+    "https://indifil.com/",
+    "https://acquirezy.com/organization/indufil-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. 株式会社",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://www.linkedin.com/company/indufil-b-v-",
+    "https://www.bloomberg.com/profile/company/2739076Z:NA",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://pitchbook.com/profiles/company/13161-52",
+    "https://indifil.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｉｎｄｕｆｉｌ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "http://industrial-filtration.eu/",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://indifil.com/",
+    "https://www.cybo.com/NL-biz/indufil-b-v",
+    "https://www.bloomberg.com/profile/company/2739076Z:NA",
+    "https://www.indofil.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IndufilB.V.",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://indifil.com/",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://www.linkedin.com/company/indufil-b-v-",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://www.johncrane.com/media/2hahhgvh/tds_fcf-seal-gas-filtration_indufil-fcf_tds_final.pdf",
+    "https://indifil.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. Japan",
+   "results": [
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://www.bloomberg.com/profile/company/2739076Z:NA",
+    "http://industrial-filtration.eu/",
+    "https://indifil.com/",
+    "https://www.indofil.com/contact/international-office",
+    "https://www.indofil.com/",
+    "https://indifil.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. 日本",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://indifil.com/about-us/",
+    "https://indifil.com/",
+    "https://www.teijin.com/",
+    "https://www.iff.com/",
+    "https://www.infill.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. K.K.",
+   "results": [
+    "https://pitchbook.com/profiles/company/13161-52",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://www.bloomberg.com/profile/company/2739076Z:NA",
+    "http://industrial-filtration.eu/",
+    "https://indifil.com/about-us/",
+    "https://indifil.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. 日本 導入",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://www.johncrane.com/en/products/filtration/double-3-way-and-6-way-transfer-valves",
+    "https://www.sciencedirect.com/science/article/pii/S1350478908702988",
+    "https://www.sciencedirect.com/science/article/pii/S1359612808701630",
+    "https://www.johncrane.jp/jp/products/filtration-systems/liquid-filtration/",
+    "https://indifil.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.digima-japan.com/knowhow/indonesia/d-globalbusiness-250312.php",
+    "https://prtimes.jp/main/html/rd/p/000000002.000173549.html",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://japan.cnet.com/release/31132633/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.benichu.com/network/group_overseas/",
+    "https://www.houjin.info/detail/7011103015191/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. Japan",
+   "results": [
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://www.bloomberg.com/profile/company/2739076Z:NA",
+    "http://industrial-filtration.eu/",
+    "https://indifil.com/",
+    "https://www.indofil.com/contact/international-office",
+    "https://www.indofil.com/",
+    "https://indifil.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. manufacturing customer case study",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://indifil.com/about-us/",
+    "https://www.sciencedirect.com/science/article/pii/S136569370870131X",
+    "https://indifil.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://whop.com/blog/reseller-programs/",
+    "https://www.unifyr.com/atlas/partner-types",
+    "https://www.boostability.com/partners/reseller/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.waredock.com/magazine/retailer-vs-wholesaler-vs-distributor-vs-reseller/",
+    "https://insighto.ai/blog/white-label-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/13161-52",
+    "https://www.crunchbase.com/organization/indufil-b-v",
+    "https://www.thecompanycheck.com/company/b/indofil/x2zg3jjc4qpgch35l",
+    "https://acquirezy.com/organization/indufil-bv",
+    "https://prospeo.io/c/idelft-bv-revenue",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/indufil-b-v-arnhem-09082960-000019710348",
+    "https://rocketreach.co/indufil-bv-profile_b5bafd28f9b2afdc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Indufil B.V.",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/michiruf",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Indufil B.V.",
+   "results": [
+    "https://x.com/",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://business.x.com/en/advertising",
+    "https://x.com/PopCrave/status/2116653635258249512",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496",
+    "https://x.com/JMilei/status/2127750763443040761",
+    "https://x.com/RageGearProps/status/2116634877046976553"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Indufil B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Indufil B.V.",
+   "results": [
+    "https://www.facebook.com/indofilofficial/",
+    "https://www.facebook.com/pages/John-Crane-Indufil-BV/424511664336711/",
+    "https://www.facebook.com/indufil/",
+    "https://www.facebook.com/geert.dejager.3/",
+    "https://www.facebook.com/oproepsystemen/posts/het-bhv-alarmeringssysteem-met-de-smartcall-slim-mini-alpha-pager-is-geplaats-bi/1226763684086897/",
+    "https://www.facebook.com/jeroen.vanalken/about/",
+    "https://www.facebook.com/mydailyquizz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://industrial-filtration.eu/",
+    "https://rocketreach.co/indufil-bv-management_b5bafd28f9b2afdc",
+    "https://www.linkedin.com/company/indufil-b-v-",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://companyinfo.nl/organisatieprofiel/activiteiten-van-ingenieurs-en-overig-technisch-ontwerp-en-advies/indufil-b-v-arnhem-09082960-000019710348",
+    "https://acquirezy.com/organization/indufil-bv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Indufil B.V. X 投稿",
+   "results": [
+    "http://industrial-filtration.eu/",
+    "https://www.johncrane.com/en/products/filtration/indufil-filter-elements",
+    "https://fluitek.com/INDUFIL",
+    "https://www.johncrane.com/en/products/filtration/double-3-way-and-6-way-transfer-valves",
+    "https://www.sciencedirect.com/science/article/pii/S136569370870131X",
+    "https://indifil.com/",
+    "https://indifil.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

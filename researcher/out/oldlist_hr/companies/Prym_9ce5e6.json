@@ -1,0 +1,903 @@
+{
+ "name": "Prym",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T21:15:04.086860+00:00",
+ "official_url": "https://www.prym.com/de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Zum Hauptinhalt springen",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Zur Hauptnavigation springen",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Prym Adventskalender",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mach aus guten Ideen großartige Projekte.",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ausgewählte Prym Produkte für jedes Amigurumi Projekt.",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecke das Prym Sortiment",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Produkte entdecken",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktgalerie überspringen",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wollhäkelnadel prym.ergonomics, 16 cm, 5,5 mm",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Rollschneider, prym.ergonomics, 45 mm + Zuschneidehilfe",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prymaclean Sneaker Waschbeutel",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prymaclean Sneaker Pflegeset",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Alles an einem Ort: Unsere Kollektionen fassen Produkte zu bestimmten Themen, Ideen oder Bedürfnissen zusammen. Ob für praktische Anwendungen oder kreative Inspiration – hier entdeckst Du durchdachte Produktwelten, die perfekt aufeinander abgestimmt sind.",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktwelten für Deine kreativen Projekte",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecke die Prym Markenwelt",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Applikation Prinzessin, mehrfarbig",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Nadelkissen Maus besticht nicht nur durch seine hohe Funktionalität, sondern auch durch sein trendiges Design. So wird das süße Nadelkissen in Mausform zum Hingucker am Nähplatz und bewahrt die Stecknadeln dort ordentlich und sicher auf. Das Nadelkissen interpretiert Karaomuster neu und überzeugt durch das schöne Vichy-Karo: Die harmonische Farbkombination aus beige und weiß liegt im Trend.",
+    "url": "https://www.prym.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "PRYM | 鍛えたあとの、一杯まで",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRYM / THE RECOVERY RITUAL",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRYM — 0",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "その日々の中に、PRYMという一杯を",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "主原料を1：1で組み合わせた、PRYMのブレンド設計です",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Protein at the centre.",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRYMが提案する、リカバリーという習慣です",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRYM / THREE FLAVORS. ONE RITUAL.",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRYM — THE RECOVERY RITUAL",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PRYMは、その日々に寄り添うリカバリー習慣を提案します",
+    "url": "https://prymjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "PRYMが見ているのは、派手な一瞬ではなく、何度も繰り返される トレーニング後の数分です",
+    "url": "https://prymjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "PRYMにとって品質は、成分表だけで終わりません",
+    "url": "https://prymjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "たんぱく質に、ビタミン・ミネラルという視点を重ねた、PRYMのリカバリー習慣",
+    "url": "https://prymjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "主原料を1：1で組み合わせた、PRYMのブレンド設計です",
+    "url": "https://prymjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "PRYMは、その自然な流れを少しずつ広げていきます",
+    "url": "https://prymjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "プリム(Prym) | ドイツの編み針と編み物用品のブランドの特徴と歴史",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "プリム（PRYM）は、ドイツの老舗編み針および編み物用品メーカーで、数世代にわたる長い歴史を持っています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "創業は1530年とされ、これによりPRYMは世界で最も古い家族経営の企業の一つとして認識されています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "長い歴史を持つドイツのブランド、Prym（プリム）は、その品質の高さと革新的な製品開発で知られる編み針と編み物用品の製造業者です",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "編み物愛好家から絶大な信頼を受けているその商品の特徴と、Prymの興味深いストーリーを詳しく見ていきましょう",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "1. Prymの特徴",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "Prymは、耐久性と操作性を重視した高品質の編み針と編み物用品の製造で評価されています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "Prymの編み針は、毛糸が滑りやすく、編み目が一定になるように設計されています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、Prymは自社の編み針と編み物用品に対する革新的なアプローチでも知られています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "2. Prymの歴史とストーリー",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "Prymの歴史はなんと1530年までさかのぼります",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "当初は鋳造業として始まったPrymは、その後次第に製品ラインを拡大し、現在ではヨーロッパで最も古い家族経営の企業の一つとなっています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "数世紀にわたり、Prymは一貫して品質と革新性を追求し、編み物用品業界において数々の新製品と技術を導入してきました",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "その中でも、Prymは世界初のスナップボタンを生産し、それがソーイングの業界に革新をもたらしました",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "3. Prymのコミットメント",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "Prymは、製品の品質だけでなく、製造過程における環境負荷の低減にも力を入れています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "このような、Prymの商品の特徴とその背後にあるストーリーを知ることで、その製品がなぜ多くの編み物愛好家から支持されているのかが理解できます",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "その品質と歴史は、Prymを編み物界での信頼されるブランドにしています",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "主原料を1：1で組み合わせた、PRYMのブレンド設計です",
+    "url": "https://prymjapan.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "Protein at the centre.",
+    "url": "https://prymjapan.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "PRYMは、鍛えたあとの一杯を日々の習慣として提案します",
+    "url": "https://prymjapan.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "This case study of Prym Consumer USA is based on a September 2016 survey",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“Spreadsheet Server made data available to us that was too",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The business challenges that led the profiled company to evaluate and",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ultimately select Global Software, Inc.’s Spreadsheet Server:",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Rekeying data from the ERP system into spreadsheets",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Manual, multi-step reporting processes",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Evaluated the following reporting tools before choosing Spreadsheet",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PRYM | 鍛えたあとの、一杯まで。 — PRYM — 鍛えたあとの、一杯まで。ソイ：ホエイ＝1：1のRecovery Blend。1食30gあたりたんぱく質約20g（推定値）。ビタミン・ミネラルも考えた配合設計。掲載成分は参考仕様・最終表示未確定。",
+    "url": "https://prymjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About | PRYM — Home · About About PRYM The after matters. 鍛えたあとの、一杯まで。トレーニングに向き合う時間と同じように、 食べること、休むこと、自分をいたわることも大切にしたい。 PRYMは、その日々に寄り添うリカバリー習慣を提案します。",
+    "url": "https://prymjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Prym Consumer Japan プリム (@prym.japan) - Instagram — 2,053 Followers, 137 Following, 246 Posts - Prym Consumer Japan プリム (@prym.japan) on Instagram: \"プリムは500年の伝統を持つドイツの老舗手芸ブランドです。 我々は、縫製、クラフト、キルティング、ニット、縫製、キルティングなど創造したものを実現する為に様々なサポートを提供します。\"",
+    "url": "https://www.instagram.com/prym.japan/",
+    "pass": 3
+   },
+   {
+    "quote": "プリム (Prym) | ドイツの編み針と編み物用品のブランドの特徴と歴史 ... — 数世紀にわたり、Prymは一貫して品質と革新性を追求し、編み物用品業界において数々の新製品と技術を導入してきました。 その中でも、Prymは世界初のスナップボタンを生産し、それがソーイングの業界に革新をもたらしました。 3. Prymのコミットメント",
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "pass": 3
+   },
+   {
+    "quote": "Prym Consumer ASIA Ltd. | 日本ホビー協会 — 1530年にドイツで生まれたPrymConsumerは世界各国で多くの人に日常的に使用されている副資材、編み物針、ソーイングツールを製造、卸売りをしているリーディングカンパニーです。日本以外での認知どは高く、今後日本での流通を拡大します。",
+    "url": "https://hobby.or.jp/memberdetail/552/",
+    "pass": 3
+   },
+   {
+    "quote": "商品一覧 | PRYM — PRYM — 鍛えたあとの、一杯まで。ソイ：ホエイ＝1：1のRecovery Blend。1食30gあたりたんぱく質約20g（推定値）。ビタミン・ミネラルも考えた配合設計。掲載成分は参考仕様・最終表示未確定。",
+    "url": "https://prymjapan.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "Happiness is handmade - Prym — The Prym set contains ten stitch markers numbered from 0 to 9.Stylish stitch markers for crochet projects with a high-quality finishThe amigurumi stitch markers, made from durable metal, are easy and secure to open and close.",
+    "url": "https://www.prym.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon.co.jp: Prym (プリム) ドイツ - アマゾン — ヨーロッパの代表的な手芸メーカー「PRYM (プリム)」 手芸ツール、クラフトツールの簡易スタンド 入数：1個 サイズ:W21×H3.5×D5cm 普通のスタンドと比べて、パッと見て目的のツールを取り出しやすい。",
+    "url": "https://www.amazon.co.jp/stores/Prymプリムドイツ/page/10D4781B-0251-4063-B4AF-6BFC45E253A2",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Prym Consumer USA achieves faster, more accurate ... — Prym Consumer USA - Customer Case Study Prym Consumer USA, a medium-sized consumer products company running SAP, faced time-consuming, error-prone reporting that required rekeying ERP data into spreadsheets, manual multi-step processes, limited real-time visibility, heavy reliance on IT, and difficulty consolidating GL and non‑GL d",
+    "url": "https://www.casestudies.com/company/global-software-inc/case-study/prym-consumer-usa-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Prym Consumer as the Customer — Explore case studies featuring Prym Consumer as the customer — learn how vendors and partners helped Prym Consumer solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/prym-consumer",
+    "pass": 3
+   },
+   {
+    "quote": "Prym Consumer USA - cdn.featuredcustomers.com — Introduction This case study of Prym Consumer USA is based on a September 2016 survey of Global Software, Inc. customers by TechValidate, a 3rd-party research service.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prym and Hygraph Case Study — The content team expected some of the functionality that was present in traditional systems, such as a powerful editor, straightforward relations between content, and speedy customer support. After evaluating the headless market, Prym chose Hygraph for their ambitious plans. Why Hygraph?",
+    "url": "https://hygraph.com/case-studies/prym-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Prym Sews Up Supply Chain Processes With iWay — Prym Consumer USA is one of the largest manufacturers and distributor of sewing, quilting, and craft-related products in North America. With popular brands, such as Babyville, Collins, Dritz, and Dylon, Prym distributes a broad range of products for home decorating, crafting, and many types of do-it-yourself endeavors.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/information-builders_prym-consumer_43953.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prym - Wikipedia — Prym is an internationally active group of companies. It consists of four independent divisions that operate under the umbrella of a holding company: [2] Prym Consumer, Prym Fashion, Prym Intimates and Inovan.",
+    "url": "https://en.wikipedia.org/wiki/Prym",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Mining (PRYM) — Company Profile, Funding & Investors — Prime Mining (PRYM) company profile with $15.61M raised across 1 funding round, HQ in Vancouver, Canada, founded 2019. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/prime-mining",
+    "pass": 3
+   },
+   {
+    "quote": "Prym Group 2026 Company Profile: Valuation, Funding ...Prym - WikipediaPrym Fashion Americas 2026 Company Profile: Valuation ...PRYM Aerospace - 2026 Company Profile, Team, Funding ... - TracxnPrym Group - Overview, News & Similar companies | ZoomInfo.comPrym - Crunchbase Company Profile & Funding — Prym Group is headquartered in Stolberg, Germany. What is the size of Prym Group? Prym Group has 3,",
+    "url": "https://pitchbook.com/profiles/company/162491-50",
+    "pass": 3
+   },
+   {
+    "quote": "Prym Fashion Americas 2026 Company Profile: Valuation ... — Information on acquisition, funding, investors, and executives for Prym Fashion Americas. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/223801-12",
+    "pass": 3
+   },
+   {
+    "quote": "PRYM Aerospace - 2026 Company Profile, Team, Funding ... - TracxnPrym Group - Overview, News & Similar companies | ZoomInfo.comPrym - Crunchbase Company Profile & Funding — Oct 16, 2026 · PRYM Aerospace is a seed company based in Mumbai (India), founded in 2024 by Dhanashri Yogesh Mandhani. It operates as a Provides of unmanned aerial vehicle solutions for various industries. PRYM Aerospace has ra",
+    "url": "https://tracxn.com/d/companies/prym-aerospace/__Yb0n3hWY3Ljk4fyrvFIvg64l3pINi_xEUm0oMNlWdIw",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "GLOBAL SOFTWARE, INC. CASE STUDY",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This case study of Prym Consumer USA is based on a September 2016 survey",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A data warehouse solution",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing, sales, purchasing, projects, etc.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prym and Hygraph Case Study | Hygraph",
+    "url": "https://hygraph.com/case-studies/prym-case-study",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "輪針のはなし6 (プリム (Prym)）｜もだかる Apr 7, 2025 · 久しぶりの輪針のはなしの更新。 まだまだ紹介しきれないほどの輪針を所持しているが必要とされなくても 自分の整理も兼ねて綴っていこうと思う。その過程で誰かの役に立てばそれもいいかなと思い順番にマガジンにまとめることにした。 プリム(Prym) エルゴノミック しずくの形の針先 段差 ...",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "輪針のはなし6(プリム(Prym)）｜もだかる",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   },
+   {
+    "quote": "まだまだ紹介しきれないほどの輪針を所持しているが必要とされなくても",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   },
+   {
+    "quote": "自分の整理も兼ねて綴っていこうと思う。その過程で誰かの役に立てばそれもいいかなと思い順番にマガジンにまとめることにした。",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   },
+   {
+    "quote": "段差はあるがまあまあ継ぎ目も引っかかり少なめ",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   },
+   {
+    "quote": "柔らかいと言ってももちろんフニャフニャというわけではなく",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   },
+   {
+    "quote": "針の表面もカサカサした感じでツルツルしていないので糸が滑りすぎることはない。",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   },
+   {
+    "quote": "雫型でこれが意外や意外！糸がすくいやすい。",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   },
+   {
+    "quote": "しなる感じが反面、使っているうちに針にクセがついて少し針が曲がってくるのが難点かな。若干弧を描くような感じになってきた。竹の針でも使っているうち品ってくることはよくあることなので、ギュウギュウに力を込めて編むクセがある方は注意が必要かな。",
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "prym (@PrinnaThundres) / X PostsPosts RepliesReplies RepostsReposts MediaMedia Pinned prym @PrinnaThundres Nov 1 WE DOING IT AGAIN Art review part 2 with @ameriile , @iRavenstarz and @Sorasaura . art of us the rules like last time but also If you have like normal art too you can do that all art welcomed DECEMBER 12 IS THE DAY SO WE WILL SEE YA THERE references In the ...",
+    "url": "https://x.com/PrinnaThundres",
+    "pass": 3
+   },
+   {
+    "quote": "Prym (@Pryminite) / X Prym’s posts @Pryminite hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/Pryminite",
+    "pass": 3
+   },
+   {
+    "quote": "Blair Mercer (@Mercer_PRYM) / X USAF Vet Functional Genomics Practitioner Founder & CEO of PRYM Wellness and Naturally PRYM",
+    "url": "https://x.com/Mercer_PRYM",
+    "pass": 3
+   },
+   {
+    "quote": "PRYM (@prymwrld) / Posts / X Jan 5, 2025 · Hello @Lagosdsva, @PoliceNG, a man posted bogus job vancacies, collected personal details of the applicants, asked them to send pictures of themselves in short skirts and turned an interview into a Sexting ritual. Is this ethical? #SurvivingDavidOnyemaizu",
+    "url": "https://x.com/prymwrld",
+    "pass": 3
+   },
+   {
+    "quote": "prime (@prym_) / X Posts Posts RepliesReplies RepostsReposts MediaMedia Pinned prime @prym_ Feb 14, 2022 Replying to @Jujutsu_Kaisen_ Maki Zenin my besto waifu<33",
+    "url": "https://x.com/Prym_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Prym | Stolberg - FacebookPrym | Stolberg - FacebookPRYM Brunch & Bar | Bangkok - FacebookPrym - FacebookPrym Americas | Spartanburg SC - FacebookPRYM HR Dept. - FacebookPRYMWear - Facebook Sep 11, 2025 · Prym, Stolberg. 24,855 likes · 19 talking about this. Innovative and international! The oldest industrial family business in Germany has written an economi Nov 26, 2026 · Prym, Stolberg. 24,834 f",
+    "url": "https://www.facebook.com/PrymGlobal/",
+    "pass": 3
+   },
+   {
+    "quote": "Prym | Stolberg - FacebookPRYM Brunch & Bar | Bangkok - FacebookPrym - FacebookPrym Americas | Spartanburg SC - FacebookPRYM HR Dept. - FacebookPRYMWear - Facebook Nov 26, 2026 · Prym, Stolberg. 24,834 followers · 4 talking about this. Innovativ & international! Das älteste industrielle Familienunternehmen Deutschlands schreibt Wirtschaftsgeschichte voller Innovationen. Nov 5, 2026 · PRYM Brunch &",
+    "url": "https://www.facebook.com/PrymDE/",
+    "pass": 3
+   },
+   {
+    "quote": "PRYM Brunch & Bar | Bangkok - FacebookPrym - FacebookPrym Americas | Spartanburg SC - FacebookPRYM HR Dept. - FacebookPRYMWear - Facebook Nov 5, 2026 · PRYM Brunch & Bar , Bangkok. 6,274 followers · 76 talking about this · 1,490 were here. Si Phraya’s hideaway | Western comfort food 8AM – 11PM | Pet-friendly MRT Samyan, Exit 1 | Parking at... Sep 23, 2020 · Prym Jun 7, 2020 ☁️ If I told you I was ",
+    "url": "https://www.facebook.com/prymbrunchandbar/",
+    "pass": 3
+   },
+   {
+    "quote": "Prym - Facebook Sep 23, 2020 · Prym Jun 7, 2020 ☁️ If I told you I was living my dreams, you’d say I’m sleep walking. ☁️ • • • ☁️ Quarantine Dreams ☁️ • • • Link in Bio🤞🏾 Prym Jun 4, 2020 ☁️Quarantine Dreams☁️ • • Spotify Stream Live Link in Bio • • •#QuarantineDreams#spotify#AMG ...",
+    "url": "https://www.facebook.com/PrymOfficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.prym.com/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://prymjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prymjapan.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/prym.japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nanairokeito.com/collections/nanairo-prym",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%A2%E3%83%AA%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prymjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prymjapan.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/prym.japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/global-software-inc/case-study/prym-consumer-usa-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/prym-consumer",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://hygraph.com/case-studies/prym-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Prym",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/prime-mining",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/162491-50",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/223801-12",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/modakal/n/nc19557db55cc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/PrinnaThundres",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Pryminite",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Mercer_PRYM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/prymwrld",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PrymGlobal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PrymDE/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/prymbrunchandbar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PrymOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Prym_",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Prym 日本 導入",
+   "results": [
+    "https://prymjapan.com/",
+    "https://prymjapan.com/about",
+    "https://www.instagram.com/prym.japan/",
+    "https://www.nanairokeito.com/collections/nanairo-prym",
+    "https://hobby.or.jp/memberdetail/552/",
+    "https://www.nippon-chuko.co.jp/chuko-blog/2023-09-02-14959/",
+    "https://www.nanairokeito.com/collections/nanairo-prym/編み物用品"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Prym 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/フィリップモリス",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Prym Japan",
+   "results": [
+    "https://prymjapan.com/",
+    "https://prymjapan.com/products",
+    "https://www.instagram.com/prym.japan/",
+    "https://www.prym.com/en/",
+    "https://www.amazon.co.jp/stores/Prymプリムドイツ/page/10D4781B-0251-4063-B4AF-6BFC45E253A2",
+    "https://www.prym-fashion.com/en/locations/",
+    "https://www.clix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Prym manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/global-software-inc/case-study/prym-consumer-usa-customer-case-study",
+    "https://www.casestudies.com/customer/prym-consumer",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/global-software-inc_prym-consumer-usa_118043.pdf",
+    "https://hygraph.com/case-studies/prym-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/information-builders_prym-consumer_43953.pdf",
+    "https://www.abeam.com/vn/en/case_study/scs098/",
+    "https://grexpro.com/case-study/prym-inc/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Prym white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Prym founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Prym",
+    "https://acquirezy.com/organization/prime-mining",
+    "https://pitchbook.com/profiles/company/162491-50",
+    "https://pitchbook.com/profiles/company/223801-12",
+    "https://tracxn.com/d/companies/prym-aerospace/__Yb0n3hWY3Ljk4fyrvFIvg64l3pINi_xEUm0oMNlWdIw",
+    "https://www.zoominfo.com/c/prym-group/114590685",
+    "https://www.crunchbase.com/organization/william-prym"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Prym",
+   "results": [
+    "https://note.com/modakal/n/nc19557db55cc",
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Prym",
+   "results": [
+    "https://x.com/PrinnaThundres",
+    "https://x.com/Pryminite",
+    "https://x.com/Mercer_PRYM",
+    "https://x.com/prymwrld",
+    "https://x.com/prymwrld/status/2119747435320742189",
+    "https://x.com/prymofthecrypt/status/2075111263236182393",
+    "https://x.com/PrinnaThundres/status/2127184701576097825"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Prym",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Prym",
+   "results": [
+    "https://www.facebook.com/PrymGlobal/",
+    "https://www.facebook.com/PrymDE/",
+    "https://www.facebook.com/prymbrunchandbar/",
+    "https://www.facebook.com/PrymOfficial/",
+    "https://www.facebook.com/PrymAmericas/",
+    "https://www.facebook.com/PRYMhiring/",
+    "https://www.facebook.com/PRYMWEAR/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Prym note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://www.reuters.com/jp/markets/japan/7THF7L2JVFO7FPKNHBV6W6SYAU-2026-04-23/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Prym X 投稿",
+   "results": [
+    "https://x.com/Prym_",
+    "https://journals.aps.org/prx/authors",
+    "https://www.prym.com/en/",
+    "https://www.prym.com/en/happiness-is-handmade/collections-themes/prym-x-fabpatch",
+    "https://x.com/prympymx",
+    "https://www.youtube.com/@prymx6405",
+    "https://www.youtube.com/watch?v=hM7cxiYE_iw"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

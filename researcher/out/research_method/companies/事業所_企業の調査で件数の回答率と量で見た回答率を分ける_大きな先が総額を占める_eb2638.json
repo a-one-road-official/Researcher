@@ -8,149 +8,147 @@
  ],
  "context": "失敗・落とし穴",
  "kind": "market",
- "researched_at": "2026-12-03T02:49:47.500467+00:00",
+ "researched_at": "2026-12-05T20:36:43.291032+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "See the ARM guidance paper “Addressing Nonresponse and Nonresponse Bias Issues In",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "See the ARM guidance paper Addressing Nonresponse and Nonresponse Bias Issues in",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "guideline requires a nonresponse bias analysis be conducted for surveys with a URR of",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "percent) and still produce biased estimates (Peytcheva and Groves, 2009) , particularly if",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Where RNˆ is the unbiased estimate of the frame population obtained from R respondents",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "used in the URR and Nˆ is an unbiased estimate of the frame population siz e during the",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "where RXˆ is the unbiased estimate obtained from units that responded to the survey with",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates.",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Risk of Nonresponse Bias. Public Opinion Quarterly, 76 (3), pp. 555-575.",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Miriam Rosenthal, and Justin Z. Smith in the cited nonresponse bias studies. This report is released to inform",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "collection, data review), or of the potential level of nonresponse bias (Peytcheva and",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Both numerator and denominator cases are weighted by “unbiased” weights, which",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "extracted from a larger cited nonresponse bias analysis study. Both studies were mandated",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "context of a nonresponse bias analysis study.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Many programs will also conduct nonresponse bias analyses, which at a minimum",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates. Journal",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Rosenthal, M. and Davie, J. (2008). Nonresponse Bias Analysis for the Quarterly Services",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Smith, J.Z. and Thompson, K.J. (2009). Nonresponse Bias Study for the Annual Capital",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "As noted in the Sample Design section, data for establishments included in the nonmail stratum were estimated using information obtained from the administrative records of the IRS and SSA; and were included in the published ASM estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Difference Estimate = Census value + weight (Current value - Census value)",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Difference Estimate = weight(Current value) + (1-weight)Census value",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Estimates for the capital expenditures variables were not generated using the difference estimator because the year-to-year correlations were considerably weaker. The standard linear estimator was used for these variables.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Corresponding estimates for the mail and nonmail components were combined to produce the estimates included in this publication.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The Census Bureau recommends that individuals using these estimates incorporate sampling error information into their analyses, as this could affect the conclusions drawn from the estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "An inference that the comparable, complete-survey result would be within the indicated ranges would be correct in approximately the relative frequencies shown. Those proportions, therefore, may be interpreted as defining the confidence that the estimates from a particular sample would differ from complete-coverage results by as much as one, two, or three standard errors, respectively.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The sample estimate and an estimate of its standard error allow us to construct interval estimates with prescribed confidence that the interval includes the average result of all possible samples with the same size and design. To illustrate, if all possible samples were surveyed under essentially the same conditions, and an estimate and its standard error were calculated from each sample, then:",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "1. Approximately 68 percent of the intervals from one standard error below the estimate to one standard error above the estimate would include the average estimate derived from all possible samples.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "2. Approximately 90 percent of the intervals from 1.645 standard errors below the estimate to 1.645 standard errors above the estimate would include the average estimate derived from all possible samples.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "In the example above, the margin of error (MOE) associated with the 90 percent confidence interval is the product of 1.645 and the estimated standard error.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "For example, the Number of Employees for Dog and Cat Food Manufacturing for 2018 was estimated by the",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to be 23,995, with an estimated RSE of 1%. Multiplying 23,995 by 1/100 produces an estimated SE of 240 employees. The lower bound of the confidence interval is 23,995 - 1.645*240 = 23,600 employees, and the upper bound of the confidence interval is 23.995 + 1.645*240 = 24,390 employees. Therefore, we are 90% confident that the Number of Employees for Dog and Cat Food Manufacturing for 2018 for the",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "is in the interval [23,600, 24,390], if this sampling process were repeated many times. It is important to note that the standard error and the relative standard error only measure sampling error. They do not measure any systematic nonsampling error in the estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The Census Bureau recommends that individuals using these estimates factor in this information when assessing their analyses of these data, as nonsampling error could affect the conclusions drawn from the estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Of the estimated 4.9 million for-profit companies with at least one employee, one-quarter introduced an innovation during 2017–19",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Estimates are produced from sums of weighted data (reported or imputed). Exceptions are described in detail in the annual reports containing detailed statistical tables.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Estimates of sampling errors associated with the detailed statistical tables will be available by request.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Some estimates from the 2021 ABS may not be directly comparable to prior ABS results due to changes in survey methodology. Sources of possible incomparability include changes to questionnaire wording and instructions, changes to data editing and tabulation, and changes to imputation and nonresponse adjustments.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "For a given published estimate, TQNR, defined as 100% minus TQRR, is calculated for each tabulation cell from the ABS, except for cells that contain count or ratio estimates. TQNR measures the combined effect of the procedures used to handle unit and item nonresponse on the weighted ABS estimate. Detailed imputation rates are available on request from the survey manager.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The estimates produced from the ABS are subject to both sampling and nonsampling errors.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Aggregate R&D estimates",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Annual Business Survey aggregate R&D estimates, by questionnaire reference and by employment size, for companies with 1–9 employees in selected industries: 2020",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "The total quantity response rate (TQRR) is defined as the percentage of the estimated",
     "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
@@ -650,7 +648,135 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "The ABS is the primary source of information on research and development among for-profit businesses operating in the United States with one to nine employees. The ABS also collects data on innovation, technology, intellectual property, and financing from U.S.-based companies of all sizes.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "times of the year , which makes them less likely to respond . Other factors such as filing",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "requirements (e.g., tax filings) may also contribute to the lower response. Although this",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "annual reports, trade association statistics, or Securities and Exchange Commission filings.",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2020/data/assets/pdf/1505446.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Administrative data is the primary source of alternative source data for the Economic",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2020/data/assets/pdf/1505446.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "gov/indicator/qss/qsstecdoc.pdf.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "The first step of the data editing process was classification. To assign a valid kind-of-business or industry classification code to the establishment, computer programs subjected the respondents’ responses to pre-specified items of a series of data edit programs. The specific items used for classification depended on the census report forms and included:",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The primary methods for imputing missing basic data items (such as receipts, sales, payroll, and employment) were:",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ASM estimates are benchmarked to the Economic Censuses by setting the ASM annual estimates equal to the census benchmarks in census years. The procedure then minimizes revisions to the original ASM estimates for years between the census benchmark years. The benchmarking methodology is as follows.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "benchmarking methodology is an iterative procedure that attempts to minimize revisions to the year-to-year change while adjusting the annual levels, by finding a local minimum for the following function f and two constraints.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://www.census.gov/programs-surveys/economic-census/technical-documentation/methodology/disclosure.html",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Some estimates from the 2021 ABS may not be directly comparable to prior ABS results due to changes in survey methodology. Sources of possible incomparability include changes to questionnaire wording and instructions, changes to data editing and tabulation, and changes to imputation and nonresponse adjustments.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". For additional information about the application process, including how to initiate a project, please contact the administrator at the primary site where the research will be conducted. Per the Federal Cybersecurity Enhancement Act of 2015, the data are protected from cybersecurity risks through screening of the systems that transmit the data.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Data Collection and Processing Methods",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Changes in imputation methods",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Changes in collection methods",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Business process includes the following: (1) methods for producing goods or providing services, (2) distribution and logistics, (3) marketing and sales, (4) information and communication systems, (5) administration and management activities, and (6) product and business process development (including activities to identify, develop, or adapt products or a firm’s processes).",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". A method of disclosure avoidance in which values are perturbed prior to tabulation by applying a random noise multiplier to the magnitude data, such as the sales and receipts for all firms. Disclosure protection is accomplished in a manner that causes the vast majority of cell values to be perturbed by, at most, a few percentage points.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "creation of new software based on known methods and applications;",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Mathematical and statistical techniques were provided by the Economic Statistical Methods Division under the direction of James Hunt, Assistant Division Chief. This work was performed under the supervision of Roberta Kurec, assisted by Sandra Peterson, and Dhanapati Khatiwoda, with staff support from Taylor Beebe, Alexandra Abzún Cadenas, Charles Champion, and Daniel Cordes.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "For additional information about this survey or the methodology, contact",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "staff members must consult with an appropriate staff member in Applied Research and Methods",
     "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
@@ -976,39 +1102,37 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "times of the year , which makes them less likely to respond . Other factors such as filing",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "requirements (e.g., tax filings) may also contribute to the lower response. Although this",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "annual reports, trade association statistics, or Securities and Exchange Commission filings.",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2020/data/assets/pdf/1505446.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Administrative data is the primary source of alternative source data for the Economic",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2020/data/assets/pdf/1505446.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "gov/indicator/qss/qsstecdoc.pdf.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "実例": [
+   {
+    "quote": "In the example above, the margin of error (MOE) associated with the 90 percent confidence interval is the product of 1.645 and the estimated standard error.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "For example, the Number of Employees for Dog and Cat Food Manufacturing for 2018 was estimated by the",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "8,000 with receipts above the stratum cutoff. (Note that payroll cutoffs are applied first so cases above both cutoffs appear in payroll count.)",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The remaining 254,000 noncertainty cases were selected using the systematic stratified random sample selection. The maximum sample weight was 40.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Use of touchscreens/ kiosks for customer interface (examples: self-checkout, self-check-in, touchscreen ordering) technology, by industry: 2020",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "constructed units. Examples of survey units for different economic programs include",
     "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
@@ -1459,6 +1583,146 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "See the ARM guidance paper “Addressing Nonresponse and Nonresponse Bias Issues In",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "See the ARM guidance paper Addressing Nonresponse and Nonresponse Bias Issues in",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "guideline requires a nonresponse bias analysis be conducted for surveys with a URR of",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "percent) and still produce biased estimates (Peytcheva and Groves, 2009) , particularly if",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Where RNˆ is the unbiased estimate of the frame population obtained from R respondents",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "used in the URR and Nˆ is an unbiased estimate of the frame population siz e during the",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "where RXˆ is the unbiased estimate obtained from units that responded to the survey with",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates.",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Risk of Nonresponse Bias. Public Opinion Quarterly, 76 (3), pp. 555-575.",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Miriam Rosenthal, and Justin Z. Smith in the cited nonresponse bias studies. This report is released to inform",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "collection, data review), or of the potential level of nonresponse bias (Peytcheva and",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Both numerator and denominator cases are weighted by “unbiased” weights, which",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "extracted from a larger cited nonresponse bias analysis study. Both studies were mandated",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "context of a nonresponse bias analysis study.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Many programs will also conduct nonresponse bias analyses, which at a minimum",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates. Journal",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Rosenthal, M. and Davie, J. (2008). Nonresponse Bias Analysis for the Quarterly Services",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Smith, J.Z. and Thompson, K.J. (2009). Nonresponse Bias Study for the Annual Capital",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
@@ -1480,17 +1744,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n509e3f985875",
+    "url": "https://note.com/bizgram/n/n9a587c22ec50",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/super_camel626/n/n86233583bb09",
+    "url": "https://note.com/yu_motobucho/n/n4da98a9d775b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/ndd5d58104076",
+    "url": "https://note.com/reading_monkey/n/n6f7508910f9f",
     "status": "ok",
     "method": "http"
    },
@@ -1530,11 +1794,6 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.synergy-marketing.co.jp/blog/research/survey-return-rate/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.intage.co.jp/gallery/research-kotsu-4/",
     "status": "ok",
     "method": "http"
@@ -1553,6 +1812,11 @@
     "url": "https://tayori.com/blog/how-to-make-survey/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.rinya.maff.go.jp/j/sanson/attach/pdf/tamenteki_kako-65.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.zenkyo.or.jp/chosa/docs/houkoku_2021-3.pdf",
@@ -1575,14 +1839,19 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.super.or.jp/wp/wp-content/uploads/2018/02/hakusho2018-0304.pdf",
+    "url": "https://www.stat.go.jp/dstart/case/pdf/r5/r5_case.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/dstart/case/pdf/r5/r5_case.pdf",
+    "url": "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
@@ -1590,29 +1859,24 @@
     "method": "pdf"
    },
    {
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.bls.gov/osmr/response-rates/",
+    "url": "https://www.oecd.org/en/publications/oslo-manual-2018_9789264304604-en/full-report/component-16.html",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://unstats.un.org/unsd/methods/statorg/Workshops/Yangon/Session4_Surveys_Cornish_Paper.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://aapor.org/response-rates/",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.surveypractice.org/article/144976-handling-drop-points-in-surveys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www2.census.gov/programs-surveys/wholesale/technical-documentation/methodology/awts/2021_awts_response_rate.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -1623,19 +1887,19 @@
     "https://note.com/humble_crane7701/n/n917c11401561",
     "https://note.com/uchita_success/n/nfc53d1ef5f81",
     "https://note.com/reading_monkey/n/n4ceeb562d9dd",
-    "https://note.com/kagawatomo/n/n509e3f985875",
-    "https://note.com/super_camel626/n/n86233583bb09",
-    "https://note.com/kagawatomo/n/ndd5d58104076",
-    "https://note.com/watasato_11oq/n/na39391b8ecbe",
-    "https://note.com/kagawatomo/n/n6b59f02f6c38",
     "https://note.com/bizgram/n/n9a587c22ec50",
-    "https://note.com/kagawatomo/n/nab03732233e5"
+    "https://note.com/yu_motobucho/n/n4da98a9d775b",
+    "https://note.com/reading_monkey/n/n6f7508910f9f",
+    "https://note.com/super_camel626/n/n86233583bb09",
+    "https://note.com/kagawatomo/n/n41abb6bcd142",
+    "https://note.com/watasato_11oq/n/na39391b8ecbe",
+    "https://note.com/yuru_business/n/n66bb9ee0b867"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） note",
@@ -1662,17 +1926,17 @@
    "results": [
     "https://surveroid.jp/mr-journal/survey_design/nWDvw",
     "https://www.mhlw.go.jp/content/12200000/000525973.pdf",
-    "https://www.synergy-marketing.co.jp/blog/research/survey-return-rate/",
     "https://www.intage.co.jp/gallery/research-kotsu-4/",
     "https://www.marketing-literacy.org/blog/key-points-research/",
     "https://sairu.co.jp/method/17428/",
     "https://insight.rakuten.co.jp/knowledge/column/column029/",
     "https://tayori.com/blog/how-to-make-survey/",
     "https://www.rinya.maff.go.jp/j/sanson/attach/pdf/tamenteki_kako-65.pdf",
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
+    "https://csrda.iss.u-tokyo.ac.jp/rps/RPS042.pdf",
+    "https://www.e-stat.go.jp/statistics/00200551"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1681,18 +1945,18 @@
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） 事例",
    "results": [
     "https://www.soumu.go.jp/main_content/000626568.pdf",
-    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
-    "https://www.mhlw.go.jp/content/12200000/000525973.pdf",
     "https://www.zenkyo.or.jp/chosa/docs/houkoku_2021-3.pdf",
     "https://www.bousai.go.jp/kyoiku/kigyou/pdf/chosa_240424.pdf",
     "https://www.meti.go.jp/policy/economy/keiei_innovation/keizaihousei/corporategovernance/R5_itakuhoukokusho.pdf",
+    "https://www.mhlw.go.jp/content/12200000/000525973.pdf",
     "https://www.maff.go.jp/j/shokusan/ryutu/attach/pdf/R2kekka-17.pdf",
-    "https://www.super.or.jp/wp/wp-content/uploads/2018/02/hakusho2018-0304.pdf",
     "https://www.stat.go.jp/dstart/case/pdf/r5/r5_case.pdf",
+    "https://www.chisou.go.jp/sousei/resas/pdf/170726_sangyorenkanhyou.pdf",
+    "https://www.super.or.jp/wp/wp-content/uploads/2018/02/hakusho2018-0304.pdf",
     "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1700,19 +1964,19 @@
   {
    "query": "business survey unit response rate vs quantity response rate imputation share large units",
    "results": [
+    "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
-    "https://www.bls.gov/osmr/response-rates/",
-    "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "https://unstats.un.org/unsd/methods/statorg/Workshops/Yangon/Session4_Surveys_Cornish_Paper.pdf",
+    "https://www.oecd.org/en/publications/oslo-manual-2018_9789264304604-en/full-report/component-16.html",
+    "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "https://www.surveypractice.org/article/144976-handling-drop-points-in-surveys",
+    "https://www2.census.gov/programs-surveys/wholesale/technical-documentation/methodology/awts/2021_awts_response_rate.pdf",
+    "https://methods.sagepub.com/ency/edvol/encyclopedia-of-survey-research-methods/chpt/response-rates",
+    "https://www.bls.gov/brs/methods/2022-technical-notes.htm",
     "https://aapor.org/response-rates/",
-    "https://aspe.hhs.gov/sites/default/files/private/pdf/255531/Decliningresponserates.pdf",
-    "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2384218/",
-    "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf"
+    "https://www.researchgate.net/publication/289815340_Response_Rates_in_Business_Surveys_Going_Beyond_the_Usual_Performance_Measure"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -1725,14 +1989,14 @@
     "https://note.com/epolicy_actvst/n/nca89858e3caf",
     "https://note.com/hirokimiyano/n/ndaf6aa1f25ec",
     "https://note.com/chusanren_000/n/nff876fabbd66",
-    "https://note.com/aoyamacpa/n/n61ae30204e43",
-    "https://note.com/quick_koala7217/n/nb6a4b64883ae",
-    "https://note.com/yajirushi_works/n/n93360ad7b5b2",
-    "https://note.com/iqoys/n/n2eba1c790118",
-    "https://note.com/kabuya66/n/ndf57038ee494"
+    "https://note.com/epolicy_actvst/n/n6ec5be693f3f",
+    "https://note.com/kabuya66/n/ndf57038ee494",
+    "https://note.com/zz08/n/nd6ec9df79282",
+    "https://note.com/humble_fowl4938/n/n092c3ef7530a",
+    "https://note.com/yajirushi_works/n/n93360ad7b5b2"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1742,14 +2006,14 @@
    "results": [
     "https://x.com/dancehakase/article/2062140638658011472",
     "https://x.com/TSR_NEWS/status/2125053045264502877",
-    "https://x.com/WorldBankTokyo",
+    "https://x.com/mizuho_ird",
+    "https://x.com/biz_arts1",
     "https://x.com/zakiryo1533/status/2082474221050232846",
     "https://x.com/okayokay0214/status/2090236763600207922",
-    "https://x.com/2okutameo/status/2126515844822028674",
+    "https://x.com/bluebank_inc",
     "https://x.com/luigi_jpn/article/2091082601054523816",
-    "https://x.com/kitaku_tokyo",
-    "https://x.com/speeda_ub",
-    "https://x.com/bluebank_inc"
+    "https://x.com/aiesg_pr",
+    "https://x.com/jnet21_smrj"
    ],
    "engines": [
     "ddgs:bing",
@@ -1760,19 +2024,19 @@
   {
    "query": "site:linkedin.com 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）",
    "results": [
+    "https://jp.linkedin.com/pulse/numbers-every-rainmaking-partner-should-know-practice-gillman-g0egf?tl=ja",
+    "https://jp.linkedin.com/pulse/analyst-relations-roi-cracking-code-measuring-value-robin-schaffer-jgojc?tl=ja",
+    "https://jp.linkedin.com/pulse/should-research-billable-overhead-b-sanborn-zf1oe?tl=ja",
+    "https://jp.linkedin.com/pulse/esg-global-survey-2023-charting-institutional-investors-quick-qzrif?tl=ja",
     "https://www.linkedin.com/showcase/cdh-japan/",
-    "https://jp.linkedin.com/pulse/evolve-capital-partners-attends-iti-heres-what-we-saw-evolvecapital-zjnvc?tl=ja",
-    "https://www.linkedin.com/posts/raquel-villaca%C3%B1a-b229056_futureofwork-workrelationshipindex-aiunlocksourhumanpotential-activity-7515991131344711680--TMe",
-    "https://www.linkedin.com/in/takuya-katayama-35b04614",
+    "https://jp.linkedin.com/in/chie-ikegawa-1ba765b/ja",
+    "https://www.linkedin.com/posts/joanne-k-chun_aiinhealthcare-drugdevelopment-aicd3-activity-7447302670102450176-xj5T",
+    "https://jp.linkedin.com/posts/ianwilliams6_2023%E5%B9%B4%E6%97%A5%E8%B1%AA%E6%8A%95%E8%B3%87%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E7%B9%81%E6%A0%84%E3%81%AE%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC-activity-7185438908694847489-jvok",
     "https://jp.linkedin.com/pulse/sustainable-procurement-scope-3-emissions-strategic-data-driven-jhmzf?tl=ja",
-    "https://jp.linkedin.com/pulse/ode-restraint-lessons-from-tim-cook-legacy-apple-aswath-damodaran-mz8bc?tl=ja",
-    "https://www.linkedin.com/posts/yuta-inada-73b6a8317_decarbontokyo2026-japancdrcoalition-cdr-activity-7528020787987959808-gCPQ",
-    "https://jp.linkedin.com/pulse/vc-jargon-technical-terms-chris-harvey?tl=ja",
-    "https://jp.linkedin.com/pulse/from-winged-pink-unicorns-exits-2021-banner-year-silvia-mah-phd-mba?tl=ja",
-    "https://jp.linkedin.com/in/takenori-miyamoto-836a758"
+    "https://jp.linkedin.com/pulse/vc-jargon-technical-terms-chris-harvey?tl=ja"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1780,19 +2044,19 @@
   {
    "query": "site:facebook.com 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）",
    "results": [
+    "https://www.facebook.com/preftokushima.kouhou/videos/%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%B8-%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%B5%8C%E6%B8%88%E3%82%BB%E3%83%B3%E3%82%B5%E3%82%B9%E6%B4%BB%E5%8B%95%E8%AA%BF%E6%9F%BB%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-4%E6%9C%88%E3%81%AB%E9%83%B5%E9%80%81%E3%81%97%E3%81%9F%E5%B0%81%E7%AD%92%E7%B7%91%E8%89%B2%E3%81%AB%E3%81%A6%E5%9B%9E%E7%AD%94%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E4%BA%8B%E6%A5%AD%E6%89%80%E5%8F%8A%E3%81%B3%E6%96%B0%E8%A8%AD%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%AB%E3%81%AF%E5%BE%B3%E5%B3%B6%E7%9C%8C%E7%9F%A5%E4%BA%8B%E3%81%8C%E4%BB%BB%E5%91%BD%E3%81%97%E3%81%9F%E8%AA%BF/2085916612362371/",
     "https://www.facebook.com/tokyocci/videos/%EF%BC%92%E6%9C%88%E5%88%86%E6%97%A9%E6%9C%9F%E6%99%AF%E6%B0%97%E8%A6%B3%E6%B8%AC%E8%AA%BF%E6%9F%BBlobo%E8%AA%BF%E6%9F%BB%E5%85%AC%E8%A1%A8%E6%A5%AD%E6%B3%81di%E3%81%AF%E5%89%8D%E6%9C%88%E3%81%8B%E3%82%8911%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AE168%E3%81%A8%E8%A8%AD%E5%82%99%E6%8A%95%E8%B3%87%E9%9C%80%E8%A6%81%E3%81%8C%E3%81%91%E3%82%93%E5%BC%95%E3%81%973%E3%81%8B%E6%9C%88%E3%81%B6%E3%82%8A%E3%81%AB%E6%94%B9%E5%96%84%E5%85%88%E8%A1%8C%E3%81%8D%E3%81%AF%E4%BB%8A%E6%9C%88%E3%81%8B%E3%82%8932%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%81%AE136%E3%81%A8/1974030980131262/",
+    "https://www.facebook.com/hiroshima.npoc/posts/%E8%AA%BF%E6%9F%BB%E5%8D%94%E5%8A%9B%E3%81%AE%E3%81%8A%E9%A1%98%E3%81%84-%E8%B3%87%E9%87%91%E3%81%AE%E8%B3%AA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%AA%BF%E6%9F%BB-npo%E3%81%A8%E8%B3%87%E9%87%91%E6%8F%90%E4%BE%9B%E8%80%85%E3%81%AE%E3%82%88%E3%82%8A%E3%82%88%E3%81%84%E9%96%A2%E4%BF%82%E3%82%92%E3%82%81%E3%81%96%E3%81%97%E3%81%A6-%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%83%99%E3%83%BC%E3%82%B9%E3%83%89%E3%83%95%E3%82%A3%E3%83%A9%E3%83%B3%E3%82%BD%E3%83%AD%E3%83%94%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3tbp-j%E3%81%8A%E3%82%88%E3%81%B3%E7%89%B9%E5%AE%9A%E9%9D%9E%E5%96%B6/1325240096456554/",
+    "https://www.facebook.com/jimi.hanako/photos/28728796573450556/",
+    "https://www.facebook.com/JBIC.Japan/videos/%EF%BC%91%E5%88%86%E5%8B%95%E7%94%BB%E3%81%A7%E5%88%86%E3%81%8B%E3%82%8B%E5%BA%83%E5%A0%B1%E8%AA%8C-jbic-today%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%8C%E9%80%B2%E5%87%BA%E3%81%97%E3%81%9F%E3%81%84%E5%9B%BD-top10-%E6%B5%B7%E5%A4%96%E6%8A%95%E8%B3%87%E3%82%A2%E3%83%B3%E3%82%B1%E3%83%BC%E3%83%88%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E7%89%B9%E9%9B%86/928901609015687/",
+    "https://www.facebook.com/hitachienergy.global/videos/%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%82%92%E5%8F%96%E3%82%8A%E5%B7%BB%E3%81%8F%E7%92%B0%E5%A2%83%E3%81%8C%E5%A4%A7%E3%81%8D%E3%81%8F%E5%A4%89%E5%8C%96%E3%81%99%E3%82%8B%E3%81%AA%E3%81%8B%E6%97%A5%E6%9C%AC%E3%81%A7%E3%82%82%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88epm%E3%81%B8%E3%81%AE%E3%83%8B%E3%83%BC%E3%82%BA%E3%81%8C%E9%AB%98%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E3%82%B0%E3%83%AA%E3%83%83%E3%83%89%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9/941163002002494/",
     "https://www.facebook.com/camarajaponesapy/posts/%E3%83%91%E3%83%A9%E3%82%B0%E3%82%A2%E3%82%A4%E3%81%A7%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8C%E6%80%A5%E5%A2%971%E6%97%A5%E5%B9%B3%E5%9D%8738%E7%A4%BE%E3%81%AB19%E6%9C%88%E3%81%AE%E8%A8%AD%E7%AB%8B%E4%BB%B6%E6%95%B0%E3%81%AF1%E4%B8%87356%E7%A4%BE%E5%89%8D%E5%B9%B4%E6%AF%9441%E5%A2%97abc-%E3%82%B3%E3%83%AD%E3%83%BC%E3%83%AB%E7%B4%99%E6%8A%84%E8%A8%B3-%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8B%99%E6%AD%B3%E5%85%A5%E5%BA%81dnit%E3%81%AB%E3%82%88%E3%82%8B%E3%81%A82026%E5%B9%B41%E6%9C%88%E3%81%8B%E3%82%899%E6%9C%88/1585716950250068/",
-    "https://www.facebook.com/JBIC.Japan/posts/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E3%81%AE%E6%B4%8B%E4%B8%8A%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB%E4%BA%8B%E6%A5%AD2%E4%BB%B6%E3%81%AB%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%B3%E3%82%B9-%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E6%94%BF%E5%BA%9C%E3%81%AF2030%E5%B9%B4%E3%81%AE%E7%B7%8F%E7%99%BA%E9%9B%BB%E9%9B%BB%E5%8A%9B%E9%87%8F%E3%81%AB%E5%8D%A0%E3%82%81%E3%82%8B%E5%86%8D%E7%94%9F%E5%8F%AF%E8%83%BD%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AE%E5%89%B2%E5%90%88%E3%82%92%E5%B0%91%E3%81%AA%E3%81%8F%E3%81%A8%E3%82%8240%E3%81%BE%E3%81%A7/701021492067282/",
-    "https://www.facebook.com/japan.marketing.academy/posts/%E7%AC%AC1%E5%9B%9E%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E4%BC%9A%E6%9D%B1%E4%BA%AC%E3%81%AE%E5%8F%82%E5%8A%A0%E5%8B%9F%E9%9B%86%E3%83%86%E3%83%BC%E3%83%9E%E6%97%A5%E6%9C%AC%E3%81%AE%E7%B9%8A%E7%B6%AD%E5%B7%A5%E6%A5%AD%E4%BC%81%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%96%B0%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%A8%E6%96%B0%E5%B8%82%E5%A0%B4%E9%96%8B%E6%8B%93%E3%81%AB%E8%A6%8B%E3%82%8B%E6%88%90%E9%95%B7%E6%88%A6%E7%95%A5-%E3%82%B3%E3%83%BC%E3%83%AB%E5%A4%A9%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B9%E3%83%91%E3%83%B3%E4%B9%85%E7%95%99%E7%B1%B3%E7%B5%A3%E3%82%92%E4%BE%8B%E3%81%AB/741981951290587/?locale=bs_BA",
-    "https://www.facebook.com/groups/634327701659823/posts/1678644783894771/",
-    "https://www.facebook.com/toshihito.kumagai/posts/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E4%BA%88%E7%AE%97%E6%A1%88%E3%81%AE%E6%A6%82%E8%AA%AC%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%96%B0%E5%B9%B4%E5%BA%A6%E4%BA%88%E7%AE%97%E6%A1%88%E3%82%92%E7%B7%A8%E6%88%90%E3%81%97%E3%81%A6%E3%81%AE%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%BE%E3%81%99%E6%A6%82%E8%A6%81%E3%81%A7%E3%82%82%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%9F%E3%81%A8%E3%81%8A%E3%82%8A%E3%82%B3%E3%83%AD%E3%83%8A%E7%A6%8D%E3%81%AB%E3%82%88%E3%82%8A%E7%A8%8E%E5%8F%8E%E3%81%8C%E5%A4%A7%E5%B9%85%E3%81%AB%E6%B8%9B%E5%B0%91%E3%81%97%E3%81%A9%E3%81%AE%E8%87%AA/3785726131496867/",
-    "https://www.facebook.com/ymogi/posts/%E5%A4%A7%E7%B5%B1%E9%A0%98%E3%81%8C21%E6%99%82%E9%96%93%E3%81%AE%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%B9-%E5%9B%BD%E6%B0%91%E3%81%8C%E8%B2%A7%E3%81%97%E3%81%84%E3%81%AE%E3%81%AB%E6%94%BF%E5%BA%9C%E3%81%8C%E8%A3%95%E7%A6%8F%E3%81%A7%E3%81%82%E3%81%A3%E3%81%A6%E3%81%AF%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84/10247349776983985/",
-    "https://www.facebook.com/masaaki.kikuchi/",
-    "https://www.facebook.com/photo.php?fbid=1506260971644161&set=a.303466415256962&type=3",
-    "https://www.facebook.com/ymogi/posts/%E9%80%9F%E5%A0%B1%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B8%E3%83%BC%E5%B7%9E%E3%81%A7387kg853lb%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%9E%E3%82%B0%E3%83%AD%E3%81%8C%E9%87%A3%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88%E3%82%BF%E3%82%A4%E3%83%A050%E5%88%86%E3%83%AD%E3%83%83%E3%83%89%E3%81%AFmogi%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%81%AEmonstertuna71%E3%81%A7%E3%81%99/10247372271266328/"
+    "https://www.facebook.com/KPMG.JP/videos/%E4%BC%81%E6%A5%AD%E4%BE%A1%E5%80%A4%E3%81%AF%E5%B9%B3%E5%B8%B8%E6%99%82%E3%81%AB%E6%B1%BA%E3%81%BE%E3%82%8B-%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%82%B9%E3%83%88%E6%99%82%E4%BB%A3%E3%81%AE%E3%82%B9%E3%83%88%E3%83%A9%E3%83%86%E3%82%B8%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC-fb-%E6%9C%AC%E5%AF%BE%E8%AB%87%E3%81%A7%E3%81%AF%E8%BF%91%E5%B9%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%82%B9%E3%83%88/1671401740877169/",
+    "https://www.facebook.com/ReadyCrew/posts/1000%E5%84%84%E5%86%86%E5%A4%A7%E8%A7%A3%E5%89%96%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88-%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%AC%E3%83%87%E3%82%A3%E3%82%AF%E3%83%AB%E3%81%AB%E5%AF%84%E3%81%9B%E3%82%89%E3%82%8C%E3%81%9F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%E3%81%AE%E5%86%85%E8%A8%B3%E3%82%92%E6%A1%88%E4%BB%B6%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E6%A5%AD%E7%95%8C%E4%BA%88%E7%AE%97%E5%B8%AF%E6%8B%85%E5%BD%93%E9%83%A8%E7%BD%B2%E3%81%AE4%E3%81%A4%E3%81%AE%E5%88%87%E3%82%8A%E5%8F%A3%E3%81%A7%E3%83%87%E3%83%BC/1261865755949173/",
+    "https://www.facebook.com/photo.php?fbid=1928264441810316&set=a.708906277079478&type=3"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1821,18 +2085,18 @@
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） X 投稿",
    "results": [
     "https://corp.neo-m.jp/column/marketing-research_151_enquete-response-rate-up",
-    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
     "https://webtan.impress.co.jp/e/2008/05/16/3080",
-    "https://www.nttcoms.com/service/mobileweb/column/20211117/",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
     "https://jp.surveymonkey.com/curiosity/how-many-people-do-i-need-to-take-my-survey/",
-    "https://tayori.com/blog/survey-rate-tips/",
-    "https://www.macromill.com/service/column/entry-080/",
-    "https://cc.cyber-u.ac.jp/column/10276/",
+    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/PDF/2025gaiyou.pdf",
+    "https://www.nttcoms.com/service/mobileweb/column/20211117/",
+    "https://juas.or.jp/cms/media/2025/04/JUAS_IT2025.pdf",
     "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "https://tayori.com/blog/survey-rate-tips/",
     "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1840,359 +2104,299 @@
   {
    "query": "business survey unit response rate vs quantity response rate imputation share large units site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/data-science-approaches-quality-from-raw-dataset-yair-rajwan-ms-dsc",
-    "https://www.linkedin.com/in/chen-yang-nyu",
-    "https://www.linkedin.com/in/ianwkennedy",
-    "https://www.linkedin.com/in/17s-sonnynguyen",
-    "https://www.linkedin.com/in/seth-carter-a84695146",
-    "https://www.linkedin.com/in/isabella-jiang-45a3b0283",
-    "https://www.linkedin.com/in/chamodh-kaveen-perera-2018159a",
-    "https://www.linkedin.com/in/hammed-olayinka-254886158",
-    "https://www.linkedin.com/in/harshal-amin",
-    "https://www.linkedin.com/in/alex-farach"
+    "https://www.linkedin.com/pulse/quality-over-quantity-rethinking-employee-survey-response-mark-bewick-xbzfe",
+    "https://www.linkedin.com/top-content/project-management/research-implementation-challenges/challenges-in-restoring-survey-response-rates/",
+    "https://www.linkedin.com/top-content/customer-experience/effective-customer-experience-surveys/survey-response-rate-optimization/",
+    "https://www.linkedin.com/pulse/what-typical-employee-survey-response-rate-how-do-i-increase-bye",
+    "https://www.linkedin.com/posts/clootrack_customerexperience-voc-surveyanalytics-activity-7368987410459815936-quxq",
+    "https://www.linkedin.com/posts/r-dats-consulting_experimental-evidence-on-response-rates-and-activity-7493438696046850048-Ycfh",
+    "https://www.linkedin.com/posts/clootrack_feedbackanalytics-industrybenchmark-voiceofcustomer-activity-7369346028317110274-cWgD",
+    "https://www.linkedin.com/pulse/stop-blaming-low-response-rates-start-fixing-survey-fatigue-abdulla-eyhmf",
+    "https://www.linkedin.com/top-content/communication/guidelines-for-effective-surveys/response-rate-impact-on-survey-accuracy/",
+    "https://www.linkedin.com/pulse/whats-good-survey-response-rate-amelia-kohm-x2eoc"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {},
  "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "See the ARM guidance paper “Addressing Nonresponse and Nonresponse Bias Issues In",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "See the ARM guidance paper Addressing Nonresponse and Nonresponse Bias Issues in",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   }
-  ],
   "突き合わせ・推定": [
    {
-    "quote": "The total quantity response rate (TQRR) is defined as the percentage of the estimated",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "As noted in the Sample Design section, data for establishments included in the nonmail stratum were estimated using information obtained from the administrative records of the IRS and SSA; and were included in the published ASM estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "item-level indicator of the “quality” of each estimate. In contrast to the URR, these weighted",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "Difference Estimate = Census value + weight (Current value - Census value)",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "the TQRR for a particular estimate, it is necessary to determine the source of the final tabulated",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "Difference Estimate = weight(Current value) + (1-weight)Census value",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "An estimate with a coefficient of variation (CV) greater than 30 percent, with a total quantity",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "Estimates for the capital expenditures variables were not generated using the difference estimator because the year-to-year correlations were considerably weaker. The standard linear estimator was used for these variables.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "suppressed from publication, unless the estimate has consistently been published for prior",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "Corresponding estimates for the mail and nonmail components were combined to produce the estimates included in this publication.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "years and the CV and TQRR are acceptably close to the thresholds. A suppressed estimate and",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "The Census Bureau recommends that individuals using these estimates incorporate sampling error information into their analyses, as this could affect the conclusions drawn from the estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "An inference that the comparable, complete-survey result would be within the indicated ranges would be correct in approximately the relative frequencies shown. Those proportions, therefore, may be interpreted as defining the confidence that the estimates from a particular sample would differ from complete-coverage results by as much as one, two, or three standard errors, respectively.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "quantity response rate or the total quantity response rate for surveys that primarily estimate dollar",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "The sample estimate and an estimate of its standard error allow us to construct interval estimates with prescribed confidence that the interval includes the average result of all possible samples with the same size and design. To illustrate, if all possible samples were surveyed under essentially the same conditions, and an estimate and its standard error were calculated from each sample, then:",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "estimate the response rate and the size of the survey population.1 Job team analysts and staff",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "1. Approximately 68 percent of the intervals from one standard error below the estimate to one standard error above the estimate would include the average estimate derived from all possible samples.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "1 On the basis of such information, the estimate of the population size and nonresponse may then be adjusted",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "2. Approximately 90 percent of the intervals from 1.645 standard errors below the estimate to 1.645 standard errors above the estimate would include the average estimate derived from all possible samples.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "In the example above, the margin of error (MOE) associated with the 90 percent confidence interval is the product of 1.645 and the estimated standard error.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "E = estimated proportion of cases of unknown eligibility that are eligible",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "For example, the Number of Employees for Dog and Cat Food Manufacturing for 2018 was estimated by the",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "to be 23,995, with an estimated RSE of 1%. Multiplying 23,995 by 1/100 produces an estimated SE of 240 employees. The lower bound of the confidence interval is 23,995 - 1.645*240 = 23,600 employees, and the upper bound of the confidence interval is 23.995 + 1.645*240 = 24,390 employees. Therefore, we are 90% confident that the Number of Employees for Dog and Cat Food Manufacturing for 2018 for the",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "noncontacts may provide a satisfactory estimate of the percentage of out-of-scope elements.",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "is in the interval [23,600, 24,390], if this sampling process were repeated many times. It is important to note that the standard error and the relative standard error only measure sampling error. They do not measure any systematic nonsampling error in the estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "of elements that can be expected to be out of scope. The basis for the estimate should be",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "The Census Bureau recommends that individuals using these estimates factor in this information when assessing their analyses of these data, as nonsampling error could affect the conclusions drawn from the estimates.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "explicitly stated and detailed. It may consist of either separate estimates for the subcomponents",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "Of the estimated 4.9 million for-profit companies with at least one employee, one-quarter introduced an innovation during 2017–19",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "basis of all estimates should be indicated.",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "Estimates are produced from sums of weighted data (reported or imputed). Exceptions are described in detail in the annual reports containing detailed statistical tables.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "the estimates the survey makes.7 For example, if the survey is to estimate the total dollar",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "Estimates of sampling errors associated with the detailed statistical tables will be available by request.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "large dollar volume of such loans is more important to the quality of the estimate than",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "Some estimates from the 2021 ABS may not be directly comparable to prior ABS results due to changes in survey methodology. Sources of possible incomparability include changes to questionnaire wording and instructions, changes to data editing and tabulation, and changes to imputation and nonresponse adjustments.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "A Quantity Response Rate (QRR) for a survey item t reflects the proportion of the estimated",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "For a given published estimate, TQNR, defined as 100% minus TQRR, is calculated for each tabulation cell from the ABS, except for cells that contain count or ratio estimates. TQNR measures the combined effect of the procedures used to handle unit and item nonresponse on the weighted ABS estimate. Detailed imputation rates are available on request from the survey manager.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "uses special studies that follow-up the unknown cases to estimate eligibility status in similar studies. A",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "The estimates produced from the ABS are subject to both sampling and nonsampling errors.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Aggregate R&D estimates",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Annual Business Survey aggregate R&D estimates, by questionnaire reference and by employment size, for companies with 1–9 employees in selected industries: 2020",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "The ABS is the primary source of information on research and development among for-profit businesses operating in the United States with one to nine employees. The ABS also collects data on innovation, technology, intellectual property, and financing from U.S.-based companies of all sizes.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "staff members must consult with an appropriate staff member in Applied Research and Methods",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "The first step of the data editing process was classification. To assign a valid kind-of-business or industry classification code to the establishment, computer programs subjected the respondents’ responses to pre-specified items of a series of data edit programs. The specific items used for classification depended on the census report forms and included:",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "for which data are not collected from every item surveyed. The paper discusses how to calculate",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "The primary methods for imputing missing basic data items (such as receipts, sales, payroll, and employment) were:",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "with staff from Applied Research and Methods (ARM) or other specialists to consider potential",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "ASM estimates are benchmarked to the Economic Censuses by setting the ASM annual estimates equal to the census benchmarks in census years. The procedure then minimizes revisions to the original ASM estimates for years between the census benchmark years. The benchmarking methodology is as follows.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "from ARM typically consider the options and their implications and jointly decide how to define",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "benchmarking methodology is an iterative procedure that attempts to minimize revisions to the year-to-year change while adjusting the annual levels, by finding a local minimum for the following function f and two constraints.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "and identify out-of-scope elements. Steps such as the following are typically taken to identify the",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "https://www.census.gov/programs-surveys/economic-census/technical-documentation/methodology/disclosure.html",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "cases this information might be included in the report’s objectives, scope, and methodology",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "Some estimates from the 2021 ABS may not be directly comparable to prior ABS results due to changes in survey methodology. Sources of possible incomparability include changes to questionnaire wording and instructions, changes to data editing and tabulation, and changes to imputation and nonresponse adjustments.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "The report should describe the steps that were taken to evaluate the response rate and the risk of",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": ". For additional information about the application process, including how to initiate a project, please contact the administrator at the primary site where the research will be conducted. Per the Federal Cybersecurity Enhancement Act of 2015, the data are protected from cybersecurity risks through screening of the systems that transmit the data.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "quote": "Data Collection and Processing Methods",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Changes in imputation methods",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Changes in collection methods",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Business process includes the following: (1) methods for producing goods or providing services, (2) distribution and logistics, (3) marketing and sales, (4) information and communication systems, (5) administration and management activities, and (6) product and business process development (including activities to identify, develop, or adapt products or a firm’s processes).",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ". A method of disclosure avoidance in which values are perturbed prior to tabulation by applying a random noise multiplier to the magnitude data, such as the sales and receipts for all firms. Disclosure protection is accomplished in a manner that causes the vast majority of cell values to be perturbed by, at most, a few percentage points.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "creation of new software based on known methods and applications;",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Mathematical and statistical techniques were provided by the Economic Statistical Methods Division under the direction of James Hunt, Assistant Division Chief. This work was performed under the supervision of Roberta Kurec, assisted by Sandra Peterson, and Dhanapati Khatiwoda, with staff support from Taylor Beebe, Alexandra Abzún Cadenas, Charles Champion, and Daniel Cordes.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "For additional information about this survey or the methodology, contact",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "実例": [
    {
-    "quote": "constructed units. Examples of survey units for different economic programs include",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "In the example above, the margin of error (MOE) associated with the 90 percent confidence interval is the product of 1.645 and the estimated standard error.",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "or other entity type. For example, a large, diverse company in a company-based collection may",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "For example, the Number of Employees for Dog and Cat Food Manufacturing for 2018 was estimated by the",
+    "url": "https://www.census.gov/programs-surveys/asm/technical-documentation/methodology.html",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "A tabulation unit houses the data used for estimation (or tabulation, in the case of a census).",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "8,000 with receipts above the stratum cutoff. (Note that payroll cutoffs are applied first so cases above both cutoffs appear in payroll count.)",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "reporting unit operates. In this case, the tabulation unit represents a portion of a survey unit.",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "The remaining 254,000 noncertainty cases were selected using the systematic stratified random sample selection. The maximum sample weight was 40.",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "For example, an annual program might collect data on the prior year’s business activity; the",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "quote": "Use of touchscreens/ kiosks for customer interface (examples: self-checkout, self-check-in, touchscreen ordering) technology, by industry: 2020",
+    "url": "https://ncses.nsf.gov/surveys/annual-business-survey/2021",
     "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "acceptability, and reporting and documenting response rates. Examples are provided for Tables",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "A “usable response” may mean different things in different survey applications. For example,",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "only partially completed questionnaires. For example, criteria might be: more than half of all",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "The survey process itself can also help identify out-of-scope elements. For example, we may",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "example, if membership in the survey population depends on the operation of a business at a",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "cases this information might be included in the report’s objectives, scope, and methodology",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "example, response rates could be reported by strata in separate columns if they differ",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "For calculating survey response rates, survey cases can be divided into four main groups:",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "2. eligible cases that are not interviewed (nonrespondents),",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "3. cases of unknown eligibility, and",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "4. cases that are not eligible.",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "E = estimated proportion of cases of unknown eligibility that are eligible",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "(refusal and break-off plus noncontacts plus others) plus all cases of unknown eligibility",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
-   },
-   {
-    "quote": "share of eligible cases that make up the unknown cases, and one should not select a proportion",
-    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T22:04:20.743611+00:00"
 }

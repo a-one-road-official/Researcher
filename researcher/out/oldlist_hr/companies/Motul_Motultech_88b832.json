@@ -1,0 +1,535 @@
+{
+ "name": "Motul & Motultech",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T21:21:56.251400+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MotulTech - LinkedIn MotulTech | 3,609 followers on LinkedIn. MotulTech - division of Motul Group - develops, blends and sells top tier industrial lubricants for metalworking and machinery maintenance.",
+    "url": "https://www.linkedin.com/company/motultech",
+    "pass": 3
+   },
+   {
+    "quote": "Responsable support technique ventes MotulTech H/F chez MOTUL ... 3 days ago · Découvrez qui MOTUL a recruté pour ce poste MotulTech recrute son ou sa Responsable support technique ventes !!! MotulTech est l’entité 100% dédiée aux industriels, avec une offre de service et de lubrifiants de process ou de maintenance pour des secteurs tels que : Automobile, Aéronautique, Mécanique générale ou Sidéru",
+    "url": "https://fr.linkedin.com/jobs/view/responsable-support-technique-ventes-motultech-h-f-at-motul-4496922148",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Motul - FacebookMotul Tech - FacebookMotul USA - FacebookTECNM - Motul | Motul - FacebookMotulTech Industrial Lubricants - FacebookOriginal By Motul - FacebookA short 3D animation movie to explain in a simple but highly ... Nov 25, 2026 · Behind every move, every defended line and every lap at the limit: an engine running at full intensity, protected by Motul. That's what co-creating performance m",
+    "url": "https://www.facebook.com/motul/",
+    "pass": 3
+   },
+   {
+    "quote": "Motul USA - FacebookTECNM - Motul | Motul - FacebookMotulTech Industrial Lubricants - FacebookOriginal By Motul - FacebookA short 3D animation movie to explain in a simple but highly ... Motul USA. 12,888 followers · 53 talking about this. Official Facebook page for Motul USA. Follow us on Instagram, Twitter, Tik Tok, Threads @motulusa Nov 24, 2026 · El Instituto Tecnológico Superior de Motul invi",
+    "url": "https://www.facebook.com/motulusa/",
+    "pass": 3
+   },
+   {
+    "quote": "TECNM - Motul | Motul - FacebookMotulTech Industrial Lubricants - FacebookOriginal By Motul - FacebookA short 3D animation movie to explain in a simple but highly ... Nov 24, 2026 · El Instituto Tecnológico Superior de Motul invita a toda su comunidad estudiantil a participar en el 5.º Foro Estudiantil de Ingeniería, un espacio para compartir ideas, presentar proyectos y demostrar el talento, la c",
+    "url": "https://www.facebook.com/tecmotul/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/ja-JP/news/motul-enhanced-track-and-trace-product-authenticity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://motultechasia.com/ja-jp/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000013.000162565.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motultech.com/en/home",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/en-US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://motultechasia.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/ja-JP/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motul.com/ja-JP/page/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/motul",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.esker.com/resources/case-studies/motul/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/kyan/case-study/motul-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://motultechasia.com/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.motul.com/en-IN",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/motul-profile_b5c236b8f42e0e8f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/motul",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motultech.com/en/company",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/motul-usa-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/motultech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/jobs/view/responsable-support-technique-ventes-motultech-h-f-at-motul-4496922148",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/motul/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/motulusa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tecmotul/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Motul & Motultech",
+   "results": [
+    "https://www.motultech.com/en/home",
+    "https://www.motultech.com/en/applications",
+    "https://www.motul.com/en-US",
+    "https://www.motul.com/corporate/our-know-how",
+    "https://motultech.bg/en",
+    "https://motultechasia.com/",
+    "https://motultechasia.com/page-en/bio-sourced-machining-lubricants"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Motul & Motultech",
+   "results": [
+    "https://motultechasia.com/ja-jp/about-us",
+    "https://www.motultech.com/en/services",
+    "https://motultech.bg/en",
+    "https://www.motultech.com/en/company",
+    "https://www.motul.com/corporate/en",
+    "https://www.motul.com/",
+    "https://motultechasia.com/ja-jp/about-us-motul"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech 株式会社",
+   "results": [
+    "https://www.motultech.com/en/company",
+    "https://www.motul.com/en-US",
+    "https://www.motul.com/",
+    "https://motultechasia.com/ja-jp/about-us",
+    "https://motultechasia.com/ja-jp/about-us-motul",
+    "https://www.motultech.com/en/company/quality",
+    "https://motultech.bg/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｍｏｔｕｌ　＆　Ｍｏｔｕｌｔｅｃｈ",
+   "results": [
+    "https://www.motultech.com/en/home",
+    "https://www.motul.com/en-US",
+    "https://motultechasia.com/",
+    "https://www.motul.com/corporate/our-know-how",
+    "https://motultech.bg/en",
+    "https://www.motultech.com/en/applications",
+    "https://www.baraldi.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul&Motultech",
+   "results": [
+    "https://www.motultech.com/en/home",
+    "https://www.motul.com/en-US",
+    "https://www.motultech.com/en/applications",
+    "https://www.motul.com/en-IN/page/motultech",
+    "https://motultech.bg/en",
+    "https://motultechasia.com/",
+    "https://motultechasia.com/page-en/bio-sourced-machining-lubricants"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/モチュール",
+    "https://motultechasia.com/ja-jp",
+    "https://motultechasia.com/ja-jp/about-us",
+    "https://www.motul.com/ja-JP/page/company-overview",
+    "https://www.motultech.com/en/company",
+    "https://www.motultech.com/asia/en/contacts",
+    "https://www.motul.com/ja-JP",
+    "https://www.motul.com/ja-JP/products",
+    "https://www.motultech.com/en/home"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Motul & Motultech 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/モチュール",
+    "https://www.motul.com/ja-JP/products",
+    "https://motultechasia.com/ja-jp",
+    "https://motultechasia.com/ja-jp/about-us",
+    "http://oil-select.motul.co.jp/",
+    "https://www.motultech.com/en/home",
+    "https://www.motul.com/ja-JP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech K.K.",
+   "results": [
+    "https://www.motultech.com/en/home",
+    "https://www.motul.com/en-US",
+    "https://www.motul.com/corporate/our-know-how",
+    "https://motultech.bg/en",
+    "https://www.motultech.com/en/company/quality",
+    "https://motultechasia.com/about-us",
+    "https://motultechasia.com/",
+    "https://www.motultech.com/en/company",
+    "https://www.motul.com/corporate/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Motul & Motultech 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/モチュール",
+    "https://www.motul.com/ja-JP/news/motul-enhanced-track-and-trace-product-authenticity",
+    "https://motultechasia.com/ja-jp/about-us",
+    "https://prtimes.jp/main/html/rd/p/000000013.000162565.html",
+    "https://motultechasia.com/ja-jp",
+    "https://news.webike.net/parts-gears/604187/",
+    "https://www.motul.com/ja-JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://www.motultech.com/en/home",
+    "https://www.motul.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "http://oil-select.motul.co.jp/Product/",
+    "https://www.baraldi.com/en/who-we-are/company"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/モチュール",
+    "https://motultechasia.com/ja-jp",
+    "https://www.motul.com/ja-JP/products",
+    "https://www.motul.com/ja-JP/page/company-overview",
+    "https://motultechasia.com/ja-jp/about-us",
+    "https://www.motultech.com/en/home",
+    "https://www.motultech.com/en/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/motul",
+    "https://www.esker.com/resources/case-studies/motul/",
+    "https://www.casestudies.com/company/kyan/case-study/motul-customer-case-study",
+    "https://motultechasia.com/success-stories",
+    "https://www.esker.com/resources/customer-story/motul/",
+    "https://www.motultech.com/en/company",
+    "https://www.scutum-group.com/us/customer-case-motul"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.motul.com/en-IN",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/motul-profile_b5c236b8f42e0e8f",
+    "https://www.crunchbase.com/organization/motul",
+    "https://www.motultech.com/en/company",
+    "https://prospeo.io/c/motul-usa-revenue",
+    "https://www.motul.com/en-US/information/corporate_culture",
+    "https://www.cbinsights.com/company/motul/financials",
+    "https://rocketreach.co/motultech-profile_b5d0e59bf42e421b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Motul & Motultech",
+   "results": [
+    "https://note.com/zfjapan/n/n4c82601b5439",
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/mounting_p/n/nf67b085fd09c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Motul & Motultech",
+   "results": [
+    "https://x.com/motul",
+    "https://x.com/Flyin18T/status/2123072295086293202",
+    "https://x.com/Motul_India",
+    "https://x.com/Motul_uk",
+    "https://about.x.com/en",
+    "https://x.com/MotoGP/status/1809105925925445877",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/MOTULJapan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Motul & Motultech",
+   "results": [
+    "https://www.linkedin.com/company/motultech",
+    "https://www.linkedin.com/company/motul",
+    "https://fr.linkedin.com/jobs/view/responsable-support-technique-ventes-motultech-h-f-at-motul-4496922148",
+    "https://sg.linkedin.com/company/motul-asia",
+    "https://www.linkedin.com/company/motul-aima/",
+    "https://www.linkedin.com/company/motul/jobs",
+    "https://vn.linkedin.com/company/motul-vietnam"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Motul & Motultech",
+   "results": [
+    "https://www.facebook.com/motul/",
+    "https://www.facebook.com/motul.tech.lubricants/about/",
+    "https://www.facebook.com/motulusa/",
+    "https://www.facebook.com/tecmotul/",
+    "https://www.facebook.com/motultech.industraillubes/",
+    "https://www.facebook.com/groups/MotulOriginal/",
+    "https://www.facebook.com/motul/videos/motultech-presentation/10154292362718701/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech note 社長",
+   "results": [
+    "https://www.motultech.com/en/company",
+    "https://www.motultech.com/en/company/quality",
+    "https://www.motul.com/corporate/our-know-how",
+    "https://www.motul.com/corporate/en",
+    "https://www.theofficialboard.com/org-chart/motul",
+    "https://www.linkedin.com/company/motul-asia",
+    "https://www.themachinist.in/interviews/4407157/leading-innovation-sustainability-excellence"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Motul & Motultech X 投稿",
+   "results": [
+    "https://x.com/motul",
+    "https://x.com/MOTULJapan",
+    "https://www.motul.com/zh-CN",
+    "https://www.motultech.com/en/home",
+    "https://www.youtube.com/@MotulTech",
+    "https://www.motultech.com/en/news",
+    "https://www.motul.com/ja-JP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）"
+ }
+}

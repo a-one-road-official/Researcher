@@ -1,0 +1,484 @@
+{
+ "name": "MİKSAN MOTOR SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T21:13:14.509299+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Committed to innovation, energy efficiency, and manufacturing excellence, Miksan Motor offers an extensive product portfolio that meets the highest quality standards. Today, the company is recognized as a trusted partner in both domestic and international markets, serving customers with dependable products and customer-focused solutions.",
+    "url": "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Founded in 1977, Miksan Motor has established itself as one of Türkiye's leading manufacturers of electric motors, delivering reliable, high-performance, and sustainable power solutions to a broad range of industrial sectors for more than 45 years.",
+    "url": "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Committed to innovation, energy efficiency, and manufacturing excellence, Miksan Motor offers an extensive product portfolio that meets the highest quality standards. Today, the company is recognized as a trusted partner in both domestic and international markets, serving customers with dependable products and customer-focused solutions.",
+    "url": "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MİKSAN MOTOR SAN. VE TİC. A.Ş. - maktekfuari.com — Founded in 1977, Miksan Motor has established itself as one of Türkiye's leading manufacturers of electric motors, delivering reliable, high-performance, and sustainable power solutions to a broad range of industrial sectors for more than 45 years.",
+    "url": "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ceyda mesut - Miksan Motor Sanayi ve Ticaret A.Ş. | LinkedInMERKEZ MOTOR MAKİNE SAN. TİC. A.Ş. - LinkedInBerkin Güven - Miksan Motor Sanayi ve Ticaret A.Ş. | LinkedInMİKSAN METAL YEDEK PARÇA İMALAT SAN. VE TİC. LTD. ŞTİ.Miksan Makina Kalıp ve Yedek Parça İmalat San. Dış.Tic.Ltd ... Deneyim: Miksan Motor Sanayi ve Ticaret A.Ş. · Eğitim: İstanbul Bilgi Üniversitesi · Konum: Türkiye · 387 bağlantı Li",
+    "url": "https://tr.linkedin.com/in/ceyda-mesut-a419aa105",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "status": "http_503",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miksanmotor.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miksanmotor.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miksanmotor.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "status": "http_503",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miksanmotor.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/miksanmotor",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.industryarena.com/miksan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foxit.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelsim.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/miksan-motor-sanayi-ve-ticaret-as%CC%A7/1335389350",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datanyze.com/companies/miksan-motor-sanayi-ve-ticaret-as/1335389350",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/miksan-motor-sanayi-ve-ticaret",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/miksan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/ceyda-mesut-a419aa105",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/products/1",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382287?stand=14B170",
+    "https://en.industryarena.com/miksan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MİKSAN MOTOR SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/products",
+    "https://en.industryarena.com/miksan",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382287?stand=14B170",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. 株式会社",
+   "results": [
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/about",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://en.industryarena.com/miksan",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382287?stand=14B170"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭİＫＳＡＮ　ＭＯＴＯＲ　ＳＡＮ．　ＶＥ　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/contact",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://kimuretir.com/en/company/miksan-motor-san-ve-tic-a-s",
+    "https://en.industryarena.com/miksan",
+    "https://tr.linkedin.com/company/miksanmotor"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSANMOTORSAN.VETİC.A.Ş.",
+   "results": [
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/products",
+    "https://en.industryarena.com/miksan",
+    "https://tr.linkedin.com/company/miksanmotor",
+    "https://www.otomotivsanayi.com/tr/firmalar/miksan-motor-sanayi-ve-ticaret-a-s",
+    "https://kimuretir.com/tr/company/miksan-motor-san-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/about",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://en.industryarena.com/miksan",
+    "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. 日本",
+   "results": [
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/products",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382287?stand=14B170",
+    "https://en.industryarena.com/miksan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. K.K.",
+   "results": [
+    "https://www.miksanmotor.com/",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://www.miksanmotor.com/about",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://en.industryarena.com/miksan",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382287?stand=14B170"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://www.miksanmotor.com/products",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://en.industryarena.com/miksan",
+    "https://archive.miksanmotor.com.tr/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+    "https://www.miksanmotor.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/about",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://en.industryarena.com/miksan",
+    "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/miksan-motor-san-ve-tic-as",
+    "https://www.miksanmotor.com/about",
+    "https://www.linkedin.com/company/miksanmotor",
+    "https://en.industryarena.com/miksan",
+    "https://www.importyeti.com/supplier/miksan-motor-san-tic",
+    "https://www.miksanmotor.com/",
+    "https://www.scribd.com/document/919365605/Pump-Catalog-En"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.foxit.com/partners/",
+    "https://whitelabelsim.com/",
+    "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://reseller.electude.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/miksan-motor-sanayi-ve-ticaret-aş/1335389350",
+    "https://www.datanyze.com/companies/miksan-motor-sanayi-ve-ticaret-as/1335389350",
+    "https://www.crunchbase.com/organization/miksan-motor-sanayi-ve-ticaret",
+    "https://en.industryarena.com/miksan",
+    "https://www.linkedin.com/company/miksanmotor",
+    "https://visitors.emo-hannover.de/exhibitor/miksan/068420",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MİKSAN MOTOR SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/trend",
+    "https://note.com/uq0820",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/inuro/n/n4c0e865e210f"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MİKSAN MOTOR SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/hashtag/miksanmotor",
+    "https://x.com/Miksan12345",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://jf.x.com/images/media-preview/2127350578632409105",
+    "https://x.com/TT_Motor",
+    "https://x.com/melikesma11"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MİKSAN MOTOR SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/miksanmotor",
+    "https://www.linkedin.com/company/miksan-makina",
+    "https://tr.linkedin.com/in/ceyda-mesut-a419aa105",
+    "https://www.linkedin.com/company/merkez-motor-maki̇ne-san-ti̇c-aş",
+    "https://tr.linkedin.com/in/berkinguven1",
+    "https://tr.linkedin.com/company/mi̇ksan-metal-yedek-parça-i̇malat-san-ve-ti̇c-ltd-şti̇",
+    "https://tr.linkedin.com/company/miksan-makina-kalıp-ve-yedek-parça-imalat-san.-dış.tic.ltd.şti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MİKSAN MOTOR SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/miksanmotor/",
+    "https://www.facebook.com/Miksan-Motor-Sanayi-ve-Ticaret-AŞ-104147359013140/",
+    "https://www.facebook.com/Miksan-Motor-AŞ-103439732743091/",
+    "https://www.facebook.com/Miksan-Motor-AŞ-100514208362310/",
+    "https://www.facebook.com/Miksan-Motor-Aş-328527104686983/",
+    "https://www.facebook.com/Miksan-Motor-sanayi-658540040927972/",
+    "https://www.facebook.com/miksanmotor/posts/yeni-pompa-kataloğumuz-yayınlandışimdi-kataloğumuzu-indirebilirsiniz-httpswwwmik/173704985238698/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. note 社長",
+   "results": [
+    "https://www.miksanmotor.com/contact",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382287?stand=14B170",
+    "https://en.industryarena.com/miksan",
+    "https://www.miksanmotor.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MİKSAN MOTOR SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.miksanmotor.com/products",
+    "https://www.dnb.com/business-directory/company-profiles.miksan_motor_sanayi_ve_ticaret_anonim_sirketi.ec40b0a36b70c80e7334e1e628a53f95.html",
+    "https://archive.miksanmotor.com.tr/index.php?lang=tr",
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://en.industryarena.com/miksan",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382287?stand=14B170",
+    "https://www.miksanmotor.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

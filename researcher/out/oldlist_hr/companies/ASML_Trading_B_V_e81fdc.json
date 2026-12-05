@@ -1,0 +1,548 @@
+{
+ "name": "ASML Trading B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T20:51:05.768723+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.asml.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/asml",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/exhibit81.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asml.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careerforum.net/ja/company_list/1743/company_detail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ASMLJP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://baike.baidu.com/ja/item/%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80ASML%E7%A4%BE/1127422",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.asml.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/0190272D:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/asml-to-expand-japan-workforce-to-aid-next-gen-chipmakers-rapidus-tsmc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/asml",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.asml.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ASMLUS/videos/manufacturing-at-asml-building-technology-that-powers-innovation/2374874229982273/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.triodos-im.com/articles/2019/case-study-asml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/en-US/case-study-asml/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asml.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/asml",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ASML",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-130000950.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ASML",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/ASML/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/bloombergbusiness/videos/shares-in-asml-europes-most-valuable-company-soared-to-the-highest-ever-after-th/1844390239546255/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.asml.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ASML Trading B.V.",
+   "results": [
+    "https://www.asml.com/en",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://www.creditsafe.com/business-index/en-gb/company/asml-trading-bv-nl04609055",
+    "https://en.wikipedia.org/wiki/ASML",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://finance.yahoo.com/quote/ASML.AS/",
+    "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=asml",
+    "https://www.cnn.com/markets/stocks/ASML",
+    "https://www.info-clipper.com/en/company/netherlands/asml-trading-bv.nld856cq2.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社ASML Trading B.V.",
+   "results": [
+    "https://www.asml.com/en",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://www.luxse.com/issuer/ASMLHolding/60125",
+    "https://www.linkedin.com/company/asml",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://www.oanda.com/eu-en/trading/shares-cfd/us/asml-holding",
+    "https://www.ig.com/en/shares/markets-shares/asml-holding-us-ASML-US",
+    "https://tradingeconomics.com/asml:na",
+    "https://en.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ASML Trading B.V. 株式会社",
+   "results": [
+    "https://www.asml.com/en",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://www.linkedin.com/company/asml",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://ja.wikipedia.org/wiki/ASML",
+    "https://www.reuters.com/jp/markets/companies/ASML.AS",
+    "https://www.asml.com/en/careers",
+    "https://tradingeconomics.com/asml:na",
+    "https://en.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＡＳＭＬ　Ｔｒａｄｉｎｇ　Ｂ．Ｖ．",
+   "results": [
+    "https://www.asml.com/en",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://www.marketwatch.com/investing/stock/asml",
+    "https://finance.yahoo.com/quote/ASML.AS/",
+    "https://www.bloomberg.com/profile/company/1065733D:NA",
+    "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=asml",
+    "https://www.benzinga.com/quote/ASML",
+    "https://en.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ASMLTradingB.V.",
+   "results": [
+    "https://rosenlegal.com/cases/asml-holding-n-v",
+    "https://www.ktmc.com/new-cases/asml-holding-nv/",
+    "https://bgandg.com/asml/",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://images.law.com/contrib/content/uploads/documents/403/26539/ASML-v.-XTAL.verdict-form.pdf",
+    "https://www.prnewswire.com/news-releases/asml-holding-nv-sued-for-securities-law-violations--investors-should-contact-the-gross-law-firm-for-more-information--asml-302341980.html",
+    "https://ca.finance.yahoo.com/quote/ASML/",
+    "https://www.nasdaq.com/market-activity/stocks/asml",
+    "https://robinhood.com/us/en/stocks/ASML/",
+    "https://en.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASML Trading B.V. Japan",
+   "results": [
+    "https://www.asml.com/en",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://www.sec.gov/Archives/edgar/data/937966/000093796619000007/exhibit81.htm",
+    "https://www.asml.com/en/careers/working-at-asml/japan",
+    "https://asia.nikkei.com/business/tech/semiconductors/asml-to-expand-japan-workforce-to-aid-next-gen-chipmakers-rapidus-tsmc",
+    "https://en.wikipedia.org/wiki/ASML",
+    "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=asml",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://ja.wikipedia.org/wiki/ASML",
+    "https://www.asml.com/ja-jp"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ASML Trading B.V. 日本",
+   "results": [
+    "https://www.asml.com/en",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://www.linkedin.com/company/asml",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/exhibit81.htm",
+    "https://tradingeconomics.com/asml:na",
+    "https://www.reuters.com/jp/markets/companies/ASML.AS",
+    "https://en.wikipedia.org/wiki/ASML",
+    "https://ja.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ASML Trading B.V. K.K.",
+   "results": [
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://robinhood.com/us/en/stocks/ASML/",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://www.nasdaq.com/market-activity/stocks/asml",
+    "https://www.morningstar.com/stocks/xnas/asml/quote",
+    "https://investor.asml.com/share-information",
+    "https://www.cnn.com/markets/stocks/ASML",
+    "https://www.ig.com/en/shares/markets-shares/asml-holding-us-ASML-US",
+    "https://en.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASML Trading B.V. 日本 導入",
+   "results": [
+    "https://www.asml.com/en",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://www.linkedin.com/company/asml",
+    "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/exhibit81.htm",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://note.com/asmljapan",
+    "https://careerforum.net/en/company_list/1743/company_detail/",
+    "https://finance.yahoo.com/quote/ASML.AS/",
+    "https://globaldeal.io/finder/ja/articles/japan-netherlands-semiconductor-equipment",
+    "https://ja.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASML Trading B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.asml.com/ja-jp",
+    "https://careerforum.net/ja/company_list/1743/company_detail/",
+    "https://www.facebook.com/ASMLJP/",
+    "https://baike.baidu.com/ja/item/%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80ASML%E7%A4%BE/1127422",
+    "https://www.jetro.go.jp/biznews/2026/08/c9583750f9bc166a.html",
+    "https://www.linkedin.com/company/tokyo-electron-device-ltd.",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000632.pdf",
+    "https://www.blackrock.com/jp/individual/ja/literature/prospectus/blkj-retail-blackrock-global-flexible-balance-fund-mokuromisho-seikyu-ja-jp.pdf",
+    "https://www.bizreach.jp/jobs/category/IC06/KW%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80/",
+    "https://mono.ipros.com/company/detail/2131449/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASML Trading B.V. Japan",
+   "results": [
+    "https://www.asml.com/en",
+    "https://www.bloomberg.com/profile/company/0190272D:JP",
+    "https://asia.nikkei.com/business/tech/semiconductors/asml-to-expand-japan-workforce-to-aid-next-gen-chipmakers-rapidus-tsmc",
+    "https://www.linkedin.com/company/asml",
+    "https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/exhibit81.htm",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://ourbrand.asml.com/m/44bf04d7ecacdbb6/original/asml-2025-public-country-by-country-report.pdf",
+    "https://en.wikipedia.org/wiki/ASML",
+    "https://ja.wikipedia.org/wiki/ASML",
+    "https://www.asml.com/ja-jp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ASML Trading B.V. manufacturing customer case study",
+   "results": [
+    "https://www.asml.com/en",
+    "https://www.facebook.com/ASMLUS/videos/manufacturing-at-asml-building-technology-that-powers-innovation/2374874229982273/",
+    "https://www.triodos-im.com/articles/2019/case-study-asml",
+    "https://resources.sw.siemens.com/en-US/case-study-asml/",
+    "https://zenodo.org/records/21841513",
+    "https://cloud.google.com/customers/asml",
+    "https://pulse.microsoft.com/en/transform-en/manufacturing-en/fa2-asml-redefining-customer-support-with-mixed-reality-technology/",
+    "https://www.investopedia.com/asml-7971466",
+    "https://journals.sagepub.com/doi/10.1177/00157325221127606",
+    "https://www.casestudies.com/company/siemens-plm/case-study/digital-manufacturing-tools-support-a-world-leader-in-a-growing-market"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ASML Trading B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.asml.com/en",
+    "https://www.linkedin.com/company/asml",
+    "https://en.wikipedia.org/wiki/ASML",
+    "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-130000950.html",
+    "https://www.semi.org/en/resources/member-directory/asml-netherlands-bv",
+    "https://www.sec.gov/Archives/edgar/data/937966/000093796619000007/exhibit81.htm",
+    "https://live.euronext.com/en/product/equities/NL0010273215-XAMS",
+    "https://www.youtube.com/watch?v=1JkzrR-hznE",
+    "https://www.asml.com/en/careers",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASML Trading B.V. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/ASML",
+    "https://finance.yahoo.com/quote/ASML/",
+    "https://www.facebook.com/bloombergbusiness/videos/shares-in-asml-europes-most-valuable-company-soared-to-the-highest-ever-after-th/1844390239546255/",
+    "https://www.asml.com/en",
+    "https://www.trueup.io/co/asml",
+    "https://sites.lsa.umich.edu/mje/2023/04/05/asml-the-little-known-source-of-the-worlds-technological-progress/",
+    "https://lightyear.com/en/stock/ASML:NASDAQ",
+    "https://startupfortune.com/asml-gives-nearly-every-worker-20000-euros-in-stock-to-keep-them-through-2030/",
+    "https://www.instagram.com/reel/DbZ8qdoEzEK/",
+    "https://stockanalysis.com/stocks/asml/revenue/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ASML Trading B.V.",
+   "results": [
+    "https://note.com/yamashantoushi/n/n5b2804efbc81",
+    "https://note.com/haru_analyst/n/nb16d3679b91b?hl=en",
+    "https://note.com/bloomo_economics/n/n23c34ce5da1c?hl=en",
+    "https://note.com/keioecon/n/n1ff92b67b026?hl=en",
+    "https://note.com/710723/n/n9d51d3ad8042",
+    "https://note.com/tek_teck/n/nef7fb072c2d3?hl=en",
+    "https://note.com/karlo_investor/n/nb6941d1a3d2e?hl=en",
+    "https://note.com/aki_first/n/na7d73eb066ba?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com ASML Trading B.V.",
+   "results": [
+    "https://x.com/search?q=%24ASML",
+    "https://x.com/qcapital2020/status/2127518218290102692",
+    "https://x.com/OptiverGlobal",
+    "https://x.com/FonTurkey/status/2128173188689367383",
+    "https://x.com/paddi_hansen",
+    "https://x.com/search?q=%24box",
+    "https://x.com/martinjancrum",
+    "https://x.com/April__Roach",
+    "https://x.com/qcapital2020",
+    "https://x.com/oanda_tms"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ASML Trading B.V.",
+   "results": [
+    "https://www.linkedin.com/company/asml",
+    "https://www.linkedin.com/company/asml-netherlands-b.v.",
+    "https://www.linkedin.com/company/asml/jobs",
+    "https://www.linkedin.com/posts/asml_asml-netherlands-bv-activity-7394359106217689088-HZZL",
+    "https://nl.linkedin.com/in/piotr-zajaczkowski-engd-9704b64",
+    "https://nl.linkedin.com/in/christophe-fouquet-asml",
+    "https://www.linkedin.com/in/markvuden",
+    "https://nl.linkedin.com/in/sangeet-sharma-53b0654b",
+    "https://om.linkedin.com/company/asml?trk=products_details_guest_organization_name",
+    "https://be.linkedin.com/in/ronald-van-gerwen-00b152152"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ASML Trading B.V.",
+   "results": [
+    "https://www.facebook.com/photo.php?fbid=10172947984945601&set=gm.24833148239642335&type=3",
+    "https://www.facebook.com/schwabnetwork/videos/asml-hit-another-record-high-ahead-of-earnings-trading-near-1468-per-share-as-of/26137598422532018/",
+    "https://www.facebook.com/ASMLUS/",
+    "https://www.facebook.com/fb-answers/asml-stock-market-reaction/",
+    "https://www.facebook.com/224998947566141",
+    "https://www.facebook.com/pages/ASML-Netherlands/111109415581851",
+    "https://www.facebook.com/pages/ASML/106164409419135",
+    "https://www.facebook.com/pages/ASML/231738563679019",
+    "https://www.facebook.com/caspercapitaltv/posts/elon-musk-just-called-asml-the-leading-company-in-europe-most-people-have-never/1058573400463129/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ASML Trading B.V. note 社長",
+   "results": [
+    "https://note.com/asmljapan/n/n623bc24f6204",
+    "https://note.com/startup_now0708/n/n4a2d24199acc",
+    "https://note.com/asmljapan/n/n3f05bcf29e60",
+    "https://note.com/ai_solution/n/nacd4a3bccdbc",
+    "https://note.com/asmljapan/n/n600a9a27d9f7",
+    "https://investor.asml.com/annual-reports/2025/ceo-message",
+    "https://note.com/asmljapan/n/nbe92f0710822",
+    "https://www.comparably.com/companies/asml/executive-team",
+    "https://note.com/kusuura/m/m3f63653ca524",
+    "https://en.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASML Trading B.V. X 投稿",
+   "results": [
+    "https://x.com/ASMLcompany",
+    "https://finance.yahoo.com/quote/ASML.AS/",
+    "https://stocktwits.com/symbol/ASML",
+    "https://www.tradingview.com/symbols/EURONEXT-ASML/",
+    "https://www.xtb.com/int/stocks/asml-nl",
+    "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm",
+    "https://www.reddit.com/r/ASML/comments/1uryo3n/asml/",
+    "https://www.facebook.com/ASMLJP/",
+    "https://www.reddit.com/r/ASML/",
+    "https://en.wikipedia.org/wiki/ASML"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

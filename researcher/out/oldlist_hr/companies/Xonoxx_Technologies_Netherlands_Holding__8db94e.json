@@ -1,0 +1,553 @@
+{
+ "name": "Xonoxx Technologies Netherlands Holding B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T21:10:27.036563+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "large energy projects for flexibility.",
+    "url": "https://xonoxx.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Zum Hauptinhalt springen",
+    "url": "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "pass": 3
+   },
+   {
+    "quote": "Kulturunterschiede & Sprache",
+    "url": "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "pass": 3
+   },
+   {
+    "quote": "EPR-Pflichten in den Niederlanden an Experten auslagern",
+    "url": "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "pass": 3
+   },
+   {
+    "quote": "35123 - Productie van elektriciteit uit waterkracht, biomassa en overige hernieuwbare bronnen",
+    "url": "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "pass": 3
+   },
+   {
+    "quote": "Handelsregister producten",
+    "url": "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "pass": 3
+   },
+   {
+    "quote": "Voor meer nieuws, start een proefabonnement.",
+    "url": "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Karriere bei der DNHK",
+    "url": "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "pass": 3
+   },
+   {
+    "quote": "Standaard jaarrekeningen",
+    "url": "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Schreiben Sie uns eine E-Mail!",
+    "url": "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Xonoxx Technologies Holding Bv 80557465 - datocapital.nlHome XONOX GmbH Interferometers, Transmission Spheres, MetrologyXonoxx Technologies Netherlands Holding B.V. - dnhk.orgXonoxx Technologies Westland B.V. :: Netherlands ... — Feb 11, 2025 · Reports, financial statements, director data and filing documents of Xonoxx Technologies Holding BV, in gustav Mahlerplein, 28 Gemeente Amsterdam,... Welco",
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xonoxx Technologies Netherlands Holding B.V. - dnhk.org — Personalberatung Rechtsberatung Steuerberatung Office Service Über uns Die Deutsch-Niederländische Handelskammer Kontakt Karriere bei der DNHK Geschichte Vorstand Premium Partner Kontakt E-Mail: info@dnhk.org Telefon: +31 (0)70 3114 100 Regionale Einstellungen German Netherlands Folgen Sie uns auf AGB Datenschutzerklärung Impressum © Copyri",
+    "url": "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "pass": 3
+   },
+   {
+    "quote": "Entity Details :: OpenCorporates — Free and open company data on Netherlands company Xonoxx Technologies Netherlands Holding B.V. (company number 80557465)",
+    "url": "https://opencorporates.com/companies/nl/80557465",
+    "pass": 3
+   },
+   {
+    "quote": "Xonoxx Technologies Holding Bv 80557465 - datocapital.nlXonoxx Technologies Westland B.V., Rotterdam, NetherlandsXonoxx Technologies Westland B.V. full company profile on ...Entity Details :: OpenCorporates — Feb 11, 2025 · Reports, financial statements, director data and filing documents of Xonoxx Technologies Holding BV, in gustav Mahlerplein, 28 Gemeente Amsterdam,... The development, realizati",
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xonoxx Technologies Holding Bv 80557465 - datocapital.nlXonoxx TechnologiesXonoxx Technologies BV 80600077 - datocapital.nlXonoxx Technologies Westland B.V. | Company.infoEntity Details :: OpenCorporatesXonoxx Technologies Goeree-Overflakkee B.V. | Company.infoXonoxx Technologies Westland B.V. :: Netherlands ... — Feb 11, 2025 · Reports, financial statements, director data and filing documents of ",
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://xonoxx.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opencorporates.com/companies/nl/80600077",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xonoxx.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opencorporates.com/companies/nl/80600077",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/xonoxx-technologies-westland-bv-nl05565145",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://xonoxx.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opencorporates.com/companies/nl/80600077",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mobile_virtual_network_operator",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://xonoxx.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datocapital.nl/companies/Xonoxx-Technologies-Bv.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V.",
+   "results": [
+    "https://xonoxx.com/",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://www.oozo.nl/bedrijven/rotterdam/rotterdam-centrum/cool/2108005/xonoxx-technologies-netherlands-holding-b-v",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Xonoxx Technologies Netherlands Holding B.V.",
+   "results": [
+    "https://xonoxx.com/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.oozo.nl/bedrijven/rotterdam/rotterdam-centrum/cool/2108005/xonoxx-technologies-netherlands-holding-b-v",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. 株式会社",
+   "results": [
+    "https://xonoxx.com/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Bv.html",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｘｏｎｏｘｘ　Ｔｅｃｈｎｏｌｏｇｉｅｓ　Ｎｅｔｈｅｒｌａｎｄｓ　Ｈｏｌｄｉｎｇ　Ｂ．Ｖ．",
+   "results": [
+    "https://xonoxx.com/",
+    "https://opencorporates.com/companies/nl/80557465",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://www.oozo.nl/bedrijven/rotterdam/rotterdam-centrum/cool/2108005/xonoxx-technologies-netherlands-holding-b-v",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.energystoragenl.nl/en/lid/xonoxx-technologies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "XonoxxTechnologiesNetherlandsHoldingB.V.",
+   "results": [
+    "https://xonoxx.com/",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.oozo.nl/bedrijven/rotterdam/rotterdam-centrum/cool/2108005/xonoxx-technologies-netherlands-holding-b-v",
+    "https://www.northdata.com/Xonoxx+Technologies+Westland+B·V·,+Rotterdam/KVK+80600077",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-rijnmond-b-v-rotterdam-80948901-000047278838"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. Japan",
+   "results": [
+    "https://xonoxx.com/",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/xonoxx-technologies-westland-bv-nl05565145",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.northdata.com/Xonoxx+Technologies+Westland+B·V·,+Rotterdam/KVK+80600077",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. 日本",
+   "results": [
+    "https://xonoxx.com/",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/xonoxx-technologies-westland-bv-nl05565145",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. K.K.",
+   "results": [
+    "https://xonoxx.com/",
+    "https://www.oozo.nl/bedrijven/rotterdam/rotterdam-centrum/cool/2108005/xonoxx-technologies-netherlands-holding-b-v",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.northdata.com/Xonoxx+Technologies+Westland+B·V·,+Rotterdam/KVK+80600077",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. 日本 導入",
+   "results": [
+    "https://xonoxx.com/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://opencorporates.com/companies/nl/80557465",
+    "https://prtimes.jp/main/html/rd/p/000000003.000163503.html",
+    "https://www.xonox-tec.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.msh-systems.com/partners/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.databricks.com/jp/company/contact/office-locations",
+    "https://www.10xgenomics.com/jp/company",
+    "https://www.zenno.co.jp/aboutus/overseas/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. Japan",
+   "results": [
+    "https://xonoxx.com/",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.creditsafe.com/business-index/en-gb/company/xonoxx-technologies-westland-bv-nl05565145",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.northdata.com/Xonoxx+Technologies+Westland+B·V·,+Rotterdam/KVK+80600077",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. manufacturing customer case study",
+   "results": [
+    "https://xonoxx.com/",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-rijnmond-b-v-rotterdam-80948901-000047278838",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://www.xonox-tec.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mobile_virtual_network_operator",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "https://www.google.com/",
+    "https://open.spotify.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. founded funding employees revenue",
+   "results": [
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://xonoxx.com/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Bv.html",
+    "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-goeree-overflakkee-b-v-rotterdam-92226515-000057860564",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Xonoxx Technologies Netherlands Holding B.V.",
+   "results": [
+    "https://note.com/fgn/n/n3ed907b333a9?hl=en",
+    "https://note.com/planetary_gear/n/n741e545c3d76",
+    "https://note.com/tfjtk/n/n3373cc36da82",
+    "https://note.com/mimata_okoshi/n/nc3e8043e44af",
+    "https://note.com/dreamy_fowl9992/n/n7f30c732d3cb",
+    "https://note.com/2ch3ch/n/nc047b479d667",
+    "https://note.com/kaminashi_ceo/n/n8ffe33236a25"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Xonoxx Technologies Netherlands Holding B.V.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2118958192696902114",
+    "https://x.com/UnderSecE/status/2069506286555718062",
+    "https://x.com/FirstSquawk/status/2126101603505909973",
+    "https://x.com/FirstSquawk/status/2123291403270988177",
+    "https://x.com/Feinsand/status/2127871555682320758",
+    "https://x.com/ariel_oseran/status/2115294329699025382",
+    "https://x.com/financialjuice/status/2120143536905494750"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Xonoxx Technologies Netherlands Holding B.V.",
+   "results": [
+    "https://www.linkedin.com/company/somnox",
+    "https://nl.linkedin.com/company/xonox",
+    "https://in.linkedin.com/company/xonox-emobility",
+    "https://nl.linkedin.com/company/cnc-holding",
+    "https://be.linkedin.com/company/ntrans-technologies",
+    "https://be.linkedin.com/showcase/rf-technologies-netherlands",
+    "https://www.linkedin.com/company/xonox-technology-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Xonoxx Technologies Netherlands Holding B.V.",
+   "results": [
+    "https://www.facebook.com/Xonoxx-Technologies-118042471253183/",
+    "https://www.facebook.com/xonoxtech/about/",
+    "https://www.facebook.com/xonoxtech/posts/113467160280496/",
+    "https://www.facebook.com/p/Michel-Peek-100089677183143/",
+    "https://www.facebook.com/xonoxtech/posts/are-you-ready-to-take-your-business-to-the-next-level-we-are-here-to-help-you-wi/131862055107673/",
+    "https://www.facebook.com/p/XoNox-Health-Care-100073836655744/",
+    "https://www.facebook.com/xonoxtech/posts/without-a-doubt-it-is-our-job-as-seos-to-keep-an-eye-on-the-future-and-anticipat/106497990977413/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. note 社長",
+   "results": [
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://xonoxx.com/",
+    "https://companyinfo.nl/organisatieprofiel/opslag-van-elektriciteit/xonoxx-technologies-westland-b-v-rotterdam-80600077-000046945776",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Zeeland-Holding-Bv.html",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xonoxx Technologies Netherlands Holding B.V. X 投稿",
+   "results": [
+    "https://xonoxx.com/",
+    "https://www.datocapital.nl/companies/Xonoxx-Technologies-Holding-Bv.html",
+    "https://www.fme.nl/onze-leden/xonoxx-technologies-netherlands-holding-bv",
+    "https://opencorporates.com/companies/nl/80600077",
+    "https://www.dnhk.org/de/mitgliedschaft/mitgliederportal/xonoxx-technologies-netherlands-holding-b.v",
+    "https://www.energystoragenl.nl/lid/xonoxx-technologies/",
+    "https://opencorporates.com/companies/nl/80557465"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

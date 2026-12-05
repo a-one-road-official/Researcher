@@ -1901,7 +1901,7 @@
   - 調査会社 と newscast.jp：品目の重なり 8/14（57%）
   - newscast.jp と note.com：品目の重なり 5/10（50%）
   - 調査会社 と note.com：品目の重なり 6/15（40%）
-  - straitsresearch.com と note.com：品目の重なり 4/10（40%）
+  - note.com と straitsresearch.com：品目の重なり 4/10（40%）
   - newscast.jp と straitsresearch.com：品目の重なり 4/11（36%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
