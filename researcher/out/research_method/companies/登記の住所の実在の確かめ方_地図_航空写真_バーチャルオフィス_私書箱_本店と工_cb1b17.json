@@ -8,16 +8,8 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T23:17:33.062682+00:00",
+ "researched_at": "2026-12-05T16:25:50.121166+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": ". Data broker sites aggregate and sell profiles that include current and former home addresses, family member names and relationships, personal phone numbers, and estimated net worth, all legally compiled from utility records, property transactions, and credit header data.",
-    "url": "https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "実例": [
    {
     "quote": "財産開示の財産調査結果報告書についてご相談です",
@@ -75,6 +67,14 @@
    },
    {
     "quote": "Human Risk Scoring: 12 Practical Use Cases for Prioritizing Security Action and Measuring Behavior Change",
+    "url": "https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": ". Data broker sites aggregate and sell profiles that include current and former home addresses, family member names and relationships, personal phone numbers, and estimated net worth, all legally compiled from utility records, property transactions, and credit header data.",
     "url": "https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -313,62 +313,52 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/katsuragi_rina/n/nd971f7761905",
+    "url": "https://note.com/ai_samasama/n/n967f732c15e6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fp_info/n/ne1fffc08ad88",
+    "url": "https://note.com/torus_co_ltd/n/n8ad72650191f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hikaru_natsui/n/n057c0a28cded",
+    "url": "https://note.com/hearty_cedum4399/n/n3fb94924cb14",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/wantle_support/n/nc864502dbe09",
+    "url": "https://note.com/ayu_gyousei/n/nd122475e444b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tata_realestate/n/n822566c43c5f",
+    "url": "https://note.com/takumi_k_biz/n/nd4b689b6fdf6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/nw_field_memo/n/n2cfc52aed182",
+    "url": "https://note.com/fit_boar4844/n/n1d336cff5ff4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.torus.co.jp/pages/columns/column-82.html",
+    "url": "https://note.com/versaroc_ebuchi/n/n652f8e7ef58d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sakuramachi-estate.com/blog/2025/09/17/%E7%99%BB%E8%A8%98%E7%B0%BF%E4%BD%8F%E6%89%80%E3%81%A8%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80%E3%81%8C%E9%81%95%E3%81%86%E7%90%86%E7%94%B1%EF%BC%81%E4%B8%8D%E5%8B%95%E7%94%A3%E7%99%BB%E8%A8%98/",
+    "url": "https://note.com/k_ikebe/n/n5c08a4b5da32",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ierise.com/toukibozyusyo-chigau/",
+    "url": "https://note.com/uehara_kaikei/n/nc8177bd82e96",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://toukibotouhon.com/2025/04/21/%E6%89%80%E6%9C%89%E8%80%85%E3%81%AE%E4%BD%8F%E6%89%80%E3%81%8C%E7%99%BB%E8%A8%98%E7%B0%BF%E3%81%AB%E8%A8%98%E8%BC%89%E3%81%95%E3%82%8C%E3%82%8B%E7%90%86%E7%94%B1%E3%81%A8%E7%A2%BA%E8%AA%8D%E3%83%9D/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://toukibotouhon.com/2025/04/21/%E7%99%BB%E8%A8%98%E7%B0%BF%E3%81%AB%E8%A8%98%E8%BC%89%E3%81%95%E3%82%8C%E3%82%8B%E6%89%80%E6%9C%89%E8%80%85%E3%81%AE%E4%BD%8F%E6%89%80%E7%A2%BA%E8%AA%8D%E6%99%82%E3%81%AE%E6%B3%A8%E6%84%8F%E7%82%B9/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ogawa-shihou.com/2026/09/12/%E7%99%BB%E8%A8%98%E7%B0%BF%E3%81%AE%E4%BD%8F%E6%89%80%E3%81%A8%E7%8F%BE%E5%9C%A8%E3%81%AE%E4%BD%8F%E6%89%80%E3%81%8C%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%89%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88%E3%80%81/",
+    "url": "https://note.com/bright_ar/n/n8b8178851ebd",
     "status": "ok",
     "method": "http"
    },
@@ -378,72 +368,97 @@
     "method": "http"
    },
    {
-    "url": "https://houmukyoku.moj.go.jp/homu/touki1.html",
+    "url": "https://souzoku.ss-igari.com/%E6%95%85%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98%E7%B0%BF%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80%E3%81%8C%E5%8F%A4%E3%81%84%E5%A0%B4%E5%90%88%E3%81%AF%EF%BC%9F%E4%BD%8F%E6%89%80%E3%81%8C%E3%81%A4%E3%81%AA/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ishikawa-office.info/blog/estate-registration/2523/",
+    "url": "https://www.moj.go.jp/MINJI/minji05_00210.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.verdant-estate.com/%E4%B8%8D%E5%8B%95%E7%94%A3%E7%9B%B8%E7%B6%9A/%E7%99%BB%E8%A8%98%E3%81%AE%E4%BD%8F%E6%89%80%E3%81%A8%E7%8F%BE%E4%BD%8F%E6%89%80%E3%81%8C%E9%81%95%E3%81%86%E3%81%A8%E3%81%8D%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95/",
+    "url": "https://www.lr-vision.co.jp/media/column/lot-number-search",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://houmukyoku.moj.go.jp/homu/fudosan_online01.html",
+    "url": "https://bito-tax.com/home-address-to-chiban/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://cocolocompany.co.jp/?p=5743",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://trust-souzoku.com/example/example-3335/",
+    "url": "https://www.torus.co.jp/pages/columns/column-40.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ishikawa-office.info/blog/estate-registration/2523/",
+    "url": "https://wakearipro.com/method-of-looking-up-official-address/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
+    "url": "https://lefixea.jp/articles/__DEFAULT__1565",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://osintjet.com/en/company-address-osint/",
+    "url": "https://shtrust-niigata.com/archives/example/example-5515",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://docs.baselayer.com/docs/address-verification",
+    "url": "https://legal-heart.com/souzokutoukikatagaki/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.enigma.com/resources/knowledge/business-address-verification",
+    "url": "https://www.moj.go.jp/MINJI/minji05_00694.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.osintradar.com/tools/address-search",
+    "url": "https://www1.touki.or.jp/operate/registered-use/real-estate-info/location/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://saveoffice.io/tools/address-checker",
+    "url": "https://www.trustart.co.jp/media/kaoku-bango-shirabekata",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://osintfieldnotes.substack.com/p/osint-field-notes-13-satellite-imagery",
+    "url": "https://www.e-souzok.com/report/archives/192",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enigma.com/resources/knowledge/business-address-verification/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eos.com/blog/free-satellite-imagery-sources/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.planet.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/OSINT/comments/vm46ua/how_to_find_location_of_an_organization_by_po_box/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.neotas.com/osint-sources-geolocation-osint/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://preciousvincentct.medium.com/beyond-the-balance-sheet-the-osint-guide-to-uncovering-a-companys-hidden-risks-d465c986c2cc",
     "status": "http_403",
     "method": "http"
    }
@@ -453,325 +468,254 @@
   {
    "query": "登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119） site:note.com",
    "results": [
-    "https://note.com/katsuragi_rina/n/nd971f7761905",
+    "https://note.com/ai_samasama/n/n967f732c15e6",
+    "https://note.com/torus_co_ltd/n/n8ad72650191f",
+    "https://note.com/hearty_cedum4399/n/n3fb94924cb14",
+    "https://note.com/ayu_gyousei/n/nd122475e444b",
+    "https://note.com/takumi_k_biz/n/nd4b689b6fdf6",
+    "https://note.com/fit_boar4844/n/n1d336cff5ff4",
+    "https://note.com/taxcom/n/n04dd4f0d5f72",
+    "https://note.com/torus_co_ltd/n/nf23c60af3065",
     "https://note.com/fp_info/n/ne1fffc08ad88",
-    "https://note.com/hikaru_natsui/n/n057c0a28cded",
-    "https://note.com/wantle_support/n/nc864502dbe09",
-    "https://note.com/tata_realestate/n/n822566c43c5f",
-    "https://note.com/nw_field_memo/n/n2cfc52aed182",
-    "https://note.com/gifted_shrew8482/n/n5d7a547e068e"
+    "https://note.com/torus_co_ltd/n/n210980d7b236"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 27
   },
   {
    "query": "登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119） note",
    "results": [
-    "https://note.com/katsuragi_rina/n/nd971f7761905",
-    "https://www.torus.co.jp/pages/columns/column-82.html",
-    "https://note.com/fp_info/n/ne1fffc08ad88",
-    "https://www.sakuramachi-estate.com/blog/2025/09/17/登記簿住所と実際の住所が違う理由！不動産登記/",
-    "https://ierise.com/toukibozyusyo-chigau/",
-    "https://toukibotouhon.com/2025/04/21/所有者の住所が登記簿に記載される理由と確認ポ/",
-    "https://toukibotouhon.com/2025/04/21/登記簿に記載される所有者の住所確認時の注意点/"
+    "https://note.com/versaroc_ebuchi/n/n652f8e7ef58d",
+    "https://note.com/ai_samasama/n/n967f732c15e6",
+    "https://note.com/k_ikebe/n/n5c08a4b5da32",
+    "https://www.instagram.com/reel/DfqkyvUJf3F/",
+    "https://note.com/uehara_kaikei/n/nc8177bd82e96",
+    "https://note.com/bright_ar/n/n8b8178851ebd",
+    "https://umetanijimusho.net/case/registration/202308281828/",
+    "https://souzoku.ss-igari.com/%E6%95%85%E4%BA%BA%E3%81%AE%E7%99%BB%E8%A8%98%E7%B0%BF%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80%E3%81%8C%E5%8F%A4%E3%81%84%E5%A0%B4%E5%90%88%E3%81%AF%EF%BC%9F%E4%BD%8F%E6%89%80%E3%81%8C%E3%81%A4%E3%81%AA/",
+    "https://office-tokyo.com/a-virtual-office-for-registration-only-but-the-actual-work-is-done-in-another-location/",
+    "https://id.xhamster.com/categories/indonesian"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119） やり方",
    "results": [
-    "https://www.torus.co.jp/pages/columns/column-82.html",
-    "https://ogawa-shihou.com/2026/09/12/登記簿の住所と現在の住所がつながらない場合、/",
-    "https://umetanijimusho.net/case/registration/202308281828/",
-    "https://houmukyoku.moj.go.jp/homu/touki1.html",
-    "https://ishikawa-office.info/blog/other/2523/",
-    "https://www.verdant-estate.com/不動産相続/登記の住所と現住所が違うときの対処法/",
-    "https://houmukyoku.moj.go.jp/homu/fudosan_online01.html"
+    "https://www.moj.go.jp/MINJI/minji05_00210.html",
+    "https://www.lr-vision.co.jp/media/column/lot-number-search",
+    "https://www.youtube.com/watch?v=6WYe5oxUork",
+    "https://bito-tax.com/home-address-to-chiban/",
+    "https://www.torus.co.jp/pages/columns/column-40.html",
+    "https://wakearipro.com/method-of-looking-up-official-address/",
+    "https://lefixea.jp/articles/__DEFAULT__1565",
+    "https://www1.touki.or.jp/operate/registered-use/real-estate-info/location/",
+    "https://www.chibaoffice.jp/2022/09/21/%E6%9C%80%E6%96%B0%E3%81%AE%E7%99%BB%E8%A8%98%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E8%87%AA%E5%AE%85%E3%81%AA%E3%81%A9%E3%81%A7%E7%B0%A1%E5%8D%98%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99-%E7%99%BB%E8%A8%98%E6%83%85%E5%A0%B1%E6%8F%90%E4%BE%9B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+    "https://www.chegg.com/homework-help/questions-and-answers/therap-login-yhx-therap-dashboarx-wamap-wamaporg-assess2-cid-29438-aid-1550211475k-apps-m--q91817118"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 29
   },
   {
    "query": "登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119） 事例",
    "results": [
-    "https://www.torus.co.jp/pages/columns/column-82.html",
-    "https://cocolocompany.co.jp/?p=5743",
-    "https://trust-souzoku.com/example/example-3335/",
-    "https://ierise.com/toukibozyusyo-chigau/",
-    "https://ishikawa-office.info/blog/estate-registration/2523/",
+    "https://shtrust-niigata.com/archives/example/example-5515",
+    "https://legal-heart.com/souzokutoukikatagaki/",
+    "https://www.moj.go.jp/MINJI/minji05_00694.html",
+    "https://www1.touki.or.jp/operate/registered-use/real-estate-info/location/",
+    "https://www.trustart.co.jp/media/kaoku-bango-shirabekata",
+    "https://www.e-souzok.com/report/archives/192",
     "https://umetanijimusho.net/case/registration/202308281828/",
-    "https://www.bengo4.com/c_1012/bbs/登記上の住所+実際の住所/"
+    "https://www.souzoku-mado.jp/souzoku95",
+    "https://en.wikipedia.org/wiki/Florida_State_Seminoles",
+    "https://en.wikipedia.org/wiki/Florida_State_Seminoles_football"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 25
   },
   {
    "query": "verifying registered address virtual office PO box satellite imagery company OSINT",
    "results": [
-    "https://osintjet.com/en/company-address-osint/",
-    "https://docs.baselayer.com/docs/address-verification",
-    "https://www.enigma.com/resources/knowledge/business-address-verification",
-    "https://www.osintradar.com/tools/address-search",
-    "https://saveoffice.io/tools/address-checker",
-    "https://osintfieldnotes.substack.com/p/osint-field-notes-13-satellite-imagery",
-    "https://www.signzy.com/blogs/how-to-check-if-a-company-is-legitimate"
+    "https://www.enigma.com/resources/knowledge/business-address-verification/",
+    "https://www.youtube.com/watch?v=LzlenNwJ-eI",
+    "https://eos.com/blog/free-satellite-imagery-sources/",
+    "https://www.planet.com/",
+    "https://www.reddit.com/r/OSINT/comments/vm46ua/how_to_find_location_of_an_organization_by_po_box/",
+    "https://www.neotas.com/osint-sources-geolocation-osint/",
+    "https://preciousvincentct.medium.com/beyond-the-balance-sheet-the-osint-guide-to-uncovering-a-companys-hidden-risks-d465c986c2cc",
+    "https://www.worldmonitor.app/blog/posts/satellite-imagery-orbital-surveillance/",
+    "https://www.findaddressnow.com/en/blog/how-to-find-address-using-osint",
+    "https://dictionary.cambridge.org/dictionary/english/verifying"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "site:note.com 登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119）",
    "results": [
-    "https://note.com/katsuragi_rina/n/nd971f7761905",
-    "https://note.com/fp_info/n/ne1fffc08ad88",
-    "https://note.com/wantle_support/n/nc864502dbe09",
-    "https://note.com/tata_realestate/n/n822566c43c5f",
-    "https://note.com/hikaru_natsui/n/n057c0a28cded",
-    "https://note.com/nw_field_memo/n/n2cfc52aed182",
-    "https://note.com/gifted_shrew8482/n/n5d7a547e068e"
+    "https://note.com/versaroc_ebuchi/n/n652f8e7ef58d",
+    "https://note.com/uehara_kaikei/n/nc8177bd82e96",
+    "https://note.com/high_city/n/nc599b930874f",
+    "https://note.com/lovely_moose206/n/n70a9c24ae3c3",
+    "https://note.com/tyousachuo/n/n2a9acfee3ed1",
+    "https://note.com/hitodeki/n/n3426839cb93f",
+    "https://note.com/high_city/n/n167fb1c1f4ca",
+    "https://note.com/takumi_k_biz/n/nd4b689b6fdf6",
+    "https://note.com/koshimizu_haruka/n/n447663b7e925",
+    "https://note.com/fit_rue1391/n/nc61d9f70a705"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 30
   },
   {
    "query": "site:x.com 登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119）",
    "results": [
-    "https://x.com/ari_nextstep/status/2124256011859153378",
-    "https://x.com/research333_333/status/2067459013730779604",
-    "https://x.com/komorisadayuki/status/2106145797490225637",
-    "https://x.com/imai_shihou/status/2124993902444712433",
-    "https://x.com/nayuta_office/status/2123989906523365387",
-    "https://x.com/katsuragi_rina/status/2111930597312803042",
-    "https://x.com/tomekichi_akiya/status/2122885695710933274"
+    "https://x.com/z_resonance",
+    "https://x.com/nepes_tavrch",
+    "https://x.com/PieroDiser",
+    "https://x.com/i/trending/1992393210002280553",
+    "https://x.com/grok/status/1908611530712641745",
+    "https://x.com/momo4071",
+    "https://x.com/UITruth_app",
+    "https://x.com/KagawaTomo/article/2112667220111401391",
+    "https://x.com/nipotan/status/2078813217678389635",
+    "https://techcommunity.microsoft.com/category/Azure"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 29
   },
   {
    "query": "site:linkedin.com 登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/in/%E5%A4%A7%E8%BC%94-%E6%B8%A1%E9%82%89-a029aa305",
+    "https://jp.linkedin.com/in/%E5%BE%B9%E9%9B%84-%E4%B8%AD-147758147",
+    "https://jp.linkedin.com/in/office-yinui",
+    "https://support.microsoft.com/pt-br/office/lifecycle/officeinstall/uninstall-microsoft-365-or-office-from-a-pc",
+    "https://www.whatsapp.com/",
+    "https://support.microsoft.com/home/contact?linkquery=copilot",
+    "https://support.microsoft.com/de-de/accounts-billing/manage/how-to-sign-in-to-hotmail",
+    "https://support.microsoft.com/es-es/accounts-billing/manage/how-to-sign-in-to-hotmail",
+    "https://www.answers.com/english-language-arts/Should_a_father_show_his_son_his_penis",
+    "https://www.answers.com/computers/Who_can_see_when_I'm_typing_on_whatsapp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
   },
   {
    "query": "site:facebook.com 登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/LegalOfficeShirokane/",
+    "https://www.facebook.com/keieiconsultantotsuka/posts/%E5%AE%B6%E6%97%8F%E3%81%AB%E9%80%81%E3%82%8B%E8%A9%B1%E5%85%88%E6%97%A5%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AB%E3%81%93%E3%82%93%E3%81%AA%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E7%88%B6%E3%82%82%E6%89%95%E3%81%86%E7%9B%B4%E5%89%8D%E3%81%AB%E4%B8%80%E5%BA%A6%E3%81%A7%E3%82%82%E7%AB%8B%E3%81%A1%E6%AD%A2%E3%81%BE%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F%E3%82%89%E3%81%A8%E4%BD%95%E5%BA%A6%E3%82%82%E6%80%9D%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%E8%A6%AA%E3%81%AB%E3%82%82%E8%A6%8B%E3%81%9B%E3%82%84%E3%81%99%E3%81%84%E3%81%A7%E3%81%99%E3%81%93%E3%81%AE/1125168316975511/",
+    "https://ja-jp.facebook.com/government-nonprofits/resources/basics/facebook",
+    "https://www.facebook.com/ditsfpoffice/videos/%E6%BC%AB%E7%94%BB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E4%B8%89%E4%B8%96%E4%BB%A3%E3%81%AE%E5%9C%B0%E5%9B%B3-%E7%AC%AC2%E7%AB%A0-%E5%AE%9F%E5%AE%B6%E3%81%AE%E9%81%B8%E6%8A%9E-%E7%AC%AC4%E8%A9%B1%E6%89%8B%E6%94%BE%E3%81%99%E6%9C%9F%E9%99%90-%E5%AE%9F%E5%AE%B6%E3%82%92%E6%89%8B%E6%94%BE%E3%81%99%E3%81%AB%E3%82%82%E6%9C%9F%E9%99%90%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E7%9B%B8%E7%B6%9A%E3%81%AE%E7%99%BB%E8%A8%98%E3%81%AF%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8B%E3%82%893%E5%B9%B4%E4%BB%A5%E5%86%85%E3%81%8C%E7%BE%A9%E5%8B%99%E3%81%A7%E3%81%99%E6%98%94%E3%81%AE%E7%9B%B8%E7%B6%9A%E5%88%86%E3%81%AF2027%E5%B9%B43/2287505125440251/",
+    "https://www.facebook.com/machinaka.biz.aoba/posts/%E5%8F%A4%E4%BA%8B%E8%A8%98%E6%97%A5%E6%9C%AC%E6%9B%B8%E8%A8%98%E2%91%A3%E5%87%BA%E9%9B%B2%E3%81%AB%E3%82%AA%E3%82%AA%E3%82%AF%E3%83%8B%E3%83%8C%E3%82%B7%E3%81%AE%E5%9B%BD%E3%81%8C%E8%AA%95%E7%94%9F%E7%AC%AC7%E8%A9%B1%E3%82%B9%E3%82%B5%E3%83%8E%E3%82%AA%E3%81%AE%E5%A8%98%E3%82%92%E5%A6%BB%E3%81%AB%E3%81%99%E3%82%8B%E8%A9%A6%E7%B7%B4-%E7%AC%AC8%E8%A9%B1%E3%82%AA%E3%82%AA%E3%82%AF%E3%83%8B%E3%83%8C%E3%82%B7%E3%81%AE%E7%A5%9E%E3%81%AF%E5%A5%B3%E5%A5%BD%E3%81%8D%E5%8B%95%E7%94%BB%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89-%E7%AC%AC%EF%BC%97%E8%A9%B1%E3%82%B9%E3%82%B5%E3%83%8E%E3%82%AA%E3%81%AE%E5%A8%98%E3%82%92%E5%A6%BB%E3%81%AB%E3%81%99%E3%82%8B%E8%A9%A6%E7%B7%B4%E7%AC%AC%EF%BC%98%E8%A9%B1/1118815063588643/",
+    "https://www.facebook.com/kyoto.soudan/posts/%E5%AD%90%E3%81%A9%E3%82%82%E3%81%AE%E3%83%9C%E3%82%BF%E3%83%B3%E9%9B%BB%E6%B1%A0%E3%81%AE%E8%AA%A4%E9%A3%B2%E4%BA%8B%E6%95%85%E3%81%AB%E6%B3%A8%E6%84%8F-%E3%82%B3%E3%82%A4%E3%83%B3%E5%BD%A2%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E9%9B%BB%E6%B1%A0%E3%82%84%E3%83%9C%E3%82%BF%E3%83%B3%E5%BD%A2%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%AA%E9%9B%BB%E6%B1%A0%E3%81%AA%E3%81%A9%E3%82%92%E8%AA%A4%E9%A3%B2%E3%81%97%E3%81%9F%E5%A0%B4%E5%90%88%E9%9B%BB%E6%B1%A0%E3%81%AE%E6%94%BE%E9%9B%BB%E3%81%AB%E3%82%88%E3%82%8A%E4%BD%9C%E3%82%8A%E5%87%BA%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%AA%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E9%A3%9F%E9%81%93%E3%82%84%E8%83%83%E3%81%AA%E3%81%A9%E3%81%AE%E6%B6%88%E5%8C%96%E7%AE%A1/1097194422212762/",
+    "https://www.facebook.com/kyoto.soudan/",
+    "https://www.facebook.com/kyoto.soudan/photos/1566885375243662/",
+    "https://www.facebook.com/deaisamurai/posts/%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E7%B3%BB%E5%88%97%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E4%BB%A4%E5%92%8C8%E5%B9%B4%E3%81%AE6%E6%9C%88%E3%81%AB%E8%A8%AD%E7%AB%8B%E3%81%95%E3%82%8C%E3%81%9F%E6%96%B0%E3%81%97%E3%81%84%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%99ysk-%E3%81%A8%E3%81%84%E3%81%86%E7%A4%BE%E5%90%8D%E3%81%AF%E4%BD%95%E3%82%92%E7%95%A5%E3%81%97%E3%81%A6%E4%BB%98%E3%81%91%E3%82%89%E3%82%8C%E3%81%9F%E7%A4%BE%E5%90%8D%E3%81%AA%E3%81%AE%E3%81%8B%E3%81%AF%E4%B8%8D%E6%98%8E%E3%81%A7%E3%81%99%E3%81%8Chp%E3%82%92%E3%81%BF%E3%82%8B%E3%81%A8it%E7%B3%BB%E3%81%AE%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB/1575725954586438/",
+    "https://www.facebook.com/deaisamurai/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 30
   },
   {
    "query": "登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119） note 社長",
    "results": [
+    "https://note.com/k_ikebe/n/n5c08a4b5da32",
+    "https://note.com/versaroc_ebuchi/n/n652f8e7ef58d",
+    "https://note.com/gvatouki/n/n9f064556ee23",
     "https://note.com/koshimizu_haruka/n/n829b9910bbf1",
+    "https://www.instagram.com/reel/DfqkyvUJf3F/",
+    "https://www.saitama-shihoshoshi.or.jp/law_qa/%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E4%BC%9A%E7%A4%BE%E6%B3%95%E5%8B%99vol-18%EF%BD%9E%E7%A4%BE%E9%95%B7%E3%81%AE%E4%BD%8F%E6%89%80%E3%82%92%E7%9F%A5%E3%82%89%E3%82%8C/",
+    "https://www.nikkei.com/article/DGXZQOUA219G40R20C22A1000000/",
     "https://note.com/odakawatanabe/n/nddd33b615135",
-    "http://daifuku-law.com/archives/2993",
-    "https://higuchi-houmu.com/代表取締役の住所を登記簿から隠せる！「住所非/",
-    "https://www.sgho.jp/blog/登記qa/住所非表示",
-    "https://sigrioffice.jp/9348/",
-    "https://yoff.jp/address-privacy/"
+    "https://sogyotecho.jp/adress-undisclosed/",
+    "http://www.bingweeklyquiz.com/bing-homepage-quiz/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 29
   },
   {
    "query": "登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119） X 投稿",
    "results": [
-    "https://www.torus.co.jp/pages/columns/column-82.html",
-    "https://kyoninka-labo.jp/2026/11/04/tochi-shoyusha-shirabekata/",
-    "https://toukibotouhon.com/2025/04/21/登記簿に記載される所有者の住所確認時の注意点/",
-    "https://cocolocompany.co.jp/?p=5743",
-    "https://higuchi-houmu.com/登記簿の住所が「123番地」なのに実際は「1丁目2番3/",
-    "https://ishikawa-office.info/blog/estate-registration/2523/",
-    "https://houmukyoku.moj.go.jp/matsuyama/page000001_00390.html"
+    "https://cgh.works/registry-address-disclosure/",
+    "https://www1.touki.or.jp/",
+    "https://www.moj.go.jp/MINJI/minji05_00678.html",
+    "https://www.e-souzok.com/report/archives/192",
+    "https://www.youtube.com/watch?v=oDqTX8pFE5M",
+    "https://www.japancorporate.com/us-registered-address-virtual-office/",
+    "https://nagata-sho.com/daihyo-jusho-hihyoji/",
+    "https://yoshimulog.com/jyusyohikoukai/",
+    "https://www.morita-shihou.jp/information/blog/n1649/",
+    "https://www.microsoft.com/en-us/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "verifying registered address virtual office PO box satellite imagery company OSINT site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/foothold-america_mythbusting-virtualoffice-usexpansion-activity-7359116120190078978-dlJa",
-    "https://www.linkedin.com/pulse/registered-agent-virtual-address-physical-presence-what-actually-4ttwc",
-    "https://pe.linkedin.com/pulse/choosing-virtual-registered-office-address-lbpzf",
-    "https://vc.linkedin.com/company/osint-foundation",
-    "https://bn.linkedin.com/company/knowmad-osint",
-    "https://by.linkedin.com/company/osint",
-    "https://uk.linkedin.com/company/osint-industries"
+    "https://www.linkedin.com/posts/due-diligence-specialists_osint-duediligence-investigations-activity-7513236576139796480-uQgP",
+    "https://www.linkedin.com/posts/osint-forge_osint-duediligence-activity-7516487116747423745-qTmt",
+    "https://www.linkedin.com/posts/osint-moldova_osint-cybersecurity-digitalinvestigation-activity-7511681939695915009-0x-g",
+    "https://www.linkedin.com/pulse/osint-tools-reference-guide-james-henning-ikf1e",
+    "https://www.linkedin.com/posts/the-osint-exchange_theosintexchange-toe-osint-activity-7502649546850734081-9m5h",
+    "https://www.linkedin.com/company/open-source-intelligence-center",
+    "https://www.linkedin.com/top-content/technology/ethical-hacking-techniques/open-source-intelligence-osint/",
+    "https://www.linkedin.com/posts/nathanielfried_verification-is-the-backbone-of-good-osint-activity-7438263480828420097-bkWm",
+    "https://www.linkedin.com/posts/ouardi-mohamed-hamdi_share-someone-needs-it-email-osint-activity-7457370445885882368-xsfO",
+    "https://www.linkedin.com/posts/saadsarraj_the-first-step-to-investigate-email-address-activity-7470792151585648640-0ZAL"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "財産開示の財産調査結果報告書についてご相談です",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば回答される弁護士先生が、ある依頼者から依頼されて訴状を出したとします",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その契約書の記名押印が相手企業の代表者がその企業の代表者として記名押印したものであると証明できなければ、裁判で敗訴して契約したとは認められないという結果になります",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "しかし諸事情があり店舗の賃貸契約を早期解約したいため（資産隠しなど悪質なことが目的ではありません）、本店の住所を別の場所（例えば自宅など）に移してから破産を申し立てたいと考えてお...",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "お金を貸して欲しいと言われ貸したものの返さない為に民事訴訟をし、結果裁判所で和解し和解調書を作成しました",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "ネットの記事を見ると、不動産を記載する際の注意点として、原住所地ではなく",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "不動産登記事項証明書の取得に関する最適な申請方法は何ですか？",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "弁護士の探し方には、自治体などの公的な窓口、ネット検索、信頼できる知人からの紹介など、実はいろいろな方法があります",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "【弁護士が回答】「登記上の住所 実際の住所」の相談355件 - 弁護士ドットコム",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "会社の登記と、特定商取引法上の表記に関する質問です",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "登記簿上もそうなっているので、この点だけ見ると問題はなさそうに見えます",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "本店の登記（会社謄本）が自宅の住所Aとなっているが、実際には別の事務所（住所B）で業務を行っており、会社案内（ホームページ）や名刺なども住所Bが所在地として記載している",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その場合、官報の決算公告に記載の住所は住所Bとしても良いのでしょうか（登記上の本店住所は自宅であり、できれば住所Bを決算公告記載の住所としたいのですが）",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "１自宅を法人本登記",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このシェアオフィスは支店登記は未了だが支店登記は可能",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "住所変更登記についてご教授頂けませんでしょうか",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "この度、自分名義の土地建物の住所変更登記をする予定なのですが、",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「実際には住んでいない住民票の住所」への住所変更登記は大丈夫なものでしょうか？",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そこで、その企業(A)を分かる範囲で調べようと登記を申請したところ企業名での登記がありません",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "登記は、企業名に間違えなければ、知らされている住所地に登記が存在しなくても別の住所地以外でもどこかの住所地で登記があれば企業として登記申請されているものなのでしょうか",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "また、企業として登記申請していない...",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そんな状況で、自分と弟の名義の不動産の、自分の住所変更登記を、住民票の住所へ移しました",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "あとから知って激しく後悔してるのですが、住所変更登記は有効でしょうか？",
-    "url": "https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 4,
+ "new_this_run": {},
+ "runs": 5,
  "first_researched_at": "2026-11-09T03:56:45.367769+00:00"
 }

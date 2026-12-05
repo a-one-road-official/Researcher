@@ -8,74 +8,170 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-12-03T00:47:18.276713+00:00",
+ "researched_at": "2026-12-05T16:18:54.013991+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "実例": [
    {
-    "quote": "System 1 thinking: intuitive, fast, efficient, often unconscious. Often accurate, but common source of cognitive biases and intuitive mistakes. System 2 thinking: analytic, slow, deliberate, conscious. Includes SATs, critical thinking, empirical and quantitative analysis.",
+    "quote": "example, the extent to which other people",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "For example, military analysis may focus",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "these forces actually fight?). In this case,",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "might fluctuate. All of these examples",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Key Assumptions Check: The 2002 DC Sniper Case",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "a good example of how this technique could have been applied. After the initial flurry of",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "accurately. In the case of HUMINT , this will",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "builds a more concrete case for the analytic",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "when it is important to make a case that a",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "case, explore what could account for",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "hypotheses—in some cases, analysts",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "hypotheses. In the latter case, the evidence can",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "best possible case for an alternative",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "In some cases, the analyst or a team",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "merits of each case, pose questions back",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "builds the best possible counter-case and requires a written response that records residual risks.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "flips a core premise and explores its consequences, often revealing hidden dependencies and edge cases worth tracking.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "step challenges the case and captures any residual risk that decision-makers should hold in mind.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Report conclusions and relative likelihood of each hypothesis. State items of info that have most diagnostic value, and how compelling a case they make.",
     "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments",
+    "quote": "Devil’s Advocacy: Make the best possible case against a proposed judgment/plan/decision.",
+    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.",
     "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "logs are missing, retention is short and telemetry is biased towards what the organisation already monitors.",
+    "quote": "the case is \"solved\" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.",
     "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "The biases that show up most often in cyber assessments, and the technique that counters each:",
+    "quote": "Builds the best case against the prevailing view",
     "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "employing SATs and compile lessons learned on best practices and pitfalls of their use in intelligence",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "quote": "In this illustrative example H2 has no inconsistent evidence, so it leads, but it rests heavily on the \"no extortion contact\" item: if a demand arrives later, the assessment must be revisited. The commodity tool row does not discriminate and could be dropped. That is the kind of reasoning a reader can audit and challenge.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "the probability of errors caused by numerous cognitive biases",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "quote": "many teams grade source reliability and information credibility separately, for example with the Admiralty (NATO) system of letters A to F for reliability and numbers 1 to 6 for credibility. A single vendor blog repeating an unverified claim should not be graded like a direct observation in your own logs.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "tive bias and reducing it. Chief among such biases often seen in",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "quote": "for every attribution, scoping or \"are we affected?\" judgement, recorded in the case notes.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "* confirmation bias—a tendency to search for or interpret",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "quote": "Pilot ACH on two cases:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
     "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "In addition to their significant debiasing capabilities, SATs",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ficult problems and, in the process, help reduce potential biasing",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "larity in part because they specifically address cognitive pitfalls",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-08"
    },
    {
     "quote": "For example, various SATs address mindset bias; “satisficing”",
@@ -84,31 +180,25 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "most important SATs—reduced confirmation bias only",
+    "quote": "can be misapplied in individual cases. Proponents of SATs",
     "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "mitigating the cognitive pitfalls they are designed to address,",
+    "quote": "reexamination of assumptions and, in some cases, height-",
     "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "・ What are the most important best practices and pitfalls in",
+    "quote": "have otherwise been the case. In some cases, this may be",
     "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "・ To what extent do SATs help overcome mindset bias, satis-",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ficing, and other cognitive pitfalls that plague analysis?",
+    "quote": "on factors other than its analytic quality. For example, whether",
     "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -120,283 +210,277 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "avoiding cognitive biases and fallacies. This does not mean the accuracy of predictions and assessments",
+    "quote": "such cases, the analyst should not hesitate to give suggestions to the supervisor and",
     "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "cognitive biases that constitute “the Achilles’ heel” of each analyst.",
+    "quote": "methods, which, among others, include methods such as evidentiary reasoning, case",
     "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "nitive biases and fallacies are not automatically accepted, but are critically examined",
+    "quote": "Trade Centre, for example) to explore new methods of analysis and training analysts,",
     "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "their own mistakes and cognitive biases may be impairing the results of their anal-",
+    "quote": "Cycle, such as: orientation, in the case of scenario evaluation techniques (Backcasting)",
     "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "biases, thought patterns and erroneous assumptions on the process of analysis. These",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "criterion of how the various techniques help overcome fallacies and cognitive biases",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This independent analysis should help the analyst avoid cognitive biases, prejudices",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "techniques, an analyst can avoid cognitive biases, prejudices and hasty generalizations",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "biases on the outcome of analysis, while keeping in mind that no technique can",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "treatment of cognitive bias found in the Sherman",
+    "quote": "example, the extent to which other people",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Cognitive and perceptual biases in",
+    "quote": "or example, military analysis may focus",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Common Perceptual and Cognitive Biases",
+    "quote": "these forces actually fght?). In this case,",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Biases in Evaluating Evidence",
+    "quote": "might fuctuate. All of these examples",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Biases in Estimating Probabilities",
+    "quote": "Key Assumptions Check: The 2002 DC Sniper Case",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Biases in Perceiving Causality",
+    "quote": "a good example of how this technique could have been applied. After the initial furry of",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "bias, “analysis can be improved.”3",
+    "quote": "accurately. In the case of HUMINT , this will",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "common mistakes that can lead to",
+    "quote": "builds a more concrete case for the analytic",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "free of his or her cognitive biases without",
+    "quote": "when it is important to make a case that a",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "to good analysis and provides techniques for overcoming mind-sets and cognitive biases.",
+    "quote": "hypotheses—in some cases, analysts",
     "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "increased objectivity and reduced bias.",
+    "quote": "hypotheses. In the latter case, the evidence can",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "case, explore what could account for",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "best possible case for an alternative",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In some cases, the analyst or a team",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "merits of each case, pose questions back",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "effective than an individual’s thinking.19 Intelligence analysis, for example, has improved when",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "to help mitigate the adverse impact on analysis of one's cognitive limitations and pitfalls. 7",
+    "quote": "Small groups of eight or fewer individuals, as is typically the case for JSAT sessions, are",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "JSAT can thus help to avoid cognitive limitations, pitfalls, and groupthink as the structure guides",
+    "quote": "Other considerations include the relationships between techniques. In many cases, techniques",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "limitations, analytic pitfalls and mindset problems.16 As of 2011, the intelligence community had at",
+    "quote": "questions to begin the process. Examples include:",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "intuition, JSATs employ a systematic method that mitigates cognitive biases by rendering the",
+    "quote": "manner, in this case to develop and track the definition process with a sharable modality such as",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "distances intuitive reasoning and its accompanying pitfalls.46",
+    "quote": "or timeline. For example: “Look for relationships and patterns in the data connecting persons,",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "4. Lastly, mental models or cognitive biases must be identified and addressed early on.",
+    "quote": "groups them together into at least four plausible scenarios – best case, worst case, baseline and an",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "cognitive limitations or pitfalls. Below are eight categories, or families, of techniques developed",
+    "quote": "CDR Gay, T. N., LCDR Ripley, D. B., & 1/C Fecskovics, A. K. (2012). Use of Case Studies",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "events or indicators can be a pitfall in analysis. In the context of lacking or ambiguous",
+    "quote": "and Structured Analytic Techniques in Intel Studies: USCGA Example [PowerPoint slides].",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "pitfalls later on in the process.63 In addition, the indicated time and training required will decrease",
+    "quote": "Miller Beebe, S. (2020). Teaching Structured Analytic Techniques with Cases. Ascendant",
     "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "assumptions and biases, as well as to generate new ideas to adapt plans with new information",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "quote": "In our example, we’re throwing out our assumption about the plot twist. We’re left with the anachronisms, which could be a result of the director’s sloppiness. And the creatures, which could be either symbolic or literal. Throughout the story, new evidence emerges and our focus shifts to a new assumption about the community leaders: They’ve created some kind of fake world.",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "effects of human cognitive limitations and analytic pitfalls 108, techniques can range from simple to",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "quote": ". The hunter stumbles upon the aftermath of a drug deal gone violently wrong. From there, the curious, guarded and resourceful war veteran follows a track that leads him to yet another dead body. And a suitcase full of money. Should he take that case?",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Structured Analytic Techniques to Mitigate Cognitive Bias.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "quote": "Nobody will find out I took the case. Should I have to, I can outsmart the criminals and the police. I can get away with this.",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "through_the_Use_of_Structured_Analytic_Techniques_to_Mitigate_Cognitive_Bias",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "quote": "It appears straightforward. The skilled veteran is alone in the desert and nobody can see him take the money. But he doesn’t know who he is dealing with and what their capabilities are. If Llewelyn knew he was being tracked, he certainly would not take that case. He would need more information out there in the desert before making his decision. But",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ACAPS. (2016). Cognitive Biases. Assessment Capacities Project.",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "quote": "can be used to challenge them. As a contrarian Structured Analytic Technique, it’s less collaborative and more confrontational. Usually, a brave team member builds a strong case that contradicts the prevailing view. This is why it should be used with caution and for high-stakes decisions. That is, whenever making the wrong decision has dire consequences.",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Structured Analytic Techniques (SATs), such as the Key Assumptions Check (KAC) and Red Team Analysis (RTA), assist analysts in critically examining information and mitigating biases amid the growing challenges posed by threat actors.",
+    "quote": "There are many factors at play when it comes to time travel. Advancements in physics are a given. The development of relevant technology is another big driver. Then there are the ethics of going back to the past, potentially altering history. What also factors in is the impact the whole time travel enterprise will have. For our example, we pick the",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Now that we have our key drivers, we conceptualise them as a spectrum and define their two endpoints. For example, if a key factor is the advancements in physics, the two endpoints could be",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "For the sake of our case study, we limit our key drivers to two. When it comes to the",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In our example, we’re crossing the",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Numerous SATs have been identified over the past decades, but we will narrow our focus to two specific examples in this article: the",
     "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "By utilizing SATs, we can enhance the way in which we analyze information, ensuring our conclusions are well-structured and based on logical reasoning. SATs also help to overcome cognitive biases, foster creativity in our thinking, and identify early warning signs of change, which are crucial in uncertain and high-stakes situations.",
+    "quote": "To demonstrate the practical application of this SAT, let’s examine the 2002 DC Sniper Case. During this period, a series of shootings took place, claiming the lives of 17 individuals and injuring 10 others over 10 months.",
     "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Help avoid cognitive biases",
+    "quote": "Ultimately, the “DC sniper” case resulted in the detention of two men of Jamaican heritage who were charged with the crimes. One of them did have military training, but they used a blue Chevrolet for the attacks instead of the assumed white vehicle.",
     "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Participant selection is critical to achieving ideological neutrality to maintain objectivity because a biased team may suppress dissent rather than engage in substantive debate.",
+    "quote": "If these assumptions had been properly scrutinized, the investigation could have proceeded in a more comprehensive manner, and although more suspects would have been considered, this ‘wider net’ could have included the perpetrators thus bringing the case to a close much sooner.",
     "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "(1999) and Kahneman-Tversky’s heuristics-and-biases program, is that unstructured expert judgment is systematically biased in identifiable ways (see",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "quote": "The KAC technique could have been employed with minimal effort and yielded significant results. In similar cases, other SATs can also be applicable. For example, Red Team Analysis.",
+    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Cognitive Biases in Intelligence Analysis",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "quote": "An example of effective Red Teaming is Operation Desert Storm, where RTA was utilized to simulate and assess potential Iraqi strategies and tactics, which in turn led to improved operational planning and decision-making.",
+    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "). SATs are procedural countermeasures whose efficacy derives precisely from their structural friction — they slow the analyst down at the moments where bias operates fastest.",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "quote": "new data integrations, upcoming events, and latest use cases!",
+    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": ", making suppressed disconfirming evidence visible. It also reframes the analytic question from “what is the most likely hypothesis” to “which hypothesis is least disconfirmed” — a small linguistic shift that interrupts confirmation bias.",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "§ Confirmation Bias and",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "LLM-generated alternative hypotheses are sampled from the model’s training distribution, which reflects the dominant analytic consensus on the topic. The LLM is therefore more likely to surface mainstream alternatives than the genuinely contrarian ones a human Red Team would identify. Automating the bias-mitigation step risks",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Hypothesis-set selection bias.",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4.4 Common Pitfalls with Small Groups",
-    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "by Heuer and Pherson provides students with a comprehensive understanding of the analytical tools used by intelligence professionals, in order to overcome cognitive biases and learn to solve problems collaboratively.”",
+    "quote": "Books, cases, video, data, courses & more",
     "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -408,55 +492,297 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "for mitigating the impact of cognitive biases, missapplied heuristics, and intuitive traps are included.",
-    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
     "quote": "The human brain has evolved to deal with uncertainty quickly, a process often expedited by unconscious assumptions, perceptions and beliefs. One of the most well-known examples is confirmation bias; when your preconceptions about an issue get in the way of interpreting new information. Biases are annoying in daily life, but in an intelligence setting they can lead to flawed products and even",
     "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": ". SATs are not the only way of dealing with cognitive bias, but they are developed specifically for analysts to deal with them in their daily work. Using SATs, you can catch issues and reflect on your analysis well before you start drafting the product. It’s also easier to get feedback from peers or supervisors.",
+    "quote": "for instance, lists 66 “core” techniques, from “several hundred that might have been included.” Don’t fret. Using Heuer and Pherson’s SAT selection process as a handrail, the table below provides a examples on how you can apply a few SATs to tackle any problem-set (",
     "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "making mistakes. “It is simply assumed, incorrectly, that analysts know how to analyse,” wrote CIA veteran Richards J. Heuer in his 1999 book the Psychology of Intelligence Analysis (",
+    "quote": "Here’s a practical example of how and when an Analysis of Competing Hypotheses (ACH) can be used;",
     "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "When collaborating with others, it’s important not to inadvertently create Information Bubbles, Confirmation Bias, Echo Chambers and Group Think. SATs go a long way in tackling cognitive biases, but ensuring you’re aware of alternative narratives via other analysts will add another filter against such biases (",
+    "quote": "8 Case Studies in Using Structured Analytic Techniques",
     "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "5 Common Mistakes When Using Structured Analytic Techniques",
+    "quote": "). Utilise your OSINT toolkit to collect evidence to dissect and forecast a current affair. You can use Beebe & Pherson’s “Cases in Intelligence Analysis: Structured Analytic Techniques in Action” as a primer (",
     "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Many SATs are meant for longer-term products that can go into more detail, but others can be quite useful. For instance, your team could develop indicators that you update as new reporting comes in. Additionally, fast-paced environments are more prone to cognitive biases, so trying to implement shortened versions of SATs like",
+    "quote": "8.1 Case 1: 9/11 and the formation of the CIA’s Red Cell",
     "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Familiarising yourself with your own cognitive biases and critically evaluating your sources.",
+    "quote": "). Another memo from 2003 titled “If Saddam Should Accept Exile…”. Both are examples of “What If? Analysis” being applied in a major international operation, and proved effective in challenging historical interpretations of Saddam’s likely Course of Action (CoA) (",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "8.2 Case 2: Grey Dynamics’ Key Assumptions Check",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "You can explore more case studies applying SATs",
     "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Availability. Probability estimates are",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Anchoring. Probability estimates are",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "certainty into a probability estimate, people",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "goal-maximizing policy is overestimated.",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Decision Trees: Chart a range of options, estimate probability of each, show likely outcomes.",
+    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "techniques that estimate (see Fig. 10).",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "C. S. Fleisher list the following reasons why analytic techniques are underestimated",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Availability. Probability estimates are",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Anchoring. Probability estimates are",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "certainty into a probability estimate, people",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "goal-maximizing policy is overestimated.",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "alternative hypotheses, explanations or estimates need to be weighed. Essentially, it helps users",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "His assumptions have to be mostly true for his decision not to be a life-ending one. They seem the main source of potential failure should he keep the money. But we’ve already uncovered several sources of uncertainty. Moss may overestimate himself. And we’re only halfway through our analysis.",
+    "url": "https://themindcollection.com/structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Strategic estimates; long-horizon planning",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "How To Use These Techniques .................................................................................. 5",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "HOW TO USE THESE TECHNIQUES",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "step process will help analysts:",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "other structured methods explained later",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "possible next steps for further research",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Like other contrarian methods, “What If?”",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "stepping back to consider what alternative",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to step outside their normal analytic",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A two-phase, twelve-step, structured",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "managers—are reluctant to change. Rather than trying to fit ideas into the framework of",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "next steps for analysis.",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "and contextual framework. By recasting the",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• It provides a broader analytic framework",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "a more advanced analytic methods course and usually require substantial commitments of",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Have Seen Coming and How To Prevent Them. Examines the cognitive, organizational and",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Analysis of Competing Hypotheses step by step",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The value of SATs is that a colleague can see the assumptions and evidence behind a judgement and disagree with a specific step.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The Tradecraft Primer describes four steps: write down the current analytic line; identify all premises, stated and unstated, it depends on; challenge each by asking whether it must be true and whether it holds in all conditions; then reduce the list to assumptions that must be true and identify what information could invalidate them. Applied to a typical incident judgement:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ACH is described in Chapter 8 of Heuer's book as an eight-step methodology, and the Tradecraft Primer gives a closely related sequence. In CTI form:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Consistent language matters as much as method. Intelligence Community Directive 203,",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "NIST: Cybersecurity Framework 2.0",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Structured Analytical Techniques are simple, repeatable methods that help analysts reduce bias, test alternatives, and show their working. They make reasoning transparent and judgments easier to defend when information is incomplete or moving fast.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Intelligence analysis is the craft of making sound judgments with imperfect information. SATs provide step-by-step methods that organise thinking, reveal assumptions, and explain how conclusions were reached. They are not extra paperwork. They are the notes and tables that underpin a clear brief and allow others to see the path from evidence to judgment.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A little structure slows thinking just enough to avoid blind spots. It clarifies what we believe, why we believe it, what would change our view, and how the evidence stacks up across competing explanations. Shared methods also make collaboration smoother. When a team uses the same approach, reviews run faster and briefings are easier to follow.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "step challenges the case and captures any residual risk that decision-makers should hold in mind.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "SATs form a methodology for qualitative analysis of the kinds of uncertainties that analysts deal with.",
     "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
@@ -992,496 +1318,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Decision Trees: Chart a range of options, estimate probability of each, show likely outcomes.",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "techniques that estimate (see Fig. 10).",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "C. S. Fleisher list the following reasons why analytic techniques are underestimated",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Availability. Probability estimates are",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Anchoring. Probability estimates are",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "certainty into a probability estimate, people",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "goal-maximizing policy is overestimated.",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "alternative hypotheses, explanations or estimates need to be weighed. Essentially, it helps users",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "His assumptions have to be mostly true for his decision not to be a life-ending one. They seem the main source of potential failure should he keep the money. But we’ve already uncovered several sources of uncertainty. Moss may overestimate himself. And we’re only halfway through our analysis.",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Strategic estimates; long-horizon planning",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Report conclusions and relative likelihood of each hypothesis. State items of info that have most diagnostic value, and how compelling a case they make.",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Devil’s Advocacy: Make the best possible case against a proposed judgment/plan/decision.",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the case is \"solved\" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Builds the best case against the prevailing view",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In this illustrative example H2 has no inconsistent evidence, so it leads, but it rests heavily on the \"no extortion contact\" item: if a demand arrives later, the assessment must be revisited. The commodity tool row does not discriminate and could be dropped. That is the kind of reasoning a reader can audit and challenge.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "many teams grade source reliability and information credibility separately, for example with the Admiralty (NATO) system of letters A to F for reliability and numbers 1 to 6 for credibility. A single vendor blog repeating an unverified claim should not be graded like a direct observation in your own logs.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for every attribution, scoping or \"are we affected?\" judgement, recorded in the case notes.",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Pilot ACH on two cases:",
-    "url": "https://nhimg.org/structured-analytic-techniques-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "For example, various SATs address mindset bias; “satisficing”",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "can be misapplied in individual cases. Proponents of SATs",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "reexamination of assumptions and, in some cases, height-",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "have otherwise been the case. In some cases, this may be",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "on factors other than its analytic quality. For example, whether",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "In some cases, an individual might have a bias—current intel-",
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "such cases, the analyst should not hesitate to give suggestions to the supervisor and",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "methods, which, among others, include methods such as evidentiary reasoning, case",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Trade Centre, for example) to explore new methods of analysis and training analysts,",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Cycle, such as: orientation, in the case of scenario evaluation techniques (Backcasting)",
-    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "example, the extent to which other people",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "or example, military analysis may focus",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "these forces actually fght?). In this case,",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "might fuctuate. All of these examples",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Key Assumptions Check: The 2002 DC Sniper Case",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "a good example of how this technique could have been applied. After the initial furry of",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "accurately. In the case of HUMINT , this will",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "builds a more concrete case for the analytic",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "when it is important to make a case that a",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "hypotheses—in some cases, analysts",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "hypotheses. In the latter case, the evidence can",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "case, explore what could account for",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "best possible case for an alternative",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In some cases, the analyst or a team",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "merits of each case, pose questions back",
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "effective than an individual’s thinking.19 Intelligence analysis, for example, has improved when",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Small groups of eight or fewer individuals, as is typically the case for JSAT sessions, are",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Other considerations include the relationships between techniques. In many cases, techniques",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "questions to begin the process. Examples include:",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "manner, in this case to develop and track the definition process with a sharable modality such as",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "or timeline. For example: “Look for relationships and patterns in the data connecting persons,",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "groups them together into at least four plausible scenarios – best case, worst case, baseline and an",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "CDR Gay, T. N., LCDR Ripley, D. B., & 1/C Fecskovics, A. K. (2012). Use of Case Studies",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "and Structured Analytic Techniques in Intel Studies: USCGA Example [PowerPoint slides].",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Miller Beebe, S. (2020). Teaching Structured Analytic Techniques with Cases. Ascendant",
-    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In our example, we’re throwing out our assumption about the plot twist. We’re left with the anachronisms, which could be a result of the director’s sloppiness. And the creatures, which could be either symbolic or literal. Throughout the story, new evidence emerges and our focus shifts to a new assumption about the community leaders: They’ve created some kind of fake world.",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". The hunter stumbles upon the aftermath of a drug deal gone violently wrong. From there, the curious, guarded and resourceful war veteran follows a track that leads him to yet another dead body. And a suitcase full of money. Should he take that case?",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Nobody will find out I took the case. Should I have to, I can outsmart the criminals and the police. I can get away with this.",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "It appears straightforward. The skilled veteran is alone in the desert and nobody can see him take the money. But he doesn’t know who he is dealing with and what their capabilities are. If Llewelyn knew he was being tracked, he certainly would not take that case. He would need more information out there in the desert before making his decision. But",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "can be used to challenge them. As a contrarian Structured Analytic Technique, it’s less collaborative and more confrontational. Usually, a brave team member builds a strong case that contradicts the prevailing view. This is why it should be used with caution and for high-stakes decisions. That is, whenever making the wrong decision has dire consequences.",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "There are many factors at play when it comes to time travel. Advancements in physics are a given. The development of relevant technology is another big driver. Then there are the ethics of going back to the past, potentially altering history. What also factors in is the impact the whole time travel enterprise will have. For our example, we pick the",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Now that we have our key drivers, we conceptualise them as a spectrum and define their two endpoints. For example, if a key factor is the advancements in physics, the two endpoints could be",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "For the sake of our case study, we limit our key drivers to two. When it comes to the",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In our example, we’re crossing the",
-    "url": "https://themindcollection.com/structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Numerous SATs have been identified over the past decades, but we will narrow our focus to two specific examples in this article: the",
-    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "To demonstrate the practical application of this SAT, let’s examine the 2002 DC Sniper Case. During this period, a series of shootings took place, claiming the lives of 17 individuals and injuring 10 others over 10 months.",
-    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Ultimately, the “DC sniper” case resulted in the detention of two men of Jamaican heritage who were charged with the crimes. One of them did have military training, but they used a blue Chevrolet for the attacks instead of the assumed white vehicle.",
-    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "If these assumptions had been properly scrutinized, the investigation could have proceeded in a more comprehensive manner, and although more suspects would have been considered, this ‘wider net’ could have included the perpetrators thus bringing the case to a close much sooner.",
-    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The KAC technique could have been employed with minimal effort and yielded significant results. In similar cases, other SATs can also be applicable. For example, Red Team Analysis.",
-    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "An example of effective Red Teaming is Operation Desert Storm, where RTA was utilized to simulate and assess potential Iraqi strategies and tactics, which in turn led to improved operational planning and decision-making.",
-    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "new data integrations, upcoming events, and latest use cases!",
-    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Books, cases, video, data, courses & more",
-    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ": when to use it, the value added, the method, potential pitfalls, its relationship to other techniques, its origins, and examples of how it can be used.",
-    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The human brain has evolved to deal with uncertainty quickly, a process often expedited by unconscious assumptions, perceptions and beliefs. One of the most well-known examples is confirmation bias; when your preconceptions about an issue get in the way of interpreting new information. Biases are annoying in daily life, but in an intelligence setting they can lead to flawed products and even",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "for instance, lists 66 “core” techniques, from “several hundred that might have been included.” Don’t fret. Using Heuer and Pherson’s SAT selection process as a handrail, the table below provides a examples on how you can apply a few SATs to tackle any problem-set (",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Here’s a practical example of how and when an Analysis of Competing Hypotheses (ACH) can be used;",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "8 Case Studies in Using Structured Analytic Techniques",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "). Utilise your OSINT toolkit to collect evidence to dissect and forecast a current affair. You can use Beebe & Pherson’s “Cases in Intelligence Analysis: Structured Analytic Techniques in Action” as a primer (",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "8.1 Case 1: 9/11 and the formation of the CIA’s Red Cell",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "). Another memo from 2003 titled “If Saddam Should Accept Exile…”. Both are examples of “What If? Analysis” being applied in a major international operation, and proved effective in challenging historical interpretations of Saddam’s likely Course of Action (CoA) (",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "8.2 Case 2: Grey Dynamics’ Key Assumptions Check",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "You can explore more case studies applying SATs",
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "PDF for newsletter subscribers · free to read online",
@@ -1615,38 +1451,562 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Cognitive and perceptual biases in",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "treatment of cognitive bias found in the Sherman",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Common Perceptual and Cognitive Biases",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Biases in Evaluating Evidence",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Biases in Estimating Probabilities",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Biases in Perceiving Causality",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "bias, “analysis can be improved.”3",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "common mistakes that can lead to",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "free of his or her cognitive biases without",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to good analysis and provides techniques for overcoming mind-sets and cognitive biases.",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Structured Analytical Techniques are simple, repeatable methods that help analysts reduce bias, test alternatives, and show their working. They make reasoning transparent and judgments easier to defend when information is incomplete or moving fast.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Across government and industry, analysts studied why assessments go wrong and found patterns in bias, groupthink, and overconfidence. Richard Heuer’s",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Bias shows up in assumptions, habits, and group dynamics. SATs expose assumptions, require written alternatives, and emphasise evidence that would change the view. This combination does not remove bias, but it makes it visible and manageable. It also creates an audit trail that improves reviews and strengthens confidence language in briefings.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "System 1 thinking: intuitive, fast, efficient, often unconscious. Often accurate, but common source of cognitive biases and intuitive mistakes. System 2 thinking: analytic, slow, deliberate, conscious. Includes SATs, critical thinking, empirical and quantitative analysis.",
+    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "logs are missing, retention is short and telemetry is biased towards what the organisation already monitors.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The biases that show up most often in cyber assessments, and the technique that counters each:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "employing SATs and compile lessons learned on best practices and pitfalls of their use in intelligence",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "the probability of errors caused by numerous cognitive biases",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "tive bias and reducing it. Chief among such biases often seen in",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "* confirmation bias—a tendency to search for or interpret",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "In addition to their significant debiasing capabilities, SATs",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ficult problems and, in the process, help reduce potential biasing",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "larity in part because they specifically address cognitive pitfalls",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "For example, various SATs address mindset bias; “satisficing”",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "most important SATs—reduced confirmation bias only",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "mitigating the cognitive pitfalls they are designed to address,",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "・ What are the most important best practices and pitfalls in",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "・ To what extent do SATs help overcome mindset bias, satis-",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ficing, and other cognitive pitfalls that plague analysis?",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "In some cases, an individual might have a bias—current intel-",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "avoiding cognitive biases and fallacies. This does not mean the accuracy of predictions and assessments",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "cognitive biases that constitute “the Achilles’ heel” of each analyst.",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "nitive biases and fallacies are not automatically accepted, but are critically examined",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "their own mistakes and cognitive biases may be impairing the results of their anal-",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "biases, thought patterns and erroneous assumptions on the process of analysis. These",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "criterion of how the various techniques help overcome fallacies and cognitive biases",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This independent analysis should help the analyst avoid cognitive biases, prejudices",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "techniques, an analyst can avoid cognitive biases, prejudices and hasty generalizations",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "biases on the outcome of analysis, while keeping in mind that no technique can",
+    "url": "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "treatment of cognitive bias found in the Sherman",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Cognitive and perceptual biases in",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Common Perceptual and Cognitive Biases",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Biases in Evaluating Evidence",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Biases in Estimating Probabilities",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Biases in Perceiving Causality",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bias, “analysis can be improved.”3",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "common mistakes that can lead to",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "free of his or her cognitive biases without",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "to good analysis and provides techniques for overcoming mind-sets and cognitive biases.",
+    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "increased objectivity and reduced bias.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "to help mitigate the adverse impact on analysis of one's cognitive limitations and pitfalls. 7",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "JSAT can thus help to avoid cognitive limitations, pitfalls, and groupthink as the structure guides",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "limitations, analytic pitfalls and mindset problems.16 As of 2011, the intelligence community had at",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "intuition, JSATs employ a systematic method that mitigates cognitive biases by rendering the",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "distances intuitive reasoning and its accompanying pitfalls.46",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4. Lastly, mental models or cognitive biases must be identified and addressed early on.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "cognitive limitations or pitfalls. Below are eight categories, or families, of techniques developed",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "events or indicators can be a pitfall in analysis. In the context of lacking or ambiguous",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pitfalls later on in the process.63 In addition, the indicated time and training required will decrease",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "assumptions and biases, as well as to generate new ideas to adapt plans with new information",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "effects of human cognitive limitations and analytic pitfalls 108, techniques can range from simple to",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Structured Analytic Techniques to Mitigate Cognitive Bias.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "through_the_Use_of_Structured_Analytic_Techniques_to_Mitigate_Cognitive_Bias",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ACAPS. (2016). Cognitive Biases. Assessment Capacities Project.",
+    "url": "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Structured Analytic Techniques (SATs), such as the Key Assumptions Check (KAC) and Red Team Analysis (RTA), assist analysts in critically examining information and mitigating biases amid the growing challenges posed by threat actors.",
+    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "By utilizing SATs, we can enhance the way in which we analyze information, ensuring our conclusions are well-structured and based on logical reasoning. SATs also help to overcome cognitive biases, foster creativity in our thinking, and identify early warning signs of change, which are crucial in uncertain and high-stakes situations.",
+    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Help avoid cognitive biases",
+    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Participant selection is critical to achieving ideological neutrality to maintain objectivity because a biased team may suppress dissent rather than engage in substantive debate.",
+    "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(1999) and Kahneman-Tversky’s heuristics-and-biases program, is that unstructured expert judgment is systematically biased in identifiable ways (see",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Cognitive Biases in Intelligence Analysis",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "). SATs are procedural countermeasures whose efficacy derives precisely from their structural friction — they slow the analyst down at the moments where bias operates fastest.",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ", making suppressed disconfirming evidence visible. It also reframes the analytic question from “what is the most likely hypothesis” to “which hypothesis is least disconfirmed” — a small linguistic shift that interrupts confirmation bias.",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "§ Confirmation Bias and",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "LLM-generated alternative hypotheses are sampled from the model’s training distribution, which reflects the dominant analytic consensus on the topic. The LLM is therefore more likely to surface mainstream alternatives than the genuinely contrarian ones a human Red Team would identify. Automating the bias-mitigation step risks",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Hypothesis-set selection bias.",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4.4 Common Pitfalls with Small Groups",
+    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "by Heuer and Pherson provides students with a comprehensive understanding of the analytical tools used by intelligence professionals, in order to overcome cognitive biases and learn to solve problems collaboratively.”",
+    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ": when to use it, the value added, the method, potential pitfalls, its relationship to other techniques, its origins, and examples of how it can be used.",
+    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "for mitigating the impact of cognitive biases, missapplied heuristics, and intuitive traps are included.",
+    "url": "https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The human brain has evolved to deal with uncertainty quickly, a process often expedited by unconscious assumptions, perceptions and beliefs. One of the most well-known examples is confirmation bias; when your preconceptions about an issue get in the way of interpreting new information. Biases are annoying in daily life, but in an intelligence setting they can lead to flawed products and even",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". SATs are not the only way of dealing with cognitive bias, but they are developed specifically for analysts to deal with them in their daily work. Using SATs, you can catch issues and reflect on your analysis well before you start drafting the product. It’s also easier to get feedback from peers or supervisors.",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "making mistakes. “It is simply assumed, incorrectly, that analysts know how to analyse,” wrote CIA veteran Richards J. Heuer in his 1999 book the Psychology of Intelligence Analysis (",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "When collaborating with others, it’s important not to inadvertently create Information Bubbles, Confirmation Bias, Echo Chambers and Group Think. SATs go a long way in tackling cognitive biases, but ensuring you’re aware of alternative narratives via other analysts will add another filter against such biases (",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5 Common Mistakes When Using Structured Analytic Techniques",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Many SATs are meant for longer-term products that can go into more detail, but others can be quite useful. For instance, your team could develop indicators that you update as new reporting comes in. Additionally, fast-paced environments are more prone to cognitive biases, so trying to implement shortened versions of SATs like",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Familiarising yourself with your own cognitive biases and critically evaluating your sources.",
+    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
+    "url": "https://note.com/apple_ringo/n/n51f7441a60c4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/forestpub/n/n27c8ee566b34",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ryo_saku/n/n6c947bd66203",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/everprogress/n/nc066813442e3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/e_dao/n/ncc804c0621e3",
+    "url": "https://note.com/suzu_sho88/n/n405a7395bb3f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/e_dao/n/n66df0213c7f2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yoshitakey/n/nfe9c8576cb5b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/honda_crosscom/n/n3302b525ddcc",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsunobuchi/n/n17982922130d",
+    "url": "https://note.com/missiondrivencom/n/n4cfd56993b43",
     "status": "ok",
     "method": "http"
    },
@@ -1661,9 +2021,9 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/ku2t/n/nd08ac718468b",
+    "url": "https://www.env.go.jp/earth/ondanka/supply_chain/gvc/files/guide/TCFD_senryaku_guide_kanni.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://note.com/masa_kei/n/n867eafea1d64",
@@ -1671,7 +2031,7 @@
     "method": "http"
    },
    {
-    "url": "https://otemachiprep.com/fp-013-scenario-planning/",
+    "url": "https://note.com/ku2t/n/nd08ac718468b",
     "status": "ok",
     "method": "http"
    },
@@ -1686,9 +2046,14 @@
     "method": "http"
    },
    {
-    "url": "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://globis.jp/article/4qka-bjbfex/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wiwiw.com/column/column-025/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://astah.change-vision.com/ja/tutorial/files/structured_analysis.pdf",
@@ -1696,17 +2061,22 @@
     "method": "pdf"
    },
    {
-    "url": "https://globis.jp/article/4qka-bjbfex/",
+    "url": "https://jp.linkedin.com/pulse/integrating-scenario-analysis-sampling-based-complex-system-federici-2bgyf?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://eneken.ieej.or.jp/data/pdf/1030.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://archeco.co.jp/ux-design/2021/03/03/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%82%92%E5%AD%A6%E3%81%B6/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ibm.com/jp-ja/think/topics/scenario-analysis",
     "status": "ok",
     "method": "http"
    },
@@ -1716,14 +2086,14 @@
     "method": "pdf"
    },
    {
-    "url": "https://blog.workday.com/ja-jp/6-scenario-planning-tools-for-strategic-management-of-your-organization.html",
+    "url": "https://www.ibm.com/jp-ja/think/topics/scenario-analysis",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://eneken.ieej.or.jp/data/pdf/1030.pdf",
+    "url": "https://blog.workday.com/ja-jp/6-scenario-planning-tools-for-strategic-management-of-your-organization.html",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://www.deloitte.com/jp/ja/services/financial-advisory/services/scenario-planning.html",
@@ -1731,22 +2101,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.change-agent.jp/learningorganization/scenario/scenariocase.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://catalog.monex.co.jp/article/?p=63728",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1756,19 +2111,24 @@
     "method": "http"
    },
    {
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "status": "ok",
+    "url": "https://quizlet.com/study-guides/structured-analytic-techniques-in-intelligence-analysis-meth-2aa71e5d-3003-46b5-90b6-b69be2b50de7",
+    "status": "http_403",
     "method": "http"
-   },
-   {
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
-    "status": "ok",
-    "method": "browser"
    }
   ]
  },
@@ -1776,19 +2136,19 @@
   {
    "query": "構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務 site:note.com",
    "results": [
+    "https://note.com/apple_ringo/n/n51f7441a60c4",
+    "https://note.com/forestpub/n/n27c8ee566b34",
+    "https://note.com/ryo_saku/n/n6c947bd66203",
     "https://note.com/everprogress/n/nc066813442e3",
+    "https://note.com/suzu_sho88/n/n405a7395bb3f",
+    "https://note.com/missiondrivencom/n/n4cfd56993b43",
     "https://note.com/e_dao/n/ncc804c0621e3",
-    "https://note.com/e_dao/n/n66df0213c7f2",
-    "https://note.com/yoshitakey/n/nfe9c8576cb5b",
-    "https://note.com/honda_crosscom/n/n3302b525ddcc",
-    "https://note.com/tsunobuchi/n/n17982922130d",
-    "https://note.com/tasuto11/n/n2ec2aabccbab",
-    "https://note.com/tsunobuchi/n/n7346415104f8",
-    "https://note.com/gtminami/n/nb8f28450c877",
-    "https://note.com/kagawatomo/n/n455c241c3a9f"
+    "https://note.com/alive_lupine1592/n/n056ff825c277",
+    "https://note.com/tomohii125/n/nd8406bc43291",
+    "https://note.com/e_dao/n/n66df0213c7f2"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1798,17 +2158,17 @@
    "results": [
     "https://www.consulnote.com/articles/problem-solving/what-if-analysis/",
     "https://note.com/kenmochitakashi/n/n172889d4dbcd",
-    "https://note.com/ku2t/n/nd08ac718468b",
+    "https://www.env.go.jp/earth/ondanka/supply_chain/gvc/files/guide/TCFD_senryaku_guide_kanni.pdf",
     "https://note.com/masa_kei/n/n867eafea1d64",
-    "https://otemachiprep.com/fp-013-scenario-planning/",
+    "https://note.com/ku2t/n/nd08ac718468b",
     "https://smbiz.asahi.com/article/14856644",
     "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
-    "https://www.youtube.com/watch?v=xj8vNebgY1s",
-    "https://note.com/ajike/n/n772fce7d1d45",
-    "https://note.com/koyoko/n/ne73751b327d8"
+    "https://info.nano.globis.ac.jp/review/furikaeri/keyword/291?page=26",
+    "https://note.com/koyoko/n/ne73751b327d8",
+    "https://note.com/ajike/n/n772fce7d1d45"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -1817,15 +2177,15 @@
    "query": "構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務 やり方",
    "results": [
     "https://proxia-hd.com/dictionary/structured-analysis/",
-    "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
-    "https://astah.change-vision.com/ja/tutorial/files/structured_analysis.pdf",
     "https://globis.jp/article/4qka-bjbfex/",
-    "https://archeco.co.jp/ux-design/2021/03/03/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%82%92%E5%AD%A6%E3%81%B6/",
-    "https://www.ibm.com/jp-ja/think/topics/scenario-analysis",
-    "https://journal.jogmec.go.jp/content/300522184.pdf",
-    "https://otemachiprep.com/fp-013-scenario-planning/",
+    "https://www.wiwiw.com/column/column-025/",
+    "https://astah.change-vision.com/ja/tutorial/files/structured_analysis.pdf",
+    "https://jp.linkedin.com/pulse/integrating-scenario-analysis-sampling-based-complex-system-federici-2bgyf?tl=ja",
+    "https://eneken.ieej.or.jp/data/pdf/1030.pdf",
+    "https://www.thinknavi.ai/ja/tools/scenario-analysis/",
+    "https://info.nano.globis.ac.jp/review/furikaeri/keyword/6320?page=24",
     "https://www.jstage.jst.go.jp/article/jergo/44spl/0/44spl_0_42/_pdf/-char/ja",
-    "https://note.com/koyoko/n/ne73751b327d8"
+    "https://archeco.co.jp/ux-design/2021/03/03/構造化シナリオを学ぶ/"
    ],
    "engines": [
     "ddgs:google",
@@ -1838,54 +2198,54 @@
    "results": [
     "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
     "https://astah.change-vision.com/ja/tutorial/files/structured_analysis.pdf",
+    "https://archeco.co.jp/ux-design/2021/03/03/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%82%92%E5%AD%A6%E3%81%B6/",
     "https://journal.jogmec.go.jp/content/300522184.pdf",
     "https://www.ibm.com/jp-ja/think/topics/scenario-analysis",
     "https://blog.workday.com/ja-jp/6-scenario-planning-tools-for-strategic-management-of-your-organization.html",
     "https://eneken.ieej.or.jp/data/pdf/1030.pdf",
     "https://www.deloitte.com/jp/ja/services/financial-advisory/services/scenario-planning.html",
-    "https://www.change-agent.jp/learningorganization/scenario/scenariocase.html",
-    "https://catalog.monex.co.jp/article/?p=63728",
-    "https://www.jstage.jst.go.jp/article/jergo/44spl/0/44spl_0_42/_pdf/-char/ja"
+    "https://www.jstage.jst.go.jp/article/jergo/44spl/0/44spl_0_42/_pdf/-char/ja",
+    "https://archeco.co.jp/ux-design/2021/03/03/構造化シナリオを学ぶ/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "structured analytic techniques scenarios key assumptions check practitioner",
    "results": [
-    "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf",
+    "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
     "https://themindcollection.com/structured-analytic-techniques/",
+    "https://nhimg.org/structured-analytic-techniques-guide",
+    "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
     "https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/",
-    "https://greydynamics.com/a-guide-to-structured-analytic-techniques-sats-for-intelligence/",
-    "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
-    "https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf",
-    "https://www.youtube.com/watch?v=HJURsQ3DoDM",
-    "https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283",
-    "https://nhimg.org/structured-analytic-techniques-guide"
+    "https://quizlet.com/study-guides/structured-analytic-techniques-in-intelligence-analysis-meth-2aa71e5d-3003-46b5-90b6-b69be2b50de7",
+    "https://analyst1.com/cyberpedia/intelligence-analysis-methods/",
+    "https://www.sojubear.dev/blog/a-field-guide-to-structured-analytic-techniques",
+    "https://www.oas.org/cicaddocs/Document.aspx?Id=2575",
+    "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 13
   },
   {
    "query": "site:note.com 構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務",
    "results": [
-    "https://note.com/ignitionpoint/n/na7fe19d0ca17",
+    "https://note.com/yusuke_motoyama/n/n8f2fbe4a3102",
     "https://note.com/yusuke_motoyama/n/ndc237349aac7",
-    "https://note.com/keisemi/n/nb51a24e14e97",
+    "https://note.com/apple_ringo/n/n51f7441a60c4",
+    "https://note.com/ignitionpoint/n/na7fe19d0ca17",
     "https://note.com/note_tds/n/n595913f89c9f",
-    "https://note.com/goldmist1959/n/na4e50a48e727",
-    "https://note.com/kongoshuppan/n/nac26a91b1bc8",
+    "https://note.com/ryo_saku/n/n6c947bd66203",
+    "https://note.com/forestpub/n/n27c8ee566b34",
     "https://note.com/bizgram/n/n3dbed12f95ea",
-    "https://note.com/ken0001/n/nfbbd5dbfec01",
-    "https://note.com/e_dao/n/n66df0213c7f2",
-    "https://note.com/wednes12/n/nf51926fe5515"
+    "https://note.com/suzu_sho88/n/n405a7395bb3f",
+    "https://note.com/keisemi/n/nb51a24e14e97"
    ],
    "engines": [
     "ddgs:google",
@@ -1897,18 +2257,18 @@
    "query": "site:x.com 構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務",
    "results": [
     "https://x.com/kyoritsu_pub/status/2125783707038650632",
-    "https://x.com/mt_pb_ai/status/2127549625104236855",
-    "https://x.com/Qlik_JP",
-    "https://x.com/hakutoshobo",
-    "https://x.com/shima0hide/status/2127700119122567189",
+    "https://x.com/kbird2017/status/1227910392166461446",
     "https://x.com/coach_kubota/status/2126224917582753846",
-    "https://x.com/developer_quant/status/2127536128068858245",
-    "https://x.com/Hitachi_Japan",
+    "https://x.com/IsaoHosoya",
+    "https://x.com/mt_pb_ai/status/2127549625104236855",
+    "https://x.com/company_hack",
     "https://x.com/sai_zukai",
-    "https://x.com/kyoritsu_pub/status/2127590539788976447"
+    "https://x.com/kmic67/status/2128763863617376276",
+    "https://x.com/ai_biostat",
+    "https://x.com/developer_quant/status/2127536128068858245"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1916,16 +2276,16 @@
   {
    "query": "site:linkedin.com 構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務",
    "results": [
+    "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
     "https://jp.linkedin.com/in/kazusa-nishioka-05601039",
     "https://jp.linkedin.com/in/eishin-matsumoto-206b23106",
     "https://jp.linkedin.com/pulse/how-quality-engineering-prevents-ai-generated-tests-6o1ic?tl=ja",
-    "https://jp.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec?tl=ja",
     "https://jp.linkedin.com/posts/bambootakemura_ifrs-s2のシナリオ分析どこまで書けば十分か比例性原則の実務的読み方-activity-7439103591295963136-TKap",
     "https://jp.linkedin.com/pulse/integrating-scenario-analysis-sampling-based-complex-system-federici-2bgyf?tl=ja",
-    "https://www.linkedin.com/posts/pwc-japan-グループ_リスク耐性強化のためのシナリオ分析整備支援-activity-7053925197212528640-67fB",
     "https://www.linkedin.com/posts/satoru-demoto-90b98979_tcfd-シナリオ分析-実践ガイド最新版の解説-取組のポイントと開示事例12-activity-7054583100395204609-KA6C",
+    "https://www.linkedin.com/posts/pwc-japan-グループ_リスク耐性強化のためのシナリオ分析整備支援-activity-7053925197212528640-67fB",
     "https://jp.linkedin.com/pulse/stress-testing-scenario-analysis-risk-management-marcin-majka-ntf3f?tl=ja",
-    "https://jp.linkedin.com/pulse/scenario-analysis-business-environment-how-define-pishyi-mba-pmp-5j4ne?tl=ja"
+    "https://jp.linkedin.com/learning/building-financial-models-for-decision-making/10321006"
    ],
    "engines": [
     "ddgs:bing",
@@ -1936,50 +2296,47 @@
   {
    "query": "site:facebook.com 構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務",
    "results": [
-    "https://www.facebook.com/scenario.center/",
-    "https://www.facebook.com/scenariokouza/",
-    "https://www.facebook.com/scenariocenter.osaka/",
     "https://www.facebook.com/kearneytokyo/posts/1606350459641747/",
     "https://www.facebook.com/ProtivitiJapan/videos/on-demandgrcツール-auditboard活用ウェビナー/2628780897496490/",
     "https://www.facebook.com/groups/332629670201418/posts/3371276976336657/",
-    "https://www.facebook.com/fisco.ScenarioAnalysis/"
+    "https://www.facebook.com/scenario.center/",
+    "https://www.facebook.com/scenariokouza/",
+    "https://www.facebook.com/fisco.ScenarioAnalysis/",
+    "https://www.facebook.com/travien999/videos/もしフルシチョフが引かなかったらキューバ危機仮定-史実ではミサイルは撤去されましたでももし撤去されなかったら-島にはソ連兵4万人以上と戦場用の核米軍が上陸すれば/2596567224156873/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務 note 社長",
    "results": [
+    "https://note.com/kenmochitakashi/n/n172889d4dbcd",
+    "https://note.com/tag/%E6%A7%8B%E9%80%A0%E5%8C%96",
+    "https://www.consulnote.com/tags/%E5%95%8F%E9%A1%8C%E6%A7%8B%E9%80%A0%E5%8C%96/",
+    "https://note.com/anozaki/n/n553a902a2f68",
     "https://note.com/komuin_tenshoku/n/n79af155931a3",
-    "https://note.com/witty_borage660/n/nc5089fbece9b",
-    "https://note.com/apple_ringo/n/n51f7441a60c4",
-    "https://note.com/age/n/nbb68c6d2533a",
-    "https://business.nikkei.com/atcl/gen/19/00461/012600562/",
-    "https://info.nano.globis.ac.jp/review/furikaeri/keyword/1651?page=76",
-    "https://note.com/missiondrivencom/n/n4cfd56993b43",
-    "https://www.youtube.com/watch?v=LqdELKyMEuw",
-    "https://note.com/apple_ringo/n/n05969dd52c74",
-    "https://note.com/utsusemido/n/n51fadf9042fe"
+    "https://info.nano.globis.ac.jp/review/furikaeri/keyword/291?page=26",
+    "https://archeco.co.jp/ux-design/2021/03/03/%E6%A7%8B%E9%80%A0%E5%8C%96%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%82%92%E5%AD%A6%E3%81%B6/",
+    "https://globis.jp/article/4qka-bjbfex/"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 8
   },
   {
    "query": "構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務 X 投稿",
    "results": [
     "https://www.youtube.com/watch?v=sDOGvUNzdm8",
     "https://note.com/kenmochitakashi/n/n172889d4dbcd",
-    "https://smbiz.asahi.com/article/14856644",
     "https://astah.change-vision.com/ja/tutorial/files/structured_analysis.pdf",
-    "https://www.env.go.jp/earth/ondanka/supply_chain/gvc/files/guide/TCFD_tebiki.pdf",
+    "https://smbiz.asahi.com/article/14856644",
     "https://globis.jp/article/4qka-bjbfex/",
     "https://journal.jogmec.go.jp/content/300522184.pdf",
-    "https://otemachiprep.com/fp-013-scenario-planning/",
+    "https://www.env.go.jp/earth/ondanka/supply_chain/gvc/files/guide/TCFD_tebiki.pdf",
+    "https://www.ibm.com/jp-ja/think/topics/scenario-analysis",
     "https://www.jstage.jst.go.jp/article/jergo/44spl/0/44spl_0_42/_pdf/-char/ja",
     "https://note.com/koyoko/n/ne73751b327d8"
    ],
@@ -1992,59 +2349,395 @@
   {
    "query": "structured analytic techniques scenarios key assumptions check practitioner site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/anthony-vassalo-81a7b54b_integrating-forecasting-with-gaming-building-activity-7454549185166667776-fOZk",
-    "https://www.linkedin.com/in/kathy-pherson-1978195",
-    "https://www.linkedin.com/top-content/economics/cost-benefit-analysis-techniques/scenario-analysis-in-cost-benefit-studies/",
+    "https://www.linkedin.com/learning/advanced-strategic-threat-intelligence-research-and-reporting/structured-analytic-techniques-sats",
+    "https://www.linkedin.com/in/juanpablosanchez",
+    "https://www.linkedin.com/posts/college-of-public-service_structured-analytic-techniques-in-an-intelligence-activity-7303085697375105026-fvHR",
+    "https://www.linkedin.com/posts/william-glynn-2018_the-key-assumptions-check-a-key-assumptions-activity-7496117228413702146-pBjk",
+    "https://www.linkedin.com/posts/dr-shay-hershkovitz-6b96802_intelligenceanalysis-intelligence-activity-7279496516749180929-CJ3j",
+    "https://www.linkedin.com/top-content/project-management/decision-analysis-in-project-management/scenario-analysis-implementation/",
     "https://www.linkedin.com/top-content/training-development/feedback-in-employee-training/feedback-sensitivity-analysis/",
-    "https://www.linkedin.com/pulse/evolving-role-analyst-business-analysis-playbook-fabricio-laguna-16qdf",
-    "https://www.linkedin.com/in/amanda-timko-58a60332b",
-    "https://www.linkedin.com/posts/paul-prouse-741283245_intelligenceleadership-intelligenceanalysis-activity-7460177000587227136-62MX",
     "https://www.linkedin.com/pulse/10-prompting-techniques-transform-how-advisors-work-ai-michael-v08wf",
-    "https://www.linkedin.com/posts/ghosh-soumajit_requirement-gathering-vs-requirement-elicitation-activity-7479211794528473089-2kTm",
-    "https://nz.linkedin.com/company/alcon-intelligence"
+    "https://www.linkedin.com/posts/dark-peak-analytics_healtheconomics-heor-structuredexpertelicitation-activity-7506275854142910464-LCaP",
+    "https://www.linkedin.com/pulse/structured-analytic-techniques-sats-explanation-relevance-shawn-riley-fglec"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 15
   }
  ],
  "missing": {},
  "new_this_run": {
+  "実例": [
+   {
+    "quote": "example, the extent to which other people",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "For example, military analysis may focus",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "these forces actually fight?). In this case,",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "might fluctuate. All of these examples",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Key Assumptions Check: The 2002 DC Sniper Case",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "a good example of how this technique could have been applied. After the initial flurry of",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "accurately. In the case of HUMINT , this will",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "builds a more concrete case for the analytic",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "when it is important to make a case that a",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "case, explore what could account for",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "hypotheses—in some cases, analysts",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "hypotheses. In the latter case, the evidence can",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "best possible case for an alternative",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "In some cases, the analyst or a team",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "merits of each case, pose questions back",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "builds the best possible counter-case and requires a written response that records residual risks.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "flips a core premise and explores its consequences, often revealing hidden dependencies and edge cases worth tracking.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "step challenges the case and captures any residual risk that decision-makers should hold in mind.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Availability. Probability estimates are",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Anchoring. Probability estimates are",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "certainty into a probability estimate, people",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "goal-maximizing policy is overestimated.",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
   "手順・やり方": [
    {
-    "quote": "SATs form a methodology for qualitative analysis of the kinds of uncertainties that analysts deal with.",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "quote": "How To Use These Techniques .................................................................................. 5",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "See events from perspective of adversary or others: Assessment of Cause and Effect (Key Assumptions Check, Role Playing, Red Hat Analysis), Challenge Analysis (Red Team Analysis, Delphi Method), Conflict Management, Decision Support (Impact Matrix).",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "quote": "HOW TO USE THESE TECHNIQUES",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Structured Brainstorming: Systematic, multistep process with silent brainstorming and sticky notes or wiki, led by facilitator, to identify variables, driving forces, hypotheses, key players/stakeholders, evidence, potential solutions, potential outcomes.",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "quote": "step process will help analysts:",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Scenarios Analysis: Postulate different scenarios to identify ways situation might develop, to help decide how to exploit opportunities or avoid risks.",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "quote": "other structured methods explained later",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "Deception Detection: Use checklists to determine when to look for deception, discover whether deception is present, and figure out how to avoid being deceived. Checklists: Motive, Opportunity, and Means (MOM), Post Opposition Practices (POP), Manipulability of Sources (MOSES), Evaluation of Evidence (EVE).",
-    "url": "https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c",
+    "quote": "possible next steps for further research",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
     "pass": 3,
-    "first_seen": "2026-12-03"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Like other contrarian methods, “What If?”",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "stepping back to consider what alternative",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to step outside their normal analytic",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A two-phase, twelve-step, structured",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "managers—are reluctant to change. Rather than trying to fit ideas into the framework of",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "next steps for analysis.",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "and contextual framework. By recasting the",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• It provides a broader analytic framework",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "a more advanced analytic methods course and usually require substantial commitments of",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Have Seen Coming and How To Prevent Them. Examines the cognitive, organizational and",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Analysis of Competing Hypotheses step by step",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The value of SATs is that a colleague can see the assumptions and evidence behind a judgement and disagree with a specific step.",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "The Tradecraft Primer describes four steps: write down the current analytic line; identify all premises, stated and unstated, it depends on; challenge each by asking whether it must be true and whether it holds in all conditions; then reduce the list to assumptions that must be true and identify what information could invalidate them. Applied to a typical incident judgement:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ACH is described in Chapter 8 of Heuer's book as an eight-step methodology, and the Tradecraft Primer gives a closely related sequence. In CTI form:",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Consistent language matters as much as method. Intelligence Community Directive 203,",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "NIST: Cybersecurity Framework 2.0",
+    "url": "https://nhimg.org/structured-analytic-techniques-guide",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Structured Analytical Techniques are simple, repeatable methods that help analysts reduce bias, test alternatives, and show their working. They make reasoning transparent and judgments easier to defend when information is incomplete or moving fast.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Intelligence analysis is the craft of making sound judgments with imperfect information. SATs provide step-by-step methods that organise thinking, reveal assumptions, and explain how conclusions were reached. They are not extra paperwork. They are the notes and tables that underpin a clear brief and allow others to see the path from evidence to judgment.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "A little structure slows thinking just enough to avoid blind spots. It clarifies what we believe, why we believe it, what would change our view, and how the evidence stacks up across competing explanations. Shared methods also make collaboration smoother. When a team uses the same approach, reviews run faster and briefings are easier to follow.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "step challenges the case and captures any residual risk that decision-makers should hold in mind.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Cognitive and perceptual biases in",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "treatment of cognitive bias found in the Sherman",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Common Perceptual and Cognitive Biases",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Biases in Evaluating Evidence",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Biases in Estimating Probabilities",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Biases in Perceiving Causality",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "bias, “analysis can be improved.”3",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "common mistakes that can lead to",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "free of his or her cognitive biases without",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "to good analysis and provides techniques for overcoming mind-sets and cognitive biases.",
+    "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Structured Analytical Techniques are simple, repeatable methods that help analysts reduce bias, test alternatives, and show their working. They make reasoning transparent and judgments easier to defend when information is incomplete or moving fast.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Across government and industry, analysts studied why assessments go wrong and found patterns in bias, groupthink, and overconfidence. Richard Heuer’s",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Bias shows up in assumptions, habits, and group dynamics. SATs expose assumptions, require written alternatives, and emphasise evidence that would change the view. This combination does not remove bias, but it makes it visible and manageable. It also creates an audit trail that improves reviews and strengthens confidence language in briefings.",
+    "url": "https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 17,
+ "runs": 18,
  "first_researched_at": "2026-11-06T04:10:55.442424+00:00"
 }

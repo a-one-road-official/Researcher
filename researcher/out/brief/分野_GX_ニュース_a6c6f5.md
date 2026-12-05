@@ -1,9 +1,9 @@
 # 分野_GX_ニュース（業界ニュース（毎日）・顧客起点の3C＋PEST・事実のみ）
 
 ### 業界ニュース（毎日）｜ペロブスカイト太陽電池（perovskite solar cell）
-- 取得：2026-12-04T13:58・調査12回目・読んだ頁47
+- 取得：2026-12-05T16:11・調査13回目・読んだ頁45
 - 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
-- 顧客（金を払う側）（78件）：
+- 顧客（金を払う側）（76件）：
   - ［一次］2026-12-04「埼玉県では現在、脱炭素社会、カーボンニュートラルを目指し、再生可能エネルギー導入のため、県民や事業者に対し、太陽光発電設備の設置費の補助など様々な支援を行っているとともに、県有施設への太陽光発電設備の導入に取り組んでいるものと認識をしております」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「このような中、国では、令和7年2月18日に閣議決定された政府実行計画において、ペロブスカイト太陽電池の率先導入を掲げています」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「政府は6月、ペロブスカイト太陽電池の導入について、国が保有する施設へ2035年に50メガワットから70メガワット、2040年に100メガワット以上を導入する目標を設定いたしました」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
@@ -15,7 +15,7 @@
   - ［一次］2026-12-03「本ガイドラインでは、ペロブスカイト太陽電池、カルコパイライト太陽電池（CIS太陽電池）、薄型結晶シリコン太陽電池などのフレキシブル太陽電池について、安全・信頼性を考慮した上で導入を進める観点から、太陽光発電設備の構造や電気に関する設計・施工の要求事項について、建築、電気などの各分野で注意すべき事項を文献などから取りまとめました」https://www.nedo.go.jp/news/press/AA5_101922.html
   - ［一次］2026-12-03「さらに、2022年2月のロシアによるウクライナ侵略以降、エネルギー安定供給の確保が世界的に大きな課題となる中、GX（グリーントランスフォーメーション）を通じて脱炭素、エネルギー安定供給、経済成長の三つを同時に実現するべく、2023年2月に「GX実現に向けた基本方針」が閣議決定され、改めて再生可能エネルギーの重要性が強調されています」https://www.nedo.go.jp/news/press/AA5_101922.html
   - ［一次］2026-11-08「安全性認証や製品規格の標準化、サプライチェーンの確立、製造技術や施工人材の育成など業界共通の課題解決に取り組み、日本全体でペロブスカイト関連の産業競争力の強化につなげるものです」https://www.nef.or.jp/keyword/20260930.html
-- 顧客の競合（奪いに来る側）（71件）：
+- 顧客の競合（奪いに来る側）（81件）：
   - ［一次］2026-11-06「して使用され、主に中国・韓国の太陽電」https://www.npcgroup.net/images/ir/pdf/plan_potential_20251128.pdf
   - ［一次］2026-11-06「顧客となる企業は主に米国や日本の太陽電池メーカー」https://www.npcgroup.net/images/ir/pdf/plan_potential_20251128.pdf
   - ［一次］2026-11-06「米国太陽電池市場の規模：世界第2位（出所：National Renewable Energy Laboratory「Winter 2025 Solar Industry Update」）」https://www.npcgroup.net/images/ir/pdf/plan_potential_20251128.pdf
@@ -27,13 +27,13 @@
   - ［記事］2026-11-11「外国株式（外国ETF、外国預託証券を含む）の売買取引には、売買金額（現地約定金額に現地手数料と税金等を買いの場合には加え、売りの場合には差し引いた額）に対し最大1.045％（税込み）（売買代金が75万円以下の場合は最大7,810円（税込み））の国内売買手数料をいただきます」https://www.nomura.co.jp/wealthstyle/article/0455/
   - ［記事］2026-11-06「国内の輸入販売業のモリベニは、中国スタートアップの極電光能（ウトモライト）と業務提携し、ガラス型ペロブスカイト太陽電池を2024年4月から試験販売を開始しています」https://enetech.co.jp/guide/perovskite-solar-cells/
   - ［記事］2026-11-06「販売会社や商社も、結晶シリコンとペロブスカイトを用途に応じて組み合わせる提案力が競争力になるだろう」https://solarjournal.jp/news/67839/
-- 政治（法・予算・規制）（78件）：
+- 政治（法・予算・規制）（70件）：
   - ［一次］2026-12-04「このような中、国では、令和7年2月18日に閣議決定された政府実行計画において、ペロブスカイト太陽電池の率先導入を掲げています」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「政府は6月、ペロブスカイト太陽電池の導入について、国が保有する施設へ2035年に50メガワットから70メガワット、2040年に100メガワット以上を導入する目標を設定いたしました」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「また、来年度、自治体や企業が導入する太陽光発電設備のシリコン製パネル本体の購入費用への補助金を見直す方針を示し、ペロブスカイト太陽電池の導入を支援の対象として、来年度予算の概算要求に今年度当初予算の4倍を計上しています」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「他方、ペロブスカイト太陽電池は、近年発電効率が急速に改善している一方で、メーカーの量産体制が十分に整っておらず、通常の単層モジュールの太陽光発電と比較しても耐用年数が短く、国の資料を基に算出したところ、シリコン型に比べ、国の補助金を活用してもなお3倍の価格差があり、現時点ではコスト面の課題があります」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-03「2025年2月に閣議決定された第7次エネルギー基本計画において、2050年のカーボンニュートラルの実現に向けて、「再生可能エネルギーの主力電源化を徹底し、関係省庁や地方公共団体が連携して施策を強化することで、地域との共生と国民負担の抑制を図りながら最大限の導入を促す」https://www.nedo.go.jp/news/press/AA5_101922.html
-- 経済（規模・価格・為替）（45件）：
+- 経済（規模・価格・為替）（51件）：
   - ［一次］2026-12-04「他方、ペロブスカイト太陽電池は、近年発電効率が急速に改善している一方で、メーカーの量産体制が十分に整っておらず、通常の単層モジュールの太陽光発電と比較しても耐用年数が短く、国の資料を基に算出したところ、シリコン型に比べ、国の補助金を活用してもなお3倍の価格差があり、現時点ではコスト面の課題があります」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-11-11「このため、経済産業省はNEDOに総額2兆円の基金を造成し、官民で野心的かつ具体的な目標を共有した上で、これに経営課題として取り組む企業などを研究開発・実証から社会実装まで10年間継続して支援するグリーンイノベーション基金事業（以下、本基金事業）を立ち上げました」https://www.nedo.go.jp/news/press/AA5_101885.html
   - ［一次］2026-11-04「政府も活用に向けた取り組みを後押ししており、「グリーンイノベーション（GI）基金」（令和2年度第3次補正予算にて国立研究開発法人新エネルギー・産業技術総合開発機構［NEDO］に造成した2兆円の基金）において、「次世代型太陽電池の開発プロジェクト」（498億円）を立ち上げ、2030年の社会実装を目指しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/perovskite_solar_cell_02.html
@@ -45,43 +45,43 @@
   - ［一次］2026-11-04「⚫ ペロブスカイト太陽電池を含めた再エネ電源の普及を担う人材育成のために今年度に調査事業を実施し、」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
   - ［一次］2026-11-04「ペロブスカイト太陽電池導入拡大に向けて必要なスキルや課題を整理し、人材育成策を検討する」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
   - ［記事］2026-12-02「ペロブスカイト太陽電池の課題として、研究開発・設置施工に関わる人材不足がリソース制約に挙げられています」https://digital-supporter.net/mirai-ai/17invest/perovskite.html
-- 技術（新しい技術・実証）（111件）：
+- 技術（新しい技術・実証）（108件）：
   - ［一次］2026-12-04「本格的な普及に向けては、技術開発や生産体制の整備だけでなく、公共部門などが率先して導入し、需要をつくり出していくことが重要であるとの方向性も示されていることから、自治体への普及も今後進められていくと思われます」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「本県も、次世代型太陽電池の導入拡大及び産業競争力強化に向けた官民協議会に加盟しており、様々な研究をされていると思います」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「神奈川県では現在、企業との連携協定に基づき、県有施設を実証フィールドとして提供する取組に加え、民間企業が主体となる実証に対する補助制度を設けるなど、官民連携によって社会実装を進めています」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「そのためには、軽量で柔軟という特性から、屋根だけでなく、壁や窓などにも活用の幅が広がるペロブスカイト型の次世代型太陽電池の活用を進めていく必要があります」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
   - ［一次］2026-12-04「今後も、国やメーカー、さいたま市をはじめとする先行自治体から、導入の検討に必要な情報を収集し、市町村のニーズに応じて積極的に情報提供するとともに、メーカー等が希望する場合には実証の場を提供するなどで、県内への普及拡大につなげてまいりたいと思います」https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/4/o/02.html
-- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- 検索結果の抜粋：未完（まだ取れていない・掘る対象）
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（note・本文）（43件）：
-  - ［SNS］2026-12-02「ペロブスカイト太陽電池、全国販売へ 東京電力と積水化学の協業で、屋根の電気は「40円」から「12円」に近づくか」https://note.com/hirokimiyano/n/n744fed626cff
-  - ［SNS］2026-12-02「東京電力ホールディングスと積水化学工業が、薄くて軽い次世代の太陽電池「ペロブスカイト太陽電池」の販売と施工を、全国で始めます。日本経済新聞が2026年12月1日に報じました。」https://note.com/hirokimiyano/n/n744fed626cff
-  - ［SNS］2026-12-02「このニュースは「国産の新しい太陽電池が、いよいよ全国で買えるようになる」と読めます。それは間違いではありません。ただ、見落とされやすい点があります。今回の協業の中心にあるのは、電池そのものの性能ではなく「屋根の上の工事」です。」https://note.com/hirokimiyano/n/n744fed626cff
-  - ［SNS］2026-12-02「軽い太陽電池は、軽いというだけでは安くなりません。どう固定するか、誰が工事をするか、雨漏りしたら誰が責任を持つか。こうした地味な問題が片づかない限り、工場や倉庫の屋根には広がらないのです。」https://note.com/hirokimiyano/n/n744fed626cff
-  - ［SNS］2026-12-02「この記事では、公開資料の数字を使って、ペロブスカイトの電気が1キロワット時あたり約40円から約12円まで下がるには何が必要なのかを分解します。そのうえで、東京電力と積水化学それぞれの狙い、「原発20基分」という目標の実際の大きさ、中国勢との距離、そして自社の屋根に載せるかどうかを考える企業が確認すべきことまで整理します。」https://note.com/hirokimiyano/n/n744fed626cff
+- SNS・note（note・本文）（50件）：
+  - ［SNS］2026-12-05「ペロブスカイト太陽電池の「現在地」——太陽光業界の中の人間として思うこと」https://note.com/lucid_robin8737/n/nc77acc9c9596
+  - ［SNS］2026-12-05「太陽光業界に身を置いていると、最近やたらと「ペロブスカイト」という言葉を耳にする機会が増えました。政府もメディアも盛んに取り上げ、まるで夢の技術が目前に迫っているかのような熱気です。でも正直に言うと、現場の人間からすると「うん、注目すべきだけど、ちょっと待って」という感覚があります。」https://note.com/lucid_robin8737/n/nc77acc9c9596
+  - ［SNS］2026-12-05「今日はそんな業界人目線で、ペロブスカイト太陽電池の現在地を整理してみたいと思います。」https://note.com/lucid_robin8737/n/nc77acc9c9596
+  - ［SNS］2026-12-05「ペロブスカイト太陽電池とは、「ペロブスカイト構造」と呼ばれる特殊な結晶構造を持つ材料を発電層に使った次世代型の太陽電池です。発明したのは日本人——桐蔭横浜大学の宮坂力特任教授で、いわば日本が産んだ技術です。」https://note.com/lucid_robin8737/n/nc77acc9c9596
+  - ［SNS］2026-12-05「従来のシリコン系太陽電池との最大の違いは、その物理的特性にあります。」https://note.com/lucid_robin8737/n/nc77acc9c9596
+- 検索結果の抜粋：未完（まだ取れていない・掘る対象）
+- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜水電解装置（water electrolyzer）
-- 取得：2026-12-04T13:54・調査12回目・読んだ頁40
+- 取得：2026-12-05T17:00・調査13回目・読んだ頁40
 - 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
-- 顧客（金を払う側）（41件）：
-  - ［一次］2026-12-04「日本でも、水電解装置の安全・安定稼働や、部素材の革新的な技術に強みをもつ企業が開発を進めています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
-  - ［一次］2026-12-04「また、水素ステーションからパイプラインなどを通じて車両以外の近隣の水素需要に供給する取り組みも一部の企業でおこなわれており、今後は水素ステーションが供給拠点としてマルチ化していく可能性も見込まれています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
-  - ［一次］2026-12-04「とくに製造業では、サプライチェーン全体でカーボンニュートラルに取り組むグローバル大企業が出現しており、日本のメーカーでも、工場を早期に脱炭素化することが喫緊の課題となっています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
-  - ［一次］2026-12-04「たとえば、カーエアコンなどの自動車用熱機器製品やガソリンエンジン用燃料供給・噴射装置の製造をおこなうデンソー福島は、トヨタ自動車と共同で、工場内で再エネから水電解装置を使った水素を製造し、製造した水素を工場ガス炉内で活用する実証をおこなっています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
-  - ［一次］2026-12-04「また、自社工場で製造した建物部材（プレキャストコンクリート）の販売やその部材を用いた集合住宅の建設などをおこなう大成ユーレックの川越工場では、工場を一つの地域に見立てたエネルギーシステムモデルを開発しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
-- 顧客の顧客（発注元が求めること）（39件）：
+- 顧客（金を払う側）（48件）：
+  - ［一次］2026-12-05「水素や燃料電池に関連する産業の集積地を目指す山梨県企業局を幹事企業に、プロジェクトに参画した10団体によって、国内最大規模となる水素製造拠点「グリーン水素パーク -白州-」（以下、グリーン水素パーク）が山梨県北杜市に建設されました」https://green-innovation.nedo.go.jp/article/greenhydrogen/
+  - ［一次］2026-12-05「水電解装置で生産した水素は、およそ2kmのステンレス製パイプラインを経由して、隣接地にあるサントリーの南アルプス白州工場に供給されます」https://green-innovation.nedo.go.jp/article/greenhydrogen/
+  - ［一次］2026-12-05「カナデビア製とシーメンス・エナジー製の2系統の水素製造装置で構成され、パイプラインを経由して隣接地にあるサントリーの南アルプス白州工場に化石代替燃料として供給される（出典：山梨県企業局）」https://green-innovation.nedo.go.jp/article/greenhydrogen/
+  - ［一次］2026-12-05「(1)は、量産可能かつスケーラブルな特徴を備えた水電解装置の大型化・モジュール化を実現する技術を開発することです」https://green-innovation.nedo.go.jp/article/greenhydrogen/
+  - ［一次］2026-12-05「大型の実システムにおいても高い性能を実現するには、スタッキング（膜などの部材の積層方法）構造の最適化や、高コストな触媒金属の使用量を抑えた電極の開発など、水電解装置メーカーとの間で実装のすり合わせが必要です」https://green-innovation.nedo.go.jp/article/greenhydrogen/
+- 顧客の顧客（発注元が求めること）（40件）：
+  - ［一次］2026-12-05「このテーマでは具体的な研究開発内容として、(1)水電解装置の大型化・モジュール化技術開発、(2)優れた新部材の装置への実装技術開発、(3)熱需要や産業プロセス等の脱炭素実証、の3つに取り組んでいます」https://green-innovation.nedo.go.jp/article/greenhydrogen/
+  - ［一次］2026-12-05「研究開発項目Ⅰ 「大規模PEM型水電解装置の開発、熱需要の脱炭素化実証」」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_03_00.pdf
   - ［一次］2026-12-04「とくに製造業では、サプライチェーン全体でカーボンニュートラルに取り組むグローバル大企業が出現しており、日本のメーカーでも、工場を早期に脱炭素化することが喫緊の課題となっています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
   - ［一次］2026-12-04「このように、水素社会の実現に向けて国内外でサプライチェーンの構築が進められているなかで、2024年5月、水素をエネルギーとして普及させ、活用を後押しする「脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律」（水素社会推進法）が新たに成立しました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
   - ［一次］2026-12-04「ライフサイクルへの要求(例:10年)を実現するための電解装置の制御技術、運用技術、メンテナンス技術の要素開発」https://www.nedo.go.jp/content/100956714.pdf
-  - ［一次］2026-12-03「背景・目的 2045年にスコットランドでカーボンニュートラルを実現する先駆けとして、グラスゴーで水素サプライチェーンを構築し、2030年までに英国初の脱炭素都市を目指す」https://www.env.go.jp/seisaku/list/ondanka_saisei/lowcarbon-h2-sc/PDF/2021-featured_overseas_trends.pdf
-  - ［一次］2026-12-03「水素は直接的に電力分野の脱炭素化に貢献するだけでなく、余剰電力等を水素に変換して貯蔵・利用することで、再生可能エネルギー等のゼロエミッション電源のポテンシャルを最大限活用することもできます」https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/
-- 顧客の競合（奪いに来る側）（33件）：
-  - ［一次］2026-12-03「 具体的には、海外機関等とも必要に応じ連携して欧州の運転環境の再現も可能としつつ、①大型水電解スタック（500kW」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf
+- 顧客の競合（奪いに来る側）（37件）：
+  - ［一次］2026-12-05「• 日本は、要素技術で世界最高水準の技術を有しているが、大型化の技術開発などでは欧州等、他国企業が一部先行する構図となっているため、基」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_03_00.pdf
   - ［一次］2026-12-01「➢ 第２回入札では、新たに水電解槽の総容量に対して中国からの調達を制限する要件を追加」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_06_00.pdf
-  - ［記事］2026-12-04「2026年10月9日、欧州気候・インフラ・環境執行機関（CINEA）は、ドイツのREFHYNE 2プロジェクトについて、100MW級PEM水電解設備の建設進捗を公表した」https://newscast.jp/smart/news/3066294
-  - ［記事］2026-12-04「用途はアルカリ水電解、PEM水電解などに分かれ、地域別では北米、アジア太平洋、欧州、中南米、中東・アフリカが対象となる」https://newscast.jp/smart/news/3066294
-  - ［記事］2026-12-04「本記事は、QY Research発行のレポート「IGBT PWM水素生成用整流器―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」に基づき、市場動向および競合分析の概要を解説します」https://newscast.jp/smart/news/3066294
+  - ［記事］2026-12-05「水電解装置導入量の政府目標は、2030年の世界導入量予測134GW（出展 ： IEA、Global Hydrogen Review 2022）において、日本関連企業（部材メーカーを含む）のシェアを約1割（15GW程度）と設定」https://global.toyota/jp/newsroom/corporate/40388570.html
+  - ［記事］2026-12-05「欧州連合（EU）、米国、日本、中国などでは、水素戦略、炭素削減政策、再生可能エネルギー投資計画を通じて、水素製造能力の拡大を推進しています」https://www.dreamnews.jp/press/0000357978
+  - ［記事］2026-12-05「特に欧州では、再生可能エネルギー由来水素の導入目標が明確化されており、政府支援を受けた大型案件への参画実績を持つ企業が、2035年に向けて大きな市場シェアを獲得する可能性があります」https://www.dreamnews.jp/press/0000357978
 - 自社の競合（商社・代理店・仲介）（5件）：
   - ［一次］2026-12-03「出所: H2Future HP、FCH JUプレスリリース「European Commission funds H2FUTURE Project 」（2017/02）」https://www.env.go.jp/seisaku/list/ondanka_saisei/lowcarbon-h2-sc/PDF/2021-featured_overseas_trends.pdf
   - ［記事］2026-12-01「“国外”分は、日本のエネルギー系商社が、オーストラリアなど再生可能エネルギーの発電コストが低い国・地域に導入する分を想定しているもようだ」https://xtech.nikkei.com/atcl/nxt/column/18/02655/111700001/
@@ -94,70 +94,70 @@
   - ［一次］2026-12-01「水電解大型化実証（NEDOグリーンイノベーション基金事業）」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
   - ［一次］2026-12-01「本スライドの一部はNEDO「グリーンイノベーション基金事業/再エネ等由来の電力を活用した水電解による水素製造プロ」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
   - ［一次］2026-11-07「本調査では、水電解装置に関する法規制等の現状を調査し、そ」https://www.nedo.go.jp/content/100980790.pdf
-- 経済（規模・価格・為替）（46件）：
+- 経済（規模・価格・為替）（42件）：
+  - ［一次］2026-12-05「• 2030年までにアルカリ型水電解装置の設備コスト 5.2 万円/kW、PEM 型水電解装置の設備コスト 6.5 万円/kW を見通せる技術の実現」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_03_00.pdf
   - ［一次］2026-12-03「この社会実装モデルの実現に向けて、本プロジェクトでは、国内での水素製造基盤の確立及び海外市場の獲得に向け、2030年までにアルカリ型水電解装置の設備コスト5.2万円/kW、固体高分子（PEM）型水電解装置の設備コスト6.5万円/kWを見通せる技術の実現、2032年までにSOECの設備コストを6.8万円/kWよりも下げることを見通せる技術の実現を目指します」https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/
   - ［一次］2026-11-10「・価格競争力のあるｱﾙｶﾘ水電解の大型装置が稼働、数10MW~100MW」https://www.nedo.go.jp/content/800021685.pdf
   - ［一次］2026-11-10「・今回、豪州の実ﾃﾞｰﾀを参考に太陽光+系統からの電力調達により電力価格2.5円/kWh、設備利用率40％または電力価格3.0円/kWh、設備利用率70%、起動停止回数400回/年程度と」https://www.nedo.go.jp/content/800021685.pdf
   - ［一次］2026-11-10「*2 2040年目標値の前提として、電力価格：PV+系統で2.5円/kWh、設備利用率：40%または3.0円/kWh、設備利用率：70%の条件で水素製造ｺｽﾄ18円/Nm3を達成するための目標値を記載」https://www.nedo.go.jp/content/800021685.pdf
-  - ［一次］2026-11-07「型水電解装置コストを2030年までに6.5万円/kWまで引き下げることを目指す」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf
 - 社会（人・担い手）（6件）：
   - ［記事］2026-12-01「高齢化社会の要請である介護事業経営支援にも取り組み、新規事業立ち上げから財務体質改善、集客アドバイスなど、さまざまなサービスを提供」https://inu-llc.co.jp/shinjigyoshinsyutu-hydrogen/
   - ［記事］2026-12-01「中小企業等が企業規模の拡大・付加価値向上を通じた生産性向上を図り、賃上げにつなげていくことで、日本経済の活性化、雇用の創出にも貢献することを目指しています」https://inu-llc.co.jp/shinjigyoshinsyutu-hydrogen/
   - ［記事］2026-12-01「公的補助の必要性では、経済波及効果が大きい事業や新たな雇用を生み出す事業、費用対効果の高さ、先端的なデジタル技術の活用などが評価されます」https://inu-llc.co.jp/shinjigyoshinsyutu-hydrogen/
   - ［記事］2026-11-07「その知見と県内の実装現場を結び付け、国内外の人材が学ぶ拠点を形成する方針であり、LIGHTによる知見の集積と人材育成も、この取り組みに位置付けられる」https://www.pref.yamanashi.jp/koucho/kadai/hydrogenenergy.html
   - ［記事］2026-11-07「併せて、県内企業の水素産業参入につながる低圧水素配管の標準化に向けた実証試験と、LIGHTによる人材育成を進めるため、2026年９月補正予算に2,800万円余が計上された」https://www.pref.yamanashi.jp/koucho/kadai/hydrogenenergy.html
-- 技術（新しい技術・実証）（42件）：
+- 技術（新しい技術・実証）（39件）：
   - ［一次］2026-12-04「日本は世界に先がけて、水素に関する研究開発や実証実験をおこなってきており、2024年5月には、水素の社会実装を強力に推進していくための法律「水素社会推進法」が成立しました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
   - ［一次］2026-12-04「加えて、国内の再生可能エネルギー（再エネ）などから作ることができるため、自給率の向上などにもつながることが期待される次世代のエネルギーでもあります」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
   - ［一次］2026-12-04「日本でも、水電解装置の安全・安定稼働や、部素材の革新的な技術に強みをもつ企業が開発を進めています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
   - ［一次］2026-12-04「このうち、水素を液体にする液化水素については、オーストラリアに多く産出する褐炭から水素を製造し、液化基地で液化、それを日本の基地まで輸送する、という大規模海上輸送の実証試験を、2022年に世界で初めて成功させました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
   - ［一次］2026-12-04「水電解技術開発ロードマップの策定に向けた課題整理（普及シナリオ・技術開発の方向性）」https://www.nedo.go.jp/content/100956714.pdf
+- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（note・本文）（6件）：
   - ［SNS］2026-11-04「AEM水電解装置の世界市場調査：需給動向と企業ランキング2026-2032」https://note.com/qy_research/n/n8c5c67273525
   - ［SNS］2026-11-04「AEM水電解装置とは、アニオン交換膜（AEM）を電解質として用い、水から水素を製造する電解システムである。アルカリ水電解（AE）の量産性と、PEM水電解の高電流密度・応答性の利点を、非貴金属触媒や比較的穏やかな運転条件で接続しようとする設計思想が中核にある。膜が水酸化物イオンを輸送することで、電極材料の自由度が高まり、貴金属依存の低減余地が生まれる一方、膜の耐久性、ガス透過、炭酸塩化、触媒活性、スタックの封止・圧損管理など、商用化で支配」https://note.com/qy_research/n/n8c5c67273525
   - ［SNS］2026-11-04「上記の図表／データは、QYResearchの最新レポート「2026～2032年のグローバルAEM水電解装置市場調査レポート」から引用されている。」https://note.com/qy_research/n/n8c5c67273525
   - ［SNS］2026-11-04「AEM水電解装置―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」https://note.com/qy_research/n/n8c5c67273525
   - ［SNS］2026-11-04「」によると、2026年から2032年の予測期間中のCAGRが84.3%で、2032年までにグローバルAEM水電解装置市場規模は9692百万米ドルに達すると予測されている。この伸びの質は、単なる需要増ではなく、電解装置の調達ロジックが「実証の採否」から「供給能力とLCOH（氷山の下の運転費・保守費まで含む）の比較」へ切り替わる過程にある点にある。AEMは非貴金属活用によるコスト構造の改善余地と、変動再エネへの追従性という運用価値が語りやす」https://note.com/qy_research/n/n8c5c67273525
+- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - 検索結果の抜粋（1件）：
   - ［記事］2026-11-04「欧州の 水電解装置 6社が新たな連合E4Eを組成。中国企業を ... — 欧州の 水電解装置 6社が新たな連合E4Eを組成。中国企業を ... BAUM Consult Japan - https://baumconsult.co.jp > 水素」https://baumconsult.co.jp/2026/02/09/%E6%AC%A7%E5%B7%9E%E3%81%AE%E6%B0%B4%E9%9B%BB%E8%A7%A3%E8%A3%85%E7%BD%AE6%E7%A4%BE%E3%81%8C%E6%96%B0%E3%81%9F%E3%81%AA%E9%80%A3%E5%90%88e4e%E3%82%92%E7%B5%84%E6%88%90%E3%80%82%E4%B8%AD%E5%9B%BD/
-- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜グリーンアンモニア（green ammonia）
-- 取得：2026-12-04T13:52・調査12回目・読んだ頁47
+- 取得：2026-12-05T16:30・調査13回目・読んだ頁47
 - 痛み・損（深さの印）（1件）：
   - ［記事］2026-11-10「ティッセンクルップ・ウーデやトプソーなどの技術ライセンサーは、オーストラリア、サウジアラビア、欧州にわたる統合アンモニア・水素プラントの受注残を報告しています」https://www.marketresearch.co.jp/insights/green-ammonia-market-mordor/
-- 顧客（金を払う側）（98件）：
-  - ［一次］2026-12-02「低炭素水素・アンモニアの火力発電所での混焼・専焼の導入初期には燃料調達コストが高く」https://eneken.ieej.or.jp/data/11322.pdf
-  - ［一次］2026-12-02「なお、水素・アンモニアの安定的な調達を実現するためには、複数の供給プロジェクトが立」https://eneken.ieej.or.jp/data/11322.pdf
-  - ［一次］2026-12-02「水素・アンモニアの導入初期においては、 より安価な低炭素水素を」https://eneken.ieej.or.jp/data/11322.pdf
-  - ［一次］2026-12-02「る水素・アンモニアの安定的な調達体制の構築も同時に促進できる 点を考慮した制度設計の」https://eneken.ieej.or.jp/data/11322.pdf
-  - ［一次］2026-12-02「＜研究開発項目２＞アンモニアの発電利用における高混焼化・専焼化 （2050 年国内導入量 3000 万トン／年に必要な技術の確立）」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-- 顧客の顧客（発注元が求めること）（114件）：
+- 顧客（金を払う側）（95件）：
+  - ［一次］2026-12-05「引用元：資源エネルギー庁「エネルギー白書2021「第3部 2020（令和2）年度においてエネルギー需給に関して講じた施策の状況 第8章 強靱なエネルギーシステムの構築と水素等の新たな二次エネルギー構造への変革 第4節燃料アンモニアの導入拡大に向けた取組」」掲載図を参考に作成」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「の処理を行った「ブルーアンモニア」の導入を促進する」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「具体的には、ゼロエミッション技術の開発や各国のロードマップ策定支援からはじめ、国際共同投資や共同資金調達によりサプライチェーンをつなげていきます」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「経済産業省第6回グリーンイノベーション戦略推進会議 資料3-6「我が国の燃料アンモニア導入・拡大に向けた取組について」p4」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「経済産業省第6回グリーンイノベーション戦略推進会議 資料3-6「我が国の燃料アンモニア導入・拡大に向けた取組について」p6」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+- 顧客の顧客（発注元が求めること）（119件）：
+  - ［一次］2026-12-05「燃料アンモニアの技術開発によって、世界の脱炭素化を加速させ、日本のグリーン産業の成長を促進することの一翼を担うことを目指しています」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「経済産業省総合資源エネルギー調査会第1回省エネルギー・新エネルギー分科会水素政策小委員会/資源・燃料分科会アンモニア等脱炭素燃料政策小委員会合同会議 資料3「水素・アンモニアを取り巻く現状と今後の検討の方向性」p57」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「経済産業省総合資源エネルギー調査会第1回省エネルギー・新エネルギー分科会水素政策小委員会/資源・燃料分科会アンモニア等脱炭素燃料政策小委員会合同会議 資料3「水素・アンモニアを取り巻く現状と今後の検討の方向性」p19」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
   - ［一次］2026-12-03「長期脱炭素電源オークションにおいて、計８件のアンモニア発電事業が落札」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
   - ［一次］2026-12-03「（※1）第1回長期脱炭素電源オークションにて、2030年度のアンモニア20％転換への改修を落札」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-  - ［一次］2026-12-02「このことは、輸入アンモニア発電を脱炭素の主要手段に据えることの経済的非現実性を示している」https://cigs.canon/uploads/2026/07/sugiyama_note_260703.pdf
-  - ［一次］2026-11-07「NEDOは、グリーンイノベーション基金事業の一環で、脱炭素燃料の候補の一つとして期待される燃料アンモニアの社会実装を進める「燃料アンモニアサプライチェーンの構築プロジェクト」（予算総額598億円）に着手します」https://www.nedo.go.jp/news/press/AA5_101502.html
-  - ［一次］2026-11-07「特に発電用途では従来の化石燃料をアンモニアに代替し、火力発電の脱炭素化を進める効果が見込まれています」https://www.nedo.go.jp/news/press/AA5_101502.html
-- 顧客の競合（奪いに来る側）（93件）：
+- 顧客の競合（奪いに来る側）（100件）：
+  - ［一次］2026-12-05「また、 地理的に欧州に近いため、 グリー」https://journal.jogmec.go.jp/content/300517186.pdf
+  - ［一次］2026-12-05「Greenkoの社長兼共同マネージング・ディレクターであるマヘシュ・コリ氏は、同社はまずクリーンエネルギーを石炭などの化石燃料よりも安価にすることを目指すと述べた」https://www.edb.gov.sg/ja/newsroom/news-library/reception-and-utilization-green-ammonia-and-green-hydrogen.html
+  - ［一次］2026-12-05「使用時にCO₂を排出しないこれらのグリーンガスの一部は、シンガポールの政府系投資会社であるGIC、マレーシアの石油会社Petronasの再生可能エネルギー部門であるGentari、インドに拠点を置きグリーンアンモニアやグリーン水素を製造するAM Greenの3者の提携を通じて供給される予定だ」https://www.edb.gov.sg/ja/newsroom/news-library/reception-and-utilization-green-ammonia-and-green-hydrogen.html
   - ［一次］2026-12-04「この提携を通じAM Greenは、2026年までに、インドからシンガポール、さらに日本、韓国などの市場にクリーンエネルギーを輸出し、2030年までに年間約100万トンのグリーン水素を製造することを目指している」https://www.edb.gov.sg/ja/newsroom/news-library/reception-and-utilization-green-ammonia-and-green-hydrogen.html
   - ［一次］2026-12-04「AM Greenは2006年にインドで設立された再生可能エネルギー企業であるGreenko Energy Holdingsの完全子会社であり、Greenkoは化石燃料を持続可能かつ安価なエネルギーに置き換えることを目的としている」https://www.edb.gov.sg/ja/newsroom/news-library/reception-and-utilization-green-ammonia-and-green-hydrogen.html
-  - ［一次］2026-12-04「Greenkoの社長兼共同マネージング・ディレクターであるマヘシュ・コリ氏は、同社はまずクリーンエネルギーを石炭やその他の化石燃料よりも安価にすることを目指し、その後、シンガポール、ヨーロッパ、経済協力開発機構（OECD）加盟国などの市場に輸送する計画であると述べた」https://www.edb.gov.sg/ja/newsroom/news-library/reception-and-utilization-green-ammonia-and-green-hydrogen.html
-  - ［一次］2026-12-02「米国、チリから水素を液化水素、 メチルシクロヘキサン（MCH）またはアンモニアに変換し日本に」https://eneken.ieej.or.jp/data/11322.pdf
-  - ［一次］2026-12-02「設備利用率が高く安価なチリの再エネ電力を利用したグリーン水素・アンモニアは、世界トップ」https://eneken.ieej.or.jp/data/11322.pdf
 - 自社の競合（商社・代理店・仲介）（19件）：
   - ［一次］2026-11-04「第1フェーズでは、日本の半導体材料メーカーやガス会社・商社と戦略的投資家やオフテイクパートナーとして、第2・第3フェーズでは設備供給企業としての協業を期待している」https://www.jetro.go.jp/biznews/2026/08/fa2746686512f09a.html
   - ［一次］2026-11-04「CERC (Central Electricity Regulatory Commission) (2025) Report on Short-term Power Market in India, 2024-25. URL:」https://cigs.canon/uploads/2026/07/sugiyama_note_260703.pdf
   - ［一次］2026-11-04「CERC (Central Electricity Regulatory Commission) (2026) Suo-Motu Order in Petition No. 12/SM/2025. URL:」https://cigs.canon/uploads/2026/07/sugiyama_note_260703.pdf
   - ［記事］2026-12-04「日本郵船・商船三井・川崎汽船などの海運大手、三井物産・三菱商事・出光興産・丸紅・伊藤忠商事などの商社が、いずれもこの動きに関わっています」https://www.provej.jp/column/global-green-ammonia-shipping-fuel-2026/
   - ［記事］2026-12-03「日本のエネルギー企業、商社、海運事業者、産業メーカーは、長期供給契約、輸入ターミナル、貯蔵施設、アンモニア利用技術の導入を検討しています」https://www.dreamnews.jp/press/0000368889
-- 政治（法・予算・規制）（99件）：
+- 政治（法・予算・規制）（104件）：
+  - ［一次］2026-12-05「そのためグリーンイノベーション基金事業では、低コストで大量につくるための手法の開発を実施しています」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「グリーンイノベーション基金事業では、別途「次世代船舶」に関するプロジェクトを立ち上げ、燃料アンモニアの実証を進めています」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
   - ［一次］2026-12-03「しており、政府の新たな支援策が事業者を後押し、複数のアンモニア混焼事業が事業化に向けて推進」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
   - ［一次］2026-12-03「価格差に着目した支援において、２件のアンモニア発電事業が認定」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
   - ［一次］2026-12-03「拠点整備支援において、２件のアンモニアサプライチェーン構築事業が認定」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-  - ［一次］2026-12-03「することにより、グリーンイノベーション基金事業の安全・品質向上に貢献」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-  - ［一次］2026-12-03「取組（グリーンイノベーション基金事業による支援を含む）にかかる関連投資額」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-- 経済（規模・価格・為替）（72件）：
+- 経済（規模・価格・為替）（67件）：
   - ［一次］2026-12-04「市場調査などのデータを提供するドイツのStatistaは、2021年のシンガポールのグリーンアンモニア市場規模は60トンだったが、2030年までに約1万8,000トンへと大幅に増加すると予測している」https://www.edb.gov.sg/ja/newsroom/news-library/reception-and-utilization-green-ammonia-and-green-hydrogen.html
   - ［一次］2026-12-04「また、金融評価や格付けを行うS&P Globalによると、2023年9月のグリーンアンモニアの月間 平均価格は最高で1トンあたり804.65米ドル（約12万5,500円）だった」https://www.edb.gov.sg/ja/newsroom/news-library/reception-and-utilization-green-ammonia-and-green-hydrogen.html
   - ［一次］2026-12-03「価格差に着目した支援において、２件のアンモニア発電事業が認定」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
@@ -169,15 +169,15 @@
   - ［記事］2026-11-05「水素をより効率的に長距離輸送できるアンモニアの能力は、国際的なエネルギー輸送の担い手として、より魅力的になっています」https://itbusinesstoday.com/ja/industrial-tech/science/japans-first-green-ammonia-plant-begins-operations-boosting-clean-energy-ambitions/
   - ［記事］2026-11-04「2023年1月に発表された「国家グリーン水素ミッション」において、2030年までに60万人以上の雇用を創出し、960億米ドル以上の投資を誘致し、年間5000万トンのCO2排出量を削減すると予測されています」https://www.tkilaw.com/7717
   - ［記事］2026-11-04「エネルギー「次」の担い手へ高まる期待【注目のアンモニアを徹底解説 第1回】」https://chematels.com/article/cm7ebx0a9as3o0713d6lgaum5
-- 技術（新しい技術・実証）（90件）：
-  - ［一次］2026-12-03「＜研究開発項目２＞アンモニアの発電利用における高混焼化・専焼化 （2050 年国内導入量 3000 万トン／年に必要な技術の確立）」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-  - ［一次］2026-12-03「の実証試験を通じて、液体アンモニア専焼（100%）技術を確立する」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-  - ［一次］2026-12-03「低温・低圧でアンモニアが合成可能な新触媒をコアとする技術を開発する」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf
-  - ［一次］2026-12-02「海上輸送で は、アンモニア焚き主機が依然として開発段階にあることを考慮し、 VLGC（大型」https://eneken.ieej.or.jp/data/11322.pdf
-  - ［一次］2026-12-02「アンモニア焚き主機は開発中であるため、」https://eneken.ieej.or.jp/data/11322.pdf
+- 技術（新しい技術・実証）（88件）：
+  - ［一次］2026-12-05「空気中にたくさんある窒素をどうやったら養分に変えられるだろうかというところから、ハーバー・ボッシュ法というアンモニアの合成方法が20世紀初頭に開発されました」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「そのためグリーンイノベーション基金事業では、低コストで大量につくるための手法の開発を実施しています」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「次世代エネルギーとしてのアンモニアは、化石燃料の代わりとして発電に使うことや、燃料電池や工業炉の燃料として使うことが期待されています」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「引用元：経済産業省第3回産業構造審議会グリーンイノベーションプロジェクト部会エネルギー構造転換分野ワーキンググループ 資料４「「燃料アンモニアサプライチェーンの構築」プロジェクトの研究開発・社会実装の方向性」p20を参考に作成」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
+  - ［一次］2026-12-05「燃料アンモニアは、船舶における次世代燃料の上位候補としても注目されています」https://green-innovation.nedo.go.jp/article/carbon-neutral-ammonia/
 - SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（note・検索結果の抜粋）（1件）：
-  - ［SNS］2026-11-07「燃料 アンモニア 、698億円の計画は325.6億円へ。「撤退」と ... 燃料 アンモニア 、698億円の計画は325.6億円へ。「撤退」と ... note https://note.com > 政治・経済 > ビジネス・経済」https://note.com/scivanai/n/n033ce76b8245
+- 検索結果の抜粋（1件）：
+  - ［SNS］2026-12-02「燃料 アンモニア 、698 億円 の計画は325.6 億円 へ。「撤退」と ... — 燃料 アンモニア 、698 億円 の計画は325.6 億円 へ。「撤退」と ... note https://note.com > 政治・経済 > ビジネス・経済」https://note.com/scivanai/n/n033ce76b8245
 - SNS・note（note・本文）（25件）：
   - ［SNS］2026-11-07「燃料アンモニア、698億円の計画は325.6億円へ。「撤退」と「前進」が交差したGI基金の節目｜scivan」https://note.com/scivanai/n/n033ce76b8245
   - ［SNS］2026-11-07「燃料アンモニア、698億円の計画は325.6億円へ。「撤退」と「前進」が交差したGI基金の節目」https://note.com/scivanai/n/n033ce76b8245
@@ -185,10 +185,10 @@
   - ［SNS］2026-11-07「国が2兆円を投じる「グリーンイノベーション基金（GI基金）」のなかでも、発電の脱炭素化の切り札として注目されてきたのが燃料アンモニアです。今回の会合では、その旗艦プロジェクト「燃料アンモニアサプライチェーンの構築」について、総額698億円だった計画を325.6億円へと大幅に縮小する改定が承認されました。一部の研究開発からは「撤退」し、見込みのある技術には資源を集中させる。野心的に走り出した国家プロジェクトが、5年を経て現実とすり合わせる」https://note.com/scivanai/n/n033ce76b8245
   - ［SNS］2026-11-07「この会合は、産業構造審議会グリーンイノベーションプロジェクト部会の下に置かれた「エネルギー構造転換分野ワーキンググループ（WG）」の第35回として、2026年6月16日（火）13時30分から16時55分まで、経済産業省別館227会議室とオンラインの併用で開かれました（議事次第より）。座長は大学院大学至善館の平野正雄副学長・特命教授で、金融・コンサルティング・大学などから委員が参加しています（資料1 委員名簿）。」https://note.com/scivanai/n/n033ce76b8245
 - SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- 検索結果の抜粋（1件）：
-  - ［SNS］2026-12-02「燃料 アンモニア 、698 億円 の計画は325.6 億円 へ。「撤退」と ... — 燃料 アンモニア 、698 億円 の計画は325.6 億円 へ。「撤退」と ... note https://note.com > 政治・経済 > ビジネス・経済」https://note.com/scivanai/n/n033ce76b8245
+- SNS・note（note・検索結果の抜粋）（1件）：
+  - ［SNS］2026-11-07「燃料 アンモニア 、698億円の計画は325.6億円へ。「撤退」と ... 燃料 アンモニア 、698億円の計画は325.6億円へ。「撤退」と ... note https://note.com > 政治・経済 > ビジネス・経済」https://note.com/scivanai/n/n033ce76b8245
 ### 業界ニュース（毎日）｜合成燃料（e-fuels）
-- 取得：2026-12-04T14:03・調査12回目・読んだ頁48
+- 取得：2026-12-05T16:34・調査13回目・読んだ頁48
 - 痛み・損（深さの印）（1件）：
   - ［記事］2026-12-03「■2023年10月、ドイツ東部ザクセン州の2工場で約2週間のEV減産、11月に中東欧で予定する蓄電池メガファクトリーの建設延期、EV主力工場ツヴィッカウの生産ラインの一つを3シフトから2シフトに減らした」https://www.decarbonation-tech.com/vehicle_6100/
 - 顧客（金を払う側）（73件）：
@@ -198,17 +198,17 @@
   - ［一次］2026-12-02「⚫ 合成燃料（e-fuel）は、発電所・工場やDAC等から回収されたCO2と、太陽光・風力等の再エネ」https://www.mlit.go.jp/maritime/content/001735441.pdf
   - ［一次］2026-12-02「合成燃料（e-fuel）の導入促進に向けた官民協議会（2022年9月～）」https://www.mlit.go.jp/maritime/content/001735441.pdf
 - 顧客の顧客（発注元が求めること）（52件）：
+  - ［一次］2026-12-05「脱炭素燃料活用における事業化促進支援事業（合成燃料）の募集|12月|都庁総合ホームページ」https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120329
+  - ［一次］2026-12-05「脱炭素燃料活用における事業化促進支援事業（合成燃料）の募集」https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120329
   - ［一次］2026-12-01「経済産業省は2025年度予算の概算要求で、合成燃料などの生産や利用技術の開発に新たに84億円を盛り込んだ」https://www.komei.or.jp/komeinews/p368296/
   - ［一次］2026-12-01「特に、電動化のハードルが高い商用車などについては、合成燃料を代替燃料として利用することで脱炭素化をはかることができると考えられます」https://www.enecho.meti.go.jp/about/special/johoteikyo/gosei_nenryo.html
   - ［一次］2026-12-01「しかし、合成燃料のコストは、「脱炭素燃料である」という環境価値をふまえて考えるべきものです」https://www.enecho.meti.go.jp/about/special/johoteikyo/gosei_nenryo.html
-  - ［一次］2026-12-01「脱炭素燃料としての国際的評価の確立、海外で合成燃料が製造された際のCO2削減分の捉え方など、制度面でも議論が必要です」https://www.enecho.meti.go.jp/about/special/johoteikyo/gosei_nenryo.html
-  - ［一次］2026-11-11「特に、電動化のハードルが高い商用車などについては、合成燃料を代替燃料として利用することで脱炭素化をはかることができると考えられます」https://qoljapan.or.jp/%E5%90%88%E6%88%90%E7%87%83%E6%96%99%E3%81%A7%E3%82%B5%E3%82%B9%E3%83%86%E3%82%A3%E3%83%8A%E3%83%96%E3%83%AB%E3%82%92%EF%BC%81/
-- 顧客の競合（奪いに来る側）（38件）：
+- 顧客の競合（奪いに来る側）（34件）：
   - ［一次］2026-11-11「エネルギー資源の少ない日本ですが、合成燃料が安価製造され、利用しやすいものになれば、私たちの日常生活もエネルギーを外国に依存する体質から抜け出せるかも知れません」https://qoljapan.or.jp/%E5%90%88%E6%88%90%E7%87%83%E6%96%99%E3%81%A7%E3%82%B5%E3%82%B9%E3%83%86%E3%82%A3%E3%83%8A%E3%83%96%E3%83%AB%E3%82%92%EF%BC%81/
-  - ［一次］2026-11-08「石油由来の燃料との競争では、資源量も多く相対的に安価な天然ガスと資源がタイトになりつつある原油との価格差が拡がればGTLが経済的に有利になる期待がありました」https://www.jogmec.go.jp/about/publish/jogmec-news-plus/plus_vol06.html
-  - ［記事］2026-12-04「（チリのHIF Chile、米国のDimensional Energy、Infinium）としており、航空機や船舶向けの燃料製造計画が先行している」https://www.decarbonation-tech.com/intro_5010/
-  - ［記事］2026-12-04「その結果、パートナーシップ、オフテイク契約、および許認可に関する今日の決定は、中期的な競合上の優位性に実質的な影響を与える可能性があります」https://newscast.jp/smart/news/3178078
-  - ［記事］2026-12-04「第16章 米国合成燃料市場」https://newscast.jp/smart/news/3178078
+  - ［記事］2026-12-05「各国の義務混合率、低炭素燃料規制、税制・補助制度、原料供給力、車両・給油設備の適合状況を整理するとともに、エネルギー安全保障の高まり、航空・海運との原料競合、脱炭素政策の現実路線・技術中立化、プロジェクトの選別と経済性重視という市場環境の変化を分析しています」https://www.yano.co.jp/market_reports/C68107100
+  - ［記事］2026-12-05「本資料では、米国、ブラジル、EU、英国、インド、中国、日本、インドネシアなどの主要国・地域を対象に、バイオエタノール、バイオディーゼル、合成燃料、水素の市場動向を詳細に分析しています」https://www.yano.co.jp/market_reports/C68107100
+  - ［記事］2026-12-05「米国RFS・45Z、EUのREDⅢ、英国RTFO、インドのE20、インドネシアのB40・B50など、各国の義務混合率、低炭素燃料規制、税制・補助制度を整理し、需要拡大への影響を分析しています」https://www.yano.co.jp/market_reports/C68107100
+  - ［記事］2026-12-05「エネルギー安全保障、航空・海運とのCN燃料競合、脱炭素政策の現実路線・技術中立化、プロジェクト選別・経済性重視という4つの変化を軸に、各燃料への追い風とリスクを分析しています」https://www.yano.co.jp/market_reports/C68107100
 - 自社の競合（商社・代理店・仲介）（10件）：
   - ［一次］2026-11-04「り、欧 州 委 員 会 （European Commission） の 下 に 置 か れ 、 脱 炭 素 化 と 持 続 可 能 な 成 長 を 推 進 す る た め の」https://www.pecj.or.jp/wp-content/uploads/2026/03/JPEC_report_No.260301.pdf
   - ［一次］2026-11-04「Co. (JAPEX), commissioned to conduct a study on the implementation of an advanced CCS」https://www.pecj.or.jp/wp-content/uploads/2026/05/JPECForum_2026_program_001.pdf
@@ -219,42 +219,42 @@
   - ［一次］2026-12-04「高効率な大規模FT合成プロセス（グリーンイノベーション基金事業）高効率な大規模FT合成プロセス（グリーンイノベーション基金事業）」https://www.mlit.go.jp/maritime/content/001735441.pdf
   - ［一次］2026-12-04「⚫ GI基金事業において、 FT合成プロセスによる高効率かつ大規模な合成燃料製造技術を開発中で、当該事業」https://www.mlit.go.jp/maritime/content/001735441.pdf
   - ［一次］2026-12-02「⚫ 合成燃料（e-fuel）の商用化時期が2040年から2030年代前半に前倒しとなったことに伴い、GI基金事業終了」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/031_03_00.pdf
+  - ［一次］2026-12-02「商用化の取組（GI基金事業外）を進めるという事業者の判断には合理性があること、③再エネ系合成燃」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/031_03_00.pdf
   - ［一次］2026-12-01「経済産業省は2025年度予算の概算要求で、合成燃料などの生産や利用技術の開発に新たに84億円を盛り込んだ」https://www.komei.or.jp/komeinews/p368296/
-  - ［一次］2026-11-08「2022年4月、政府は合成燃料（e-fuel）を「グリーン戦略」における重要な技術の1つに選定しました」https://www.jogmec.go.jp/about/publish/jogmec-news-plus/plus_vol06.html
-- 経済（規模・価格・為替）（36件）：
+- 経済（規模・価格・為替）（34件）：
   - ［一次］2026-12-01「経済産業省は2025年度予算の概算要求で、合成燃料などの生産や利用技術の開発に新たに84億円を盛り込んだ」https://www.komei.or.jp/komeinews/p368296/
   - ［一次］2026-11-08「ところが2011年以降、石炭などに比べCO2排出量の少ない天然ガスへの需要が急激に高まったことで、天然ガス価格と原油価格の価格差は狭まりながら上下に変動し続ける状況になりました」https://www.jogmec.go.jp/about/publish/jogmec-news-plus/plus_vol06.html
   - ［一次］2026-11-07「このうち、合成燃料由来のe-SAFの混合割合については、2030～2031年は年平均1.2％、2032～2034年は年平均2.0％、2035年に5％、2040年15％、2045年20％、2050年35％と定めた（本特集「」https://www.jetro.go.jp/biz/areareports/special/2025/1103/bebe8143427503af.html
   - ［一次］2026-11-07「Concreate Chemicals Receives €350 Million Funding for Germany’s Largest Industrial-Scale e-SAF Plant」https://www.jetro.go.jp/biz/areareports/special/2025/1103/bebe8143427503af.html
-  - ［記事］2026-12-04「合成燃料市場は2025年に518億7,000万米ドルと評価され、2026年には548億米ドルに成長し、CAGR6.03％で推移し、2032年までに781億9,000万米ドルに達すると予測されています」https://newscast.jp/smart/news/3178078
+  - ［記事］2026-12-05「一方、デメリットは、現時点で原料となるグリーン水素の製造とCO2回収に費用を要するために、合成燃料は高価格であり、既存燃料と同じように、燃焼条件により有害なCO、NOxが発生する点である」https://www.decarbonation-tech.com/intro_5109/
 - 社会（人・担い手）（8件）：
   - ［一次］2026-12-01「特に石油精製業では、国内の石油需要の減少で設備能力の削減が求められる一方、余剰となったタンク、土地、人材などの資源をどうするかという課題があります」https://www.enecho.meti.go.jp/about/special/johoteikyo/gosei_nenryo.html
   - ［一次］2026-11-11「特に石油精製業では、国内の石油需要の減少で設備能力の削減が求められる一方、余剰となったタンク、土地、人材などの資源をどうするかという課題があります」https://qoljapan.or.jp/%E5%90%88%E6%88%90%E7%87%83%E6%96%99%E3%81%A7%E3%82%B5%E3%82%B9%E3%83%86%E3%82%A3%E3%83%8A%E3%83%96%E3%83%AB%E3%82%92%EF%BC%81/
   - ［記事］2026-12-03「もちろん、エネルギーの安定確保とそれを支える企業活動は雇用に直結する重要なものであるが、地球環境だけでなく、地政学的なリスクも増大する中で、業界縦割りではなく、日本全体としてあるべき姿に進むための変革が必要ではないだろうか」https://www.renewable-ei.org/activities/column/REupdate/20230301.php
   - ［記事］2026-12-03「世界的なEV販売の減速を受け、ステランティスは2025年12月期の最終損益が約223億ユーロ（約4.1兆円）の赤字に転落し、欧州の工場稼働率は45%程度で雇用を維持するため、5月にはスペインのマドリードやサラゴサ工場で、」https://www.decarbonation-tech.com/vehicle_6100/
   - ［記事］2026-12-02「（HD）の宮田知秀社長はNIKKEI GXのインタビューに応じ、建設業界の人手不足の影響で合成燃料や再生航空燃料（SAF）の生産開始が遅れる可能性が高いと明らかにした」https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000
-- 技術（新しい技術・実証）（61件）：
+- 技術（新しい技術・実証）（64件）：
   - ［一次］2026-12-03「strengthening the global response to the threat of climate change, sustainable development, and efforts」https://www.jri.co.jp/MediaLibrary/file/report/viewpoint/pdf/17063.pdf
   - ［一次］2026-12-03「次世代燃料（バイオ燃料、合成燃料）政策について」https://www.enecho.meti.go.jp/category/resources_and_fuel/koudokahou/nextfuel.html
   - ［一次］2026-12-03「本ページは、2050年カーボンニュートラルに向けて、期待が高まっている次世代燃料（バイオ燃料、合成燃料政策について掲載しています」https://www.enecho.meti.go.jp/category/resources_and_fuel/koudokahou/nextfuel.html
   - ［一次］2026-12-03「また、E20の認証制度にかかる議論を速やかに開始し、車両開発等のリードタイムを十分に確保した上で、2030年代のできるだけ早期に、乗用車の新車販売におけるE20対応車の比率を100%とすることを目指します」https://www.enecho.meti.go.jp/category/resources_and_fuel/koudokahou/nextfuel.html
   - ［一次］2026-12-02「次世代燃料（バイオ燃料・合成燃料）について」https://www.mlit.go.jp/maritime/content/001735441.pdf
+- 検索結果の抜粋（1件）：
+  - ［記事］2026-11-04「横浜マラソンを支える未来のエネルギー。 合成燃料 の社会実装 ... — 横浜マラソンを支える未来のエネルギー。 合成燃料 の社会実装 ... ENEOS株式会社 https://www.hd.eneos.co.jp > articles > 20261016_02_cc09」https://www.hd.eneos.co.jp/news/eneosways/articles/20261016_02_cc09/
 - SNS・note（note・本文）（37件）：
   - ［SNS］2026-12-02「物流DAOのメンバーシップ。物流のプロフェッショナルが集まって作成し幅広い物流知識を体系化した物流N…」https://note.com/aominant/n/n12bd1a3ca008
   - ［SNS］2026-12-02「（こちらは利用ユーザー向けです。記事作成参加には物流DAOのDiscodeからご参加ください。）」https://note.com/aominant/n/n12bd1a3ca008
   - ［SNS］2026-12-01「ENEOSが2024年に完成させた日本初の原料一貫型合成燃料実証プラント（日産1バレル規模）が稼働。2025年の大阪・関西万博で合成燃料混入のシャトルバス・車両が実際に走行（トヨタ、Mazdaなど自動車メーカー連携）。三菱重工業も2026年2月にCO₂・水・電気由来燃料の実証成功を発表。」https://note.com/clean_broom590/n/n64042fc3e429
   - ［SNS］2026-12-01「2023年策定、2025年12月改定。2030年代前半の商用化を目指し、バイオ系合成燃料も視野に。ガソリンのカーボンニュートラル化をバイオエタノール+E-fuelで推進。」https://note.com/clean_broom590/n/n64042fc3e429
   - ［SNS］2026-12-01「ENEOSがパイロットプラント建設を無期延期（2025年10月）。理由は建設コスト・グリーン水素価格の高騰。バイオ燃料優先へシフト。ただし長期ではe-fuel探求継続。市場規模予測は成長（2024年約4.5億USD、2034年33億超、CAGR23.6%）だが、主に航空・海運向け。」https://note.com/clean_broom590/n/n64042fc3e429
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（note・検索結果の抜粋）（1件）：
   - ［SNS］2026-11-07「SAFから水素まで。脱炭素 燃料 政策の『総力戦』が動き出した日 SAFから水素まで。脱炭素 燃料 政策の『総力戦』が動き出した日 note https://note.com > 政治・経済 > ビジネス・経済」https://note.com/scivanai/n/n197ffa7731d7
-- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- 検索結果の抜粋（1件）：
-  - ［記事］2026-11-04「横浜マラソンを支える未来のエネルギー。 合成燃料 の社会実装 ... — 横浜マラソンを支える未来のエネルギー。 合成燃料 の社会実装 ... ENEOS株式会社 https://www.hd.eneos.co.jp > articles > 20261016_02_cc09」https://www.hd.eneos.co.jp/news/eneosways/articles/20261016_02_cc09/
 ### 業界ニュース（毎日）｜地熱発電（geothermal power）
-- 取得：2026-12-04T13:56・調査12回目・読んだ頁45
+- 取得：2026-12-05T16:15・調査13回目・読んだ頁44
 - 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
-- 顧客（金を払う側）（75件）：
+- 顧客（金を払う側）（72件）：
   - ［一次］2026-12-04「2025年4月、行政と民間企業が地熱発電に関して協議する「次世代型地熱推進官民協議会」が立ち上げられました」https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html
   - ［一次］2026-12-03「世界的な動向を見ても、IT企業やAI企業が「24時間365日天候に左右されない、クリーンな電源」として、地熱発電に注目しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html
   - ［一次］2026-12-03「さらに世界各国では、国が地熱発電を資金的に支援、企業やスタートアップが研究を進めるなど、実用化に向けた競争が起きています」https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html
@@ -266,7 +266,7 @@
   - ［一次］2026-11-06「2050年カーボンニュートラル及び2030年度削減目標の実現に向けて、エネルギー対策特別会計において、令和4年度に創設された地域脱炭素移行・再エネ推進交付金について、達成目標の明確化等の制度見直しや中間評価を踏まえた事業のブラッシュアップ等を行った上で、自営線を用いたマイクログリッド構築等を支援する交付金（特定地域脱炭素移行加速化交付金）とあわせて385億円〔▲40億円〕を計上しているほか、我が国のエネルギー消費の約15％を占める家庭部」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
   - ［一次］2026-11-06「そのほか、COP29（国連気候変動枠組条約第29回締約国会議）における議論等を踏まえ、我が国のCO2排出量削減にも資する脱炭素インフラ等の輸出を推進するため、日本企業による優れた脱炭素技術のパートナー国への導入支援に143億円〔▲0.2億円〕を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
   - ［一次］2026-11-06「令和8年度「産油国石油精製技術等対策事業費補助金（石油天然ガス権益・安定供給の確保に向けた資源国との関係強化支援事業のうち産油・産ガス国産業協力等事業に係るもの）」及び「資源国脱炭素化・エネルギー転換技術等支援事業費補助金」の公募結果について」https://www.enecho.meti.go.jp/appli/public_offer_result/
-- 顧客の競合（奪いに来る側）（65件）：
+- 顧客の競合（奪いに来る側）（60件）：
   - ［一次］2026-12-03「「フラッキング（水圧破砕）」技術（米国で、シェールガスを採掘する際に使われた技術）を使って地下の岩盤を割り、人工的に水路を設置」https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html
   - ［一次］2026-12-03「米国石油大手シェブロン（本社：カリフォルニア州サンラモン）は12月14日、スウェーデンの地熱発電開発投資企業ベースロード・キャピタル（本社：ストックホルム）と、」https://www.jetro.go.jp/biznews/2022/12/b5826e90d4505a10.html
   - ［一次］2026-12-03「米国の地熱発電プロジェクト開発のための合弁会社を設立すると発表」https://www.jetro.go.jp/biznews/2022/12/b5826e90d4505a10.html
@@ -275,109 +275,109 @@
 - 自社の競合（商社・代理店・仲介）（2件）：
   - ［記事］2026-11-05「HOUSTON, TX (April 17, 2026) – Fervo Energy today announced it has publicly filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission (the “SEC”) relating ...」https://fervoenergy.com/newsroom-2-2-2-2-2/
   - ［記事］2026-11-04「また、世界的にはAI・データセンター事業者向けのクリーン電力需要の高まりを要因として、次世代型地熱発電向けの投資額が急拡大しており、日本の商社やエネルギー関連企業からの出資や提携も相次ぐなど、グローバルなエネルギー戦略の視点から注目が高まっています」https://www.fkg-report.jp/market-trends/2026/3429.html
-- 政治（法・予算・規制）（74件）：
+- 政治（法・予算・規制）（72件）：
   - ［一次］2026-12-01「次世代型地熱発電には複数の方式がありますが、政府のロードマップでは、図１に示す、①超臨界地熱、②クローズドループ、③EGSを中心に技術開発と社会実装を進める方針です」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-12-01「2025年度の政府資料では、社会的制約などの条件を考慮した追加検討により、特定の条件下で1地域あたり10万～20万kW程度を30年間発電できる可能性が示唆されています」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-12-01「今後はGI基金による大規模な技術開発・実証とJOGMECが蓄積する地熱開発・資源評価の知見をつなぎ、実証後の事業化へ移行できる仕組みが重要になります」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-12-01「2026～2030年度を事業期間とするGI基金事業では、技術を個別に開発するだけでなく、坑井を掘り、熱を取り出し、発電設備を運転する一連の実証を通じて、コストとリスクを定量化することが求められます」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-11-10「）は、「グリーンイノベーション基金事業／次世代型地熱技術の開発」について、実施者を広く一般に公募いたしますので、本件について受託を希望する方は、以下に従ってご応募ください」https://www.nedo.go.jp/koubo/FF2_100456.html
-- 経済（規模・価格・為替）（38件）：
-  - ［一次］2026-11-06「具体的には、ビルの壁面などに設置可能な軽量で柔軟なペロブスカイト太陽電池等の製造設備等への投資支援や従来の太陽電池では設置が難しい場所へのモデル導入に対し660億円〔＋112億円〕、次期航空機の機体の軽量化やエンジンの高効率化に向けた技術実証等に対し81億円〔新規〕、CO2の発生を抑える製鉄手法の導入に必要な設備投資に対し256億円〔▲71億円〕等を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
-  - ［一次］2026-11-06「経済対策で決定した「AI・半導体産業基盤強化フレーム」に基づき、次世代半導体の量産化に向けた金融支援や、先端半導体設計拠点等の整備等、計3,328億円の支援を実施」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
-  - ［一次］2026-11-06「具体的には、次世代半導体の量産設備の整備等に係る資金需要の対応や財務基盤の強化等のために、次世代半導体事業者に対して出資支援※を講じるべく、（独）情報処理推進機構（IPA）への出資に1,000億円〔新規〕を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
+- 経済（規模・価格・為替）（39件）：
+  - ［一次］2026-12-05「また、我が国企業が共同利用可能な先端半導体設計拠点等の整備を行い、設計ツールの提供や設計サポート等を行うことで、半導体分野への参入や先端半導体の開発等を支援するために318億円〔新規〕、革新的AI半導体の開発を目指し、超低消費電力を実現するデバイスや回路技術の設計・開発に向けた研究開発に400億円〔新規〕等を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
+  - ［一次］2026-12-05「具体的には、洋上風力発電事業の実施可能性が見込まれる海域を対象として、風況調査や海底地盤調査など、洋上風力発電事業の採算を分析するために必要な基礎調査を実施する洋上風力発電の導入拡大に向けた基礎調査事業91億円〔＋26億円〕、地熱開発促進に向けて、（独）エネルギー・金属鉱物資源機構（JOGMEC）による噴気試験を含むポテンシャル調査等を実施する地熱発電の資源量調査等事業121億円〔＋1億円〕等を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
+  - ［一次］2026-12-05「このうち、発電用施設等の立地の促進及び運転の円滑化を図るため、立地自治体に対して交付する電源立地地域対策交付金について、設備容量や発電電力量等に基づき777億円〔＋17億円〕を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
+  - ［記事］2026-12-05「オールインワン型スマートアクチュエータの世界市場（2026年～2032年）、市場規模（リニア・スマートアクチュエータ、ロータリー・スマートアクチュエータ、多軸スマートアクチュエータ）・分析レポートを発表」https://newscast.jp/news/8720272
   - ［記事］2026-12-04「弱酸性可溶性リン酸肥料の世界市場（2026年～2032年）、市場規模（カルシウム・マグネシウムリン酸肥料、脱フッ素リン酸肥料、製鋼スラグリン酸肥料、その他）・分析レポートを発表」https://newscast.jp/news/8720272
-  - ［記事］2026-12-04「工業用布ダクトテープの世界市場（2026年～2032年）、市場規模（ポリエステル（PET）布ダクトテープ、ポリエチレン（PE）布ダクトテープ、綿布ダクトテープ、その他）・分析レポートを発表」https://newscast.jp/news/8720272
 - 社会（人・担い手）（21件）：
   - ［一次］2026-12-01「実証を単発で終わらせず、設計の標準化、保険・保証、許認可、安全指針、サプライチェーン、人材育成まで含めて「次の案件ほど安く、速く、予測可能にする」仕組みを構築する必要があります」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-11-06「具体的には、東日本大震災及び原子力災害によって産業が失われた避難指示解除区域等において、雇用の創出及び産業集積を図り、被災者の自立・帰還を加速するため、工場等の新増設の支援を実施するため110億円〔▲12億円〕、災害現場等の過酷環境下や人手不足の産業現場等でも対応可能となるようなロボットの研究開発を実施するとともに、再生可能エネルギーを動力源として利用する水素エネルギーネットワークの構築等の技術開発等を実施するため63億円〔＋2億円〕等」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
   - ［一次］2026-11-06「原子力規制に必要な知見を有する人材を育成し、審査・検査体制等の充実・強化につなげるため、国内の大学等における原子力規制に係る教育研究プログラム確立に5億円〔＋0.3億円〕を計上しているほか、令和6年能登半島地震において地盤の隆起や変位・変形が生じたことを踏まえ、断層の活動性の評価手法等について新たな知見を取得し、審査ガイドラインの見直し等を実施するために5億円〔＋2億円〕を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
   - ［一次］2026-11-06「また、育成就労制度の創設を始めとする出入国管理及び難民認定法等の改正への対応を含め、円滑かつ厳格な出入国管理体制や外国人材の受入れ体制の整備及び共生社会の実現に向けた取組の強化として253億円〔＋10億円〕を計上している」https://www.mof.go.jp/public_relations/finance/202503/202503d.html
   - ［一次］2026-11-04「for the Partnerships for Academic-Industry Career Training Initiative. The opportunity will enhance the nation’s capacity for a highly skilled energy workforce. Two projects will focus on geothermal.」https://www.energy.gov/hgeo/geothermal/drill-down
-- 技術（新しい技術・実証）（77件）：
+- 技術（新しい技術・実証）（72件）：
   - ［一次］2026-12-03「第20回 解説記事：「次世代型地熱発電の実用化に向けた動向」 【一般財団法人新エネルギー財団】」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-12-03「第20回 解説記事：「次世代型地熱発電の実用化に向けた動向」」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-12-03「一方、日本は世界第３位の高い地熱資源ポテンシャルを有しながら、地下資源の不確実性、掘削費用、自然公園・温泉地域との調整、長い開発期間などの制約から、導入が十分に進んでいません」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-12-03「前号で取り上げた従来型地熱の開発加速に加えて、従来は開発が難しかった地下資源を利用可能にする次世代型地熱技術の実用化が、その実現に向けた重要な柱となっています」https://www.nef.or.jp/topics/2026/20261130.html
   - ［一次］2026-12-03「次世代型地熱の最大の意義は、従来型地熱が必要としてきた「高い温度」、「十分な地熱流体」、「流体が循環できる透水性の高い貯留層」という条件の一部を、より深い熱源の利用や人工的な流路形成、閉鎖循環型の熱回収によって補い、開発可能な地域を広げる点にあります」https://www.nef.or.jp/topics/2026/20261130.html
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- 検索結果の抜粋（1件）：
+  - ［記事］2026-11-08「地熱発電 が「進化」している。国も5年で1000億円超支援する ... — 地熱発電 が「進化」している。国も5年で1000億円超支援する ... Business Insider Japan https://www.businessinsider.jp > サイエンス」https://www.businessinsider.jp/article/2608-next-generation-geothermal-energy-is-hot/
 - SNS・note（note・本文）（34件）：
   - ［SNS］2026-12-01「８．忘れられた地熱発電が動き出すー地熱発電の再構築は本物か？」https://note.com/itoyoshiyasu/n/necf1beb922ee
   - ［SNS］2026-12-01「長く注目されなかった日本の地熱発電は、いつか存在感を失っていた。」https://note.com/itoyoshiyasu/n/necf1beb922ee
   - ［SNS］2026-12-01「政府方針により、いま再び動き始めている。 掘削支援、蒸気の復活、老朽発電所の再生、そして次世代地熱への挑戦──」https://note.com/itoyoshiyasu/n/necf1beb922ee
   - ［SNS］2026-12-01「この変化は本物なのか? 止まっていた時計は、再び未来を刻めるのか。」https://note.com/itoyoshiyasu/n/necf1beb922ee
   - ［SNS］2026-12-01「８．１ FIT、改正FIT、FIPによる地熱発電の導入支援」https://note.com/itoyoshiyasu/n/necf1beb922ee
-- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- 検索結果の抜粋（1件）：
-  - ［記事］2026-11-08「地熱発電 が「進化」している。国も5年で1000億円超支援する ... — 地熱発電 が「進化」している。国も5年で1000億円超支援する ... Business Insider Japan https://www.businessinsider.jp > サイエンス」https://www.businessinsider.jp/article/2608-next-generation-geothermal-energy-is-hot/
+- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜洋上風力（offshore wind）
-- 取得：2026-12-04T13:53・調査12回目・読んだ頁46
+- 取得：2026-12-05T16:40・調査13回目・読んだ頁46
 - 痛み・損（深さの印）（8件）：
   - ［一次］2026-12-03「2021年の洋上風力事業の入札で総取りと騒がれた三菱商事が、522億円の損失を計上した」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［記事］2026-12-02「中部電力、洋上風力撤退で136億円の損失計上 9月中間決算：朝日新聞」https://www.asahi.com/articles/ASTBX35ZQTBXULFA02FM.html
   - ［記事］2026-12-02「中部電力、洋上風力撤退で136億円の損失計上 9月中間決算」https://www.asahi.com/articles/ASTBX35ZQTBXULFA02FM.html
   - ［記事］2026-12-02「中部電力は28日に発表した2025年4～9月期中間決算で、三菱商事が千葉県と秋田県の沖で計画する洋上風力発電事業から撤退した影響で、136億円の損失を計上した」https://www.asahi.com/articles/ASTBX35ZQTBXULFA02FM.html
   - ［記事］2026-11-07「三菱商事が巨額損失を発表する2日前、洋上風力発電事業のパートナーである中部電力も2024年4～12月期に同事業で179億円の損失を計上すると発表していた」https://diamond.jp/articles/-/358920
-- 顧客（金を払う側）（68件）：
+- 顧客（金を払う側）（73件）：
   - ［一次］2026-11-08「受注企業の巨額減損が示す洋上風力ビジネスの“欠陥*」https://www.infroneer.com/pdf/company/topblog/kibelog_vol18.pdf
   - ［一次］2026-11-08「ーシアムの中心企業は今年 2 月、洋上風力発電事業に関して 500 億円を超える減損損失を計上すると発表しましたが、や」https://www.infroneer.com/pdf/company/topblog/kibelog_vol18.pdf
   - ［一次］2026-11-07「３．導入が進みつつある我が国の洋上風力発電の状況」https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2019pdf/20191101057.pdf
   - ［一次］2026-11-07「そのうち洋上風力の新規導入量は450万kWであり、」https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2019pdf/20191101057.pdf
   - ［一次］2026-11-07「洋上風力発電は、現在世界で最も飛躍的に導入が拡大」https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2019pdf/20191101057.pdf
-- 顧客の顧客（発注元が求めること）（55件）：
+- 顧客の顧客（発注元が求めること）（53件）：
   - ［一次］2026-12-03「脱炭素を優先課題とするのではなく、電気料金と安定供給にもう少し重きを置き、生産性の高い雇用を持つ地域産業の育成を狙わないと、地域は豊かにならず、洋上風力計画地点の人口減少は加速するのではないか」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［一次］2026-12-02「• [資料集]洋上風力の調査研究、欧州委員会レポートより：浮体式洋上風力発電の技術基準と適合性評価・認証制度、および海洋空間計画（2025年2月）」https://www.renewable-ei.org/pdfdownload/activities/REI_OW2025_infopack_2603.pdf
   - ［一次］2026-11-09「早渕 百合子 教授 (九州大学 洋上風力研究教育センター 脱炭素エネルギーマネジメント研究部門長）」https://recow.kyushu-u.ac.jp/hrd_2026/
   - ［一次］2026-11-08「脱炭素化に貢献する洋上風力発電に対する期待が大きいこと」https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf
   - ［一次］2026-11-08「令和7年度「産油国石油精製技術等対策事業費補助金（石油天然ガス権益・安定供給の確保に向けた資源国との関係強化支援事業のうち産油・産ガス国産業協力等事業に係るもの）」及び「資源国脱炭素化・エネルギー転換技術等支援事業費補助金」の公募結果について」https://www.enecho.meti.go.jp/appli/public_offer_result/
-- 顧客の競合（奪いに来る側）（57件）：
+- 顧客の競合（奪いに来る側）（56件）：
+  - ［一次］2026-12-05「米国：2025年に就任したトランプ大統領により、洋上風力プロジェクトの新規及び更新の停止」https://www.meti.go.jp/shingikai/santeii/pdf/112_01_00.pdf
+  - ［一次］2026-12-05「⚫ 浮体式洋上風力は、欧州を中心に実証プロジェクトが進展 （10MW程度の風車で10機程度、水深300m以下）」https://www.meti.go.jp/shingikai/santeii/pdf/112_01_00.pdf
+  - ［一次］2026-12-05「⚫ 洋上風力は欧州で導入拡大が先行したことから、特に風車の製造産業は欧州に集中し、国内の風車産業構築」https://www.meti.go.jp/shingikai/santeii/pdf/112_01_00.pdf
   - ［一次］2026-12-04「APCOW（Asia-Pacific Conference on Offshore Wind）は、九州大学が長年にわたり築いてきた、中国、台湾、韓国をはじめとするアジア圏および欧米の大学との風力発電関連研究ネットワークを基盤として開催される、アジア初のアカデミア主体の学会です」https://recow.kyushu-u.ac.jp/apcow/
   - ［一次］2026-12-03「これは日本だけの話ではなく、北米でも欧州でも洋上風力事業には逆風が吹いている」https://ieei.or.jp/2025/04/yamamoto-blog250428/
-  - ［一次］2026-12-03「あるいは、日本より風況がはるかに良い欧州北海とのコストの差は縮まり、日本の設備の発電コストも国際競争力を持つとの期待は、大きなコスト上昇によりもはや崩れ元に戻ることは多分ない」https://ieei.or.jp/2025/04/yamamoto-blog250428/
-  - ［一次］2026-12-03「洋上風力設備で世界をリードしていた欧州メーカのお膝元にも中国製が進出し始めた」https://ieei.or.jp/2025/04/yamamoto-blog250428/
-  - ［一次］2026-12-03「中国メーカは、ここ数年続いた自国での爆発的な洋上風力導入をテコに、洋上風力の主要設備の6割から8割の世界シェアを握った」https://ieei.or.jp/2025/04/yamamoto-blog250428/
-- 自社の競合（商社・代理店・仲介）（8件）：
+- 自社の競合（商社・代理店・仲介）（10件）：
   - ［一次］2026-11-05「カリフォルニア州 : California Energy Commission, “Offshore Wind Energy Strategic Plan” （2024年6月）」https://www.renewable-ei.org/pdfdownload/activities/202407_Offshorewindinfo.pdf
+  - ［記事］2026-12-05「また、B氏は大手の総合商社でさまざまな事業を経験した後、再エネ事業に取り組みたいとベルーガキャリアへ登録し、コンサルタントのマッチングによって外資系エネルギー企業に転職」https://windjournal.jp/117943/
   - ［記事］2026-12-03「伊藤忠のアンモニア船舶燃料事業のキーマンが語る、他商社にはない「川下起点」の勝ち筋とは？海運エネルギー革命の覇権を握れるか」https://diamond.jp/articles/-/358920
   - ［記事］2026-12-03「三菱商事が洋上風力事業で「巨額減損」の瀬戸際、商社No.1の座危うし！コンペ第1弾で3案件を総取りも「3つの誤算」で窮地に《再配信》」https://diamond.jp/articles/-/358920
   - ［記事］2026-12-01「当日は経済産業省や環境省、電力会社、商社などから、風力発電・洋上風力発電の第一人者を招き、カンファレンス・セミナーや講演が多数開催されます」https://blog.sunflare.com/blog/001797.html
-  - ［記事］2026-11-07「大手商社や電力会社が熾烈な競争を経て受注した大型事業から、巨額の違約金を支払ってまで撤退することは、日本では極めて異例である」https://www.renewable-ei.org/activities/reports/20250901.php
 - 政治（法・予算・規制）（74件）：
   - ［一次］2026-12-03「就任早々、連邦政府が区域を設定する領海外大陸棚での洋上風力設備の新設を禁止する大統領令に署名した」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［一次］2026-12-03「建設のためのインフラ設備は補助金で整備されるが、地域に一時的な建設雇用でなく、地域を支える永続的な雇用をもたらす設備、部品の生産が根付く可能性はないだろう」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［一次］2026-11-08「それでは、今回の法改正で洋上風力の設置が加速するのかといえば、私は懐疑的に見ています」https://www.infroneer.com/pdf/company/topblog/kibelog_vol18.pdf
   - ［一次］2026-11-08「岐ベログをご覧のみなさまであれば覚えているかもしれませんが、 2021 年に、 政府による洋上風力発電の公募がありまし」https://www.infroneer.com/pdf/company/topblog/kibelog_vol18.pdf
   - ［一次］2026-11-08「洋上風力に有望と思われる場所を再エネ海域利用法に基づく促進区域と指定し、政府が洋上風力発電事業者を公募し」https://www.infroneer.com/pdf/company/topblog/kibelog_vol18.pdf
-- 経済（規模・価格・為替）（49件）：
+- 経済（規模・価格・為替）（47件）：
   - ［一次］2026-12-04「三菱商事は2025年2月、秋田県能代市・三種町・男鹿市沖、由利本荘市沖、千葉県銚子市沖の3海域について、インフレ、円安、サプライチェーン逼迫、金利上昇などを背景とした事業性の再評価を公表しました」https://www.nef.or.jp/keyword/20260430.html
   - ［一次］2026-12-04「そこで、経産省が進めるラウンド４に向けた入札制度改革の動向も踏まえつつ、入札評価の考え方（価格評価と実現性評価のバランス）、物価・金利等の変動リスクの扱い、系統接続や港湾制約を踏まえた案件形成の論点など、制度見直しで焦点となるポイントを整理して説明します」https://www.nef.or.jp/keyword/20260430.html
   - ［一次］2026-12-03「2021年の洋上風力事業の入札で総取りと騒がれた三菱商事が、522億円の損失を計上した」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［一次］2026-12-03「その大きな理由は、22年のロシアのウクライナ侵攻を契機にしたエネルギー価格の上昇が引き起こした世界的なインフレ、資材価格の上昇だが、世界の洋上風力事業に共通する落とし穴があったことは見逃せない」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［一次］2026-12-03「風力発電事業でも、この傾向は顕著であり20年の国際エネルギー機関（IEA）のデータでは、16年から19年にかけ陸上風力設備投資額は2割弱、発電コストは2割強減少している」https://ieei.or.jp/2025/04/yamamoto-blog250428/
-- 社会（人・担い手）（60件）：
+- 社会（人・担い手）（63件）：
   - ［一次］2026-12-03「建設のためのインフラ設備は補助金で整備されるが、地域に一時的な建設雇用でなく、地域を支える永続的な雇用をもたらす設備、部品の生産が根付く可能性はないだろう」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［一次］2026-12-03「脱炭素を優先課題とするのではなく、電気料金と安定供給にもう少し重きを置き、生産性の高い雇用を持つ地域産業の育成を狙わないと、地域は豊かにならず、洋上風力計画地点の人口減少は加速するのではないか」https://ieei.or.jp/2025/04/yamamoto-blog250428/
   - ［一次］2026-12-02「上風力の企業誘致、地元の雇用創出にに貢献している」https://www.renewable-ei.org/pdfdownload/activities/REI_OW2025_infopack_2603.pdf
   - ［一次］2026-11-08「令和8年10月、九州大学・洋上風力研究教育センター・洋上風力発電人材育成講座「洋上風力入門」が開講されます（内田教授）」https://www.riam.kyushu-u.ac.jp/offshorewind/
   - ［一次］2026-11-08「令和8年10月、九州大学・洋上風力研究教育センター・洋上風力発電人材育成講座「気象・海象条件評価」が開講されます（内田教授）」https://www.riam.kyushu-u.ac.jp/offshorewind/
-- 技術（新しい技術・実証）（63件）：
+- 技術（新しい技術・実証）（71件）：
   - ［一次］2026-11-08「ませんが、日本風力開発にもゃ、当面洋上風力を手控えて陸上風力に専念するように伝えています」https://www.infroneer.com/pdf/company/topblog/kibelog_vol18.pdf
   - ［一次］2026-11-07「後も 2020 年に 2,500 万 kW、2030 年までに 6,650 万 kW の洋上風力を開発し、欧州全体に」https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2019pdf/20191101057.pdf
   - ［一次］2026-11-06「従来より石油天然ガス開発において洋上作業人材が求められてきた背景もあり、石油天然ガス開発業界で得た知見や人材が脱炭素の流れを受けて洋上風力発電業界に移行しています」https://www.nippon-foundation.or.jp/what/projects/offshorewind
   - ［一次］2026-11-06「しかし、海洋開発の現場に乏しい日本では、洋上風力発電を設置する人材が慢性的に不足しています」https://www.nippon-foundation.or.jp/what/projects/offshorewind
   - ［一次］2026-11-06「日本財団洋上風力人材育成センター（愛称：NOA TRAINING）」https://www.nippon-foundation.or.jp/what/projects/offshorewind
-- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
-- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - SNS・note（note・本文）（31件）：
   - ［SNS］2026-12-04「脱炭素社会の実現に向けた次世代エネルギーとして、洋上風力発電の導入が加速しています。」https://note.com/tag/%E6%B4%8B%E4%B8%8A%E9%A2%A8%E5%8A%9B
   - ［SNS］2026-12-04「技術開発や投資動向、サプライチェーンの国産化に関する記事が集まっています。」https://note.com/tag/%E6%B4%8B%E4%B8%8A%E9%A2%A8%E5%8A%9B
   - ［SNS］2026-12-04「脱炭素社会の実現に向けた次世代エネルギーとして、洋上風力発電の導入が加速して…」https://note.com/tag/%E6%B4%8B%E4%B8%8A%E9%A2%A8%E5%8A%9B
   - ［SNS］2026-12-02「東京ガスが福島沖の浮体式洋上風力を断念 23億kWの海を前に立ちはだかる建設費の壁」https://note.com/hirokimiyano/n/nf536ac7d0c47
   - ［SNS］2026-12-02「東京ガスが、福島県沖で計画していた洋上風力発電の事業化を断念したことが分かりました。風車を海底に固定せず、海に浮かべる「浮体式」で、2027年に風車2基を新設する計画でした。断念の理由は、建設費の高騰で採算が見込めなくなったことです。」https://note.com/hirokimiyano/n/nf536ac7d0c47
+- SNS・note（X・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（LinkedIn・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
+- SNS・note（note・検索結果の抜粋）：未完（まだ取れていない・掘る対象）
 - 検索結果の抜粋：未完（まだ取れていない・掘る対象）
 ### 業界ニュース（毎日）｜小型モジュール炉（small modular reactor）
-- 取得：2026-12-04T14:01・調査12回目・読んだ頁49
+- 取得：2026-12-05T16:15・調査13回目・読んだ頁49
 - 痛み・損（深さの印）（2件）：
   - ［一次］2026-11-10「同研究では、ANLのNatural Convection Shutdown Heat Removal Test Facility（NSTF）を用い、空気冷却及び水冷却による崩壊熱除去システムの挙動に関する大規模な実証試験を実施した」https://www.jaea.go.jp/04/sefard/situation/2026/202609.html
   - ［記事］2026-12-01「As shown in the table, microreactors offer a top-tier option for long-term, low-maintenance power, with some designs capable of running for three decades without needing new fuel. This is a stark contrast to traditional 」https://posts.terabox.com/hub/latest-small-modular-reactor-news-and-the-2026-roadmap-for-advanced-nuclear-energy
@@ -387,13 +387,13 @@
   - ［一次］2026-12-02「さらに、「新規プロジェクトを検討する際、最初に日本の同業者へ連絡する」と述べ、原子力産業界における日本企業への信頼の高さを示唆した」https://www.jaif.or.jp/journal/japan/33706.html
   - ［一次］2026-12-02「初号機建設には大きなリスクが伴う一方、MicrosoftやGoogleなどの大手IT企業が、そうしたリスクを引き受ける“ファーストムーバー”として重要な役割を担う可能性があるとの見方を示した」https://www.jaif.or.jp/journal/japan/33706.html
   - ［一次］2026-11-11「プレハプ住宅のように、あらかじめ工場でユニット(モジュール) を製造し、トラック等で運搬し、」https://www.jaea.go.jp/04/sefard/faq/files/material050306.pdf
-- 顧客の顧客（発注元が求めること）（66件）：
+- 顧客の顧客（発注元が求めること）（75件）：
   - ［一次］2026-12-04「近年、脱炭素化やエネルギー安全保障、電力需要の増加への対応等を背景に、世界各国においてSMR（Small Modular Reactor：小型モジュール炉）の開発や導入に向けた動きが進展しています」https://www.jaif.or.jp/information/worldsmr20260520/
   - ［一次］2026-12-03「原子力を活用しようとすれば、これほどの広範な政策的措置が必要とされるということの例示として、米国の原子力推進策と政府支援の全体像を整理し、重要な脱炭素電源の一つとして原子力の積極的な利用に舵を切ったわが国が得る示唆を考える」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-12-03「日本だけでなく、第一世代・第二世代の原子炉が建設された当時は、各国に拠点を置く総合サプライヤーから供給されており、外部サプライヤーへの依存度は低かったとされる」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-12-02「この程、同プログラム第3期の支援対象として、人工知能、宇宙、量子技術、サイバーセキュリティ、ロボティクス、エレクトロニクス、ヘルスケア、エネルギー/脱炭素化の8つの戦略的分野を対象に、80社のスタートアップが選定された」https://www.jaea.go.jp/04/sefard/situation/2026/202610.html
   - ［一次］2026-12-01「同発電所はテネシー峡谷開発公社（TVA）の送電網に最大50MWのクリーン電力を供給し、テネシー州およびアラバマ州にあるGoogle社のデータセンターの脱炭素化に貢献する」https://www.jaea.go.jp/04/sefard/situation/2026/202604.html
-- 顧客の競合（奪いに来る側）（45件）：
+- 顧客の競合（奪いに来る側）（44件）：
   - ［一次］2026-12-03「米国エネルギー省（DOE）は、先進炉の認可、立地選定、建設、運転、再認可、廃止措置に関する国家環境政策法（NEPA）の適用について、カテゴリーを設けて除外措置を講じると発表した」https://www.jaea.go.jp/04/sefard/situation/2026/202602.html
   - ［一次］2026-12-03「米国エネルギー省環境管理局（DOE EM）は、ワシントン州ハンフォードサイトにある長期休止中の燃料・材料試験施設（FMEF）の潜在的な利用に向け、General Matter社と提携した」https://www.jaea.go.jp/04/sefard/situation/2026/202602.html
   - ［一次］2026-12-03「米国エネルギー省環境管理局（DOE EM）は、サウスカロライナ州サバンナリバー・サイト（SRS）の再処理施設「Hキャニオン」におけるウラン回収作業を再開すると発表した」https://www.jaea.go.jp/04/sefard/situation/2026/202602.html
@@ -405,48 +405,30 @@
   - ［一次］2026-11-04「, to obtain a U.S. Nuclear Regulatory Commission approved Early Site Permit for a location in Nebraska to support the future deployment of Gen III+ SMRs.」https://www.energy.gov/ne/generation-iii-small-modular-reactor-program
   - ［記事］2026-12-01「◆【GMOクリック証券の特徴とメリットを徹底解説！】日本株の売買手数料が無料のうえ、米国株から金まで世界中の商品を売買できるCFDや高機能アプリが魅力」https://diamond.jp/zai/articles/-/1051137
   - ［記事］2026-11-11「In the United States, NuScale Power's uprated 77 MWe US460 design received Standard Design Approval from the Nuclear Regulatory Commission (NRC) in May 2025, according to」https://informedclearly.com/en/energy/61629/small-modular-reactors-fusion-race-2026
-- 政治（法・予算・規制）（77件）：
+- 政治（法・予算・規制）（81件）：
   - ［一次］2026-12-04「2024年7月に成立したADVANCE法（クリーンエネルギーの多用途かつ先進的な原子力展開の加速化法）は、米原子力規制委員会（NRC）の効率性向上や先進炉の規制を策定するための国際的なフォーラムを主導する権限を与えること、エネルギー省（DOE）に米国企業の有する技術の輸出承認プロセス改善を指示するなど、原子力分野における米国のリーダーシップを促進するものだ」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-12-03「本契約の範囲には、設計エンジニアリング、検証および認定、製品ハードウェア、システムの構築と試験、SMRの主要制御システムの設置および試運転が含まれる」https://www.jaea.go.jp/04/sefard/situation/2026/202602.html
   - ［一次］2026-12-03「英国政府は、先進炉や小型モジュール炉（SMR）、マイクロモジュラー炉を含む先進原子力技術の加速と民間投資を促進する初の枠組み「Advanced Nuclear Framework」を発表した」https://www.jaea.go.jp/04/sefard/situation/2026/202602.html
   - ［一次］2026-12-03「政府は必須準備基準（essential readiness criteria）を満たす信頼性あるプロジェクト候補案件の「パイプライン」を立ち上げ、開発者は「コンシェルジュ型」支援を受けることができる」https://www.jaea.go.jp/04/sefard/situation/2026/202602.html
   - ［一次］2026-12-03「開発者は本枠組みを利用し、2026年3月からパイプライン参加の提案を提出でき、政府とグレート・ブリティッシュ・エナジー・ニュークリア（GBE-N）の専門家が、技術水準・開発者能力・資金計画などの主要基準に基づき評価する」https://www.jaea.go.jp/04/sefard/situation/2026/202602.html
-- 経済（規模・価格・為替）（35件）：
+- 経済（規模・価格・為替）（36件）：
   - ［一次］2026-12-03「Brookfield（2026a） The U.S. Department of Energy Announces Conditional $17.5 billion Financing」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-11-10「2024年秋、Amazonは複数のSMR開発企業・電力会社と提携し、SMR開発スタートアップのX-energy社が主導する5億ドル（約750億円）超の資金調達ラウンドに筆頭出資者として参加」https://japan-sdgs.or.jp/news/6792.html
-  - ［一次］2026-11-05「これにより、7月21日に福井県で可決された核燃料税の引き上げに関する条例が、11月10日から施行され、福井県の核燃料税は価格割((発電用原子炉に挿入された原子燃料に課す))、出力割((熱出力に課すが、廃止措置中の税率は２分の１))、搬出促進割((５年を超えて貯蔵されている使用済み燃料に課す))の3種全てで全国最高税率となる」https://www.jaif.or.jp/journal/news?doing_wp_cron=1793846968.5744740962982177734375
-  - ［一次］2026-11-05「価格割は従来の原子燃料の価額の8.5%から9.0%に、出力割は1,000kWにつき年間204,800円から260,000円に、搬出促進割は重量1kgあたり1,500円から2,000円に変更となる」https://www.jaif.or.jp/journal/news?doing_wp_cron=1793846968.5744740962982177734375
-  - ［一次］2026-11-05「計算資源開発島根は島根県松江市で原子力を、薩摩川内DCエネルギーマネジメントセンターは鹿児島県薩摩川内市で原子力と地熱をそれぞれ活用する計画で、いずれも250億円の補助金交付を申請している」https://www.jaif.or.jp/journal/news?doing_wp_cron=1793846968.5744740962982177734375
+  - ［記事］2026-12-05「小型モジュール炉市場、2035年に158億7000万米ドル、CAGR 10.66％で成長する次世代原子力技術とエネルギー安全保障の展望」https://www.atpress.ne.jp/news/9798881
+  - ［記事］2026-12-05「Report Oceanの分析では、市場規模は2025年の63億8,000万米ドルから2035年には158億7,000万米ドルに達すると予測され、2026年から2035年の予測期間における年平均成長率（CAGR）は10.66％で推移すると見込まれています」https://www.atpress.ne.jp/news/9798881
+  - ［記事］2026-12-05「• 小型モジュール炉市場は、2025年に63億8,000万米ドルと評価され、2035年までに158億7,000万米ドルに達すると予測されており、2026年から2035年までの予測期間において年平均成長率（CAGR）10.66％で拡大すると見込まれています」https://www.atpress.ne.jp/news/9798881
 - 社会（人・担い手）（38件）：
   - ［一次］2026-12-03「2026年4月には、2033年までに三つの目標（①安全かつコスト競争力のある国内燃料サプライチェーンの構築を促進する、②先進型原子炉の導入を加速し、燃料サイクルを完結させる、③原子力発電所の増設を支援するため、DPA（国防生産法）の枠組みをどのように活用して、人材、資金、イノベーション、協力を拡大・調整できるかを模索する）の達成を目指すコンソーシアムが設立された」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-12-03「DOEは、キャンパスは最大500億ドルの資本投資を呼び込み、州および地方の税収として最大100億ドルを生み出し、2万5,000人近くの雇用を創出する可能性があるとしており、各州が積極的に誘致に乗り出す状況を作っている（DOE, 2026e）」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-12-03「筆者が関係者と議論した際には、東南アジアでのSMR導入は議論こそ活発だが実質的な進展に乏しいこと、フィリピンやマレーシアへの導入に対して中国の反応や関与が懸念されること、インドネシアでは安全規制の整備が技術開発の速度に追いついていないこと、そして三菱重工業や日立製作所などの日本企業は海外で建設を担う人材の育成を急ぐ必要があることが指摘された」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-12-03「中露が国家丸抱えで炉とファイナンスを提示するのに対し、日米は、高い安全基準と透明性を備えた規制・人材の基盤づくりを含めて支える「第三の道」を示すことが期待される」https://ieei.or.jp/2026/12/takeuchi_261202/
   - ［一次］2026-12-02「会見ではこのほか、人材不足や小型モジュール炉（SMR）の初号機リスク、地政学リスクなどについても質問が出た」https://www.jaif.or.jp/journal/japan/33706.html
-- 技術（新しい技術・実証）（35件）：
+- 技術（新しい技術・実証）（38件）：
   - ［一次］2026-12-02「経済協力開発機構／原子力機関（OECD/NEA）のW.D.マグウッド事務局長は4月15日、第59回原産年次大会に合わせて行われた記者会見で、世界的な原子力回帰が進む中、日本の原子力産業が国際的に極めて重要な役割を担うとの見方を示した」https://www.jaif.or.jp/journal/japan/33706.html
   - ［一次］2026-11-11「ー小型モジュール炉 (SMR) 開発の動向~」https://www.jaea.go.jp/04/sefard/faq/files/material050306.pdf
   - ［一次］2026-11-10「【トレンド・ウォッチ】AIの爆発的な電力需要をどう賄うか？―世界が熱視線を送る「SMR（小型モジュール炉）」と日本の技術力」https://japan-sdgs.or.jp/news/6792.html
   - ［一次］2026-11-10「国際エネルギー機関（IEA）が公表した報告書「Energy and AI」によると、世界全体のデータセンターによる電力消費量は急増を続けており、2030年までに約9,450億kWh（945TWh）に達する見通しです」https://japan-sdgs.or.jp/news/6792.html
   - ［一次］2026-11-10「太陽光や風力といった再生可能エネルギーの普及と並行して、世界の投資家やテック企業が今、新たなクリーンエネルギーの選択肢として巨額の資金を投じているのが、次世代の原子炉「SMR（小型モジュール炉）」です」https://japan-sdgs.or.jp/news/6792.html
-- SNS・note（note・検索結果の抜粋）（5件）：
-  - ［SNS］2026-11-10「【2026年最新】小型原子炉SMR関連銘柄12選｜AIデータセンター電力危機... May 8, 2026 · 今回はテーマ株のなかでも、2026年に入って一気に主役へ躍り出た「小型原子炉SMR（Small Modular Reactor、小型モジュール炉）」の関連銘柄を、12社まとめて整理していきます。 正直なところ、原子力というワードは長らく投資テーマとして敬遠されてきました。」https://note.com/umaki11/n/n71756235174d
-  - ［SNS］2026-11-08「小型モジュール炉市場の成長加速、2035年158億7,000万米ドルへ｜CAGR ... Sep 23, 2026 · 小型モジュール炉市場は、2025年の63億8000万米ドルから2035年には158億7000万米ドルに達すると予測されており、2026年から2035年にかけて年平均成長率（CAGR）10.66％で成長すると見込まれています。」https://note.com/jpreportocean/n/n7eab37d78894
-  - ［SNS］2026-11-06「2026年版：SMR（小型モジュール炉）市場戦略レポート Mar 11, 2026 · はじめに（Introduction） 2026年、世界のエネルギー戦略は「集中から分散へ」、そして「建設から製造へ」という歴史的な転換点を迎えています。 その中心にあるのが、SMR（Small Modular Reactor：小型モジュール炉）です。」https://note.com/saidatomoya/n/n05759510e4fb
-  - ［SNS］2026-11-06「小型モジュール炉（SMR）市場調査 2026–2034年：業界分析、成長、およ... Aug 27, 2026 · Fortune Business Insightsによると、世界の小型モジュール式原子炉市場は着実に成長軌道に乗っている。 同市場は2025年には約59億6000万ドルと評価され、2026年には約61億3000万ドルに上昇し、最終的には2034年までに87億7000万ドル近くに達すると予測されている。」https://note.com/techpress/n/nb1fc5262f0a6
-  - ［SNS］2026-11-06「小型モジュール炉市場の成長加速、2035年158億7,000万米ドルへ｜CAGR ... Sep 23, 2026 · 小型モジュール炉市場は、2025年の63億8000万米ドルから2035年には158億7000万米ドルに達すると予測されており、2026年から2035年にかけて年平均成長率（CAGR）10.66％で成長すると見込まれています。従来型の大型原子炉とは異なり、工場で製造したモジュールを現地で組み立てる設計思想を持つ小型 ..」https://note.com/jpreportocean/n/n7eab37d78894
-- 検索結果の抜粋（133件）：
-  - ［一次］2026-12-03「Microreactors: Advances in Technology Development 2026 Outlook — As part of the portfolio of small modular reactors (SMRs), microreactors are gaining attention in the nuclear market by providing solutions for a wider ran」https://www-pub.iaea.org/MTCD/Publications/PDF/p16125-PAT-016_web.pdf
-  - ［一次］2026-12-03「SMR Catalogue 2026 — Printed by the IAEA in Austria September 2026 The IAEA Department of Nuclear Energy continues to facilitate efforts of Member States in the development and deployment of small modular reactors (SMRs)」https://aris.iaea.org/publications/SMR_Catalogue_2026.pdf
-  - ［一次］2026-12-03「FACT SHEET: U.S.-Japan-ROK Memorandum of Cooperation on Small ... — The United States, Japan, and the Republic of Korea signed a Memorandum of Cooperation (MOC) on July 7, 2026 to establish a trilateral framework acceler」https://www.mofa.go.jp/files/101089827.pdf
-  - ［一次］2026-12-02「令和7年度補正 次世代革新炉の開発・建設に向けた技術開発・サプライ... — Jun 9, 2026 · その上で、本事業では、新たな安全メカニズムを組み込んだ次世代革新炉に含まれる革新軽水炉と小型軽水炉について、その実現に向けた技術開発と、サプライチェーン高度化を支援します。」https://www.teitanso.or.jp/nextnuc/
-  - ［一次］2026-12-02「SMR Catalogue 2026 - Part 1 — Not all small reactor designs presented can strictly be categorized as small modular reactors. Some strongly rely on proven technologies of operating large capacity reactors, while others do」https://nucleus.iaea.org/sites/connect/Documents/SMR_catalogue_2026.pdf
-- SNS・note（LinkedIn・検索結果の抜粋）（11件）：
-  - ［SNS］2026-12-03「Canadian Association of Small Modular Reactors (CASMR) Canadian Association of Small Modular Reactors (CASMR) | 1,261 followers on LinkedIn. The CASMR mission is to accelerate the development and deployment of Small Modu」https://ca.linkedin.com/company/canadian-association-of-small-modular-reactors-casmr
-  - ［SNS］2026-12-02「What Is an SMR? A Simple Guide to Small Modular Reactors Jan 7, 2026 · Small modular reactors (SMRs) are popping up in headlines as the next big thing in clean energy — but what exactly are they, and how are they differe」https://www.linkedin.com/pulse/what-smr-simple-guide-small-modular-reactors-steady-energy-fskff
-  - ［SNS］2026-12-02「Canadian Association of Small Modular Reactors (CASMR) Canadian Association of Small Modular Reactors (CASMR) | 1,253 followers on LinkedIn. The CASMR mission is to accelerate the development and deployment of Small Modu」https://ca.linkedin.com/company/canadian-association-of-small-modular-reactors-casmr
-  - ［SNS］2026-11-11「Canadian Association of Small Modular Reactors (CASMR) The CASMR mission is to accelerate the development and deployment of Small Modular Reactors (SMRs) as a key solution for Canada’s net-zero ambitions. We commit to pr」https://ca.linkedin.com/company/canadian-association-of-small-modular-reactors-casmr
-  - ［SNS］2026-11-09「Darryl Dormuth - Manager, Small Modular Reactor (SMR ...Huzaifah Younus, P.Eng, PMP - Mechanical Engineer | Nuclear ...Hadid Subki – IAEA Technical Lead, Small Modular Reactor (SMR ...Eetu Ahonen - Small modular reactors」https://ca.linkedin.com/in/darryl-dormuth-17430093
 - SNS・note（X・検索結果の抜粋）（13件）：
   - ［SNS］2026-12-03「「#SMR（#小型モジュール炉）」関連銘柄を紹介！ AIによる電力需要の... そこで「発電量の増加」と「脱炭素」の両立が可能な電源として、SMR（小型モジュール炉）への期待が高まっています。 SMRは従来の原子炉に比べて安全性が高いことに加え、都市近郊や離島など大型炉の建設が難しい場所へもが置できるのがメリットです。」https://x.com/zaionline/status/2067817161159332094
   - ［SNS］2026-12-02「ファニング姉妹 on X: "ビーエイブル 小型モジュール炉が量産段階にな... ビーエイブル 小型モジュール炉が量産段階になると、メンテナンスが大型炉よりも簡素化、受注案件の数を追うようになると想定 同社に出資のIHIが製造したものに対し、定期検査が必要、更にIHIと自動化装置開発も視野 技術交流ある親引け先クラフティア ...」https://x.com/D_ELfanning/status/2084089223846789161
@@ -459,8 +441,26 @@
   - ［SNS］2026-11-10「」の関連銘柄を、12社まとめて整理していきます。」https://note.com/umaki11/n/n71756235174d
   - ［SNS］2026-11-10「正直なところ、原子力というワードは長らく投資テーマとして敬遠されてきました。福島第一原発事故の記憶はまだ生々しいですし、新規建設は「政治的にも社会的にもコストが高すぎる」というのが業界の共通認識だったはずです。それが、ここに来て一気に巻き返している。」https://note.com/umaki11/n/n71756235174d
   - ［SNS］2026-11-10「です。GPUクラスター1棟で従来データセンターの数十倍の電力を消費するうえ、24時間365日途切れない安定電源が必要になる。再生エネルギーの間欠性ではどうにも埋まらない需要が、足元で米国を震源として爆発的に積み上がりました。」https://note.com/umaki11/n/n71756235174d
+- 検索結果の抜粋（136件）：
+  - ［一次］2026-12-03「Microreactors: Advances in Technology Development 2026 Outlook — As part of the portfolio of small modular reactors (SMRs), microreactors are gaining attention in the nuclear market by providing solutions for a wider ran」https://www-pub.iaea.org/MTCD/Publications/PDF/p16125-PAT-016_web.pdf
+  - ［一次］2026-12-03「SMR Catalogue 2026 — Printed by the IAEA in Austria September 2026 The IAEA Department of Nuclear Energy continues to facilitate efforts of Member States in the development and deployment of small modular reactors (SMRs)」https://aris.iaea.org/publications/SMR_Catalogue_2026.pdf
+  - ［一次］2026-12-03「FACT SHEET: U.S.-Japan-ROK Memorandum of Cooperation on Small ... — The United States, Japan, and the Republic of Korea signed a Memorandum of Cooperation (MOC) on July 7, 2026 to establish a trilateral framework acceler」https://www.mofa.go.jp/files/101089827.pdf
+  - ［一次］2026-12-02「令和7年度補正 次世代革新炉の開発・建設に向けた技術開発・サプライ... — Jun 9, 2026 · その上で、本事業では、新たな安全メカニズムを組み込んだ次世代革新炉に含まれる革新軽水炉と小型軽水炉について、その実現に向けた技術開発と、サプライチェーン高度化を支援します。」https://www.teitanso.or.jp/nextnuc/
+  - ［一次］2026-12-02「SMR Catalogue 2026 - Part 1 — Not all small reactor designs presented can strictly be categorized as small modular reactors. Some strongly rely on proven technologies of operating large capacity reactors, while others do」https://nucleus.iaea.org/sites/connect/Documents/SMR_catalogue_2026.pdf
+- SNS・note（note・検索結果の抜粋）（5件）：
+  - ［SNS］2026-11-10「【2026年最新】小型原子炉SMR関連銘柄12選｜AIデータセンター電力危機... May 8, 2026 · 今回はテーマ株のなかでも、2026年に入って一気に主役へ躍り出た「小型原子炉SMR（Small Modular Reactor、小型モジュール炉）」の関連銘柄を、12社まとめて整理していきます。 正直なところ、原子力というワードは長らく投資テーマとして敬遠されてきました。」https://note.com/umaki11/n/n71756235174d
+  - ［SNS］2026-11-08「小型モジュール炉市場の成長加速、2035年158億7,000万米ドルへ｜CAGR ... Sep 23, 2026 · 小型モジュール炉市場は、2025年の63億8000万米ドルから2035年には158億7000万米ドルに達すると予測されており、2026年から2035年にかけて年平均成長率（CAGR）10.66％で成長すると見込まれています。」https://note.com/jpreportocean/n/n7eab37d78894
+  - ［SNS］2026-11-06「2026年版：SMR（小型モジュール炉）市場戦略レポート Mar 11, 2026 · はじめに（Introduction） 2026年、世界のエネルギー戦略は「集中から分散へ」、そして「建設から製造へ」という歴史的な転換点を迎えています。 その中心にあるのが、SMR（Small Modular Reactor：小型モジュール炉）です。」https://note.com/saidatomoya/n/n05759510e4fb
+  - ［SNS］2026-11-06「小型モジュール炉（SMR）市場調査 2026–2034年：業界分析、成長、およ... Aug 27, 2026 · Fortune Business Insightsによると、世界の小型モジュール式原子炉市場は着実に成長軌道に乗っている。 同市場は2025年には約59億6000万ドルと評価され、2026年には約61億3000万ドルに上昇し、最終的には2034年までに87億7000万ドル近くに達すると予測されている。」https://note.com/techpress/n/nb1fc5262f0a6
+  - ［SNS］2026-11-06「小型モジュール炉市場の成長加速、2035年158億7,000万米ドルへ｜CAGR ... Sep 23, 2026 · 小型モジュール炉市場は、2025年の63億8000万米ドルから2035年には158億7000万米ドルに達すると予測されており、2026年から2035年にかけて年平均成長率（CAGR）10.66％で成長すると見込まれています。従来型の大型原子炉とは異なり、工場で製造したモジュールを現地で組み立てる設計思想を持つ小型 ..」https://note.com/jpreportocean/n/n7eab37d78894
+- SNS・note（LinkedIn・検索結果の抜粋）（13件）：
+  - ［SNS］2026-12-05「What is a Small Modular Reactor? - LinkedIn Apr 15, 2025 · Small Modular Reactors, or SMRs, are a type of nuclear reactor characterized by compact size, typically producing less than 300MW, and modular design.」https://www.linkedin.com/pulse/what-small-modular-reactor-reuter-stokes-omdec
+  - ［SNS］2026-12-05「Canadian Association of Small Modular Reactors (CASMR) Canadian Association of Small Modular Reactors (CASMR) | 1,269 followers on LinkedIn. The CASMR mission is to accelerate the development and deployment of Small Modu」https://ca.linkedin.com/company/canadian-association-of-small-modular-reactors-casmr
+  - ［SNS］2026-12-03「Canadian Association of Small Modular Reactors (CASMR) Canadian Association of Small Modular Reactors (CASMR) | 1,261 followers on LinkedIn. The CASMR mission is to accelerate the development and deployment of Small Modu」https://ca.linkedin.com/company/canadian-association-of-small-modular-reactors-casmr
+  - ［SNS］2026-12-02「What Is an SMR? A Simple Guide to Small Modular Reactors Jan 7, 2026 · Small modular reactors (SMRs) are popping up in headlines as the next big thing in clean energy — but what exactly are they, and how are they differe」https://www.linkedin.com/pulse/what-smr-simple-guide-small-modular-reactors-steady-energy-fskff
+  - ［SNS］2026-12-02「Canadian Association of Small Modular Reactors (CASMR) Canadian Association of Small Modular Reactors (CASMR) | 1,253 followers on LinkedIn. The CASMR mission is to accelerate the development and deployment of Small Modu」https://ca.linkedin.com/company/canadian-association-of-small-modular-reactors-casmr
 ### 業界ニュース（毎日）｜バイオ由来化学品（bio-based chemicals）
-- 取得：2026-12-04T13:57・調査12回目・読んだ頁43
+- 取得：2026-12-05T17:04・調査13回目・読んだ頁43
 - 痛み・損（深さの印）：未完（まだ取れていない・掘る対象）
 - 顧客（金を払う側）（83件）：
   - ［一次］2026-12-03「・ バイオプラスチック導入ロードマップに基づき、 2030年までにバイオプラスチックを最大限 (約200万トン) の導入」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
@@ -468,13 +468,13 @@
   - ［一次］2026-12-03「・ 新たなビジネスとして世界的にも注目を集めているフードテック市場に関して、新技術の導入に際してのリスクコミュニケーションの人確」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-11-10「再生材・バイオ由来の化学品・素材などの新たな市場では、顧客ニーズや要求性能・品質、評価条件などを把握し、」https://tb-m.com/app/uploads/2026/10/TBM_Sotas_%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_TBM20261013-1.pdf
   - ［一次］2026-11-06「I. バイオプラスチック及び再生材等の研究開発、製造動向、導入状況に関する調査 （仕様書1） 3」https://www.env.go.jp/content/000322560.pdf
-- 顧客の顧客（発注元が求めること）（64件）：
+- 顧客の顧客（発注元が求めること）（75件）：
   - ［一次］2026-12-03「・ CFPの活用、LCA手法の確立等、バイオマスやバイオ技術の利活用による環境価値を定量的に評価する仕組みや、 認証・クレ」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-11-10「再生材・バイオ由来の化学品・素材などの新たな市場では、顧客ニーズや要求性能・品質、評価条件などを把握し、」https://tb-m.com/app/uploads/2026/10/TBM_Sotas_%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_TBM20261013-1.pdf
   - ［一次］2026-11-06「今後、同認証によりバイオマ」https://www.env.go.jp/content/000322560.pdf
   - ［一次］2026-11-06「大日本印刷 ISCC PLUS認証を受けたバイオマス由来特性及びリサイ」https://www.env.go.jp/content/000322560.pdf
   - ［一次］2026-11-06「出光興産がIPCC PLUS認証を取得してバイオマスナフサ」https://www.env.go.jp/content/000322560.pdf
-- 顧客の競合（奪いに来る側）（66件）：
+- 顧客の競合（奪いに来る側）（70件）：
   - ［一次］2026-11-06「世界の樹脂別バイオプラスチックの製造能力シェア（2024年、2029年）」https://www.env.go.jp/content/000322560.pdf
   - ［一次］2026-11-06「世界の用途別バイオプラスチックの製造能力シェア（2024年）」https://www.env.go.jp/content/000322560.pdf
   - ［一次］2026-11-06「and copolymers（PBS）、polyethylene furanoate （PEF）、polyhydroxyalkanoates（PHA） and polypropylene（PP）のシェアは1%未満」https://www.env.go.jp/content/000322560.pdf
@@ -485,13 +485,13 @@
   - ［記事］2026-12-04「化学品商社７社の上期、代替原料提案など奏功し増収」https://chemicaldaily.com/tag/%E3%83%90%E3%82%A4%E3%82%AA%E7%94%A3%E6%A5%AD%E7%89%B9%E9%9B%86%EF%BC%88%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%E5%B9%B4%EF%BC%89
   - ［記事］2026-12-01「Structured interviews with producers, converters, distributors, end users and independent experts to validate and fill gaps.」https://www.24chemicalresearch.com/reports/315803/biobased-chemicals-market
   - ［記事］2026-12-01「The framework described here also underpins commissioned work. For custom」https://www.24chemicalresearch.com/reports/315803/biobased-chemicals-market
-- 政治（法・予算・規制）（52件）：
+- 政治（法・予算・規制）（60件）：
   - ［一次］2026-12-03「@ 2022年度に措置されたバイオものづくりをはじめとする総額 1 兆円規模の大型予算を活用した取組方針など、 関係施策について、」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-12-03「ー ・バイオものづくり革命推進事業、G1基金、GteX等の大」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-11-06「II. バイオプラスチック及び再生材等の導入に関連する規制・施策の調査 （仕様書2） 68」https://www.env.go.jp/content/000322560.pdf
   - ［一次］2026-11-06「II – ① 国内及び海外でのプラスチックに関連する規制・制度、バイオプラスチック及び再生材に関連する施策等の調査 69」https://www.env.go.jp/content/000322560.pdf
   - ［一次］2026-11-06「• 政府は、バイオエコノミー戦略（令和６年６月、総合イノベーション戦略推進会議決定）を」https://www.hkd.meti.go.jp/hokch/20260130/data01.pdf
-- 経済（規模・価格・為替）（61件）：
+- 経済（規模・価格・為替）（66件）：
   - ［一次］2026-12-03「@ 2022年度に措置されたバイオものづくりをはじめとする総額 1 兆円規模の大型予算を活用した取組方針など、 関係施策について、」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-12-03「@ 2030年に目指すバイオエコノミーの市場規模について、これまでの92兆円から、海外市場等を見込むおことで100兆円に」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-12-03「・ バイオものづくりについて、 2030年までに、 官民合わせて年間の投資規模を3 兆円に拡大」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
@@ -509,22 +509,22 @@
   - ［一次］2026-12-03「・ 基盤技術となるDNA、 RNA合成やゲノム編集、 ゲノムシーケンシングに加え、 AIを活用したバイオインフォマティクスやロボティクス」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-12-03「非可食バイオマスの生産・収集コストの低減、 全国各地で発生する廃棄物やCO>等の前処理技術の開発・コスト低減」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
   - ［一次］2026-12-03「・ バイオファウンドリ拠点の整備、 更なる実証拠点の整備について検討」https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf
+- SNS・note（note・検索結果の抜粋）（1件）：
+  - ［SNS］2026-11-10「2026年1月11日 発酵の経済性を向上させる取り組み―米国の化学品、欧州... Jan 4, 2026 · Global Biomanufacturing Weekly｜2026年1月4日〜1月10日 米国のバイオ由来化学品、欧州の抗生物質を使わない酵素生産、中国の農業残渣からのタンパク質生産を取り上げます。 微生物の改良が、原料費、製造工程、製品の使い道にどのようにつながるかに注目します。」https://note.com/gbmw/n/nd78cdcb168fe
 - SNS・note（note・本文）（4件）：
   - ［SNS］2026-11-10「米国のバイオ由来化学品、欧州の抗生物質を使わない酵素生産、中国の農業残渣からのタンパク質生産を取り上げます。微生物の改良が、原料費、製造工程、製品の使い道にどのようにつながるかに注目します。」https://note.com/gbmw/n/nd78cdcb168fe
   - ［SNS］2026-11-10「分類：Technology｜段階：Lab（研究段階。商業設備は試算）」https://note.com/gbmw/n/nd78cdcb168fe
   - ［SNS］2026-11-10「米国の研究拠点CABBIは1月9日、耐酸性酵母Issatchenkia orientalisを改良し、糖から3-ヒドロキシプロピオン酸（3-HP）を生産する研究を発表しました。3-HPは、吸水性樹脂や塗料に使うアクリル酸などへ変換できる化学品原料です。」https://note.com/gbmw/n/nd78cdcb168fe
   - ［SNS］2026-11-10「研究では低pHでの流加培養により、3-HP濃度92g/L、消費グルコース当たりの収率0.7g/gを報告。工程シミュレーションによる技術経済性評価も行い、バイオ由来アクリル酸の採算が成立し得るとしています。商業工場で利益を確認したという発表ではありません。」https://note.com/gbmw/n/nd78cdcb168fe
-- 検索結果の抜粋（18件）：
-  - ［記事］2026-12-04「Bio-Based Chemicals Market Report 2026 - Research and MarketsBiobased chemicals face a fraught yearBiobased Chemicals - Chemical & Engineering NewsBio Based Chemicals Industry Statistics | Verified 2026 Data ...Bio-based」https://www.researchandmarkets.com/reports/6231824/bio-based-chemicals-market-report
-  - ［記事］2026-12-04「Bio Based Chemicals Industry Statistics | Verified 2026 Data ... — 1 day ago · 01 · Industry overview The bio based chemicals industry at a glance The global bio-based chemicals market is estimated at $120.16 billion in 」https://worldmetrics.org/bio-based-chemicals-industry-statistics/
-  - ［記事］2026-12-03「Bio-Based Chemicals Market Report 2026 - Research and MarketsBio-Based Chemicals Market Outlook 2026-2034: By Type ...Bio-based Industries 2026 - TechTourBiobased Chemicals - Chemical & Engineering NewsBio-Based Chemical」https://www.researchandmarkets.com/reports/6231824/bio-based-chemicals-market-report
-  - ［記事］2026-12-03「Bio-Based Chemicals Market Size, Share Report 2026-2030 — Bio-based chemicals refer to chemicals produced from renewable biological sources such as plants, algae, and microorganisms, instead of conventional fossil fuels.」https://www.thebusinessresearchcompany.com/report/bio-based-chemicals-market-report
-  - ［記事］2026-12-02「Bio-Based Chemicals Market Report 2026 - Research and MarketsBiobased chemicals face a fraught yearBio-Based Chemicals Market Outlook 2026-2034: By Type ...Bio-Based Industrial Chemicals: 2026 Industrial IntegrationBio-b」https://www.researchandmarkets.com/reports/6231824/bio-based-chemicals-market-report
-- SNS・note（note・検索結果の抜粋）（1件）：
-  - ［SNS］2026-11-10「2026年1月11日 発酵の経済性を向上させる取り組み―米国の化学品、欧州... Jan 4, 2026 · Global Biomanufacturing Weekly｜2026年1月4日〜1月10日 米国のバイオ由来化学品、欧州の抗生物質を使わない酵素生産、中国の農業残渣からのタンパク質生産を取り上げます。 微生物の改良が、原料費、製造工程、製品の使い道にどのようにつながるかに注目します。」https://note.com/gbmw/n/nd78cdcb168fe
-- SNS・note（LinkedIn・検索結果の抜粋）（6件）：
+- SNS・note（LinkedIn・検索結果の抜粋）（8件）：
+  - ［SNS］2026-12-05「Bio-based Chemicals: Paving the Way for a Sustainable Future ... Aug 26, 2024 · Introduction As industries increasingly prioritize sustainability, the chemical sector is transforming. One of the most promising developmen」https://www.linkedin.com/pulse/bio-based-chemicals-paving-way-sustainable-1xghe/
+  - ［SNS］2026-12-05「Bio-Based Chemicals: Are They Really the Future of the ... Nov 5, 2026 · Bio-based materials offer one possible route, particularly in industries such as plastics, personal care and specialty chemicals.」https://www.linkedin.com/pulse/bio-based-chemicals-really-future-chemical-industry-lyra-lee-gcpic/
   - ［SNS］2026-12-04「Dr Adrian Higson CChem MRSC - Working with organisations to ...Nishant PRAJAPATI - Global Trade & Supply Chain | Agro ...Illovo Bio-Based Solutions - LinkedInHead of Quality Ethanol, Rice and Bio Based ChemicalsBenjamin 」https://uk.linkedin.com/in/adrian-higson-biobasedchem
   - ［SNS］2026-12-01「Bio-Based Chemicals: Are They Really the Future of the ... Nov 5, 2026 · More companies are looking at bio-based alternatives, using resources such as vegetable oils, starch, sugars and agricultural waste to produce chem」https://www.linkedin.com/pulse/bio-based-chemicals-really-future-chemical-industry-lyra-lee-gcpic/
   - ［SNS］2026-11-11「Bio-Based Chemicals: Are They Really the Future of the ... 6 days ago · More companies are looking at bio-based alternatives, using resources such as vegetable oils, starch, sugars and agricultural waste to produce chemi」https://www.linkedin.com/pulse/bio-based-chemicals-really-future-chemical-industry-lyra-lee-gcpic/
-  - ［SNS］2026-11-10「Bio-based Chemicals: Paving the Way for a Sustainable Future ... Aug 26, 2024 · This article delves into the world of bio-based chemicals and their potential to create a more sustainable future for the chemical industry.」https://www.linkedin.com/pulse/bio-based-chemicals-paving-way-sustainable-1xghe/
-  - ［SNS］2026-11-10「Bio-Based Chemicals: Are They Really the Future of the ... 5 days ago · More companies are looking at bio-based alternatives, using resources such as vegetable oils, starch, sugars and agricultural waste to produce chemi」https://www.linkedin.com/pulse/bio-based-chemicals-really-future-chemical-industry-lyra-lee-gcpic/
+- 検索結果の抜粋（22件）：
+  - ［記事］2026-12-05「Future of BioChemicals 2026 | Online Conference — Nov 12, 2026 · On 12 November 2026, FoBChem 2026 – Future of BioChemicals 2026 brought together an international audience for a free online event dedicated to bio-based c」https://ceresana.com/en/events/future-of-biochemicals
+  - ［記事］2026-12-05「Bio-Based Chemicals Market Report 2026 - Research and MarketsBiobased Chemical Market Size, Forecasts Report 2026-2035Bio-Based Chemicals Market Outlook 2026-2034: By Type ...BIOPLASTICS MARKET DEVELOPMENT UPDATE 2026 — 」https://www.researchandmarkets.com/reports/6231824/bio-based-chemicals-market-report
+  - ［記事］2026-12-05「Bio-Based Chemicals Market Outlook 2026-2034: By Type ... — The Bio-Based Chemicals Market analysis starts with chemicals derived wholly or partly from biological resources. Its commercial emphasis is the connection betw」https://www.researchandmarkets.com/reports/5685927/bio-based-chemicals-market-outlook-2026-2034-by
+  - ［記事］2026-12-05「Construction Chemicals August 5, 2026: Japan's Naphtha Crisis ... — Aug 5, 2026 · The construction chemicals industry entered August 2026 with three powerful cross-currents: a supply-chain crisis in Japan pushing waterpr」https://www.hosechem.com/construction-chemicals-august-5-2026-japan-naphtha-crisis-cellulose-ethers-bio-based-admixtures/
+  - ［記事］2026-12-04「Bio-Based Chemicals Market Report 2026 - Research and MarketsBiobased chemicals face a fraught yearBiobased Chemicals - Chemical & Engineering NewsBio Based Chemicals Industry Statistics | Verified 2026 Data ...Bio-based」https://www.researchandmarkets.com/reports/6231824/bio-based-chemicals-market-report

@@ -1,0 +1,508 @@
+{
+ "name": "METROLOGIC DSC",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜未接触",
+ "researched_at": "2026-12-05T17:50:12.974486+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "pass": 3
+   },
+   {
+    "quote": "26 Av. Jean Kuntzmann - Campus Pré-Mayen – Inovallée 38330 Montbonnot-Saint-Martin",
+    "url": "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.metrologicdcs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metrologicdcs.com/metrolog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/metrologicdcs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fasotec.co.jp/product/3dcs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.airbnb.com/ja/countrymanager",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metrologicdcs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/metrologicdcs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dscc.co.jp/en/company/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creaform3d.com/ja/about-us/partners/metrologic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metrologicdcs.com/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/vision-solutions/case-study/metrologic-instruments-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/metrologic-dcs-north-america_sandvik-coromant-metrologic-dcs-case-study-activity-7457353567343886336-N2bP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/metrologic-group/case-study/inspection-cycle-times-improved-by-300-on-fully-automated-3d-inspection-cmm-station-powered-by-software",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/metrologic-dcs/__l4QPiYiFG72hbsFyAHgJESO0UF_ahrV2_CwmUU72PkE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/64370-35",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/10863-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/metrologic-group-profile_b5f6650ff42e8dc9",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "METROLOGIC DSC",
+   "results": [
+    "https://en.wikipedia.org/wiki/Metrologic_Instruments",
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/about-metrologic/",
+    "https://my.metrologicdcs.com/en/site-login",
+    "https://my.metrologicdcs.com/en/",
+    "https://mkt.3dcs.com/metrologic-ergonomic-pmi-utilization-and-enhanced-fai-reporting",
+    "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "https://ansys.synopsys.com/partner-ecosystem/technology-partners/metrologic-dcs"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社METROLOGIC DSC",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "https://www.metrologicdcs.com/metrologic-dcs-is-created/",
+    "https://www.metrologicdcs.com/",
+    "https://jp.linkedin.com/company/metrologicdcs/",
+    "https://ansys.synopsys.com/partner-ecosystem/technology-partners/metrologic-dcs",
+    "https://cn.linkedin.com/company/metrologicdcs",
+    "https://www.youtube.com/@metrologicdcs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC 株式会社",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/about-metrologic/",
+    "https://jp.linkedin.com/company/metrologicdcs/",
+    "https://www.creaform3d.com/ja/about-us/partners/metrologic",
+    "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "https://www.linkedin.com/company/metrologicdcs",
+    "https://www.metrol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＥＴＲＯＬＯＧＩＣ　ＤＳＣ",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/about-metrologic/",
+    "https://my.metrologicdcs.com/en/site-login",
+    "https://my.metrologicdcs.com/en/",
+    "https://www.youtube.com/@metrologicdcs",
+    "https://careers.metrologic.group/en",
+    "https://mkt.3dcs.com/metrologic-ergonomic-pmi-utilization-and-enhanced-fai-reporting"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGICDSC",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/metrolog/",
+    "https://my.metrologicdcs.com/en/",
+    "https://my.metrologicdcs.com/en/site-login",
+    "https://www.youtube.com/@metrologicdcs",
+    "https://mkt.3dcs.com/metrologic-ergonomic-pmi-utilization-and-enhanced-fai-reporting",
+    "https://www.youtube.com/watch?v=38FHEFuCH-I"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC Japan",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://jp.linkedin.com/company/metrologicdcs/",
+    "https://dscc.co.jp/en/company/information/",
+    "https://www.creaform3d.com/ja/about-us/partners/metrologic",
+    "https://www.metrologicdcs.com/metrolog/",
+    "https://www.metrol.co.jp/",
+    "https://www.msr.co.jp/X4/metrolog_x4.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC 日本",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/metrolog/",
+    "https://jp.linkedin.com/company/metrologicdcs/",
+    "https://www.creaform3d.com/ja/about-us/partners/metrologic",
+    "https://www.fasotec.co.jp/product/3dcs",
+    "https://www.msr.co.jp/X4/metrolog_x4.html",
+    "https://www.metrol.co.jp/",
+    "https://www.mt.com/jp/ja/home/products/Laboratory_Analytics_Browse/TA_Family_Browse/ta-instruments/thermal-analysis-system-DSC-5-plus.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "METROLOGIC DSC K.K.",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/about-metrologic/",
+    "https://www.linkedin.com/company/metrologicdcs",
+    "https://my.metrologicdcs.com/en/",
+    "https://my.metrologicdcs.com/en/site-login",
+    "https://www.youtube.com/metrologicgroup",
+    "https://www.maktekfuari.com/en/brand/metrologic-dsc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC 日本 導入",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/metrolog/",
+    "https://jp.linkedin.com/company/metrologicdcs/",
+    "https://www.fasotec.co.jp/product/3dcs",
+    "https://www.metrol.co.jp/",
+    "https://www.dcs.co.jp/",
+    "https://www.msr.co.jp/X4/metrolog_x4.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://news.airbnb.com/ja/countrymanager",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jetro.go.jp/world/reports/2026/03/5e0fc55fa6dcbc00.html",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://satosokuteiki.com/",
+    "https://distymap.com/manufacturers/orion-machinery",
+    "https://www.co-sansyo.co.jp/",
+    "https://www.ssyglobal.com/registered-offices"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "METROLOGIC DSC Japan",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://jp.linkedin.com/company/metrologicdcs/",
+    "https://dscc.co.jp/en/company/information/",
+    "https://www.creaform3d.com/ja/about-us/partners/metrologic",
+    "https://www.metrologicdcs.com/metrolog/",
+    "https://www.metrol.co.jp/",
+    "https://www.msr.co.jp/X4/metrolog_x4.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC manufacturing customer case study",
+   "results": [
+    "https://www.metrologicdcs.com/success-stories/",
+    "https://www.casestudies.com/company/vision-solutions/case-study/metrologic-instruments-customer-case-study",
+    "https://www.linkedin.com/posts/metrologic-dcs-north-america_sandvik-coromant-metrologic-dcs-case-study-activity-7457353567343886336-N2bP",
+    "https://www.casestudies.com/company/metrologic-group/case-study/inspection-cycle-times-improved-by-300-on-fully-automated-3d-inspection-cmm-station-powered-by-software",
+    "https://www.linkedin.com/posts/metrologicdcs_manufacturing-toleranceanalysis-automotive-activity-7519004852924891136-bH2O",
+    "https://www.featuredcustomers.com/vendor/metrologic-group/case-studies",
+    "https://www.metrologicdcs.com/medical-device-industry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "METROLOGIC DSC founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/metrologic-dcs/__l4QPiYiFG72hbsFyAHgJESO0UF_ahrV2_CwmUU72PkE",
+    "https://pitchbook.com/profiles/company/64370-35",
+    "https://pitchbook.com/profiles/company/10863-73",
+    "https://rocketreach.co/metrologic-group-profile_b5f6650ff42e8dc9",
+    "https://www.pappers.fr/entreprise/metrologic-group-322882705",
+    "https://www.metrologicdcs.com/",
+    "https://www.metrologicdcs.com/about-metrologic/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com METROLOGIC DSC",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com METROLOGIC DSC",
+   "results": [
+    "https://x.com/MetrologicSpain",
+    "https://x.com/",
+    "https://x.com/duchess_salty",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/tokkianami",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/Heimo_aus_Steyr/status/2110720496346316816",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com METROLOGIC DSC",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com METROLOGIC DSC",
+   "results": [
+    "https://www.facebook.com/metrologictz/",
+    "https://www.facebook.com/metrologic/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/metrologicgroup/",
+    "https://www.facebook.com/metrologic/posts/-metrologic-busca-talento-en-el-coca-en-metrologic-seguimos-creciendo-y-queremos/1354723956660802/",
+    "https://www.facebook.com/metrologic/posts/metrologic-sa-centro-de-metrología-e-inspeccióntenemos-amplia-experiencia-en-cal/104708081340765/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC note 社長",
+   "results": [
+    "https://www.metrologicdcs.com/",
+    "https://www.advancedmanufacturing.org/news-desk/press-releases/benoit-perrin-appointed-president-of-metrologic-group/article_37170b2d-5b77-4325-a772-af31f91f0fae.html",
+    "https://www.metrologicdcs.com/benoit-perrin-leads-metrologic-group-dcs-merger-a-new-era-in-3d-metrology/",
+    "https://www.qualitymag.com/articles/98700-perrin-appointed-president-of-metrologic-group-dcs",
+    "https://www.controles-essais-mesures.fr/mesures/benoit-perrin-nomme-president-de-metrologic-group-dcs/",
+    "https://www.circuitnet.com/news/uploads/5/PR_Metrologic_Group__DCS.pdf",
+    "https://www.brefeco.com/actualite/logiciels-services-numeriques/benoit-perrin-nouveau-president-de-metrologic-group-dcs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METROLOGIC DSC X 投稿",
+   "results": [
+    "https://www.metrologicdcs.com/metrolog/",
+    "https://www.metrologicdcs.com/",
+    "https://www.instagram.com/metrologicdcs/",
+    "https://www.maktekfuari.com/en/brand/metrologic-dsc",
+    "https://qifstandards.org/about-dmsc/metrologic/",
+    "https://my.metrologicdcs.com/en/site-login",
+    "https://www.msr.co.jp/X4/metrolog_x4.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -8,48 +8,48 @@
  ],
  "context": "探し先",
  "kind": "market",
- "researched_at": "2026-12-03T00:47:23.406237+00:00",
+ "researched_at": "2026-12-05T16:46:40.045013+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.intimatemerger.com/n/n3a013272d443?gs=c60a486ac2614824a63410f38af9d214",
+    "url": "https://note.com/clever_moraea767/n/nbfaa8660c417",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=42d302218e6ea70a60abd791411e20ad",
+    "url": "https://note.com/kohei008jp/n/n8960495ee1e2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/trillion_bank/n/n6dff4ac9a09b",
+    "url": "https://note.com/everprogress/n/nde8351a93d60",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/keiri_investor/n/n218035685fd7",
+    "url": "https://note.com/l0l0l0l0l0l0l0l0/n/n9cbc952ca746",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/alarmbox/n/n691d597160ae",
+    "url": "https://note.com/everprogress/n/n28fc53b2c5cc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/daigo_miyoshi/n/nfe93345ccdaf",
+    "url": "https://note.com/pure_shrew4975/n/ne2c1a13a8ba6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.itmedia.co.jp/news/article/2012/14/1201214136/",
+    "url": "https://biz.note.com/magazines",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://d-jedi.jp/n/n8a690074e895?gs=dcc724cbd11e80aa4eb5154041fd91a4",
+    "url": "https://d-jedi.jp/n/n8a690074e895?gs=3015f96cc3bd285f9bef0d12f6db1ef5",
     "status": "ok",
     "method": "http"
    },
@@ -64,7 +64,7 @@
     "method": "http"
    },
    {
-    "url": "https://biz.note.com/n/n402f12f158a0",
+    "url": "https://note.com/rapid_bison5426/n/n44896ac98991",
     "status": "ok",
     "method": "http"
    },
@@ -74,38 +74,43 @@
     "method": "http"
    },
    {
+    "url": "https://www.tokucho.co.jp/kigyo-chosa-method/?srsltid=AY6E960_ABiA5HIVV9QMrm7eie6bA6iApzN94hPLzWWqybHKCAy5Ocrg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://j-forum.org/asset-disclosure/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://help.cdp.net/ja-jp/knowledgebase/article/KA-01156",
+    "url": "https://irshukatsu.com/guide/ir-joho-hijojo",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+    "url": "https://go.chatwork.com/ja/column/efficient/efficient-225.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.asahi.com/tips/",
+    "url": "https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/jyohokokai/chousa.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mdb-biz.jmar.co.jp/column/34",
+    "url": "https://www.riskmonster.co.jp/study/lecture/chap02-02.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://doda.jp/global/guide/background-check.html",
-    "status": "network_error:ReadTimeout",
+    "url": "https://www.yomiuri.co.jp/choken/kijironko/ckworld/20230802-OYT8T50038/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/",
-    "status": "ok",
+    "url": "https://www.pwc.com/jp/ja/knowledge/column/forensic/fraud-investigation-disclosure-database-2.html",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -114,19 +119,14 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/qualitative_research_case_studies/",
+    "url": "https://www.dentsuprc.co.jp/magazine/c153/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://prx.dentsuprc.co.jp/blog/c115",
+    "url": "https://www.meti.go.jp/policy/economy/chizai/chiteki/pdf/handbook/chapter6.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://layup.info/case/primary-information/",
-    "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.soumu.go.jp/main_content/000762951.pdf",
@@ -134,32 +134,32 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.haynesboone.com/news/alerts/federal-court-denies-motion-to-dismiss-amid-alleged-doj-bulk-data-rule-violations",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reedsmith.com/our-insights/blogs/viewpoints/102o4v0/doj-bulk-data-rule-class-action-what-new-class-action-means-for-adtech-deploymen/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mofo.com/resources/insights/260623-federal-court-greenlights-use-of-the-doj-bulk",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.paulhastings.com/thought-leadership/website-tracking-technologies-under-scrutiny-a-new-liability-frontier-under-the-doj-bulk-data-transfer-rule",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://ocrportal.hhs.gov/ocr/breach/breach_frontpage.jsf?faces-redirect=true",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.ire.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.opencorporates.com/2025/06/13/how-bulk-registry-data-uncovers-corporate-fraud/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://centerforcooperativemedia.org/ire-checklist/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/search-filings",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.uscourts.gov/court-records",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.loc.gov/company-research/private",
     "status": "ok",
     "method": "http"
    }
@@ -169,56 +169,53 @@
   {
    "query": "非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111） site:note.com",
    "results": [
-    "https://note.com/intimatemerger/n/n3a013272d443",
-    "https://note.com/intimatemerger/n/n9012095e7eac",
-    "https://note.com/trillion_bank/n/n6dff4ac9a09b",
-    "https://note.com/keiri_investor/n/n218035685fd7",
-    "https://note.com/alarmbox/n/n691d597160ae",
+    "https://note.com/clever_moraea767/n/nbfaa8660c417",
+    "https://note.com/kohei008jp/n/n8960495ee1e2",
+    "https://note.com/everprogress/n/nde8351a93d60",
+    "https://note.com/l0l0l0l0l0l0l0l0/n/n9cbc952ca746",
+    "https://note.com/everprogress/n/n28fc53b2c5cc",
+    "https://note.com/pure_shrew4975/n/ne2c1a13a8ba6",
+    "https://note.com/hirokimiyano/n/n600e59bf309b",
     "https://note.com/daigo_miyoshi/n/nfe93345ccdaf",
-    "https://note.com/slownewsjp/n/na9283d2fbea9",
-    "https://note.com/strategy_shimura/n/nb5406e2fd92b",
-    "https://note.com/jdex/n/n03b8cfab517c",
-    "https://note.com/yf6hcug/n/n550eb4d6f36a"
+    "https://note.com/shafuku/n/n94ed597d2497",
+    "https://note.com/ikkaku0121/n/nf4e3355a9bf1"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 17
   },
   {
    "query": "非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111） note",
    "results": [
-    "https://www.itmedia.co.jp/news/article/2012/14/1201214136/",
+    "https://biz.note.com/magazines",
     "https://d-jedi.jp/n/n8a690074e895",
     "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
     "https://corp.neo-m.jp/news/new-contents_078",
-    "https://biz.note.com/n/n402f12f158a0",
-    "https://note.com/diisuket/n/n694838626b89",
     "https://note.com/rapid_bison5426/n/n44896ac98991",
-    "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "https://note.com/sk_kasou/n/n5f399867efe8",
-    "https://shiraberu-note.com/public-records-corporate-verification/"
+    "https://note.com/diisuket/n/n694838626b89",
+    "https://note.com/takayuki_sase/n/nb4c423c4ba1c",
+    "https://slownews.com/n/n7434201296ed"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 8
   },
   {
    "query": "非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111） やり方",
    "results": [
+    "https://www.tokucho.co.jp/kigyo-chosa-method/?srsltid=AY6E960_ABiA5HIVV9QMrm7eie6bA6iApzN94hPLzWWqybHKCAy5Ocrg",
     "https://j-forum.org/asset-disclosure/",
-    "https://d-jedi.jp/n/n8a690074e895",
     "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://help.cdp.net/ja-jp/knowledgebase/article/KA-01156",
-    "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
-    "https://www.asahi.com/tips/",
-    "https://mdb-biz.jmar.co.jp/column/34",
-    "https://doda.jp/global/guide/background-check.html",
-    "https://www.cyber.go.jp/",
-    "https://shiraberu-note.com/public-records-corporate-verification/"
+    "https://irshukatsu.com/guide/ir-joho-hijojo",
+    "https://d-jedi.jp/n/n8a690074e895",
+    "https://go.chatwork.com/ja/column/efficient/efficient-225.html",
+    "https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/jyohokokai/chousa.html",
+    "https://www.riskmonster.co.jp/study/lecture/chap02-02.html",
+    "https://www.tsr-net.co.jp/company/questionnaire/",
+    "https://note.com/sk_kasou/n/n5f399867efe8"
    ],
    "engines": [
     "ddgs:google",
@@ -229,77 +226,73 @@
   {
    "query": "非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111） 事例",
    "results": [
-    "https://d-jedi.jp/n/n8a690074e895",
     "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
-    "https://www.ppc.go.jp/personalinfo/legal/leakAction/",
-    "https://www.cyber.go.jp/pdf/policy/inquiry/taioujirei_beta.pdf",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/qualitative_research_case_studies/",
-    "https://prx.dentsuprc.co.jp/blog/c115",
-    "https://layup.info/case/primary-information/",
-    "https://www.soumu.go.jp/main_content/000762951.pdf",
     "https://www.yomiuri.co.jp/choken/kijironko/ckworld/20230802-OYT8T50038/",
-    "https://shiraberu-note.com/public-records-corporate-verification/"
+    "https://www.pwc.com/jp/ja/knowledge/column/forensic/fraud-investigation-disclosure-database-2.html",
+    "https://www.cyber.go.jp/pdf/policy/inquiry/taioujirei_beta.pdf",
+    "https://www.dentsuprc.co.jp/magazine/c153/",
+    "https://d-jedi.jp/n/n8a690074e895",
+    "https://www.meti.go.jp/policy/economy/chizai/chiteki/pdf/handbook/chapter6.pdf",
+    "https://www.soumu.go.jp/main_content/000762951.pdf",
+    "https://www.jpx.co.jp/regulation/public/nlsgeu000001igbj-att/1-04index_pdf_08.pdf",
+    "https://kigyo-research-compass.com/accusation-report-verification-guide/"
    ],
    "engines": [
     "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "IRE tipsheet investigating private companies records court filings business registry bulk data regulatory violations",
-   "results": [
-    "https://www.haynesboone.com/news/alerts/federal-court-denies-motion-to-dismiss-amid-alleged-doj-bulk-data-rule-violations",
-    "https://www.reedsmith.com/our-insights/blogs/viewpoints/102o4v0/doj-bulk-data-rule-class-action-what-new-class-action-means-for-adtech-deploymen/",
-    "https://www.mofo.com/resources/insights/260623-federal-court-greenlights-use-of-the-doj-bulk",
-    "https://www.paulhastings.com/thought-leadership/website-tracking-technologies-under-scrutiny-a-new-liability-frontier-under-the-doj-bulk-data-transfer-rule",
-    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-    "https://www.ire.org/",
-    "https://libguides.law.rutgers.edu/factual-research/factual-business-research",
-    "https://www.whitecase.com/news/media/reuters-act-notice-arrives-managing-regulatory-and-litigation-risk-under-bulk-data",
-    "https://www.commerce.gov/opog/privacy-privacy-act/system-records-notices/system-records-notices-commerce-pat-tm-24",
-    "https://centerforcooperativemedia.org/ire-checklist/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:note.com 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）",
-   "results": [
-    "https://note.com/intimatemerger/n/n9012095e7eac",
-    "https://note.com/intimatemerger/n/n3a013272d443",
-    "https://note.com/alarmbox/n/n691d597160ae",
-    "https://note.com/hidetoshi_h_/n/n11c759a9ea2b",
-    "https://note.com/joshima_s/n/n2040b35f8839",
-    "https://note.com/daigo_miyoshi/n/ne64250da6202",
-    "https://note.com/credit_tool/n/n23c100125327",
-    "https://note.com/hirokimiyano/n/n8d12d5b638db",
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://note.com/yasuhitoo/n/n31380fc9abd3"
-   ],
-   "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
   },
   {
+   "query": "IRE tipsheet investigating private companies records court filings business registry bulk data regulatory violations",
+   "results": [
+    "https://www.ire.org/",
+    "https://blog.opencorporates.com/2025/06/13/how-bulk-registry-data-uncovers-corporate-fraud/",
+    "https://centerforcooperativemedia.org/ire-checklist/",
+    "https://www.sec.gov/search-filings",
+    "https://www.uscourts.gov/court-records",
+    "https://guides.loc.gov/company-research/private",
+    "https://guides.ire.org/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）",
+   "results": [
+    "https://note.com/clever_moraea767/n/nbfaa8660c417",
+    "https://note.com/joshima_s/n/n2040b35f8839",
+    "https://note.com/everprogress/n/nde8351a93d60",
+    "https://note.com/ai__worker/n/n66fad3d08332",
+    "https://note.com/everprogress/n/ndfc934686a89",
+    "https://note.com/subaru_hero/n/nf162e19bffb1",
+    "https://note.com/idea_shelf/n/ncb8460036775",
+    "https://note.com/reading_monkey/n/n5298feced1b4",
+    "https://note.com/credit_tool/n/n23c100125327",
+    "https://note.com/intimatemerger/n/n9012095e7eac"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
    "query": "site:x.com 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）",
    "results": [
-    "https://x.com/forttalkcom/all",
-    "https://x.com/endoh_taichi/status/2120361825753854060",
-    "https://x.com/__SatoshiSsSs__/article/2112485303923737004",
-    "https://help.x.com/ja/rules-and-policies/personal-information",
     "https://x.com/KagawaTomo/article/2112667220111401391",
-    "https://x.com/ai_ai_ailover/article/2077948158517428488",
-    "https://x.com/shimizu_ai01/status/2093520246313480329/photo/1",
-    "https://x.com/KagawaTomo/status/2127886069073051878",
-    "https://x.com/fujikawa/status/2124265673832423524",
-    "https://x.com/enspire_co_jp/article/2105755299986727267"
+    "https://x.com/__SatoshiSsSs__/article/2112485303923737004",
+    "https://x.com/m_kumagai/all",
+    "https://x.com/enspire_co_jp/status/2105755299986727267",
+    "https://help.x.com/ja/rules-and-policies/personal-information",
+    "https://x.com/KagawaTomo/status/2128619885739815372",
+    "https://x.com/endoh_taichi/status/2120361825753854060",
+    "https://x.com/fujikawa/status/2124659544953696489",
+    "https://x.com/fujikawa/status/2121367499321332044",
+    "https://x.com/KagawaTomo/status/2127886069073051878"
    ],
    "engines": [
     "ddgs:bing",
@@ -310,39 +303,38 @@
   {
    "query": "site:linkedin.com 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）",
    "results": [
-    "https://jp.linkedin.com/in/nogami/ja",
     "https://jp.linkedin.com/pulse/palantir-answers-frequently-asked-questions-palantir-technologies-uoiqc?tl=ja",
     "https://jp.linkedin.com/pulse/newspaper-test-would-your-board-survive-first-72-hours-erik-koenen-o33pc?tl=ja",
+    "https://jp.linkedin.com/in/nogami/ja",
+    "https://jp.linkedin.com/pulse/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88-%EF%BC%99%E3%81%A4%E3%81%AE%E7%A7%98%E5%AF%86-shuichiro-yamamoto",
+    "https://jp.linkedin.com/pulse/social-engineering-fraud-escalating-your-controls-coverage-zkhgf?tl=ja",
+    "https://jp.linkedin.com/in/kenichi-okamura-69200ab8",
     "https://jp.linkedin.com/pulse/beyond-hype-engine-research-backed-analysis-20-essential-khera-itbac?tl=ja",
-    "https://jp.linkedin.com/directory/posts/g",
-    "https://jp.linkedin.com/pulse/attendance-software-making-easy-keep-track-workstatus-rsvjc?tl=ja",
-    "https://jp.linkedin.com/in/tatsuya-nishioka",
-    "https://jp.linkedin.com/pulse/use-metrics-generative-ai-evaluating-performance-llms-tim-scholes-q2rmc?tl=ja",
-    "https://jp.linkedin.com/pulse/automating-business-processes-agentic-ai-amit-kharche-6dvff?tl=ja",
-    "https://jp.linkedin.com/pulse/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88-%EF%BC%99%E3%81%A4%E3%81%AE%E7%A7%98%E5%AF%86-shuichiro-yamamoto"
+    "https://jp.linkedin.com/pulse/ai-attacking-who-controls-what-executes-peter-gasic-njcie?tl=ja",
+    "https://jp.linkedin.com/pulse/why-institutions-keep-repeating-same-mistakes-roger-ngong-he0ie?tl=ja",
+    "https://jp.linkedin.com/pulse/red-team-cyber-security-tryhackme-fundamentals-motasem-hamdan-vxzff?tl=ja"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）",
    "results": [
-    "https://www.facebook.com/charmingcarelab/?locale=ja_JP",
-    "https://www.facebook.com/100064864117467/posts/%E7%B5%84%E5%90%88%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E5%91%BD%E3%81%AE%E6%B0%B4%E3%81%AB%E9%96%A2%E3%82%8F%E3%82%8B%E4%BA%8B%E5%AE%9F%E3%82%92%E3%81%AA%E3%81%9C%E9%9A%A0%E3%81%97%E3%81%9F%E3%81%AE%E3%81%8B%E7%B1%B3%E8%BB%8D%E3%81%AFpfas%E6%B1%9A%E6%9F%93%E6%BA%90%E3%82%92%E8%AA%8D%E3%82%81%E3%81%A6%E3%81%84%E3%81%9F%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E3%81%AF%E7%9C%8C%E6%B0%91%E3%81%AB%E5%85%AC%E8%A1%A8%E3%81%9B%E3%81%9A%E6%96%AD%E3%81%98%E3%81%A6%E8%A8%B1%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%AE%E5%98%89%E6%89%8B%E7%B4%8D%E9%A3%9B%E8%A1%8C%E5%A0%B4%E3%81%A8%E6%99%AE%E5%A4%A9%E9%96%93%E9%A3%9B%E8%A1%8C%E5%A0%B4%E5%91%A8%E8%BE%BA%E3%81%A7%E3%81%AF/1530186569153466/",
-    "https://www.facebook.com/groups/aiacademy.jp/posts/4670222989900531/",
     "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-CEE-SAW-100088981885730/",
-    "https://www.facebook.com/official.seasia/posts/researchers-now-understand-why-there-is-an-uneven-distribution-of-animal-species/771397674985921/",
-    "https://www.facebook.com/mammieshours/?locale=is_IS",
-    "https://www.facebook.com/Framlabo/",
+    "https://www.facebook.com/charmingcarelab/?locale=ja_JP",
+    "https://www.facebook.com/chikamori/posts/%E6%B3%A8%E6%84%8F%E5%96%9A%E8%B5%B7%E5%9B%BD%E5%AE%B6%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E7%B5%B1%E6%8B%AC%E5%AE%A4-%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E4%BA%8B%E6%A1%88%E3%81%8C%E7%9B%B8%E6%AC%A1%E3%81%90%E7%8A%B6%E6%B3%81%E3%82%92%E8%B8%8F%E3%81%BE%E3%81%88%E5%9B%BD%E5%AE%B6%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E7%B5%B1%E6%8B%AC%E5%AE%A4%E3%81%A7%E3%81%AF%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88%E3%82%84%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E4%BA%8B%E6%A5%AD%E3%82%92%E9%81%8B%E7%94%A8%E3%81%97%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1/29616796031246716/",
+    "https://www.facebook.com/100064864117467/posts/%E7%B5%84%E5%90%88%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E5%91%BD%E3%81%AE%E6%B0%B4%E3%81%AB%E9%96%A2%E3%82%8F%E3%82%8B%E4%BA%8B%E5%AE%9F%E3%82%92%E3%81%AA%E3%81%9C%E9%9A%A0%E3%81%97%E3%81%9F%E3%81%AE%E3%81%8B%E7%B1%B3%E8%BB%8D%E3%81%AFpfas%E6%B1%9A%E6%9F%93%E6%BA%90%E3%82%92%E8%AA%8D%E3%82%81%E3%81%A6%E3%81%84%E3%81%9F%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E3%81%AF%E7%9C%8C%E6%B0%91%E3%81%AB%E5%85%AC%E8%A1%A8%E3%81%9B%E3%81%9A%E6%96%AD%E3%81%98%E3%81%A6%E8%A8%B1%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%AE%E5%98%89%E6%89%8B%E7%B4%8D%E9%A3%9B%E8%A1%8C%E5%A0%B4%E3%81%A8%E6%99%AE%E5%A4%A9%E9%96%93%E9%A3%9B%E8%A1%8C%E5%A0%B4%E5%91%A8%E8%BE%BA%E3%81%A7%E3%81%AF/1530186569153466/",
     "https://www.facebook.com/noriaki.hattori.5070/posts/%E4%B8%89%E9%87%8D%E7%9C%8C%E4%BC%8A%E8%B3%80%E5%B8%82%E3%81%AE%E7%A8%B2%E6%A3%AE%E7%A8%94%E5%B0%9A%E5%B8%82%E9%95%B7%E3%81%AB%E3%82%88%E3%82%8B%E8%81%B7%E5%93%A1%E3%81%B8%E3%81%AE%E3%83%91%E3%83%AF%E3%83%8F%E3%83%A9%E7%96%91%E6%83%91%E3%82%92%E3%82%81%E3%81%90%E3%82%8A%E4%BC%8A%E8%B3%80%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%8C%E8%A8%AD%E7%BD%AE%E3%81%97%E3%81%9F%E7%99%BE%E6%9D%A1%E5%A7%94%E5%93%A1%E4%BC%9A%E3%81%AF10%E6%9C%8823%E6%97%A5%E5%B8%82%E9%95%B7%E3%81%AE%E3%83%91%E3%83%AF%E3%83%8F%E3%83%A9%E3%82%92%E8%AA%8D%E5%AE%9A%E3%81%99%E3%82%8B%E5%A0%B1%E5%91%8A%E6%9B%B8%E3%82%92%E5%8F%96%E3%82%8A%E3%81%BE%E3%81%A8%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E5%A0%B1%E9%81%93%E3%81%AB%E3%82%88/39286133487700741/",
-    "https://www.facebook.com/MHlabo/",
-    "https://www.facebook.com/horei.gis/photos/%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB%E3%83%93%E3%83%87%E3%82%AA%E3%83%96%E3%83%83%E3%82%AF%E7%AC%AC29%E5%8F%B7%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%83%86%E3%83%BC%E3%83%9E%E5%85%AC%E5%85%B1%E4%BA%8B%E6%A5%AD%E3%81%AE%E9%81%8B%E5%96%B6%E6%94%AF%E6%8F%B4%E9%A1%A7%E5%95%8F%E6%A5%AD%E5%8B%99-%E5%B9%BC%E4%BF%9D%E5%B0%82%E9%96%80%E6%A5%AD%E5%8B%99%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E8%AC%9B-%E5%B8%AB%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB%E6%B3%95%E4%BA%BA%E3%81%B5%E3%81%9F%E3%81%B0-%E9%95%B7%E8%B0%B7%E5%B7%9D%E7%A5%A5%E5%AD%90-%E5%85%88%E7%94%9F%E5%B9%BC%E4%BF%9D%E6%96%BD%E8%A8%AD%E3%81%AE%E5%88%B6%E5%BA%A6%E3%82%84%E6%A0%B9%E6%8B%A0%E6%B3%95%E3%81%8B%E3%82%89%E8%A4%87/1754544023209049/"
+    "https://www.facebook.com/groups/hoctiengnhatthuvi/posts/1619405255695437/",
+    "https://www.facebook.com/mammieshours/?locale=is_IS",
+    "https://www.facebook.com/groups/1848794089020669/",
+    "https://www.facebook.com/100012434656292/posts/nhk%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA%E3%82%A2%E3%83%83%E3%83%97%E7%8F%BE%E4%BB%A3%E3%81%AE%E6%97%A5%E8%88%AA%E6%A9%9F%E4%BA%8B%E6%95%85%E7%89%B9%E9%9B%86%E3%81%94%E8%A6%A7%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B-%E7%95%AA%E7%B5%84%E5%85%A8%E4%BD%93%E3%81%AF%E5%88%91%E4%BA%8B%E8%B2%AC%E4%BB%BB%E8%BF%BD%E5%8F%8A%E5%8F%8D%E5%AF%BE%E3%81%AE%E3%83%88%E3%83%BC%E3%83%B3%E3%81%A7%E6%9F%93%E3%82%81%E4%B8%8A%E3%81%92%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%A6%E7%A7%81%E3%81%AE%E6%84%8F%E8%A6%8B%E3%81%AF%E7%B5%90%E8%AB%96%E3%81%A0%E3%81%91%E3%81%A7%E5%85%A8%E3%81%8F%E7%90%86%E7%94%B1%E3%82%82%E8%A8%80%E3%82%8F%E3%81%9B%E3%81%A6%E3%82%82%E3%82%89%E3%81%88/2506659603091837/",
+    "https://www.facebook.com/VUC2021/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -350,34 +342,16 @@
   {
    "query": "非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111） note 社長",
    "results": [
-    "https://d-jedi.jp/n/n8a690074e895",
+    "https://note.com/hirokimiyano/n/nae9c73e479db",
+    "https://www.nikkei.com/article/DGXZQOUA132T80T10C24A4000000/",
+    "https://note.com/kiyo_ai_note/n/n8447dd15c216",
     "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
     "https://note.intimatemerger.com/n/n3a013272d443",
-    "https://note.com/diisuket/n/n694838626b89",
-    "https://biz.note.com/magazines",
-    "https://www.nikkei.com/article/DGXZQOUA132T80T10C24A4000000/",
-    "https://note.com/hirokimiyano/n/nae9c73e479db",
-    "https://slownews.com/n/n7434201296ed",
-    "https://note.com/takayuki_sase/n/nb4c423c4ba1c"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111） X 投稿",
-   "results": [
-    "https://x.com/nkinvestigation",
-    "https://ha-lu.jp/column/x-operation-getting-started",
-    "https://help.cdp.net/ja-jp/knowledgebase/article/KA-01156",
-    "https://www.nikkei.com/article/DGXZQOUC01AJ60R00C26A6000000/",
-    "https://www.kalanchoe-law.com/post/%E7%99%BA%E4%BF%A1%E8%80%85%E6%83%85%E5%A0%B1%E9%96%8B%E7%A4%BA%E8%AB%8B%E6%B1%82%E3%81%AE%E6%89%8B%E9%A0%86%EF%BC%88twitter%E3%81%AE%E5%A0%B4%E5%90%88%EF%BC%89",
-    "https://www.asahi.com/tips/",
-    "https://prtimes.com/magazine/twitter-operation/",
-    "https://snshub-media.com/column/poll-voter-anonymity-boundaries/",
-    "https://www.soumu.go.jp/menu_kyotsuu/policy/snspolicy.html",
-    "https://shiraberu-note.com/public-records-corporate-verification/"
+    "https://global.topstarnews.net/ja/articleView.html?idxno=16281844",
+    "https://note.com/pub_field_prj/n/n121c649cbed1",
+    "https://note.com/hirotoyuki/n/n1b994fa65321",
+    "https://note.com/fujikawa/n/n1d05a3436868",
+    "https://note.com/sk_kasou/n/n5f399867efe8"
    ],
    "engines": [
     "ddgs:bing",
@@ -386,24 +360,42 @@
    "n_hits": 16
   },
   {
+   "query": "非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111） X 投稿",
+   "results": [
+    "https://help.x.com/ja/rules-and-policies/personal-information",
+    "https://www.yomiuri.co.jp/choken/kijironko/ckworld/20230802-OYT8T50038/",
+    "https://www.nikkei.com/article/DGXZQOGN243GO0U5A121C2000000/",
+    "https://erevista.co.jp/column/x-marketing/",
+    "https://note.com/sebaschans/n/n1179309c628c",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/",
+    "https://www.asahi.com/investigative-reporting/",
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd122c00.html",
+    "https://www.youtube.com/watch?v=eklFFtqqeKE",
+    "https://kigyo-research-compass.com/accusation-report-verification-guide/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "IRE tipsheet investigating private companies records court filings business registry bulk data regulatory violations site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/in/rodjetton",
     "https://www.linkedin.com/company/investigative-reporters-and-editors",
-    "https://www.linkedin.com/in/luis-caro-807410272",
-    "https://www.linkedin.com/in/aaronrobertdavis",
-    "https://www.linkedin.com/in/kenny-jacoby-a30633a7",
-    "https://www.linkedin.com/in/rowan-philp-36325020",
-    "https://www.linkedin.com/company/advarra",
-    "https://www.linkedin.com/in/ineskagubare",
-    "https://www.linkedin.com/in/decca-muldowney-8ba134127",
-    "https://business.linkedin.com/au/en/hire/post-jobs/job-posts-tipsheet",
-    "https://www.linkedin.com/in/kaleyjohnson"
+    "https://www.linkedin.com/pulse/handle-business-record-keeping-legal-compliance-10-2fpic",
+    "https://gb.linkedin.com/",
+    "https://co.linkedin.com/in/santiagoromeroherrera-sales-manager/en",
+    "https://lt.linkedin.com/in/ieva-andriulaityte-98371649",
+    "https://id.linkedin.com/jobs/view/l-oreal-seedz-management-trainee-2026-commercial-at-l-oréal-4450336789",
+    "https://be.linkedin.com/in/komkomdoorn"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 8
   }
  ],
  "missing": {
@@ -414,6 +406,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T19:49:41.079293+00:00"
 }

@@ -1,0 +1,428 @@
+{
+ "name": "三菱神船協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T16:55:57.793629+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "三菱重工業株式会社 三菱神船協力会第五部会",
+    "url": "https://map.yahoo.co.jp/v3/place/o7G_JKVCMVc",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 三菱神船協力会第五部会 - 神戸市兵庫区笠松通/ | Yahoo!マップ",
+    "url": "https://map.yahoo.co.jp/v3/place/o7G_JKVCMVc",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三菱神船協力会 - 神戸市兵庫区和田崎町/船舶製造業 | Yahoo!マップ — クチコミ Yahoo!マップ 兵庫県 神戸市兵庫区船舶製造業 和田崎町船舶製造業 三菱神船協力会 プライバシーポリシー プライバシーセンター 利用規約 免責事項 ヘルプ Yahoo!マップ © LY Corporation",
+    "url": "https://map.yahoo.co.jp/v3/place/euLjT3aJLs2",
+    "pass": 3
+   },
+   {
+    "quote": "三菱重工業株式会社 三菱神船協力会第五部会 - 神戸市兵庫区笠松通/ |... — クチコミ Yahoo!マップ 兵庫県 神戸市兵庫区 笠松通 三菱重工業株式会社 三菱神船協力会第五部会 プライバシーポリシー プライバシーセンター 利用規約 免責事項 ヘルプ Yahoo!マップ © LY Corporation",
+    "url": "https://map.yahoo.co.jp/v3/place/o7G_JKVCMVc",
+    "pass": 3
+   },
+   {
+    "quote": "三菱神船協力会 - Updated November 2026 - 和田崎町1丁目1-1, 神戸市... — Location & Hours Suggest an edit 和田崎町1丁目1-1 神戸市 兵庫区, 兵庫県 〒652-0854 Japan Get directions",
+    "url": "https://www.yelp.com/biz/三菱神船協力会-神戸市-兵庫区",
+    "pass": 3
+   },
+   {
+    "quote": "三菱神船協力会 - 1 Chome-1-1 Wadasakicho, Hyogo Ward, Kobe, Hyogo... — About 三菱神船協力会 is located in Kobe, Hyōgo Prefecture. This business is working in the following industry: Boat Builders. Categories: Boat Builders. ISIC Codes: 3012.",
+    "url": "https://www.cybo.com/JP-biz/三菱神船協力会",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "お疲れ様です ... - 協栄熱学株式会社.kyo-Netsu[熱絶縁工事業]（保温... お疲れ様です😊 本日は、三菱神船協力会の定時総会に出席してきました。 知ってる方は、全くいませんが何時もの突撃スタイルです💁🏻笑 来年は表彰されるように頑張ります🏅 常にチャレンジ精神‼︎ 前進あるのみ‼︎ 6月も頑張っていきましょう🌈...",
+    "url": "https://www.facebook.com/KYONETSU.CO.LTD/posts/お疲れ様です本日は三菱神船協力会の定時総会に出席してきました知ってる方は全くいませんが何時もの突撃スタイルです笑来年は表彰されるように頑張ります常にチャレンジ精/3867646483461057/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mhi.com/jp/company/location/kobew",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhi.com/jp/group/mhimsb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagasaki-chuokai.or.jp/unioncase/sensin/sensin2008_2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nyk.com/stories/04/02/20260519.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://map.yahoo.co.jp/v3/place/euLjT3aJLs2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://map.yahoo.co.jp/v3/place/o7G_JKVCMVc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/biz/三菱神船協力会-神戸市-兵庫区",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mhi.com/jp/company/location/kobew",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric.com/fa/solutions/digital-manufacturing/en/casestudy/5/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluehost.com/blog/how-to-become-a-reseller/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cybo.com/JP-biz/%E4%B8%89%E8%8F%B1%E7%A5%9E%E8%88%B9%E5%8D%94%E5%8A%9B%E4%BC%9A",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/65614-15",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/costco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sumsub/__YS0jdcYteRPRu6nShgIHV1QzejJiyR2ebOaT-Ak5lfE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KYONETSU.CO.LTD/posts/お疲れ様です本日は三菱神船協力会の定時総会に出席してきました知ってる方は全くいませんが何時もの突撃スタイルです笑来年は表彰されるように頑張ります常にチャレンジ精/3867646483461057/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三菱神船協力会",
+   "results": [
+    "https://map.yahoo.co.jp/v3/place/euLjT3aJLs2",
+    "https://map.yahoo.co.jp/v3/place/o7G_JKVCMVc",
+    "https://atsuko-call.com/623/",
+    "https://www.navitime.co.jp/poi?spot=02047-677633",
+    "https://atsuko-call.com/215/",
+    "http://kobe.town-guide.net/shop/index.php?id=K0054855",
+    "https://www.mhi.com/jp/company/location/kobew"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社三菱神船協力会",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "三菱神船協力会 株式会社",
+   "results": [
+    "https://map.yahoo.co.jp/v3/place/o7G_JKVCMVc",
+    "https://map.yahoo.co.jp/v3/place/euLjT3aJLs2",
+    "https://www.navitime.co.jp/poi?spot=02047-677633",
+    "https://www.mhi.com/jp/group/mhimsb/",
+    "http://kobe.town-guide.net/shop/index.php?id=K0054855",
+    "https://www.mhi.com/jp/company/location/kobew",
+    "https://tsukulink.net/hyogo/city_281051/228011"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 日本 導入",
+   "results": [
+    "https://www.mhi.com/jp/company/location/kobew",
+    "https://www.mhi.com/jp/group/mhimsb/",
+    "https://www.nagasaki-chuokai.or.jp/unioncase/sensin/sensin2008_2",
+    "https://www.nyk.com/stories/04/02/20260519.html",
+    "https://business.nikkei.com/atcl/report/15/258308/062000086/",
+    "https://note.com/kabu_times/n/nd40c96cbf181",
+    "https://www.jmd.co.jp/article.php?no=305709"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.mhi.com/jp/network/text_version.html",
+    "https://www.mol.co.jp/corporate/",
+    "https://www.mitsubishi-motors.com/en/global_network/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 Japan",
+   "results": [
+    "https://map.yahoo.co.jp/v3/place/euLjT3aJLs2",
+    "https://map.yahoo.co.jp/v3/place/o7G_JKVCMVc",
+    "https://www.yelp.com/biz/三菱神船協力会-神戸市-兵庫区",
+    "https://www.mhi.com/jp/company/location/kobew",
+    "https://www.cybo.com/JP-biz/三菱重工グループ労働組合連合会神船地区本部（三菱重工労組神船支部）",
+    "https://www.mhi.com/jp/group/mhimsb/",
+    "https://ja.cybo.com/JP-biz/三菱重工グループ労働組合連合会神船地区本部（三菱重工労組神船支部）"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 manufacturing customer case study",
+   "results": [
+    "https://www.mitsubishielectric.com/fa/solutions/digital-manufacturing/en/casestudy/5/index.html",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.nisso.co.jp/en/service/case/?service=contract",
+    "https://blogs.sw.siemens.com/teamcenter/category/customer-success-story/",
+    "https://www.atlantis-press.com/proceedings/ichch-25/126025157"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "https://www.bluehost.com/blog/how-to-become-a-reseller/",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://partner.vw.com/partner",
+    "https://www.facebook.com/groups/796523762150777/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 founded funding employees revenue",
+   "results": [
+    "https://www.cybo.com/JP-biz/三菱神船協力会",
+    "https://pitchbook.com/profiles/company/65614-15",
+    "https://corpdigest.com/company/costco",
+    "https://tracxn.com/d/companies/sumsub/__YS0jdcYteRPRu6nShgIHV1QzejJiyR2ebOaT-Ak5lfE",
+    "https://getlatka.com/companies/sumsub",
+    "https://www.gov.uk/government/publications/the-green-book--2",
+    "https://ir.mol.co.jp/en/ir/library/financial_statements.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三菱神船協力会",
+   "results": [
+    "https://note.com/theruleofoceans/n/n5314a0d07e52",
+    "https://note.com/deltacf/n/n783ea4fe5748",
+    "https://tales.note.com/ku_ron_labo/wi601gicgw4x5/episodes/ee1x0n19c7gor",
+    "https://tales.note.com/good_shin0918/wgnny3oypujpt",
+    "https://note.com/tanaka_58/n/n8f5e44c59a87",
+    "https://note.com/thomasmor/n/n7af6447d6dac",
+    "https://note.com/kabu_times/n/nd40c96cbf181"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三菱神船協力会",
+   "results": [
+    "https://x.com/mhitc_2020/status/2057682994484445485",
+    "https://x.com/MHI_GroupJP/status/2102910888965775799",
+    "https://x.com/MHI_GroupJP/status/2100419476629946403",
+    "https://x.com/MHI_GroupJP/status/2026613153791201770",
+    "https://x.com/MHI_GroupJP",
+    "https://x.com/CosmicUndercurr/status/2127699140583014703",
+    "https://x.com/atsuko_call/status/2048638223182872977"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三菱神船協力会",
+   "results": [
+    "https://jp.linkedin.com/in/土橋様-mhi神船-b5b3108a",
+    "https://www.linkedin.com/company/mitsubishi-corporation/",
+    "https://in.linkedin.com/company/torentify-official",
+    "https://uk.linkedin.com/in/kristofferlundberg",
+    "https://jp.linkedin.com/jobs/view/【三菱重工-三菱造船（下関）】新造船・修繕船における工事担当業務-at-mitsubishi-heavy-industries-4415381582",
+    "https://et.linkedin.com/in/tsinat-mulugeta-gebre",
+    "https://www.linkedin.com/jobs/view/【三菱重工-三菱造船（下関）】新造船・修繕船における工事担当業務-at-mitsubishi-heavy-industries-4417003728"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三菱神船協力会",
+   "results": [
+    "https://www.facebook.com/groups/1114381295340761/",
+    "https://www.facebook.com/三菱電機鎌倉地区構内事業協力会-126260791249477/",
+    "https://www.facebook.com/tafic.org/",
+    "https://www.facebook.com/KYONETSU.CO.LTD/posts/お疲れ様です本日は三菱神船協力会の定時総会に出席してきました知ってる方は全くいませんが何時もの突撃スタイルです笑来年は表彰されるように頑張ります常にチャレンジ精/3867646483461057/",
+    "https://www.facebook.com/100058520029625/videos/1340777877906588/",
+    "https://www.facebook.com/teradatekkousho/photos/１９６７年昭和４２年には三菱重工三原製作所の仕事が増える中下請け企業が集まり三菱三原協力会が生まれた当社も三菱三原製作所の成長に大きく関与してきた/1361802117238708/",
+    "https://www.facebook.com/itscobuy/posts/1502203469810892/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 note 社長",
+   "results": [
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.mhi.com/jp/group/mhimsb/news/20261204.html",
+    "https://www.mhi.com/jp/company/overview/officers",
+    "https://www.jmd.co.jp/article.php?no=305709",
+    "https://www.kaijipress.com/person/zosentop/2024/04/183059/",
+    "https://www.kaijipress.com/news/shipbuilding/2025/12/198135/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三菱神船協力会 X 投稿",
+   "results": [
+    "https://www.instagram.com/mymshinsen/",
+    "https://map.yahoo.co.jp/v3/place/euLjT3aJLs2",
+    "https://x.com/mhitc_2020/status/2057682994484445485",
+    "https://x.com/MHI_GroupJP",
+    "https://www.mhi.com/jp/company/location/kobew",
+    "https://www.instagram.com/p/C7EMesvyWv6/",
+    "https://www.mhi.com/jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）"
+ }
+}

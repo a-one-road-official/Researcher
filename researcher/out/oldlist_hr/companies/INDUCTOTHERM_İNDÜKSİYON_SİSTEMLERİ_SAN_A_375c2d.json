@@ -1,0 +1,385 @@
+{
+ "name": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T16:42:44.600713+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Ana Sayfa | Inductotherm GrubuHome | Inductotherm GroupINDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞINDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞINDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ — Dünyanın dört bir yanındaki müşteriler, şimdiye kadar üretilmiş en gelişmiş ısıl işlem ekipmanları ve sistemleri için Inductotherm Grubu şirketlerine güveniyor. Isıl işlem sektörünün şekillenmesine katkıda bulunan küres",
+    "url": "https://inductothermgroup.com/tr/",
+    "pass": 3
+   },
+   {
+    "quote": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ — Şirketimiz demir ve demir dışı dökümhanelerinin özel ihtiyaçlarına uygun indüksiyon ergitme ve bekletme ocaklarının tasarımı, üretimi, onarımı ve servis hizmetleri alanında faaliyet göstermektedir.",
+    "url": "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as-2",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://inductotherm.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inductotherm.com.tr/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inductothermgroup.com/tr/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://inductotherm.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inductotherm.com.tr/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inductothermgroup.com/tr/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://inductothermgroup.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://inductotherm.com.tr/sirket-bilgileri/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inductotherm.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://inductothermgroup.com/companies/inductotherm-corp/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ",
+   "results": [
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://inductothermgroup.com/tr/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as-2",
+    "https://searchin.tr/tr/companies/inductotherm-induksiyon-sistemleri-san-as",
+    "https://www.maktekfuari.com/en/brand/inductotherm-induksiyon-sistemleri-san-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ",
+   "results": [
+    "https://inductothermgroup.com/tr/",
+    "https://inductotherm.com.tr/sirket-bilgileri/iletisim/",
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-corp/",
+    "https://inductotherm.com.tr/company-information/contact/?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ 株式会社",
+   "results": [
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://inductothermgroup.com/tr/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as",
+    "https://www.maktekfuari.com/en/brand/inductotherm-induksiyon-sistemleri-san-as",
+    "https://www.maktekfuari.com/en/katilimci-listesi/inductotherm-induksiyon-sistemleri-san-as-90098-1523"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＩＮＤＵＣＴＯＴＨＥＲＭ　İＮＤÜＫＳİＹＯＮ　ＳİＳＴＥＭＬＥＲİ　ＳＡＮ　ＡŞ",
+   "results": [
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as",
+    "https://inductothermgroup.com/tr/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://www.maktekfuari.com/en/brand/inductotherm-induksiyon-sistemleri-san-as",
+    "https://tubeandwireeurasia.com/brand/inductotherm-induksiyon-sistemleri-san-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERMİNDÜKSİYONSİSTEMLERİSANAŞ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Inductive_sensor",
+    "https://www.protherm.com.tr/",
+    "https://tr.linkedin.com/posts/inductotherm-turkiye_inductoforge-inductotherm-inductionheating-activity-7533832033480134656-3HXF",
+    "https://inductothermgroup.com/",
+    "https://inductotherm.com.au/",
+    "https://www.theinductor.com/",
+    "https://pro-therm.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ Japan",
+   "results": [
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://inductothermgroup.com/tr/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-corp/",
+    "https://inductotherm.com.tr/sirket-bilgileri/",
+    "https://inductotherm.com.tr/sirket-bilgileri/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ K.K.",
+   "results": [
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://inductothermgroup.com/tr/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as",
+    "https://techo.com.tr/induksiyon.html",
+    "https://tr.linkedin.com/company/inductotherm-turkiye"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ Japan",
+   "results": [
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://inductothermgroup.com/tr/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-corp/",
+    "https://inductotherm.com.tr/sirket-bilgileri/",
+    "https://inductotherm.com.tr/sirket-bilgileri/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ manufacturing customer case study",
+   "results": [
+    "https://inductotherm.com.tr/",
+    "https://inductotherm.com.tr/?lang=en",
+    "https://inductothermgroup.com/tr/",
+    "https://inductothermgroup.com/",
+    "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as-2",
+    "https://searchin.tr/tr/companies/inductotherm-induksiyon-sistemleri-san-as",
+    "https://www.maktekfuari.com/en/katilimci-listesi/inductotherm-induksiyon-sistemleri-san-as-90098-1523"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ founded funding employees revenue",
+   "results": [
+    "https://inductotherm.com.tr/sirket-bilgileri/",
+    "https://inductotherm.com.tr/",
+    "https://inductothermgroup.com/tr/companies/inductotherm-group-turkiye/",
+    "https://inductothermgroup.com/companies/inductotherm-corp/",
+    "https://www.thecompanycheck.com/company/b/inductotherm/abqo1huja89daonml",
+    "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as",
+    "https://searchin.tr/en/companies/inductotherm-induksiyon-sistemleri-san-as-2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ",
+   "results": [
+    "https://note.com/brave_raven4464",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tag/デュエマ",
+    "https://note.com/keigosakatsume",
+    "https://note.com/inuro/n/n4c0e865e210f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/dowaoshark/n/n324242681db8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ",
+   "results": [
+    "https://x.com/InductothermHW",
+    "https://x.com/inductothermUSA",
+    "https://x.com/INDUCTOTAIWAN",
+    "https://x.com/inductothermBR",
+    "https://x.com/hashtag/inductothermtürkiye",
+    "https://x.com/yildizyanginas",
+    "https://x.com/inductoheat"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ",
+   "results": [
+    "https://www.facebook.com/pages/Inductotherm-indüksiyon-Sistemleri-San-AŞ/1376006746062336/",
+    "https://www.facebook.com/inductothermtr/photos/inductotherm-indüksiyon-sistemleri-sanayi-aş-dünyanın-en-büyük-indüksiyon-sistem/1934327306896941/",
+    "https://www.facebook.com/INDUCTOTHERM-INDÜKSİYON-SİSTEMLERİ-SAN-AŞ-161570097371374/",
+    "https://www.facebook.com/inductothermtr/videos/inductotherm-indüksiyon-sistemleri-sanayi-aş-dünyanın-en-büyük-indüksiyon-sistem/2785749901582421/",
+    "https://www.facebook.com/inductothermtr/posts/inductotherm-indüksiyon-sistemleri-sanayi-aş-dünyanın-en-büyük-indüksiyon-sistem/1023937028856551/",
+    "https://www.facebook.com/inductothermtr/posts/inductotherm-indüksiyon-sistemleri-sanayi-aş-dünyanın-en-büyük-indüksiyon-sistem/1934327816896890/",
+    "https://www.facebook.com/inductotherm/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "INDUCTOTHERM İNDÜKSİYON SİSTEMLERİ SAN AŞ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

@@ -1,0 +1,486 @@
+{
+ "name": "Apollo ISC B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T16:52:33.650131+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.apollo.com/jp/ja/homepage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo.com/jp/ja/insights-news/insights/bloomberg-tv-apollo-leaders-discuss-the-new-economic-reality-for-japanese-investors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsg.co.jp:443/ja-jp/media/ir-updates/announcements-2026/nsg-group-launches-new-chapter",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apollobv.com/wp-content/uploads/2024/08/ISC_brochure_A5_EN_2024.pdf",
+    "status": "http_202",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.apollo.com/jp/ja/homepage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1954",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.apollo-net.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigematsu-bio.com/supplier/apollo-scientific",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo.com/insights-news/insights/regional-qa/2024/03/apollo-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apollobv.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.apolloseiko.com/global-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quiverquant.com/news/Apollo+Funds+to+Acquire+Nippon+Sheet+Glass+Company+in+%243.7+Billion+Transaction",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo.io/magazine/articles/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo.com/institutional/insights-news/insights?topics=case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apollogr.com/case-studies/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sales-label.com/compare/apollo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabel-loyalty.com/integrations/apolloio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollocorp.com/services.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apollobv.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.apollo.com/aboutus/apollo-history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apollo_Global_Management",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/apollo-io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/The_Apollo_Group",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Apollo ISC B.V.",
+   "results": [
+    "https://apollobv.com/",
+    "https://www.youtube.com/@apollocoevorden/videos",
+    "https://apollovts.com/contact/",
+    "https://www.fme.nl/onze-leden/apollo-isc-bv",
+    "https://www.apollo.com/",
+    "https://www.stekz.com/en/cases/apollo",
+    "https://www.apollo-is.com/",
+    "https://apollovts.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社Apollo ISC B.V.",
+   "results": [
+    "https://apollobv.com/contact/",
+    "https://www.apollo.com/jp/ja/homepage",
+    "https://x.com/apollo__inc",
+    "https://www.apollo1956.com/history",
+    "https://apol.co.jp/",
+    "https://jp.linkedin.com/company/apollo-global-management-inc",
+    "https://www.ijk-inc.com/",
+    "https://note.com/apollo132",
+    "https://apollocap.co.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. 株式会社",
+   "results": [
+    "https://www.apollo.com/",
+    "https://apollobv.com/contact/",
+    "https://apollovts.com/contact/",
+    "https://www.theapollogroup.com/",
+    "https://www.apollo-is.com/",
+    "https://www.hightechcampus.com/companies/apollo-seiko/",
+    "https://apol.co.jp/",
+    "https://apolloei.com/",
+    "https://www.apollo.io/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Ａｐｏｌｌｏ　ＩＳＣ　Ｂ．Ｖ．",
+   "results": [
+    "https://apollobv.com/",
+    "https://www.youtube.com/watch?v=Kauf2N2V2Aw",
+    "https://static.messe-essen-digitalmedia.de/uploads/E501/pdf/company/apollo-isc-bv-4e2c9-info-en.pdf",
+    "https://www.apollo.com/content/dam/apolloaem/documents/fund-documents/ads-prospectus.pdf",
+    "https://en.wikipedia.org/wiki/S-IVB",
+    "https://aalberts-ips.us/wp-content/uploads/2022/02/CPCA9000.pdf",
+    "https://apollobv.com/contact/",
+    "https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A16_PressKit.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ApolloISCB.V.",
+   "results": [
+    "https://www.law.cornell.edu/supremecourt/text/209/1",
+    "https://www.quimbee.com/cases/white-smith-music-publishing-co-v-apollo-co",
+    "https://supreme.justia.com/cases/federal/us/539/52/",
+    "https://stjececmsdusgva001.blob.core.usgovcloudapi.net/public/documents/FISK_202400470_UNPUB.pdf",
+    "https://caselaw.findlaw.com/court/il-court-of-appeals/1115305.html",
+    "https://images.law.com/contrib/content/uploads/documents/407/1682/Apollo-arbitration.pdf",
+    "https://www.courtlistener.com/docket/70964716/verducci-v-apollo-llc/",
+    "https://www.i-law.com/ilaw/doc/view.htm?id=147681",
+    "https://case-law.vlex.com/vid/apollo-chiropractic-care-p-886999163"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. Japan",
+   "results": [
+    "https://www.apollo.com/insights-news/insights/regional-qa/2024/03/apollo-in-japan",
+    "https://apollobv.com/",
+    "https://www.apolloseiko.com/global-locations",
+    "https://www.quiverquant.com/news/Apollo+Funds+to+Acquire+Nippon+Sheet+Glass+Company+in+%243.7+Billion+Transaction",
+    "https://www.privateequityinternational.com/apollo-completes-acquisition-of-japanese-glassmaker-nippon-sheet-glass/",
+    "https://asia.nikkei.com/business/business-deals/us-fund-apollo-aims-to-acquire-japan-glassmaker-to-save-it-from-old-m-a-loan",
+    "https://law.asia/apollo-largest-japan-pe-investment-nsg-acquisition-legal-advisers/",
+    "https://www.wsj.com/business/deals/apollo-to-acquire-nippon-sheet-glass-in-3-7-billion-deal-2fd9f7a6",
+    "https://www.mergersight.com/post/apollo-global-management-s-3-7bn-acquisition-of-nsg-group"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. 日本",
+   "results": [
+    "https://www.apollo.com/jp/ja/homepage",
+    "https://jp.linkedin.com/company/apollo-global-management-inc",
+    "https://www.ibajapan.org/ja/who-we-are/our-members/asset-management-firms/apollo-management-japan-limited",
+    "https://www.apollo-japan.jp/",
+    "https://www.apollo-rt.com/home-japan",
+    "https://www.globenewswire.com/news-release/2019/12/06/1957226/0/ja/%E3%82%A2%E3%83%9D%E3%83%AD-%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB-%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88-%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%A8%E3%82%AF%E3%82%A4%E3%83%86%E3%82%A3%E4%BA%8B%E6%A5%AD%E3%81%AE%E7%B7%8F%E6%8B%AC%E3%81%AB%E5%B2%A1%E6%9C%AC%E5%93%B2%E5%A3%AB%E6%B0%8F%E3%82%92%E6%8C%87%E5%90%8D.html",
+    "https://www.apollo.com/jp/ja/insights-news/press-releases/apollo-funds-announce-completion-of-acquisition-of-nippon-sheet-glass-marking-new-chapter-of-growth",
+    "http://www.nsg.co.jp/ja-jp/media/ir-updates/announcements-2026/nsg-group-launches-new-chapter",
+    "https://www.reuters.com/article/business/-idUSKBN1Y90I2/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. K.K.",
+   "results": [
+    "https://apollobv.com/",
+    "https://www.lw.com/en/news/2025/09/latham-represents-apollo-private-credit-financing-onex-partners-acquisition-isc-kkr",
+    "https://www.youtube.com/watch?v=xLiBnzIkIXI",
+    "https://www.apollo.com/wealth/strategies/products/apollo-diversified-credit-fund",
+    "https://contentportal.ambiq.com/documents/20123/387733/Apollo-SoC-Family-Brochure.pdf",
+    "https://apollovts.com/",
+    "https://ribboncommunications.com/products/service-provider-products/apollo-optical-networking",
+    "https://www.apolloacademy.com/the-abcs-of-bdcs/",
+    "https://aalberts-ips.us/case-studies/apollo-valves-and-marine-solutions-for-tugboats/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. 日本 導入",
+   "results": [
+    "https://www.apollo.com/jp/ja/homepage",
+    "https://www.apollo.com/jp/ja/insights-news/insights/bloomberg-tv-apollo-leaders-discuss-the-new-economic-reality-for-japanese-investors",
+    "http://www.nsg.co.jp/ja-jp/media/ir-updates/announcements-2026/nsg-group-launches-new-chapter",
+    "https://apollobv.com/wp-content/uploads/2024/08/ISC_brochure_A5_EN_2024.pdf",
+    "https://www.apollo-rt.com/home-japan",
+    "https://urizo.jp/knowhow/133",
+    "https://www.youtube.com/watch?v=Y-xe3olzyTc",
+    "https://www.globenewswire.com/news-release/2019/12/06/1957226/0/ja/%E3%82%A2%E3%83%9D%E3%83%AD-%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB-%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88-%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%A8%E3%82%AF%E3%82%A4%E3%83%86%E3%82%A3%E4%BA%8B%E6%A5%AD%E3%81%AE%E7%B7%8F%E6%8B%AC%E3%81%AB%E5%B2%A1%E6%9C%AC%E5%93%B2%E5%A3%AB%E6%B0%8F%E3%82%92%E6%8C%87%E5%90%8D.html",
+    "https://www.ibajapan.org/ja/who-we-are/our-members/asset-management-firms/apollo-management-japan-limited"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.apollo.com/jp/ja/homepage",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1954",
+    "https://www.apollo-net.com/company",
+    "https://www.shigematsu-bio.com/supplier/apollo-scientific",
+    "https://www.ibajapan.org/ja/who-we-are/our-members/asset-management-firms/apollo-management-japan-limited",
+    "https://www.apollo-rt.com/home-japan",
+    "https://www.nikkei.com/article/DGXZQOUB010NH0R00C25A9000000/",
+    "https://www.idemitsu.com/jp/apollolink/index.html",
+    "https://www.apolloseiko.co.jp/company/agency/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. Japan",
+   "results": [
+    "https://www.apollo.com/insights-news/insights/regional-qa/2024/03/apollo-in-japan",
+    "https://apollobv.com/",
+    "https://www.apolloseiko.com/global-locations",
+    "https://www.quiverquant.com/news/Apollo+Funds+to+Acquire+Nippon+Sheet+Glass+Company+in+%243.7+Billion+Transaction",
+    "https://www.privateequityinternational.com/apollo-completes-acquisition-of-japanese-glassmaker-nippon-sheet-glass/",
+    "https://asia.nikkei.com/business/business-deals/us-fund-apollo-aims-to-acquire-japan-glassmaker-to-save-it-from-old-m-a-loan",
+    "https://law.asia/apollo-largest-japan-pe-investment-nsg-acquisition-legal-advisers/",
+    "https://www.wsj.com/business/deals/apollo-to-acquire-nippon-sheet-glass-in-3-7-billion-deal-2fd9f7a6",
+    "https://www.mergersight.com/post/apollo-global-management-s-3-7bn-acquisition-of-nsg-group"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. manufacturing customer case study",
+   "results": [
+    "https://www.apollo.io/magazine/articles/customer-stories",
+    "https://www.apollo.com/institutional/insights-news/insights?topics=case-study",
+    "https://apollogr.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.planview.com/our-customers/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://apolloengineering.com.au/case-studies/",
+    "https://www.apollographql.com/customers",
+    "https://www.factory-twin.com/casestudies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://sales-label.com/compare/apollo",
+    "https://whitelabel-loyalty.com/integrations/apolloio/",
+    "https://www.apollocorp.com/services.html",
+    "https://apollobv.com/",
+    "https://partnerstack.com/customers/apollo",
+    "https://viirtue.com/partner-program/white-label/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.apollo.io/partners/solutions",
+    "https://www.agentz.ai/partners"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. founded funding employees revenue",
+   "results": [
+    "https://www.apollo.com/aboutus/apollo-history",
+    "https://en.wikipedia.org/wiki/Apollo_Global_Management",
+    "https://multiples.vc/private-comps/apollo-io",
+    "https://growjo.com/company/The_Apollo_Group",
+    "https://getlatka.com/companies/apolloio",
+    "https://sacra.com/c/apollo/",
+    "https://research.contrary.com/company/apollo.io",
+    "https://builtin.com/company/apolloio/faq/stability-growth",
+    "https://baincapitalventures.com/insight/how-apollo-io-is-helping-every-company-reach-its-full-revenue-potential/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Apollo ISC B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Apollo ISC B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Apollo ISC B.V.",
+   "results": [
+    "https://www.linkedin.com/company/apollo-group-europe/",
+    "https://www.linkedin.com/company/apollo-global-management-inc",
+    "https://www.linkedin.com/company/apollo-information-systems",
+    "https://www.linkedin.com/company/the-apollogroup",
+    "https://rs.linkedin.com/company/apollo-eb",
+    "https://www.linkedin.com/company/apollo-mis",
+    "https://www.linkedin.com/company/apolloio",
+    "https://be.linkedin.com/company/apollo-global-experts",
+    "https://uk.linkedin.com/company/apollo-solutions"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Apollo ISC B.V.",
+   "results": [
+    "https://www.facebook.com/ApolloGroupEurope/",
+    "https://www.facebook.com/apolloinstrumentation/?locale=be_BY",
+    "https://www.facebook.com/DiscoverySEAsia/posts/green-jade-is-asias-biggest-floating-offshore-installation-vessel-with-the-abili/741165484714854/",
+    "https://www.facebook.com/Parkhouseenglishschool/posts/qatar-ladies-rugby-team-west-asian-champions-we-are-proud-to-hear-that-malak-kam/1752905621422622/",
+    "https://www.facebook.com/MumbaiFilmFestival/posts/the-filmmaking-for-an-instant-is-breathtaking-had-nasir-written-about-this-scene/3353555728022177/",
+    "https://www.facebook.com/groups/350961278930380/posts/1292865458073286/",
+    "https://www.facebook.com/JuanDriveMC/posts/aracer-ecu-not-your-ordinary-ecu-wag-mo-tipirin-ang-performance/542246734588277/",
+    "https://www.facebook.com/eralokkumar/posts/remembering-justice-s-mohan-or-justice-shanmughasundaram-mohan-born-11-february/10162176761388114/",
+    "https://www.facebook.com/LahoreCentreOfficial/posts/pel-t3-super-jumbo-inverteron-series-2025/1230866675707466/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. note 社長",
+   "results": [
+    "https://note.com/apollo132/m/mb7f2e388d4ad",
+    "https://note.com/apollo132/m/m4f5cd16d4d75",
+    "https://note.com/apollo132/m/m34ea95f2b434/hashtag/%E3%82%A2%E3%83%9D%E3%83%AD",
+    "https://www.apollo.com/jp/ja/homepage",
+    "https://x.com/apollo__inc/status/2044656527366357340",
+    "https://note.com/apollo132",
+    "https://note.com/apollo132/m/m34ea95f2b434/archive",
+    "https://note.com/apollo132/m/mbecb9061ac0b/hashtag/%E8%BB%A2%E8%81%B7",
+    "https://www.nikkei.com/article/DGXZQOUB2892X0Y6A920C2000000/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Apollo ISC B.V. X 投稿",
+   "results": [
+    "https://x.com/useapolloio",
+    "https://www.apollo.com/institutional/insights-news/insights/2025/08/the-abcs-of-bdcs",
+    "https://www.apollotx.com/news/avalo-therapeutics-transfers-anti-il-18-antibody-avtx-007-camoteskimab-to-apollo-therapeutics/",
+    "https://astronautix.com/a/apollox.html",
+    "https://www.lw.com/en/news/2025/09/latham-represents-apollo-private-credit-financing-onex-partners-acquisition-isc-kkr",
+    "https://community.apollographql.com/",
+    "https://www.bostonscientific.com/content/dam/bostonscientific/endo/general/apollo/BSC-Apollo-Customer-Letter.pdf",
+    "https://apollojournals.org/afj/ap10fj/pdf/a10-entry-checklist.pdf",
+    "https://www.vpforums.org/index.php?showtopic=52726"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

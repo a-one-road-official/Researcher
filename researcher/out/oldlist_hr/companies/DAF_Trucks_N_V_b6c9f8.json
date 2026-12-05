@@ -1,0 +1,570 @@
+{
+ "name": "DAF Trucks N.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T17:35:29.365228+00:00",
+ "official_url": "https://www.daf.global/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Based on real-time data, PACCAR Connect provides Open, Simple, and Trusted connected services designed to streamline your operations. PACCAR Connect helps you increase vehicle uptime, reduce operational costs and optimise logistical efficiency.",
+    "url": "https://www.daf.global/en",
+    "pass": 1
+   },
+   {
+    "quote": "This brochure gives a high level overview of the services we provide, supporting the charging solution that best fits your needs.",
+    "url": "https://www.daf.global/en-us/e-mobility/paccar-power-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "This overview gives detailed information about the charging solutions we provide. From maximum power range to exact dimensions. All you need to make the best choice for your needs.",
+    "url": "https://www.daf.global/en-us/e-mobility/paccar-power-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Uptime, quality, connectivity and ease of operation are top priorities for all PACCAR Chargers. We offer four different ranges of chargers, each including various chargers for different applications:",
+    "url": "https://www.daf.global/en-us/e-mobility/paccar-power-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The PacCharge AC is ideal for electric cars and vans, especially for everyday use in parking lots and company premises.",
+    "url": "https://www.daf.global/en-us/e-mobility/paccar-power-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "At PACCAR Power Solutions, we are dedicated to making the electric transition a success for your business while actively contributing to a sustainable future. We care deeply about our customers and their journeys toward electrification, and we are committed to providing exceptional service and support every step of the way.",
+    "url": "https://www.daf.global/en-us/e-mobility/paccar-power-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Complementing the BESS, our Energy Management System (EMS) takes energy flow management to the next level. This intelligent software seamlessly integrates with the energy grid and local energy production sources, such as solar panels. By forecasting the weather, energy prices, and energy usage, the EMS ensures energy availability at the lowest possible costs.",
+    "url": "https://www.daf.global/en-us/e-mobility/paccar-power-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“When we chose the new DAF trucks, the decisive factor was reliability. In our work, a truck must always be operational because any downtime compromises the service we guarantee to customers.\"",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "“The DAF XB appears to be purpose-built for us. They are brilliant around town. Nimble, super easy to manoeuvre and the drivers are really, really impressed with the game-changing PowerLine transmission.\"",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"The improvements in fuel efficiency of the new 2025 DAF models are real and impactful.”",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "“We are proud of and fully satisfied with our DAF trucks! We’ve had very positive operational experiences with the vehicles.\"",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "“Reliability is our top priority. That’s why we deliberately choose DAF.”",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"These vehicles are very-very-very reliable. Compared to the previous generation, we have achieved significant fuel savings.\"",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "“The New Generation DAF is delivering considerably better fuel results and continuing to improve.”",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "\"With the latest generation DAF trucks, we can perfectly link various objectives: further increasing the profitability of the company as well as the satisfaction of drivers, while also reducing our CO",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "President Groupe Désert",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "DAF's in-house magazine not only covers DAF products and services but also transport and logistics in a broader sense.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "At DAF, we feel proud of every DAF truck that leaves our factory. Because we know we’ve delivered a truck that enables the customer to drive his business. Because we know the driver will appreciate its unequalled comfort and handling. Our love for trucks goes into every part and detail. That’s what separates a DAF from any other truck.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "DAF Trucks N.V. is a technology company and the premier commercial vehicle",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "worldwide quality leader in the design and manufacture of premium light, medium and",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "diesel engines and provides financial services and information technology and",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "distributes truck parts related to its principal business.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "We are a global technology leader providing sustainable transport solutions that drive our customers’ success.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "On the road to even cleaner road transport. In the past years, significant progress has been made with regard to the impact of our trucks on the environment. Our current trucks are over 30% more efficient than the trucks we were making 20 years ago and emit 30% less CO",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "Trucks. That's what it is all about at DAF. Our core activity is the development and production of light, medium and heavy-duty commercial vehicles",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "also designs and manufactures advanced diesel engines and provides financial services and information technology and distributes truck parts related to its principal business.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "Working at DAF means working at one of the most successful truck manufacturers in Europe. DAF is supported by more than 8,000 employees, who are proud to be a part of the company. These are people who, on a daily basis, give their best to achieve a perfect product range and a growing market share.",
+    "url": "https://www.daf.global/en-us/about-daf/working-at-daf",
+    "pass": 1
+   },
+   {
+    "quote": "Anyone who is familiar with DAF will also be familiar with the \"DAF\" feeling. It's the foundation on which prosperous, lasting relationships and numerous remarkable stories are built. All of these stories deserve to be told.",
+    "url": "https://www.daf.global/en-us/daf-stories",
+    "pass": 1
+   },
+   {
+    "quote": "“When we chose the new DAF trucks, the decisive factor was reliability. In our work, a truck must always be operational because any downtime compromises the service we guarantee to customers.\"",
+    "url": "https://www.daf.global/en-us/daf-stories",
+    "pass": 1
+   },
+   {
+    "quote": "“Reliability is our top priority. That’s why we deliberately choose DAF.”",
+    "url": "https://www.daf.global/en-us/daf-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"These vehicles are very-very-very reliable. Compared to the previous generation, we have achieved significant fuel savings.\"",
+    "url": "https://www.daf.global/en-us/daf-stories",
+    "pass": 1
+   },
+   {
+    "quote": "DAF's in-house magazine not only covers DAF products and services but also transport and logistics in a broader sense.",
+    "url": "https://www.daf.global/en-us/daf-stories",
+    "pass": 1
+   },
+   {
+    "quote": "It is easy to learn how, with step-by-step guidance and how-to videos on our Knowledge Base.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/about-paccar-connect",
+    "pass": 1
+   },
+   {
+    "quote": "We simplify the lives of your drivers too, with single display hardware and software solutions. We also provide a unique and easy onboarding process for our data integration services.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/about-paccar-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Our protected data systems store your information in a secure environment, keeping what is valuable to you safe.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/about-paccar-connect",
+    "pass": 1
+   },
+   {
+    "quote": "DAF's in-house magazine 'DAF in action' is sent to decision makers in the road transport industry. This magazine not only covers DAF products and services but also transport and logistics in a broader sense.",
+    "url": "https://www.daf.global/en-us/daf-stories/daf-in-action-magazine",
+    "pass": 1
+   },
+   {
+    "quote": "Looking for more DAF news? Check out all press releases in our news archive.",
+    "url": "https://www.daf.global/en-us/daf-stories/daf-in-action-magazine",
+    "pass": 1
+   },
+   {
+    "quote": "The fleet consists of approximately 450 trucks, including over 50 advanced",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/koimex",
+    "pass": 1
+   },
+   {
+    "quote": "KOIMEX isn’t just keeping up - they’re setting the pace. With quality, innovation, and a people-first mindset, they’re proving what modern logistics should look like.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/koimex",
+    "pass": 1
+   },
+   {
+    "quote": "“Behind the wheel, you experience the differences with other trucks immediately: DAF’s cameras simplify maneuvering and improve visibility, saving me time and stress in situations that previously required much more attention. At the end of the day, I feel much less tired thanks to the great cabs.”",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/riola",
+    "pass": 1
+   },
+   {
+    "quote": "From a single truck in 2012, born from a shared dream of two friends, DSO Transport Spedycja has grown into a leading logistics provider. Today, their fleet of nearly 60 trucks serves clients across Europe, a testament to dedication and a vision fuelled by partnership.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/dso-transport",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our ongoing objective is to ensure punctuality and reliability while optimising costs and prioritising environmental responsibility. We employ DAF trucks because of their advanced powertrains and aerodynamic design, which offer significantly lower fuel consumption compared to other trucks, resulting in both financial and ecological benefits.\"",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/dso-transport",
+    "pass": 1
+   },
+   {
+    "quote": "of the DAF fleet deliver significantly lower fuel consumption and have proven to be unbeatable. Given the scale at which DSO operates, these advantages translate into substantial financial savings and a significantly reduced carbon footprint – perfectly aligned with the company’s environmental objectives.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/dso-transport",
+    "pass": 1
+   },
+   {
+    "quote": "design. Thoughtful, practical features ensure that after long hours on the road, drivers can rest comfortably—an essential factor for both safety and performance.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/dso-transport",
+    "pass": 1
+   },
+   {
+    "quote": "Flegel Driving School relies on DAF for its new training truck",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/flegel",
+    "pass": 1
+   },
+   {
+    "quote": "With locations in Schwarmstedt, Walsrode, and Celle, Flegel Driving School offers a major advantage: accessible and flexible training across Northern Germany for trucks, cars, and motorcycles.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/flegel",
+    "pass": 1
+   },
+   {
+    "quote": "450 FAN with BDF chassis and body to its truck training fleet. Featuring the largest cab on the market (12.5 m³), the XG",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/flegel",
+    "pass": 1
+   },
+   {
+    "quote": "Based on real-time data, PACCAR Connect provides Open, Simple, and Trusted connected services designed to streamline your operations.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/oegema-transport",
+    "pass": 1
+   },
+   {
+    "quote": "PACCAR Connect Data Integration Services provide an easy, unique and traceable way to integrate DAF truck data in your customer solutions.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Offer your customers a premium experience by leading and tracing the integration process . With our unique onboarding you can quickly access the data you need, while your customers remain in control of their data.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   },
+   {
+    "quote": "PACCAR Connect offers the original data from all DAF trucks, providing trustworthy and reliable insights into a customer’s operation in real time.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Integration with our portal is simple. Just make use of our Portal Knowledge Base – FAQs, Developer’s library, How-to videos and more.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Repair and maintenance information for independent operators",
+    "url": "https://www.daf.global/en",
+    "pass": 1
+   },
+   {
+    "quote": "At DAF, we feel proud of every DAF truck that leaves our factory. Because we know we’ve delivered a truck that enables the customer to drive his business. Because we know the driver will appreciate its unequalled comfort and handling. Our love for trucks goes into every part and detail. That’s what separates a DAF from any other truck.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturer in Europe. DAF is a wholly-owned subsidiary of PACCAR Inc, the",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "If you would like to work in an ambitious organisation in the automotive industry, we may have the right career opportunities for you.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "DAF’s roots go back to 1928, when the Van Doorne brothers laid the foundation for what currently is the fastest growing truck manufacturer in Europe.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "If you would like to work in an ambitious organisation in the automotive industry, we may have the right career opportunities for you.",
+    "url": "https://www.daf.global/en-us/about-daf/working-at-daf",
+    "pass": 1
+   },
+   {
+    "quote": "Working at DAF means working at one of the most successful truck manufacturers in Europe. DAF is supported by more than 8,000 employees, who are proud to be a part of the company. These are people who, on a daily basis, give their best to achieve a perfect product range and a growing market share.",
+    "url": "https://www.daf.global/en-us/about-daf/working-at-daf",
+    "pass": 1
+   },
+   {
+    "quote": "Repair and maintenance information for independent operators",
+    "url": "https://www.daf.global/en-us/about-daf/working-at-daf",
+    "pass": 1
+   },
+   {
+    "quote": "There is no better supplier of vehicle data than DAF as the manufacturer. This ensures you have trustworthy, reliable insights into your operations at all times.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/about-paccar-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Repair and maintenance information for independent operators",
+    "url": "https://www.daf.global/en-us/daf-stories/daf-in-action-magazine",
+    "pass": 1
+   },
+   {
+    "quote": "Repair and maintenance information for independent operators",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/oegema-transport",
+    "pass": 1
+   },
+   {
+    "quote": "Date that the data was received at the Original Equipment Manufacturer backend systems",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "has transformed our operations. The comfort and efficiency it offers are unmatched, making it a vital part of our fleet. This is our first DAF, but certainly not the last.”",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturer in Europe. DAF is a wholly-owned subsidiary of PACCAR Inc, the",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "We create first class sustainable transport solutions to exceed customer expectations, inspire our employees and contribute to a better world.",
+    "url": "https://www.daf.global/en-us/about-daf",
+    "pass": 1
+   },
+   {
+    "quote": "Working at DAF means working at one of the most successful truck manufacturers in Europe. DAF is supported by more than 8,000 employees, who are proud to be a part of the company. These are people who, on a daily basis, give their best to achieve a perfect product range and a growing market share.",
+    "url": "https://www.daf.global/en-us/about-daf/working-at-daf",
+    "pass": 1
+   },
+   {
+    "quote": "At DAF you work in an inspiring and challenging working environment where safety comes first. You don’t only choose for a particular job, you especially choose for a career at DAF. DAF offers its employees an excellent benefits package as you can expect from a leading organization.",
+    "url": "https://www.daf.global/en-us/about-daf/working-at-daf",
+    "pass": 1
+   },
+   {
+    "quote": "- so reliability and peace of mind are part of the package.",
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/koimex",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a partner! It's as simple as 1, 2, 3",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Fill in the form to become a partner and get access to our PACCAR Connect Portal.",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Register and become a partner",
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.daf.global/en",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/e-mobility/paccar-power-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/about-daf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/about-daf/working-at-daf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/about-paccar-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories/daf-in-action-magazine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/koimex",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/riola",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/dso-transport",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/flegel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-stories/truck-customers/oegema-transport",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daf.global/en-us/daf-services/connected-services/data-integration-services/become-a-paccar-connect-data-services-partner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.daf.global/-/media/files/parts/paccar-power-solutions/2025-update/technical-overview/daf-paccar-charger-tech-overview-eu-en-hr-169185.pdf?rev=-1",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.daf.global/-/media/images/daf-global-cross-sites/logos/daf-logo.svg?h=50&iar=0&mh=50&w=152&rev=32e93206f5f24eb5bcaafdb0e779de6b&hash=77C1EEAB9335D1A3D98BA1A59AEE48F3",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.daf.global/-/media/images/daf-stories/customers/it/riola/riola-round-ceo.png?mw=525&rev=0be620bad0b04f54925dccd66540f650&hash=13270663AB9A8974A8ED08F43760EFF8",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.daf.global/-/media/images/daf-stories/customers/nl/oegema/gerlof-oegema.png?mw=525&rev=1c0ab55b02df4d149939a10eb0811c22&hash=907D5201989D7B8B85E6974D63274B89",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.daf.global/-/media/images/daf-stories/customers/nl/van-wijk/ewout-van-wijk.png?mw=525&rev=04f25eaa45f4454ab5cb48d52dbefe56&hash=87D8016A53C61D92F963AA34E1D4E572",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "DAF Trucks N.V. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAF Trucks N.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAF Trucks N.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAF Trucks N.V. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAF Trucks N.V. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAF Trucks N.V. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com DAF Trucks N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com DAF Trucks N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com DAF Trucks N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com DAF Trucks N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAF Trucks N.V. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAF Trucks N.V. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部0頁・検索12回）"
+ }
+}

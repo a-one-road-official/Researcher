@@ -1,0 +1,410 @@
+{
+ "name": "VOLLMER",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜送付済み",
+ "researched_at": "2026-12-05T17:06:50.196489+00:00",
+ "official_url": "https://www.vollmer-group.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Top offers for service, spare parts, and training every week.",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "PRECISE - EASY - GREEN",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximum sharpening for tools in production and service – efficiently and effectively: that's what VOLLMER stands for. Meeting this demand requires experience. The courage to explore new paths. And a never-ending passion for precision. That's what makes the real difference when it comes to quality and productivity.",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our intelligent solutions for producing and maintaining complex tool shapes.",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional sharpening, maintenance and hardening are key to the efficient and productive use of carbide or high-speed steel circular saw blades. That is why VOLLMER has the right solution for any application – whether it is tool production, chipping saw mills or a sharpening service. Our diverse range extends from manual grinding machines to service centers for automatic complete machining.",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure higher cutting quality, longer operating life and increased productivity with these solutions.",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The effective use of bandsaws for cutting metal requires maximum precision in the tooth geometry. That's a fact – and we know it. That's why, at VOLLMER, we have tried-and-tested solutions that have been specially developed and constructed for these requirements: For grinding tooth tops, straight tooth faces and clearance surfaces on both sides.",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": ". We never stop striving to bring you tangible added value in terms of greater flexibility, greater profitability and greater Efficiency.",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Process reliability, productivity and sustainability are among the key requirements in the tool market. What is needed are solutions that reduce machining times, extend service…",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Great ideas often begin with a simple question: What if…? It is precisely this curiosity, the courage to experiment, and the passion for science and technology that were at the…",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Donald Vollmer is Supervising Provider at the clinic, he does do patient special procedures at this location.",
+    "url": "https://ardmorefmc.com/location",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Donald Vollmer is Supervising Provider at the clinic, he does do patient special procedures at this location.",
+    "url": "https://ardmorefmc.com/gallery",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "VOLLMER - Your grinding machine manufacturer",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@vollmer-group.com",
+    "url": "https://www.vollmer-group.com/en/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Contact us - Ardmore Family Medical Clinic — Ardmore Family Medical Clinic Address 25495 Main Street Ardmore, TN, 38449, US Ardmorefamilymedclinic@yahoo.com About us We are a small town Medical Clinic with a big heart. We will treat you like family. Dr. Donald Vollmer is Supervising Provider at the clinic, he does do patient special procedures at this location.",
+    "url": "https://ardmorefmc.com/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Ardmore Family Medical Clinic — Ardmore Family Medical Clinic Address 25495 Main Street Ardmore, TN, 38449, US Ardmorefamilymedclinic@yahoo.com About us We are a small town Medical Clinic with a big heart. We will treat you like family. Dr. Donald Vollmer is Supervising Provider at the clinic, he does do patient special procedures at this location.",
+    "url": "https://www.ardmorefmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Location - Ardmore Family Medical Clinic — We are a small town Medical Clinic with a big heart. We will treat you like family. Dr. Donald Vollmer is Supervising Provider at the clinic, he does do patient special procedures at this location.",
+    "url": "https://ardmorefmc.com/location",
+    "pass": 3
+   },
+   {
+    "quote": "Gallery - Ardmore Family Medical Clinic — Ardmore Family Medical Clinic Address 25495 Main Street Ardmore, TN, 38449, US Ardmorefamilymedclinic@yahoo.com About us We are a small town Medical Clinic with a big heart. We will treat you like family. Dr. Donald Vollmer is Supervising Provider at the clinic, he does do patient special procedures at this location.",
+    "url": "https://ardmorefmc.com/gallery",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.vollmer-group.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ardmorefmc.com/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ardmorefmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ardmorefmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ardmorefmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ardmorefmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ardmorefmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ardmorefmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ardmorefmc.com/gallery",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VOLLMER 日本 導入",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "VOLLMER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "VOLLMER Japan",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "VOLLMER manufacturing customer case study",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "VOLLMER white label OR reseller OR partner program",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "VOLLMER founded funding employees revenue",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:note.com VOLLMER",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:x.com VOLLMER",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:linkedin.com VOLLMER",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:facebook.com VOLLMER",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "VOLLMER note 社長",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "VOLLMER X 投稿",
+   "results": [
+    "https://ardmorefmc.com/contact-us",
+    "https://www.ardmorefmc.com/",
+    "https://ardmorefmc.com/location",
+    "https://ardmorefmc.com/gallery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 4
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

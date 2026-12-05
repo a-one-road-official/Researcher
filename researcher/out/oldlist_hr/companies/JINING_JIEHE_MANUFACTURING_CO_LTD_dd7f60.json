@@ -1,0 +1,517 @@
+{
+ "name": "JINING JIEHE MANUFACTURING CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T17:14:15.046218+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Jining Jiehe Machinery Co., Ltd. is a professional enterprise integrating R&D, development, production, manufacturing, and sales of machine tool accessories. Our main product categories include CNC machine tool accessories and general machine tool accessories.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "CNC machine tool accessories mainly include: CNC tool holders (with hydraulic tool holders as the core, supplemented by other types), boring heads, dividing heads, rotary tables, chucks, machine vises, etc.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "JINING JIEHE MANUFACTURING CO., LTD.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Jining Jiehe Machinery Co., Ltd. is a professional enterprise integrating R&D, development, production, manufacturing, and sales of machine tool accessories. Our main product categories include CNC machine tool accessories and general machine tool accessories.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "JINING JIEHE MANUFACTURING CO.,LTD — Jining Jiehe Manufacturing Co.,LTD. specializes in the production of hydraulic chucks, collet chucks, drill chucks, live centers, vises, etc. If you need, please feel free to contact us",
+    "url": "https://www.jiehetools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "JINING JIEHE MANUFACTURING CO., LTD. - maktekfuari.com — Jining Jiehe Machinery Co., Ltd. is a professional enterprise integrating R&D, development, production, manufacturing, and sales of machine tool accessories. Our main product categories include CNC machine tool accessories and general machine tool accessories.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Hydraulic Chuck_Collet Chuck_Drill Chuck_Live Center_Vises ... — Jining Jiehe Manufacturing Co.,LTD. specializes in the production of hydraulic chucks, collet chucks, drill chucks, live centers, vises, etc. If you need, please feel free to contact us",
+    "url": "https://www.jiehetools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "JINING JIEHE MANUFACTURING CO., LTD. - maktekfuari.com — Jining Jiehe Machinery Co., Ltd. is a professional enterprise integrating R&D, development, production, manufacturing, and sales of machine tool accessories. Our main product categories include CNC machine tool accessories and general machine tool accessories.",
+    "url": "https://www.maktekfuari.com/en/brand/jining-jiehe-manufacturing-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Jining Jiehe Manufacturing Co., Ltd. - cnverify.com济宁捷合机械有限公司 - 企查查About Us-Jiehe Machinery Co., LTD.Jiangsu Jiahe 2026 Company Profile: Valuation, Funding ...Jining Jiehe Machinery Co., Ltd.:Company Profile & Technical ... — Dec 20, 2007 · The data on the number of employees comes from the Chinese Taxation Bureau, based on the number of people who pay social insurance in the company. 5 days ago ·",
+    "url": "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jiehetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jie-he.cn/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000191002.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es.jiehetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.made-in-china.com/showroom/3e92cb49dd85048c/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es.jiehetools.com/casecenter/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/contact-us.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jie-he.cn/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiehetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jie-he.cn/en/about.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD.",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://www.made-in-china.com/showroom/3e92cb49dd85048c/",
+    "https://es.jiehetools.com/",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "http://www.jie-he.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社JINING JIEHE MANUFACTURING CO., LTD.",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.jiehetools.com/contact-us.html",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "https://www.made-in-china.com/showroom/3e92cb49dd85048c/",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "https://es.jiehetools.com/",
+    "http://www.jie-he.cn/en/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. 株式会社",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "https://es.jiehetools.com/",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "https://www.made-in-china.com/showroom/3e92cb49dd85048c/",
+    "http://www.jie-he.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＪＩＮＩＮＧ　ＪＩＥＨＥ　ＭＡＮＵＦＡＣＴＵＲＩＮＧ　ＣＯ．，　ＬＴＤ．",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://es.jiehetools.com/",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "https://www.jiehetools.com/products/",
+    "http://www.jie-he.cn/",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "https://www.qcc.com/firm/e05f08cedd8c8e35e61e78c67e076f02.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JININGJIEHEMANUFACTURINGCO.,LTD.",
+   "results": [
+    "http://www.jie-he.cn/en/",
+    "http://www.jie-he.cn/en/about.html",
+    "http://en.jnjian.com/",
+    "https://jiningyuanheng.en.alibaba.com/",
+    "https://www.jie.com.cn/en/about.html",
+    "https://www.jjeglobal.com/",
+    "https://jayhecarts.com/factory/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. Japan",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://es.jiehetools.com/",
+    "https://www.made-in-china.com/showroom/3e92cb49dd85048c/",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "http://www.jie-he.cn/en/",
+    "https://de.jiehetools.com/company-profile.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. 日本",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://es.jiehetools.com/",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "https://es.jiehetools.com/about-us.html",
+    "http://www.jie-he.cn/en/",
+    "http://www.jie-he.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. K.K.",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://es.jiehetools.com/",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "https://www.made-in-china.com/showroom/3e92cb49dd85048c/",
+    "http://www.jie-he.cn/en/",
+    "http://www.jie-he.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. 日本 導入",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "http://www.jie-he.cn/en/",
+    "http://www.jie-he.cn/",
+    "https://www.nikkei-mfg.co.jp/",
+    "https://www.qcc.com/firm/e05f08cedd8c8e35e61e78c67e076f02.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カーライル・グループ",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://prtimes.jp/main/html/rd/p/000000002.000191002.html",
+    "https://www.jiehetools.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. Japan",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.jiehetools.com/company-profile.html",
+    "https://es.jiehetools.com/",
+    "https://www.made-in-china.com/showroom/3e92cb49dd85048c/",
+    "https://www.maktekfuari.com/en/product-detail/brand/jining-jiehe-manufacturing-co-ltd",
+    "http://www.jie-he.cn/en/",
+    "https://de.jiehetools.com/company-profile.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://es.jiehetools.com/casecenter/",
+    "https://www.jiehetools.com/contact-us.html",
+    "http://www.jie-he.cn/en/",
+    "https://www.maktekfuari.com/en/brand/jining-jiehe-manufacturing-co-ltd",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "http://www.jie-he.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partner.vw.com/partner",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.jiehetools.com/company-profile.html",
+    "https://www.jiehetools.com/",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "http://www.jie-he.cn/en/about.html",
+    "https://pitchbook.com/profiles/company/442503-55",
+    "https://discovery.patsnap.com/company/jining-jiehe-machinery/",
+    "https://www.qcc.com/firm/e05f08cedd8c8e35e61e78c67e076f02.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com JINING JIEHE MANUFACTURING CO., LTD.",
+   "results": [
+    "https://note.com/clean_roses410/all",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/kinako__uma/n/n7cddfef7be63",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/rosy_ixora7995/n/n1b2d6e8013cc",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com JINING JIEHE MANUFACTURING CO., LTD.",
+   "results": [
+    "https://x.com/JIEHECHINA",
+    "https://x.com/jiehe",
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://jf.x.com/images/media-preview/2124005277624385658",
+    "https://x.com/jiehe/with_replies",
+    "https://x.com/jiehe111",
+    "https://x.com/jiehe111/with_replies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com JINING JIEHE MANUFACTURING CO., LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com JINING JIEHE MANUFACTURING CO., LTD.",
+   "results": [
+    "https://www.facebook.com/p/JIAHE-Heavy-Industry-Machinery-Co-Ltd-61578269608048/",
+    "https://www.facebook.com/profile.php/?id=100093559172625",
+    "https://www.facebook.com/JiningTuojieInternationalTrading/",
+    "https://www.facebook.com/p/Jining-Xinjihang-Automobile-Manufacturing-Co-Ltd-61591295852164/",
+    "https://www.facebook.com/p/Jining-Junda-Machinery-Manufacturing-CoLtd-100093559172625/",
+    "https://www.facebook.com/Changzhou-JIEHE-Machinery-COLTD-722484674528072/",
+    "https://www.facebook.com/p/Jining-Xinguo-Intelligent-Manufacturing-Co-Ltd-61591583624796/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. note 社長",
+   "results": [
+    "https://www.jiehetools.com/",
+    "https://www.cnverify.com/company/Jining-Jiehe-Manufacturing-Co-Ltd",
+    "https://www.jiehetools.com/company-profile.html",
+    "http://www.jie-he.cn/en/contact.html",
+    "https://www.qcc.com/firm/e05f08cedd8c8e35e61e78c67e076f02.html",
+    "https://www.qcc.com/firm/16cf0ecd1b8e772bc9af325e5000b025.html",
+    "http://www.jie-he.cn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINING JIEHE MANUFACTURING CO., LTD. X 投稿",
+   "results": [
+    "https://www.jiehetools.com/",
+    "http://www.jie-he.cn/en/",
+    "https://www.jiehetools.com/contact-us.html",
+    "https://www.maktekfuari.com/en/brand/jining-jiehe-manufacturing-co-ltd",
+    "http://www.jie-he.cn/",
+    "https://www.qcc.com/firm/e05f08cedd8c8e35e61e78c67e076f02.html",
+    "https://www.qcc.com/firm/16cf0ecd1b8e772bc9af325e5000b025.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

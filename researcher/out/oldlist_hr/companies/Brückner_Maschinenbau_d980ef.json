@@ -1,0 +1,430 @@
+{
+ "name": "Brückner Maschinenbau",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T17:21:03.706166+00:00",
+ "official_url": "https://www.brueckner-maschinenbau.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Production Lines for Advanced Technical Applications",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced stretching technologies form the foundation of high-performance films and demonstrate how continuous development drives real progress.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Inline coating unlocks new possibilities for high-performance films with reduced material usage, integrated directly into the production process.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Appreciated by customers worldwide",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Our Solutions for Project and Export Financing",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "For almost 70 years, we have been developing production lines for stretched films, enabling practical packaging solutions and demanding high-tech applications.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Energy efficiency. Higher productivity. New applications.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Markets evolve. Requirements rise. And films are expected to deliver more than ever before. From efficiency and circularity to new materials, functionalities and applications, we translate these challenges into reliable production solutions.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "By combining stretching technology, process expertise and lifecycle perspective, we turn possibilities into processes that work at industrial scale.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for future-ready film production – with innovation, R&D, and state-of-the-art film stretching lines.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Real projects. Real partnerships. Real impact.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The next opportunity starts with a conversation. Whether it’s a new film concept, a new application or the next step in your production, let’s explore what’s possible together.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Production Lines for Advanced Technical Applications",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The demands on film manufacturers are rising. Our lines deliver on every level.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The Brückner Group is a family-owned consortium specializing in machine manufacturing and customized engineering solutions and services for the plastics and packaging industry.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "For almost 70 years, we have been developing production lines for stretched films, enabling practical packaging solutions and demanding high-tech applications.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "By combining stretching technology, process expertise and lifecycle perspective, we turn possibilities into processes that work at industrial scale.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Our customer stories show what happens when ambitious ideas meet the right technology, expertise and collaboration – turning new possibilities into successful industrial reality.",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Visit us at Filmtech Japan 2027",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Filmtech Japan 2027",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Makuhari Messe, Japan",
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.brueckner-maschinenbau.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.brueckner-maschinenbau.com/static/bms/logos/logo-typo-only.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.brueckner-maschinenbau.com/static/group/logos/logo-bar-no-icon.svg?v=1",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.brueckner-maschinenbau.com/static/servtec/logos/logo-bar-no-icon.svg?v=1",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.brueckner-maschinenbau.com/static/hennecke/logos/logo-bar-no-icon.svg?v=1",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tammienorrie.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/fotos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/b%C3%BChnenplan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/infos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/fotos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/b%C3%BChnenplan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/infos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/fotos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/b%C3%BChnenplan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/infos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/fotos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/b%C3%BChnenplan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/infos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/fotos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/b%C3%BChnenplan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tammienorrie.de/infos",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Brückner Maschinenbau 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Brückner Maschinenbau 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brückner Maschinenbau Japan",
+   "results": [
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brückner Maschinenbau manufacturing customer case study",
+   "results": [
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brückner Maschinenbau white label OR reseller OR partner program",
+   "results": [
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brückner Maschinenbau founded funding employees revenue",
+   "results": [
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Brückner Maschinenbau",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Brückner Maschinenbau",
+   "results": [
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Brückner Maschinenbau",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Brückner Maschinenbau",
+   "results": [
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brückner Maschinenbau note 社長",
+   "results": [
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Brückner Maschinenbau X 投稿",
+   "results": [
+    "https://www.tammienorrie.de/",
+    "https://www.tammienorrie.de/fotos",
+    "https://www.tammienorrie.de/bühnenplan",
+    "https://www.tammienorrie.de/infos",
+    "https://www.tammienorrie.de/kontakt",
+    "https://www.tammienorrie.de/about-8",
+    "https://www.tammienorrie.de/musik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部20頁・検索12回）"
+ }
+}

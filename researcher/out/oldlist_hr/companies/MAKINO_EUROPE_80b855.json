@@ -1,0 +1,1133 @@
+{
+ "name": "MAKINO EUROPE",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T16:57:07.904355+00:00",
+ "official_url": "http://www.makino.eu",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1937",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Kirchheim unter Teck, Baden-Wuerttemberg",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "$100-250M (estimated)",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The 5-axis vertical machining centre that has been developed to focus on day-to-day use. Makino is committed to reliability in continuous part machining. Fuss-free, non-stop machining drastically improves your productivity.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed with a focus on large complex parts, the a81nx is at the forefront of cutting-edge technology, delivering unparalleled precision and efficiency with the maximum performance.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "The 4-axis horizontal machining centre sets new standards in terms of productivity, precision and machine reliability.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "A Makino is more than a machine. It’s relentless consistency, historic accuracy, industry leading expertise and game-changing digital technology. If you are ready to take productivity to the next level, you are ready for a Makino.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Every Makino machine offers you the chance to exceed conventional performance expectations in terms of precision, quality and reliability.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce higher quality parts with higher performance and quality.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Lifetime support for your Makino machine to maximize productivity.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Makino Support and Training",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "At every stage of setup and operation, you’re backed by highly skilled engineering, training and repair professionals. Our service team is local and is passionate about your success.",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Training is one way to optimise machine utilisation.",
+    "url": "https://www.makino.eu/en-us/about-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Promise of Performance",
+    "url": "https://www.makino.eu/en-us/about-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "News & Press Releases",
+    "url": "https://www.makino.eu/en-us/about-us/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Review Your Options with a Detailed Quote on a Makino Product",
+    "url": "https://www.makino.eu/en-us/about-us/request-a-quote",
+    "pass": 1
+   },
+   {
+    "quote": "Don’t wait on your next improvement project. Take advantage of Makino’s machining technology and expert engineering services for your operations.",
+    "url": "https://www.makino.eu/en-us/about-us/request-a-quote",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how easy it will be to transform production with a new Makino machine on your shop floor.",
+    "url": "https://www.makino.eu/en-us/about-us/request-a-quote",
+    "pass": 1
+   },
+   {
+    "quote": "Training is one way to optimise machine utilisation.",
+    "url": "https://www.makino.eu/en-us/about-us/find-a-rep",
+    "pass": 1
+   },
+   {
+    "quote": "Promise of Performance",
+    "url": "https://www.makino.eu/en-us/about-us/find-a-rep",
+    "pass": 1
+   },
+   {
+    "quote": "News & Press Releases",
+    "url": "https://www.makino.eu/en-us/about-us/find-a-rep",
+    "pass": 1
+   },
+   {
+    "quote": "In a world dominated by deadlines, demands and down-time, we help you produce higher quality parts with less waste and repair. Horizontal, vertical, graphite machining, all types of EDM – we have a high-production, deadly-accurate machine for every setup you can dream up.",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "At Makino, we take fulfilling our 'Promise of Performance' seriously. This promise drives the quality of our machines and fuels the long-lasting relationships we create with our customers. We challenge ourselves and try harder because we know it’s the right thing to do.",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "How can you improve the usability of a Makino machine even more? By integrating a new breed of manufacturing intelligence that drives new levels of production. Produce real-time data and predict problems before they happen to avoid unpredicted downtime on Makino machines.",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Every step of production is critical. Every wasted motion is an opportunity to save. Reduce machining costs and cycle time with a complete automation system. Our repeat processes can help you maximize the spindle utilization rates of your machines",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "First, we equip our expert application engineers with the latest digital innovations. Then, we challenge them to root out inefficiencies and unleash the full potential of your operations. We can custom design and build processes from scratch, or integrate proven services into your system.",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Our Application Training Services",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Training is one way to optimise machine utilisation.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Promise of Performance",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries",
+    "pass": 1
+   },
+   {
+    "quote": "News & Press Releases",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Makino machines, processes, and engineering solutions produce the most accurate parts in the industry-with less variability and at the lowest possible cost.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Makino understands the aerospace industry has unique machining needs in the production of complex precision aerospace parts. Makino has the machines, processes, and engineering solutions that allow large OEMs, tier-one and tier-two suppliers, and job shops to produce accurate structural and turbo machinery parts faster, with less variability and at the lowest cost.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Makino machining centers dramatically reduce costs by minimizing non-cut time, cut time, and changeover time. Our automated cells employ state-of-the-art pallet handling and storage systems that enable you to efficiently produce parts around the clock.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Training is one way to optimise machine utilisation.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Promise of Performance",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "News & Press Releases",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Critical tolerances are increasing and costs per part are decreasing. That’s why having a competitive edge is necessary. Makino machining centers, automation solutions and expertise create that edge by providing the agility needed to adapt production to rapidly changing demands.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Our machining centers deliver shorter part cycle times, but with greater accuracy, stability, and repeatability. This means higher quality and productivity. This level of consistent quality is what makes Makino machines and systems essential to any manufacturer.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "A flawless part is critical in manufacturing dies and moulds. Makino’s high-speed machining, technology transfer, applications and software speed up the process while maintaining a high level of quality and increasing productivity.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/die-mould",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced cycle and lead times and lower labor costs are the results of rapid prototyping, high-performance milling, and no-polish EDM burning, which Makino technology provides. That means eliminating multiple setups, manual handling, and the need to move parts from machine to machine. A superior finish eliminates the time-consuming step of hand polishing.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/die-mould",
+    "pass": 1
+   },
+   {
+    "quote": "Makino meets the evolving needs of die & mould manufacturers with innovative proposals for metal cutting, sinker and wire electrical discharge machining, part data generation and machining systems. These machines are designed with superior machining accuracy, even on large workpieces, and have versatile variations in set-up to accomodate a wide-range of component manufacturing.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/die-mould",
+    "pass": 1
+   },
+   {
+    "quote": "Makino has a solution that can help lower your costs and increase your competitive advantage. Steel, iron, aluminum, exotic alloys, short runs, complex features, or whatever the job, a Makino horizontal or vertical machining center, or sinker or wire EDM can deliver faster cut times, reduce non-cut times, improve part accuracies, yield better finishes and deliver superior performance.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/job-shops",
+    "pass": 1
+   },
+   {
+    "quote": "Producers know there is a difference in owning a Makino machine. In today's competitive market, can you risk anything less than Makino quality, reliability and accuracy?",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/job-shops",
+    "pass": 1
+   },
+   {
+    "quote": "Our highly stable automation solutions reduce the cost of machining a part in ways that reach beyond one particular application. We can improve every aspect of your machining operations with proven application engineering services that assures the lowest cycle times and costs per part.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/job-shops",
+    "pass": 1
+   },
+   {
+    "quote": "Makino machines and technology provide precision and flexibility for manufacturing medical parts.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Makino offers a full line of Horizontal & Vertical 3-, 4- and 5-axis machining centers and Wire EDM & Sinker EDM machines - all providing outstanding finishes and stable processing for complex medical components.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Our application engineers are specially-trained in medical applications for the manufacture of medical implants, instruments, and surgical robotics. We start by understanding your challenges, targets and capabilities. Then we make sure we propose the proper Makino product, workholding and process for the parts you produce to meet every exacting specification and benchmark.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Makino will stand by you to validate the quality and savings of your Makino product and process. Additionally, we can train your team on the best use of your Makino machine and its many features. This is",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "“Makino’s Promise of Performance”",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Producing exceptional complex medical parts – including orthopedic implant parts, medical devices and instrument packaging - requires a 5-axis machining center that provides exceptional reliability and stability in a production environment.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Dynamic-Production Machining Center ROI:",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "View this whitepaper demonstrating how a dedicated 5-axis vertical machining center (DA300), combined with Makino’s unique SGI control technology, multi-axis fixturing, reduced secondary operations and improved tool life provides a much quicker ROI. The paper also discusses the ramifications of total life cycle costs and the benefit of automating the process.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Makino provides micro-milling, EDM sinker/wire and fine hole solutions to meet the ultra-precision requirements of these high value market applications.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "• Ultra precision stamping die components",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "• Ultra precision single piece components",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "Makino provides the micro milling and micro EDM solutions including the engineering expertise for machining and metrology",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "Precision micro-milling machine delivering wide ranging capabilities from sub-micron machining accuracy and repeatability up to macro-scale machining applications.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "(See the adjacent video of a Tungsten Carbide Stamping Die being machined by a 150-micron BEM)",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "D200Z design incorporates extreme speeds and precision for tighter tolerances and flawless blends and matches in complex 3-D contoured workpieces especially in Die Mold and Medical applications.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "The EDFH-1 machine expands on the advanced ultra-precision capability of the EDAC-1 by incorporating high-accuracy EDM Drilling to the same machine platform.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "Ultra-precision Horizontal Wire EDM machining with superior surface finish for small/fine wire operations.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity with No Compromises",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers have tight production times",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CNC Machine Tool Manufacturer & Machining Centers",
+    "url": "https://www.makino.eu/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how easy it will be to transform production with a new Makino machine on your shop floor.",
+    "url": "https://www.makino.eu/en-us/about-us/request-a-quote",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our manufacturing machines",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "How can you improve the usability of a Makino machine even more? By integrating a new breed of manufacturing intelligence that drives new levels of production. Produce real-time data and predict problems before they happen to avoid unpredicted downtime on Makino machines.",
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Makino works with leaders in industries where quality, accuracy, and efficiency impact the bottom line the most. From automotive to aerospace, we have a deep understanding of these industries and offer machines and technology that satisfy complex requirements.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Makino understands the aerospace industry has unique machining needs in the production of complex precision aerospace parts. Makino has the machines, processes, and engineering solutions that allow large OEMs, tier-one and tier-two suppliers, and job shops to produce accurate structural and turbo machinery parts faster, with less variability and at the lowest cost.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Makino machines and technology are game-changing in the aerospace industry, allowing manufacturers to define their future.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Our machining centers deliver shorter part cycle times, but with greater accuracy, stability, and repeatability. This means higher quality and productivity. This level of consistent quality is what makes Makino machines and systems essential to any manufacturer.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "A flawless part is critical in manufacturing dies and moulds. Makino’s high-speed machining, technology transfer, applications and software speed up the process while maintaining a high level of quality and increasing productivity.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/die-mould",
+    "pass": 1
+   },
+   {
+    "quote": "Makino meets the evolving needs of die & mould manufacturers with innovative proposals for metal cutting, sinker and wire electrical discharge machining, part data generation and machining systems. These machines are designed with superior machining accuracy, even on large workpieces, and have versatile variations in set-up to accomodate a wide-range of component manufacturing.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/die-mould",
+    "pass": 1
+   },
+   {
+    "quote": "Makino is known for global leadership in metal-cutting and manufacturing technology, with industry-leading horizontal machining centers, vertical machining centers, wire EDM and Sinker EDM, and graphite machining centers. But we offer so much more.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/job-shops",
+    "pass": 1
+   },
+   {
+    "quote": "Makino machines and technology provide precision and flexibility for manufacturing medical parts.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Our application engineers are specially-trained in medical applications for the manufacture of medical implants, instruments, and surgical robotics. We start by understanding your challenges, targets and capabilities. Then we make sure we propose the proper Makino product, workholding and process for the parts you produce to meet every exacting specification and benchmark.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "Producing exceptional complex medical parts – including orthopedic implant parts, medical devices and instrument packaging - requires a 5-axis machining center that provides exceptional reliability and stability in a production environment.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "pass": 1
+   },
+   {
+    "quote": "• Mold/part for semiconductor manufacturing",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers have tight production times",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers normally work a huge number of different components",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "As Makino, we have decades of experience in this market and our a1-Series are the most successful machines when production gets complicated. From the a51nx for small valves and ABS blocks up to the a91nx for big industrial pump housings, we have the solutions and experience to help you build a competitive advantage.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "Makino machines are designed and built with the rigidity and accuracy needed to achieve the highest performance rates on the most difficult materials. When using our a81nx equipped with the optional 8,000 rpm high torque spindle that can develop over 1,200 N m (S6 10%), manufacturers find they have a neat solution for their cast-iron components.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "As in hydraulic components the positions between holes are always critical, we see tolerance values that are challenging to most manufacturers.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "As we mentioned above, hydraulic and pneumatic manufacturers have huge portfolios of components they need to deliver to customers. That is why there is a demand for mid-sized batches with a high mix of production.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "The latest trend in this market is to try to reduce the number of setups and complexity of machining process. As a result, manufacturers are starting to move to 5-axis machines, a leap that can sometimes feel scary.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "pass": 1
+   },
+   {
+    "quote": "At Makino we understand the problematic nature of parts and work to give manufacturers a smart solution to their real problems. When we check semiconductor parts in both chamber and ultra-high vacuum pump technology, the sealing is essential. That’s why Makino developed Smart Tools, which can finish the unique grooves and sealing surfaces of these components with an Ra of as little as 0.1µm.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/semi-conductor",
+    "pass": 1
+   },
+   {
+    "quote": "Whether it’s vacuum chambers or other front-end-of-line processing parts, the MMC2 automates your processes for efficient operations. This flexible manufacturing system (FMS) provides the tool, program and production management you need to make you successful in the highly competitive semiconductor industry.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/semi-conductor",
+    "pass": 1
+   },
+   {
+    "quote": "We help the world’s manufacturers transform their business.",
+    "url": "https://www.makino.eu/en-us/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Makino is a multinational company hiring the very best people from around the globe. Shaping the future through manufacturing can be quite an adventure. We’re looking for passionate professionals to be part of that adventure.",
+    "url": "https://www.makino.eu/en-us/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Makino operates throughout North and South America via Regional Tech Centers, each strategically located in areas near leading manufacturers. Local sales, service and training, new product and technology demos.",
+    "url": "https://www.makino.eu/en-us/about-us/global-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Makino combines precision technology with advances in software, engineering and automation to unlock productivity and quality on your shop floor. In industries like automotive, aerospace, medical, and die/mould, our machines help you improve performance with every job.",
+    "url": "https://www.makino.eu/en-us/machine-technology/machines",
+    "pass": 1
+   },
+   {
+    "quote": "Makino’s modular, automated material-handling systems link machining centers, pallet loaders, and operators—customized to your unique facility and production requirements. Our systems get material to and from machines with little, if any, operator intervention. And, because our systems are modular, they are flexible and ready to be redeployed as your company grows and expands with the future.",
+    "url": "https://www.makino.eu/en-us/machine-technology/automation/cells-systems",
+    "pass": 1
+   },
+   {
+    "quote": "The company's product range includes horizontal, vertical, and 5-axis machining centers, sinker and wire EDM machines, and integrated Flexible Manufacturing Systems, and it operates an Aerospace Technology Center for process development.",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Makino understands the aerospace industry has unique machining needs in the production of complex precision aerospace parts. Makino has the machines, processes, and engineering solutions that allow large OEMs, tier-one and tier-two suppliers, and job shops to produce accurate structural and turbo machinery parts faster, with less variability and at the lowest cost.",
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/aerospace",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Over 80 years ago, our founder Tsunezo Makino developed the first japanese horizontal machining center. Today, Makinos are sold in 41 countries around the world and are widely recognized as the most advanced machining centers.",
+    "url": "https://www.makino.eu/en-us/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "With headquarters in Tokyo and facilities all over the globe, Makino connects the world to the latest developments in machine technology.",
+    "url": "https://www.makino.eu/en-us/about-us/global-overview",
+    "pass": 1
+   },
+   {
+    "quote": "東京都目黒区中根2-3-19",
+    "url": "https://www.makino.co.jp/en-us/about-us/office",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe is a wholly owned subsidiary of Makino Milling Machine Co., Ltd. of Japan, and reports technology centers and branch offices across several European countries. Makino Europe GmbH was founded in 1937, has an estimated 200-500 employees, and is headquartered in Kirchheim unter Teck, Baden-Wuerttemberg.",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Is to promote and shape the development of premium-quality production technology together with our customers - by offering solutions and services with outstanding precision and reliability through highly qualified and motivated employees.",
+    "url": "https://www.makino.eu/en-us/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Makino is a multinational company hiring the very best people from around the globe. Shaping the future through manufacturing can be quite an adventure. We’re looking for passionate professionals to be part of that adventure.",
+    "url": "https://www.makino.eu/en-us/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Carretera de Barcelona, 34, 1º 4ª",
+    "url": "https://www.makino.eu/en-us/about-us/regional-tech-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Please note: Only the standard specifications are listed in the tool. Further information (e.g. on options) can be found on the product page.",
+    "url": "https://www.makino.eu/en-us/machine-technology/machines",
+    "pass": 1
+   },
+   {
+    "quote": "Celebrating the acquisitions and expansion of NWI Aerostructures (NWI). | Makino",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe is a wholly owned subsidiary of Makino Milling Machine Co., Ltd. of Japan, and reports technology centers and branch offices across several European countries. Makino Europe GmbH was founded in 1937, has an estimated 200-500 employees, and is headquartered in Kirchheim unter Teck, Baden-Wuerttemberg.",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe GmbH has an estimated 200-500 employees, with revenue in the $100-250M range (estimated).",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "To visit one of our Technology Centres please contact us.",
+    "url": "https://www.makino.eu/en-us/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "To visit one of our Technology Centres please contact us.",
+    "url": "https://www.makino.eu/en-us/about-us/global-overview",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Makino Europe GmbH - LinkedIn — Makino Europe GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/makino-europe",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe | Kirchheim unter Teck - Facebook — Makino Europe | Kirchheim unter Teck - Facebook Facebook https://www.facebook.com > MakinoEurope",
+    "url": "https://www.facebook.com/MakinoEurope/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe GmbH - LightSource — Makino Europe GmbH - LightSource LightSource https://lightsource.ai > suppliers > ma...",
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe GmbH - LinkedIn — Makino Europe GmbH - LinkedIn LinkedIn https://jp.linkedin.com > company > makino-europe",
+    "url": "https://jp.linkedin.com/company/makino-europe?trk=public_profile_topcard-current-company",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe GmbH - LinkedIn — Makino Europe GmbH - LinkedIn LinkedIn Slovakia https://sk.linkedin.com > company",
+    "url": "https://sk.linkedin.com/company/makino-europe",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Makino Europe GmbH - LinkedIn Makino Europe GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/makino-europe",
+    "pass": 3
+   },
+   {
+    "quote": "Laurent Chevet – Vice President & COO Makino Europe Laurent Chevet – Vice President & COO Makino Europe LinkedIn https://de.linkedin.com > ...",
+    "url": "https://de.linkedin.com/in/laurent-chevet-005aa5170",
+    "pass": 3
+   },
+   {
+    "quote": "Ana Paula Ferreira - Makino Europe GmbH - LinkedIn Ana Paula Ferreira - Makino Europe GmbH - LinkedIn LinkedIn https://de.linkedin.com > ...",
+    "url": "https://de.linkedin.com/in/ana-paula-ferreira-a98aa0321",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe GmbH - LinkedIn Makino Europe GmbH - LinkedIn LinkedIn https://jp.linkedin.com > company > makino-europe",
+    "url": "https://jp.linkedin.com/company/makino-europe?trk=public_profile_topcard-current-company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Makino Europe | Kirchheim unter Teck - Facebook Makino Europe | Kirchheim unter Teck - Facebook Facebook https://www.facebook.com > MakinoEurope",
+    "url": "https://www.facebook.com/MakinoEurope/",
+    "pass": 3
+   },
+   {
+    "quote": "Makino Europe Leadership Update In April 2026, Neo, Eng ... Makino Europe Leadership Update In April 2026, Neo, Eng ... Facebook https://www.facebook.com > MakinoEurope > posts > ma...",
+    "url": "https://www.facebook.com/MakinoEurope/posts/makino-europe-leadership-update-in-april-2026-neo-eng-chong-was-appointed-presid/1618954646902476/",
+    "pass": 3
+   },
+   {
+    "quote": "Boost your production with stable quality The D500 5 Axis ... Boost your production with stable quality The D500 5 Axis ... Facebook https://www.facebook.com > MakinoEurope > posts > bo...",
+    "url": "https://www.facebook.com/MakinoEurope/posts/boost-your-production-with-stable-quality-the-d500-5-axis-vertical-machining-cen/1645857007545573/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.makino.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/about-us/careers",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/about-us/request-a-quote",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/about-us/find-a-rep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/aerospace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/die-mould",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/job-shops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/medical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/micromachining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/power-fluid",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/industries/semi-conductor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/about-us/global-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/about-us/regional-tech-centers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/machines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/machines/vertical-5-axis/da300",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/automation/cells-systems",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.makino.co.jp/en-us/about-us/office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seisanzai-japan.com/article/p4601/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=mHs3ykPiKjQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ifs.com/ja/insights/customer-stories/makino",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.makino.com/en-us/about-us/global-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/makino-europe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MakinoEurope/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.makino.com/en-us/about-us/global-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/IFSdotcom/posts/makino-a-global-leader-in-cnc-machining-solutions-operates-in-41-countries-and-g/737451638854880/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://heyoodle.com/work/makino-digital-advertising/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ifs.com/en/insights/customer-stories/makino",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.com/en-us/digital-makino",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ir.makino.co.jp/en/highlight/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Makino",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sk.linkedin.com/company/makino-europe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.owler.com/company/makino",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/makino-europe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/laurent-chevet-005aa5170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/ana-paula-ferreira-a98aa0321",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MakinoEurope/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MakinoEurope/posts/makino-europe-leadership-update-in-april-2026-neo-eng-chong-was-appointed-presid/1618954646902476/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MakinoEurope/posts/boost-your-production-with-stable-quality-the-d500-5-axis-vertical-machining-cen/1645857007545573/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MakinoEurope/posts/makino-europe-leadership-update-in-april-2026-neo-eng-chong-was-appointed-presid/1618954646902476/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/makino-europe?trk=public_profile_topcard-current-company",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MAKINO EUROPE 日本 導入",
+   "results": [
+    "https://www.makino.co.jp/en-us/about-us/office",
+    "https://seisanzai-japan.com/article/p4601/",
+    "https://www.youtube.com/watch?v=mHs3ykPiKjQ",
+    "https://www.ifs.com/ja/insights/customer-stories/makino",
+    "https://www.makino-co.co.jp/partners-about/",
+    "https://www.youtube.com/watch?v=ZKV7CflBIR4&vl=ja",
+    "https://kitaishihon.com/company/6135/story",
+    "https://ir.makino.co.jp/library/integrated-report/pdf/2024/m_report2024_jp_single-01.pdf",
+    "https://www.nikkei.com/article/DGXZQOUF23BDD0T20C25A3000000/",
+    "https://en.wikipedia.org/wiki/Makino"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "MAKINO EUROPE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.makino.eu/",
+    "https://www.makino.com/en-us/about-us/global-overview",
+    "https://de.linkedin.com/company/makino-europe",
+    "https://www.facebook.com/MakinoEurope/?locale=ja_JP",
+    "https://ir.makino.co.jp/en/company/affiliate/",
+    "https://www.instagram.com/makinoeurope/",
+    "https://www.makino.com/en-us/about-us/regional-tech-centers",
+    "https://www.lrbw.de/en/mitglied-archiv/makino-europe-gmbh/?print=1&en",
+    "https://metoree.com/companies/14615/distributors/",
+    "https://en.wikipedia.org/wiki/Makino"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "MAKINO EUROPE Japan",
+   "results": [
+    "https://www.makino.com/en-us/about-us/global-overview",
+    "https://www.makino.eu/en-us/about-us/global-overview",
+    "https://lightsource.ai/m/suppliers/makino-europe-gmbh",
+    "https://www.makino.com/",
+    "https://jp.linkedin.com/company/makino-europe?trk=public_profile_topcard-current-company",
+    "https://ir.makino.co.jp/en/company/history/",
+    "https://www.youtube.com/watch?v=PeTC76rikVc",
+    "https://x.com/MAKINO_Europe",
+    "https://www.makino.eu/",
+    "https://en.wikipedia.org/wiki/Makino"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "MAKINO EUROPE manufacturing customer case study",
+   "results": [
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.facebook.com/IFSdotcom/posts/makino-a-global-leader-in-cnc-machining-solutions-operates-in-41-countries-and-g/737451638854880/",
+    "https://heyoodle.com/work/makino-digital-advertising/",
+    "https://www.ifs.com/en/insights/customer-stories/makino",
+    "https://www.makino.com/resources/content-library/videos/archive/manufacturing-automation-fuels-productivity-at-sew-eurodrive/268",
+    "https://en.industryarena.com/makino/blog",
+    "https://de.linkedin.com/company/makino-europe",
+    "https://www.aquant.ai/customer-stories/makino",
+    "https://www.makino.eu/en-us/newsroom/press-releases/precision-and-flexibility-for-production-efficienc",
+    "https://en.wikipedia.org/wiki/Makino"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "MAKINO EUROPE white label OR reseller OR partner program",
+   "results": [
+    "https://www.makino.eu/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.makino.com/en-us/digital-makino",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.makino.com/en-us/resources/content-library/videos/tech-tip-simplify-workflow-with-project-programmin",
+    "https://www.makino.com/",
+    "https://sk.linkedin.com/company/makino-europe",
+    "https://blogs.sw.siemens.com/nx-manufacturing/makino-joins-siemens-plm-software-solution-partner-program/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MAKINO EUROPE founded funding employees revenue",
+   "results": [
+    "https://ir.makino.co.jp/en/highlight/",
+    "https://growjo.com/company/Makino",
+    "https://sk.linkedin.com/company/makino-europe",
+    "https://www.owler.com/company/makino",
+    "https://www.makino.eu/",
+    "https://lightsource.ai/m/suppliers/makino",
+    "https://companiesmarketcap.com/makino-milling-machine/revenue/",
+    "https://www.reveliolabs.com/companies/makino-asia/employees",
+    "https://leadiq.com/c/makino/5a1d86f32400002400611124",
+    "https://www.reddit.com/r/facts/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com MAKINO EUROPE",
+   "results": [
+    "https://note.com/kabutabi2000/n/ne8106e14e4bd?hl=en",
+    "https://note.com/sankituushin/n/nddee49426a75",
+    "https://note.com/hiranok/n/n75a864b3809b?hl=en",
+    "https://note.com/sankituushin/n/nfeccc71bbd91",
+    "https://note.com/ichi_kazsun/n/ndc883cd8567c?hl=en",
+    "https://note.com/sankituushin/n/na48296100bd7",
+    "https://note.com/sankituushin/n/n1ab2fcfc3572",
+    "https://note.com/famous_godwit374/n/n777680457920?hl=en",
+    "https://note.com/crisp_shrew1305/n/nce1ed5136d10?hl=en",
+    "https://www.xing.com/profile/Stefan_Galowicz"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com MAKINO EUROPE",
+   "results": [
+    "https://x.com/MakinoMachine",
+    "https://x.com/MakinoMachine/status/2120968733099266116",
+    "https://x.com/yukimakino2023/status/2121961881053307016",
+    "https://x.com/masayukimackino",
+    "https://x.com/tomoe/status/2119965795208086014",
+    "https://x.com/tkmakino/status/2122461448555331782",
+    "https://x.com/AKEndfield/status/2019244590427975685",
+    "https://x.com/tomoe/status/2120289669099426172",
+    "https://x.com/Usekm",
+    "https://www.xing.com/profile/Stefan_Galowicz"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com MAKINO EUROPE",
+   "results": [
+    "https://de.linkedin.com/company/makino-europe",
+    "https://www.linkedin.com/company/makino",
+    "https://de.linkedin.com/in/laurent-chevet-005aa5170",
+    "https://de.linkedin.com/in/ana-paula-ferreira-a98aa0321",
+    "https://www.linkedin.com/posts/aerospace-manufacturing-aachen_this-week-we-welcomed-makino-europe-gmbh-activity-7379084694585319424-Zcc1",
+    "https://at.linkedin.com/in/p-anders-ingemarsson",
+    "https://www.linkedin.com/posts/makino-europe_aeromart-makino-aerospace-activity-7533832897279987713-EgOC",
+    "https://es.linkedin.com/in/urko-javier-ugalde-martinez-88071242/en",
+    "https://www.linkedin.com/in/mark-larson-1b5a8b22",
+    "https://www.xing.com/profile/Stefan_Galowicz"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com MAKINO EUROPE",
+   "results": [
+    "https://www.facebook.com/MakinoEurope/",
+    "https://www.facebook.com/MakinoEurope/posts/makino-europe-leadership-update-in-april-2026-neo-eng-chong-was-appointed-presid/1618954646902476/",
+    "https://www.facebook.com/MakinoAsia/mentions/",
+    "https://www.facebook.com/MakinoEurope/posts/boost-your-production-with-stable-quality-the-d500-5-axis-vertical-machining-cen/1645857007545573/",
+    "https://www.facebook.com/MakinoAsia/posts/makino-slim5n-small-footprint-serious-performance-the-makino-slim5n-compact-vert/1738575134937174/",
+    "https://www.facebook.com/MakinoEurope/posts/makino-asia-is-heading-to-formnext-2026-the-future-of-industrial-repair-is-here/1824968089634463/",
+    "https://www.facebook.com/MakinoEurope/posts/precision-starts-with-the-right-machine-design-with-the-makino-edge3i-sinker-edm/1668439388620668/",
+    "https://www.facebook.com/NCMTLtd/posts/the-makino-a500ir-is-designed-to-keep-machining-stable-efficient-and-predictable/1107009988555170/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MAKINO EUROPE note 社長",
+   "results": [
+    "https://www.makino.eu/",
+    "https://www.facebook.com/MakinoEurope/posts/makino-europe-leadership-update-in-april-2026-neo-eng-chong-was-appointed-presid/1618954646902476/",
+    "https://jp.linkedin.com/company/makino-europe?trk=public_profile_topcard-current-company",
+    "https://www.youtube.com/watch?v=0fWOXS4q-Ao",
+    "https://www.makino.com/en-us/about-us/global-overview",
+    "https://ir.makino.co.jp/en/library/integrated-report/pdf/2025/m_report2025_en_spread.pdf",
+    "https://www.instagram.com/makinoeurope/",
+    "https://note.com/hew1990",
+    "https://www.northdata.com/MAKINO%20Europe%20GmbH,%20Kirchheim%20u%C2%B7%20Teck/Amtsgericht%20Stuttgart%20HRB%20762731",
+    "https://en.wikipedia.org/wiki/Makino"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "MAKINO EUROPE X 投稿",
+   "results": [
+    "https://x.com/Usekm",
+    "https://www.reddit.com/r/CNC/comments/1in4ffl/okuma_dmg_mori_makino_mazak_which_would_you_prefer/",
+    "https://jp.linkedin.com/in/naofumi-nao-makino",
+    "https://monoque.jp/columns/post-69/",
+    "https://x.com/makinog3",
+    "https://www.threads.com/@maquinorockspixx",
+    "https://www.nikkei.com/article/DGXZQOUC309GX0Q6A730C2000000/",
+    "https://www.instagram.com/makinorecruit/",
+    "https://en.wikipedia.org/wiki/Makino",
+    "https://www.makino.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

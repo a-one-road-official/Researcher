@@ -1,0 +1,1164 @@
+{
+ "name": "Aerzener Maschinenfabrik",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T17:10:26.466495+00:00",
+ "official_url": "https://www.aerzen.com/de/impressum/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "Kontakt aufnehmen",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "Kontakt aufnehmen",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "Kontakt aufnehmen",
+    "url": "https://www.aerzen.com/de/rental-solutions/kontaktverzeichnis",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "Kontakt aufnehmen",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "Kontakt aufnehmen",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Aerzener Maschinenfabrik GmbH – Impressum - Aerzen",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Zum Hauptinhalt springen",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "CGI-Bilder von Aerzen-Produkten",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "CGI-Videos von Aerzen-Produkten",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Fotos von Aerzen-Produkten",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial silos for chemical production, by stainless steel",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "© Aerzener Maschinenfabrik GmbH / Pressemeldung Projekt Garbsen",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Anwendungen / Performance³ im Praxiseinsatz – die Kläranlage Rheda-Wiedenbrück",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrical mill machinery for the production of wheat flour. Grain equipment.",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Anwendungen / Sicherheit / Video (CGI)",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Social media,social network concept.",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Mietlösungen / Video - Gründe für Mietlösungen",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Mietlösungen / Mietprodukte / Produktfotos",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Mietlösungen / Zubehör / Produktfotos",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktübersicht / Achema Logo",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktübersicht / Visit us at Achema 2024 / Hintergrund",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktübersicht / Foto vom Unternehmen",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktübersicht / Personen",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produktübersicht / Shutterstock Foto ID: 1444107686",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte / Drehkolbenverdichter / Header",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte / Modifikationen und Zubehör / Shutterstock Foto ID: 1727924110",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte / Modifikationen und Zubehör / AS1-003",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte / Modifikationen und Zubehör / Shutterstock Foto ID: 1752757748",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte / Drehkolbengebläse / Header",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte / Turbogebläse / Header",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Zum Hauptinhalt springen",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.facebook.com/profile.php?viewas=100000686899395&id=100092677620175",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Finden Sie Ihren regionalen Ansprechpartner und lassen Sie sich persönlich beraten.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Process Gas GmbH (GPE Turbo)",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Process Gas GmbH (Emmerthal)",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Compressed Air GmbH",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "ASP AERZEN Special Products B.V.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "local partner: DEWA Projekt OÜ",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "compressedair@aerzen.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Centro Empresarial Metropolitano, Bodega 27,",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "BB4 9NT Rossendale, Lancashire",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.suprafilt.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Premium, #07-01",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "SHIPSHORE (CYPRUS) LTD",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Airgas Compressors (PTY) Nigeria Limited",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Representative office of AERZEN ASIA PTE. LTD",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "On premises of Crescent transport Company LTD,",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "292-0038 Chiba Prefecture",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Zum Hauptinhalt springen",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Belgium, einer der weltweit führenden Anbieter von Gebläse- und Kompressortechnologie, besteht seit fast 70 Jahren als Tochtergesellschaft und Familienunternehmen der Aerzener Maschinenfabrik GmbH. In verschiedenen Industriezweigen, darunter Wasseraufbereitung, Lebensmittel- und Prozessindustrie, wird Aerzen Belgium als äußerst zuverlässiger Partner geschätzt.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Im Bereich der Wasseraufbereitung spielt Aerzen Belgium eine entscheidende Rolle bei der Reduzierung des Energieverbrauchs und der Optimierung der Aufbereitungsprozesse.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Folgen Sie uns auf Social Media",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Finden Sie Ihren regionalen Ansprechpartner und lassen Sie sich persönlich beraten.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Process Gas GmbH (GPE Turbo)",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Process Gas GmbH (Emmerthal)",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Compressed Air GmbH",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "ASP AERZEN Special Products B.V.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "local partner: DEWA Projekt OÜ",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "compressedair@aerzen.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Centro Empresarial Metropolitano, Bodega 27,",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "BB4 9NT Rossendale, Lancashire",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.suprafilt.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Premium, #07-01",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "SHIPSHORE (CYPRUS) LTD",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Airgas Compressors (PTY) Nigeria Limited",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial silos for chemical production, by stainless steel",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Oil and gas refinery plant or petrochemical industry on sky sunset background, Factory with evening, Gas storage sphere tank in petrochemical industrial",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerial view of the wastewater treatment plant. Pumping station and drinking water supply. Industrial and urban water treatment for a big city. Round sedimentation tanks",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerial view of wastewater treatment plant, filtration of dirty or sewage water.",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM-Original Equipment Manufacturer concept. Business model development that makes subsystems or parts used by other companies to make the end product. Support to reduce cost and production time.",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Unternehmen / Bangu wastewater treatment plant (Brazil)",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Dionysio Rito, n° 300, Distrito Industrial III, L14 Q D",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "61 Woodlands Industrial Park E9",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Zona Industrial Megacentro, Almacenes F-08 y F-0",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Dionysio Rito, n° 300, Distrito Industrial III, L14 Q D",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "61 Woodlands Industrial Park E9",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Zona Industrial Megacentro, Almacenes F-08 y F-0",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Dionysio Rito, n° 300, Distrito Industrial III, L14 Q D",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "61 Woodlands Industrial Park E9",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Zona Industrial Megacentro, Almacenes F-08 y F-0",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Dionysio Rito, n° 300, Distrito Industrial III, L14 Q D",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "61 Woodlands Industrial Park E9",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "Zona Industrial Megacentro, Almacenes F-08 y F-0",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "Amber Drive, Bailey Brook Industrial Estate",
+    "url": "https://www.aerzen.com/de/rental-solutions/profil",
+    "pass": 1
+   },
+   {
+    "quote": "61 Woodlands Industrial Park E9",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Dionysio Rito, n° 300, Distrito Industrial III, L14 Q D",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis",
+    "pass": 1
+   },
+   {
+    "quote": "Zona Industrial Megacentro, Almacenes F-08 y F-0",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Dionysio Rito, n° 300, Distrito Industrial III, L14 Q D",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "61 Woodlands Industrial Park E9",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "Zona Industrial Megacentro, Almacenes F-08 y F-0",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "Rua Dionysio Rito, n° 300, Distrito Industrial III, L14 Q D",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "61 Woodlands Industrial Park E9",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Zona Industrial Megacentro, Almacenes F-08 y F-0",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "AERZEN Rental Solutions offers high-quality oil-free blowers and screw compressors supplied by the German manufacturer AERZEN, which was established in 1864 and produced its first blowers in 1868.",
+    "url": "https://www.aerzen.com/rental-solutions/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Amber Drive, Bailey Brook Industrial Estate",
+    "url": "https://www.aerzen.com/rental-solutions/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Aerzen Rental rents high-quality oil-free blowers and screw compressors supplied by the German manufacturer Aerzen, which was established in 1864 and produced its first blowers in 1868.",
+    "url": "https://www.aerzen.com/us/rental-solutions/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Amber Drive, Bailey Brook Industrial Estate",
+    "url": "https://www.aerzen.com/us/rental-solutions/about-us",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEM-Original Equipment Manufacturer concept. Business model development that makes subsystems or parts used by other companies to make the end product. Support to reduce cost and production time.",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AERZEN JAPAN CO., LTD.",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "AERZEN JAPAN CO., LTD.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "AERZEN JAPAN CO., LTD.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "AERZEN JAPAN CO., LTD.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "AERZEN JAPAN CO., LTD.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis",
+    "pass": 1
+   },
+   {
+    "quote": "AERZEN JAPAN CO., LTD.",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "AERZEN JAPAN CO., LTD.",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Unternehmen / Arbeiten bei AERZEN / Header / Karriere",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Carr. Panamericana Sur Km. 29.5",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "Carr. Panamericana Sur Km. 29.5",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "Carr. Panamericana Sur Km. 29.5",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "Carr. Panamericana Sur Km. 29.5",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "Carr. Panamericana Sur Km. 29.5",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis",
+    "pass": 1
+   },
+   {
+    "quote": "Carr. Panamericana Sur Km. 29.5",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "Carr. Panamericana Sur Km. 29.5",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Our rental equipment is backed up by the extensive knowledge and experience acquired by Aerzener Maschinenfabrik GmbH over more than 160 years.",
+    "url": "https://www.aerzen.com/rental-solutions/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our rental equipment is backed up by the extensive knowledge and experience acquired by Aerzener Maschinenfabrik over more than 150 years.",
+    "url": "https://www.aerzen.com/us/rental-solutions/about-us",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail: info@aerzen.com",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "info@koehler-partner.de",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "info@stswatertreatment.com",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@aerzen-turbo.com",
+    "url": "https://www.aerzen.com/de/impressum/",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "info@stswatertreatment.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "sales@aerzen-turbo.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "info@stswatertreatment.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "sales@aerzen-turbo.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "info@stswatertreatment.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "sales@aerzen-turbo.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/de/rental-solutions/profil",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "info@stswatertreatment.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "sales@aerzen-turbo.com",
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "info@stswatertreatment.com",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "sales@aerzen-turbo.com",
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/rental-solutions/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "info@aerzenrental.com",
+    "url": "https://www.aerzen.com/us/rental-solutions/about-us",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aerzen.com/de/impressum/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-oesterreich",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-belgien",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/company-profile-aerzen-deutschland",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/profil",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/mietprodukte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/zubehoer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/anwendungen/wasser-und-abwasseraufbereitung",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/anwendungen/chemie-und-verfahrenstechnik",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/anwendungen/drucklufttechnik",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/anwendungen/pneumatische-foerderung",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/unterstuetzung-im-notfall",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/planung-fuer-eventualfaelle",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/pay-per-use-bezahlen-pro-benutzung",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/rental-solutions/kontaktverzeichnis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/unternehmen/ansprechpartnerverzeichnis/aerzen-schweiz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/de/customernet/allgemeine-informationen/standorte-und-ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/rental-solutions/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerzen.com/us/rental-solutions/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.aerzen.com/fileadmin/user_upload/Logos/aerzen-logo-performance.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aerzen.com/fileadmin/user_upload/Logos/Logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tropidoclonion",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Common_Garter_Snake",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://thepetenthusiast.com/snakes-with-stripes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wildlifeinformer.com/types-of-garter-snakes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/6361049?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/12014038?hl=en-GB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mychart.ketteringhealth.org/MyChartPRD/Authentication/Login/StandardFile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mychart.ketteringhealth.org/MyChartPRD/Authentication/Login",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mychart.ketteringhealth.org/MyChartPRD/Home/UnsupportedBrowser",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mychart.ketteringhealth.org/MyChartPRD/app/activation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/amazon/comments/4y3voj/returning_amazon_shoes_worn_for_4_hours/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/AmazonAU/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/funny/comments/1n70k0/review_on_amazon_of_veet_hair_removal_cream/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/amazon/comments/6f4wqy/lpt_when_searching_for_items_paste/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.michigan-sportsman.com/threads/oakland-county-parks-whitetail-archery-hunting.388500/",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://www.michigan-sportsman.com/threads/the-best-grouse-dog-period.85816/",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://www.huntingchat.net/",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://www.huntingchat.net/threads/as-you-get-older-as-a-deer-hunter.41993/",
+    "status": "http_202",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aerzener Maschinenfabrik 日本 導入",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Tropidoclonion",
+    "https://en.m.wikipedia.org/wiki/Common_Garter_Snake",
+    "https://thepetenthusiast.com/snakes-with-stripes/",
+    "https://wildlifeinformer.com/types-of-garter-snakes/",
+    "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/common-gartersnake/",
+    "https://sacsplash.org/learning-resource/garter-snake/",
+    "https://www.sciencing.com/identify-stripe-down-center-back-8755612/",
+    "https://wildlifeinformer.com/snakes-with-stripes/",
+    "https://www.massaudubon.org/news/latest/how-to-tell-a-garter-from-a-ribbon-snake",
+    "https://thesnakeguide.com/lined-snake/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aerzener Maschinenfabrik 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.youtube.com/",
+    "https://support.google.com/youtube/answer/6361049?hl=en",
+    "https://support.google.com/youtube/answer/12014038?hl=en-GB",
+    "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "https://obsproject.com/tr",
+    "https://support.google.com/youtube/answer/9891124?hl=en&co=GENIE.Platform=Android",
+    "https://support.google.com/youtube/threads?hl=en",
+    "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform=Desktop",
+    "https://support.google.com/youtube/answer/3227660?hl=en&co=GENIE.Platform=Android",
+    "https://support.google.com/youtube/?hl=pt"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Aerzener Maschinenfabrik Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aerzener Maschinenfabrik manufacturing customer case study",
+   "results": [
+    "https://mychart.ketteringhealth.org/MyChartPRD/Authentication/Login/StandardFile",
+    "https://mychart.ketteringhealth.org/MyChartPRD/Authentication/Login",
+    "https://mychart.ketteringhealth.org/MyChartPRD/Home/UnsupportedBrowser",
+    "https://mychart.ketteringhealth.org/MyChartPRD/accesscheck.asp",
+    "https://mychart.ketteringhealth.org/mychartprd/Signup",
+    "https://mychart.ketteringhealth.org/public/help.html",
+    "https://mychart.ketteringhealth.org/MyChartPRD/Authentication/Login?mode=stdfile&option=termsandconditions",
+    "https://www.amazon.com/portable-telescopes/s?k=portable+telescopes",
+    "https://telescopeguides.com/best-travel-telescopes/",
+    "https://littleastronomy.com/travel-portable-telescopes/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "Aerzener Maschinenfabrik white label OR reseller OR partner program",
+   "results": [
+    "https://www.reddit.com/r/amazon/comments/4y3voj/returning_amazon_shoes_worn_for_4_hours/",
+    "https://www.reddit.com/r/AmazonAU/",
+    "https://www.reddit.com/r/funny/comments/1n70k0/review_on_amazon_of_veet_hair_removal_cream/",
+    "https://www.reddit.com/r/amazon/comments/6f4wqy/lpt_when_searching_for_items_paste/",
+    "https://www.reddit.com/r/PokemonTCG/comments/17aych4/have_you_ever_bought_pokémon_cards_off_of_amazon/",
+    "https://www.reddit.com/r/amazon/comments/4p4rxa/unknown_gift_card_applied_to_my_account/",
+    "https://www.reddit.com/r/AmazonMusic/comments/yszabd/how_do_i_play_an_album_in_order_on_amazon_prime/",
+    "https://www.reddit.com/r/buildapc/comments/w2zf40/is_it_safe_to_buy_a_gpu_from_amazon/",
+    "https://www.reddit.com/r/amazonemployees/",
+    "https://www.reddit.com/r/2007scape/comments/8yvq9d/can_i_use_the_amazon_fire_hd_tablet_for_osrs/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aerzener Maschinenfabrik founded funding employees revenue",
+   "results": [
+    "https://www.michigan-sportsman.com/threads/oakland-county-parks-whitetail-archery-hunting.388500/",
+    "https://www.michigan-sportsman.com/threads/the-best-grouse-dog-period.85816/",
+    "https://www.huntingchat.net/",
+    "https://www.huntingchat.net/threads/as-you-get-older-as-a-deer-hunter.41993/",
+    "https://www.michigan-sportsman.com/threads/treestands-left-up-on-public-land-again.684323/",
+    "https://www.michigan-sportsman.com/threads/whats-the-difference.104076/",
+    "https://www.michigan-sportsman.com/threads/mineral-supplements-for-deer.138780/",
+    "https://www.michigan-sportsman.com/threads/scent-lok-vs-scent-blocker.146579/",
+    "https://www.michigan-sportsman.com/threads/hanging-scentlok-clothing-outside-to-air-out.624858/",
+    "https://www.michigan-sportsman.com/threads/scentlok-gore-tex-washing-instructions.401229/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:note.com Aerzener Maschinenfabrik",
+   "results": [
+    "https://www.usagold.com/gold-investing/",
+    "https://www.usagold.com/federal-reserve-policy-impact-on-gold-prices-complete-2025-analysis/",
+    "https://www.usagold.com/gold-silver-ratio-guide/",
+    "https://www.usagold.com/pre-1933-us-gold-coins-guide/",
+    "https://www.usagold.com/gold-krugerrand-value-premiums-and-buying-guide-2026/",
+    "https://www.usagold.com/canadian-gold-maple-leaf-value-premiums-and-buying-guide-2026/",
+    "https://www.usagold.com/product/mexican-50-pesos-gold-coin/",
+    "https://www.usagold.com/gold-silver-ratio/",
+    "https://www.usagold.com/product/mexican-20-pesos/",
+    "https://www.usagold.com/gold-price-forecast-2026-market-outlook/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Aerzener Maschinenfabrik",
+   "results": [
+    "https://movieweb.com/movies/",
+    "https://movieweb.com/tag/horror/",
+    "https://movieweb.com/",
+    "https://movieweb.com/midterm-election-results-hollywood-reactions/",
+    "https://movieweb.com/exclusives/",
+    "https://movieweb.com/archive/",
+    "https://movieweb.com/movie-lists/",
+    "https://movieweb.com/videos/",
+    "https://movieweb.com/movie-reviews/",
+    "https://movieweb.com/features/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Aerzener Maschinenfabrik",
+   "results": [
+    "https://www.doordash.com/restaurants-near-me/",
+    "https://www.tripadvisor.com/Restaurants-g44535-Kansas_City_Missouri.html",
+    "https://www.yelp.com/search?cflt=restaurants&find_loc=Kansas+City,+MO",
+    "https://www.grubhub.com/delivery/restaurants-near-me",
+    "https://www.ubereats.com/near-me",
+    "https://www.yelp.com/search?find_desc=restaturants&find_loc=Kansas+City,+MO",
+    "https://www.grubhub.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aerzener Maschinenfabrik",
+   "results": [
+    "https://forum.bodybuilding.com/?t=197338",
+    "https://bbs.scol.com.cn/",
+    "https://bbs.scol.com.cn/thread-15249225-1-1.html",
+    "https://bbs.scol.com.cn/thread-15283268-1-1.html",
+    "https://bbs.scol.com.cn/thread-15282539-1-1.html",
+    "https://bbs.scol.com.cn/forum-1281-22.html",
+    "https://bbs.scol.com.cn/thread-15280181-1-1.html",
+    "https://bbs.scol.com.cn/thread-15250600-1-1.html",
+    "https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows",
+    "https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Aerzener Maschinenfabrik note 社長",
+   "results": [
+    "https://blog.hubspot.com/website/io-domains",
+    "https://blog.hubspot.com/website/how-to-pick-a-domain-extension",
+    "https://blog.hubspot.com/marketing/brand-extensions",
+    "https://blog.hubspot.com/marketing/best-marketing-campaigns",
+    "https://blog.hubspot.com/marketing/website-plugins",
+    "https://blog.hubspot.com/website/how-much-website-cost",
+    "https://blog.hubspot.com/marketing/bing-ppc",
+    "https://blog.hubspot.com/website/best-wordpress-hotel-booking-system-plugins",
+    "https://blog.hubspot.com/agency/pros-cons-geotargeting-paid-search",
+    "https://blog.hubspot.com/website/css-tools"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Aerzener Maschinenfabrik X 投稿",
+   "results": [
+    "https://maonline.jp/news/20251216b",
+    "https://www.aerzen.com/de",
+    "https://www.instagram.com/aerzener_maschinenfabrik_gmbh/",
+    "https://www.youtube.com/watch?v=XQx6nF4kPN4",
+    "https://www.aerzen.com/",
+    "https://x.com/AI_tokusatsu/status/2129121971179012246",
+    "https://www.youtube.com/@AerzenDE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部20頁・検索12回）"
+ }
+}

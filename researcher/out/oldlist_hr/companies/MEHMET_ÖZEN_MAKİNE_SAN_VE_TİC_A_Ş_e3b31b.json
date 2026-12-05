@@ -1,0 +1,496 @@
+{
+ "name": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T17:42:08.791726+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Advertising and Sponsorship",
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "pass": 3
+   },
+   {
+    "quote": "https://ozenkompresor.com.tr/",
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "pass": 3
+   },
+   {
+    "quote": "Represented Companies",
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "pass": 3
+   },
+   {
+    "quote": "No product info found.",
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "pass": 3
+   },
+   {
+    "quote": "No represented companies found.",
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/mehmet-ozen-makine-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "https://ozenkompresor.com.tr/",
+    "url": "https://www.maktekfuari.com/en/brand/mehmet-ozen-makine-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/mehmet-ozen-makine-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/mehmet-ozen-makine-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. | Konmak Fair — In addition to the half a century of industrial experience that has now been passed on to the second generation, the company s innovative and customer-satisfaction-oriented work approach makes it possible to manufacture of reliable, durable and efficient products.",
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "pass": 3
+   },
+   {
+    "quote": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/mehmet-ozen-makine-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. | Konmak Fair — Ozen was founded in 1970 by Mehmet Özen. The company s half a century of industrial machinery manufacturing experience starts with the production of welding machines and air compressors.",
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ozenmak.com.tr/anasayfa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.otogayrimenkul.com/tr-Iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/ozen-kompresor/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ozenmak.com.tr/anasayfa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ozenmakine.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ozenkompresor.com.tr/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ozenkompresor.com.tr/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mehmet-ozen-makine-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.purevpn.com/vpn-reseller/top-white-label-reseller-programs-for-entrepreneurs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.resellercluster.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mehmet_Makina_Sanayi_Ticaret_AS_en_9450679.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/mehmet-ozen-makina-san-ve-tic-a-s-24070-217046",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "https://www.konmakfuari.com/katilimci-listesi/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "http://www.otogayrimenkul.com/",
+    "http://ozenismakina.com.tr/en/",
+    "https://ozenkompresor.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "https://ozenkompresor.com.tr/about-us/",
+    "http://ozenismakina.com.tr/en/",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "https://www.makinaturkiye.com/en/ozen-kompresor/hakkimizda",
+    "https://ozenkompresor.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. 株式会社",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "http://ozenismakina.com.tr/en/",
+    "https://ozenkompresor.com.tr/about-us/",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "https://ozenkompresor.com.tr/",
+    "https://www.konmakfuari.com/katilimci-listesi/mehmet-ozen-makine-san-ve-tic-as-148380-3156"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＥＨＭＥＴ　ÖＺＥＮ　ＭＡＫİＮＥ　ＳＡＮ．　ＶＥ　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://ozenkompresor.com.tr/",
+    "https://www.konmakfuari.com/katilimci-listesi/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "https://www.ozenmak.com.tr/",
+    "http://www.otogayrimenkul.com/",
+    "https://ozenkompresor.com.tr/about-us/",
+    "https://www.ozenmakine.com.tr/",
+    "https://www.makinaturkiye.com/en/ozen-kompresor/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMETÖZENMAKİNESAN.VETİC.A.Ş.",
+   "results": [
+    "https://icatalog.expocentr.ru/en/exhibitions/aaf30fc0-3ffc-11ee-80ce-a0d3c1fab97f/exhibitors/372040?stand=82A20",
+    "https://www.ozenmak.com.tr/",
+    "https://www.miksanmotor.com/",
+    "https://www.miksanmotor.com/contact",
+    "https://www.mepsan.com.tr/",
+    "https://www.makersan.com/",
+    "https://www.cozum-makina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. 日本",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://ozenkompresor.com.tr/",
+    "https://www.ozenmak.com.tr/",
+    "https://ozenkompresor.com.tr/about-us/",
+    "http://ozenismakina.com.tr/en/",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "http://www.otogayrimenkul.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. K.K.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "http://ozenismakina.com.tr/en/",
+    "https://www.ozenmakine.com.tr/",
+    "https://ozenkompresor.com.tr/about-us/",
+    "https://ozenkompresor.com.tr/",
+    "https://www.konmakfuari.com/katilimci-listesi/mehmet-ozen-makine-san-ve-tic-as-148380-3156"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "https://www.makinaturkiye.com/en/ozen-kompresor/hakkimizda",
+    "https://ozenkompresor.com.tr/about-us/",
+    "https://mib.org.tr/en/firm/mehmet-ozen-makina-2/",
+    "http://ozenismakina.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "https://www.ozenmakine.com.tr/",
+    "https://ozenkompresor.com.tr/about-us/",
+    "http://ozenismakina.com.tr/en/",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "https://ozenkompresor.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://ozenkompresor.com.tr/about-us/",
+    "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "https://www.maktekfuari.com/en/brand/mehmet-ozen-makine-san-ve-tic-as",
+    "http://ozenismakina.com.tr/en/",
+    "https://www.konmakfuari.com/katilimci-listesi/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "https://ozenkompresor.com.tr/wp-content/uploads/2026/01/TSE-EN-ISO-9001_MEHMET-ÖZEN-MAKİNE-1.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "https://www.purevpn.com/vpn-reseller/top-white-label-reseller-programs-for-entrepreneurs/",
+    "https://www.resellercluster.com/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.vendasta.com/blog/best-white-label-reseller-programs/",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Makina_Sanayi_Ticaret_AS_en_9450679.html",
+    "https://www.konmakfair.com/exhibitor-list/mehmet-ozen-makine-san-ve-tic-as-148380-3156",
+    "https://www.kariyer.net/firma-profil/mehmet-ozen-makina-san-ve-tic-a-s-24070-217046",
+    "https://www.volza.com/company-profile/mehmet-ozan-makina-san-ve-tic-a-s-70023649/",
+    "https://tr.linkedin.com/company/ozen-kompresor-ozen-compressor",
+    "https://in.kompass.com/c/mehmet-ozen-makina-sanayi-ve-ticaret-ltd-sti/tr042902/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/natty_toucan386/n/nf4936ae22459",
+    "https://note.com/connect_energy",
+    "https://note.com/ichi_twnovel/n/n63b755c5426c",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/hirokimiyano/n/n80db88842145",
+    "https://note.com/hajikaru/n/n0106e524df3f",
+    "https://note.com/lofty_hound975/n/ncff4050df221"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/mehmetozensanat",
+    "https://x.com/ozenmemo",
+    "https://x.com/demirtakas/status/2032299744794386912",
+    "https://x.com/mehmetozen78",
+    "https://x.com/mehmed_ozen",
+    "https://x.com/mehmetaliozen",
+    "https://x.com/mehmetaliozenn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/ozen-kompresor-ozen-compressor",
+    "https://tr.linkedin.com/in/mehmet-özen-b05647155",
+    "https://www.linkedin.com/company/inciendustri",
+    "https://www.linkedin.com/company/ozen-air-technology",
+    "https://tr.linkedin.com/in/mehmet-özen-27980762",
+    "https://de.linkedin.com/in/mehmet-özen-8b1048161",
+    "https://tr.linkedin.com/in/mehmet-özen-15942675"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/ozfenmakina/",
+    "https://www.facebook.com/ozenwoodtech/about/",
+    "https://www.facebook.com/people/Özen-Makina-Sanayii/100065276220557/",
+    "https://www.facebook.com/ozenismermermakina/",
+    "https://www.facebook.com/public/Mehmet-Özen/",
+    "https://www.facebook.com/people/Özen-Makina/100063569948900/",
+    "https://www.facebook.com/mehmetzen/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. note 社長",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "https://ozenkompresor.com.tr/about-us/",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "http://www.otogayrimenkul.com/",
+    "https://www.makinaturkiye.com/en/ozen-kompresor/hakkimizda",
+    "https://ozenkompresor.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEHMET ÖZEN MAKİNE SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.ozenmak.com.tr/",
+    "http://www.otogayrimenkul.com/",
+    "http://ozenismakina.com.tr/en/",
+    "http://www.otogayrimenkul.com/tr-Iletisim",
+    "https://ozenkompresor.com.tr/about-us/",
+    "https://ozenkompresor.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

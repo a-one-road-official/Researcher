@@ -1,0 +1,485 @@
+{
+ "name": "HYUNDAI WIA CORPORATION Republic Of Korea",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T16:35:33.032653+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "현대위아_Hyundai WIA | Changwon - FacebookHyundai Wia Machine Tools | Who is HYUNDAI WIA ... - FacebookHyundai WIA Machine Tool | Itasca IL - FacebookHyundai Wia Corporation Profiles - FacebookHyundai WIA was awarded a $100... - Korea Defense Blog | FacebookHyundai WIA 81 mm Mortar | Republic of Korea Army (ROK ...Hyundai WIA completed development of... - Korea Defense Blog ... 현대위아_Hyundai WIA, Chang",
+    "url": "https://www.facebook.com/hyundaiwia.story/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%8F%BE%E4%BB%A3%E3%82%A6%E3%82%A3%E3%82%A2",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.hyundai-wia.com/about/history01.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.hyundai-wia.com/main/main.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.hyundai-wia.com/main/main.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globaldata.com/company-profile/hyundai-wia-corp/locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hyundai.com/worldwide/en/footer/corporate/affiliates",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.hyundai-wia.com/about/global_network02.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%8F%BE%E4%BB%A3%E3%82%A6%E3%82%A3%E3%82%A2",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://en.hyundai-wia.com/main/main.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.hyundai-wia.com/about/history01.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.venten.ee/en/blog/post/customer-case-study-hyundai-wia-kf5-reduces-cycle-time-from-205-to-99-seconds-per-part/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/romax-technology_hyundai-wia_651468.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hyundaimotorgroup.com/en/story/CONT0000000000154987",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.hyundai-wia.com/main/main.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/hyundai-wia/n683nj8gbnv4fqxgh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.hyundai-wia.com/investment/income_statement01.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hyundai_Wia_Corporation_en_3274940.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/hyundaiwia.story/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "https://stockanalysis.com/quote/krx/011210/company/",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://www.thecompanycheck.com/company/b/hyundai-wia/n683nj8gbnv4fqxgh",
+    "https://www.marketscreener.com/quote/stock/HYUNDAI-WIA-CORPORATION-9464484/",
+    "https://www.emis.com/php/company-profile/KR/Hyundai_Wia_Corporation_en_3274940.html",
+    "https://www.verif.com/en/company/HYUNDAI-WIA-CORPORATION-68d9d68c129923033832bde1/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HYUNDAI WIA CORPORATION Republic Of Korea",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://en.hyundai-wia.com/about/global_network01.asp",
+    "https://www.emis.com/php/company-profile/KR/Hyundai_Wia_Corporation_en_3274940.html",
+    "https://stockanalysis.com/quote/krx/011210/company/",
+    "https://www.dnb.com/business-directory/company-profiles.hyundai_wia_corp.e8352d39735c911be82becc21328dd03.html",
+    "https://www.komachine.com/en/companies/hyundai-wia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "http://en.hyundai-wia.com/about/intro.asp",
+    "https://www.dnb.com/business-directory/company-profiles.hyundai_wia_corp.e8352d39735c911be82becc21328dd03.html",
+    "https://www.komachine.com/en/companies/hyundai-wia",
+    "https://databasesets.com/company/KR_00106623",
+    "https://www.hyundai-wia.com/main/main.asp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨＹＵＮＤＡＩ　ＷＩＡ　ＣＯＲＰＯＲＡＴＩＯＮ　Ｒｅｐｕｂｌｉｃ　Ｏｆ　Ｋｏｒｅａ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "https://www.thecompanycheck.com/company/b/hyundai-wia/n683nj8gbnv4fqxgh",
+    "https://en.hyundai-wia.com/about/global_network01.asp",
+    "https://stockanalysis.com/quote/krx/011210/company/",
+    "https://www.verif.com/en/company/HYUNDAI-WIA-CORPORATION-68d9d68c129923033832bde1/",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://kor.bizdirlib.com/node/363257"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAIWIACORPORATIONRepublicOfKorea",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Corporation",
+    "https://www.hyundaicorp.com/en/",
+    "https://www.hyundaicorp.com/en/company/",
+    "https://en.hyundai-wia.com/",
+    "https://en.hyundai-wia.com/about/global_network01.asp",
+    "https://www.komachine.com/en/companies/hyundai-wia",
+    "https://stockanalysis.com/quote/krx/011210/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "https://ja.wikipedia.org/wiki/現代ウィア",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://en.hyundai-wia.com/about/history01.asp",
+    "https://www.dnb.com/business-directory/company-profiles.hyundai_wia_corp.e8352d39735c911be82becc21328dd03.html",
+    "https://stockanalysis.com/quote/krx/011210/company/",
+    "https://kor.bizdirlib.com/ja/node/363257"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/現代ウィア",
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://en.hyundai-wia.com/about/history01.asp",
+    "https://www.marklines.com/ja/top500/hyundai-wia?sitesearchKey=ulsan+korea",
+    "https://www.marklines.com/ja/top500/hyundai-wia?sitesearchKey=International+Engines+LLC",
+    "https://kor.bizdirlib.com/ja/node/363257"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://en.hyundai-wia.com/about/history01.asp",
+    "https://www.komachine.com/en/companies/hyundai-wia",
+    "https://www.dnb.com/business-directory/company-profiles.hyundai_wia_corp.e8352d39735c911be82becc21328dd03.html",
+    "https://stockanalysis.com/quote/krx/011210/company/",
+    "https://databasesets.com/company/KR_00106623"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "https://ja.wikipedia.org/wiki/現代ウィア",
+    "https://en.hyundai-wia.com/about/history01.asp",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://www.marklines.com/ja/top500/hyundai-wia",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03367/102300045/",
+    "https://www.hyundai.com/jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.hyundai-wia.com/main/main.asp",
+    "https://www.globaldata.com/company-profile/hyundai-wia-corp/locations/",
+    "https://www.hyundai.com/worldwide/en/footer/corporate/affiliates",
+    "http://en.hyundai-wia.com/about/global_network02.asp",
+    "https://stockanalysis.com/quote/krx/011210/company/",
+    "https://www.wiamachine.com/en/home.html",
+    "https://en.industryarena.com/hyundai-wia/locations"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "https://ja.wikipedia.org/wiki/現代ウィア",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://en.hyundai-wia.com/about/history01.asp",
+    "https://www.dnb.com/business-directory/company-profiles.hyundai_wia_corp.e8352d39735c911be82becc21328dd03.html",
+    "https://stockanalysis.com/quote/krx/011210/company/",
+    "https://kor.bizdirlib.com/ja/node/363257"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea manufacturing customer case study",
+   "results": [
+    "https://www.venten.ee/en/blog/post/customer-case-study-hyundai-wia-kf5-reduces-cycle-time-from-205-to-99-seconds-per-part/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/romax-technology_hyundai-wia_651468.pdf",
+    "https://www.hyundaimotorgroup.com/en/story/CONT0000000000154987",
+    "https://en.hyundai-wia.com/main/main.asp",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/EMEA_UK_2022_D_E_Hyundai_Case_Study_EN_RLL3_1449.pdf",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=210152",
+    "https://www.contentree.com/caseStudy/hyundai-wia_93569"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "https://www.thecompanycheck.com/company/b/hyundai-wia/n683nj8gbnv4fqxgh",
+    "https://en.hyundai-wia.com/investment/income_statement01.asp",
+    "https://www.emis.com/php/company-profile/KR/Hyundai_Wia_Corporation_en_3274940.html",
+    "https://stockanalysis.com/quote/krx/011210/revenue/",
+    "https://www.zoominfo.com/c/hyundai-wia-corp/354458769",
+    "https://englishdart.fss.or.kr/dsbh001/main.do?rcpNo=20250313000158"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HYUNDAI WIA CORPORATION Republic Of Korea",
+   "results": [
+    "https://note.com/hmjrd/n/nd78a958e493d",
+    "https://note.com/y44901726/n/n68966c83c0d9?hl=en",
+    "https://note.com/suzuken0331/n/nfd12736b3952",
+    "https://note.com/zzmfla/n/ndaa7eef383bb?hl=en",
+    "https://note.com/one_dollar_data/n/nda878fe44695",
+    "https://note.com/kagawatomo/n/n6d2b5435bf9e",
+    "https://note.com/_hi_na_/n/na7220f8b0f4b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HYUNDAI WIA CORPORATION Republic Of Korea",
+   "results": [
+    "https://x.com/Korea_Defense/status/1715760647982420353",
+    "https://x.com/HyundaiWIAUSA",
+    "https://jf.x.com/images/media-preview/2094410945925931331",
+    "https://jf.x.com/images/media-preview/2094514431132602488",
+    "https://x.com/Hyundai_Corp",
+    "https://x.com/GAMA_Eur/status/2059970488944779286",
+    "https://x.com/NavyWor/status/2050900532584120369"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HYUNDAI WIA CORPORATION Republic Of Korea",
+   "results": [
+    "https://www.linkedin.com/company/hyundaiwia",
+    "https://www.linkedin.com/company/hyundai-corporation/",
+    "https://kp.linkedin.com/company/hyundai-wia-machine-america-corporation",
+    "https://kr.linkedin.com/in/seunghyun-lee-9a72b543",
+    "https://kr.linkedin.com/in/seunghyun-lee-9a72b543/en",
+    "https://an.linkedin.com/company/hyundai-wia-europe-gmbh",
+    "https://in.linkedin.com/in/charlie-kang-b46b85141"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HYUNDAI WIA CORPORATION Republic Of Korea",
+   "results": [
+    "https://www.facebook.com/hyundaiwia.story/",
+    "https://www.facebook.com/techequip/videos/hyundai-wia-machine-tools/624142475029004/",
+    "https://www.facebook.com/pages/Hyundai-WIA-America-Corp/220545234741383/",
+    "https://www.facebook.com/public/Hyundai-Wia-Corporation/",
+    "https://www.facebook.com/KoreaDefenseBlog/posts/hyundai-wia-was-awarded-a-100-million-contract-to-supply-106-types-of-naval-gun-/3145031925595173/",
+    "https://www.facebook.com/militaryleak/videos/hyundai-wia-81-mm-mortar/2353943694866507/",
+    "https://www.facebook.com/KoreaDefenseBlog/posts/2310432162388491/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea note 社長",
+   "results": [
+    "https://en.hyundai-wia.com/about/ceo.asp",
+    "https://www.koreawho.com/profile/KwonOsung",
+    "https://www.koreawho.com/profile/JungJaewook",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=252832",
+    "https://www.asiae.co.kr/en/article/2025092408121141786",
+    "https://www.hyundai-wia.com/about/ceo.asp",
+    "https://en.hyundai-wia.com/investment/stockholder.asp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HYUNDAI WIA CORPORATION Republic Of Korea X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hyundai_Wia",
+    "http://en.hyundai-wia.com/main/main.asp",
+    "https://en.hyundai-wia.com/about/ci.asp",
+    "https://www.hyundai-wia.com/upload/download/2025_Sustainability_En_3.0.pdf",
+    "https://www.hyundaimotorgroup.com/en/group/hyundai-wia",
+    "https://www.komachine.com/en/companies/hyundai-wia",
+    "https://www.hyundai-wia.com/main/main.asp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "name": "ユニバーサル造船京浜協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T16:50:40.781907+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "ﾕﾆﾊﾞｰｻﾙ造船京浜協力会 : < 安全ひろば > 日造協 — ﾕﾆﾊﾞｰｻﾙ造船京浜協力会 : < 安全ひろば > 日造協 Canpanブログ https://blog.canpan.info > nichizoukyou > archive",
+    "url": "https://blog.canpan.info/nichizoukyou/archive/84",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://blog.canpan.info/nichizoukyou/archive/84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clearing.mod.go.jp/hakusho_data/2012/2012/html/nc3346.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.co.jp/all_news/2011/other/1188584_1731.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstra.jp/images/standard/rr_report/h15_committee.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.canpan.info/nichizoukyou/archive/84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kaikoukan.jp/2022/04/09/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89%E6%A8%AA%E6%B5%9C%E5%8D%94%E5%8A%9B%E4%BC%9A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961aFRRi5oT74ftIdslUrH_AhHjZ9ke3ykytjbBbfZIr0lgT1XxR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://syscomgs.com/en/case_study_north_american_factory/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unionfab.com/ja/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hcltech.com/case-study/manufacturing-redesign-drives-flexible-product-delivery-for-automotive-oem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/common/000221899.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmuc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sce.com/ja/partners/partner-resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbis.com/commentaries/quarterly/2020/q3/jp-global/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.oecd.org/en/publications/peer-review-of-the-japanese-shipbuilding-industry-2026_717ba40f-en/full-report/component-4.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/public-comps/ns-united-kaiun-kaisha-valuation-multiples",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usaspending.gov/award/CONT_AWD_N6264923P0061_9700_-NONE-_-NONE-",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ユニバーサル造船京浜協力会",
+   "results": [
+    "https://blog.canpan.info/nichizoukyou/archive/84",
+    "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "https://www.kaikoukan.jp/%E8%A8%98%E4%BA%8B%E4%B8%80%E8%A6%A7/%E9%80%A0%E8%88%B9%E6%A5%AD/",
+    "https://www.ihi.co.jp/all_news/2011/other/1188584_1731.html",
+    "http://www.clearing.mod.go.jp/hakusho_data/2012/2012/html/nc3346.html",
+    "https://www.mlit.go.jp/report/press/kaiji05_hh_000015.html",
+    "https://blog.canpan.info/nichizoukyou/archive/294",
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://wikimapia.org/1917542/ja/ユニバーサル造船　京浜事業所"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社ユニバーサル造船京浜協力会",
+   "results": [
+    "https://blog.canpan.info/nichizoukyou/archive/84",
+    "https://blog.canpan.info/nichizoukyou/archive/294",
+    "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "https://www.kmwyk.co.jp/user-company.html",
+    "https://0845.boo.jp/times/archives/131",
+    "https://www.r-agent.com/viewjob/jk9b54d7eb77e70c72/",
+    "https://www.jmuc.co.jp/news/assets/jmu_esg_report_2021.pdf",
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://ja.wikipedia.org/wiki/ジャパン_マリンユナイテッド"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 株式会社",
+   "results": [
+    "https://jp.stanby.com/search?q=%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9%E4%BA%AC%E6%B5%9C%E5%8D%94%E5%8A%9B%E4%BC%9A+%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st",
+    "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "https://blog.canpan.info/nichizoukyou/archive/84",
+    "https://www.jmuc.co.jp/",
+    "https://www.ihi.co.jp/all_news/2011/other/1188584_1731.html",
+    "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "https://www.mlit.go.jp/report/press/kaiji05_hh_000015.html",
+    "https://www.kaikoukan.jp/%E8%A8%98%E4%BA%8B%E4%B8%80%E8%A6%A7/%E9%80%A0%E8%88%B9%E6%A5%AD/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_h26_02.pdf",
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 日本 導入",
+   "results": [
+    "https://blog.canpan.info/nichizoukyou/archive/84",
+    "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "http://www.clearing.mod.go.jp/hakusho_data/2012/2012/html/nc3346.html",
+    "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "https://www.ihi.co.jp/all_news/2011/other/1188584_1731.html",
+    "https://www.mlit.go.jp/report/press/kaiji05_hh_000015.html",
+    "http://www.nichizou.or.jp/pdf/2022_jigyo.pdf",
+    "https://www.kaikoukan.jp/2022/04/09/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89%E6%A8%AA%E6%B5%9C%E5%8D%94%E5%8A%9B%E4%BC%9A/",
+    "https://www.nikkei.com/article/DGXNASDD2709O_X20C12A8TJ2000/",
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "https://www.ihi.co.jp/all_news/2011/other/1188584_1731.html",
+    "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "https://www.jstra.jp/images/standard/rr_report/h15_committee.pdf",
+    "https://www.jmuc.co.jp/jmuds/company/index.html",
+    "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20120127071953/140120120127071953.pdf",
+    "https://www.nikkei.com/article/DGXNASDD2709O_X20C12A8TJ2000/",
+    "https://www.mlit.go.jp/common/000221901.pdf",
+    "https://www.kmwyk.co.jp/user-company.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "https://blog.canpan.info/nichizoukyou/archive/84",
+    "https://sts.kahaku.go.jp/sts/detail.php?no=900290061006&c=&y1=&y2=&id=&pref=&city=&org=&word=&p=1321",
+    "https://www.kaikoukan.jp/2022/04/09/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89%E6%A8%AA%E6%B5%9C%E5%8D%94%E5%8A%9B%E4%BC%9A/",
+    "https://www.jmuc.co.jp/",
+    "https://www.ihi.co.jp/all_news/2011/other/1188584_1731.html",
+    "https://www.mlit.go.jp/report/press/kaiji05_hh_000015.html",
+    "https://www.jmd.co.jp/article.php?no=170558",
+    "http://www.clearing.mod.go.jp/hakusho_data/2012/2012/html/nc3346.html",
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961aFRRi5oT74ftIdslUrH_AhHjZ9ke3ykytjbBbfZIr0lgT1XxR",
+    "https://syscomgs.com/en/case_study_north_american_factory/",
+    "https://www.unionfab.com/ja/case-studies",
+    "https://www.hcltech.com/case-study/manufacturing-redesign-drives-flexible-product-delivery-for-automotive-oem",
+    "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://kawasakirobotics.com/emea/case-studies/case_kawajufacilitech/",
+    "https://changrobotics.ai/resources/case-studies",
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://www.mlit.go.jp/common/000221899.pdf",
+    "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E9%80%A0%E8%88%B9",
+    "https://www.jmuc.co.jp/",
+    "https://www.sce.com/ja/partners/partner-resources",
+    "https://sam.gov/workspace/contract/opp/41ff10f8afd94d3299fe556787aa2341/view",
+    "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/15759/1423129/pdf",
+    "https://www.panpacific.com/content/pphg-revamp/ja/newsroom.html",
+    "https://hrbc-jp.porterscloud.com/common/navigation",
+    "https://sawamotor.com/partners/white-label",
+    "https://www.autodesk.com/partners/overview"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 founded funding employees revenue",
+   "results": [
+    "https://www.orbis.com/commentaries/quarterly/2020/q3/jp-global/",
+    "https://www.oecd.org/en/publications/peer-review-of-the-japanese-shipbuilding-industry-2026_717ba40f-en/full-report/component-4.html",
+    "https://multiples.vc/public-comps/ns-united-kaiun-kaisha-valuation-multiples",
+    "https://www.usaspending.gov/award/CONT_AWD_N6264923P0061_9700_-NONE-_-NONE-",
+    "https://www.nyk.com/english/news/2025/20251023_01.html",
+    "https://globalventuring.com/corporate/asia/japans-tsuneishi-group-launches-6-5m-corporate-venture-fund/",
+    "https://www.sec.gov/cgi-bin/browse-edgar?CIK=0001966901&action=getcompany",
+    "https://www.ft.com/content/63021c76-5f67-4f58-aec0-3032718886f9?syn-25a6b1a6=1",
+    "https://www.kanematsu.co.jp/en/integrated_report/IR2023_3",
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ユニバーサル造船京浜協力会",
+   "results": [
+    "https://note.com/tsu2ura2/n/nb6f241dd1b17",
+    "https://note.com/joyful_ruff9216/n/nf03e2249c1f7",
+    "https://note.com/clipcorporation/n/ndf38f2b2fb8e",
+    "https://note.com/dakudhigura/n/n69f40c701fb3"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:x.com ユニバーサル造船京浜協力会",
+   "results": [
+    "https://x.com/Kaiji_Press/status/2097444474142233065",
+    "https://x.com/panamaru2",
+    "https://x.com/kokusaikouwan?lang=ar",
+    "https://x.com/Ai_Tkgk/status/2035164883768287292",
+    "https://x.com/ISO_Container",
+    "https://x.com/J75th",
+    "https://x.com/UM9A_SEINO",
+    "https://x.com/mdai1919",
+    "https://x.com/Yuzuki_cos_8",
+    "https://x.com/hashtag/ユニバーサル造船京浜事業所"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ユニバーサル造船京浜協力会",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ユニバーサル造船京浜協力会",
+   "results": [
+    "https://www.facebook.com/ユニバーサル造船-109859382430270/",
+    "https://www.facebook.com/JFEスチール京浜協力会-404978259887199/",
+    "https://www.facebook.com/pages/ユニバーサル造船株式会社/103027888112078/",
+    "https://www.facebook.com/ユニバーサル造船株式会社-USC-107685582375002/",
+    "https://www.facebook.com/universalspace1/",
+    "https://www.facebook.com/universal.association/",
+    "https://www.facebook.com/tn.kawasaki/posts/川崎区幸区版11月27日号を発行しました主な記事はこちら京浜協同劇団70年-次代につなぐ100回目-12月に定期公演開催川崎市-登録情報を緊急時に開示-無料の終/1735338241927084/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ユニバーサル造船",
+    "https://www.jmd.co.jp/article.php?no=33183",
+    "https://www.jmd.co.jp/article.php?no=72450",
+    "https://benefit.carbapafrica.org/ユニハーサル造船-京浜事業所-ユニハーサル造船/",
+    "https://www.kaijipress.com/person/jinji/2010/03/71590/",
+    "https://www.jmuc.co.jp/",
+    "https://www.ussnet.co.jp/corporate/management/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユニバーサル造船京浜協力会 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

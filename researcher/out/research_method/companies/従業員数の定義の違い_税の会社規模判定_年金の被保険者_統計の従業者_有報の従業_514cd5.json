@@ -8,7 +8,7 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-03T00:52:22.669968+00:00",
+ "researched_at": "2026-12-05T16:34:32.937351+00:00",
  "evidence": {
   "検索結果の抜粋": [
    {
@@ -23,154 +23,124 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://chester-tax.com/academy/blog/hyouka/employee-2277",
+    "url": "https://techcommunity.microsoft.com/category/Azure",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ht-tax.or.jp/navi/determine-company-size",
+    "url": "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stgy-souzoku.com/company-size-judgment/",
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
+    "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
+    "url": "https://support.microsoft.com/en-gb/contactus",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://suztax.com/index.php?kabu016",
+    "url": "https://www.microsoft.com/en-us/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.agile-firm.com/post/company-size-classification",
+    "url": "https://cambridgem.com/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hrpro.co.jp/series_detail.php?t_no=2808",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://tax.excelike.co.jp/media/c0101/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Tom's_Hardware",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tomshardware.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tomshardware.com/best-picks",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/kaiji_20180330.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.hiromichi-tax.com/number-of-employees/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nypost.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/uBlockOrigin/comments/4osxgx/help_bypassing_new_york_post_nypost_antiadblock/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.reddit.com/r/JordanPeterson/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://kalshi.com/matchups/nba/clippers-vs-lakers",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://kalshi.com/perps/categories/stocks",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://help.kalshi.com/en/articles/13823848-trading-history",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://news.kalshi.com/p/what-is-kalshi-f573",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.kalshi.com/en/articles/13823820-combos",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://news.kalshi.com/p/midterm-election-results-2026",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ici.org/system/files/2021-12/21_bro_japanese_retirement.pdf",
+    "url": "https://www.nursinghomedatabase.com/snf/075323",
     "status": "http_403",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://cri.georgetown.edu/countries/japan/",
+    "url": "https://npir.org/providers/nursing-facilities/314000000x/r3yjsj",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cambridgem.com/about/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/0-256-09141-2-5.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://cipe.umd.edu/conferences/policy_exchanges/conf_papers/Papers/1051.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://taxsummaries.pwc.com/japan/individual/other-taxes",
+    "url": "https://www.aplaceformom.com/community/cambridge-manor-76023",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nber.org/system/files/working_papers/w29649/w29649.pdf",
+    "url": "https://www.wellness.com/dir/6438005/nursing-home/ct/fairfield/cambridge-manor",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://drudgereport.com/?NF=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drudgereport.com/matt.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://staging.drudgereport.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drudgereport.com/?os=___&ref=app",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drudgereport2.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://drudge.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/Employee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/employee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/employee",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.employeenavigator.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schools.nyc.gov/Employees/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kansas.gov/employee/",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -178,141 +148,54 @@
   {
    "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） site:note.com",
    "results": [
-    "https://chester-tax.com/academy/blog/hyouka/employee-2277",
-    "https://www.ht-tax.or.jp/navi/determine-company-size",
-    "https://stgy-souzoku.com/company-size-judgment/",
-    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
-    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
-    "https://suztax.com/index.php?kabu016",
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/kaiji_20180330.pdf",
-    "https://www.hiromichi-tax.com/number-of-employees/",
-    "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
-    "https://www.zhihu.com/question/2054839573465895193"
+    "https://techcommunity.microsoft.com/category/Azure",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 21
+   "n_hits": 20
   },
   {
    "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） note",
    "results": [
-    "https://chester-tax.com/academy/blog/hyouka/employee-2277",
-    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
-    "https://www.ht-tax.or.jp/navi/determine-company-size",
-    "https://www.agile-firm.com/post/company-size-classification",
-    "https://stgy-souzoku.com/company-size-judgment/",
-    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
-    "https://suztax.com/index.php?kabu016",
-    "https://www.hrpro.co.jp/series_detail.php?t_no=2808",
-    "https://tax.excelike.co.jp/media/c0101/",
-    "https://en.wikipedia.org/wiki/Tom's_Hardware"
+    "https://cambridgem.com/",
+    "https://www.nursinghomedatabase.com/snf/075323",
+    "https://npir.org/providers/nursing-facilities/314000000x/r3yjsj",
+    "https://cambridgem.com/about/",
+    "https://www.aplaceformom.com/community/cambridge-manor-76023",
+    "https://www.wellness.com/dir/6438005/nursing-home/ct/fairfield/cambridge-manor",
+    "https://seniors.fyi/skilled-nursing-facilities/connecticut/fairfield/cambridge-manor-76684",
+    "https://npino.com/nursing-home/1639237555-cambridge-manor-of-fairfield-llc/",
+    "https://www.medicarelist.com/nursing-home/cambridge-health-and-rehabilitation-center-fairfield-ct/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 29
+   "n_hits": 9
   },
   {
    "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） やり方",
    "results": [
-    "https://chester-tax.com/academy/blog/hyouka/employee-2277",
-    "https://www.ht-tax.or.jp/navi/determine-company-size",
-    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
-    "https://stgy-souzoku.com/company-size-judgment/",
-    "https://suztax.com/index.php?kabu016",
-    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/kaiji_20180330.pdf",
-    "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
-    "https://www.hiromichi-tax.com/number-of-employees/",
-    "https://nypost.com/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
-  },
-  {
-   "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） 事例",
-   "results": [
-    "https://chester-tax.com/academy/blog/hyouka/employee-2277",
-    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
-    "https://www.ht-tax.or.jp/navi/determine-company-size",
-    "https://www.agile-firm.com/post/company-size-classification",
-    "https://stgy-souzoku.com/company-size-judgment/",
-    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
-    "https://suztax.com/index.php?kabu016",
-    "https://www.hrpro.co.jp/series_detail.php?t_no=2808",
-    "https://tax.excelike.co.jp/media/c0101/",
-    "https://kalshi.com/matchups/nba/clippers-vs-lakers"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 31
-  },
-  {
-   "query": "employee count definitions Japan tax valuation pension insured statistics comparison",
-   "results": [
-    "https://www.ici.org/system/files/2021-12/21_bro_japanese_retirement.pdf",
-    "https://cri.georgetown.edu/countries/japan/",
-    "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/0-256-09141-2-5.pdf",
-    "https://cipe.umd.edu/conferences/policy_exchanges/conf_papers/Papers/1051.pdf",
-    "https://taxsummaries.pwc.com/japan/individual/other-taxes",
-    "https://www.nber.org/system/files/working_papers/w29649/w29649.pdf",
-    "https://www.teamed.global/country-hiring-guides/japan/tax-and-payroll",
-    "https://www.mofa.go.jp/j_info/japan/socsec/maruo/maruo_5.html",
-    "https://www.ssa.gov/policy/docs/ssb/v76n1/v76n1p27.html",
-    "https://www.merriam-webster.com/dictionary/employee"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
-  },
-  {
-   "query": "site:note.com 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）",
-   "results": [
-    "https://note.com/konkon4192/n/nc04b0ed3a10f",
-    "https://note.com/dakudhigura/n/n3acefff018cf",
-    "https://www.papedis.ch/media/datasheets/776720.pdf",
-    "https://www.papedis.ch/media/datasheets/Datenblatt_Wave_CH_EN.pdf",
-    "https://www.papedis.ch/media/datasheets/Datenblatt_Breeze_CH_EN.pdf",
-    "https://www.papedis.ch/media/datasheets/Datenblatt_Ray_CH_EN.pdf",
-    "https://www.papedis.ch/media/datasheets/Datenblatt_Larimar_CH_EN.pdf",
-    "https://www.papedis.ch/media/datasheets/300816_D.pdf",
-    "https://www.papedis.ch/media/datasheets/455013_D.pdf",
-    "https://www.denisonforum.org/daily-article/looking-back-on-a-world-i-dont-remember/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
-  },
-  {
-   "query": "site:x.com 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）",
-   "results": [
-    "https://support.google.com/youtube/threads?hl=en",
-    "https://support.google.com/youtube/answer/7650329?hl=en",
-    "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
-    "https://www.youtube.com/",
-    "https://support.google.com/youtube/answer/6361049?hl=en",
-    "https://obsproject.com/forum/resources/youtube-chat-transparent-background-solely-css.486/",
-    "https://support.google.com/youtube/answer/55756?hl=en",
-    "https://support.google.com/youtube/answer/6308278?hl=en&co=GENIE.Platform=Desktop",
-    "https://support.google.com/youtube/?hl=no",
-    "https://support.google.com/youtube/answer/7361503?hl=en&co=GENIE.Platform=Android"
+    "https://drudgereport.com/?NF=1",
+    "https://www.drudgereport.com/matt.htm",
+    "https://staging.drudgereport.com/",
+    "https://www.drudgereport.com/?os=___&ref=app",
+    "https://www.drudgereport2.com/",
+    "https://drudge.com/",
+    "https://drudge-report.net/",
+    "https://drudge.com/weblog",
+    "https://staging.drudgereport.com/quake.htm",
+    "https://drudgereport.vercel.app/"
    ],
    "engines": [
     "ddgs:bing"
@@ -320,114 +203,176 @@
    "n_hits": 10
   },
   {
-   "query": "site:linkedin.com 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）",
+   "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） 事例",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "employee count definitions Japan tax valuation pension insured statistics comparison",
    "results": [
-    "https://www.zillow.com/",
-    "https://www.reddit.com/r/RealEstate/comments/4y0qa1/your_opinions_on_zillow/",
-    "https://www.chegg.com/homework-help/questions-and-answers/116-lab-input-formatted-output-house-real-estate-summary-sites-like-zillow-get-input-house-q107378236",
-    "https://www.reddit.com/r/RealEstate/comments/k274yt/are_all_houses_on_sale_posted_on_zillow/",
-    "https://www.reddit.com/r/RealEstate/comments/y3snsf/places_to_look_other_than_zillow/",
-    "https://www.reddit.com/r/NYCapartments/comments/1bz7w53/why_does_zillow_seem_to_have_more_apartments_than/",
-    "https://www.yellowbullet.com/threads/ls2-oil-pressure-intermittently-low.592283/",
-    "https://www.yellowbullet.com/threads/3-speed-th400-vs-powerglide-vs-2-speed-th400-big-tire-and-heavy.1553410/",
-    "https://www.reddit.com/r/RealEstate/comments/u3g2f3/based_on_your_experience_how_accurate_is_zillows/",
-    "https://www.reddit.com/r/realestateinvesting/comments/z78qvb/zillow_background_check_tale_of_caution_do_not_use/"
+    "https://simple.wikipedia.org/wiki/Employee",
+    "https://dictionary.cambridge.org/dictionary/english/employee",
+    "https://www.merriam-webster.com/dictionary/employee",
+    "https://www.employeenavigator.com/",
+    "https://www.schools.nyc.gov/Employees/",
+    "https://www.kansas.gov/employee/",
+    "https://dictionary.cambridge.org/us/dictionary/english/employee",
+    "https://www.thefreedictionary.com/employee",
+    "https://www.merriam-webster.com/thesaurus/employee",
+    "https://unifiedportal-mem.epfindia.gov.in/memberinterface/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）",
+   "results": [
+    "https://www.dell.com/en-us",
+    "https://d.comenity.net/ac/dellpay/public/home",
+    "https://www.dell.com/support/home/en-us",
+    "https://outlet.us.dell.com/GDOOnline/Online/InventorySearch?c=us&l=en&cs=28&s=dfb&brandid=2801",
+    "https://www.dell.org/",
+    "https://www.dell.com/support/home/en-us?app=drivers",
+    "https://industryresources.dell.com/",
+    "https://www.dellrefurbished.com/",
+    "https://democenter.dell.com/",
+    "https://mfm.dell.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）",
+   "results": [
+    "https://en.wikipedia.org/wiki/Uri_Geller",
+    "https://en.wikipedia.org/wiki/The_Truth_About_Uri_Geller",
+    "https://de.wikipedia.org/wiki/Uri_Geller",
+    "https://es.wikipedia.org/wiki/Uri_Geller",
+    "https://www.dailymail.com/news/article-16347203/Uri-Geller.html",
+    "https://urigeller.com/",
+    "https://magiciansmag.com/uri-geller-biography/",
+    "https://www.facebook.com/theurigeller/",
+    "https://urigeller.com/about-uri/",
+    "https://www.youtube.com/watch?v=zD7OgAdCObs"
    ],
    "engines": [
     "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）",
+   "results": [
+    "http://ashokaglobal.com.sg/",
+    "https://comparebroker.io/best-brokers/best-trading-gold-brokers-singapore",
+    "https://www.goldsilvercentral.com.sg/",
+    "https://www.indigopreciousmetals.com/news/where-to-buy-gold-bars-in-singapore-a-2026-buyers-checklist",
+    "https://goldexchange.sg/",
+    "https://www.singaporegold.com/",
+    "https://goldsilvertrading-sg.com/",
+    "https://www.singaporegold.com/buy-gold/",
+    "https://bullionking.sg/",
+    "https://bigbullionsg.com/"
+   ],
+   "engines": [
+    "ddgs:google"
    ],
    "n_hits": 10
   },
   {
    "query": "site:facebook.com 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）",
    "results": [
-    "https://www.amazon.com/-/es/",
-    "https://hiring.amazon.com/",
-    "https://www.amazon.com/",
-    "https://sell.amazon.com/tools/seller-central",
-    "https://read.amazon.com/landing",
-    "https://business.amazon.com/en/login",
-    "https://vendorcentral.amazon.com/",
-    "https://amc.amazon.com/",
-    "https://selection.amazon.com/sign-in?redirect_to=/&mons_redirect=sign_in",
-    "https://pharmacy.amazon.com/"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） note 社長",
-   "results": [
-    "https://chester-tax.com/academy/blog/hyouka/employee-2277",
-    "https://www.ht-tax.or.jp/navi/determine-company-size",
-    "https://stgy-souzoku.com/company-size-judgment/",
-    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
-    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
-    "https://suztax.com/index.php?kabu016",
-    "https://www.hiromichi-tax.com/number-of-employees/",
-    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/kaiji_20180330.pdf",
-    "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
-    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
-  },
-  {
-   "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） X 投稿",
-   "results": [
-    "https://chester-tax.com/academy/blog/hyouka/employee-2277",
-    "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm",
-    "https://www.ht-tax.or.jp/navi/determine-company-size",
-    "https://www.agile-firm.com/post/company-size-classification",
-    "https://stgy-souzoku.com/company-size-judgment/",
-    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
-    "https://suztax.com/index.php?kabu016",
-    "https://www.hrpro.co.jp/series_detail.php?t_no=2808",
-    "https://tax.excelike.co.jp/media/c0101/",
-    "https://en.wikipedia.org/wiki/Chained_Soldier"
+    "https://outlet.us.dell.com/GDOOnline/Online/InventorySearch?c=us&l=en&cs=28&s=dfb&brandid=2801",
+    "https://www.dell.com/support/home/en-my/quicktest",
+    "https://recycling.dell.com/_Content/en-GB/",
+    "https://channel.dell.com/spl/products/",
+    "https://learning.dell.com/content/dell/en-us/home.html",
+    "https://www.dell.com/en-my/shop/deals/dc",
+    "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/pages/locations/?mode=location",
+    "https://learning.dell.com/content/dell/en-us/home/my-training.html/",
+    "https://democenter.dell.com/",
+    "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/pages/internships"
    ],
    "engines": [
     "ddgs:bing",
     "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 31
+   "n_hits": 30
+  },
+  {
+   "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） note 社長",
+   "results": [
+    "https://www.bhg.com/how-to-clean-a-wool-rug-7369334",
+    "https://www.marthastewart.com/how-to-clean-a-wool-rug-8716656",
+    "https://www.thisoldhouse.com/cleaning/how-to-clean-a-wool-rug",
+    "https://www.thespruce.com/how-to-spot-clean-rugs-using-household-staples-11841689",
+    "https://sprucebath.com/how-to-spot-clean-a-rug/",
+    "https://www.thespruce.com/how-to-clean-a-wool-rug-4177780",
+    "https://www.bissell.com/en-us/blog/how-to-clean-a-wool-area-rug/",
+    "https://sprucebath.com/how-to-clean-wool-rug/",
+    "https://www.bhg.com/homekeeping/house-cleaning/tips/how-to-clean-area-rugs/",
+    "https://www.rugknots.com/blogs/rug-care/how-to-clean-a-wool-rug"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111） X 投稿",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
   },
   {
    "query": "employee count definitions Japan tax valuation pension insured statistics comparison site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/latinometrics_chile-now-holds-more-pension-money-activity-7513958579507216385-95b9",
-    "https://www.linkedin.com/posts/proalexmwangi_top-10-best-performing-guaranteed-pension-activity-7451842105364082688-uPnG",
-    "https://ca.linkedin.com/in/doug-chandler-33aa1943",
-    "https://www.linkedin.com/top-content/career/salary-research-for-job-seekers/evaluating-job-offers-based-on-salary-and-benefits/",
-    "https://www.linkedin.com/in/pollacklarry",
-    "https://uk.linkedin.com/company/puntersouthall",
-    "https://www.linkedin.com/top-content/finance/investment-portfolio-tips/improving-pension-investment-returns/",
-    "https://au.linkedin.com/in/grace-raneses-222867109",
-    "https://www.linkedin.com/top-content/finance/personal-financial-wellness/reasons-to-contribute-to-a-401k-plan/",
-    "https://www.linkedin.com/pulse/how-calculate-total-compensation-packages-ubmwc"
+    "https://simple.wikipedia.org/wiki/Employee",
+    "https://dictionary.cambridge.org/dictionary/english/employee",
+    "https://www.merriam-webster.com/dictionary/employee",
+    "https://www.employeenavigator.com/",
+    "https://www.schools.nyc.gov/Employees/",
+    "https://www.kansas.gov/employee/",
+    "https://dictionary.cambridge.org/us/dictionary/english/employee",
+    "https://www.thefreedictionary.com/employee",
+    "https://www.merriam-webster.com/thesaurus/employee",
+    "https://unifiedportal-mem.epfindia.gov.in/memberinterface/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 10
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
-  "実例": "記載なし（読んだ30頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ24頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ24頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ24頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ24頁・検索12回）",
+  "実例": "記載なし（読んだ24頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T19:49:56.865367+00:00"
 }

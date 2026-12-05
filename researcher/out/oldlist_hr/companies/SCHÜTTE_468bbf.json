@@ -1,0 +1,377 @@
+{
+ "name": "SCHÜTTE",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-05T17:02:59.636066+00:00",
+ "official_url": "https://www.schuette.de/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "High-Productivity Multi-Spindle Lathes & Precision Grinding Machines",
+    "url": "https://www.schuette.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Customised machine tools for maximum efficiency, precision, and lasting value. Made in Germany: For over 140 years, we have been successfully manufacturing machine tools at our headquarters in Cologne – in operation worldwide.",
+    "url": "https://www.schuette.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Schütte grinding machines are a worthwhile investment in the future of your company, as they are characterized by the highest precision, enormous flexibility, and lasting value retention.",
+    "url": "https://www.schuette.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Process Reliability and Efficiency at the Highest Level",
+    "url": "https://www.schuette.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "The long-term success of our company is based on our employees: their qualifications, motivation, and enthusiasm for our highly complex products secure our future. Help us develop world-leading solutions.",
+    "url": "https://www.schuette.de/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Customised machine tools for maximum efficiency, precision, and lasting value. Made in Germany: For over 140 years, we have been successfully manufacturing machine tools at our headquarters in Cologne – in operation worldwide.",
+    "url": "https://www.schuette.de/en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The long-term success of our company is based on our employees: their qualifications, motivation, and enthusiasm for our highly complex products secure our future. Help us develop world-leading solutions.",
+    "url": "https://www.schuette.de/en",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.schuette.de/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.architecturaldigest.com/about/ad-pro-directory-application-instructions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.architecturaldigest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archive.architecturaldigest.com/issue/20260301",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://archive.architecturaldigest.com/issue/20251001",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://antoniospizza.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antoniospizza.net/pizza-styles-&-crusts",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://antoniospizza.net/antonios-chevrolet-blvd-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antoniospizza.net/middleburg-heights",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jlaforums.com/viewforum.php?f=192",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jlaforums.com/viewtopic.php?t=316724571",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jlaforums.com/viewtopic.php?t=2058305",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jlaforums.com/viewforum.php?f=253&start=3200",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://connect.phantom.app/login/start",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amazon.com/light-bulbs/b?node=322525011",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/led-bulbs/b?node=2314207011",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.homedepot.com/b/Lighting-Light-Bulbs/N-5yc1vZbmbu",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.lightbulbs.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SCHÜTTE 日本 導入",
+   "results": [
+    "https://www.architecturaldigest.com/about/ad-pro-directory-application-instructions",
+    "https://www.architecturaldigest.com/",
+    "https://archive.architecturaldigest.com/issue/20260301",
+    "https://archive.architecturaldigest.com/issue/20251001",
+    "https://www.architecturaldigest.com/story/tablet-digital-edition",
+    "https://www.architecturaldigest.com/gallery/interior-designer-living-rooms-slideshow",
+    "https://www.architecturaldigest.com/contact",
+    "https://www.architecturaldigest.com/story/ad100-2025-debuts",
+    "https://www.architecturaldigest.com/story/senior-citizens-how-we-live",
+    "https://www.architecturaldigest.com/story/ralph-lauren-reflects-on-the-meaning-of-home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SCHÜTTE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://antoniospizza.net/",
+    "https://antoniospizza.net/pizza-styles-&-crusts",
+    "https://antoniospizza.net/antonios-chevrolet-blvd-1",
+    "https://antoniospizza.net/middleburg-heights",
+    "https://antoniospizza.net/solon",
+    "https://antoniospizza.net/parma-chevy-blvd-1",
+    "https://antoniospizza.net/email-club",
+    "https://antoniospizza.net/promo",
+    "https://antoniospizza.net/westlake",
+    "https://antoniospizza.net/north-royalton-1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SCHÜTTE Japan",
+   "results": [
+    "http://www.jlaforums.com/viewforum.php?f=192",
+    "http://www.jlaforums.com/viewtopic.php?t=316724571",
+    "http://www.jlaforums.com/viewtopic.php?t=2058305",
+    "http://www.jlaforums.com/viewforum.php?f=253&start=3200",
+    "http://www.jlaforums.com/viewforum.php?f=418",
+    "http://www.jlaforums.com/viewrecent.php?start=1265250",
+    "http://www.jlaforums.com/viewforum.php?f=255",
+    "http://www.jlaforums.com/viewforum.php?f=310",
+    "http://www.jlaforums.com/viewforum.php?f=585",
+    "http://www.jlaforums.com/viewforum.php?f=242"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "SCHÜTTE manufacturing customer case study",
+   "results": [
+    "https://connect.phantom.app/login/start"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "SCHÜTTE white label OR reseller OR partner program",
+   "results": [
+    "https://www.amazon.com/light-bulbs/b?node=322525011",
+    "https://www.amazon.com/led-bulbs/b?node=2314207011",
+    "https://www.homedepot.com/b/Lighting-Light-Bulbs/N-5yc1vZbmbu",
+    "https://www.lightbulbs.com/",
+    "https://currentcost.org/light-bulb-cost-price-ranges-u-s-buyers/",
+    "https://www.walmart.com/cp/light-bulbs/1228347",
+    "https://www.acehardware.com/departments/lighting-and-electrical/light-bulbs",
+    "https://inspectorgadget.fandom.com/wiki/Volcano_Island",
+    "https://www.youtube.com/watch?v=9G5imYdnSEk",
+    "https://www.youtube.com/watch?v=5Bc5-AsKJ_k"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SCHÜTTE founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SCHÜTTE",
+   "results": [
+    "https://docs.google.com/?hl=en",
+    "https://docs.google.com/document/d/1hNOLvYKQunyFF6_AzefwtO7Si_8F0uLHOnL1yRL2fAY/edit",
+    "https://app.docs.google.com/",
+    "https://docs.google.com/document/create?hl=id",
+    "https://docs.google.com/spreadsheets/u/0/?ths=true",
+    "https://docs.google.com/document/d/19B-yXT9h9A1hXPugvvmo_X2esoLNWJU5ycqK6Fr65gA/edit",
+    "https://docs.google.com/document/u/0/?hl=pl",
+    "https://docs.google.com/document/d/1MZ7Vqub8LrD5kvRaU1fsf_i4DvVG2ea7VHebIGdQong/edit",
+    "https://docs.google.com/document/u/1/",
+    "https://docs.google.com/templates?category=21&sort=rating&view=public"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com SCHÜTTE",
+   "results": [
+    "https://www.xbox.com/",
+    "https://stackoverflow.com/questions/9936272/using-xbox-360-kinect-with-kinect-for-windows-sdk",
+    "https://stackoverflow.com/questions/28077901/kinect-2-0-for-xbox-one-to-pc-usb-3-0-keeps-disconnecting",
+    "https://stackoverflow.com/questions/39218932/memorymanager-appmemoryusagelimitchanging-event-is-not-firing-in-xbox-uwp",
+    "http://www.jlaforums.com/viewtopic.php?t=26612666",
+    "http://www.jlaforums.com/viewtopic.php?t=7104065",
+    "https://stackoverflow.com/questions/43037348/accessing-raw-gamer-profile-picture",
+    "https://stackoverflow.com/questions/51853445/how-to-send-requests-to-xbox-live-restful-api",
+    "https://stackoverflow.com/questions/63825400/how-to-enable-xbox-one-developer-mode-activation",
+    "https://stackoverflow.com/questions/52088857/i-need-some-help-to-understand-usb-game-controllers-hid-devices"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com SCHÜTTE",
+   "results": [
+    "https://www.reddit.com/r/PokemonTCG/comments/17aych4/have_you_ever_bought_pokémon_cards_off_of_amazon/",
+    "https://www.reddit.com/r/buildapc/comments/w2zf40/is_it_safe_to_buy_a_gpu_from_amazon/",
+    "https://www.reddit.com/r/amazon/comments/4y3voj/returning_amazon_shoes_worn_for_4_hours/",
+    "https://www.reddit.com/r/AmazonAU/",
+    "https://www.reddit.com/r/funny/comments/1n70k0/review_on_amazon_of_veet_hair_removal_cream/",
+    "https://www.reddit.com/r/amazon/comments/6f4wqy/lpt_when_searching_for_items_paste/",
+    "https://www.reddit.com/r/amazon/comments/4p4rxa/unknown_gift_card_applied_to_my_account/",
+    "https://www.reddit.com/r/AmazonMusic/comments/yszabd/how_do_i_play_an_album_in_order_on_amazon_prime/",
+    "https://www.reddit.com/r/amazonemployees/",
+    "https://www.reddit.com/r/2007scape/comments/8yvq9d/can_i_use_the_amazon_fire_hd_tablet_for_osrs/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com SCHÜTTE",
+   "results": [
+    "https://support.google.com/youtube/threads?hl=en",
+    "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform=Desktop",
+    "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+    "https://support.google.com/youtube/answer/9891124?hl=en&co=GENIE.Platform=Android",
+    "https://support.google.com/youtube/?hl=pt",
+    "https://www.youtube.com/",
+    "https://support.google.com/youtube/answer/6361049?hl=en",
+    "https://support.google.com/youtube/answer/12014038?hl=en-GB",
+    "https://obsproject.com/tr",
+    "https://support.google.com/youtube/answer/3227660?hl=en&co=GENIE.Platform=Android"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "SCHÜTTE note 社長",
+   "results": [
+    "https://matrix.leeclerk.org/",
+    "https://www.leeclerk.org/",
+    "https://www.leeclerk.org/departments/courts/court-case-records",
+    "https://or.leeclerk.org/LandMarkWeb/FraudAlert",
+    "https://www.leeclerk.org/departments/official-records-services/passports",
+    "https://www.leeclerk.org/departments/official-records-services/search-official-records",
+    "https://www.leeclerk.org/departments/courts/guardianship",
+    "https://www.leeclerk.org/departments/courts/property-sales/tax-deed-sales/tax-deed-reports",
+    "https://www.leeclerk.org/departments/courts/domestic-violence-injunction-for-protection",
+    "https://www.leeclerk.org/departments/official-records-services/property-records"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "SCHÜTTE X 投稿",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/Amazon_(company)",
+    "https://www.amazon.com/",
+    "https://www.amazon.com/stores/Homepage/page/1C97BE5A-7354-49E3-828D-1A49B8513E5E",
+    "https://amc.amazon.com/",
+    "https://music.amazon.com/",
+    "https://pharmacy.amazon.com/",
+    "https://hiring.amazon.com/",
+    "https://www.amazon.jobs/",
+    "https://hiring.amazon.com/locations",
+    "https://www.facebook.com/Amazon/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

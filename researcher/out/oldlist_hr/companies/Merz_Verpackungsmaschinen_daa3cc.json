@@ -1,0 +1,573 @@
+{
+ "name": "Merz Verpackungsmaschinen",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T16:53:38.271346+00:00",
+ "official_url": "https://merz-system.de/kontakt/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "management & Marketing",
+    "url": "https://merz-system.de/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing & Qualitätsmanagement",
+    "url": "https://merz-system.de/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging is a part of everyday life. Just think about the thousands of products you see when you shop at the store. From food and beverage to pharmaceutical and personal care products, almost every item relies on sealed packaging to protect product quality and maintain consistency from production to purchase by the customer.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "While many consumers don’t think twice about what choices went into the design and how it got to them, manufacturers do. For machine builder Merz, developing efficient and reliable systems capable of high-volume of product is the focus behind each design.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "is an engineering company based in Lich, Germany, that’s well known for its high-quality, reliable packaging machinery. Founded in 1971, the company designs high-speed packaging systems and manages the entire machine-building process from engineering and manufacturing to sales.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Their versatile machines produce high-speed stick packs and multi-sided sealed bags for applications in the cosmetic, tobacco, food, and chemical industries.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers rely on packaging machines to maintain production speed and product quality. For the machine builder, like Merz, that means consistently designing and delivering systems that can operate in demanding environments and deliver consistent output.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Many of these machines must coordinate high-speed processes such as feeding, sealing, cutting, and material handling while maintaining repeatable performance with minimal error. A single poorly coordinated axis can create downstream defects, machine stops, or quality failures at full speed.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "To achieve this level of precision, Merz partnered with KEB for a high-performance drive and control solution. The system provides the synchronized motion and rapid communication necessary for the SB18-2T snus packaging and SBL50-2 stick pack machines, ensuring reliable operation within a compact control cabinet footprint.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "As the central coordinator of the entire machine, this controller handles PROFINET communication, machine control, HMI, and motion control with cyclical positioning.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "These book-like servo drives are designed for side-by-side mounting to maximize cabinet space. They deliver the high dynamic performance necessary for precise, high-speed motion axes.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineered for seamless integration with S6 drives, these motors ensure accurate torque delivery and consistent positioning repeatability even at full production speeds.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Merz systems are engineered for versatility, adapting easily to different packaging needs. Most machine builds feature a core architecture of servo drives, matching motors, and an automation controller to maintain high precision across various applications.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": ", a fully automatic vertical form-fill-seal (VFFS) system engineered for high-efficiency production of small tubular bags, commonly known as stick packs.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "KEB COMBIVIS programming software and KEB servo motors inside a packaging machine",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Processing a wide range of materials from flat film reels, it follows a precise sequence: unwinding the film, forming it into a tube, creating a longitudinal seal, dosing the product, applying transverse seals, and cutting individual stick packs to length. Two lanes are integrated within a single compact housing, maximizing throughput while keeping the machine footprint small.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "The second featured machine is the SBL50-2, a VFFS machine built specifically for stick pack production and tailored for high-precision applications in pharmaceuticals, cosmetics, and food.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "“The C6 Smart handles communication via Profinet and enables machine control and operation. Above all, however, our C6 controller is responsible for motion control and cyclical positioning in Merz packaging machines. For example, in the SBL50-2 stick pack machine,” says Artur Albring, sales engineer at KEB.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "By integrating KEB controllers, servo drives, motors, and remote access hardware as a unified ecosystem from the initial blueprint, Merz engineers achieve a remarkable output of sachets per minute and maintain consistent reliability for customers worldwide.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MERZ Verpackungsmaschinen | Stickpack & Sachet & Pouche — Seine Anfänge bei MERZ machte er in der Endmontage und im Außendienst, später war er als stellvertretender Montageleiter und in der Pneumatik-Projektierung tätig.",
+    "url": "https://merz-system.de/",
+    "pass": 3
+   },
+   {
+    "quote": "MERZ Verpackungsmaschinen | Stickpack & Sachet & Pouche — MERZ entwickelt und produziert seit über 50 Jahren Stickpack-, Sachet- Pouch- und Sondermaschinen. Individuelle Verpackungslösungen Made in Germany.",
+    "url": "https://merz-system.de/",
+    "pass": 3
+   },
+   {
+    "quote": "MERZ Verpackungsmaschinen | Stickpack & Sachet & Pouche — MERZ Maschinen produzieren in über 50 Ländern weltweit! Seit über 50 Jahren entwickeln und produzieren wir Stickpack-Maschinen, 3- oder 4-Siegelrandbeutel-Maschinen sowie Sondermaschinen in diesem Bereich.",
+    "url": "https://merz-system.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Merz Verpackungsmaschinen 2026 Company Profile: Valuation ...Merz Verpackungsmaschinen - Overview, News & Similar ...merz merz Revenue, Funding & Valuation - prospeo.ioMERZ 2026 Company Profile: Valuation, Investors, Acquisition ...Merz Group Revenue, Funding & ValuationMerz Verpackungsmaschinen GmbH, Lich, Germany - North DataMerz packaging machines - Crunchbase Company Profile & Funding — Inform",
+    "url": "https://pitchbook.com/profiles/company/489426-04",
+    "pass": 3
+   },
+   {
+    "quote": "Merz Verpackungsmaschinen - Overview, News & Similar ... — View Merz Verpackungsmaschinen (www.merz-system.de) location in Hessen, Germany , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/merz-verpackungsmaschinen-gmbh/535516793",
+    "pass": 3
+   },
+   {
+    "quote": "merz merz Revenue, Funding & Valuation - prospeo.ioMERZ 2026 Company Profile: Valuation, Investors, Acquisition ...Merz Group Revenue, Funding & ValuationMerz Verpackungsmaschinen GmbH, Lich, Germany - North DataMerz packaging machines - Crunchbase Company Profile & Funding — What are the revenues of merz merz? merz merz generates an estimated annual revenue of $19,677,650. This revenue figure ref",
+    "url": "https://prospeo.io/c/merz-merz-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Merz Group Revenue, Funding & ValuationMerz Verpackungsmaschinen GmbH, Lich, Germany - North DataMerz packaging machines - Crunchbase Company Profile & Funding — Merz Group generates an estimated annual revenue of $1,600,000,000. This revenue figure reflects the company's market position and business performance in its industry. For this company, Employees numbers are only available to our premium",
+    "url": "https://prospeo.io/c/merz-group-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "While many consumers don’t think twice about what choices went into the design and how it got to them, manufacturers do. For machine builder Merz, developing efficient and reliable systems capable of high-volume of product is the focus behind each design.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "is an engineering company based in Lich, Germany, that’s well known for its high-quality, reliable packaging machinery. Founded in 1971, the company designs high-speed packaging systems and manages the entire machine-building process from engineering and manufacturing to sales.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers rely on packaging machines to maintain production speed and product quality. For the machine builder, like Merz, that means consistently designing and delivering systems that can operate in demanding environments and deliver consistent output.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "This case study isn’t just about hardware; it’s about a 20-year partnership. The Merz machines demonstrate the power of treating drive architecture as a fundamental design input rather than a secondary consideration.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   },
+   {
+    "quote": "Connect with us today to learn more about our industrial automation solutions and how to commission them for your application.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Packaging is a part of everyday life. Just think about the thousands of products you see when you shop at the store. From food and beverage to pharmaceutical and personal care products, almost every item relies on sealed packaging to protect product quality and maintain consistency from production to purchase by the customer.",
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Merz Verpackungsmaschinen GmbH - LinkedIn Merz Verpackungsmaschinen GmbH is a machinery company based out of Lich, Hesse, Germany. We are experts in finding your packaging solution for Sachets, Sticks and SNUS !",
+    "url": "https://www.linkedin.com/company/merz-verpackungsmaschinen-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Holger Merz – Unternehmensinhaber Merz Verpackungsmaschinen ...Till Heidhoff – Merz Verpackungsmaschinen GmbH | LinkedInMERZ Maschinenfabrik GmbH - LinkedInCreams, tablets or tobacco: the list of products that are ...Merz Verpackungsmaschinen Jobs in Worldwide (30,000+ Open ...Merz Verpackungsmaschinen GmbH | 46 likes | LinkedIn Unternehmensinhaber Merz Verpackungsmaschinen GmbH · Berufserfahrung:",
+    "url": "https://de.linkedin.com/in/holger-merz-70603833",
+    "pass": 3
+   },
+   {
+    "quote": "Till Heidhoff – Merz Verpackungsmaschinen GmbH | LinkedInMERZ Maschinenfabrik GmbH - LinkedInCreams, tablets or tobacco: the list of products that are ...Merz Verpackungsmaschinen Jobs in Worldwide (30,000+ Open ...Merz Verpackungsmaschinen GmbH | 46 likes | LinkedIn Berufserfahrung: Merz Verpackungsmaschinen GmbH · Ort: Lich · 471 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Till Heidhoff",
+    "url": "https://de.linkedin.com/in/till-heidhoff-792a051b6",
+    "pass": 3
+   },
+   {
+    "quote": "Holger Merz – Unternehmensinhaber Merz Verpackungsmaschinen ...Holger Merz - Manager-Profil | CompanyHouseVerpackungstechnologie: Innovation nach Maß | wirtschaftsforum.deMerz Group Appoints Florian Jehle as Chief Executive Officer Unternehmensinhaber Merz Verpackungsmaschinen GmbH · Berufserfahrung: Merz Verpackungsmaschinen GmbH · Standort: Frankfurt/Rhein-Main · 59 Kontakte auf LinkedIn. Sehen ",
+    "url": "https://de.linkedin.com/in/holger-merz-70603833",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Merz Verpackungsmaschinen GmbH | Lich - Facebook Sep 3, 2026 · Besuche uns auf der Perspektive in Lich und entdecke spannende Ausbildungsangebote bei Merz Verpackungsmaschinen! 🌟📦 Unsere Experten sind vor Ort, um dir Einblicke in die Welt der Verpackungstechnik zu geben und all deine Fragen zu beantworten.",
+    "url": "https://www.facebook.com/p/Merz-Verpackungsmaschinen-GmbH-100041338614247/",
+    "pass": 3
+   },
+   {
+    "quote": "Merz Verpackungsmaschinen GmbH - Facebook Merz Verpackungsmaschinen GmbH Jan 28 🌟 Die Firma Merz ist stolz darauf, bei der CHANCE 2025 in Gießen dabei zu sein! 🌟 Besucht uns an unserem Stand und entdeckt spannende Möglichkeiten für eure Zukunft. Erfahrt aus erster Hand, welche innovativen Lösungen und Produkte Merz bietet und wie ihr Teil unseres Teams werden könnt.",
+    "url": "https://www.facebook.com/pages/Merz-Verpackungsmaschinen-GmbH/113636267215735/",
+    "pass": 3
+   },
+   {
+    "quote": "Merz Verpackungsmaschinen GmbH | Lich - Facebook Merz Verpackungsmaschinen GmbH, Lich. 239 likes · 1 was here. Wir sind die Adresse für individuelle, kundenspezifische Verpackungs- und Sondermaschinen....",
+    "url": "https://www.facebook.com/100041338614247/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Merz Verpackungsmaschinen GmbH - Facebook Merz Verpackungsmaschinen GmbH",
+    "url": "https://www.facebook.com/Merz-Verpackungsmaschinen-GmbH-103030675938208/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://merz-system.de/kontakt/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://willcorpjp.com/詳細ページ/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merz-schaltgeraete.de/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merz.com/our-businesses/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.melzermaschinenbau.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merz-mf.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merz-schaltgeraete.de/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/avionos/case-study/merz-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/489426-04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/merz-verpackungsmaschinen-gmbh/535516793",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/merz-merz-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/543540-88",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/merz-verpackungsmaschinen-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/holger-merz-70603833",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/till-heidhoff-792a051b6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Merz-Verpackungsmaschinen-GmbH-100041338614247/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Merz-Verpackungsmaschinen-GmbH/113636267215735/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100041338614247/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Merz-Verpackungsmaschinen-GmbH-103030675938208/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/holger-merz-70603833",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Merz Verpackungsmaschinen 日本 導入",
+   "results": [
+    "https://merz-system.de/en/",
+    "https://merz-system.de/",
+    "https://willcorpjp.com/詳細ページ/",
+    "https://www.merz-schaltgeraete.de/ja/",
+    "https://www.yusaki.jp/_Merz-製品販売_日本-2102",
+    "https://www.merz-mf.de/",
+    "https://patent-i.com/report/ep/applicant/0075041/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merz Verpackungsmaschinen 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://merz-system.de/",
+    "https://www.merz.com/our-businesses/",
+    "https://www.melzermaschinenbau.de/en/",
+    "https://www.marchesini.com/",
+    "https://www.p-nakazawa.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://itwmeurer.com/?lang=en",
+    "https://www.grepack.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Merz Verpackungsmaschinen Japan",
+   "results": [
+    "https://merz-system.de/",
+    "https://merz-system.de/en/",
+    "https://www.merz-mf.de/",
+    "https://www.merz-schaltgeraete.de/ja/",
+    "https://www.merz.com/about-merz/business-units/",
+    "https://www.interpack.com/vis/v1/en/exhprofiles/C3rvtrBhQWe28RkPyc9oJw/details/contact=J5DxYCuUTu6zSC1rou1boQ",
+    "https://www.interpack.com/vis/v1/en/exhprofiles/C3rvtrBhQWe28RkPyc9oJw/details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merz Verpackungsmaschinen manufacturing customer case study",
+   "results": [
+    "https://merz-system.de/en/",
+    "https://merz-system.de/en/maschinen/",
+    "https://www.kebamerica.com/blog/keeping-merz-packaging-machines-moving-at-900-sachets-per-minute/",
+    "https://www.casestudies.com/company/avionos/case-study/merz-customer-case-study",
+    "https://www.trumpf.com/en_IN/solutions/success-stories/the-success-story-of-our-customer-merz-gmbh/",
+    "https://www.mum.de/-/media/mum/downloads/referenzen/mum-kundenreferenz-merz-verpackungsmaschinen-gmbh.pdf",
+    "https://www.mum.de/loesungen/referenzen/referenzdetailseite-merz-verpackungsmaschinen-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merz Verpackungsmaschinen white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merz Verpackungsmaschinen founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/489426-04",
+    "https://www.zoominfo.com/c/merz-verpackungsmaschinen-gmbh/535516793",
+    "https://prospeo.io/c/merz-merz-revenue",
+    "https://pitchbook.com/profiles/company/543540-88",
+    "https://prospeo.io/c/merz-group-revenue",
+    "https://www.northdata.com/Merz+Verpackungsmaschinen+GmbH,+Lich/Amtsgericht+Gießen+HRB+787",
+    "https://www.crunchbase.com/organization/merz-packaging-machines"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Merz Verpackungsmaschinen",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/topic/language_learning",
+    "https://note.com/kentabright",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Merz Verpackungsmaschinen",
+   "results": [
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496",
+    "https://x.com/factsaccountt/status/2120143699623436349",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/jcohenap/status/2127488579702288423",
+    "https://x.com/KatieMiller/status/2119438200930484357"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Merz Verpackungsmaschinen",
+   "results": [
+    "https://www.linkedin.com/company/merz-verpackungsmaschinen-gmbh",
+    "https://de.linkedin.com/in/holger-merz-70603833",
+    "https://de.linkedin.com/in/till-heidhoff-792a051b6",
+    "https://www.linkedin.com/company/merz-maschinenfabrik-gmbh",
+    "https://www.linkedin.com/jobs/merz-verpackungsmaschinen-jobs-worldwide",
+    "https://www.linkedin.com/posts/merz-verpackungsmaschinen-gmbh_interpack2026-packaging-automation-activity-7435238825179803651-YgmD",
+    "https://uk.linkedin.com/posts/techniksuchmaschine_900-sachets-per-minute-with-keb-system-solution-activity-7033096624125935617-oZRH"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Merz Verpackungsmaschinen",
+   "results": [
+    "https://www.facebook.com/p/Merz-Verpackungsmaschinen-GmbH-100041338614247/",
+    "https://www.facebook.com/pages/Merz-Verpackungsmaschinen-GmbH/113636267215735/",
+    "https://www.facebook.com/100041338614247/about/",
+    "https://www.facebook.com/Merz-Verpackungsmaschinen-GmbH-103030675938208/",
+    "https://www.facebook.com/pages/Merz+Verpackungsmaschinen/290602027773664/",
+    "https://www.facebook.com/100041338614247/photos/-𝐌𝐄𝐑𝐙-𝐫𝐞𝐦𝐚𝐢𝐧𝐬-𝐌𝐄𝐑𝐙-a-significant-step-is-taking-place-at-merz-verpackungsmaschin/1785632262824710/",
+    "https://www.facebook.com/100041338614247/posts/in-tiefer-trauer-nehmen-wir-abschied-von-einem-außergewöhnlichen-menschen-und-vi/1110652310322712/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Merz Verpackungsmaschinen note 社長",
+   "results": [
+    "https://merz-system.de/en/",
+    "https://merz-system.de/",
+    "https://www.merz.com/de/ueber-merz/management/",
+    "https://de.linkedin.com/in/holger-merz-70603833",
+    "https://www.companyhouse.de/p/Holger-Merz-ZRKXy4Oi8nembGCQnvfsZkhxQ00",
+    "https://www.businesswire.com/news/home/20261130757227/en/Merz-Group-Appoints-Florian-Jehle-as-Chief-Executive-Officer",
+    "https://www.wirtschaftsforum.de/merz-verpackungsmaschinen-gmbh/verpackungstechnologie-innovation-nach-mass",
+    "https://business.walmart.com/search?query=Merz+Verpackungsmaschinen+note+社長&sort=best_match&cat_id=0&stores=3081&spelling=false&ps=40",
+    "https://www.bloomberg.com/profile/company/6410575Z:GR",
+    "https://de.linkedin.com/in/tobias-merte-15419618b"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Merz Verpackungsmaschinen X 投稿",
+   "results": [
+    "https://merz-system.de/",
+    "https://merz-system.de/en/",
+    "https://www.merz-mf.de/",
+    "https://www.youtube.com/watch?v=pRzTRfgsvic",
+    "https://www.instagram.com/merzverpackungsmaschinen/",
+    "https://www.interpack.com/vis/v1/en/exhprofiles/C3rvtrBhQWe28RkPyc9oJw/details/contact=J5DxYCuUTu6zSC1rou1boQ",
+    "https://packexpo26.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=02015927"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

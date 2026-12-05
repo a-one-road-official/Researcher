@@ -1,0 +1,485 @@
+{
+ "name": "Mastercam - CNC Software, LLC",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Software / AI｜未接触",
+ "researched_at": "2026-12-05T17:24:05.229001+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mastercam | Tolland CT - FacebookMastercam cnc programmers - FacebookCNC Software/Mastercam - FacebookMastercam CNC Machining Software Interface Overview - FacebookMastercam Software Features for CNC - FacebookMastercam - Introducing Mastercam Copilot – our all-new ...Machine - CNC Software, LLC, the developer of the renowned ... Nov 25, 2026 · From Mastercam Copilot to EverPath Technology, we are",
+    "url": "https://www.facebook.com/Mastercam/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mastercam.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capa.co.jp/archives/48213",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.co.jp/product/mastercam/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.avantage.co.jp/products/cad-cam_software/introduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/MasterCAM",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.com/solutions/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/MasterCAM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.co.jp/product/mastercam/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.com/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mastercam",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mecadmfg.co.za/category/mastercam/mastercam-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mastercam/case-study/royell-manufacturing-inc-uses-mastercam-to-become-a-tier-1-manufacturer",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://signup.mastercam.com/find-a-reseller-1-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.com/contact-us/contact-sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercam.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlc-cad.com/mastercam/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/MasterCAM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cnc-software",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/mastercam-eb91",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/mastercam/frt8tpixgveqpu0bp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Mastercam/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mastercam - CNC Software, LLC",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.mastercam.com/",
+    "https://www.mastercam.com/home/cnc-programming-software/",
+    "https://mastercamcenter.com/mastercam-en/",
+    "https://us.metoree.com/companies/216915/",
+    "https://www.digitalengineering247.com/company/mastercam-cnc-software-inc",
+    "https://mastercamapac.com/products/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Mastercam - CNC Software, LLC",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.mastercam.com/",
+    "https://mastercamcenter.com/mastercam-en/",
+    "https://www.digitalengineering247.com/company/mastercam-cnc-software-inc",
+    "https://mastercamapac.com/",
+    "https://www.mastercam.com/about/about-us/",
+    "https://www.mastercam.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.mastercam.com/",
+    "https://www.capa.co.jp/archives/48213",
+    "https://www.mastercam.co.jp/",
+    "https://mastercamcenter.com/mastercam-en/",
+    "https://www.mastercam.com/about/about-us/",
+    "https://www.mastercam.co.jp/product/mastercam/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｍａｓｔｅｒｃａｍ　－　ＣＮＣ　Ｓｏｆｔｗａｒｅ，　ＬＬＣ",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://de.wikipedia.org/wiki/Mastercam",
+    "https://www.mastercam.com/",
+    "https://www.mastercam.com/venue/mastercam-headquarters/",
+    "https://mastercamcenter.com/mastercam-en/",
+    "https://us.metoree.com/companies/216915/",
+    "https://mastercamapac.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam-CNCSoftware,LLC",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.mastercam.com/",
+    "https://us.metoree.com/companies/216915/",
+    "https://www.digitalengineering247.com/company/mastercam-cnc-software-inc",
+    "https://mastercamcenter.com/mastercam-en/",
+    "https://www.mmsonline.com/suppliers/mastercam-cnc-software",
+    "https://www.mastercam.com/home/cnc-programming-software/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.mastercam.co.jp/",
+    "https://www.mastercam.com/",
+    "https://www.mastercam.co.jp/product/mastercam/",
+    "https://www.mastercam.com/country/japan/",
+    "https://www.capa.co.jp/archives/48213",
+    "https://systemcreate-inc.co.jp/products/mastercam"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC 日本",
+   "results": [
+    "https://www.mastercam.co.jp/",
+    "https://www.mastercam.co.jp/product/mastercam/",
+    "https://www.mastercam.com/",
+    "https://www.capa.co.jp/archives/48213",
+    "https://systemcreate-inc.co.jp/products/mastercam",
+    "https://www.jbm.co.jp/products/mastercam/",
+    "https://www.cadjapan.com/products/items/mastercam/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.mastercam.com/",
+    "https://mastercamcenter.com/mastercam-en/",
+    "https://www.mastercam.com/about/about-us/",
+    "https://mastercamapac.com/",
+    "https://mastercamcenter.com/mastercam-mill-en/",
+    "https://www.digitalengineering247.com/company/mastercam-cnc-software-inc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC 日本 導入",
+   "results": [
+    "https://www.mastercam.co.jp/",
+    "https://www.capa.co.jp/archives/48213",
+    "https://www.mastercam.co.jp/product/mastercam/",
+    "https://www.avantage.co.jp/products/cad-cam_software/introduction/",
+    "https://cad-kenkyujo.com/mastercam/",
+    "https://www.avantage.co.jp/technology/cad-cam/",
+    "https://www.jbm.co.jp/products/mastercam/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.mastercam.com/",
+    "https://www.mastercam.com/solutions/products/",
+    "https://www.mlc-cad.com/mastercam/",
+    "https://us.metoree.com/companies/216915/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.mastercam.co.jp/",
+    "https://www.mastercam.com/",
+    "https://www.mastercam.co.jp/product/mastercam/",
+    "https://www.mastercam.com/country/japan/",
+    "https://www.capa.co.jp/archives/48213",
+    "https://mastercamcenter.com/mastercam-en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC manufacturing customer case study",
+   "results": [
+    "https://www.mastercam.com/success-stories/",
+    "https://www.casestudies.com/company/mastercam",
+    "https://mecadmfg.co.za/category/mastercam/mastercam-case-study/",
+    "https://www.casestudies.com/company/mastercam/case-study/royell-manufacturing-inc-uses-mastercam-to-become-a-tier-1-manufacturer",
+    "https://www.featuredcustomers.com/vendor/mastercam/case-studies",
+    "https://www.axsysinc.com/case-studies/page/12/",
+    "https://www.mastercam.com/success-stories/precision-manufacturing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC white label OR reseller OR partner program",
+   "results": [
+    "https://signup.mastercam.com/find-a-reseller-1-1",
+    "https://www.mastercam.com/contact-us/contact-sales/",
+    "https://www.mastercam.com/",
+    "https://www.mlc-cad.com/mastercam/",
+    "https://www.mastercam.com/contact-us/",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.crunchbase.com/organization/cnc-software",
+    "https://www.crunchbase.com/organization/mastercam-eb91",
+    "https://www.thecompanycheck.com/company/b/mastercam/frt8tpixgveqpu0bp",
+    "https://www.zippia.com/cnc-software-careers-227169/revenue/",
+    "https://compworth.com/company/cnc-software",
+    "https://pitchbook.com/profiles/company/259943-50"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Mastercam - CNC Software, LLC",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/hirokimiyano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/asakoi_558",
+    "https://note.com/tag/料理エッセイ",
+    "https://note.com/iskw_iskw/n/nd60709816a09",
+    "https://note.com/mugiwaraturisi/n/nb79b7e458ea5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Mastercam - CNC Software, LLC",
+   "results": [
+    "https://x.com/Mastercam",
+    "https://x.com/Mastercam/status/1684584933002551296",
+    "https://x.com/Mastercam/status/1892250358845481067",
+    "https://x.com/SandvikGroup/status/1534187329723715584",
+    "https://about.x.com/en",
+    "https://x.com/caminstructor",
+    "https://x.com/MFG_SMB/status/2109721332661285170"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Mastercam - CNC Software, LLC",
+   "results": [
+    "https://www.linkedin.com/company/mastercam",
+    "https://www.linkedin.com/in/stephen-biehl-18371a8a",
+    "https://mx.linkedin.com/posts/themachinemaker_cncsoftware-mastercam-kennametal-activity-7044208997796581376-dDdD",
+    "https://in.linkedin.com/company/magnacamz",
+    "https://in.linkedin.com/in/mastercam-india-b9432a254",
+    "https://www.linkedin.com/in/mastercam-corporate-36b58283",
+    "https://www.linkedin.com/company/mastercam/jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Mastercam - CNC Software, LLC",
+   "results": [
+    "https://www.facebook.com/Mastercam/",
+    "https://www.facebook.com/groups/1466113253655137/",
+    "https://www.facebook.com/CNC-SoftwareMastercam-154674111395863/",
+    "https://www.facebook.com/fb-answers/mastercam-cnc-machining-software-interface-overview/",
+    "https://www.facebook.com/fb-answers/mastercam-software-features-for-cnc/",
+    "https://www.facebook.com/Mastercam/posts/introducing-mastercam-copilot-our-all-new-ai-powered-cnc-assistant-️-streamline-/771767542173692/",
+    "https://www.facebook.com/machinemakerindia/photos/cnc-software-llc-the-developer-of-the-renowned-cadcam-software-mastercam-has-par/655566866578621/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://www.crunchbase.com/person/meghan-west-f2c8",
+    "https://www.mastercam.com/",
+    "https://www.mastercam.com/contact-us/",
+    "https://www.cbinsights.com/company/mastercam/people",
+    "https://www.capa.co.jp/archives/48213",
+    "https://www.zippia.com/cnc-software-careers-227169/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mastercam - CNC Software, LLC X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/MasterCAM",
+    "https://x.com/Mastercam",
+    "https://www.mastercam.com/",
+    "https://www.gmccs.de/",
+    "https://www.mastercam.com/contact-us/",
+    "https://mastercamcenter.com/mastercam-post-processor-en/",
+    "https://www.capa.co.jp/archives/48213"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

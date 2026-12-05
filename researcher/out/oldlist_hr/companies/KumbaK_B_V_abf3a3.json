@@ -1,0 +1,354 @@
+{
+ "name": "KumbaK B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T16:56:01.314542+00:00",
+ "official_url": "https://www.kumbak.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kumbak.nl/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mcecjapan.com/Manufacture",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kedglobal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haken.en-japan.com/st_28298/businessapplise/?sorttype=14",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://burrtec.co.jp/news/0401",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://corporate.kobayashibento.jp/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmsc.co.jp/index.php",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fudohsan.jp/company/10561",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F5431",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://iaapa.org/partners/marketplace/kumbak-services-bv",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kumbak/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/kumbak-america-services-bv-nl01721604",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.reddit.com/r/rollercoasters/comments/1m6qkf5/kumbak_is_working_on_montezooma/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.lumafield.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.korcomptenz.com/case-studies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://issuu.com/themedentertainmentassociation/docs/the_32nd_annual_tea_thea_awards_program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ind.nl/en/public-register-recognised-sponsors/public-register-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1186/s12885-025-15075-y",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0163725822000754",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/kumospace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/KUBUS_BV",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capitalmills.nl/en/resources/news/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KumbaK B.V. 日本 導入",
+   "results": [
+    "https://mcecjapan.com/Manufacture",
+    "https://www.kedglobal.com/newsView/ked202112140015&lang=jp",
+    "https://haken.en-japan.com/st_28298/businessapplise/?sorttype=14",
+    "https://burrtec.co.jp/news/0401",
+    "https://www.dormakaba.com/jp-ja",
+    "https://www.tsubakimoto.jp/company/network/global/",
+    "https://tntspace.com/jp/innovation/1358?srsltid=AY6E963lJ4qKUpWdc3JPhZUAUE_sU3vD5etinl-lLYvrB623IJ6DiftP",
+    "https://www.kojima-tns.co.jp/company/oversea/",
+    "https://www.okuma.co.jp/foreign/list.php"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KumbaK B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://corporate.kobayashibento.jp/",
+    "https://www.cmsc.co.jp/index.php",
+    "https://www.fudohsan.jp/company/10561",
+    "https://www.yolo-japan.com/ja/work/company/5431",
+    "https://www.bizreach.jp/static/articles/company-13160/",
+    "https://mall.kinarino.jp/iki/distributor",
+    "https://compalyze.co.jp/api/company/4120001195484/export",
+    "https://next.gaishishukatsu.com/companies/2878",
+    "https://www.kknkb.co.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KumbaK B.V. Japan",
+   "results": [
+    "https://iaapa.org/partners/marketplace/kumbak-services-bv",
+    "https://www.linkedin.com/company/kumbak/",
+    "https://www.creditsafe.com/business-index/en-gb/company/kumbak-america-services-bv-nl01721604",
+    "https://www.reddit.com/r/rollercoasters/comments/1m6qkf5/kumbak_is_working_on_montezooma/",
+    "https://iaapa.org/zh-hans/partners/marketplace/kumbak-services-bv",
+    "https://zw.linkedin.com/company/kumbak",
+    "https://fr.wikipedia.org/wiki/Kumbak",
+    "https://blooloop.com/theme-park/news/sansei-technologies-acquires-vekoma-rides-roller-coaster/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "KumbaK B.V. manufacturing customer case study",
+   "results": [
+    "https://www.lumafield.com/case-studies",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.korcomptenz.com/case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://store.quakerhoughton.com/case-studies?srsltid=AY6E963EH8g6XRrL9WGVxznq-C8Qw9xmWz8vAV5vMiyrC3JGY4HE5GGi",
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://ketiv.com/customer-stories/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KumbaK B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://issuu.com/themedentertainmentassociation/docs/the_32nd_annual_tea_thea_awards_program",
+    "https://ind.nl/en/public-register-recognised-sponsors/public-register-work",
+    "https://link.springer.com/article/10.1186/s12885-025-15075-y",
+    "https://www.sciencedirect.com/science/article/pii/S0163725822000754",
+    "https://www.fertstert.org/article/S0015-0282(05)03268-1/pdf",
+    "https://www.aetna.com/cpb/medical/data/300_399/0327.html",
+    "https://journals.physiology.org/doi/full/10.1152/physrev.00015.2024",
+    "https://www.ajol.info/index.php/hmrj/article/view/324404/305122",
+    "https://www.researchgate.net/publication/408657356_Prevalence_and_risk_factors_associated_with_bacterial_vaginosis_among_female_sex_workers_in_Jos_Nigeria"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KumbaK B.V. founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/kumospace",
+    "https://bullfincher.io/",
+    "https://growjo.com/company/KUBUS_BV",
+    "https://www.capitalmills.nl/en/resources/news/",
+    "https://dealflow.es/issue/495/perk-hits-360m-in-revenue-tucuvi-raised-20m-iriusrisk-sold-for-100m",
+    "https://www.businessinsider.com/rubrik-raises-61-million-khosla-ventures-2016-8",
+    "https://sifted.eu/articles/the-unicorns-that-could-be-due-a-fundraise-in-2024",
+    "https://www.generalatlantic.com/media-article/kumu-raises-series-c-led-by-general-atlantic-aims-to-create-the-worlds-largest-participatory-social-network-with-over-us100m-total-funding-to-date/",
+    "https://wefunder.com/karbonpay/buzz"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com KumbaK B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com KumbaK B.V.",
+   "results": [
+    "https://x.com/search?q=KUMBHA",
+    "https://x.com/SimonTAdventure",
+    "https://x.com/KumBomb"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:linkedin.com KumbaK B.V.",
+   "results": [
+    "https://www.linkedin.com/company/kumbak/",
+    "https://nl.linkedin.com/company/kumbak",
+    "https://zw.linkedin.com/company/kumbak",
+    "https://nl.linkedin.com/in/max-venbrux-7b1504181",
+    "https://nl.linkedin.com/company/dutch-wheels-bv",
+    "https://nl.linkedin.com/in/edwinvanveldhoven",
+    "https://www.linkedin.com/in/edwin-scargo-6275214",
+    "https://nl.linkedin.com/in/ari-verhoeven/nl",
+    "https://www.linkedin.com/company/the-kutumb-group"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com KumbaK B.V.",
+   "results": [
+    "https://www.facebook.com/p/KumbaK-The-Amusement-Engineers-100047723096563/",
+    "https://www.facebook.com/vekoma.rides.manufacturing/photos/1190501560305450/",
+    "https://www.facebook.com/groups/lumaxridesbazar/posts/3360575784116102/",
+    "https://www.facebook.com/themeparkworldwide/posts/the-flying-dutchman-is-such-a-fantastic-coaster-the-immersive-atmosphere-of-the/709772907174442/",
+    "https://www.facebook.com/vekoma.rides.manufacturing/posts/the-worlds-first-wavecatcher-is-coming-on-december-1-guests-at-efteling-will-exp/1117786350910305/",
+    "https://www.facebook.com/vekoma.rides.manufacturing/posts/%F0%9D%90%83%F0%9D%90%88%F0%9D%90%92%F0%9D%90%82%F0%9D%90%8E%F0%9D%90%95%F0%9D%90%84%F0%9D%90%91-%F0%9D%90%93%F0%9D%90%87%F0%9D%90%84-%F0%9D%90%96%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%8B%F0%9D%90%83-%F0%9D%90%8E%F0%9D%90%85-%F0%9D%90%91%F0%9D%90%80%F0%9D%90%95%F0%9D%90%84%F0%9D%90%8D%F0%9D%90%91%F0%9D%90%88%F0%9D%90%8D%F0%9D%90%86on-december-1-guests-at-efteling-will-experience-/1119552570733683/",
+    "https://www.facebook.com/p/Komeva-bvba-100083382098522/",
+    "https://www.facebook.com/kumbaevents/albums/1529885037070299/",
+    "https://www.facebook.com/StevieGeeksDatabaseOfRideAndRollerCoasterInvention/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KumbaK B.V. note 社長",
+   "results": [
+    "https://iaapa.org/partners/marketplace/kumbak-services-bv",
+    "https://plus-note.jp/en/ceo-message/",
+    "https://note.com/coten_inc/n/n82cd2b3c3a73?hl=en",
+    "https://note.com/kanbaaaya",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/kubell_official/n/ne661bbad80aa",
+    "https://lp.startup-db.com/media/articles/piece-of-cake"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KumbaK B.V. X 投稿",
+   "results": [
+    "https://m.x.com/dukembb?launch_app_store=true",
+    "https://twitter.com/xkubrick/media",
+    "https://www.instagram.com/xxkakubixx/",
+    "https://kumbayopolembe-blog.tumblr.com/",
+    "https://buhitter.com/search?q=commission&offset=9140&size=1",
+    "https://www.sotwe.com/Bv2Bvx",
+    "https://x.com/KumBomb/status/2097524328812474825",
+    "https://buhitter.com/author/colmecolwag?p=10"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

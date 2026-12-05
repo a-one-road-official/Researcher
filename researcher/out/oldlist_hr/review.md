@@ -3898,6 +3898,11 @@
 - 「日本語で検索できるPubMed、原著の管理・保存が簡単」（https://www.carenet.com/news/general/carenet/60400）
 - 「Each column of the statement tables below links to the filing it was taken from, and every filing is listed on the」（https://www.stocktitan.net/financials/HGIT/）
 
+## HIGHTECH（https://www.hightechincusa.com/）
+- 「Tokio, Japan」（https://htmfg.com/case_studies）
+- 「I thought I had taken many workshops in Japan, but these were workshops I had never experienced before and were incredibly fresh. I will hold this workshop in Sapporo!」（https://note.com/kaito12c/n/nc6bc3a49ab97?hl=en）
+- 「I want to hold this workshop in Sapporo and in Japan, so please contact me if you would like to take it!!」（https://note.com/kaito12c/n/nc6bc3a49ab97?hl=en）
+
 ## HINAKA FLUID POWER CO., LTD.（）
 - 「HINAKA 公司在氣動與液壓傳動領域有十五年以上的經驗，在成立之初與日本技術合作，率先生產氣動缸」（https://www.slideserve.com/aquila/hinaka-fluid-power-co-ltd）
 - 「HINAKA公司在氣動與液壓傳動領域有十五年以上的經驗，在成立之初與日本技術合作，率先生產氣動缸」（https://www.slideserve.com/aquila/hinaka-fluid-power-co-ltd）
@@ -3935,6 +3940,11 @@
 - 「Iwata Tool, Japan - コマシン販売者紹介および製品紹介」（https://www.komachine.com/ja/companies/iwata-tool）
 - 「Hanasakidai, Moriyama Ward, Nagoya, Aichi 463-0808, Japan」（https://www.komachine.com/ja/companies/iwata-tool）
 - 「スイス（IWATA TOOL EUROPE）、中国（大連販売拠点）、タイ（生産および販売拠点）、ベトナム（在庫センター）に海外子会社を運営」（https://www.komachine.com/ja/companies/iwata-tool）
+
+## JEICO（https://jeicoindia.com/）
+- 「2025 JEICO 会社紹介_日本 – JEICO」（https://www.jeico.com/jp/catalog/?mod=document&uid=331）
+- 「2025 JEICO 会社紹介_日本」（https://www.jeico.com/jp/catalog/?mod=document&uid=331）
+- 「2025 JEICO カタログ_日本語」（https://www.jeico.com/jp/catalog/?mod=document&uid=331）
 
 ## JIANGXI KANGQI INDUSTRIAL CO.,LTD.（https://www.kmlbelt.com/）
 - 「We have our famous brand SABLES, KML which is well-known by customers all over the world. And we are also the agency of Japan Bando Belts.」（https://www.kmlbelt.com/）
@@ -3976,6 +3986,11 @@
 
 ## LZK CNC MACHINE TOOL(ANHUI) MANUFACTURING CO.,LTD.（https://www.lzkchina.com/）
 - 「North America, South America, Europe, Southeast Asia/ Mideast, Africa, East Asia(Japan/ South Korea), Australia, Domestic, South Asia」（https://shearing-machine.en.made-in-china.com/company-LZK-CNC-Machine-Tool-Anhui-Manufacturing-Co-Ltd-.html）
+
+## MELTIO 3D PRINTING（）
+- 「Metal additive manufacturing developed by Meltio is helping young students in Japan and the United States to build their future careers. A brilliant example of this educational revolution is happening at the」（https://note.com/magic_sable5134/n/n3ea26f0b1317）
+- 「We are not just here to provide machines; we are here to be a trusted partner in the next chapter of Japanese Monozukuri. From the seasoned engineer looking to optimize production, to the young student holding their first printed metal part, the future is incredibly bright.」（https://note.com/magic_sable5134/n/n3ea26f0b1317）
+- 「Metal additive manufacturing developed by Meltio is helping young students in Japan and the United States to build their future careers. A brilliant example of this educational revolution is happening at the」（https://note.com/magic_sable5134/n/n3ea26f0b1317?hl=en）
 
 ## MONNIER AND ZAHNER AG（https://www.monnier-zahner.ch/）
 - 「Nishi-Ku 550-0014 Osaka Japan」（https://www.monnier-zahner.ch/kontakt/）
@@ -4138,6 +4153,17 @@
 - 「求職活動を公的にサポートしてくれる窓口として、正社員、契約社員、パート募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/2250005005067）
 - 「協同組合新笠戸ドック協力会 is a cooperative with its head office in Kudamatsu, Yamaguchi Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/2250005005067）
 
+## 新日本海重工業協力事業協同組合（）
+- 「新日本海重工業協力事業協同組合の会社概要とプレスリリース」（https://companydata.tsujigawa.com/company2/5230005000604/）
+- 「新日本海重工業協力事業協同組合は、2015年設立の富山県富山市西宮町１番１号に所在する法人です（法人番号: 5230005000604）」（https://companydata.tsujigawa.com/company2/5230005000604/）
+- 「新日本海重工業協力事業協同組合の法人登記簿（全部事項）を請求（仮登録企業）」（https://companydata.tsujigawa.com/company2/5230005000604/）
+- 「新日本海重工業協力事業協同組合の決算情報を調べたい（上場企業・一部の大企業のみ対応）」（https://kaisharesearch.com/company/detail/5230005000604/）
+
+## 船舶整備共有船主協会（https://senseikyo.or.jp/）
+- 「提案・要請活動に重点|日本海事新聞 電子版」（https://www.jmd.co.jp/article.php?no=278260）
+- 「マーシャル船籍、パナマ抜き世界第2位に浮上、日本関係船も4年で67%増」（https://www.kaijipress.com/news/shipping/2026/06/202266/）
+- 「日本郵船、CDP7年連続最高評価」（https://www.kaijipress.com/news/shipping/2026/06/202266/）
+
 ## 長崎県金属工業協同組合（）
 - 「求職活動を公的にサポートしてくれる窓口として、正規雇用、パート、契約社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/4310005004291）
 - 「長崎県金属工業協同組合 is a cooperative with its head office in Isahaya, Nagasaki Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/4310005004291）
@@ -4193,8 +4219,20 @@
 - 「大量生産工場で日本の職人が輝く理由｜魂を込める製造プロセス」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
 
+## MAKINO EUROPE（http://www.makino.eu）
+- 「Makino Europe is a wholly owned subsidiary of Makino Milling Machine Co., Ltd. of Japan, and reports technology centers and branch offices across several European countries. Makino Europe GmbH was founded in 1937, has an estimated 200-500 employees, and is headquartered in Kirchheim unter Teck, Bade」（https://lightsource.ai/m/suppliers/makino-europe-gmbh）
+- 「Makino Europe is a wholly owned subsidiary of Makino Milling Machine Co., Ltd. of Japan, and reports technology centers and branch offices across several European countries. Makino Europe GmbH was founded in 1937, has an estimated 200-500 employees, and is headquartered in Kirchheim unter Teck, Bade」（https://lightsource.ai/m/suppliers/makino-europe-gmbh）
+
 ## RATTUNDE（http://www.rattunde-co.de）
 - 「Wir von der RATTUNDE AG in Deutschland, bilden zusammen mit unseren 3 Niederlassungen in Amerika, Mexiko und Japan ein starkes Team. Global sind wir für unsere Kunden vor Ort und jeder Zeit erreichbar. Mit unserem Produktionsstandort in Ludwigslust, sind wir fest verankert.」（https://rattunde.one/）
+
+## Brückner Maschinenbau（https://www.brueckner-maschinenbau.com/en）
+- 「Visit us at Filmtech Japan 2027」（https://www.brueckner-maschinenbau.com/en）
+- 「Filmtech Japan 2027」（https://www.brueckner-maschinenbau.com/en）
+- 「Makuhari Messe, Japan」（https://www.brueckner-maschinenbau.com/en）
+
+## ima Klessmann（https://www.num.com/references/ima-klessmann-gmbh/）
+- 「Japan (+81)」（https://toolzon.com/ima）
 
 ## Jankowski（https://jankowski.de）
 - 「[OCR] 日本都市社会学会年報 29・2011 (143)」（https://www.jstage.jst.go.jp/article/jpasurban/2011/29/2011_143/_pdf/-char/ja）

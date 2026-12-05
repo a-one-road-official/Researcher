@@ -3856,11 +3856,11 @@
 
 ## 統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説（survey year vs reference year statistics pitfalls Japan census）
 - 文脈：一次情報の探し方
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ21頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
+- 実例：記載なし（読んだ21頁・検索12回）
 
 ## 中小の決算公告の公告方法ごとの開示範囲と、純資産の前期比で損益の向きを読む実務（SME public notice disclosure scope by method net assets change profit trend）
 - 文脈：
@@ -6700,22 +6700,26 @@
 ## 構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務（structured analytic techniques scenarios key assumptions check practitioner）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
-  - 「SATs form a methodology for qualitative analysis of the kinds of uncertainties that analysts deal with.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
-  - 「See events from perspective of adversary or others: Assessment of Cause and Effect (Key Assumptions Check, Role Playing, Red Hat Analysis), Challenge Analysis (Red Team Analysis, Delphi Method), Conflict Management, Decision Support (Impact Matrix).」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
-  - 「Structured Brainstorming: Systematic, multistep process with silent brainstorming and sticky notes or wiki, led by facilitator, to identify variables, driving forces, hypotheses, key players/stakeholders, evidence, potential solutions, potential outcomes.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
-  - 「Scenarios Analysis: Postulate different scenarios to identify ways situation might develop, to help decide how to exploit opportunities or avoid risks.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
-  - 「Deception Detection: Use checklists to determine when to look for deception, discover whether deception is present, and figure out how to avoid being deceived. Checklists: Motive, Opportunity, and Means (MOM), Post Opposition Practices (POP), Manipulability of Sources (MOSES), Evaluation of Evidence (EVE).」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
-  - 「Stephen Artner, Richard S. Girven, and James B. Bruce」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「* One promising method of assessing these techniques」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「One primarily qualitative method of evaluating these」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「their use, and the need for additional analytic methodologies.」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「SATs are methods of organizing and stimulating thinking」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「about intelligence problems. These methods aim to make the」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「SATs provide analysts with clear, often step-by-step, guid-」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「also provide step-by-step guidance for designing analysis to」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「We interviewed analytic managers and analytic methodologists」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「tional analytic methodologies. We also held an analyst focus」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
+  - 「How To Use These Techniques .................................................................................. 5」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「HOW TO USE THESE TECHNIQUES」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「step process will help analysts:」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「other structured methods explained later」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「possible next steps for further research」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Like other contrarian methods, “What If?”」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「stepping back to consider what alternative」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「to step outside their normal analytic」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「A two-phase, twelve-step, structured」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「managers—are reluctant to change. Rather than trying to fit ideas into the framework of」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「next steps for analysis.」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「and contextual framework. By recasting the」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「• It provides a broader analytic framework」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「a more advanced analytic methods course and usually require substantial commitments of」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Have Seen Coming and How To Prevent Them. Examines the cognitive, organizational and」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
 - 突き合わせ・推定：
+  - 「Availability. Probability estimates are」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Anchoring. Probability estimates are」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「certainty into a probability estimate, people」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「goal-maximizing policy is overestimated.」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
   - 「Decision Trees: Chart a range of options, estimate probability of each, show likely outcomes.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
   - 「techniques that estimate (see Fig. 10).」（https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283）
   - 「C. S. Fleisher list the following reasons why analytic techniques are underestimated」（https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283）
@@ -6743,37 +6747,37 @@
   - 「a profiling exercise or a joint needs assessment.31」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
   - 「analysis processes in profiling or joint needs assessments. A description of each technique is」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
 - 失敗・落とし穴：
+  - 「Cognitive and perceptual biases in」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「treatment of cognitive bias found in the Sherman」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Common Perceptual and Cognitive Biases」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Biases in Evaluating Evidence」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Biases in Estimating Probabilities」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Biases in Perceiving Causality」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「bias, “analysis can be improved.”3」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「common mistakes that can lead to」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「free of his or her cognitive biases without」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「to good analysis and provides techniques for overcoming mind-sets and cognitive biases.」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Structured Analytical Techniques are simple, repeatable methods that help analysts reduce bias, test alternatives, and show their working. They make reasoning transparent and judgments easier to defend when information is incomplete or moving fast.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「Across government and industry, analysts studied why assessments go wrong and found patterns in bias, groupthink, and overconfidence. Richard Heuer’s」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「Bias shows up in assumptions, habits, and group dynamics. SATs expose assumptions, require written alternatives, and emphasise evidence that would change the view. This combination does not remove bias, but it makes it visible and manageable. It also creates an audit trail that improves reviews and strengthens confidence language in briefings.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
   - 「System 1 thinking: intuitive, fast, efficient, often unconscious. Often accurate, but common source of cognitive biases and intuitive mistakes. System 2 thinking: analytic, slow, deliberate, conscious. Includes SATs, critical thinking, empirical and quantitative analysis.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
   - 「Structured Analytic Techniques for CTI Guide: Reducing Bias in Threat Assessments」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「logs are missing, retention is short and telemetry is biased towards what the organisation already monitors.」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「The biases that show up most often in cyber assessments, and the technique that counters each:」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「employing SATs and compile lessons learned on best practices and pitfalls of their use in intelligence」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「the probability of errors caused by numerous cognitive biases」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「tive bias and reducing it. Chief among such biases often seen in」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「* confirmation bias—a tendency to search for or interpret」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「In addition to their significant debiasing capabilities, SATs」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「ficult problems and, in the process, help reduce potential biasing」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「larity in part because they specifically address cognitive pitfalls」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「For example, various SATs address mindset bias; “satisficing”」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「most important SATs—reduced confirmation bias only」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「mitigating the cognitive pitfalls they are designed to address,」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「・ What are the most important best practices and pitfalls in」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 実例：
-  - 「Report conclusions and relative likelihood of each hypothesis. State items of info that have most diagnostic value, and how compelling a case they make.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
-  - 「Devil’s Advocacy: Make the best possible case against a proposed judgment/plan/decision.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
-  - 「assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「the case is "solved" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「Builds the best case against the prevailing view」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「In this illustrative example H2 has no inconsistent evidence, so it leads, but it rests heavily on the "no extortion contact" item: if a demand arrives later, the assessment must be revisited. The commodity tool row does not discriminate and could be dropped. That is the kind of reasoning a reader can audit and challenge.」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「many teams grade source reliability and information credibility separately, for example with the Admiralty (NATO) system of letters A to F for reliability and numbers 1 to 6 for credibility. A single vendor blog repeating an unverified claim should not be graded like a direct observation in your own logs.」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「for every attribution, scoping or "are we affected?" judgement, recorded in the case notes.」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「Pilot ACH on two cases:」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「For example, various SATs address mindset bias; “satisficing”」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「can be misapplied in individual cases. Proponents of SATs」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「reexamination of assumptions and, in some cases, height-」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「have otherwise been the case. In some cases, this may be」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「on factors other than its analytic quality. For example, whether」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「In some cases, an individual might have a bias—current intel-」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
+  - 「example, the extent to which other people」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「For example, military analysis may focus」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「these forces actually fight?). In this case,」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「might fluctuate. All of these examples」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「Key Assumptions Check: The 2002 DC Sniper Case」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「a good example of how this technique could have been applied. After the initial flurry of」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「accurately. In the case of HUMINT , this will」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「builds a more concrete case for the analytic」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「when it is important to make a case that a」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「case, explore what could account for」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「hypotheses—in some cases, analysts」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「hypotheses. In the latter case, the evidence can」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「best possible case for an alternative」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「In some cases, the analyst or a team」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
+  - 「merits of each case, pose questions back」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
 
 ## DI・%ポイントと割合の取り違え（統計の読み違いの実例と防ぎ方）（diffusion index percentage points misread statistics journalism）
 - 文脈：失敗
@@ -14512,54 +14516,56 @@
 ## ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）（stock vs flow estimation market sizing demand side supply side sanity check）
 - 文脈：推定
 - 手順・やり方：
-  - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フェルミ推定の分解方法は大きく2つに分類されます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「ストック型アプローチの考え方と使いどころとは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「ストック型は「母数となる人口や世帯数から、対象の保有率・普及率を掛ける」方法が基本です」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「「〜は何台？」「〜は何店？」という問い方はストック型のサインです」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フロー型アプローチの考え方と使いどころとは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フロー型は「1日・1ヶ月・1年といった時間軸で、単位時間あたりの発生量を積み上げる」方法です」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「「〜の市場規模は？」という問い方も、売上（フロー）で答えることが多いためフロー型が活きます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「ストック型アプローチで解く問題の実例とは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「就業人口（参考値：約6,500万人）× 年間搭乗頻度（参考値：約1〜2回）＋ 旅行・観光利用（参考値：人口の30%が年1回）などで積み上げて推計する方法があります」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「15歳以上人口（参考値：約1.1億人）× コーヒー飲用率（参考値：約70%）× 1日あたり消費量（参考値：約1〜2杯）× 1杯あたり単価（参考値：缶コーヒー150円〜カフェ500円の加重平均）× 365日で年間市場規模を推計する方法があります」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「実際のフェルミ推定では、ストック型とフロー型を組み合わせることで検算ができます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「例：ATM台数をストック型で推計した後、「1台あたりの1日の利用回数 × 全台数」で年間取引回数を算出し、既知の数値感と照合することで推計の妥当性を確認できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「ストック型とフロー型を混同して「台数 × 1日利用回数」を「総台数」として出してしまう（単位のミス）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep」（https://caseprep.jp/learn/fermi）
+  - 「実際は約5.7万店なのでこの方法で正しいオーダーが出ます」（https://caseprep.jp/learn/fermi）
+  - 「4ステップのプロセス」（https://caseprep.jp/learn/fermi）
+  - 「フェルミ推定には再現性のある4つのステップがあります」（https://caseprep.jp/learn/fermi）
+  - 「どんな問題でもこの型に当てはめることで、パニックにならずに答えを出せます」（https://caseprep.jp/learn/fermi）
+  - 「STEP 1：問いの定義（Clarify）」（https://caseprep.jp/learn/fermi）
+  - 「STEP 2：分解の設計（Structure）」（https://caseprep.jp/learn/fermi）
+  - 「STEP 3：数字を入れて計算（Calculate）」（https://caseprep.jp/learn/fermi）
+  - 「STEP 4：サニティチェック（Sanity Check）」（https://caseprep.jp/learn/fermi）
+  - 「STEP 1〜4の手順で考えてみてください」（https://caseprep.jp/learn/fermi）
+  - 「STEP 1で「ラーメン屋」の定義を確認（専門店のみ？）し、STEP 2で需要側（人口×利用率）か供給側（商圏人口÷店舗あたり商圏）かを選択します」（https://caseprep.jp/learn/fermi）
+  - 「STEP 3で数字を入れ（東京1,400万人÷商圏3,000人≒4,700店）、STEP 4でサニティチェック（「ラーメン屋はコンビニの半分程度」など）を行います」（https://caseprep.jp/learn/fermi）
+  - 「4ステップを意識することでパニックにならず答えを出せます」（https://caseprep.jp/learn/fermi）
+  - 「タクシー台数はストック型、タクシーの年間売上はフロー型で考えます」（https://caseprep.jp/learn/fermi）
+  - 「「美容院の数」はストック型（今存在する数）で解きます」（https://caseprep.jp/learn/fermi）
 - 突き合わせ・推定：
-  - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フェルミ推定の練習問題を解く（無料で5問）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フェルミ推定の2大アプローチとは何か？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フェルミ推定の分解方法は大きく2つに分類されます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「ある時点に「存在している数」を推計するアプローチ」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「一定期間に「発生する数・量」を推計するアプローチ」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「普及率の仮定が推計全体の精度に大きく影響します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「時間帯・曜日・季節によって変動が大きい対象は、ピーク時と閑散時で分けて加重平均を取ることでより現実的な推計になります」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「「コンビニの数は？」→ ストック（店舗数）でもフロー（新規出店数から逆算）でも解けるケースがある」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フェルミ推定 練習問題集（20問）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「フェルミ推定 練習問題集（20問・解き方と模範解答つき）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「日本の世帯数（参考値：約5,000〜5,500万世帯）× 世帯あたり保有率（参考値：約60〜70%）× 1世帯あたり台数（参考値：約1.1台）≒ 約3,300〜4,200万台程度と推計できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「人口（参考値：約1.2億人）÷ 1店舗あたりのカバー人口（参考値：5,000〜10,000人）≒ 約1.2万〜2.4万店程度と推計できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep」（https://caseprep.jp/learn/fermi）
+  - 「物理学者エンリコ・フェルミが、手元の情報だけで核爆発のエネルギーを推計したことが名前の由来です」（https://caseprep.jp/learn/fermi）
+  - 「これがフェルミ推定の本質——「知っていること」を積み重ねて「知らないこと」を導く技術です」（https://caseprep.jp/learn/fermi）
+  - 「日本にコンビニは何軒あるか推計してください」（https://caseprep.jp/learn/fermi）
+  - 「フェルミ推定の本質は「知っていることを積み重ねる」ことです」（https://caseprep.jp/learn/fermi）
+  - 「フェルミ推定はその場で「10億〜50億円規模」という仮説を立て、議論を前に進める力です」（https://caseprep.jp/learn/fermi）
+  - 「面接官から「日本の年間ビール消費量を推計してください」と言われました」（https://caseprep.jp/learn/fermi）
+  - 「コンサル面接でフェルミ推定が使われる理由を体現する問いです」（https://caseprep.jp/learn/fermi）
+  - 「フェルミ推定には再現性のある4つのステップがあります」（https://caseprep.jp/learn/fermi）
+  - 「知っている数字を前提として置き、掛け算・割り算で積み上げる」（https://caseprep.jp/learn/fermi）
+  - 「「東京都内のラーメン屋の数を推計してください」と言われました」（https://caseprep.jp/learn/fermi）
+  - 「フェルミ推定の分解には大きく2種類のアプローチがあります」（https://caseprep.jp/learn/fermi）
+  - 「「日本の美容院の数」と「日本で1日に行われるヘアカットの回数」を推計してください」（https://caseprep.jp/learn/fermi）
+  - 「日本の人口1.2億人のうち月1回利用する人を推計し、1店舗の月間処理能力で割ります」（https://caseprep.jp/learn/fermi）
+  - 「問いの性質を見極めてアプローチを選ぶことが、効率的な推計の第一歩です」（https://caseprep.jp/learn/fermi）
 - 一次情報の探し方：
+  - 「その後、HR部に所属し採用活動、採用に関する業務効率化、採用管理システム導入におけるPMを行い、企業規模の大幅な拡大に貢献」（https://consul-data-bank.com/insight/11106/）
+  - 「ファームによって異なる出題傾向・出題形式と、面接官が本当に見ているポイント（一次情報）」（https://consul-data-bank.com/insight/11106/）
+  - 「本記事は、国内最大級のコンサルタントプラットフォーム「コンサルデータバンク（CDB）」が、コンサル特化転職エージェント「CDBエージェント」の中途選考支援で得られた一次情報（出題傾向・候補者フィードバック）をもとに作成しています」（https://consul-data-bank.com/insight/11106/）
+  - 「例題の参考数値は、政府統計・業界団体統計・調査会社の公表データ等の出典を明記しています」（https://consul-data-bank.com/insight/11106/）
+  - 「＼4社の求人・先行難易度を比較しませんか？／」（https://consul-data-bank.com/insight/11106/）
+  - 「「今回は、人口という確実な数値から出発できる需要側のアプローチを採用します」（https://consul-data-bank.com/insight/11106/）
+  - 「※出典:総務省「人口推計」(2026年6月概算値)、総務省「令和2年国勢調査」、総務省「労働力調査」(2026年)、総務省「住民基本台帳に基づく人口、人口動態及び世帯数」(2025年1月1日現在)、厚生労働省「人口動態統計」(2024年概数)、国土地理院「全国都道府県市区町村別面積調」、日本フランチャイズチェーン協会統計ほか」（https://consul-data-bank.com/insight/11106/）
+  - 「「数値を置きやすい①を採用し、②を最後の検算に使います」（https://consul-data-bank.com/insight/11106/）
+  - 「:約180億膳規模(輸入統計等に基づく推計」（https://consul-data-bank.com/insight/11106/）
+  - 「:この問いには公的な単一の確定値はありませんが、業界統計(実働台数 × 日車あたり運送回数)から1日70万〜90万回規模と推計され、上記の答えと整合します」（https://consul-data-bank.com/insight/11106/）
+  - 「:決算からの逆算で国内1店舗あたり年商1.5億円前後 = 日販40万円規模と推計される(繁忙店はさらに上)」（https://consul-data-bank.com/insight/11106/）
+  - 「:大手3社の平均日販は約55万〜70万円で、セブン-イレブンが約70万円で最大(各社決算)」（https://consul-data-bank.com/insight/11106/）
+  - 「10スクリーンで5.5億円+飲食・物販となり、供給側の統計と整合(日本映画製作者連盟の統計からの逆算)」（https://consul-data-bank.com/insight/11106/）
   - 「Public securities filings give you audited financial anchors for peer pricing, customer counts, and segment revenue. In the United States, the SEC's EDGAR system gives free public access to millions of informational documents filed by publicly traded companies, including registration statements and periodic reports.」（https://soreno.ai/articles/market-sizing-models）
   - 「Public peer filings: Read S-1 registration statements and 10-K segment footnotes on SEC EDGAR for customer counts, net dollar retention, and average revenue per user.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Tab 1 (Control and Sources): All blue-font input cells, scenario selector switch (Bear, Base, Bull), currency and year settings, and a source log naming the exact filing, survey, or report for every input.」（https://soreno.ai/articles/market-sizing-models）
-  - 「SEC EDGAR: Search Filings and APIs」（https://soreno.ai/articles/market-sizing-models）
-  - 「Pair those filings with government census tables and primary willingness-to-pay customer interviews.」（https://soreno.ai/articles/market-sizing-models）
-  - 「2026年12月10日(木) ソング本部 デザインチーム 採用セミナー」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「コンサルティングファームなどの採用面接では、実際に論理的に考える力や仮説を立てる力を確認するために出題されることがあります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「国勢調査と住民基本台帳では対象の定義が違うため、参照する統計を確認したうえで使いましょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「また、既知の統計や身近な感覚と比べたり、別のアプローチから概算したりする方法も有効です」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定では、統計の細かな数値をそのまま使う必要はありません」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「統計によって18歳人口の定義が異なる点は押さえておきましょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「令和7年度学校基本統計（学校基本調査の結果）確定値」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「ここでは、日本フランチャイズチェーン協会の統計対象となる主要コンビニチェーンの店舗を想定します」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「協会の統計はJFA正会員のコンビニ本部を対象としているため、妥当性検証の条件もそろえやすくなります」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「1店舗当たりの商圏人口は公的な基礎数値ではないため、ここでは生活圏にあるコンビニの店舗密度から約2,000人と仮定しています」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
 - 失敗・落とし穴：
+  - 「答えを鵜呑みにせず複数視点で検証する習慣がサニティチェックの本質です」（https://caseprep.jp/learn/fermi）
+  - 「:桁に注意して概算する(きれいな丸め値を使う)」（https://consul-data-bank.com/insight/11106/）
   - 「結果が極端な場合は、前提条件や計算式、桁数に誤りがないかを見直しましょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
   - 「計算結果が直感に反するほど小さい（または大きい）場合、前提の設定に誤りがある可能性が高いものです」（https://akagiconsulting.com/blog/fermi-estimate/3142/）
   - 「型を覚えるだけでなく、本番で陥りやすい落とし穴を先に知っておきましょう」（https://akagiconsulting.com/blog/fermi-estimate/934/）
@@ -14573,23 +14579,22 @@
   - 「Mistake 5: Confusing Stock vs. Flow」（https://casescoach.com/en/guides/market-sizing-techniques/）
   - 「Mistake 6: Ignoring the Time Dimension」（https://casescoach.com/en/guides/market-sizing-techniques/）
   - 「Mistake 7: Applying National Averages to Local Markets」（https://casescoach.com/en/guides/market-sizing-techniques/）
-  - 「Avoid the seven common mistakes — especially missing segments, false precision, and failing to sanity-check」（https://casescoach.com/en/guides/market-sizing-techniques/）
 - 実例：
-  - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「CaseMaster Pro メディア編集部」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「CaseMaster Pro は、MBB出身者が開発・監修するケース面接対策プラットフォームです」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「1問10分のミニケースから、6軸評価つきの本番形式まで練習できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「「コンビニの数は？」→ ストック（店舗数）でもフロー（新規出店数から逆算）でも解けるケースがある」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「ストック型アプローチで解く問題の実例とは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「例えば「自分の周りで○○を持っている人は何割か」から推測し、「なぜその割合を仮定したか」を一言添えることで説得力が増します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「CaseMaster Proなら、1問10分のミニケースから本番形式まで、回答ごとのフィードバック付きで練習できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
-  - 「Market Sizing Models: 4 Methods, Formulas and Examples | Soreno」（https://soreno.ai/articles/market-sizing-models）
-  - 「Operating plans, fundraising, M&A diligence, case interviews」（https://soreno.ai/articles/market-sizing-models）
-  - 「TAM formula (bottom-up): Total global or national accounts with the use case x Annual contract value or yearly spend per account.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Worked example: bottom-up vs. top-down reconciliation」（https://soreno.ai/articles/market-sizing-models）
-  - 「Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.」（https://soreno.ai/articles/market-sizing-models）
+  - 「フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep」（https://caseprep.jp/learn/fermi）
+  - 「推計した結果、「日本の電柱の数は約3,600万本」という答えが出ました」（https://caseprep.jp/learn/fermi）
+  - 「例えば「日本の電線総延長を電柱間隔（約50m）で割ると」や「電力会社の公開データと比較する」方法が使えます」（https://caseprep.jp/learn/fermi）
+  - 「「約9万台という結果です」（https://caseprep.jp/learn/fermi）
+  - 「「9万台という結果です」（https://caseprep.jp/learn/fermi）
+  - 「コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある」（https://consul-data-bank.com/insight/11106/）
+  - 「桁を間違えずに素早く計算し、結果を検証する力」（https://consul-data-bank.com/insight/11106/）
+  - 「CDBエージェントが支援した選考事例でも、評価の優先度は「①思考プロセス ②コミュニケーション ③数字の正確さ」の順で、数字の精度は最後です」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とケース面接は混同されがちですが、問われていることが異なります」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定は「数量を概算する」問題で、ケース面接は「課題を分析し、打ち手を提案する」問題です」（https://consul-data-bank.com/insight/11106/）
+  - 「では、その売上を1.5倍にするには?」という二段階の出題で、フェルミ推定がそのままケース面接の入口になります」（https://consul-data-bank.com/insight/11106/）
+  - 「:結果を別の角度から確かめ、実感値と照らす」（https://consul-data-bank.com/insight/11106/）
+  - 「①の結果と桁が一致するので、3,000万〜3,300万本と答えます」（https://consul-data-bank.com/insight/11106/）
+  - 「CDBエージェントの選考支援でも、供給・需要の両面から検算できた候補者は、上位ファームのケース面接でも安定して評価されています」（https://consul-data-bank.com/insight/11106/）
+  - 「CDBエージェントの選考データでも、売上推定から施策への展開はケース面接の入口として最も出題例が多いパターンです」（https://consul-data-bank.com/insight/11106/）
 - 検索結果の抜粋：
   - 「フローとストック · HonKit - GitHub Pagesストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み...ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas...フローとストック - Wikipediaストック・フローデータを - J-STAGE — ・flowという英単語は、そのまま「流れる」という意味 ・経済学的な意味でのフローは、そこから、「【一定期間】に流れた量」を指す ⇒もう少し言うと、一般的には「一定期間（普通は一年間）の経済活動の量」という意味で使う。これが多ければ多いほど、その国の経済活動が活発であり、また豊かであるという話になる ・代表例が【（広義の）国民所得】 ⇒ただ、「国民所得とはつまり一定期間の経済活動の量」と言っても、「経済活動の量って具体的になんだよ」となる。国民所得の場合は、「一定期間に作り出された［付加価値］」（https://teacheramesaka.github.io/highschooleconomics/01_09.html）
   - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas... — Apr 14, 2026 · フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します。その出発点として使われる2つの代表的なアプローチが ストック型 と フロー型 です。 本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します。問題文を見た瞬間に ...」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
@@ -16041,11 +16046,11 @@
 - 文脈：推定
 - 検索結果の抜粋：
   - 「従業員の範囲 - 国税庁会社規模判定要素 従業員数 - 輸出入・越境EC・消費税還付に強い税理...【新設】（従業者の範囲）｜国税庁労務・社会保険、従業員数の数え方にご注意を！｜アセント社労士事務...会社規模の判定基準・非上場株式の評価とは？従業員数や業種・総資産...事業所・企業統計調査及び経済センサスにおける従業者区分 — 財産評価基本通達178（取引相場のない株式の評価上の区分）による会社規模区分の判定において、次の者については、いずれの会社の従業員としてカウントするのでしょうか。 出向中の者 人材派遣会社より派遣されている者 See full list on nta.go.jp 雇用関係や勤務実態を確認して判定します。 (理由) 1 出向中の者 従業員数基準における従業員とは、原則として、評価会社との雇用契約に基づき使用される個人で賃金が支払われる者をいいますから、例えば、出向元」（https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm）
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ24頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+- 実例：記載なし（読んだ24頁・検索12回）
 
 ## 基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112）（Mauboussin base rate book PDF sales growth distribution reference class forecasting Flyvbjerg shrinkage）
 - 文脈：推定
@@ -16782,6 +16787,13 @@
 ## 国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120）（industry of origin productivity level comparison unit value ratio coverage ICOP methodology）
 - 文脈：推定
 - 手順・やり方：
+  - 「スによって算出方法が異なることに注意が必要である」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「コラム２－１表 労働生産性の算出方法について」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「労働生産性の算出方法（付加価値 / 労働投入）」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「Computing Purchasing Power Parities for Higher Level Aggregates: The Gini-Éltető-Köves-Szulc Method」（https://icp.adb.org/resources/methodology）
+  - 「Productivity Adjustment Method for Wages and Salaries of Government Employees」（https://icp.adb.org/resources/methodology）
+  - 「Diewert, W. E. 2013. "Methods of Aggregation above the Basic Heading Level within Regions." In Measuring the Real Size of the World Economy, edited by World Bank. Washington, DC: World Bank.」（https://icp.adb.org/resources/methodology）
+  - 「Rao, D.S. P. 2013. "The Framework of the International Comparison Program." In Measuring the Real Size of the World Economy, edited by World Bank. Washington, DC: World Bank.」（https://icp.adb.org/resources/methodology）
   - 「目的は労働生産性水準を正確に把握できる、実用性に富み、計算手続きが比較的簡単で、理論的基礎を持ち得ている計測方法の開発です」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「それまでの生産性の国際比較は、データ等の制約から“伸び率”による比較にとどまっていましたが、これに対し“水準”の国際比較を可能にする分析方法を開発するという画期的な試みでした」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「「労働生産性の国際比較」レポートで使用されている主な用語の定義や計算方法について紹介します」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
@@ -16790,14 +16802,11 @@
   - 「上記3つの計算方法を用いて、国全体や産業別の労働生産性を算出し、比較しています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「またこうした定点観測を基本としながらも、リーマンショックの影響、GDP基準の改定、新型コロナウイルス感染拡大前後での比較など、その年に合わせた項目を追加しています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「2024 年 6 月、 「経済財政運営と改革の基本方針2024 ～賃上げと投資がけん引する成長型」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
-  - 「V ol.13（滝澤（2020））の計測方法をもとに、各国の産業別労働生産性水準の計測が可能な最」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
-  - 「次に、労働生産性の計測方法を示す」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
-  - 「第21回 生産性って？種類から算出方法まで解説！ | ワークスタイル変革ソリューション | 日立ソリューションズ」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
-  - 「第21回 生産性って？種類から算出方法まで解説！」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
-  - 「付加価値性を測定するためには付加価値を算出する必要がありますが、その算出方法として「控除法（中小企業庁方式）」と「加算法（日銀方式）」という2つの方式があります」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
-  - 「上で説明した物的生産性および付加価値生産性の測定方法に基づいて、現時点での自社の生産性を数値として算出」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
-  - 「そんなときには、補助金を活用するという方法があります」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
 - 突き合わせ・推定：
+  - 「状を踏まえ、我が国の労働生産性の上昇にはどのようなことが重要かを検証していく」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「ただし、購買力平価はあくまで推計値であって、推計の対象となる品目やウエ」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「また、産業別の推計を行」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「う際には、産業ごとに財・サービスの価格の交換比率を推定する必要もある」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
   - 「総人口は2030年の1億1,662万人を経て、2048年には1億人を割って9,913万人程度となり、2060年には8,674万人程度になるものと推計され、現在の3分の2の規模まで減少することとなる」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
   - 「さらに、同仮定を長期まで延長すると、100年後の2110年には4,286万人程度になるものと推計される」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
   - 「Accurate and reliable price data are critical to providing meaningful estimates of PPPs and real expenditures. The ICP Global Office and the Regional Implementing Agency (RIA) consider data validation as an important step in the process.」（https://icp.adb.org/resources/methodology）
@@ -16809,11 +16818,14 @@
   - 「impossible to estimate all the parameters due to the presence of perfect」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「multicollinearity. So it is customary to estimate all the parameters after imposing a」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「States, all the PPPs and commodity specific effects ( ηi) are all estimated using US」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「The computational scheme to compute estimates of πj’s and ηi’s is very similar to that」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「estimates coincide with PPPs and P i’s from the Rao system. However, the Rao」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「本研究は、日本生産性本部が2024年12月に公表した「産業別労働生産性水準の国際比較2024」の最新データ（2020年基準）を用いて、日本の産業別労働生産性の実態を詳細に分析し、従来の「日本の生産性は一律に低い」という通説に対する実証的検証を行った」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「業種別の詳細分析を行い、「日本の生産性は一律に低い」という通説を実証的に検証する」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
 - 一次情報の探し方：
+  - 「国によって労働時間の水準や動向は大きく異なるが、労働時間の統計は、特に国際的にみ」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「けであり、その他の統計を利用しても」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「（計） 内閣府「国民経済計算」 国内総生産 雇用者数×労働時間数 ○ 各産業の労働生産性を算出する際には、各統計によって算出できる産業が」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「て、使用する統計を選択する必要があ」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「○ 財務省「法人企業統計」 、経済産業省」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「ただけであり、その他の統計を利用し」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「（企業規模別） 財務省「法人企業統計」 減価償却費＋営業利益＋人件費 人員計」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
   - 「「労働生産性の国際比較」は第一回から日本円で表現する方法を採用していますが、換算には為替変動の大きい為替レートではなくPPPを用いています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「これはデータの制約によるものであり、公式統計を利用しても実態とずれがある場合が避けられないからです」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「例えばスラムで鉄くずを拾って、その交換を通じて金銭を得るのは「労働」だと思いますが、これを国の公式統計として把握することは難しいです」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
@@ -16822,12 +16834,9 @@
   - 「IMPORTANT NOTE: You are advised to consult the publisher's version (publisher's PDF) if you wish to cite from」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「Publisher's PDF, also known as Version of record」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「マクロ経済統計の平均値による議論は、産業別の詳細な実態を覆い隠し、競争優位分野の可能性を過小評価するとともに、課題分野への適切な政策介入を困難にする」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「AI時代の採用面接メソッド〜フリートーク面接からの転換〜（曽和利光）」（https://apj.aidem.co.jp/current/detail/5282.html）
-  - 「アイデム人と仕事研究所 - 人材の採用・育成・活用・定着に資する情報を提供」（https://apj.aidem.co.jp/current/detail/5282.html）
-  - 「採用面接で、応募者の中から「自社に合った人をどう見極めるか？」について、実践的な方法や企業が考えておかなければならないポイントを解説します」（https://apj.aidem.co.jp/current/detail/5282.html）
-  - 「information are derived from the same primary source. However, production censuses and industrial surveys often」（https://www.ilo.org/media/305836/download）
-  - 「primary source. For manufacturing the best source is the national census」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
 - 失敗・落とし穴：
+  - 「イトの置き方によって異なることとなるので注意が必要である」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「スによって算出方法が異なることに注意が必要である」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
   - 「ータの出典とデータの作成基準及び産業分類が異なるため、単純には比較できない点に注意」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
   - 「滝澤 （2016、2018、2020） などでも繰り返し注意喚起されてきた通り、 産」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
   - 「業別生産性の絶対水準を国際比較する際には十分な注意が必要である」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
@@ -16841,9 +16850,9 @@
   - 「いる業種とが混在しているという意味で高い異質性を示している点には注意が必要である」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
   - 「squares estimators of Π ’s (which are the best linear unbiased estimators) in the」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「generates quite different results although there is no uniform bias. Except for」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「ータの出典とデータの作成基準及び産業分類が異なるため、単純には比較できない点に注意」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「滝澤 （2016、2018、2020） などでも繰り返し注意喚起されてきた通り、 産」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
 - 実例：
+  - 「その結果をみると、米国や英国では付加価値の」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
+  - 「内のみで算出する場合など、ケースによってデータの制約があることから、それぞれのケー」（https://www.mhlw.go.jp/wp/hakusyo/roudou/16/dl/16-1-2_01.pdf）
   - 「“水準”で比較するというのは、例えば労働生産性が同程度のA国とB国があったとして、ある年にA国は「10％」、B国は「ｰ10％」の成長率だったとします」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「別の国で同じものを同じ量だけ購入するときに、それぞれの国の通貨がいくら必要か調べ、多品目での結果を平均した数値です」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「例えば、ハンバーガー・コーヒー・文庫本が全てアメリカでは1ドルで買えるとします」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
@@ -16857,8 +16866,6 @@
   - 「図２は、5 年遡った 2015 年時点のデータを用いて同様の試算結果を描画したものである」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
   - 「今回新たな計測結果からも、サービス産業を中心とする非製造業の生産性につい」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
   - 「次に、ドイツとの比較の結果を示す」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
-  - 「2020 年の労働生産性比較の結果を示した図３か」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
-  - 「らは、 滝澤 （2020） の結果同様、 米国との比較とは大きく異なり、 製造業を中心として対独比」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
 - 検索結果の抜粋：
   - 「産業別労働生産性水準の国際比較 2024 - jpc-net.jp — ベルの生産性」にブレイクダウンした上で、その動向を観察する。これまでも、滝澤(2016、2018、2020)(生産性レポート Vol.2、Vol.7、Vol.13 で公表)において、米国および主要先進国との労働生産性水準の産業別比較が行われてきた。本レポートでは、直近の生産性レポート Vol.13(滝澤(2020))の計測方法 ...」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
   - 「ICOP | Related Projects | Groningen Growth and Development ... — Apr 23, 2026 · The ICOP project now covers about 30 countries in Asia, East and West Europe, and North and South America. Comparisons of manufacturing output and productivity, which are based on unit value ratio comparisons and disaggregated into 16 manufacturing branches, are available for almost all of these countries.」（https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en）

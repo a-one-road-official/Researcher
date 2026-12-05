@@ -8,443 +8,69 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T23:16:30.428529+00:00",
+ "researched_at": "2026-12-05T16:43:18.295366+00:00",
  "evidence": {
-  "手順・やり方": [
+  "SNS・note（X・検索結果の抜粋）": [
    {
-    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro",
+    "quote": "宇坂 悠北 on X: \"最後に、ストック指標を算出する時に使うBS項目や勘... 一つは、期末という一定時点の数値を使う方法だ。 ストックリストの数値だけで分析する場合や、特に期中の変化を考慮する必要がない場合は、この方法で良いと思う。 もう一つは、期首と期末の数値の平均値を使う方法だ。",
+    "url": "https://x.com/yuhoku69/status/2116647946708279773",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "宇坂 悠北 on X: \"最後に、ストック指標を算出する時に使うBS項目や勘... 最後に、ストック指標を算出する時に使うBS項目や勘定科目の数値について触れておこう。 一つは、期末という一定時点の数値を使う方法だ。ストックリストの数値だけで分析する場合や、特に期中の変化を考慮する必要がない場合は、この方法で良いと思う。 もう一つは、期首と期末の数値 ...",
+    "url": "https://x.com/yuhoku69/status/2116647946708279773",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "フローとストック · HonKit - GitHub Pagesストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み...ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas...フローとストック - Wikipediaストック・フローデータを - J-STAGE — ・flowという英単語は、そのまま「流れる」という意味 ・経済学的な意味でのフローは、そこから、「【一定期間】に流れた量」を指す ⇒もう少し言うと、一般的には「一定期間（普通は一年間）の経済活動の量」という意味で使う。これが多ければ多いほど、その国の経済活動が活発であり、また豊かであるという話になる ・代表例が【（広義の）国民所得】 ⇒ただ、「国民所得とはつまり一定期間の経済活動の量」と言っても、「経済活動の量って具体的になんだよ」となる。国民所得の場合は、「一定期間に作り出された［付加価値］",
+    "url": "https://teacheramesaka.github.io/highschooleconomics/01_09.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas... — Apr 14, 2026 · フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します。その出発点として使われる2つの代表的なアプローチが ストック型 と フロー型 です。 本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します。問題文を見た瞬間に ...",
     "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フェルミ推定の分解方法は大きく2つに分類されます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型アプローチの考え方と使いどころとは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型は「母数となる人口や世帯数から、対象の保有率・普及率を掛ける」方法が基本です",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「〜は何台？」「〜は何店？」という問い方はストック型のサインです",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フロー型アプローチの考え方と使いどころとは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フロー型は「1日・1ヶ月・1年といった時間軸で、単位時間あたりの発生量を積み上げる」方法です",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「〜の市場規模は？」という問い方も、売上（フロー）で答えることが多いためフロー型が活きます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型アプローチで解く問題の実例とは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "就業人口（参考値：約6,500万人）× 年間搭乗頻度（参考値：約1〜2回）＋ 旅行・観光利用（参考値：人口の30%が年1回）などで積み上げて推計する方法があります",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "15歳以上人口（参考値：約1.1億人）× コーヒー飲用率（参考値：約70%）× 1日あたり消費量（参考値：約1〜2杯）× 1杯あたり単価（参考値：缶コーヒー150円〜カフェ500円の加重平均）× 365日で年間市場規模を推計する方法があります",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実際のフェルミ推定では、ストック型とフロー型を組み合わせることで検算ができます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例：ATM台数をストック型で推計した後、「1台あたりの1日の利用回数 × 全台数」で年間取引回数を算出し、既知の数値感と照合することで推計の妥当性を確認できます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型とフロー型を混同して「台数 × 1日利用回数」を「総台数」として出してしまう（単位のミス）",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Market Sizing Models: 4 Methods, Formulas and Examples | Soreno",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "TAM, SAM, and SOM are nested scope boundaries, not separate modeling methods. You can calculate all three using bottom-up math, and each smaller circle must sit strictly inside the one above it using consistent units and time periods, almost always annual recurring revenue or yearly unit sales.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Durable goods and hardware require one extra step inside demand-side math: separating stock from flow. If households keep a residential heat pump or a laptop for several years, annual unit demand is not the total installed base. Yearly sales equal the installed base divided by the average replacement lifespan in years, plus net new first-time adopters entering the category that year.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "How to structure a 5-tab market sizing spreadsheet",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "BCG evaluates analytical and problem-solving skills in Step 3 (Case Interview) and Step 4 (Team Interview) of its four-step consulting interview process, following Step 1 (Application) and Step 2 (Skills Interview). Across McKinsey case interview,",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Chooses a supply-side capacity model with a clear operational reason, segments airports into two non-overlapping tiers, accounts for cleaning turnovers and maintenance days, shows clean vocalized arithmetic with units at every step, and closes with a profitability next step.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "McKinsey uses its Problem-Solving Interview to evaluate your logic on client scenarios and looks for specific solutions built for the case rather than standard frameworks. BCG assesses problem-solving, analytical, and communication skills during its Case Interview and Team Interview stages, focusing on clear segmentation, vocalized math, and business judgment.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェルミ推定の基礎知識や5つの手順、難易度別の例題・解答例、面接で評価されるポイントまで解説",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェルミ推定を解くための5つの手順",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "手順1．問いの定義と前提条件を確認する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "手順2．推定に使うアプローチを決める",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "手順3．計算に必要な要素へ因数分解する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "手順4．根拠のある数値を代入して計算する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "手順5．計算結果が現実的か検証する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェルミは、限られた情報から物理現象などの規模を素早く概算する能力に優れていたことから、この推定方法がフェルミ推定と呼ばれるようになりました",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "たとえば店舗売上を求める場合でも、来店客数から考える方法のほか、座席数や回転数から推定する方法もあります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェルミ推定の問題は、大きくストック型とフロー型に分けて考えられます",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ストック型は特定時点に存在する数量を求める問題で、フロー型は一定期間に発生する数量や金額を求める問題です",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フロー型では、1日・1ヶ月・1年など、どの期間を対象にするかによって答えが変わります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェルミ推定は、一定の手順に沿って考えることで、初めて見る問題でも回答を組み立てやすくなります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "猫の数、冷蔵庫の台数、電柱の本数などが典型です",
+    "quote": "ストック問題とフロー問題の違い | ケース面接ジム — Jun 1, 2026 · フェルミ推定の問題は、ある時点の量を問うストック問題と、一定期間の量を問うフロー問題に大きく分かれます。見分け方と解き方の違いを整理します。 30秒でわかるこの記事 本文 約3分",
     "url": "https://casemensetsu.com/columns/stock-flow-difference",
     "pass": 3,
     "first_seen": "2026-11-08"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "答えを鵜呑みにせず複数視点で検証する習慣がサニティチェックの本質です",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "例えば「美容室の数」というストック問題を解いたあとに、「美容室が1年間にこなす来店回数」というフロー問題として解き直してみると、母数の使い方や式の作り方がどう変わるかを体感できます",
-    "url": "https://casemensetsu.com/columns/stock-flow-difference",
+    "quote": ":桁に注意して概算する(きれいな丸め値を使う)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "結果が極端な場合は、前提条件や計算式、桁数に誤りがないかを見直しましょう",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "この練習を重ねることで、本番でどちらの型が出ても落ち着いて対応できるようになります",
-    "url": "https://casemensetsu.com/columns/stock-flow-difference",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そのような方のために、この記事ではストック型（電柱・マンホール）・フロー型（コンビニ売上）・市場規模型の",
+    "quote": "計算結果が直感に反するほど小さい（または大きい）場合、前提の設定に誤りがある可能性が高いものです",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "例題を解く前に知っておく解法の型（4ステップ）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "共通の4ステップ",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【ストック型・例題1】日本の電柱は何本あるか",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step1: 前提確認",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step2: アプローチ設定",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step3: モデル化",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Step4: 数値計算と検算",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【ストック型・例題2】全国のマンホールは何基あるか",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【フロー型・例題3】コンビニ1店舗の1日の売上はいくらか",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【市場規模型・例題4】日本の即席麺（カップ麺・袋麺）の国内市場規模を推定する",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "各例題では、この型を毎回なぞります",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "表現の粒度は媒体によってやや異なりますが、以下の4ステップが広く用いられています",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "で解くことで、型の汎用性を確認しましょう",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ストック型から一歩進み、",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "採用数だけを残高の差に使わない手順を記録します",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "03 次回の確認方法を決める",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この記事では、MBB内定者が実際の高難易度フェルミ推定3問を5ステップで解説します",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "解き方の型や覚えておくべき基礎数値も整理しているので、選考直前の総仕上げにも活用してください",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェルミ推定の解き方｜基本の5ステップ",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ1：前提確認（定義の確定）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ2：アプローチ設定（需要側か供給側か）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ3：モデル化（MECEな分解式を立てる）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ4：数値計算（概算で桁を出す）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ5：評価（リアリティチェック）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "頻出パターンの分類（この3問はどの型か）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ1：前提確認とアプローチの選択",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ2：宿泊施設の分解",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ3：稼働率と宿泊人数の仮定",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ4：日帰り客の加算",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ5：リアリティチェック",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ステップ2：需要側の分解",
+    "quote": "型を覚えるだけでなく、本番で陥りやすい落とし穴を先に知っておきましょう",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -462,55 +88,181 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Beyond case interviews, the market sizing framework directly applies to:",
+    "quote": "Common Market Sizing Mistakes (and How to Fix Them)",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "profitability case frameworks",
+    "quote": "Mistake 1: Forgetting Major Segments",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "There are two fundamental methods for market sizing: top-down and bottom-up. Choosing the right approach depends on the data you have available and the precision required.",
+    "quote": "Mistake 2: False Precision",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "More granular (more steps)",
+    "quote": "Mistake 3: No Sanity Check",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "The top-down method starts with a large, known number and narrows it through a series of logical filters. It works best when you can anchor on a reliable macro statistic — such as total population, GDP, or industry revenue.",
+    "quote": "Mistake 4: Assumption Stacking Without Intermediate Checks",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Step-by-step process:",
+    "quote": "Mistake 5: Confusing Stock vs. Flow",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "The top-down approach is sometimes called the “funnel method” because you progressively narrow a large number through increasingly specific filters until you reach your target market. The segmentation logic mirrors the",
+    "quote": "Mistake 6: Ignoring the Time Dimension",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Notice how each step explicitly states an assumption. In our experience coaching candidates, interviewers care more about the clarity of your logic than the precision of your final number.",
+    "quote": "Mistake 7: Applying National Averages to Local Markets",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Avoid the seven common mistakes — especially missing segments, false precision, and failing to sanity-check",
     "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
   ],
   "実例": [
+   {
+    "quote": "フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "推計した結果、「日本の電柱の数は約3,600万本」という答えが出ました",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば「日本の電線総延長を電柱間隔（約50m）で割ると」や「電力会社の公開データと比較する」方法が使えます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「約9万台という結果です",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「9万台という結果です",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "桁を間違えずに素早く計算し、結果を検証する力",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CDBエージェントが支援した選考事例でも、評価の優先度は「①思考プロセス ②コミュニケーション ③数字の正確さ」の順で、数字の精度は最後です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とケース面接は混同されがちですが、問われていることが異なります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定は「数量を概算する」問題で、ケース面接は「課題を分析し、打ち手を提案する」問題です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、その売上を1.5倍にするには?」という二段階の出題で、フェルミ推定がそのままケース面接の入口になります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":結果を別の角度から確かめ、実感値と照らす",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "①の結果と桁が一致するので、3,000万〜3,300万本と答えます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CDBエージェントの選考支援でも、供給・需要の両面から検算できた候補者は、上位ファームのケース面接でも安定して評価されています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CDBエージェントの選考データでも、売上推定から施策への展開はケース面接の入口として最も出題例が多いパターンです",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この構造はサブスクリプション事業全般に共通するため、SaaSやメディアのケースにも転用できます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "B-1(缶コーヒー)の結果を部品として再利用します",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "チャネル分解が漏れなくダブりなく(MECE)できているか、他の問題(B-1)の結果を部品として使い回せたか",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本章の内容は、コンサル特化型転職エージェント「CDBエージェント」が直近に支援した中途選考の事例(出題傾向・候補者へのフィードバック)をもとにしています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本章は当社の支援事例の範囲で確認された傾向をまとめたものであり、特定ファームの選考内容を断定するものではありません",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro",
     "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
@@ -1022,27 +774,1217 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "検索結果の抜粋": [
+  "一次情報の探し方": [
    {
-    "quote": "フローとストック · HonKit - GitHub Pagesストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み...ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas...フローとストック - Wikipediaストック・フローデータを - J-STAGE — ・flowという英単語は、そのまま「流れる」という意味 ・経済学的な意味でのフローは、そこから、「【一定期間】に流れた量」を指す ⇒もう少し言うと、一般的には「一定期間（普通は一年間）の経済活動の量」という意味で使う。これが多ければ多いほど、その国の経済活動が活発であり、また豊かであるという話になる ・代表例が【（広義の）国民所得】 ⇒ただ、「国民所得とはつまり一定期間の経済活動の量」と言っても、「経済活動の量って具体的になんだよ」となる。国民所得の場合は、「一定期間に作り出された［付加価値］",
-    "url": "https://teacheramesaka.github.io/highschooleconomics/01_09.html",
+    "quote": "その後、HR部に所属し採用活動、採用に関する業務効率化、採用管理システム導入におけるPMを行い、企業規模の大幅な拡大に貢献",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas... — Apr 14, 2026 · フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します。その出発点として使われる2つの代表的なアプローチが ストック型 と フロー型 です。 本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します。問題文を見た瞬間に ...",
+    "quote": "ファームによって異なる出題傾向・出題形式と、面接官が本当に見ているポイント（一次情報）",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本記事は、国内最大級のコンサルタントプラットフォーム「コンサルデータバンク（CDB）」が、コンサル特化転職エージェント「CDBエージェント」の中途選考支援で得られた一次情報（出題傾向・候補者フィードバック）をもとに作成しています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例題の参考数値は、政府統計・業界団体統計・調査会社の公表データ等の出典を明記しています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "＼4社の求人・先行難易度を比較しませんか？／",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「今回は、人口という確実な数値から出発できる需要側のアプローチを採用します",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "※出典:総務省「人口推計」(2026年6月概算値)、総務省「令和2年国勢調査」、総務省「労働力調査」(2026年)、総務省「住民基本台帳に基づく人口、人口動態及び世帯数」(2025年1月1日現在)、厚生労働省「人口動態統計」(2024年概数)、国土地理院「全国都道府県市区町村別面積調」、日本フランチャイズチェーン協会統計ほか",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「数値を置きやすい①を採用し、②を最後の検算に使います",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":約180億膳規模(輸入統計等に基づく推計",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":この問いには公的な単一の確定値はありませんが、業界統計(実働台数 × 日車あたり運送回数)から1日70万〜90万回規模と推計され、上記の答えと整合します",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":決算からの逆算で国内1店舗あたり年商1.5億円前後 = 日販40万円規模と推計される(繁忙店はさらに上)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":大手3社の平均日販は約55万〜70万円で、セブン-イレブンが約70万円で最大(各社決算)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "10スクリーンで5.5億円+飲食・物販となり、供給側の統計と整合(日本映画製作者連盟の統計からの逆算)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "Public securities filings give you audited financial anchors for peer pricing, customer counts, and segment revenue. In the United States, the SEC's EDGAR system gives free public access to millions of informational documents filed by publicly traded companies, including registration statements and periodic reports.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Public peer filings: Read S-1 registration statements and 10-K segment footnotes on SEC EDGAR for customer counts, net dollar retention, and average revenue per user.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Tab 1 (Control and Sources): All blue-font input cells, scenario selector switch (Bear, Base, Bull), currency and year settings, and a source log naming the exact filing, survey, or report for every input.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "SEC EDGAR: Search Filings and APIs",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Pair those filings with government census tables and primary willingness-to-pay customer interviews.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2026年12月10日(木) ソング本部 デザインチーム 採用セミナー",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "コンサルティングファームなどの採用面接では、実際に論理的に考える力や仮説を立てる力を確認するために出題されることがあります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "国勢調査と住民基本台帳では対象の定義が違うため、参照する統計を確認したうえで使いましょう",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、既知の統計や身近な感覚と比べたり、別のアプローチから概算したりする方法も有効です",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェルミ推定では、統計の細かな数値をそのまま使う必要はありません",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計によって18歳人口の定義が異なる点は押さえておきましょう",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "令和7年度学校基本統計（学校基本調査の結果）確定値",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ここでは、日本フランチャイズチェーン協会の統計対象となる主要コンビニチェーンの店舗を想定します",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "協会の統計はJFA正会員のコンビニ本部を対象としているため、妥当性検証の条件もそろえやすくなります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "1店舗当たりの商圏人口は公的な基礎数値ではないため、ここでは生活圏にあるコンビニの店舗密度から約2,000人と仮定しています",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし公表統計と比較する際は、対象範囲をそろえる必要がある",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "実際の統計と照らす場合も、豆・インスタントの小売額、カフェの飲食代、コーヒー飲料のいずれを含むかで公表値は大きく変わります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "各問題には公的な統計の数値を掲載しているため、自身の推定値と照合してどこにズレが生じたかも確認できます",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "公的統計によると、日本の電柱本数は約3,550万〜3,600万本です",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "時点は「現在に近い時点」（建設年度による差があるため厳密な現時点は統計でも把握困難）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "日本の総人口：約1億2,000万人（総務省統計局人口推計、2024年10月時点で約1億2,380万人）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "日本フランチャイズチェーン協会 統計データ",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統計値との照合は推定の正確さを確認するためではなく、どの変数の設定がズレを生んでいるかを特定するために使う",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み分ける｜職務基礎力試験BEST 対策問題集",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み分ける",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "月末の在籍人数と、月間の採用・退職人数は足せる数が違います",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "期首100人・採用30人・退職20人の自作例と2つの図で、残高の増減、期間の重複、平均人数が決まらない理由を解説します",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "期間と範囲がそろう単純な人数例なら、期末＝期首＋採用−退職で確認できます",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "独自例：採用30人でも、在籍の増加は10人",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "累計採用者数は、現在の在籍人数ではない",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "採用30−退職20",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "月初に100人在籍し、その月に30人を採用したとします",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "100人は月初という一時点の人数、30人は月間という期間に起きた採用の人数です",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "月初在籍100人、月間採用30人、月間退職20人とします",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "採用と退職は対象範囲がそろい、在籍人数の出入りはこの二種類だけだったと仮定します",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "採用30人は流入、退職20人は流出で、在籍の純増は10人となります",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「採用が30人だから在籍人数は30%増」と読むと、退職20人を落としています",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "採用人数を月初在籍100人で割った30%という比率を計算することはできますが、在籍人数の増加率とは別の指標です",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "出た数値を外部アンカー（人口・世帯数・公的統計など）と突き合わせ、桁感がおかしくないかを確かめます",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "総務省統計局「人口推計（2025年）・2025年国勢調査速報」",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "総務省統計局「労働力調査（2025年平均）」",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "総務省統計局・経済産業省「令和3年経済センサス」",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "厚生労働省「人口動態統計2024年確定数」",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "総世帯数を約5,500万世帯として、固定電話の世帯保有率を推定値40%と置きます（なお最新の統計では約55%とされており、実態はやや高い可能性があります）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "電話の問題でも、推計後に「公的な契約数統計との桁感の差」を整理することで、推計の質を自己評価できます",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "実際は約5.7万店なのでこの方法で正しいオーダーが出ます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "4ステップのプロセス",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定には再現性のある4つのステップがあります",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "どんな問題でもこの型に当てはめることで、パニックにならずに答えを出せます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 1：問いの定義（Clarify）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 2：分解の設計（Structure）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 3：数字を入れて計算（Calculate）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 4：サニティチェック（Sanity Check）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 1〜4の手順で考えてみてください",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 1で「ラーメン屋」の定義を確認（専門店のみ？）し、STEP 2で需要側（人口×利用率）か供給側（商圏人口÷店舗あたり商圏）かを選択します",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 3で数字を入れ（東京1,400万人÷商圏3,000人≒4,700店）、STEP 4でサニティチェック（「ラーメン屋はコンビニの半分程度」など）を行います",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "4ステップを意識することでパニックにならず答えを出せます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "タクシー台数はストック型、タクシーの年間売上はフロー型で考えます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「美容院の数」はストック型（今存在する数）で解きます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CDBエージェント（コンサル特化型転職支援）",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "頻出4パターン（存在数・フロー・売上・市場規模）と、難易度・想定時間つきの練習の進め方",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "就活・新卒選考の方は、「解き方5ステップ」と「基礎数値一覧」から順に読み進めるのがおすすめです",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "典型例が「ラーメン店の年商を推定してください",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップ",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定は、どんな問題でも次の5ステップで解けます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "面接では、このステップを「声に出しながら」進めることが重要です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "面接で差がつくのは、ステップ1の「前提確認」とステップ5の「検証」です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "5ステップを、面接でそのまま話せる形で通してみます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ステップ1:前提確認",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ステップ2:因数分解(アプローチ選択)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "1つは需要側から、人口を1店舗が支える商圏人口で割る方法",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "もう1つは供給側から、大手チェーン各社の店舗数を積み上げる方法です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ステップ3:数値仮定(根拠つき)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro",
     "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "ストック問題とフロー問題の違い | ケース面接ジム — Jun 1, 2026 · フェルミ推定の問題は、ある時点の量を問うストック問題と、一定期間の量を問うフロー問題に大きく分かれます。見分け方と解き方の違いを整理します。 30秒でわかるこの記事 本文 約3分",
+    "quote": "本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェルミ推定の分解方法は大きく2つに分類されます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ストック型アプローチの考え方と使いどころとは？",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ストック型は「母数となる人口や世帯数から、対象の保有率・普及率を掛ける」方法が基本です",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「〜は何台？」「〜は何店？」という問い方はストック型のサインです",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フロー型アプローチの考え方と使いどころとは？",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フロー型は「1日・1ヶ月・1年といった時間軸で、単位時間あたりの発生量を積み上げる」方法です",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「〜の市場規模は？」という問い方も、売上（フロー）で答えることが多いためフロー型が活きます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ストック型アプローチで解く問題の実例とは？",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "就業人口（参考値：約6,500万人）× 年間搭乗頻度（参考値：約1〜2回）＋ 旅行・観光利用（参考値：人口の30%が年1回）などで積み上げて推計する方法があります",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "15歳以上人口（参考値：約1.1億人）× コーヒー飲用率（参考値：約70%）× 1日あたり消費量（参考値：約1〜2杯）× 1杯あたり単価（参考値：缶コーヒー150円〜カフェ500円の加重平均）× 365日で年間市場規模を推計する方法があります",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実際のフェルミ推定では、ストック型とフロー型を組み合わせることで検算ができます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例：ATM台数をストック型で推計した後、「1台あたりの1日の利用回数 × 全台数」で年間取引回数を算出し、既知の数値感と照合することで推計の妥当性を確認できます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ストック型とフロー型を混同して「台数 × 1日利用回数」を「総台数」として出してしまう（単位のミス）",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Market Sizing Models: 4 Methods, Formulas and Examples | Soreno",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "TAM, SAM, and SOM are nested scope boundaries, not separate modeling methods. You can calculate all three using bottom-up math, and each smaller circle must sit strictly inside the one above it using consistent units and time periods, almost always annual recurring revenue or yearly unit sales.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Durable goods and hardware require one extra step inside demand-side math: separating stock from flow. If households keep a residential heat pump or a laptop for several years, annual unit demand is not the total installed base. Yearly sales equal the installed base divided by the average replacement lifespan in years, plus net new first-time adopters entering the category that year.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to structure a 5-tab market sizing spreadsheet",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "BCG evaluates analytical and problem-solving skills in Step 3 (Case Interview) and Step 4 (Team Interview) of its four-step consulting interview process, following Step 1 (Application) and Step 2 (Skills Interview). Across McKinsey case interview,",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Chooses a supply-side capacity model with a clear operational reason, segments airports into two non-overlapping tiers, accounts for cleaning turnovers and maintenance days, shows clean vocalized arithmetic with units at every step, and closes with a profitability next step.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "McKinsey uses its Problem-Solving Interview to evaluate your logic on client scenarios and looks for specific solutions built for the case rather than standard frameworks. BCG assesses problem-solving, analytical, and communication skills during its Case Interview and Team Interview stages, focusing on clear segmentation, vocalized math, and business judgment.",
+    "url": "https://soreno.ai/articles/market-sizing-models",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェルミ推定の基礎知識や5つの手順、難易度別の例題・解答例、面接で評価されるポイントまで解説",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェルミ推定を解くための5つの手順",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "手順1．問いの定義と前提条件を確認する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "手順2．推定に使うアプローチを決める",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "手順3．計算に必要な要素へ因数分解する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "手順4．根拠のある数値を代入して計算する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "手順5．計算結果が現実的か検証する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェルミは、限られた情報から物理現象などの規模を素早く概算する能力に優れていたことから、この推定方法がフェルミ推定と呼ばれるようになりました",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "たとえば店舗売上を求める場合でも、来店客数から考える方法のほか、座席数や回転数から推定する方法もあります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェルミ推定の問題は、大きくストック型とフロー型に分けて考えられます",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ストック型は特定時点に存在する数量を求める問題で、フロー型は一定期間に発生する数量や金額を求める問題です",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フロー型では、1日・1ヶ月・1年など、どの期間を対象にするかによって答えが変わります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェルミ推定は、一定の手順に沿って考えることで、初めて見る問題でも回答を組み立てやすくなります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "猫の数、冷蔵庫の台数、電柱の本数などが典型です",
     "url": "https://casemensetsu.com/columns/stock-flow-difference",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば「美容室の数」というストック問題を解いたあとに、「美容室が1年間にこなす来店回数」というフロー問題として解き直してみると、母数の使い方や式の作り方がどう変わるかを体感できます",
+    "url": "https://casemensetsu.com/columns/stock-flow-difference",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この練習を重ねることで、本番でどちらの型が出ても落ち着いて対応できるようになります",
+    "url": "https://casemensetsu.com/columns/stock-flow-difference",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "そのような方のために、この記事ではストック型（電柱・マンホール）・フロー型（コンビニ売上）・市場規模型の",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例題を解く前に知っておく解法の型（4ステップ）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "共通の4ステップ",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【ストック型・例題1】日本の電柱は何本あるか",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step1: 前提確認",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step2: アプローチ設定",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step3: モデル化",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step4: 数値計算と検算",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【ストック型・例題2】全国のマンホールは何基あるか",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【フロー型・例題3】コンビニ1店舗の1日の売上はいくらか",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【市場規模型・例題4】日本の即席麺（カップ麺・袋麺）の国内市場規模を推定する",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "各例題では、この型を毎回なぞります",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "表現の粒度は媒体によってやや異なりますが、以下の4ステップが広く用いられています",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "で解くことで、型の汎用性を確認しましょう",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ストック型から一歩進み、",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "採用数だけを残高の差に使わない手順を記録します",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "03 次回の確認方法を決める",
+    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この記事では、MBB内定者が実際の高難易度フェルミ推定3問を5ステップで解説します",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "解き方の型や覚えておくべき基礎数値も整理しているので、選考直前の総仕上げにも活用してください",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フェルミ推定の解き方｜基本の5ステップ",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ1：前提確認（定義の確定）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ2：アプローチ設定（需要側か供給側か）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ3：モデル化（MECEな分解式を立てる）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ4：数値計算（概算で桁を出す）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ5：評価（リアリティチェック）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "頻出パターンの分類（この3問はどの型か）",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ1：前提確認とアプローチの選択",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ2：宿泊施設の分解",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ3：稼働率と宿泊人数の仮定",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ4：日帰り客の加算",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ5：リアリティチェック",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ステップ2：需要側の分解",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Master bottom-up and top-down market sizing for consulting case interviews. Includes Fermi estimation techniques, worked examples, decision framework for choosing your approach, common mistakes, and practice exercises at increasing difficulty.",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "This guide covers both core approaches in depth — top-down market sizing and bottom-up market sizing — with multiple worked examples, a decision framework for choosing between them, sanity-check benchmarks, speed hacks for time-pressured interviews, common mistakes, and practice exercises at increasing difficulty levels.",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Beyond case interviews, the market sizing framework directly applies to:",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "profitability case frameworks",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "There are two fundamental methods for market sizing: top-down and bottom-up. Choosing the right approach depends on the data you have available and the precision required.",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "More granular (more steps)",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The top-down method starts with a large, known number and narrows it through a series of logical filters. It works best when you can anchor on a reliable macro statistic — such as total population, GDP, or industry revenue.",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Step-by-step process:",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The top-down approach is sometimes called the “funnel method” because you progressively narrow a large number through increasingly specific filters until you reach your target market. The segmentation logic mirrors the",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Notice how each step explicitly states an assumption. In our experience coaching candidates, interviewers care more about the clarity of your logic than the precision of your final number.",
+    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "物理学者エンリコ・フェルミが、手元の情報だけで核爆発のエネルギーを推計したことが名前の由来です",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "これがフェルミ推定の本質——「知っていること」を積み重ねて「知らないこと」を導く技術です",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本にコンビニは何軒あるか推計してください",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の本質は「知っていることを積み重ねる」ことです",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定はその場で「10億〜50億円規模」という仮説を立て、議論を前に進める力です",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "面接官から「日本の年間ビール消費量を推計してください」と言われました",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "コンサル面接でフェルミ推定が使われる理由を体現する問いです",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定には再現性のある4つのステップがあります",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "知っている数字を前提として置き、掛け算・割り算で積み上げる",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「東京都内のラーメン屋の数を推計してください」と言われました",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の分解には大きく2種類のアプローチがあります",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「日本の美容院の数」と「日本で1日に行われるヘアカットの回数」を推計してください",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "日本の人口1.2億人のうち月1回利用する人を推計し、1店舗の月間処理能力で割ります",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "問いの性質を見極めてアプローチを選ぶことが、効率的な推計の第一歩です",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とは？例題20問と解き方を回答付きで解説【コンサル面接対策】",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とは、正確なデータが手元にない数量を、論理的な分解と仮定の積み上げで概算する思考法です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "志望ファームでフェルミ推定が実際に出るのか知りたい",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とは?30秒でわかる基本",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定は、この実務能力を短時間で確認できるため、選考の定番になっています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "桁を間違えずに素早く計算し、結果を検証する力",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とケース面接は混同されがちですが、問われていることが異なります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定は「数量を概算する」問題で、ケース面接は「課題を分析し、打ち手を提案する」問題です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "典型例が「ラーメン店の年商を推定してください",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、その売上を1.5倍にするには?」という二段階の出題で、フェルミ推定がそのままケース面接の入口になります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "つまりフェルミ推定で作った「売上の構造式」は、そのまま打ち手を考える切り口になります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本記事の例題でも、この「推定から施策への接続」まで練習できるよう、深掘り質問付きの問題を用意しています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップ",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
    {
     "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro",
     "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
@@ -1517,410 +2459,53 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Public securities filings give you audited financial anchors for peer pricing, customer counts, and segment revenue. In the United States, the SEC's EDGAR system gives free public access to millions of informational documents filed by publicly traded companies, including registration statements and periodic reports.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Public peer filings: Read S-1 registration statements and 10-K segment footnotes on SEC EDGAR for customer counts, net dollar retention, and average revenue per user.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Tab 1 (Control and Sources): All blue-font input cells, scenario selector switch (Bear, Base, Bull), currency and year settings, and a source log naming the exact filing, survey, or report for every input.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "SEC EDGAR: Search Filings and APIs",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Pair those filings with government census tables and primary willingness-to-pay customer interviews.",
-    "url": "https://soreno.ai/articles/market-sizing-models",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2026年12月10日(木) ソング本部 デザインチーム 採用セミナー",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "コンサルティングファームなどの採用面接では、実際に論理的に考える力や仮説を立てる力を確認するために出題されることがあります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "国勢調査と住民基本台帳では対象の定義が違うため、参照する統計を確認したうえで使いましょう",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、既知の統計や身近な感覚と比べたり、別のアプローチから概算したりする方法も有効です",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フェルミ推定では、統計の細かな数値をそのまま使う必要はありません",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計によって18歳人口の定義が異なる点は押さえておきましょう",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "令和7年度学校基本統計（学校基本調査の結果）確定値",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここでは、日本フランチャイズチェーン協会の統計対象となる主要コンビニチェーンの店舗を想定します",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "協会の統計はJFA正会員のコンビニ本部を対象としているため、妥当性検証の条件もそろえやすくなります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "1店舗当たりの商圏人口は公的な基礎数値ではないため、ここでは生活圏にあるコンビニの店舗密度から約2,000人と仮定しています",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし公表統計と比較する際は、対象範囲をそろえる必要がある",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実際の統計と照らす場合も、豆・インスタントの小売額、カフェの飲食代、コーヒー飲料のいずれを含むかで公表値は大きく変わります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "各問題には公的な統計の数値を掲載しているため、自身の推定値と照合してどこにズレが生じたかも確認できます",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "公的統計によると、日本の電柱本数は約3,550万〜3,600万本です",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "時点は「現在に近い時点」（建設年度による差があるため厳密な現時点は統計でも把握困難）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "日本の総人口：約1億2,000万人（総務省統計局人口推計、2024年10月時点で約1億2,380万人）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "日本フランチャイズチェーン協会 統計データ",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統計値との照合は推定の正確さを確認するためではなく、どの変数の設定がズレを生んでいるかを特定するために使う",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み分ける｜職務基礎力試験BEST 対策問題集",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み分ける",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "月末の在籍人数と、月間の採用・退職人数は足せる数が違います",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "期首100人・採用30人・退職20人の自作例と2つの図で、残高の増減、期間の重複、平均人数が決まらない理由を解説します",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "期間と範囲がそろう単純な人数例なら、期末＝期首＋採用−退職で確認できます",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "独自例：採用30人でも、在籍の増加は10人",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "累計採用者数は、現在の在籍人数ではない",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "採用30−退職20",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "月初に100人在籍し、その月に30人を採用したとします",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "100人は月初という一時点の人数、30人は月間という期間に起きた採用の人数です",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "月初在籍100人、月間採用30人、月間退職20人とします",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "採用と退職は対象範囲がそろい、在籍人数の出入りはこの二種類だけだったと仮定します",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "採用30人は流入、退職20人は流出で、在籍の純増は10人となります",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「採用が30人だから在籍人数は30%増」と読むと、退職20人を落としています",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "採用人数を月初在籍100人で割った30%という比率を計算することはできますが、在籍人数の増加率とは別の指標です",
-    "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "出た数値を外部アンカー（人口・世帯数・公的統計など）と突き合わせ、桁感がおかしくないかを確かめます",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "総務省統計局「人口推計（2025年）・2025年国勢調査速報」",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "総務省統計局「労働力調査（2025年平均）」",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "総務省統計局・経済産業省「令和3年経済センサス」",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "厚生労働省「人口動態統計2024年確定数」",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "総世帯数を約5,500万世帯として、固定電話の世帯保有率を推定値40%と置きます（なお最新の統計では約55%とされており、実態はやや高い可能性があります）",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "電話の問題でも、推計後に「公的な契約数統計との桁感の差」を整理することで、推計の質を自己評価できます",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "宇坂 悠北 on X: \"最後に、ストック指標を算出する時に使うBS項目や勘... 一つは、期末という一定時点の数値を使う方法だ。 ストックリストの数値だけで分析する場合や、特に期中の変化を考慮する必要がない場合は、この方法で良いと思う。 もう一つは、期首と期末の数値の平均値を使う方法だ。",
-    "url": "https://x.com/yuhoku69/status/2116647946708279773",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "宇坂 悠北 on X: \"最後に、ストック指標を算出する時に使うBS項目や勘... 最後に、ストック指標を算出する時に使うBS項目や勘定科目の数値について触れておこう。 一つは、期末という一定時点の数値を使う方法だ。ストックリストの数値だけで分析する場合や、特に期中の変化を考慮する必要がない場合は、この方法で良いと思う。 もう一つは、期首と期末の数値 ...",
-    "url": "https://x.com/yuhoku69/status/2116647946708279773",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "結果が極端な場合は、前提条件や計算式、桁数に誤りがないかを見直しましょう",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "計算結果が直感に反するほど小さい（または大きい）場合、前提の設定に誤りがある可能性が高いものです",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3142/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "型を覚えるだけでなく、本番で陥りやすい落とし穴を先に知っておきましょう",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/934/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Master bottom-up and top-down market sizing for consulting case interviews. Includes Fermi estimation techniques, worked examples, decision framework for choosing your approach, common mistakes, and practice exercises at increasing difficulty.",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "This guide covers both core approaches in depth — top-down market sizing and bottom-up market sizing — with multiple worked examples, a decision framework for choosing between them, sanity-check benchmarks, speed hacks for time-pressured interviews, common mistakes, and practice exercises at increasing difficulty levels.",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Common Market Sizing Mistakes (and How to Fix Them)",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Mistake 1: Forgetting Major Segments",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Mistake 2: False Precision",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Mistake 3: No Sanity Check",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Mistake 4: Assumption Stacking Without Intermediate Checks",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Mistake 5: Confusing Stock vs. Flow",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Mistake 6: Ignoring the Time Dimension",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Mistake 7: Applying National Averages to Local Markets",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Avoid the seven common mistakes — especially missing segments, false precision, and failing to sanity-check",
-    "url": "https://casescoach.com/en/guides/market-sizing-techniques/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/sponge_note/n/nfd5cd9cd526f",
+    "url": "https://note.com/kuma_kuma_con/n/n180b5c785972",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/naoki0921/n/na53df93372ae",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/komuin_help/n/n39992a30c77e",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/312",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/yukikura_jazz/n/n443f0fdced26",
+    "url": "https://strand-partners.com/shiryo/fermi-case",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tnmn0312/n/n14c2b4cad1bb",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3138/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hsp_kazu/n/n535f9631180a",
+    "url": "https://casemensetsu.com/columns/stock-flow-difference",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shukatsu_kyoushi/n/n66f10806eba8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caseprep.jp/learn/fermi",
     "status": "ok",
     "method": "http"
    },
@@ -1930,7 +2515,7 @@
     "method": "http"
    },
    {
-    "url": "https://casemensetsu.com/columns/stock-flow-difference",
+    "url": "https://note.com/naoki0921/n/na53df93372ae",
     "status": "ok",
     "method": "http"
    },
@@ -1940,17 +2525,17 @@
     "method": "http"
    },
    {
-    "url": "https://teacheramesaka.github.io/highschooleconomics/01_09.html",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3140/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://consul-data-bank.com/insight/11106/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
     "status": "ok",
     "method": "http"
    },
@@ -1965,32 +2550,62 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.casebasix.com/pages/market-sizing",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/312",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.casetutor.com/blog/market-sizing-mastery-a-step-by-step-guide-with-real-interview-practice",
+    "url": "https://unistyleinc.com/techniques/1459",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://umbrex.com/resources/market-sizing-playbook/",
+    "url": "https://factlogic.jp/best_strategy_of_felmi_estimation/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hackingthecaseinterview.com/pages/estimation-techniques-case-interview",
+    "url": "https://www.concord-career.com/dictionary/fermi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://diamond.jp/articles/-/345144?page=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onecareer.jp/articles/1056",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://iboffer.com/blog/market-sizing-estimation-frameworks-ib-interviews",
+    "url": "https://soreno.ai/articles/market-sizing-models",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://businessmodelanalyst.com/market-sizing-framework/",
+    "url": "https://www.toughtongueai.com/blog/estimation-interview-prep",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.preplounge.com/consulting-forum/market-sizing-demad-vs-supply-side-17539",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careerinconsulting.com/market-sizing-questions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.myconsultingcoach.com/case-interview-how-to-segment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://strategycase.com/market-sizing-case-interviews/",
     "status": "ok",
     "method": "http"
    }
@@ -2000,100 +2615,128 @@
   {
    "query": "ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口） site:note.com",
    "results": [
-    "https://note.com/sponge_note/n/nfd5cd9cd526f",
-    "https://note.com/naoki0921/n/na53df93372ae",
-    "https://note.com/komuin_help/n/n39992a30c77e",
-    "https://note.com/yukikura_jazz/n/n443f0fdced26",
-    "https://note.com/tnmn0312/n/n14c2b4cad1bb",
-    "https://note.com/hsp_kazu/n/n535f9631180a",
-    "https://note.com/fsakura/n/n9e1474691235"
+    "https://note.com/kuma_kuma_con/n/n180b5c785972",
+    "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://info.nano.globis.ac.jp/r/digital-glossary/article/312",
+    "https://strand-partners.com/shiryo/fermi-case",
+    "https://akagiconsulting.com/blog/fermi-estimate/3138/",
+    "https://www.youtube.com/shorts/QA8WDcGk63E",
+    "https://consul-data-bank.com/insight/11106/",
+    "https://note.com/shukatsu_kyoushi/n/n66f10806eba8",
+    "https://note.com/naoki0921/n/na53df93372ae"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口） note",
    "results": [
-    "https://ja.wikipedia.org/wiki/フローとストック",
-    "https://casemensetsu.com/columns/stock-flow-difference",
-    "https://shakai-chireki-koumin.net/mahoroba-flow-and-stock/",
-    "https://teacheramesaka.github.io/highschooleconomics/01_09.html",
-    "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
+    "https://note.com/kuma_kuma_con/n/n180b5c785972",
     "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "https://www.jstage.jst.go.jp/article/lca/15/1/15_70/_pdf/-char/ja",
-    "https://casemensetsu.com/fermi-estimation/examples",
-    "https://note.com/komuin_help/n/n39992a30c77e",
-    "https://www.mlit.go.jp/jutakukentiku/house/content/001407001.pdf"
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://casemensetsu.com/columns/stock-flow-difference",
+    "https://info.nano.globis.ac.jp/r/digital-glossary/article/312",
+    "https://akagiconsulting.com/blog/fermi-estimate/3138/",
+    "https://www.youtube.com/shorts/QA8WDcGk63E",
+    "https://note.com/shukatsu_kyoushi/n/n66f10806eba8",
+    "https://caseprep.jp/learn/fermi",
+    "https://ja.wikipedia.org/wiki/フローとストック"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 15
   },
   {
    "query": "ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "https://casemensetsu.com/columns/stock-flow-difference",
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://akagiconsulting.com/blog/fermi-estimate/3140/",
+    "https://info.nano.globis.ac.jp/r/digital-glossary/article/312",
+    "https://www.youtube.com/shorts/QA8WDcGk63E",
+    "https://consul-data-bank.com/insight/11106/",
+    "https://caseprep.jp/learn/fermi",
+    "https://note.com/kuma_kuma_con/n/n180b5c785972",
+    "https://ja.wikipedia.org/wiki/フローとストック"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口） 事例",
    "results": [
-    "https://ja.wikipedia.org/wiki/フローとストック",
-    "https://casemensetsu.com/columns/stock-flow-difference",
-    "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "https://www.jstage.jst.go.jp/article/lca/15/1/15_70/_pdf/-char/ja",
-    "https://shakai-chireki-koumin.net/mahoroba-flow-and-stock/",
-    "https://note.com/komuin_help/n/n39992a30c77e",
-    "https://www.mlit.go.jp/jutakukentiku/house/content/001407001.pdf"
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://www.youtube.com/shorts/QA8WDcGk63E",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/312",
+    "https://unistyleinc.com/techniques/1459",
+    "https://note.com/shukatsu_kyoushi/n/n66f10806eba8",
+    "https://factlogic.jp/best_strategy_of_felmi_estimation/",
+    "https://www.concord-career.com/dictionary/fermi/",
+    "https://diamond.jp/articles/-/345144?page=2",
+    "https://www.onecareer.jp/articles/1056",
+    "https://ja.wikipedia.org/wiki/フローとストック"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "stock vs flow estimation market sizing demand side supply side sanity check",
    "results": [
-    "https://www.casebasix.com/pages/market-sizing",
-    "https://www.casetutor.com/blog/market-sizing-mastery-a-step-by-step-guide-with-real-interview-practice",
-    "https://umbrex.com/resources/market-sizing-playbook/",
-    "https://www.hackingthecaseinterview.com/pages/estimation-techniques-case-interview",
-    "https://iboffer.com/blog/market-sizing-estimation-frameworks-ib-interviews",
-    "https://businessmodelanalyst.com/market-sizing-framework/",
-    "https://www.boardinfinity.com/blog/guesstimates-market-sizing-step-by-step/"
+    "https://soreno.ai/articles/market-sizing-models",
+    "https://www.toughtongueai.com/blog/estimation-interview-prep",
+    "https://www.preplounge.com/consulting-forum/market-sizing-demad-vs-supply-side-17539",
+    "https://careerinconsulting.com/market-sizing-questions/",
+    "https://www.myconsultingcoach.com/case-interview-how-to-segment",
+    "https://strategycase.com/market-sizing-case-interviews/",
+    "https://www.casestar.io/cases/mckinsey/market-sizing",
+    "https://umbrex.com/resources/the-future-consultants-guide-to-case-interviews/market-sizing/",
+    "https://www.caseinterviewhub.com/post/market-sizing-case-interview"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:note.com ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）",
    "results": [
-    "https://note.com/sponge_note/n/nfd5cd9cd526f",
-    "https://note.com/lithe_wasp1715/n/n74af9a3e6dc6",
-    "https://note.com/komuin_help/n/n39992a30c77e",
-    "https://note.com/naoki0921/n/na53df93372ae",
-    "https://note.com/tnmn0312/n/n14c2b4cad1bb",
-    "https://note.com/hsp_kazu/n/n535f9631180a",
-    "https://note.com/yukikura_jazz/n/n443f0fdced26"
+    "https://note.com/shukatsu_kyoushi/n/n66f10806eba8",
+    "https://note.com/consul_komachi/n/ne8a2d7f4ee76",
+    "https://note.com/strategy_middle/n/n9f7f1fccbaba",
+    "https://note.com/gradsguide/n/n246053b570be",
+    "https://note.com/iku2104/n/n1d031f1469bc",
+    "https://note.com/zein_recruit/n/n63535cf7b98e",
+    "https://note.com/bright_mimosa394/n/n434cf517c297",
+    "https://note.com/mid_level_ct/n/nd422b25592f7",
+    "https://note.com/novastrategy/n/n9a72df771e57",
+    "https://note.com/case2offer/m/mbb6017c647a6/hashtag/%E3%82%B1%E3%83%BC%E3%82%B9%E9%9D%A2%E6%8E%A5"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）",
    "results": [
-    "https://x.com/Edgey_official/status/2124481159929204811",
     "https://x.com/takeshi03011/status/2111073520923054351",
-    "https://x.com/bmr_sri/status/2102943859672276994",
+    "https://x.com/Edgey_official/status/2124481159929204811",
     "https://x.com/erickqchan/status/2101448871130063338",
+    "https://x.com/DrKarte/status/2043507863893737709",
     "https://x.com/diizuka/status/2043505860551565823",
     "https://business.x.com/ja/advertising/measurement",
     "https://business.x.com/ja/help/campaign-setup/campaign-planner"
@@ -2115,338 +2758,669 @@
     "https://jp.linkedin.com/pulse/estimating-activity-durations-accurately-foundation-effective-sharma-d6xkc?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）",
    "results": [
-    "https://www.facebook.com/jmca.jp/photos/毎月安定的に売上をあげるストックビジネス化するために押さえるべき数値は３つです１商品当たりの粗利毎月増加する定期購入のお客様数１２か月後の継続率この値の変化に注/1277429135623304/",
-    "https://www.facebook.com/ZhuShiHuiShesutokkusoryushon/",
     "https://www.facebook.com/kazuyo.takashina/videos/ストックは使う時の自分を想像する単に保存するのではなく将来の自分がそれを使う場面を具体的にイメージして使いやすい状態にしておくことで調理のハードルがぐっと下がり/3477545672429049/",
+    "https://www.facebook.com/wadasach/photos/作業前指定席の数に対してストックの種類が多くなってしまって仕組みが崩れ始めている/10239538947804798/",
     "https://www.facebook.com/nikkeitest/photos/今週の日経test-力だめしです画像で問題をご覧ください正解と解説はこの下にあります画像をクリックしてご覧ください-正解4解説-フローは一定期間の変化生産額や収/2251071371649393/",
+    "https://www.facebook.com/yamanoyukiyoshi/photos/持続可能な資本主義新井-和宏-著-著者は現在の資本主義では企業も国も一定期間の利益であるフローを効率よく増やすことが最大の目的になっているとしこれに時間軸という/617940508403361/",
     "https://www.facebook.com/groups/572370336162985/permalink/28426457800327531/",
     "https://www.facebook.com/groups/627324771859424/posts/1320641179194443/",
     "https://www.facebook.com/nomura.jp/posts/第25回-日経stockリーグ参加チーム募集日経stockリーグ-は中学高校大学生のための金融経済学習コンテストです各チームが興味のあることや社会課題からテーマ/840728578090488/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口） note 社長",
    "results": [
-    "https://ja.wikipedia.org/wiki/フローとストック",
-    "https://casemensetsu.com/columns/stock-flow-difference",
-    "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "https://shakai-chireki-koumin.net/mahoroba-flow-and-stock/",
-    "https://note.com/komuin_help/n/n39992a30c77e",
-    "https://www.jstage.jst.go.jp/article/lca/15/1/15_70/_pdf/-char/ja",
-    "https://www.mlit.go.jp/jutakukentiku/house/content/001407001.pdf"
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://note.com/shukatsu_kyoushi/n/n66f10806eba8",
+    "https://factlogic.jp/best_strategy_of_felmi_estimation/",
+    "https://www.youtube.com/shorts/QA8WDcGk63E",
+    "https://qiita.com/Hikaru-Miyazaki/items/c6b3836509baf67fc3e1",
+    "https://www.onecareer.jp/articles/1056",
+    "https://fortna.co.jp/what-is-fermi-estimation/",
+    "https://pioedge.com/%E3%82%B1%E3%83%BC%E3%82%B9%E9%9D%A2%E6%8E%A5%E3%83%BB%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%EF%BC%88%E5%B0%B1%E6%B4%BB%E9%9D%A2%E6%8E%A5%E5%AF%BE/",
+    "https://unistyleinc.com/techniques/1459",
+    "https://ja.wikipedia.org/wiki/フローとストック"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口） X 投稿",
    "results": [
-    "https://ja.wikipedia.org/wiki/フローとストック",
-    "https://casemensetsu.com/columns/stock-flow-difference",
-    "https://shokumukiso-best.org/blog/shiryo-stock-flow.html",
-    "https://shakai-chireki-koumin.net/mahoroba-flow-and-stock/",
-    "https://www.jstage.jst.go.jp/article/lca/15/1/15_70/_pdf/-char/ja",
-    "https://note.com/komuin_help/n/n39992a30c77e",
-    "https://www.mlit.go.jp/jutakukentiku/house/content/001407001.pdf"
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://www.youtube.com/shorts/QA8WDcGk63E",
+    "https://unistyleinc.com/techniques/1459",
+    "https://note.com/shukatsu_kyoushi/n/n66f10806eba8",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/312",
+    "https://factlogic.jp/best_strategy_of_felmi_estimation/",
+    "https://www.concord-career.com/dictionary/fermi/",
+    "https://www.onecareer.jp/articles/1056",
+    "https://diamond.jp/articles/-/345144?page=2",
+    "https://ja.wikipedia.org/wiki/フローとストック"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "stock vs flow estimation market sizing demand side supply side sanity check site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/market-sizing-strategic-approach-understanding-tam-sam-sajal-roy-t7adf?tl=en",
-    "https://www.linkedin.com/pulse/tam-sam-som-comprehensive-guide-strategic-market-sizing-mohidul-alam-cjefc",
     "https://www.linkedin.com/advice/1/how-do-you-apply-market-sizing-techniques-different",
-    "https://www.linkedin.com/pulse/right-way-calculate-your-market-size-tam-sam-som-2025-md-irfan-habib-mswpf",
-    "https://www.linkedin.com/pulse/mastering-market-sizing-seize-opportunities-drive-strategic-sola-xkuie",
-    "https://www.linkedin.com/pulse/market-sizing-top-down-vs-bottom-up-when-use-which-kashish-malhotra-tkdjc/",
-    "https://www.linkedin.com/pulse/market-sizing-doesnt-suck-ditch-tamsamsom-something-useful-johnson-hixde/"
+    "https://www.linkedin.com/posts/ashwinmbbprep_rhhqxhknqy-activity-7496068709103566848-FV7r",
+    "https://www.linkedin.com/posts/niharika-sikka_market-sizing-top-down-vs-bottom-up-when-activity-7410541206226685952-cVbL",
+    "https://www.linkedin.com/advice/1/how-can-you-approach-market-sizing-questions-dx3vc",
+    "https://www.linkedin.com/top-content/business-strategy/understanding-investment-concepts/how-to-assess-value-in-investing/",
+    "https://www.linkedin.com/pulse/stop-chasing-fair-value-use-monte-carlo-scenarios-size-atuan-cfa-gb4xc",
+    "https://www.linkedin.com/top-content/finance/financial-planning-for-startups/startup-valuation-and-financial-projections/",
+    "https://www.linkedin.com/posts/dr-bhoomi_what-happens-when-a-company-issues-new-shares-activity-7405211090193993728-RCeA",
+    "https://www.linkedin.com/posts/ramakrushna-sahoo_dcfvaluation-financialmodeling-valuation-activity-7475857328521629696-QavN",
+    "https://www.linkedin.com/posts/rharpin_getting-an-investor-is-not-about-a-quick-activity-7489598395804880896-qjyA"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {
-  "手順・やり方": [
+  "失敗・落とし穴": [
    {
-    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "答えを鵜呑みにせず複数視点で検証する習慣がサニティチェックの本質です",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": ":桁に注意して概算する(きれいな丸め値を使う)",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フェルミ推定の分解方法は大きく2つに分類されます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型アプローチの考え方と使いどころとは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型は「母数となる人口や世帯数から、対象の保有率・普及率を掛ける」方法が基本です",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「〜は何台？」「〜は何店？」という問い方はストック型のサインです",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フロー型アプローチの考え方と使いどころとは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フロー型は「1日・1ヶ月・1年といった時間軸で、単位時間あたりの発生量を積み上げる」方法です",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「〜の市場規模は？」という問い方も、売上（フロー）で答えることが多いためフロー型が活きます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型アプローチで解く問題の実例とは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "就業人口（参考値：約6,500万人）× 年間搭乗頻度（参考値：約1〜2回）＋ 旅行・観光利用（参考値：人口の30%が年1回）などで積み上げて推計する方法があります",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "15歳以上人口（参考値：約1.1億人）× コーヒー飲用率（参考値：約70%）× 1日あたり消費量（参考値：約1〜2杯）× 1杯あたり単価（参考値：缶コーヒー150円〜カフェ500円の加重平均）× 365日で年間市場規模を推計する方法があります",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実際のフェルミ推定では、ストック型とフロー型を組み合わせることで検算ができます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例：ATM台数をストック型で推計した後、「1台あたりの1日の利用回数 × 全台数」で年間取引回数を算出し、既知の数値感と照合することで推計の妥当性を確認できます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ストック型とフロー型を混同して「台数 × 1日利用回数」を「総台数」として出してしまう（単位のミス）",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    }
   ],
   "実例": [
    {
-    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "CaseMaster Pro メディア編集部",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "推計した結果、「日本の電柱の数は約3,600万本」という答えが出ました",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "CaseMaster Pro は、MBB出身者が開発・監修するケース面接対策プラットフォームです",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "例えば「日本の電線総延長を電柱間隔（約50m）で割ると」や「電力会社の公開データと比較する」方法が使えます",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "「約9万台という結果です",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "1問10分のミニケースから、6軸評価つきの本番形式まで練習できます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "「9万台という結果です",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "「コンビニの数は？」→ ストック（店舗数）でもフロー（新規出店数から逆算）でも解けるケースがある",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "桁を間違えずに素早く計算し、結果を検証する力",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "ストック型アプローチで解く問題の実例とは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "CDBエージェントが支援した選考事例でも、評価の優先度は「①思考プロセス ②コミュニケーション ③数字の正確さ」の順で、数字の精度は最後です",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "例えば「自分の周りで○○を持っている人は何割か」から推測し、「なぜその割合を仮定したか」を一言添えることで説得力が増します",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定とケース面接は混同されがちですが、問われていることが異なります",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "CaseMaster Proなら、1問10分のミニケースから本番形式まで、回答ごとのフィードバック付きで練習できます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定は「数量を概算する」問題で、ケース面接は「課題を分析し、打ち手を提案する」問題です",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、その売上を1.5倍にするには?」という二段階の出題で、フェルミ推定がそのままケース面接の入口になります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":結果を別の角度から確かめ、実感値と照らす",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "①の結果と桁が一致するので、3,000万〜3,300万本と答えます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CDBエージェントの選考支援でも、供給・需要の両面から検算できた候補者は、上位ファームのケース面接でも安定して評価されています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CDBエージェントの選考データでも、売上推定から施策への展開はケース面接の入口として最も出題例が多いパターンです",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この構造はサブスクリプション事業全般に共通するため、SaaSやメディアのケースにも転用できます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "B-1(缶コーヒー)の結果を部品として再利用します",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "チャネル分解が漏れなくダブりなく(MECE)できているか、他の問題(B-1)の結果を部品として使い回せたか",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本章の内容は、コンサル特化型転職エージェント「CDBエージェント」が直近に支援した中途選考の事例(出題傾向・候補者へのフィードバック)をもとにしています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本章は当社の支援事例の範囲で確認された傾向をまとめたものであり、特定ファームの選考内容を断定するものではありません",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
-  "検索結果の抜粋": [
+  "一次情報の探し方": [
    {
-    "quote": "フローとストック · HonKit - GitHub Pagesストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み...ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas...フローとストック - Wikipediaストック・フローデータを - J-STAGE — ・flowという英単語は、そのまま「流れる」という意味 ・経済学的な意味でのフローは、そこから、「【一定期間】に流れた量」を指す ⇒もう少し言うと、一般的には「一定期間（普通は一年間）の経済活動の量」という意味で使う。これが多ければ多いほど、その国の経済活動が活発であり、また豊かであるという話になる ・代表例が【（広義の）国民所得】 ⇒ただ、「国民所得とはつまり一定期間の経済活動の量」と言っても、「経済活動の量って具体的になんだよ」となる。国民所得の場合は、「一定期間に作り出された［付加価値］",
-    "url": "https://teacheramesaka.github.io/highschooleconomics/01_09.html",
+    "quote": "その後、HR部に所属し採用活動、採用に関する業務効率化、採用管理システム導入におけるPMを行い、企業規模の大幅な拡大に貢献",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas... — Apr 14, 2026 · フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します。その出発点として使われる2つの代表的なアプローチが ストック型 と フロー型 です。 本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します。問題文を見た瞬間に ...",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "ファームによって異なる出題傾向・出題形式と、面接官が本当に見ているポイント（一次情報）",
+    "url": "https://consul-data-bank.com/insight/11106/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本記事は、国内最大級のコンサルタントプラットフォーム「コンサルデータバンク（CDB）」が、コンサル特化転職エージェント「CDBエージェント」の中途選考支援で得られた一次情報（出題傾向・候補者フィードバック）をもとに作成しています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例題の参考数値は、政府統計・業界団体統計・調査会社の公表データ等の出典を明記しています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "＼4社の求人・先行難易度を比較しませんか？／",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「今回は、人口という確実な数値から出発できる需要側のアプローチを採用します",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "※出典:総務省「人口推計」(2026年6月概算値)、総務省「令和2年国勢調査」、総務省「労働力調査」(2026年)、総務省「住民基本台帳に基づく人口、人口動態及び世帯数」(2025年1月1日現在)、厚生労働省「人口動態統計」(2024年概数)、国土地理院「全国都道府県市区町村別面積調」、日本フランチャイズチェーン協会統計ほか",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「数値を置きやすい①を採用し、②を最後の検算に使います",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":約180億膳規模(輸入統計等に基づく推計",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":この問いには公的な単一の確定値はありませんが、業界統計(実働台数 × 日車あたり運送回数)から1日70万〜90万回規模と推計され、上記の答えと整合します",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":決算からの逆算で国内1店舗あたり年商1.5億円前後 = 日販40万円規模と推計される(繁忙店はさらに上)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": ":大手3社の平均日販は約55万〜70万円で、セブン-イレブンが約70万円で最大(各社決算)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "10スクリーンで5.5億円+飲食・物販となり、供給側の統計と整合(日本映画製作者連盟の統計からの逆算)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "実際は約5.7万店なのでこの方法で正しいオーダーが出ます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "4ステップのプロセス",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定には再現性のある4つのステップがあります",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "どんな問題でもこの型に当てはめることで、パニックにならずに答えを出せます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 1：問いの定義（Clarify）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 2：分解の設計（Structure）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 3：数字を入れて計算（Calculate）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 4：サニティチェック（Sanity Check）",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 1〜4の手順で考えてみてください",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 1で「ラーメン屋」の定義を確認（専門店のみ？）し、STEP 2で需要側（人口×利用率）か供給側（商圏人口÷店舗あたり商圏）かを選択します",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "STEP 3で数字を入れ（東京1,400万人÷商圏3,000人≒4,700店）、STEP 4でサニティチェック（「ラーメン屋はコンビニの半分程度」など）を行います",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "4ステップを意識することでパニックにならず答えを出せます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "タクシー台数はストック型、タクシーの年間売上はフロー型で考えます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「美容院の数」はストック型（今存在する数）で解きます",
+    "url": "https://caseprep.jp/learn/fermi",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "CDBエージェント（コンサル特化型転職支援）",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "頻出4パターン（存在数・フロー・売上・市場規模）と、難易度・想定時間つきの練習の進め方",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "就活・新卒選考の方は、「解き方5ステップ」と「基礎数値一覧」から順に読み進めるのがおすすめです",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "典型例が「ラーメン店の年商を推定してください",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップ",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定は、どんな問題でも次の5ステップで解けます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "面接では、このステップを「声に出しながら」進めることが重要です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "面接で差がつくのは、ステップ1の「前提確認」とステップ5の「検証」です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "5ステップを、面接でそのまま話せる形で通してみます",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ステップ1:前提確認",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ステップ2:因数分解(アプローチ選択)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "1つは需要側から、人口を1店舗が支える商圏人口で割る方法",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "もう1つは供給側から、大手チェーン各社の店舗数を積み上げる方法です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ステップ3:数値仮定(根拠つき)",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ],
   "突き合わせ・推定": [
    {
-    "quote": "ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定の対策・練習方法 — ケース面接の基礎 | CasePrep",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "物理学者エンリコ・フェルミが、手元の情報だけで核爆発のエネルギーを推計したことが名前の由来です",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "フェルミ推定の練習問題を解く（無料で5問）",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "これがフェルミ推定の本質——「知っていること」を積み重ねて「知らないこと」を導く技術です",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "日本にコンビニは何軒あるか推計してください",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "フェルミ推定の2大アプローチとは何か？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定の本質は「知っていることを積み重ねる」ことです",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "フェルミ推定の分解方法は大きく2つに分類されます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定はその場で「10億〜50億円規模」という仮説を立て、議論を前に進める力です",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "ある時点に「存在している数」を推計するアプローチ",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "面接官から「日本の年間ビール消費量を推計してください」と言われました",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "一定期間に「発生する数・量」を推計するアプローチ",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "コンサル面接でフェルミ推定が使われる理由を体現する問いです",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "普及率の仮定が推計全体の精度に大きく影響します",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定には再現性のある4つのステップがあります",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "時間帯・曜日・季節によって変動が大きい対象は、ピーク時と閑散時で分けて加重平均を取ることでより現実的な推計になります",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "知っている数字を前提として置き、掛け算・割り算で積み上げる",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "「コンビニの数は？」→ ストック（店舗数）でもフロー（新規出店数から逆算）でも解けるケースがある",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "「東京都内のラーメン屋の数を推計してください」と言われました",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "フェルミ推定 練習問題集（20問）",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "フェルミ推定の分解には大きく2種類のアプローチがあります",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "フェルミ推定 練習問題集（20問・解き方と模範解答つき）",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "「日本の美容院の数」と「日本で1日に行われるヘアカットの回数」を推計してください",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "日本の世帯数（参考値：約5,000〜5,500万世帯）× 世帯あたり保有率（参考値：約60〜70%）× 1世帯あたり台数（参考値：約1.1台）≒ 約3,300〜4,200万台程度と推計できます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "日本の人口1.2億人のうち月1回利用する人を推計し、1店舗の月間処理能力で割ります",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
    },
    {
-    "quote": "人口（参考値：約1.2億人）÷ 1店舗あたりのカバー人口（参考値：5,000〜10,000人）≒ 約1.2万〜2.4万店程度と推計できます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow",
+    "quote": "問いの性質を見極めてアプローチを選ぶことが、効率的な推計の第一歩です",
+    "url": "https://caseprep.jp/learn/fermi",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とは？例題20問と解き方を回答付きで解説【コンサル面接対策】",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とは、正確なデータが手元にない数量を、論理的な分解と仮定の積み上げで概算する思考法です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "志望ファームでフェルミ推定が実際に出るのか知りたい",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とは?30秒でわかる基本",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定は、この実務能力を短時間で確認できるため、選考の定番になっています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "桁を間違えずに素早く計算し、結果を検証する力",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定とケース面接は混同されがちですが、問われていることが異なります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定は「数量を概算する」問題で、ケース面接は「課題を分析し、打ち手を提案する」問題です",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "典型例が「ラーメン店の年商を推定してください",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "では、その売上を1.5倍にするには?」という二段階の出題で、フェルミ推定がそのままケース面接の入口になります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "つまりフェルミ推定で作った「売上の構造式」は、そのまま打ち手を考える切り口になります",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本記事の例題でも、この「推定から施策への接続」まで練習できるよう、深掘り質問付きの問題を用意しています",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フェルミ推定の解き方5ステップ",
+    "url": "https://consul-data-bank.com/insight/11106/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
    }
   ]
  },
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-08T05:00:36.764223+00:00"
 }
