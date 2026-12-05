@@ -8,7 +8,7 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-12-02T21:58:17.468354+00:00",
+ "researched_at": "2026-12-05T08:53:29.704285+00:00",
  "evidence": {
   "失敗・落とし穴": [
    {
@@ -68,122 +68,6 @@
    {
     "quote": "情報の入力時だけでなく、データクレンジングやマッチングの各段階において誤りがないことを確認する",
     "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "名寄せとは？必要な理由や実践方法をわかりやすく解説 | 営業DX Handbook by Sansan",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ１：データ調査",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ２：データ抽出",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ３：データクレンジング",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ４：データマッチング",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ツール間でデータ形式や管理方法が異なると、本来の機能を十分に活用できない状況が発生します",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "使いにくい顧客データ問題を解決 ！「名寄せ」で活用できるデータに変える方法 資料ダウンロード",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "名寄せのやり方は、次の通りです",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "各工程で必要な手順を理解しておくと、作業をスムーズに進められるでしょう",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "事前に名寄せを実施する目的を明確にし、社内における進め方をよく検討しておきましょう",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "続いて、データ調査で決定した進め方に従い、データベースから顧客の特定に必要な情報を洗い出します",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "企業の業務目標や法的要件に基づいて達成すべきデータ品質レベルを設定し、これらの基準に従ってクレンジングの優先順位や方法を決定します",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "表記ゆれの修正には、データの複雑さや量に応じてさまざまな方法があります",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "適切な修正方法を選択し、正確に実行することで、名寄せの精度が大幅に向上します",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "データベースの最適化には不要なデータの処理が不可欠で、処理する方法には削除と統合の2つの方法があります",
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "企業データ名寄せ実務ガイド｜重複統合・住所正規化・法人番号API×AIで整備する方法",
-    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "企業データの名寄せとは、CRM・SFA上で重複・表記揺れが生じている企業レコードを「正規化→突合→統合」の3ステップで一本化し、営業・マーケティング・与信管理の精度を高めるデータ整備プロセスです",
-    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本記事では、企業データの名寄せを実務レベルで進めるための手順を、法人番号APIの活用・住所正規化・AI活用・HubSpot実装まで一気通貫で解説します",
-    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "法人番号APIと住所正規化を使って、人手に頼らずデータを突合する方法を示しています — 国税庁の法人番号システムは無料で利用でき、法人名・住所の正規化に実用的です",
-    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
@@ -311,49 +195,215 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "名寄せとは？必要な理由や実践方法をわかりやすく解説 | 営業DX Handbook by Sansan",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ１：データ調査",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ２：データ抽出",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ３：データクレンジング",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ４：データマッチング",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ツール間でデータ形式や管理方法が異なると、本来の機能を十分に活用できない状況が発生します",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "使いにくい顧客データ問題を解決 ！「名寄せ」で活用できるデータに変える方法 資料ダウンロード",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "名寄せのやり方は、次の通りです",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "各工程で必要な手順を理解しておくと、作業をスムーズに進められるでしょう",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "事前に名寄せを実施する目的を明確にし、社内における進め方をよく検討しておきましょう",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "続いて、データ調査で決定した進め方に従い、データベースから顧客の特定に必要な情報を洗い出します",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "企業の業務目標や法的要件に基づいて達成すべきデータ品質レベルを設定し、これらの基準に従ってクレンジングの優先順位や方法を決定します",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "表記ゆれの修正には、データの複雑さや量に応じてさまざまな方法があります",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "適切な修正方法を選択し、正確に実行することで、名寄せの精度が大幅に向上します",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "データベースの最適化には不要なデータの処理が不可欠で、処理する方法には削除と統合の2つの方法があります",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "企業データ名寄せ実務ガイド｜重複統合・住所正規化・法人番号API×AIで整備する方法",
+    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "企業データの名寄せとは、CRM・SFA上で重複・表記揺れが生じている企業レコードを「正規化→突合→統合」の3ステップで一本化し、営業・マーケティング・与信管理の精度を高めるデータ整備プロセスです",
+    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "本記事では、企業データの名寄せを実務レベルで進めるための手順を、法人番号APIの活用・住所正規化・AI活用・HubSpot実装まで一気通貫で解説します",
+    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "法人番号APIと住所正規化を使って、人手に頼らずデータを突合する方法を示しています — 国税庁の法人番号システムは無料で利用でき、法人名・住所の正規化に実用的です",
+    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
+    "url": "https://jp.sansan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.sansan.com/media/data-cleaning/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/hotline/siryou2/k_siryou2_r8.pdf",
+    "url": "https://jp.sansan.com/media/category/sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.corp-sansan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.sansan.com/update/2025-07/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://bond.hexun.com/2013/shiborreversal/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.sansan.com/media/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201905152101.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
+    "url": "https://x.com/SansanJapan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.orange-book.com/ja/f/view/OB1110S01001.xhtml?nextScreen=/view/OB1143S12001.xhtml&overlay=false",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "http://openlab.jp/skk/skk/dic/SKK-JISYO.ML",
+    "url": "https://jp.sansan.com/media/aggregation-of-names/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "http://www.yuumediatown.com/diary/mt001/archives/2015_03.html",
+    "url": "https://jp.sansan.com/media/tag/business-card-management/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mariekevandegeer.nl/uncategorized/hello-world/",
+    "url": "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups11-b-10.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.sansan.com/media/tag/aggregation-of-names/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://yaruozatsudan.com/test/read.cgi/yaruzatsu01/1653277720/",
+    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ibm.com/docs/en/iis/11.7.0?topic=concepts-record-linkage-matching-process",
-    "status": "http_403",
+    "url": "https://it.impress.co.jp/articles/-/28648",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC19AI40Z11C25A1000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://winpure.com/record-linkage-software/",
+    "status": "http_520",
     "method": "http"
    },
    {
@@ -362,12 +412,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.norc.org/research/topics/record-linkage.html",
+    "url": "https://arxiv.org/abs/1907.08667",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://semarchy.com/blog/data-matching-explained/",
+    "url": "https://en.wikipedia.org/wiki/Record_linkage",
     "status": "ok",
     "method": "http"
    },
@@ -377,9 +427,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK253312/",
+    "url": "https://textbook.coleridgeinitiative.org/chap-link.html",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    }
   ]
  },
@@ -387,97 +437,107 @@
   {
    "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） site:note.com",
    "results": [
-    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
-    "https://www8.cao.go.jp/kisei-kaikaku/kisei/hotline/siryou2/k_siryou2_r8.pdf",
-    "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
-    "http://openlab.jp/skk/skk/dic/SKK-JISYO.ML",
-    "http://www.yuumediatown.com/diary/mt001/archives/2015_03.html",
-    "https://mariekevandegeer.nl/uncategorized/hello-world/",
-    "https://yaruozatsudan.com/test/read.cgi/yaruzatsu01/1653277720/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） note",
-   "results": [
-    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
-    "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
-    "https://www8.cao.go.jp/kisei-kaikaku/kisei/hotline/siryou2/k_siryou2_r8.pdf",
-    "http://openlab.jp/skk/skk/dic/SKK-JISYO.ML",
-    "http://www.yuumediatown.com/diary/mt001/archives/2015_03.html",
-    "https://mariekevandegeer.nl/uncategorized/hello-world/",
-    "https://yaruozatsudan.com/test/read.cgi/yaruzatsu01/1653277720/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） やり方",
-   "results": [
-    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
-    "https://www8.cao.go.jp/kisei-kaikaku/kisei/hotline/siryou2/k_siryou2_r8.pdf",
-    "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
-    "http://openlab.jp/skk/skk/dic/SKK-JISYO.ML",
-    "http://www.yuumediatown.com/diary/mt001/archives/2015_03.html",
-    "https://mariekevandegeer.nl/uncategorized/hello-world/",
-    "https://yaruozatsudan.com/test/read.cgi/yaruzatsu01/1653277720/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） 事例",
-   "results": [
-    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
-    "https://www8.cao.go.jp/kisei-kaikaku/kisei/hotline/siryou2/k_siryou2_r8.pdf",
-    "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
-    "http://openlab.jp/skk/skk/dic/SKK-JISYO.ML",
-    "http://www.yuumediatown.com/diary/mt001/archives/2015_03.html",
-    "https://mariekevandegeer.nl/uncategorized/hello-world/",
-    "https://yaruozatsudan.com/test/read.cgi/yaruzatsu01/1653277720/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "record linkage data cleansing impossible values renamed companies former names matching",
-   "results": [
-    "https://www.ibm.com/docs/en/iis/11.7.0?topic=concepts-record-linkage-matching-process",
-    "https://dataladder.com/importance-data-cleansing-process-record-linkage/",
-    "https://www.norc.org/research/topics/record-linkage.html",
-    "https://semarchy.com/blog/data-matching-explained/",
-    "https://users.cecs.anu.edu.au/~Peter.Christen/Febrl/febrl-0.3/febrldoc-0.3/node6.html",
-    "https://www.ncbi.nlm.nih.gov/books/NBK253312/",
-    "https://recordlinker.com/name-normalization-matching/",
-    "https://www.linkedin.com/pulse/your-company-cleaned-50000-records-so-why-same-brsdf",
-    "https://www.thesoftwarebureau.com/the-dark-art-of-name-address-deduplication/",
-    "https://dataladder.com/record-linkage-software/"
+    "https://jp.sansan.com/",
+    "https://jp.sansan.com/media/data-cleaning/",
+    "https://jp.sansan.com/media/category/sales/",
+    "https://jp.corp-sansan.com/",
+    "https://jp.sansan.com/update/2025-07/",
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201905152101.pdf",
+    "https://x.com/SansanJapan",
+    "https://www.nikkei.com/article/DGXZQOUC19AI40Z11C25A1000000/",
+    "https://note.com/tanakaminoru_/n/n7b5a04d7b858"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
+  },
+  {
+   "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） note",
+   "results": [
+    "https://jp.sansan.com/",
+    "https://jp.sansan.com/media/",
+    "https://jp.sansan.com/media/data-cleaning/",
+    "https://jp.corp-sansan.com/",
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://jp.sansan.com/update/2025-07/",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201905152101.pdf",
+    "https://x.com/SansanJapan",
+    "https://www.orange-book.com/ja/f/view/OB1143S12001.xhtml"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） やり方",
+   "results": [
+    "https://jp.sansan.com/media/aggregation-of-names/",
+    "https://jp.sansan.com/media/data-cleaning/",
+    "https://jp.sansan.com/media/tag/business-card-management/",
+    "https://www.sas.com/content/dam/SAS/ja_jp/doc/event/sas-user-groups/usergroups11-b-10.pdf",
+    "https://jp.sansan.com/media/tag/aggregation-of-names/",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://jp.sansan.com/media/",
+    "https://it.impress.co.jp/articles/-/28648",
+    "https://buildersbox.corp-sansan.com/entry/2024/07/23/140000"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） 事例",
+   "results": [
+    "https://jp.sansan.com/",
+    "https://jp.sansan.com/media/data-cleaning/",
+    "https://jp.sansan.com/media/",
+    "https://jp.corp-sansan.com/",
+    "https://jp.sansan.com/update/2025-07/",
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201905152101.pdf",
+    "https://www.nikkei.com/article/DGXZQOUC19AI40Z11C25A1000000/",
+    "https://x.com/SansanJapan"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "record linkage data cleansing impossible values renamed companies former names matching",
+   "results": [
+    "https://winpure.com/record-linkage-software/",
+    "https://dataladder.com/importance-data-cleansing-process-record-linkage/",
+    "https://arxiv.org/abs/1907.08667",
+    "https://en.wikipedia.org/wiki/Record_linkage",
+    "https://users.cecs.anu.edu.au/~Peter.Christen/Febrl/febrl-0.3/febrldoc-0.3/node6.html",
+    "https://textbook.coleridgeinitiative.org/chap-link.html",
+    "http://www.aaronflaaen.com/uploads/3/1/2/4/31243277/wasi_flaaen_statarecordlinkageutilities_20140401.pdf",
+    "https://www.bruegel.org/system/files/wp_attachments/WP_2014_10iii.pdf",
+    "https://www.zingg.ai/post/record-linkage-vs-entity-resolution-vs-data-deduplication",
+    "https://dataladder.com/record-linkage-software/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "site:note.com 名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手）",
    "results": [
     "https://note.com/tanakaminoru_/n/n7b5a04d7b858",
-    "https://note.com/ai_scout_jp/n/na264a18ce645",
     "https://note.com/sr_mako/n/n611995af6f74",
+    "https://note.com/ai_scout_jp/n/na264a18ce645",
+    "https://note.com/egao_it/n/ndfe59f03492f",
     "https://note.com/ai_scout_jp/n/n91cff96707e1",
-    "https://note.com/deep_walrus6574/n/n09501148ba0a",
     "https://note.com/kanai_sho/n/nff1ff5d30eac",
-    "https://note.com/egao_it/n/ndfe59f03492f"
+    "https://note.com/anomaly_inc/n/n6d00441f4ed8"
    ],
    "engines": [
     "ddgs:google"
@@ -487,40 +547,46 @@
   {
    "query": "site:x.com 名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手）",
    "results": [
+    "https://x.com/SansanJapan/with_replies",
+    "https://x.com/SansanJapan",
     "https://x.com/i/trending/2124328036174872712",
-    "https://x.com/kamatanma/status/2127047280545165708",
+    "https://x.com/masaru_kaneko/status/2123513345030730062",
+    "https://x.com/hhayashiss/status/2068967239894843745",
+    "https://x.com/GertrudeStrarf/status/2127244552113410379",
     "https://x.com/DWAbousai0111/status/2127084221126869057",
     "https://x.com/corridor_MiKU/status/2126839749826756885",
-    "https://x.com/GertrudeStrarf/status/2127244552113410379",
-    "https://x.com/hhayashiss/status/2068967239894843745",
-    "https://x.com/news9111/status/2107709801665040681"
+    "https://x.com/ExploratoryJP/status/2032406919806349764"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:linkedin.com 名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手）",
    "results": [
-    "https://www.linkedin.com/posts/hiroyasu-furukawa-ph-d-434b0b54_linkedinの石坂-誠さん日本郵便のkazutaka-yamashitaくんと-activity-7206666310779305984-Qdlx",
+    "https://jp.linkedin.com/company/sansan-",
     "https://www.linkedin.com/news/story/唯一の真実はない-4946737/",
     "https://jp.linkedin.com/pulse/inconsistencies-ai-chris-bare-soflc?tl=ja",
+    "https://www.linkedin.com/posts/seiya-fukui-306b2841_未来の物流レボリューションvol5-スペック向上-物流専用の新型ドローンjp2-activity-7232236996876771328-5Upa",
     "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7",
-    "https://jp.linkedin.com/pulse/mastering-logic-ai-converting-natural-language-elvin-baghele-hgitc?tl=ja",
+    "https://jp.linkedin.com/posts/manjumoto-daishi-a63256219_aiに長文を任せると矛盾だらけになる全体像から組み立てる構成術-aiに長文-activity-7434727256406650880-cUvv",
     "https://jp.linkedin.com/pulse/when-ai-gets-mixed-signals-what-happens-prompts-conflict-deweese-vsuoe?tl=ja",
     "https://jp.linkedin.com/pulse/ai-contradictions-wild-when-language-models-say-yes-singh-xfydf?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com 名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手）",
    "results": [
+    "https://www.facebook.com/SansanJapan/",
     "https://www.facebook.com/ariakeeteras/videos/廃掃法まるわかりチャンネル️テーマはマニフェスト未来の日付で行政処分実際の違反事例をもとに解説しています/287116266204501/",
-    "https://www.facebook.com/groups/1727592214377176/permalink/2357102751426116/",
+    "https://www.facebook.com/ronri.yamaguchi/",
     "https://www.facebook.com/masahiro.oyanagi/videos/件数の多さも驚きだが-本当に怖いのは名寄せだ９月２４日から１０月１６日までの２３日間国内の企業が公表した個人情報の流出恐れを含むは主要１２件だけで延べ１億件を超/1666935744848778/",
     "https://www.facebook.com/shimpeis1/posts/ありえない訂正されていない３刷目もどさくさに流通させ発行日も未来の日付あした１１月１０日になっている確かに書籍は奥付に明記された発行日には書店に並ぶように日付よ/28950039478010839/",
     "https://www.facebook.com/100069742365985/posts/昨日首帳の名寄せ個人別台帳が作成されていたとおぼしき記述が清良記内閣本14上05に記述されている旨報吿した今朝さらにネットで首帳を検索すると下記関原首帳福嶋家-/1350208483980551/",
@@ -528,9 +594,10 @@
     "https://www.facebook.com/JSDA.PR/posts/-最新の個人株主の動向についてを公開日証協は各種公表資料に基づき個人株主数の推移やその増減の要因等を取りまとめ2025年度末の個人株主の動向を公表しました個人株/1347014447566984/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） note 社長",
@@ -551,44 +618,46 @@
   {
    "query": "名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手） X 投稿",
    "results": [
-    "https://blog.bizboost.co.jp/what-is-data-management-for-btob-marketing",
-    "https://www8.cao.go.jp/kisei-kaikaku/kisei/hotline/siryou2/k_siryou2_r8.pdf",
-    "https://www.shanon.co.jp/blog/entry/ma_data_cleansing/",
-    "http://openlab.jp/skk/skk/dic/SKK-JISYO.ML",
-    "http://www.yuumediatown.com/diary/mt001/archives/2015_03.html",
-    "https://mariekevandegeer.nl/uncategorized/hello-world/",
-    "https://yaruozatsudan.com/test/read.cgi/yaruzatsu01/1653277720/"
+    "https://jp.sansan.com/",
+    "https://jp.sansan.com/media/data-cleaning/",
+    "https://jp.sansan.com/media/",
+    "https://jp.corp-sansan.com/",
+    "https://jp.sansan.com/update/2025-07/",
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201905152101.pdf",
+    "https://www.nikkei.com/article/DGXZQOUC19AI40Z11C25A1000000/",
+    "https://x.com/SansanJapan"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "record linkage data cleansing impossible values renamed companies former names matching site:linkedin.com",
    "results": [
-    "https://ng.linkedin.com/in/joseph-adebisi-56a45350",
-    "https://www.linkedin.com/in/ben-goihman",
-    "https://www.linkedin.com/in/unmesh-edwankar",
-    "https://www.linkedin.com/in/jitesh-chawla",
-    "https://www.linkedin.com/in/blake-clark-pe-876348a6",
-    "https://www.linkedin.com/in/rohit-dhawale",
-    "https://ca.linkedin.com/in/jamesallan626",
-    "https://www.linkedin.com/in/connor-baird-3b7734123",
-    "https://pt.linkedin.com/in/lrascao",
-    "https://in.linkedin.com/in/gurnoor-singh-chopra"
+    "https://www.linkedin.com/pulse/splink-tool-i-reach-when-clean-id-join-divyansh-patel-olhie",
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/data-cleansing-for-system-consolidation/",
+    "https://www.linkedin.com/posts/richardvanderblom_88-experts-panicked-yesterday-in-my-feed-activity-7529815177421160449-U0gV",
+    "https://www.linkedin.com/blog/engineering/infrastructure/rebuilding-data-lineage-at-linkedin-from-storage-to-compute",
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/ditching-buzzwords-for-real-data-hygiene/",
+    "https://www.linkedin.com/posts/hernan-revale_%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%B4%F0%9D%97%B5%F0%9D%98%81-%F0%9D%97%B1%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%AE-%F0%9D%97%BE%F0%9D%98%82%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%98%86-activity-7302299719970549761-Ty6k",
+    "https://www.linkedin.com/pulse/make-list-check-twice-tips-scrubbing-harvesting-trzaf",
+    "https://www.linkedin.com/pulse/when-consistent-data-tells-wrong-story-alias-intelligence-nq0ac",
+    "https://www.linkedin.com/posts/jeffbisset_marketers-youve-got-a-list-of-500000-names-activity-7476245398567690240-9Qsh",
+    "https://news.linkedin.com/2022/november/court-order-affirms-linkedin-s-legal-positions-against-hiq-in-da"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {
-  "一次情報の探し方": "記載なし（読んだ13頁・検索12回）"
+  "一次情報の探し方": "記載なし（読んだ23頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T15:58:40.692820+00:00"
 }

@@ -3560,7 +3560,7 @@
 - 実例：
   - 「例えば「人口推計 (都道府県別 5 歳階級)」を開くと、関連として」（https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable）
   - 「(無料、データ加工実例)」（https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
 
 ## 官報・電子公告の決算公告で中小の財務を読む実務（探し方・単位・公告が無い理由）（reading Japanese public financial notices kanpo SME balance sheet units）
 - 文脈：一次情報の探し方
@@ -6500,6 +6500,10 @@
 ## 統計の改訂分析の実務（平均改訂・平均絶対改訂・符号・検定）（revision analysis official statistics mean revision mean absolute revision）
 - 文脈：統計
 - 手順・やり方：
+  - 「quality are used as a framework at the ONS:」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「– Methodological improvements」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「• M3-3 years later – new methods and Input」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「– a summary of methods used to compile the output」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
   - 「and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
@@ -6511,11 +6515,13 @@
   - 「The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「Topic 4 Revisions Analysis | Time Series Methods for Official Statistics」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Time Series Methods for Official Statistics」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Significant methodological changes, such as classification amendments or base year changes, result in revisions」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
 - 突き合わせ・推定：
+  - 「• Produce timely estimates based on short-term」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「• More data based estimates available at later」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「• Revisions indicate the reliability of estimates」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「– By assessing the closeness of early estimates to」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「subsequently estimated values」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
+  - 「– ‘the closeness between an estimated result and the」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
   - 「Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「the reasons for Statistical Agencies (SAs) to revise their estimates. In order to be timely and reliable,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「SAs have an explicit interest in not revising their initial GDP estimates too much, while they are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
@@ -6525,12 +6531,6 @@
   - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. They are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「as it comes from structural annual sources. Therefore, the quarterly data need to be partially estimated.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「collection fosters SAs to revise the contribution of GDP expenditure components, while GDP estimates」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「be noted that we explicitly omit the GDP ﬂash releases, i.e. the very ﬁrst GDP estimates as they are not」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「As a result, our series of “ﬁrst releases (y tt+3)” coincides with the Eurostat’s estimate for GDP, which is」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「why SAs are frequently updating their GDP estimates and making some assumptions for the missing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「Nowadays the preliminary GDP ﬂash estimate for many countries is published about 30 days after the end」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「GDP estimates released about 45 days and 65 days after the end of the reference quarter t. The t + 65」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 - 一次情報の探し方：
   - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
@@ -6564,6 +6564,7 @@
   - 「To verify that Levene’s test was not affected by underlying bias in any of the series, we」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
   - 「We found no statistically significant bias in any of the 15 series we analysed.」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
 - 実例：
+  - 「• GDP as an example to demonstrate analysis」（http://fmwww.bc.edu/repec/mmf2006/up.9548.1159523777.pdf）
   - 「for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
@@ -6578,7 +6579,6 @@
   - 「time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「of the cases compared to the standard V-VAR model that does not utilise the expenditures components. In」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「instances these improvements are also statistically signiﬁcant and there is no case at all where the V-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
-  - 「outperform our CV-VAR model in any case. We even ﬁnd that for Spain during the pre-Covid period our」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 
 ## ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較）（evaluating web main text extraction boilerplate removal precision recall）
 - 文脈：抽出
@@ -10325,9 +10325,9 @@
   - 「All's well literature bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
   - 「Diagnostic access bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
   - 「Diagnostic suspicion bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
-- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
-- 実例：記載なし（読んだ21頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ22頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
+- 実例：記載なし（読んだ22頁・検索12回）
 
 ## 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き（revenue per employee headcount vs FTE average headcount false trend）
 - 文脈：手順
@@ -12582,11 +12582,86 @@
 
 ## 非上場の売上を物理の足跡（拠点・床面積・設備台数・車両台数）から推定する方法と、評価額・資金調達から逆算するときの限界（estimate private company revenue physical footprint square footage locations equipment funding valuation limits）
 - 文脈：推定
-- 手順・やり方：記載なし（読んだ18頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
-- 実例：記載なし（読んだ18頁・検索12回）
+- 手順・やり方：
+  - 「道具の使い方、作ったものの記録、AI との仕事の進め方」（https://eof.keigoly.jp/）
+  - 「富士フイルムはフィルム型ポリイミドを初公開し、半導体材料の売上高を2031年3月までに」（https://eof.keigoly.jp/）
+  - 「三菱UFJ銀行と三井住友銀行が12月から変動型の住宅ローン金利を0.25%引き上げ」（https://eof.keigoly.jp/）
+  - 「日本発の人型ロボットの勝ち筋は国産チップとされるが(処理速度6倍・消費電力20分の1は会社の発表」（https://eof.keigoly.jp/）
+  - 「2026年12月2日(水)のWBSは10分遅れで始まり、バフェット氏の追悼、フアン氏の米議会聴取、習近平主席と金正恩氏の茶会、日本発の人型ロボット、ヌビーンのハフマンCEO、円相場へと移った」（https://eof.keigoly.jp/）
+  - 「04 ／ 日本発の人型ロボット」（https://eof.keigoly.jp/）
+  - 「ドーナッツロボティクスが開発した人型ロボット「シナモン2」が車いすを押す様子が公開された」（https://eof.keigoly.jp/）
+  - 「三菱地所のオフィスを歩く人型ロボットの実証実験」（https://eof.keigoly.jp/）
+  - 「対象は時速20キロ以上など高性能品で、一般的な人型は対象外との見方もある」（https://eof.keigoly.jp/）
+  - 「Bloomberg「中国、一部の人型ロボットやソフトウエアの輸出を規制」2026-11-30」（https://eof.keigoly.jp/）
+  - 「山はバフェット氏の逸話と人型ロボットに立ち、見出しになった聴取と、金利の話は静かだった」（https://eof.keigoly.jp/）
+  - 「山は逸話と人型ロボットに立ち、見出しの事件と金利の話は静かだった」（https://eof.keigoly.jp/）
+  - 「日本発の人型ロボットの勝ち筋として、独自の半導体が掲げられた」（https://eof.keigoly.jp/）
+  - 「指示の文書、道具の定義、手順、検証の仕組み」（https://eof.keigoly.jp/）
+  - 「私自身、モデルが替わるたびに指示の文書と手順を調整し直してきました」（https://eof.keigoly.jp/）
+- 突き合わせ・推定：
+  - 「反応の数字と作品の中身を突き合わせ、遠慮なく読み解く」（https://eof.keigoly.jp/）
+  - 「介入の回数は照合待ち(F-4)で、番組の数え方をそのまま前提にしない」（https://eof.keigoly.jp/）
+  - 「は事実だが番組の言い方が片面か一部を照合できない、」（https://eof.keigoly.jp/）
+  - 「放送翌朝の照合のため、当日の報道には照合待ちが残る」（https://eof.keigoly.jp/）
+  - 「照合日 2026-12-04 ／ 出典は表の下」（https://eof.keigoly.jp/）
+  - 「累積損失540億円は一致(経産省の検証骨子案)」（https://eof.keigoly.jp/）
+  - 「最終報告の本文は照合時点で一次資料を確かめられない」（https://eof.keigoly.jp/）
+  - 「「来年度から5年で3000億円台」はこの照合で見つからない」（https://eof.keigoly.jp/）
+  - 「1000億円の目標は照合待ち」（https://eof.keigoly.jp/）
+  - 「2023年の推計で165.3万世帯・約469兆円」（https://eof.keigoly.jp/）
+  - 「画面の50.8%と一致する値はこの照合で見つからない」（https://eof.keigoly.jp/）
+  - 「番組の「約3550億円」は照合待ち」（https://eof.keigoly.jp/）
+  - 「経産省の検証骨子案」2026-11-09」（https://eof.keigoly.jp/）
+  - 「この夜の番組を、EoF のこれまでの WBS 記事2本と、円安を構造から見た動画1本と突き合わせる」（https://eof.keigoly.jp/）
+  - 「矛盾ではなく、マクロとミクロの分業だと私は読む」（https://eof.keigoly.jp/）
+- 一次情報の探し方：
+  - 「一次情報と数字を押さえたうえで、角の立った自分の読みを添えて共有します」（https://eof.keigoly.jp/）
+  - 「原田亮介氏は介入のハードルが上がったと述べ、介入するとしても4日夜の米雇用統計の後ではないかと見た」（https://eof.keigoly.jp/）
+  - 「4日夜の米雇用統計の結果と、そのあとのドル円の動きを並べて確かめる」（https://eof.keigoly.jp/）
+  - 「原田亮介氏は、介入するとしても雇用統計の後ではないかと述べ、雇用統計が1月と3月の利上げを占うと整理した」（https://eof.keigoly.jp/）
+  - 「明日(4日)夜の米雇用統計の発表後」（https://eof.keigoly.jp/）
+  - 「締めで原田亮介氏は、明日の雇用統計が1月と3月の利上げを占うと整理した」（https://eof.keigoly.jp/）
+  - 「会談は「まさに今やっていると思う」と述べ、介入するとしても雇用統計の後ではないかと見た」（https://eof.keigoly.jp/）
+  - 「介入するとしても雇用統計の後ではないか、という見立てだった」（https://eof.keigoly.jp/）
+  - 「4日夜の雇用統計が、その条件を最初に試す」（https://eof.keigoly.jp/）
+  - 「7〜9月期の法人企業統計で、経常利益は」（https://eof.keigoly.jp/）
+  - 「7〜9月期の法人企業統計で経常利益は12.0%増」（https://eof.keigoly.jp/）
+  - 「財務省「四半期別法人企業統計調査(令和8年4-6月期)」」（https://eof.keigoly.jp/）
+  - 「、法人企業統計」（https://eof.keigoly.jp/）
+  - 「「秩序ある」円安に、介入の看板は使えるか──答えは雇用統計の後に置かれた」（https://eof.keigoly.jp/）
+  - 「本記事では、動画の説明を一次情報（ブログの本文と、関連する論文）と突き合わせたうえで、私の所感を書きます」（https://eof.keigoly.jp/）
+- 失敗・落とし穴：
+  - 「原田亮介氏は「後継ぎがいなくて休廃業が増えている影響もある」と注意した」（https://eof.keigoly.jp/）
+  - 「後継者不在率の低下には休廃業の影響もある、と原田亮介氏は注意した」（https://eof.keigoly.jp/）
+  - 「訴訟の経過には照合できていない部分がある(F-6 要注意)」（https://eof.keigoly.jp/）
+  - 「12月の引き上げ幅0.25%は一部を照合できておらず(F-3 要注意)、5カ月連続は照合待ちだ(F-4)」（https://eof.keigoly.jp/）
+  - 「金利の側では住宅ローンの引き上げが報じられた(F-3 要注意)」（https://eof.keigoly.jp/）
+  - 「(要注意)とアンソロピックの6週間」（https://eof.keigoly.jp/）
+  - 「照合では、その議員自身がエヌビディア製が流れたと本人が言ったわけではないと述べていた(F-4 要注意)」（https://eof.keigoly.jp/）
+  - 「これは Bosco さんら自身の注意書きです」（https://eof.keigoly.jp/）
+  - 「終値の6万円台は4月27日が初めてだった(F-1 要注意)」（https://eof.keigoly.jp/）
+  - 「約1.8倍は開店直後の3店舗の数字で、全店の見込みではない(F-5 要注意)」（https://eof.keigoly.jp/）
+  - 「今夜の画面の終値は60,070.75円(F-1 要注意)」（https://eof.keigoly.jp/）
+  - 「外交筋は中朝の結束のための日本批判を懸念し、同じ夜に高市総理は欧州委員長に日本製EVの扱いを働きかけると番組は伝えた(F-7 要注意)」（https://eof.keigoly.jp/）
+  - 「教員の残業が3分の1に減ったという数字は、一次資料で確認できていない(F-6 要注意)」（https://eof.keigoly.jp/）
+  - 「ミニマムタックスの強化は2027年分の所得から(F-10 要注意)」（https://eof.keigoly.jp/）
+  - 「29分台(39件)から30分台(36件)の広告の区間では、ネットの中傷を戒める公共広告に「ネットのおまえらACに注意されてるぞCM定期#WBS #tvtokyo」と反応が膨らんだ」（https://eof.keigoly.jp/）
+- 実例：
+  - 「4日夜の米雇用統計の結果と、そのあとのドル円の動きを並べて確かめる」（https://eof.keigoly.jp/）
+  - 「光トライオードの前田佳伸社長が、木々に遮られた場所での検出結果を示した」（https://eof.keigoly.jp/）
+  - 「47:40 検出結果はT1・80%」（https://eof.keigoly.jp/）
+  - 「会談の結果がどうであれ、名目が変わったことは今夜の画面に出ていた」（https://eof.keigoly.jp/）
+  - 「フアン氏の米議会での聴取の結果と、日経平均の6万円台(60,355.85円)がどう動いたかを確かめ、ISM製造業指数と並べて話題にする」（https://eof.keigoly.jp/）
+  - 「番組は午後11時からの聴取を予告して終わり、結果は番組の外にある」（https://eof.keigoly.jp/）
+  - 「判例は個別の事件への判断で、次の通報者が同じ結果になる保証ではない」（https://eof.keigoly.jp/）
+  - 「番組は「結果の前」で始まり、「結果の前」で終わった」（https://eof.keigoly.jp/）
+  - 「番組はどの問いにも結論を置かず、結果を外に預けたと私は読む」（https://eof.keigoly.jp/）
+  - 「エヌビディアのフアン氏の米議会での聴取の結果」（https://eof.keigoly.jp/）
+  - 「円相場(161円台)と10年物国債の入札の結果を並べて確かめ、自社の為替と金利の前提を見直す」（https://eof.keigoly.jp/）
+  - 「明日の昼、入札結果の公表後」（https://eof.keigoly.jp/）
+  - 「一方で、数字の意味がずれている箇所や、研究の結果と動画の推測が続けて語られている箇所もあります」（https://eof.keigoly.jp/）
+  - 「同じ層で差し替えて、20 組のうち何組で回転より有意に良かったか、悪かったかを数えた結果です」（https://eof.keigoly.jp/）
+  - 「モデル B を実際に動かすことなく試した結果、47 通りの経由のうち 40 通りが、直接の回転の転送精度の 95% 以上を保ちました」（https://eof.keigoly.jp/）
 
 ## 名寄せで論理的に矛盾する値（未来の日付・郵便番号と住所の不一致）と社名変更・前株後株を先に洗う手順（Sansan 営業DX Handbook・データビズラボの書き手）（record linkage data cleansing impossible values renamed companies former names matching）
 - 文脈：手法
@@ -12638,7 +12713,7 @@
   - 「たとえば、生年月日が未来の日付になっているケースや、郵便番号と住所が一致しないケースなどが対象となります」（https://jp.sansan.com/media/aggregation-of-names/）
   - 「例えば、企業名や住所、電話番号の3項目をキーに設定する場合、ほかの情報に相違があっても同一企業であるとみなされます」（https://jp.sansan.com/media/aggregation-of-names/）
   - 「ただし、企業名は合併による社名変更や略称、後株、前株などのゆれにともない、異なる情報が登録されているケースがあるため注意が必要です」（https://jp.sansan.com/media/aggregation-of-names/）
-- 一次情報の探し方：記載なし（読んだ13頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
 
 ## 決算公告の貸借対照表を内訳の合計と資産合計で照合して読む実務と、株式会社以外の法人（医療法人・協同組合・社団）の決算の科目の違い（開示ワイヤー 決算公告ガイドの書き手）（reading Japanese statutory balance sheet notices verify totals non-stock corporations accounts）
 - 文脈：手法
@@ -15157,11 +15232,86 @@
 
 ## 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方（headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison）
 - 文脈：手法・企業調査
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：
+  - 「• 公的年金の負担と給付の構造（世帯類型との関係） ３９」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「• 全世代型社会保障構築会議 報告書（令和４年12月16日）（抜粋） ８」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「• 全世代型社会保障構築を目指す改革の道筋（改革工程）について」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「全世代型社会保障構築会議 報告書（令和４年 12 月 16 日 ） （ 抜 粋 ）」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「そのうえで、上記以外の、「労働者性」が認められないフリーランス・ギグワーカーに関しては、新しい類型の」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「全 世 代 型 社 会 保 障 構 築 を 目 指 す 改 革 の 道 筋 （ 改 革 工 程 ） に つ い て」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「・ 上記以外の「労働者性」が認められないフリーランス・ギグワーカーに関しては、新しい類型の検討も含めて、被用者保」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「新型コロナウイルス感染症の影響やデジタル技術等の進展により、企業を取り巻く環境や働く人の意識が変化し、働く人の働き」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「また、研究会判断基準の専門家によるアップデートを検討し、行政の通達・指針等で示していく方法が現実的では」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「(1) 見直しの手順をフローチャートで示す等」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「公的年金の負担と給付の構造（世帯類型との関係）」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「○ 賃金水準（１人あたり）が同じであれば、どの世帯類型でも一人当たりの年金額は同じ」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「うにしていく必要があり、また、世帯類型等に応じ、合理的な給付の調整を行う必要がある」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「「労働力調査特別調査」と「労働力調査（詳細集計）」とでは、調査方法、調査月等が相違することから、時系列比較には注意を要する」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「て、インフォグラフィクスを活用しつつ、スマートフォンで確認しやすいよう、１分間の縦型ショート動画をを新た」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+- 突き合わせ・推定：
+  - 「公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「① 個人で役務を提供している者を「労働者である」と推定した上で、それに異論がある場合には使用者に反証を求める方式（米国カル」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「⚫ 諸外国の状況も踏まえつつ、推定方式の検討や、労働者性判断のチェックシート作成など、わかりやすいものにしていくことが必要と」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「⚫ 推定方式の意義の一つが、立証責任の適正な分配であり、現在は、労働者性の立証責任は労働者側にあるが、推定方式で企業側に立証」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「⚫ 推定方式をどのレベルで行うのか、裁判規範にまで踏み込むのか、監督官による行政上の判断基準なのか、一般労働者が自分の立ち」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「また、定期的にその時点の長期的な財政調整の見通しを作成し、給付水準の調整の必要の有無などを検証すること（財政検証）も平成16年の改正で導入された制度です」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「（２）は、これまでの人口推計などをもとに、2023年時点から消費水準や高齢者の労働参加率が現在と変わらないものと仮定して試算」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「こうした考え方は、補償賃金仮説として知られており」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「このため、本コラムでは、過去の研究を踏まえつつ、多くの仮定を置いた上で、フルタイム・パートタイム労働者の労働生産性の比率を推計する」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「推計した比率により、フルタイム・パートタイム労働者の賃金総額を比較し、フルタイム労働者の賃金プレミアムを試算する」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「これらの仮定に基づき、総務省・経済産業省「経済センサス-活動調査」（2012年、2016年）の事業所別のデータを用いてフルタイム・パートタイム労働者の生産性の比率と支払われた総賃金額の比率と比較することで、フルタイム労働者の賃金プレミアムσを推計した」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「このように、本コラムでの分析はあくまで様々な仮定を置いた上での推計であり、その結果は相当の留保を持ってみる必要があり、またその解釈にあたっても、こうした限界を十分踏まえる必要がある」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「これらを産業別・職業別に推計することで、人手不足の分野と程度を定量的に示すことができる」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「このように、求人と求職の力関係（バーゲニングパワー）は変化し得るものであるため、マッチング効率性とバーゲニングパワーを同時に推計し、その変化を確認する」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+  - 「において、ハローワークのマッチング効率性とバーゲニングパワーを推計」（https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html）
+- 一次情報の探し方：
+  - 「• 公的年金の負担と給付の構造（世帯類型との関係） ３９」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「• 公的年金被保険者数の推移（男女別） ３５」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「「労働者及び事業主が同額の負担をすることは、統計上から見て決して労働者の利益を害ずるもので無い」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「ただし、他方で、保険統計データの蓄積が」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「不十分であるといった説明が行われていること(内務省,1935,232-233頁)を踏まえれば、この統計数理上の理由は、や」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「以上をまとめると、事業主負担の労使折半の理由としては、統計数理上の理由もさることながら、立案者らは、労使」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「公的年金被保険者数 の 推 移 （ 男 女 別 ）」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「（出典）「令和４年 公的年金加入状況等調査」」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「公的年金の負担と給付の構造（世帯類型との関係）」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「４ 公的年金シミュ」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「審査請求をした日から＜ C ＞以内に決定がないときは、審査請求人は、社会保険審査官が審査請求を棄却したものとみなすことができる」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「審査請求をした日から＜ F ＞以内に決定がないときは、審査請求人は、」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「② ①の審査請求をした日から＜ G ＞以内に決定がないときは、審査請求人は、」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「）について、社会保険審査官に対して審査請求をした場合において、審査請求をした日から2か月以内に決定がないときは、審査請求人は、社会保険審査官が審査請求を棄却したものとみなすことができる」（http://www.syarogo-itonao.jp/15666561585188）
+- 失敗・落とし穴：
+  - 「「労働力調査特別調査」と「労働力調査（詳細集計）」とでは、調査方法、調査月等が相違することから、時系列比較には注意を要する」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「令和2年4月11日以降の法改正は反映されていませんので、ご注意ください」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「全部又は一部」ではなく、「一部」なので注意してください」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「・ 「適用事業所」と「適用事業所以外」で要件が違うので、注意」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「（ただし、60歳未満に限りますので注意してください」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「「翌年の6月30日までの1年間用いる」が誤りです」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「（注意）有期事業の場合は端数処理の方法が異なります」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「有期事業についての特別加入期間を全期間で端数処理しますので、注意してください」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「選任は「努力義務」であることにも注意しましょう」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「繰上げ支給の老齢基礎年金を請求した場合、「寡婦年金は支給停止」、「寡婦年金とどちらか選択」はどちらも間違いです」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「認定決定された印紙保険料の追徴金は、印紙ではなく現金で納付しなければならないことにも注意しましょう」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「ので、注意してください」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「注意1について」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「注意2について」（http://www.syarogo-itonao.jp/15666561585188）
+  - 「「長時間労働者に対する面接指導」の事後措置、「新技術・新商品等の研究開発業務に就く労働者に対する面接指導」の事後措置と、項目が違いますので注意してください」（http://www.syarogo-itonao.jp/15666561585188）
+- 実例：
+  - 「• 好事例を踏まえた新たな広報コンテンツについて ５６」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「• 被用者保険適用拡大の広報（好事例を踏まえた新たな広報コンテンツ）」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「• 好事例を踏まえた新たな広報コンテンツ（労働者向けチラシ） ５８」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「• 好事例を踏まえた新たな広報コンテンツ（労働者向けショート動画）」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「• 好事例を踏まえた新たな広報コンテンツ（人事労務管理者向け手引き）」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「また、従来の自営業者に近い、自律した働き方を行っているケースについては、被用者」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「業員として従事することによる企業活動の活性化などの好事例を、業所管省庁の協力を得て積極的に集約するとと」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「もに、これらの好事例や具体的なメリットを労働者や事業主が実感できるような広報コンテンツやその活用法につ」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「週40時間で複数事業所に勤務した場合の被用者保険の適用事例」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「事例１ 事例２」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「事例３ 事例４」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「等について、その施行の状況等を勘案しつつ検討を加え、必要があると認めるときは、その結果に基づいて所要の措置を講ずるもの」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「フォームワーカーや研修医の教育と労働の境界など、現行基準をそのまま使えないケースが出てきているのではないかという意見も」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
+  - 「考えないと意図しない結果となりかねないという意見があった」（https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null）
 
 ## 県・市の統計年鑑の用語の説明（製造品出荷額等・付加価値額の規模の境目・従業者の定義・凡例の無い x と -・市町村別と産業別の合計の照合）（prefectural statistical yearbook definitions manufacturing shipments value added size threshold）
 - 文脈：手法・統計
@@ -15209,11 +15359,11 @@
 
 ## 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）（private company research source matrix confidence levels conflicting sources adoption judgment）
 - 文脈：手法・企業調査
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ24頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+- 実例：記載なし（読んだ24頁・検索12回）
 
 ## データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）（journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality）
 - 文脈：裏取り
@@ -15259,7 +15409,7 @@
   - 「この記事では、経済統計(SNA: System of National Accounts)の体系について、家計・企業・政府の関係性を中心に図解した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
   - 「この記事では、中小製造業の技術を自社製品として昇華し、その販路開拓を伴走する合同会社メイクスアンドシングスと町工場プロダクツの取り組み事例をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
   - 「この記事では、私たちの経済活動を体系的・網羅的に集計した経済統計であるSNAと、企業会計の類似性について、統計データで検証した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
-- 失敗・落とし穴：記載なし（読んだ26頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
 
 ## 登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない）（tracing companies across corporate registries officers shareholders filing dates methodology OpenCorporates GIJN）
 - 文脈：裏取り

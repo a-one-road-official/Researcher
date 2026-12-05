@@ -1,0 +1,507 @@
+{
+ "name": "ケイラインローローバルクシップマネージメント",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T08:26:26.845866+00:00",
+ "official_url": "https://www.krbs.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "売上高：",
+    "value": "587億円 *2026年3月31日現在",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数：",
+    "value": "139名（陸上勤務員36名、海上従業員103名） * 2026年3月現在",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "株 主：",
+    "value": "ケイラインシップマネージメントホールディングス株式会社",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "ケイラインローローバルクシップマネージメント株式会社 | \"K\" Line RoRo Bulk Ship Management Co., Ltd.",
+    "url": "https://www.krbs.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は大正6年（1917年）に神戸で設立された太洋海運株式会社を源流とし、その後の海運集約や合併等の幾多の波を越え、現在は川崎汽船グループの一員として、自動車運搬船やばら積み船等に船舶管理サービスを提供することを主要業務としております",
+    "url": "https://www.krbs.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ケイラインローローバルクシップマネージメント株式会社",
+    "url": "https://www.krbs.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | ケイラインローローバルクシップマネージメント株式会社 | \"K\" Line RoRo Bulk Ship Management Co., Ltd.",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ケイラインローローバルクシップマネージメント株式会社",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都千代田区内幸町２丁目１番１号（飯野ビルディング）",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ケイラインシップマネージメントホールディングス株式会社",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "安全環境管理グループ、撒積船グループ、造船・管理グループ、東京支店担当、",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "神戸日本汽船と合併、商号を太洋日本汽船とし資本金は27億円となる",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エスコバル・ジャパンと合併し幕張支店を開設",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "商号を「ケイラインローローバルクシップマネージメント株式会社」に改称",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京ガス、カナダ発バイオメタン輸入ルート確立",
+    "url": "https://www.logi-today.com/916721",
+    "pass": 3
+   },
+   {
+    "quote": "日本GLP、愛知・東海市で駅直結の大型物流施設",
+    "url": "https://www.logi-today.com/916721",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループ船舶管理会社の社名変更に関するお知らせ | その他 | ニュースリリース | 川崎汽船株式会社",
+    "url": "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループにて船舶管理を行う太洋日本汽船株式会社並びにケイライン シップマネージメント株式会社は、2018年4月1日付で、社名をそれぞれケイラインローローバルクシップマネージメント株式会社並びにケイラインエナジーシップマネージメント株式会社と改称致します",
+    "url": "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "pass": 3
+   },
+   {
+    "quote": "ケイラインローローバルクシップマネージメント株式会社",
+    "url": "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "pass": 3
+   },
+   {
+    "quote": "ケイラインエナジーシップマネージメント株式会社",
+    "url": "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区内幸町2丁目1番1号",
+    "url": "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "同社は川崎汽船の完全子会社であるケイラインローローバルクシップマネージメント、Kマリンシップマネージメントの全株式を吸収分割により承継する",
+    "url": "https://www.jmd.co.jp/article.php?no=312949",
+    "pass": 3
+   },
+   {
+    "quote": "また同日付で、完全子会社であるケイラインローローバルクシップマネージメント（KRBS）とK MARINE SHIP MANAGEMENT（KMSM）の全株式を、会社分割（簡易吸収分割）によりKLSM-Hへ承継させる",
+    "url": "https://www.logi-today.com/916721",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ケイラインローローバルクシップマネージメント 株式会社 | \"K ... — ケイラインローローバルクシップマネージメント 株式会社 | \"K ... ケイラインローローバルクシップマネージメント株式会社 https://www.krbs.co.jp",
+    "url": "https://www.krbs.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ケイラインローローバルクシップマネージメント - Wikipedia — ケイラインローローバルクシップマネージメント - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > ケイラインローローバルク...",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | \" K\" Line RoRo Bulk Ship Management Co., Ltd. — 会社概要 | \" K\" Line RoRo Bulk Ship Management Co., Ltd. ケイラインローローバルクシップマネージメント株式会社 https://www.krbs.co.jp > company",
+    "url": "https://www.krbs.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ケイラインローローバルクシップマネージメント 「社員 ... — ケイラインローローバルクシップマネージメント 「社員 ... OpenWork https://www.openwork.jp > 航空、鉄道、運輸、倉庫",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.krbs.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krbs.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=312949",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kline.co.jp/ja/news/other/other2570635931489963512.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logi-today.com/916721",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kline.co.jp/ja/corporate/group.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://gbgmarketing.com/labs/how-to-write-a-manufacturing-case-study-the-4-section-formula-for-turning-a-customer-win-into-a-sales-tool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinaxis.com/en/customer-success-stories-case-studies?_wrapper_format=html&page=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://abscapital.com/cariloop-secures-20-million-in-series-c-funding-led-by-abs-capital/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/klar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cariloop.com/news/cariloop-raises-20m-with-benefits-for-workers-who-care-for-family-members",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kleinerperkins.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ケイラインローローバルクシップマネージメント 日本 導入",
+   "results": [
+    "https://www.krbs.co.jp/",
+    "https://www.jmd.co.jp/article.php?no=312949",
+    "https://www.kline.co.jp/ja/news/other/other2570635931489963512.html",
+    "https://www.logi-today.com/916721",
+    "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "https://www.jmd.co.jp/article.php?no=281630",
+    "https://www.krbs.co.jp/news_20251117.pdf",
+    "https://www.kaijipress.com/news/shipping/2024/03/182979/",
+    "https://compalyze.co.jp/company/8140001009110",
+    "https://ja.wikipedia.org/wiki/ケイラインローローバルクシップマネージメント"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ケイラインローローバルクシップマネージメント 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.krbs.co.jp/",
+    "https://www.krbs.co.jp/company.html",
+    "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "https://www.kline.co.jp/ja/corporate/group.html",
+    "https://www.bloomberg.com/profile/company/TNKZ:JP",
+    "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "https://www.logi-today.com/916721",
+    "https://compalyze.co.jp/company/8140001009110",
+    "https://job.career-tasu.jp/corp/00010548/detail-uc/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ケイラインローローバルクシップマネージメント Japan",
+   "results": [
+    "https://www.krbs.co.jp/company.html",
+    "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "https://www.krbs.co.jp/",
+    "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "https://www.bloomberg.com/profile/company/TNKZ:JP",
+    "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "https://www.youtube.com/watch?v=Lto4kIoBqI4",
+    "https://www.krbs.co.jp/english/profile.html",
+    "https://www.jmd.co.jp/article.php?no=299569",
+    "https://ja.wikipedia.org/wiki/ケイラインローローバルクシップマネージメント"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ケイラインローローバルクシップマネージメント manufacturing customer case study",
+   "results": [
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://gbgmarketing.com/labs/how-to-write-a-manufacturing-case-study-the-4-section-formula-for-turning-a-customer-win-into-a-sales-tool/",
+    "https://www.kinaxis.com/en/customer-success-stories-case-studies?_wrapper_format=html&page=2",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://nextlevelpartners.com/case-studies/",
+    "https://jotsjournal.org/articles/10.21061/jots.v27i2.a.3",
+    "https://ketiv.com/customer-stories/",
+    "https://relycm.com/white-papers-case-studies/",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://ja.wikipedia.org/wiki/ケイラインローローバルクシップマネージメント"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ケイラインローローバルクシップマネージメント white label OR reseller OR partner program",
+   "results": [
+    "https://www.krbs.co.jp/",
+    "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "https://www.logi-today.com/916721",
+    "https://www.zephyros.jp/news/zza1v8xys_k",
+    "https://www.jmd.co.jp/article.php?no=299569",
+    "https://www.youtube.com/watch?v=Lto4kIoBqI4",
+    "https://www.marr.jp/news/entry/67459"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ケイラインローローバルクシップマネージメント founded funding employees revenue",
+   "results": [
+    "https://abscapital.com/cariloop-secures-20-million-in-series-c-funding-led-by-abs-capital/",
+    "https://multiples.vc/private-comps/klar",
+    "https://cariloop.com/news/cariloop-raises-20m-with-benefits-for-workers-who-care-for-family-members",
+    "https://www.kleinerperkins.com/",
+    "https://www.instagram.com/p/DRVIV52kZDc/",
+    "https://tracxn.com/d/companies/k-line/__qGCb4o7AqxLy-LUl9JKKlq73cRcVgZgd89xmnI5hRcM",
+    "https://dallasinnovates.com/cariloop-raises-20m-series-c-to-boost-growth-and-expand-caregiver-support-solutions/",
+    "https://bluefivecapital.com/en/newsroom/bluefive-capital-co-leads-3-billion-kling-ai-funding-round",
+    "https://news.crunchbase.com/fintech/kashable-secures-60m-seriesc-goldman-sachs/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ケイラインローローバルクシップマネージメント",
+   "results": [
+    "https://note.com/fune_tenshoku/n/n9d037bf8c7a5",
+    "https://note.com/tag/%E6%97%A5%E6%9C%AC%E9%83%B5%E8%88%B9",
+    "https://note.com/clipcorporation/n/n073ae05ad596",
+    "https://note.com/keiline_meiko/n/n10d82f5af5ae",
+    "https://note.com/aominant/n/n2e925af91c06",
+    "https://note.com/aominant/n/n1f7d5cafb0b0",
+    "https://note.com/kens_reading1/n/nf6023018d485",
+    "https://note.com/happy_hebe580/n/n8c75dfc405dd",
+    "https://note.com/keiline_meiko/n/n9277fbb84167"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com ケイラインローローバルクシップマネージメント",
+   "results": [
+    "https://x.com/jsa_senkyou/status/1958718127136809154",
+    "https://x.com/kline_jpn",
+    "https://x.com/jsa_senkyou",
+    "https://x.com/toba_kosen",
+    "https://x.com/vcinema_miyajim"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:linkedin.com ケイラインローローバルクシップマネージメント",
+   "results": [
+    "https://jp.linkedin.com/in/dimitar-krachev-21267028",
+    "https://jp.linkedin.com/in/kaito-mori-095020380",
+    "https://jp.linkedin.com/in/%E9%9D%96-%E5%B0%8F%E5%B1%B1-2040b1230",
+    "https://de.linkedin.com/company/klineglobalroroeurope",
+    "https://www.linkedin.com/company/kawasaki-kaisen-kashi-ltd-k-line-/",
+    "https://sg.linkedin.com/company/klpl-sg",
+    "https://www.linkedin.com/posts/the-maritime-telegraph_japanese-shipping-giant-kawasaki-kisen-kaisha-activity-7433149951683129344-A0T5",
+    "https://ph.linkedin.com/jobs/view/marine-superintendent-at-k-%E2%80%8B-line-roro-bulk-ship-management-co-ltd-rohq-4179374921",
+    "https://sg.linkedin.com/in/capt-pramodh-rajakumar-2615b766",
+    "https://jp.linkedin.com/in/靖-小山-2040b1230"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ケイラインローローバルクシップマネージメント",
+   "results": [
+    "https://www.facebook.com/CyprusShippingNews/posts/k-line-roro-bulk-ship-management-selects-cobham-satcom-to-equip-more-than-100-ve/1780122186253695/",
+    "https://www.facebook.com/lnews.jp/posts/%E5%B7%9D%E5%B4%8E%E6%B1%BD%E8%88%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E7%AE%A1%E7%90%86%E8%88%B9%E3%81%8C%E3%83%99%E3%82%B9%E3%83%88%E3%82%AF%E3%82%AA%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B7%E3%83%83%E3%83%972025%E5%8F%97%E8%B3%9E%E5%B7%9D%E5%B4%8E%E6%B1%BD%E8%88%B9%E3%81%AF6%E6%9C%8826%E6%97%A5%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E8%88%B9%E8%88%B6%E7%AE%A1%E7%90%86%E4%BC%9A%E7%A4%BE%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%81%8C%E7%AE%A1%E7%90%86%E3%81%99%E3%82%8B%E8%87%AA/1439083294914636/",
+    "https://www.facebook.com/themaritimetelegraph/posts/japanese-shipping-giant-kawasaki-kisen-kaisha-k-line-is-unifying-its-ship-manage/1506068824853859/",
+    "https://www.facebook.com/VeritasMaritimeCorporation/posts/k-line-bridging-program-me-mechanical-engineering-to-marine-engineering-batch-18/1068380065474415/",
+    "https://www.facebook.com/CyprusShippingNews/posts/k-line-roro-bulk-ship-management-selects-cobham-satcom-to-equip-more-than-100-ve/1766996127566301/",
+    "https://www.facebook.com/100054618903141/posts/see-you-future-k-line-bridgers-on-august-12-2026-100pm-in-k-line-maritime-academ/1607956561034959/",
+    "https://www.facebook.com/p/Mel-John-Panes-61580065036689/",
+    "https://www.facebook.com/marianoestiokohermoginojr/",
+    "https://www.facebook.com/KLineWorldwide/",
+    "https://www.facebook.com/TobaShousen/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ケイラインローローバルクシップマネージメント note 社長",
+   "results": [
+    "https://www.krbs.co.jp/company.html",
+    "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "https://syukatsu-kaigi.jp/companies/166332/word_mouths",
+    "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "https://www.youtube.com/watch?v=Lto4kIoBqI4",
+    "https://www.jmd.co.jp/article.php?no=281630",
+    "https://www.logi-today.com/916721",
+    "https://secoj.com/blogs/%E8%B3%9B%E5%8A%A9%E5%93%A1/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://ja.wikipedia.org/wiki/ケイラインローローバルクシップマネージメント"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ケイラインローローバルクシップマネージメント X 投稿",
+   "results": [
+    "https://www.krbs.co.jp/",
+    "https://www.openwork.jp/company.php?m_id=a0C10000019B5I7",
+    "https://www.kline.co.jp/ja/news/other/other314517371852614148.html",
+    "https://www.logi-today.com/916721",
+    "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AF%E3%82%B7%E3%83%83%E3%83%97%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88",
+    "https://syukatsu-kaigi.jp/companies/166332/word_mouths",
+    "https://www.kaijipress.com/news/shipping/2020/10/153632/",
+    "https://www.youtube.com/watch?v=Lto4kIoBqI4",
+    "https://www.jmd.co.jp/article.php?no=299569",
+    "https://ja.wikipedia.org/wiki/ケイラインローローバルクシップマネージメント"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

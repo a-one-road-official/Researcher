@@ -1,0 +1,518 @@
+{
+ "name": "GEA Refrigeration Netherlands N.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜未接触",
+ "researched_at": "2026-12-05T08:35:08.646318+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "GEA Refrigeration Netherlands N.V. Company Profile | De Rijp ... — Find company research, competitor information, contact details & financial data for GEA Refrigeration Netherlands N.V. of De Rijp, Noord-Holland. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.gea_refrigeration_netherlands_nv.ddfb7ab9320214bbe6482841b30bd4f1.html",
+    "pass": 3
+   },
+   {
+    "quote": "GEA REFRIGERATION NETHERLANDS N.V. 0400570149-028 - VNBIS — Gea Refrigeration Netherlands N.V., tax code 0400570149-028. Address: Street No. 6, Hoa Khanh Industrial Park, Da Nang City.",
+    "url": "https://vnbis.com/products/companies/gea-refrigeration-netherlands-nv-1506769/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/GEA_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/unitedstates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://video.gea.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/GEA_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/unitedstates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://video.gea.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/contact/?country=Netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.gea_refrigeration_netherlands_nv.ddfb7ab9320214bbe6482841b30bd4f1.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1124438D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/GEA_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/unitedstates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://video.gea.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/GEA_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/unitedstates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://video.gea.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/GEA_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gea.com/en/unitedstates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://video.gea.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GEA Refrigeration Netherlands N.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "株式会社GEA Refrigeration Netherlands N.V.",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ＧＥＡ　Ｒｅｆｒｉｇｅｒａｔｉｏｎ　Ｎｅｔｈｅｒｌａｎｄｓ　Ｎ．Ｖ．",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://www.geappliances.com/",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEARefrigerationNetherlandsN.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Point_Break",
+    "https://www.imdb.com/title/tt0102685/characters/nm0000206",
+    "https://www.aol.com/articles/ever-happened-cast-point-break-145900000.html",
+    "https://hero.fandom.com/wiki/Johnny_Utah",
+    "https://www.themoviedb.org/movie/1089-point-break/cast",
+    "https://en.everybodywiki.com/Johnny_Utah_(character)",
+    "https://entertainmentnow.com/news/photos-point-break-cast-then-now/",
+    "https://tvtropes.org/pmwiki/pmwiki.php/Film/PointBreak1991",
+    "https://www.imdb.com/title/tt0102685/trivia/?item=tr1976326",
+    "https://www.themoviedb.org/movie/1089-point-break"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. 日本",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. Japan",
+   "results": [
+    "https://www.gea.com/en/japan/",
+    "https://www.gea.com/en/contact/?country=Netherlands",
+    "https://www.dnb.com/business-directory/company-profiles.gea_refrigeration_netherlands_nv.ddfb7ab9320214bbe6482841b30bd4f1.html",
+    "https://www.bloomberg.com/profile/company/1124438D:NA",
+    "https://vnbis.com/products/companies/gea-refrigeration-netherlands-nv-1506769/",
+    "https://matchory.com/supplier/gea-refrigeration-netherlands-nv",
+    "https://www.shipserv.com/supplier/profile/s/gea-refrigeration-netherlands-nv-55244"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com GEA Refrigeration Netherlands N.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com GEA Refrigeration Netherlands N.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com GEA Refrigeration Netherlands N.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com GEA Refrigeration Netherlands N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/GEA_Group",
+    "https://www.gea.com/en/",
+    "https://www.gea.com/en/unitedstates/",
+    "https://video.gea.com/",
+    "https://cdn.gea.com/-/media/company/gea-group-company-presentation-en.pdf?rev=a27799e8ac1f411c84382a19f6684a07",
+    "https://www.linkedin.com/company/geagroup",
+    "https://video.gea.com/videos",
+    "https://shop.ft.gea.com/shop/en/login",
+    "https://webinar.gea.com/",
+    "https://www.geappliances.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GEA Refrigeration Netherlands N.V. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

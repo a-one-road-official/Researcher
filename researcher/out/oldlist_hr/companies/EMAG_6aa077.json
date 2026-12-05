@@ -1,0 +1,1545 @@
+{
+ "name": "EMAG",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-05T09:24:09.133614+00:00",
+ "official_url": "http://www.emag.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Production Cylindrical Grinding – PG",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Profile milling machines",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize production processes with EDNA ONE",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EMAG Performance - Best Price Offer",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Supervision",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotors for compressors",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Press and printing roll",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Experienced professionals",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "International Trainee Program",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apprenticeship program",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "College-level programs",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Environmental protection",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Security: News Archive",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Tools and Production Systems from EMAG",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a manufacturer of CNC machine tools the EMAG Group masters all the processes involved in the soft and hard machining of metals. EMAG draws on an enormous range of technologies to achieve this – from turning, drilling, milling, gear cutting and grinding to laser welding and heat shrink assembly all the way to electro-chemical machining.",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vertical turning and grinding center for the precision machining of small chucked components",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EMAG UG Series - Universal grinding machines for precision manufacturing tasks",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear Manufacturing: Processes & Machinery",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Cylindrical Grinding – PG",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Profile milling machines",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize production processes with EDNA ONE",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "EMAG Performance - Best Price Offer",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Supervision",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotors for compressors",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Press and printing roll",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Experienced professionals",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "International Trainee Program",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Apprenticeship program",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "College-level programs",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Environmental protection",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Security: News Archive",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Tooth Profiles from Blank to Finished Surface",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear production involves a variety of coordinated processes – from turning to gear hobbing and power skiving to grinding. EMAG offers the right machine solution for every step of the process chain.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "From soft machining to hard fine machining: A complete process chain for gears",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Soft machining: Hobbing and power skiving as productive entry-level processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear manufacturing begins with soft machining of the blank. In gear hobbing, many cutting edges work simultaneously, which makes the process highly productive and enables any number of teeth, spiral angles, and tooth widths. Power skiving rounds out the portfolio as a high-performance alternative, especially for internal gears. - two to three times as productive as gear shaping.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Hard finishing: shaving, profile grinding, and gear generating grinding for maximum precision",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Before hardening, gear shaving ensures low-noise surfaces with high productivity – a proven process in the automotive industry. After heat treatment, gear generating grinding or profile grinding eliminates manufacturing-related dimensional deviations.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "An EMAG gear hobbing machine machining a gear. The process enables high-productivity gear manufacturing with high repeatability. Ideal for gears, gear shafts, and worm gears in batch production.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end process chain:",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "EMAG combines procedures with deburring and chamfering",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Cylindrical Grinding – PG",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Profile milling machines",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize production processes with EDNA ONE",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "EMAG Performance - Best Price Offer",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Supervision",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotors for compressors",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Press and printing roll",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Experienced professionals",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "International Trainee Program",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Apprenticeship program",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "College-level programs",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Environmental protection",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Security: News Archive",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a manufacturer of CNC machine tools the EMAG Group masters all the processes involved in the soft and hard machining of metals. EMAG draws on an enormous range of technologies to achieve this – from turning, drilling, milling, gear cutting and grinding to laser welding and heat shrink assembly all the way to electro-chemical machining.",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated manufacturing of truck components: If you focus solely on the machine, you lose cycle time",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated manufacturing of truck components: If you focus solely on the machine, you lose cycle time - US",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EMAG UG Series - Universal grinding machines for precision manufacturing tasks",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear Manufacturing: Processes & Machinery",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear manufacturing begins with soft machining of the blank. In gear hobbing, many cutting edges work simultaneously, which makes the process highly productive and enables any number of teeth, spiral angles, and tooth widths. Power skiving rounds out the portfolio as a high-performance alternative, especially for internal gears. - two to three times as productive as gear shaping.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Before hardening, gear shaving ensures low-noise surfaces with high productivity – a proven process in the automotive industry. After heat treatment, gear generating grinding or profile grinding eliminates manufacturing-related dimensional deviations.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "An EMAG gear hobbing machine machining a gear. The process enables high-productivity gear manufacturing with high repeatability. Ideal for gears, gear shafts, and worm gears in batch production.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "From soft machining to hard finishing, EMAG covers every step of gear manufacturing with coordinated machines and processes.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "What manufacturing processes are generally used in gear production?",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Which process is suitable for internal gear teeth in gear manufacturing?",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "What does a typical process chain in gear manufacturing look like?",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In which industries and application areas is gear manufacturing particularly relevant?",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "How can cost-effectiveness in gear manufacturing be specifically improved?",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "The Right Manufacturing Solution for",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Machining from raw blank to finished gear– a process that used to take several departments within a shop using multiple experienced operators. Now this process can be done with a pair of digitally…",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "pass": 1
+   },
+   {
+    "quote": "The Right Manufacturing Solution for",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "pass": 1
+   },
+   {
+    "quote": "Machining from raw blank to finished gear– a process that used to take several departments within a shop using multiple experienced operators. Now this process can be done with a pair of digitally…",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear shaving takes place before the hardening process and is a cost-effective process. It results in low-noise gear surfaces - a major benefit that the automotive and supplier industry takes advantage of, for example.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "The productivity of a gear shaving machine is generally higher than that of a grinding machine - and with good quality, because shaving produces low-noise gearing. As a result, gear shaving is still a frequently used process in the automotive industry. It results in reduced production costs (compared to grinding).",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "The Right Manufacturing Solution for",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "Machining from raw blank to finished gear– a process that used to take several departments within a shop using multiple experienced operators. Now this process can be done with a pair of digitally…",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "The Right Manufacturing Solution for",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Machining from raw blank to finished gear– a process that used to take several departments within a shop using multiple experienced operators. Now this process can be done with a pair of digitally…",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "Hobbing: Highly Productive Manufacturing",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Right Manufacturing Solution for",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "Machining from raw blank to finished gear– a process that used to take several departments within a shop using multiple experienced operators. Now this process can be done with a pair of digitally…",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "The machining of pistons is one of the most demanding processes in manufacturing engines and EMAG offers the whole process chain for their complete-machining. The outer contour, in particular, calls…",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/power-skiving/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/power-skiving/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/power-skiving/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient manufacturing processes",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "The Right Manufacturing Solution for",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Machining from raw blank to finished gear– a process that used to take several departments within a shop using multiple experienced operators. Now this process can be done with a pair of digitally…",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "High productivity sprocket machining on a manufacturing system",
+    "url": "https://www.emag.com/industries-solutions/workpieces/transmission-powertrain/sprocket-manufacturing-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry & Mobility",
+    "url": "https://www.emag.com/industries-solutions/workpieces/transmission-powertrain/sprocket-manufacturing-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprocket (Manufacturing System)",
+    "url": "https://www.emag.com/industries-solutions/workpieces/transmission-powertrain/sprocket-manufacturing-system/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to generating grinding, profile grinding wheels can also be used on EMAG SU machines. The EMAG SU G 250 HS (high speed) and G 250 are also ideally suited for workpieces with interfering contours. Grinding can be carried out with very small generating and profile grinding wheels.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Fine or polishing grinding is carried out using a combined grinding wheel. For this purpose, the tangential axis moves into the area with the other grinding wheel condition and performs the polishing or finishing stroke.",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/power-skiving/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/workpieces/transmission-powertrain/sprocket-manufacturing-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/e-bikes/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/truck-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/company/about-us/brands/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/company/about-us/brands/emag/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/company/about-us/brands/emag-lasertec/",
+    "pass": 1
+   },
+   {
+    "quote": "Gun barrel (ECM rifling)",
+    "url": "https://www.emag.com/company/about-us/brands/emag-ecm/",
+    "pass": 1
+   },
+   {
+    "quote": "is a global manufacturer of CNC lathes, machining centres and integrated production systems serving the automotive, aerospace and wider industrial sectors. With approximately 3,500 employees and operations in more than 30 countries, the company relies on resilient digital infrastructure to support thousands of endpoints across production facilities, offices, servers and VDI environments.",
+    "url": "https://www.obrela.com/resources/case-studies/emag-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "customer acquisition, retention",
+    "url": "https://www.kymtrcs.com/startups/emag",
+    "pass": 3
+   },
+   {
+    "quote": "eMAG — Revenue, Funding & Growth Metrics | kymtrcs",
+    "url": "https://www.kymtrcs.com/startups/emag",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/power-skiving/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/workpieces/transmission-powertrain/sprocket-manufacturing-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/e-bikes/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have questions or need more detailed information? Please contact us!",
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/truck-industry/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "We actively show at exhibitions and events both in Japan and overseas, and propose new products and a varied lineup of profitable machines.",
+    "url": "https://www.takamaz.co.jp/en/productother/other1/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業が長年にわたって技術を蓄積し、中国企業が国産化を進めている領域でもある",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "All Locations worldwide - EMAG Group — Locations - Japan EMAG Systems GmbH (Thailand) Address 789/285 Room A-102 Moo.1, Nongkham, Sriracha 20230 Chonburi Thailand Phone +66 (0)38-110485 Send inquiry Google Maps",
+    "url": "https://www.emag.com/contact/locations/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "All Locations worldwide - EMAG Group — Get in touch with EMAG Group and its contact persons worldwide.",
+    "url": "https://www.emag.com/cn/contact/locations/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG | Takamatsu Machinery Co., Ltd. — We actively show at exhibitions and events both in Japan and overseas, and propose new products and a varied lineup of profitable machines. In addition to the most recent exhibition schedule, we will update our plans for future exhibitions at any time, so please keep an eye out.",
+    "url": "https://www.takamaz.co.jp/en/productother/other1/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How eMAG Uses Software & Services — Explore case studies featuring eMAG as the customer — learn how vendors and partners helped eMAG solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/emag",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring eMag Solutions as the Customer — Explore case studies featuring eMag Solutions as the customer — learn how vendors and partners helped eMag Solutions solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/emag-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Customer's Needs - A Priority at EMAG - EMAG Group - Company Blog — Jul 11, 2017 · A demonstration on EMAG's ability to meet every individual customer's unique needs - insight into how EMAG works to meet customers needs.",
+    "url": "https://www.emag.com/blog/en/meeting-customer-needs/",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG CASE STUDY - obrela.com — Jul 31, 2026 · Case Studies EMAG CASE STUDY ... EMAG is a global manufacturer of CNC lathes, machining centres and integrated production systems serving the automotive, aerospace and wider industrial sectors.",
+    "url": "https://www.obrela.com/resources/case-studies/emag-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Automated E-Commerce Fulfillment at eMAG | KNAPP — For automated e-commerce fulfillment, eMAG relies on an end-to-end logistics solution with picking robots. Check out the case study!",
+    "url": "https://www.knapp.com/en/insights/case-studies/automated_e-commerce_fulfillment_at_emag/",
+    "pass": 3
+   },
+   {
+    "quote": "eMAG - 2026 Company Profile, Funding & Investors | The ... — Oct 17, 2026 · eMAG is a Retail company based in Bucharest (Romania) founded in 2001 by Radu Apostolescu. Multi-category products are provided through an online marketplace. eMAG has raised $100 million across 1 funding round from investors including Naspers and Prosus. The company has 3,493 employees. eMAG has completed 2 acquisitions, ",
+    "url": "https://www.thecompanycheck.com/company/b/emag/ld1o66ixd6jrs52yj",
+    "pass": 3
+   },
+   {
+    "quote": "eMAG — Revenue, Funding & Growth Metrics | kymtrcs — Largest e-commerce platform in Romania and a major player in Central and Eastern Europe for electronics and general merchandise. Founded 2001 · RO · Revenue: $2.0B (2022-12-31) · 8.0K employees · $175.0M total funding. 3 verified metrics with sources.",
+    "url": "https://www.kymtrcs.com/startups/emag",
+    "pass": 3
+   },
+   {
+    "quote": "eMAG - 2026 Company Profile, Team, Funding, Competitors ...Emag 2026 Company Profile: Valuation, Funding & Investors ...eMAG Information - RocketReachEMAG Group — Privately held company profile | DealroomEMAG — Company Profile | The Company Check — Mar 7, 2026 · eMAG is a series D company based in Bucharest (Romania), founded in 2001 by Radu Apostolescu. It operates as an Online marketplace offeri",
+    "url": "https://tracxn.com/d/companies/emag/__9b0YXD3INtBPxl9q1D9SQo3vFOxC501BNwvwMBKZRFk",
+    "pass": 3
+   },
+   {
+    "quote": "Emag 2026 Company Profile: Valuation, Funding & Investors ... — When was Emag founded? Emag was founded in 2011. Where is Emag headquartered? Emag is headquartered in Mainz, Germany. What is the size of Emag? Emag has 1 total employees. What industry is Emag in? Emag’s primary industry is Real Estate Services (B2C). Is Emag a private or public company? Emag is a Private company. What is Emag’s cur",
+    "url": "https://pitchbook.com/profiles/company/443000-44",
+    "pass": 3
+   },
+   {
+    "quote": "eMAG Information - RocketReachEMAG Group — Privately held company profile | DealroomEMAG — Company Profile | The Company Check — eMAG is a Technology, Information and Internet, Department Stores, Shopping Centers & Superstores, and Internet Retail company located in Bucharest, RO with $419 million in revenue and 3,523 employees. Find top employees, contact details and business statistics at Rocket",
+    "url": "https://rocketreach.co/emag-profile_b5c3a5d8f42e0f9b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "人型ロボット量産のボトルネックは工作機械――独EMAGの精密歯車・遊星... 4 days ago · CHINA CASE 2026年12月1日 13:30 目次 EMAG、買収届け出の2日後に人型ロボットの技術解説 人型ロボット100万台、精密加工部品の需要は数千万個へ 人型ロボットの関節を支える四つの動力伝達機構 波動歯車減速機、変形する薄肉金属部品の加工 歯車モジュール0.2～0.4mm、DIN 3級の加工精度も要求 遊星 ...",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "テスラ、独工作機械大手EMAGの資産取得を届け出――Optimus量産へ、精密... 4 days ago · [ メンバーシップ限定 ]米テスラ（Tesla）が、人型ロボット「Optimus」の量産も視野に、精密加工技術の内製化を進める可能性が浮上している。 ドイツの精密工作機械メーカーEMAGグループの資産取得に向けた競争法上の手続きが報じられた。 EMAGは自動車の駆動系部品などの量産に用いられる工作 ...",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "人型ロボット量産のボトルネックは工作機械――独EMAGの精密歯車・遊星ローラースクリュー加工技術、日中米の供給網競争へ｜CHINA CASE",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "人型ロボット量産のボトルネックは工作機械――独EMAGの精密歯車・遊星ローラースクリュー加工技術、日中米の供給網競争へ",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "］米テスラ（Tesla）がドイツの工作機械メーカーEMAGグループの資産取得に向け、競争法上の届け出を行ったことが明らかになった。",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "人型ロボット「Optimus」の量産との関連が指摘される中、注目されるのは、EMAGが人型ロボット向けの精密部品メーカーではなく、その精密部品を量産するための工作機械や加工技術を手掛ける企業であるという点である。",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "EMAGは人型ロボット向けの波動歯車減速機、遊星歯車減速機、遊星ローラースクリューなどの構成部品について、専用の加工技術を展開している。",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "人型ロボットのアクチュエーターを構成する部品には、複雑な形状、高い加工精度、耐久性、小型・軽量化など、複数の要求が同時に課される。",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業が長年にわたって技術を蓄積し、中国企業が国産化を進めている領域でもある。",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "テスラがEMAGの技術資産を取り込むのであれば、米国の人型ロボットメーカーがドイツの工作機械技術を活用し、日中企業が競争を繰り広げる精密部品産業に、製造工程の上流から参入する可能性がある。",
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "pass": 3
+   },
+   {
+    "quote": "テスラ、独工作機械大手EMAGの資産取得を届け出――Optimus量産へ、精密部品だけでなく製造技術の内製化も視野｜CHINA CASE",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   },
+   {
+    "quote": "テスラ、独工作機械大手EMAGの資産取得を届け出――Optimus量産へ、精密部品だけでなく製造技術の内製化も視野",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   },
+   {
+    "quote": "］米テスラ（Tesla）が、人型ロボット「Optimus」の量産も視野に、精密加工技術の内製化を進める可能性が浮上している。",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツの精密工作機械メーカーEMAGグループの資産取得に向けた競争法上の手続きが報じられた。",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   },
+   {
+    "quote": "EMAGは自動車の駆動系部品などの量産に用いられる工作機械を手掛け、精密歯車加工、研削、電解加工、レーザー加工などの技術を持つ。",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   },
+   {
+    "quote": "これらの加工技術は、人型ロボットの関節を構成する精密減速機や遊星ローラースクリューなどの動力伝達部品の量産にも応用できる。",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   },
+   {
+    "quote": "人型ロボットの開発競争では、AIモデルや半導体、センサー、アクチュエーターの性能に注目が集まっている。",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   },
+   {
+    "quote": "一方、数十万台、100万台規模の人型ロボットを生産するためには、これらの部品を高い精度と品質を維持しながら、低コストで大量生産する技術も必要となる。",
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "EMAG L.L.C. (@EMAGGROUPUSA) / X Manufacturing Systems for Precision Metal Components EMAG is the leader for the creation of complete manufacturing systems in the metalworking industry.",
+    "url": "https://x.com/EMAGGROUPUSA",
+    "pass": 3
+   },
+   {
+    "quote": "eMAG (@eMAG) / X eMAG @eMAG Pagina oficiala Twitter eMAG.ro. Bucharest emag.ro Joined April 2008 263 Following 8,977 Followers",
+    "url": "https://x.com/emag",
+    "pass": 3
+   },
+   {
+    "quote": "prisca on X: \"EMAG SIAPA INI https://t.co/R45WuIo0vD\" prisca @skedptic Show translation EMAG SIAPA INI cdn2.slicedrive.cloud/#/k4669Tk.mp4 7:05 AM · Dec 3, 2026 · 28.3K Views",
+    "url": "https://x.com/skedptic/status/2128385015478362598",
+    "pass": 3
+   },
+   {
+    "quote": "Pond lantern on X: \"Tesla hasn't bought EMAG. On Nov 23 it ... Tesla hasn't bought EMAG. On Nov 23 it asked the Bundeskartellamt (Germany's competition authority) to clear a purchase of assets from the machine-tool maker. Price and assets: not public. Review: 1 month, up to 5 if in-depth. Not investment advice.",
+    "url": "https://x.com/Gologolum/status/2128887601453027745",
+    "pass": 3
+   },
+   {
+    "quote": "emag (@emagzx) / Posts / X Jul 3, 2020 · emag (@emagzx) - Posts - blah | X (formerly Twitter) Spider-Man: No Way Home has a deleted scene where Peter's classmates dare him to climb the gym wall after his identity is revealed He does it They call him a freak Sony cut it",
+    "url": "https://x.com/emagzx",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "eMAG - LinkedIn eMAG | 184,919 followers on LinkedIn. We create e-commerce solutions for customers & partners to make their everyday lives easier. | We have become the market leader in e-commerce by going through ...",
+    "url": "https://www.linkedin.com/company/emag-ro",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG Group - LinkedIn EMAG Group | 35,612 followers on LinkedIn. Machine Tools and Production Systems from EMAG – Our Specialty | The EMAG Group covers the entire spectrum of machining processes in the metalworking ...",
+    "url": "https://www.linkedin.com/company/emaggroup",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG Group | LinkedIn The EMAG Group covers the entire spectrum of machining processes in the metalworking industry. Whether chucked components or shafts, the companies under the EMAG umbrella offer the latest technological advances to optimize a manufacturing solution for every customer’s requirement. Active in the automotive, power generation, aerospace and large equipment industries, EMAG is a ",
+    "url": "https://in.linkedin.com/company/emaggroup",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG Group | LinkedIn The EMAG Group covers the entire spectrum of machining processes in the metalworking industry. Whether chucked components or shafts, the companies under the EMAG umbrella offer the latest technological advances to optimize a manufacturing solution for every customer’s requirement. Active in the automotive, power generation, aerospace and large equipment industries, EMAG is a ",
+    "url": "https://jp.linkedin.com/company/emaggroup",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "EMAG Group | Salach - FacebookeMAG | Bucharest - FacebookEMAG USA | Farmington Hills MI - FacebookElectric Motors And Gearboxes Ltd | Wolverhampton - FacebookEMAG Escuela Nacional de Estudios Magisteriales del PerúEMAG Technologies Inc. | Ann Arbor MI - FacebookEmag home | Cairo - Facebook Nov 19, 2026 · EMAG at JIMTOF 2026 October 26–31, 2026, Tokyo Big Sight, Tokyo South Hall 2, Booth S2025 Hobb",
+    "url": "https://www.facebook.com/EMAGGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "eMAG | Bucharest - FacebookEMAG USA | Farmington Hills MI - FacebookElectric Motors And Gearboxes Ltd | Wolverhampton - FacebookEMAG Escuela Nacional de Estudios Magisteriales del PerúEMAG Technologies Inc. | Ann Arbor MI - FacebookEmag home | Cairo - Facebook 5 days ago · eMAG, Bucharest. 1,604,691 followers · 32,298 talking about this · 288 were here. Bun venit pe pagina oficială de Facebook eMA",
+    "url": "https://www.facebook.com/eMAG.ro/",
+    "pass": 3
+   },
+   {
+    "quote": "EMAG USA | Farmington Hills MI - FacebookElectric Motors And Gearboxes Ltd | Wolverhampton - FacebookEMAG Escuela Nacional de Estudios Magisteriales del PerúEMAG Technologies Inc. | Ann Arbor MI - FacebookEmag home | Cairo - Facebook Jan 20, 2025 · EMAG USA, Farmington Hills. 76 likes · 1 talking about this · 3 were here. The EMAG Group covers the entire spectrum of machining processes in the meta",
+    "url": "https://www.facebook.com/EMAGLLC/",
+    "pass": 3
+   },
+   {
+    "quote": "Electric Motors And Gearboxes Ltd | Wolverhampton - FacebookEMAG Escuela Nacional de Estudios Magisteriales del PerúEMAG Technologies Inc. | Ann Arbor MI - FacebookEmag home | Cairo - Facebook Aug 26, 2026 · Electric Motors And Gearboxes Ltd, Wolverhampton. 311 followers · 1 talking about this · 5 were here. \"Your Partner In Solutions\". We specialise in the supply of Industrial Electric Motors, In",
+    "url": "https://www.facebook.com/emagltd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.emag.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/deburring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaping/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/gear-shaving/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/generating-grinding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/hobbing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/power-skiving/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/technologies/gear-manufacturing/profile-grinding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/workpieces/transmission-powertrain/sprocket-manufacturing-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/e-bikes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/industries-solutions/industries/automotive-industry-mobility/truck-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/company/about-us/brands/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/company/about-us/brands/emag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/company/about-us/brands/emag-lasertec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emag.com/company/about-us/brands/emag-ecm/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.emag.com/fileadmin/_processed_/a/1/csm_Header_Technologies_1120x800px_hobbing_1fafccc082.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.emag.com/fileadmin/_processed_/5/4/csm_piston_preview_00c113fef2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.emag.com/fileadmin/_processed_/5/4/csm_piston_preview_03bfe3fec8.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.emag.com/fileadmin/_processed_/b/6/csm_E749_VL-4_-VL-4_-VL-4-H-Line_turning_-drilling_-gear-hobbing_-deburring_sprocket_TrackMotion_web_4bdcc3a0d8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/EBay_Japan%E5%90%88%E5%90%8C%E4%BC%9A%E7%A4%BE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takamaz.co.jp/en/productother/other1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/emag",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/emag-solutions",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.obrela.com/resources/case-studies/emag-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/emag/ld1o66ixd6jrs52yj",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kymtrcs.com/startups/emag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/emag/__9b0YXD3INtBPxl9q1D9SQo3vFOxC501BNwvwMBKZRFk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/443000-44",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/china_case/n/nae21f33e23bb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/china_case/n/n22a5819474ba",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EMAGGROUPUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/emag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/skedptic/status/2128385015478362598",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Gologolum/status/2128887601453027745",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/emag-ro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/emaggroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/emaggroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/emaggroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EMAGGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eMAG.ro/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EMAGLLC/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/emagltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/emagzx",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EMAG 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EMAG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/EBay_Japan合同会社",
+    "https://www.emag.com/contact/locations/japan/",
+    "https://www.emag.com/cn/contact/locations/japan/",
+    "https://www.takamaz.co.jp/en/productother/other1/",
+    "https://emag.directindustry.com/world/japan/",
+    "https://www.takamaz.co.jp/productother/other1/",
+    "https://www.e-maxjapan.jp/",
+    "https://www.em-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "EMAG manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/emag",
+    "https://www.casestudies.com/customer/emag-solutions",
+    "https://www.emag.com/blog/en/meeting-customer-needs/",
+    "https://www.obrela.com/resources/case-studies/emag-case-study",
+    "https://www.knapp.com/en/insights/case-studies/automated_e-commerce_fulfillment_at_emag/",
+    "https://www.emag.com/blog/en/interview-industry-4-0/",
+    "https://www.gs1.org/sites/gs1/files/case_study_library_item/Verified_by_GS1_eMag_Case_Study.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.ninjaone.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/emag/ld1o66ixd6jrs52yj",
+    "https://www.kymtrcs.com/startups/emag",
+    "https://tracxn.com/d/companies/emag/__9b0YXD3INtBPxl9q1D9SQo3vFOxC501BNwvwMBKZRFk",
+    "https://pitchbook.com/profiles/company/443000-44",
+    "https://rocketreach.co/emag-profile_b5c3a5d8f42e0f9b",
+    "https://dealroom.co/companies/emag-group/",
+    "https://www.thecompanycheck.com/company/b/emag/4iukf807xcvow5f10"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EMAG",
+   "results": [
+    "https://note.com/china_case/n/nae21f33e23bb",
+    "https://note.com/china_case/n/n22a5819474ba",
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/emag023/n/n2c066f6d6e1d?hl=en",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EMAG",
+   "results": [
+    "https://x.com/EMAGGROUPUSA",
+    "https://x.com/emag",
+    "https://x.com/skedptic/status/2128385015478362598",
+    "https://x.com/Gologolum/status/2128887601453027745",
+    "https://x.com/alex_avoigt/status/2125674311448981660",
+    "https://x.com/teslayoda/status/2126715631143653738",
+    "https://x.com/KGurrisi79348/status/2126982156723380584"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EMAG",
+   "results": [
+    "https://www.linkedin.com/company/emag-ro",
+    "https://www.linkedin.com/company/emaggroup",
+    "https://in.linkedin.com/company/emaggroup",
+    "https://jp.linkedin.com/company/emaggroup",
+    "https://fr.linkedin.com/company/emaggroup",
+    "https://cn.linkedin.com/company/emaggroup",
+    "https://ro.linkedin.com/in/tudormanea"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EMAG",
+   "results": [
+    "https://www.facebook.com/EMAGGroup/",
+    "https://www.facebook.com/eMAG.ro/",
+    "https://www.facebook.com/EMAGLLC/",
+    "https://www.facebook.com/emagltd/",
+    "https://www.facebook.com/EMAG.estudiosmagisteriales/",
+    "https://www.facebook.com/emagtechnologiesinc/",
+    "https://www.facebook.com/emaghome/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EMAG X 投稿",
+   "results": [
+    "https://x.com/emagzx",
+    "https://www.xvideos.com/?k=投稿",
+    "https://www.xvideos.com/tags/素人-投稿",
+    "https://jp.xhamster.com/search/japanese+素人+投稿",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://x.com/mixkaneko/status/2126438135966089347",
+    "https://xvideo-jp.com/archives/tag/投稿"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

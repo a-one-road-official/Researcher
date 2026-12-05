@@ -8,160 +8,130 @@
  ],
  "context": "手法・企業調査",
  "kind": "market",
- "researched_at": "2026-12-02T22:00:53.857369+00:00",
+ "researched_at": "2026-12-05T08:33:52.794226+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
+    "url": "https://note.com/nus_cpa/n/n537f048fe885",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yocchiamo/n/nb28bd622d21f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/itlawyer/n/nc19c68acbc52",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hanei_kabulabo/n/n4a1b297ca7c2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/heath_kobe/n/n01188d90e3ca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otemachiprep.com/pe-040-fair-value-ipev/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtech.nikkei.com/atcl/learning/lecture/19/00107/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bbc-tokyo.com/2026/09/15/hijoujou-kabushiki-hijun-yousosu-1-kaisha/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nta.go.jp/about/council/nai-hyoka/20260820/pdf/05shiryo_kabukaigi.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.saa.or.jp/learning/journal/each_title/2022/06.html",
+    "url": "https://www.g-search.or.jp/column/trend/unlisted-company/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
+    "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/index.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.niterragroup.com/ir/stocks_bonds/analyst_coverage.html",
+    "url": "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.saa.or.jp/learning/ethics/rinri2/a2/index.html",
+    "url": "https://bbc-tokyo.com/2026/09/10/hijoujou-kabushiki-kaisha-kibo-l-wariai/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nomuraholdings.com/jp/services/global_research/zaikai/news20180401102894.html",
+    "url": "https://templ.minoria.jp/jishakabu-hyoka-gaisan-excel/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/soukai/20120417.html",
+    "url": "https://prust.jp/column/unlisted-share-valuation-methods/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://da.lib.kobe-u.ac.jp/da/kernel/81008478/81008478.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F9981239&contentNo=1",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://core.ac.uk/download/234727868.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://github.com/mistval/jp-verb-deconjugator/blob/master/frequencyForWord.json",
+    "url": "https://translate.google.jp/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.scribd.com/document/829017470/NLT1-40-Freq-List",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rei.com/",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://www.biggerpockets.com/forums/521/topics/1317806-nova-rei-nov-4th-2026-real-estate-investors-meet-up",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.biggerpockets.com/forums/79/topics/975765-has-anyone-taken-noelle-randall-s-rei-courses",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Annie_Potts",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://simple.wikipedia.org/wiki/Annie_Potts",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://m.imdb.com/name/nm0001633/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://m.imdb.com/name/nm0001633/bio/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://people.com/actress-annie-potts-reveals-her-favorite-role-from-50-year-career-12123087",
+    "url": "https://login.fitch.group/login",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.nextbiography.com/annie-potts-age-net-worth-husband-real-name/",
-    "status": "ok",
-    "method": "http"
+    "url": "http://portal.luxresearchinc.com/reporting/research/document_excerpt/4995",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://www.sciencedirect.com/science/article/pii/S0963868724000672",
+    "url": "https://papervantage.com/papers/16491",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://repository.upenn.edu/entities/publication/7705d463-50a3-455c-874b-8aa22695e86d",
+    "url": "https://repository.upenn.edu/entities/publication/82ff8ba8-150f-48db-ab68-d2618e3719a5",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sec.gov/files/rules/final/2020/ic-34128.pdf",
+    "status": "http_403",
+    "method": "pdf"
    },
    {
     "url": "https://journals.aom.org/doi/10.5465/amj.2012.0686",
     "status": "http_403",
     "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3101500/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tandfonline.com/doi/full/10.1080/00207543.2025.2555531",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://mitsloan.mit.edu/sites/default/files/inline-files/Call_Hribar_Skinner_Volant.pdf",
-    "status": "ok",
-    "method": "pdf"
    }
   ]
  },
@@ -169,116 +139,89 @@
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） site:note.com",
    "results": [
-    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
-    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
-    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
-    "https://www.saa.or.jp/learning/journal/each_title/2022/06.html",
-    "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
-    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
-    "https://www.nomura.co.jp/wealthstyle/article/0150/",
-    "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
-    "https://mjtoolingllc.com/contact-us/"
+    "https://note.com/nus_cpa/n/n537f048fe885",
+    "https://note.com/yocchiamo/n/nb28bd622d21f",
+    "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "https://note.com/itlawyer/n/nc19c68acbc52",
+    "https://note.com/hanei_kabulabo/n/n4a1b297ca7c2",
+    "https://note.com/heath_kobe/n/n01188d90e3ca",
+    "https://note.com/hanei_kabulabo/n/nf86d2741690e"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 36
+   "n_hits": 7
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） note",
-   "results": [
-    "https://www.niterragroup.com/ir/stocks_bonds/analyst_coverage.html",
-    "https://www.saa.or.jp/learning/ethics/rinri2/a2/index.html",
-    "https://www.nomuraholdings.com/jp/services/global_research/zaikai/news20180401102894.html",
-    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
-    "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/soukai/20120417.html",
-    "https://da.lib.kobe-u.ac.jp/da/kernel/81008478/81008478.pdf",
-    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
-    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F9981239&contentNo=1",
-    "https://www.jsda.or.jp/houdou/kaiken/files/160921shiryou1-2.pdf",
-    "https://www.reddit.com/r/howto/comments/qx47zp/air_tight_glasslock_container_lid_stuck_after/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） やり方",
    "results": [
-    "https://core.ac.uk/download/234727868.pdf",
-    "https://github.com/mistval/jp-verb-deconjugator/blob/master/frequencyForWord.json",
-    "https://www.scribd.com/document/829017470/NLT1-40-Freq-List",
-    "https://www.rei.com/",
-    "https://www.biggerpockets.com/forums/521/topics/1317806-nova-rei-nov-4th-2026-real-estate-investors-meet-up",
-    "https://www.biggerpockets.com/forums/79/topics/975765-has-anyone-taken-noelle-randall-s-rei-courses",
-    "https://www.biggerpockets.com/forums/79/topics/414833-connected-investors-largest-rei-scam-on-the-internet",
-    "https://www.biggerpockets.com/forums/88/topics/405675-has-anyone-had-any-experience-with-phil-and-shenoah-grove",
-    "https://www.biggerpockets.com/forums/48/topics/1125387-rei-accelerator-program",
-    "https://www.biggerpockets.com/blog/"
+    "https://otemachiprep.com/pe-040-fair-value-ipev/",
+    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/",
+    "https://xtech.nikkei.com/atcl/learning/lecture/19/00107/",
+    "https://bbc-tokyo.com/2026/09/15/hijoujou-kabushiki-hijun-yousosu-1-kaisha/",
+    "https://www.nta.go.jp/about/council/nai-hyoka/20260820/pdf/05shiryo_kabukaigi.pdf",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://www.tokyo-cci.or.jp/kabushikihyouka/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 23
+   "n_hits": 7
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） 事例",
    "results": [
-    "https://core.ac.uk/download/234727868.pdf",
-    "https://github.com/mistval/jp-verb-deconjugator/blob/master/frequencyForWord.json",
-    "https://www.scribd.com/document/829017470/NLT1-40-Freq-List",
-    "https://en.m.wikipedia.org/wiki/Annie_Potts",
-    "https://simple.m.wikipedia.org/wiki/Annie_Potts",
-    "https://m.imdb.com/name/nm0001633/",
-    "https://m.imdb.com/name/nm0001633/bio/",
-    "https://people.com/actress-annie-potts-reveals-her-favorite-role-from-50-year-career-12123087",
-    "https://www.nextbiography.com/annie-potts-age-net-worth-husband-real-name/",
-    "https://www.womansworld.com/entertainment/celebrities/annie-potts-on-her-50-year-career-resilience-and-best-medicine"
+    "https://otemachiprep.com/pe-040-fair-value-ipev/",
+    "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/index.htm",
+    "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
+    "https://www.nta.go.jp/about/council/nai-hyoka/20260820/pdf/05shiryo_kabukaigi.pdf",
+    "https://bbc-tokyo.com/2026/09/10/hijoujou-kabushiki-kaisha-kibo-l-wariai/",
+    "https://templ.minoria.jp/jishakabu-hyoka-gaisan-excel/",
+    "https://prust.jp/column/unlisted-share-valuation-methods/",
+    "https://translate.google.jp/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 13
+   "n_hits": 8
   },
   {
    "query": "private company research source matrix confidence levels conflicting sources adoption judgment",
    "results": [
-    "https://www.sciencedirect.com/science/article/pii/S0963868724000672",
-    "https://repository.upenn.edu/entities/publication/7705d463-50a3-455c-874b-8aa22695e86d",
+    "https://app.fitchconnect.com/search/research/article/PR_10116714",
+    "http://portal.luxresearchinc.com/reporting/research/document_excerpt/4995",
+    "https://papervantage.com/papers/16491",
+    "https://repository.upenn.edu/entities/publication/82ff8ba8-150f-48db-ab68-d2618e3719a5",
+    "https://www.sec.gov/files/rules/final/2020/ic-34128.pdf",
     "https://journals.aom.org/doi/10.5465/amj.2012.0686",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3101500/",
-    "https://www.tandfonline.com/doi/full/10.1080/00207543.2025.2555531",
-    "https://mitsloan.mit.edu/sites/default/files/inline-files/Call_Hribar_Skinner_Volant.pdf",
-    "https://dart.deloitte.com/USDART/ov-resource/3f199174-3f37-11e6-95db-3bdbc1ed8b0a.html",
-    "https://www.sec.gov/comments/s7-07-20/s70720-7464497-221255.pdf",
-    "https://www.acquisition.gov/sites/default/files/page_file_uploads/far-companion.pdf",
-    "https://aprivate.co/"
+    "https://www.sciencedirect.com/science/article/pii/S2949916X26000162",
+    "https://link.springer.com/article/10.1007/s11301-022-00280-x",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995452/",
+    "https://databasein.com/insights/company-research-methods"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 18
+   "n_hits": 16
   },
   {
    "query": "site:note.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
    "results": [
-    "https://note.com/ayumu0875/n/n984ea58e45a2",
     "https://note.com/dedokoro_lab/n/n3fe55d85485a",
-    "https://note.com/clasup/n/n2bfd180bf5c8",
-    "https://note.com/sk_kasou/n/n5f399867efe8",
     "https://note.com/nus_cpa/n/n537f048fe885",
-    "https://note.com/regal_gerbil9620/n/n0eadb8239879",
-    "https://note.com/decillioncapital/n/nebf28a266a96"
+    "https://note.com/heath_kobe/n/n01188d90e3ca",
+    "https://note.com/yocchiamo/n/nb28bd622d21f",
+    "https://note.com/ngraph/n/ndff4e080a926",
+    "https://note.com/hanei_kabulabo/n/n4a1b297ca7c2",
+    "https://note.com/bloomo_economics/n/ncd864eb73506"
    ],
    "engines": [
     "ddgs:google"
@@ -288,13 +231,13 @@
   {
    "query": "site:x.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
    "results": [
-    "https://note.com/ayumu0875/n/n984ea58e45a2",
-    "https://note.com/dedokoro_lab/n/n3fe55d85485a",
-    "https://note.com/clasup/n/n2bfd180bf5c8",
-    "https://note.com/sk_kasou/n/n5f399867efe8",
-    "https://note.com/nus_cpa/n/n537f048fe885",
-    "https://note.com/regal_gerbil9620/n/n0eadb8239879",
-    "https://note.com/decillioncapital/n/nebf28a266a96"
+    "https://x.com/RikkunKoritutyu/status/2122613079443947883",
+    "https://x.com/ymorii47/status/2121255611702677940",
+    "https://x.com/dataneko_invest/status/2103682219940143506",
+    "https://x.com/AlphaSeeker_jp/status/2091769977842098678",
+    "https://x.com/realKYSG/status/2088280823783100698",
+    "https://x.com/BeforeDawnPF/status/2126866784238391503",
+    "https://x.com/grok/status/2121255763930734836"
    ],
    "engines": [
     "ddgs:google"
@@ -304,13 +247,29 @@
   {
    "query": "site:linkedin.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
    "results": [
-    "https://note.com/ayumu0875/n/n984ea58e45a2",
-    "https://note.com/dedokoro_lab/n/n3fe55d85485a",
-    "https://note.com/clasup/n/n2bfd180bf5c8",
-    "https://note.com/sk_kasou/n/n5f399867efe8",
-    "https://note.com/nus_cpa/n/n537f048fe885",
-    "https://note.com/regal_gerbil9620/n/n0eadb8239879",
-    "https://note.com/decillioncapital/n/nebf28a266a96"
+    "https://de.linkedin.com/company/tso-deutschland",
+    "https://cz.linkedin.com/company/kreat.tiff",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7006916466314805248/",
+    "https://uk.linkedin.com/in/niki-karavitaki-5033643b5",
+    "https://jp.linkedin.com/posts/好征-長瀬-4597b8369_目標を紙に書けば叶うは本当か3の調査の出どころと経営でゴールを置く場所-activity-7530789951878377473-Clxb",
+    "https://jp.linkedin.com/posts/宏徳-高木-69a109108_経営分析の業界平均はaiに聞かずに自分で取ってくる-顧問先との面談を受-activity-7532233063951388672-mWSv",
+    "https://www.linkedin.com/posts/enmus-aitani_資金調達の確度を高める方法⑤-⑤周辺状況の調査をやってみる-創業の動機をアピール-activity-7004369571642052608-mZQL"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
+   "results": [
+    "https://www.facebook.com/excel.sozoku/posts/上場株式の評価明細書をエクセルで作成するシステムファイルが完成しました-単純なテンプレートですので無料で公開しております私のhpに無料版をアップしてありますので/2998721613507803/",
+    "https://www.facebook.com/fitmovingeye/posts/5039964726044962/",
+    "https://www.facebook.com/shikihojp/posts/771177714255061/",
+    "https://www.facebook.com/reel/1509965053034463/",
+    "https://www.facebook.com/JAFCO.PR/photos/投資調査レポート公開-コンテンツ業界の起業家が知っておくべき競争環境動画ゲーム音楽書籍を中心に業界動向と直近10年間に上場した企業の特徴等について70ページに渡/952937693510721/",
+    "https://www.facebook.com/tsrnet/posts/上場したい企業は全国2667社前回調査より大幅増東京商工リサーチtsrが保有する企業データベースからipo新規株式公開の予定や意向がある企業が全国で2667社あ/1692899832013446/",
+    "https://www.facebook.com/outlierjapan/videos/作ってる本人が失敗確率を言う/2996033007455871/"
    ],
    "engines": [
     "ddgs:google"
@@ -318,78 +277,64 @@
    "n_hits": 7
   },
   {
-   "query": "site:facebook.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） note 社長",
    "results": [
-    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
-    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
-    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
-    "https://www.saa.or.jp/learning/journal/each_title/2022/06.html",
-    "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
-    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
-    "https://www.nomura.co.jp/wealthstyle/article/0150/",
-    "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/"
+    "https://core.ac.uk/download/234727868.pdf",
+    "https://github.com/mistval/jp-verb-deconjugator/blob/master/frequencyForWord.json",
+    "https://www.scribd.com/document/829017470/NLT1-40-Freq-List"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 3
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） X 投稿",
    "results": [
-    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
-    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
-    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
-    "https://www.saa.or.jp/learning/journal/each_title/2022/06.html",
-    "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
-    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
-    "https://www.nomura.co.jp/wealthstyle/article/0150/",
-    "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
-    "https://community.rsa.com/s/article/View-Recent-Authentication-Activity-in-the-User-Dashboard-b5eac1b8"
+    "https://repository.ninjal.ac.jp/record/2298/files/kksrc_014%5B2003%5D.pdf",
+    "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/index.htm",
+    "https://www.nta.go.jp/about/council/nai-hyoka/20260820/pdf/05shiryo_kabukaigi.pdf",
+    "https://templ.minoria.jp/jishakabu-hyoka-gaisan-excel/",
+    "https://otemachiprep.com/pe-040-fair-value-ipev/",
+    "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
+    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/",
+    "https://kantankabuka.com/blog/unlisted-share-valuation/unlisted-share-valuation/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 8
   },
   {
    "query": "private company research source matrix confidence levels conflicting sources adoption judgment site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/jasonmoccia_learning-about-ai-shouldnt-feel-overwhelming-activity-7402693286232227842-KPwc",
-    "https://www.linkedin.com/top-content/employee-experience/addressing-team-feedback-concerns/feedback-analysis-strategies/",
-    "https://www.linkedin.com/pulse/transforming-risk-mitigation-asset-management-through-ramachandran-vccge",
-    "https://www.linkedin.com/pulse/advanced-ai-investment-banking-transformative-risk-anand-ramachandran-31xee",
-    "https://www.linkedin.com/pulse/ai-news-week-44-anthropic-files-go-public-experts-lukauskas-phd-esnqf",
+    "https://www.linkedin.com/in/nitish-shrivastava",
     "https://www.linkedin.com/in/neelima-verma-data-science",
-    "https://www.linkedin.com/posts/tgatte_i-just-tested-both-claude-cowork-and-copilot-activity-7445817780085354496-6rIh",
-    "https://www.linkedin.com/in/kathleen-moore-ph-d-612b3413",
+    "https://www.linkedin.com/in/bijit-ghosh-48281a78",
+    "https://www.linkedin.com/posts/jasonmoccia_learning-about-ai-shouldnt-feel-overwhelming-activity-7402693286232227842-KPwc",
+    "https://www.linkedin.com/pulse/ai-news-week-44-anthropic-files-go-public-experts-lukauskas-phd-esnqf",
     "https://www.linkedin.com/in/timmy-wong",
-    "https://www.linkedin.com/in/fatimaaguilartrochez"
+    "https://www.linkedin.com/in/gary-frazier-215995",
+    "https://www.linkedin.com/in/rochelle-campbell-boards",
+    "https://www.linkedin.com/pulse/advanced-ai-investment-banking-transformative-risk-anand-ramachandran-31xee",
+    "https://www.linkedin.com/in/lilimlau"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
-  "実例": "記載なし（読んだ30頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ24頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ24頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ24頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ24頁・検索12回）",
+  "実例": "記載なし（読んだ24頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T12:04:46.166152+00:00"
 }

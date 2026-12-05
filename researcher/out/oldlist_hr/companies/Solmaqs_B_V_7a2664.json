@@ -1,0 +1,408 @@
+{
+ "name": "Solmaqs B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T09:02:12.012920+00:00",
+ "official_url": "https://solmaqs.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ondersteund door WordPress",
+    "url": "https://solmaqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is: solar energy independence for all. We strive for highly efficient energy generation for wide applications, without toxicity or use of scarce resources, and our product is recyclable.",
+    "url": "https://solmaqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Strategy: within two years we will realize a proven production line for quality solar cells that are competitive. We aim to integrate with energy storage within three years.",
+    "url": "https://solmaqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous mastery, enterprising pioneers",
+    "url": "https://solmaqs.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Strategy: within two years we will realize a proven production line for quality solar cells that are competitive. We aim to integrate with energy storage within three years.",
+    "url": "https://solmaqs.com/about-us/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://solmaqs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://solmaqs.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://solmaqs.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buickforums.com/forums/threads/condensation-in-tail-lights-and-erroneous-low-fuel-warning.55807/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://buickforums.com/forums/threads/blend-door-actuator-locations-2006-lucerne.44840/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://buickforums.com/forums/threads/2011-how-to-check-transmission-fluid.39024/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://buickforums.com/forums/threads/buick-3800-vs-3900-reliability-comparison-other-questions.48612/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lonelyplanet.com/articles/where-to-go-in-summer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.journeyfinder.net/trip-ideas/summer-vacation-ideas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.travelandleisure.com/trip-ideas/summer-vacations/summer-vacation-ideas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lonelyplanet.com/campaigns/ultimate-guide-to-summer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ficoforums.myfico.com/t5/Credit-Card-Approvals/New-Universal-Studios-visa/td-p/6729794",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ficoforums.myfico.com/t5/Credit-Cards/I-accidently-signed-the-magnetic-strip-on-my-credit-card/td-p/4985804",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ficoforums.myfico.com/t5/Understanding-FICO-Scoring/Why-my-FICO-score-varies-between-different-financial/td-p/4793447",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ficoforums.myfico.com/t5/Credit-Cards/Care-Credit-closed-due-to-inactivity-Can-it-be-reopened/td-p/2389297",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://m4carbine.net/t/ar15-accessories-most-items-new-magpul-bcm-vtac-larue/157832",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m4carbine.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m4carbine.net/t/surefire-muzzle-brakes-who-has-one-pics-please/142991",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m4carbine.net/t/watches/106646",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://summerplaceal.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://summerplaceal.com/floor-plans/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://summerplaceal.com/portal/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://summerplaceal.com/contact-us/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Solmaqs B.V. 日本 導入",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://m365.cloud.microsoft/",
+    "https://account.microsoft.com/account",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/login",
+    "https://myaccount.microsoft.com/",
+    "https://outlook.cloud.microsoft/mail/",
+    "https://account.microsoft.com/account-checkup",
+    "https://myapplications.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Solmaqs B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://buickforums.com/forums/threads/condensation-in-tail-lights-and-erroneous-low-fuel-warning.55807/",
+    "https://buickforums.com/forums/threads/blend-door-actuator-locations-2006-lucerne.44840/",
+    "https://buickforums.com/forums/threads/2011-how-to-check-transmission-fluid.39024/",
+    "https://buickforums.com/forums/threads/buick-3800-vs-3900-reliability-comparison-other-questions.48612/",
+    "https://buickforums.com/forums/threads/heater-core-replacement.29899/",
+    "https://buickforums.com/forums/threads/disable-automatic-stop-start.53878/",
+    "https://buickforums.com/forums/threads/buick-lesabre-rough-idle-and-dying-with-lots-of-codes.67504/",
+    "https://buickforums.com/forums/threads/tourx-the-good-and-the-bad.51228/",
+    "https://buickforums.com/forums/threads/an-important-tip-about-bosch-platinum-spark-plugs.6620/",
+    "https://buickforums.com/forums/threads/concert-sound-ii.21045/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "Solmaqs B.V. Japan",
+   "results": [
+    "https://www.lonelyplanet.com/articles/where-to-go-in-summer",
+    "https://www.journeyfinder.net/trip-ideas/summer-vacation-ideas",
+    "https://www.travelandleisure.com/trip-ideas/summer-vacations/summer-vacation-ideas",
+    "https://www.lonelyplanet.com/campaigns/ultimate-guide-to-summer",
+    "https://10best.usatoday.com/awards/best-summer-travel-destination/",
+    "https://www.bbc.com/travel/article/20251209-the-20-best-places-to-travel-in-2026",
+    "https://wanderingwheatleys.com/best-places-to-visit-in-summer-in-the-usa/",
+    "https://mail.google.com/mail/",
+    "https://mail.google.com/mail?hl=en-GB",
+    "https://mail.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Solmaqs B.V. manufacturing customer case study",
+   "results": [
+    "https://ficoforums.myfico.com/t5/Credit-Card-Approvals/New-Universal-Studios-visa/td-p/6729794",
+    "https://ficoforums.myfico.com/t5/Credit-Cards/I-accidently-signed-the-magnetic-strip-on-my-credit-card/td-p/4985804",
+    "https://ficoforums.myfico.com/t5/Understanding-FICO-Scoring/Why-my-FICO-score-varies-between-different-financial/td-p/4793447",
+    "https://ficoforums.myfico.com/t5/Credit-Cards/Care-Credit-closed-due-to-inactivity-Can-it-be-reopened/td-p/2389297",
+    "https://ficoforums.myfico.com/t5/Rebuilding-Your-Credit/How-to-get-rid-of-Charge-off-report-from-Verizon/td-p/1115540",
+    "https://ficoforums.myfico.com/t5/Credit-Cards/Penfed-lowering-credit-limits/td-p/6785640",
+    "https://ficoforums.myfico.com/t5/Bankruptcy/bd-p/bankruptcy",
+    "https://ficoforums.myfico.com/t5/Credit-Card-Applications/American-Express-Wants-Access-To-Bank-Account-Before-Approval/td-p/6835918/page/3",
+    "https://ficoforums.myfico.com/t5/Rebuilding-Your-Credit/DCM-Services-Collections-for-Deceased/td-p/4470025",
+    "https://ficoforums.myfico.com/t5/General-Credit-Topics/Unauthorized-hard-pull-from-quot-Universal-Credit-Servi-quot/td-p/4946876"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Solmaqs B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.m4carbine.net/t/ar15-accessories-most-items-new-magpul-bcm-vtac-larue/157832",
+    "https://www.m4carbine.net/",
+    "https://www.m4carbine.net/t/surefire-muzzle-brakes-who-has-one-pics-please/142991",
+    "https://www.m4carbine.net/t/watches/106646",
+    "https://www.m4carbine.net/t/larue-7-0-vs-daniel-defense-7-0/115784",
+    "https://www.m4carbine.net/t/tactical-bolt-action-rifle-picture-thread/114599",
+    "https://www.m4carbine.net/t/lt-colonel-chuck-santose-improved-battlesight-zero/100817",
+    "https://www.m4carbine.net/t/knight-armaments-silent-revolver-rifle/122983",
+    "https://www.m4carbine.net/t/ppm-36-weapon-cases/103428",
+    "https://www.m4carbine.net/t/steel-targets/192237"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Solmaqs B.V. founded funding employees revenue",
+   "results": [
+    "https://summerplaceal.com/",
+    "https://summerplaceal.com/floor-plans/",
+    "https://summerplaceal.com/portal/",
+    "https://summerplaceal.com/contact-us/",
+    "https://summerplaceal.com/check_availability/",
+    "https://summerplaceal.com/neighborhood/",
+    "https://en.wikipedia.org/wiki/Florida_State_Seminoles",
+    "https://en.wikipedia.org/wiki/2026_Florida_State_Seminoles_football_team",
+    "https://seminoles.com/",
+    "https://seminoles.com/sports/football/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Solmaqs B.V.",
+   "results": [
+    "https://www.ea.com/ea-studios/full-circle",
+    "https://www.teflfullcircle.com/",
+    "https://www.fullcircle.com/about/organic-farms",
+    "https://full-circle.be/",
+    "https://fullcirclefilm.co/",
+    "https://www.hulu.com/series/full-circle-80b0d999-809d-425b-af14-e54c23995692",
+    "https://www.youtube.com/watch?v=Bj7pUWd7kCQ",
+    "https://dictionary.cambridge.org/dictionary/english/full-circle",
+    "https://alluredayspa.com/",
+    "https://alluredayspa.com/spa/spa-services/facials-new-york-city/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:x.com Solmaqs B.V.",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/",
+    "https://apps.microsoft.com/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://support.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Solmaqs B.V.",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/",
+    "https://apps.microsoft.com/",
+    "https://support.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com Solmaqs B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Solmaqs B.V. note 社長",
+   "results": [
+    "https://www.adventureiran.com/yalda-night-in-iran-2025/",
+    "https://www.amazon.de/rituals-of-yalda/s?k=rituals+of+yalda",
+    "https://www.nytimes.com/2001/12/23/world/iranians-welcome-winter-with-a-ritual-from-ancient-persia.html",
+    "https://iraneducationalcenter.org/yalda-celebration/",
+    "https://www.amazon.fr/RITUALS-Ritual-Ensemble-Boules-Effervescentes/dp/B07GQ3LBMC",
+    "https://matinabad.com/en/yalda-night/",
+    "https://www.bibamagazine.fr/beaute/coup-de-coeur-pour-ritual-of-yalda-la-nouvelle-ligne-de-rituals-3611.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Solmaqs B.V. X 投稿",
+   "results": [
+    "https://www.linkedin.com/in/scott-dondershine-222b11"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 1
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -8,7 +8,7 @@
  ],
  "context": "報告の点検",
  "kind": "market",
- "researched_at": "2026-12-02T21:55:51.007932+00:00",
+ "researched_at": "2026-12-05T08:36:19.921138+00:00",
  "evidence": {
   "失敗・落とし穴": [
    {
@@ -126,22 +126,17 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.pmda.go.jp/files/000199484.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.lifescience.co.jp/pro/article02-2-9.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.icrweb.jp/mod/resource/view.php?id=310",
-    "status": "http_403",
-    "method": "http"
+    "url": "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2023/12/20240109.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2023/12/20240109.pdf",
+    "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -151,9 +146,24 @@
     "method": "http"
    },
    {
+    "url": "https://chuo.kcho.jp/data/media/uploads/2022/05/a9c2a9053fd16ab8dee5b4eca52de32a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.lifescience.co.jp/pro/article02-2-7.html",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://equator-network.org/reporting-guidelines/strobe/STROBE-Exp-JAPANESE.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
@@ -166,22 +176,7 @@
     "method": "http"
    },
    {
-    "url": "https://chugai-pharm.jp/auth/?redirect=%2Fcontents%2Fcf%2F015%2F02%2F03%2F%3Fviewas%3D2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eclinicalforum.org/DesktopModules/EasyDNNNews/DocumentDownload.ashx?portalid=0&moduleid=618&articleid=300&documentid=215",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://chuo.kcho.jp/data/media/uploads/2022/05/a9c2a9053fd16ab8dee5b4eca52de32a.pdf",
+    "url": "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -191,12 +186,17 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf",
+    "url": "https://www.solix.com/ja/leadership-lessons/application-specific-search-to-study-level-retrieval-the-last-mile-for-reproducible-clinical-trial-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epistat.m.u-tokyo.ac.jp/admin/wp-content/uploads/2019/02/20190213sakamaki.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
+    "url": "https://mashup.igaku-shoin.co.jp/articles/basic_navi_01_09_05_00",
     "status": "ok",
     "method": "http"
    },
@@ -216,13 +216,18 @@
     "method": "http"
    },
    {
-    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2738347",
-    "status": "http_403",
+    "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.669501/full",
+    "status": "ok",
     "method": "http"
    },
    {
     "url": "https://peerreviewcongress.org/abstract/outcome-switching-in-observational-studies-of-interventions-comparison-of-registration-records-and-published-articles",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://becarispublishing.com/doi/10.2217/cer-2019-0068",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -232,15 +237,15 @@
    "query": "仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用） site:note.com",
    "results": [
     "https://www.jpma.or.jp/information/evaluation/results/allotment/eo4se3000000878v-att/DS_202504_PRO.pdf",
-    "https://www.pmda.go.jp/files/000199484.pdf",
     "https://www.lifescience.co.jp/pro/article02-2-9.html",
-    "https://www.icrweb.jp/mod/resource/view.php?id=310",
     "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2023/12/20240109.pdf",
-    "https://www.viedoc.co.jp/news/patient-reported-data/",
     "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf",
+    "https://www.viedoc.co.jp/news/patient-reported-data/",
     "https://chuo.kcho.jp/data/media/uploads/2022/05/a9c2a9053fd16ab8dee5b4eca52de32a.pdf",
     "https://ispor-jp.org/wp-content/uploads/2022/10/patient-reported-outcome-pro.pdf",
-    "https://note.com/ai_agent_fuku/n/nc6bfdd799fdf"
+    "https://www.epistat.m.u-tokyo.ac.jp/admin/wp-content/uploads/2019/02/20190213sakamaki.pdf",
+    "https://www.solix.com/ja/leadership-lessons/application-specific-search-to-study-level-retrieval-the-last-mile-for-reproducible-clinical-trial-data/",
+    "https://note.com/manabu_ikarashi/n/n96ef0ad858cd"
    ],
    "engines": [
     "ddgs:google",
@@ -252,14 +257,14 @@
    "query": "仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用） note",
    "results": [
     "https://www.jpma.or.jp/information/evaluation/results/allotment/eo4se3000000878v-att/DS_202504_PRO.pdf",
+    "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
     "https://www.lifescience.co.jp/pro/article02-2-7.html",
+    "https://equator-network.org/reporting-guidelines/strobe/STROBE-Exp-JAPANESE.pdf",
     "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
     "https://pedro.org.au/japanese/learn/indexing-criteria-and-codes/",
-    "https://chugai-pharm.jp/contents/cf/015/02/03/?viewas=2",
-    "https://www.icrweb.jp/mod/resource/view.php?id=310",
-    "https://eclinicalforum.org/DesktopModules/EasyDNNNews/DocumentDownload.ashx?portalid=0&moduleid=618&articleid=300&documentid=215",
     "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf",
-    "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf"
+    "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf",
+    "https://mashup.igaku-shoin.co.jp/articles/basic_navi_01_09_05_00"
    ],
    "engines": [
     "yahoo_jp"
@@ -270,14 +275,14 @@
    "query": "仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用） やり方",
    "results": [
     "https://www.jpma.or.jp/information/evaluation/results/allotment/eo4se3000000878v-att/DS_202504_PRO.pdf",
-    "https://www.pmda.go.jp/files/000199484.pdf",
     "https://www.lifescience.co.jp/pro/article02-2-9.html",
-    "https://www.icrweb.jp/mod/resource/view.php?id=310",
     "https://icrek.w3.kanazawa-u.ac.jp/wp/wp-content/uploads/2023/12/20240109.pdf",
     "https://www.viedoc.co.jp/news/patient-reported-data/",
     "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf",
     "https://chuo.kcho.jp/data/media/uploads/2022/05/a9c2a9053fd16ab8dee5b4eca52de32a.pdf",
-    "https://ispor-jp.org/wp-content/uploads/2022/10/patient-reported-outcome-pro.pdf"
+    "https://ispor-jp.org/wp-content/uploads/2022/10/patient-reported-outcome-pro.pdf",
+    "https://www.solix.com/ja/leadership-lessons/application-specific-search-to-study-level-retrieval-the-last-mile-for-reproducible-clinical-trial-data/",
+    "https://www.epistat.m.u-tokyo.ac.jp/admin/wp-content/uploads/2019/02/20190213sakamaki.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -288,14 +293,14 @@
    "query": "仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用） 事例",
    "results": [
     "https://www.jpma.or.jp/information/evaluation/results/allotment/eo4se3000000878v-att/DS_202504_PRO.pdf",
+    "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
     "https://www.lifescience.co.jp/pro/article02-2-7.html",
+    "https://equator-network.org/reporting-guidelines/strobe/STROBE-Exp-JAPANESE.pdf",
     "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
     "https://pedro.org.au/japanese/learn/indexing-criteria-and-codes/",
-    "https://chugai-pharm.jp/contents/cf/015/02/03/?viewas=2",
-    "https://www.icrweb.jp/mod/resource/view.php?id=310",
-    "https://eclinicalforum.org/DesktopModules/EasyDNNNews/DocumentDownload.ashx?portalid=0&moduleid=618&articleid=300&documentid=215",
     "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf",
-    "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf"
+    "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf",
+    "https://mashup.igaku-shoin.co.jp/articles/basic_navi_01_09_05_00"
    ],
    "engines": [
     "yahoo_jp"
@@ -309,61 +314,45 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4068996/",
     "https://catalogofbias.org/biases/outcome-reporting-bias/",
     "https://www.cureus.com/articles/546646-outcome-reporting-bias-in-randomized-clinical-trials-a-literature-review",
-    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2738347",
+    "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.669501/full",
     "https://peerreviewcongress.org/abstract/outcome-switching-in-observational-studies-of-interventions-comparison-of-registration-records-and-published-articles/",
-    "https://www.acatoday.org/news-publications/publication-bias-and-outcome-switching-threats-to-evidence-assessment/",
     "https://becarispublishing.com/doi/10.2217/cer-2019-0068",
-    "https://www.archives-pmr.org/article/S0003-9993(23)00362-3/fulltext",
-    "https://www.compare-trials.org/"
+    "https://www.cebm.ox.ac.uk/news/views/outcome-reporting-bias-if-you-say-youre-going-to-do-something-do-it",
+    "https://methods.cochrane.org/statistics/sites/methods.cochrane.org.statistics/files/uploads/SMG_training_course_cardiff/2010_SMG_training_cardiff_day2_session3_dwan_altman.pdf"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "site:note.com 仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用）",
    "results": [
-    "https://note.com/ai_agent_fuku/n/nc6bfdd799fdf",
+    "https://note.com/fancy_eagle8330/n/nb8a0ed1033ac",
     "https://note.com/manabu_ikarashi/n/n96ef0ad858cd",
-    "https://note.com/nifty_squid3460/n/n78d8f22637fa",
-    "https://note.com/grow_happiness/n/n6e546f8a508f",
+    "https://note.com/ai_agent_fuku/n/nc6bfdd799fdf",
     "https://note.com/manabu_ikarashi/n/nc1d7d68556af",
+    "https://note.com/grow_happiness/n/n6e546f8a508f",
     "https://note.com/tech_try_note/n/n14d449168d3c",
+    "https://note.com/nifty_squid3460/n/n78d8f22637fa",
     "https://note.com/tender_auk9235/n/n3a6f8abf2f14"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:x.com 仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用）",
    "results": [
-    "https://x.com/ishida_chatgpt/status/2096468848010576177",
+    "https://jf.x.com/images/media-preview/2112028591190077562",
+    "https://jf.x.com/images/media-preview/2109205227203436905",
+    "https://help.x.com/ja/forms/japan-report",
     "https://x.com/Akki_AI7/status/2126974699557019954",
-    "https://x.com/hftorisan/status/2120681390006321240",
-    "https://x.com/ai_ai_ailover/status/2097293958347186247",
-    "https://x.com/nakagawa_drone/status/2125901206598168753",
-    "https://x.com/jimuin_midori/status/2120649305312895373",
-    "https://x.com/yasu_toku0709/status/2104405737246195712"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用）",
-   "results": [
-    "https://www.linkedin.com/jobs/cathexis-jobs",
-    "https://jp.linkedin.com/posts/雅文-南-808228183_月次受注集計の改修を発注する中小企業のit責任者へ-同じ月を選んだのにシステム-activity-7531156668769034240-zn2A",
-    "https://jp.linkedin.com/posts/聖斗-増田-2415072a4_ビズリーチの仕様変更個人的には結構大きいと思っています-820にビズリーチ-activity-7497427480996163584-I7Vu",
-    "https://www.linkedin.com/pulse/一人社長とai従業員あなたの会社の基本情報をデジタルオフィスに登録する会社情報デザイン仕様文体書類のテン-小田島-ioccc/",
-    "https://jp.linkedin.com/posts/kotarofuruno_厨房器具の卸faxの受注処理がほぼ半分に-新潟県燕市の業務用厨房器具の卸-activity-7524309912219361280-jSrM",
-    "https://jp.linkedin.com/posts/anfini_sap-品目マスタ概要テーブル構造の解説マスタ登録例主要項目テーブル-activity-7237663334127280130--Lv2",
-    "https://jp.linkedin.com/posts/洋介-高荒-0882111a7_レブロの機器登録でblcjの項目を全て入れてみました値は適当ですが結構手間でしたが-activity-7216007885569314816-ZAkY"
+    "https://x.com/ishida_chatgpt/status/2096468848010576177",
+    "https://help.x.com/ja/safety-and-security/report-a-post",
+    "https://x.com/hftorisan/status/2120681390006321240"
    ],
    "engines": [
     "ddgs:yahoo"
@@ -371,15 +360,15 @@
    "n_hits": 7
   },
   {
-   "query": "site:facebook.com 仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用）",
+   "query": "site:linkedin.com 仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用）",
    "results": [
-    "https://www.facebook.com/rakrakworkflow.sis/posts/本日は様々な状態別で文書を閲覧できる一覧機能のご紹介ですこんにちは和久-風浪太わく-ふうろうたです楽々workflowiiでは文書を閲覧したいときに一覧から確認/467630851817097/",
-    "https://www.facebook.com/unionsystem/videos/ss7便利な機能関連部材の登録画面を呼び出す/1419045658168046/",
-    "https://www.facebook.com/theboardjp/posts/案件の任意項目を必須化できる必須項目設定を追加しましたこれによりたとえば案件区分1を入力必須とするといった設定が可能になります詳しくは下記をご覧ください/1420116509903024/",
-    "https://www.facebook.com/tisintecgroup/photos/登録管理ネットワークプレスリリースのお知らせ登録管理ネットワーク株式会社はオートローンオートリースにおける自動車登録手続きの書類交付から登録結果報告データの提供/1527686312692392/",
-    "https://www.facebook.com/groups/1930374937130754/posts/1930565630445018/",
-    "https://www.facebook.com/RevitJapan/photos/オンラインセミナー-civil-3d-2026-日本仕様プログラム-j-tool最新アップデートのご紹介開催日時2025年-8月-7日-木-13-00-13-3/1128662515963143/",
-    "https://www.facebook.com/100063681325493/posts/アラードafoが完成用部品リストの殻構造義足その他の項目に新たに認可登録されましたアラードafoを足部切断の義足パーツとしてご利用頂くケースが増えております推進/1231195705679795/"
+    "https://jp.linkedin.com/posts/聖斗-増田-2415072a4_ビズリーチの仕様変更個人的には結構大きいと思っています-820にビズリーチ-activity-7497427480996163584-I7Vu",
+    "https://jp.linkedin.com/posts/雅文-南-808228183_月次受注集計の改修を発注する中小企業のit責任者へ-同じ月を選んだのにシステム-activity-7531156668769034240-zn2A",
+    "https://www.linkedin.com/pulse/一人社長とai従業員あなたの会社の基本情報をデジタルオフィスに登録する会社情報デザイン仕様文体書類のテン-小田島-ioccc/",
+    "https://www.linkedin.com/jobs/assistant-project-engineer-jobs",
+    "https://jp.linkedin.com/posts/kotarofuruno_厨房器具の卸faxの受注処理がほぼ半分に-新潟県燕市の業務用厨房器具の卸-activity-7524309912219361280-jSrM",
+    "https://jp.linkedin.com/posts/anfini_sap-品目マスタ概要テーブル構造の解説マスタ登録例主要項目テーブル-activity-7237663334127280130--Lv2",
+    "https://jp.linkedin.com/posts/洋介-高荒-0882111a7_レブロの機器登録でblcjの項目を全て入れてみました値は適当ですが結構手間でしたが-activity-7216007885569314816-ZAkY"
    ],
    "engines": [
     "ddgs:bing"
@@ -387,17 +376,23 @@
    "n_hits": 7
   },
   {
+   "query": "site:facebook.com 仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
    "query": "仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用） note 社長",
    "results": [
     "https://www.jpma.or.jp/information/evaluation/results/allotment/eo4se3000000878v-att/DS_202504_PRO.pdf",
+    "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
     "https://www.lifescience.co.jp/pro/article02-2-7.html",
+    "https://equator-network.org/reporting-guidelines/strobe/STROBE-Exp-JAPANESE.pdf",
     "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
     "https://pedro.org.au/japanese/learn/indexing-criteria-and-codes/",
-    "https://chugai-pharm.jp/contents/cf/015/02/03/?viewas=2",
-    "https://www.icrweb.jp/mod/resource/view.php?id=310",
-    "https://eclinicalforum.org/DesktopModules/EasyDNNNews/DocumentDownload.ashx?portalid=0&moduleid=618&articleid=300&documentid=215",
     "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf",
-    "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf"
+    "https://www.isoqol.org/wp-content/uploads/2019/09/ISOQOL-Users-Guide-Japanese-Translation-logo.pdf",
+    "https://mashup.igaku-shoin.co.jp/articles/basic_navi_01_09_05_00"
    ],
    "engines": [
     "yahoo_jp"
@@ -406,37 +401,48 @@
   },
   {
    "query": "仕様（登録した項目）と報告を全件・項目ごとに突き合わせ、落とした・足した・入れ替えた項目を見つける方法（outcome switching・COMPare・CASRAI の手引き・調査報告への応用） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
+    "https://www.jpma.or.jp/information/evaluation/results/allotment/lofurc00000064ju-att/cdash.pdf",
+    "https://www.lifescience.co.jp/pro/article02-2-7.html",
+    "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
+    "https://equator-network.org/reporting-guidelines/strobe/STROBE-Exp-JAPANESE.pdf",
+    "https://pedro.org.au/japanese/learn/indexing-criteria-and-codes/",
+    "https://chugai-pharm.jp/contents/cf/015/02/03/?viewas=2",
+    "https://eclinicalforum.org/DesktopModules/EasyDNNNews/DocumentDownload.ashx?portalid=0&moduleid=618&articleid=300&documentid=215",
+    "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "outcome switching registry publication comparison selective reporting audit method COMPare site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/role-frequentist-framework-p-values-statistical-trials-olszewski-igy3f",
-    "https://www.linkedin.com/posts/teperikidis-ai-powered-systematic-reviews_investigating-the-impact-of-trial-retractions-activity-7526690689573675009-bV86",
     "https://www.linkedin.com/posts/laurent-servais-7259ab2b5_angelman-duchenne-activity-7519287485546340352-9ns5",
-    "https://www.linkedin.com/pulse/clinical-study-reports-drug-development-comprehensive-hiep-ben--gensc",
-    "https://www.linkedin.com/in/amandabwilson",
-    "https://ca.linkedin.com/in/bjlangford",
-    "https://www.linkedin.com/posts/andr%C3%A9s-rodr%C3%ADguez-pose-814a45a_regionaldevelopment-economics-resilience-activity-7525434555315466240-TXkY",
+    "https://de.linkedin.com/in/stefanogaburro",
     "https://www.linkedin.com/in/gabrielloewinger",
-    "https://www.linkedin.com/in/timothy-pham-59718a3b",
-    "https://www.linkedin.com/in/chao-chen-66291289"
+    "https://www.linkedin.com/posts/andr%C3%A9s-rodr%C3%ADguez-pose-814a45a_regionaldevelopment-economics-resilience-activity-7525434555315466240-TXkY",
+    "https://www.linkedin.com/in/lingling-li-8ba5536a",
+    "https://uk.linkedin.com/in/ana-manzano-83b4221b6",
+    "https://uk.linkedin.com/in/dr-ayon-mukherjee-cstat-9b934866",
+    "https://in.linkedin.com/in/siddharth-thakar",
+    "https://www.linkedin.com/in/teperikidis-ai-powered-systematic-reviews"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ21頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ21頁・検索12回）",
-  "実例": "記載なし（読んだ21頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ22頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ22頁・検索12回）",
+  "実例": "記載なし（読んだ22頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-07T00:50:29.732820+00:00"
 }

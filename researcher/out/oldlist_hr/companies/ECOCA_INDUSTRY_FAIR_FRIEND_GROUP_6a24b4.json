@@ -1,0 +1,1045 @@
+{
+ "name": "ECOCA INDUSTRY (FAIR FRIEND GROUP)",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T08:28:02.244637+00:00",
+ "official_url": "https://www.ecoca.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The world's most prestigious machine tool exhibition will be held again soon! TIMTOS x TMTS 2022 exhibition.",
+    "url": "https://www.ecoca.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr Gerald Weber, CEO of FFG Europe & Americas, says: “Meccanodora, Morara and Tacchella have earned a remarkable reputation in the international manufacturing markets. Our customers will profit from even further enhanced turnkey capabilities.”",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG European machine tool brands already include VDF Boehringer, Hessapp, Honsberg, Hueller Hille, IMAS, JOBS, MAG, Modul, Pfiffner, Rambaudi, Sachman, Sigma, SMS and Witzig & Frank. FFG expects to produce 45 000 CNC machine tools in 2018 and become the leading group in global machine tool industry.",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   },
+   {
+    "quote": "ENVIRONMENTAL PROTECTION",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG won the “Supreme Excellence Award” at the 2023 Machine Tool Research and Development Innovative Product Awards, as well as the “Award of Eminence” for Energy Saving, Carbon Reduction, and Smart Product Innovation. LEADWELL and EQUIPTOP, both subsidiaries of FFG, each received an “Award of Eminence.” In total, FFG achieved a record-breaking four awards.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Due to COVID-19, FFG volunteered to join the Taiwan National Mask Team. Exceptionally honored to won the “National Epidemic Prevention Contribution Award”.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "LEADWELL has been approved the certificate of ISO 9001 Quality Management System and ISO 14001 Environmental Management System.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG acquired professional machine tool manufacturers DSK in Korea、IMAS in Italy、SNK and Nisshin in Japan.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Completed a new factory in the Taichung Precision Machinery Park.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "“Common Wealth”, an authoritative business magazine in Taiwan, launched a survey and rankings of TOP 1000 Taiwan Manufacturers in 2012.Fair Friend Enterprise was revealed with remarkable rankings in the category of all Taiwanese manufacturers and ranked No.1 in both machinery category and machine tools category.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "ECOCA which started from the production of traditional high-speed lathes, joined FFG to expand the power of machine tools product line.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "EQUIPTOP, an expert in the development of high-quality grinding machines, joined FFG to strengthen the machine tool product line.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Hangzhou FEELER Precision Machinery Co., Ltd. was listed in Hong Kong.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER-TAKAMAZ is a joint venture between FEELER and Japan TAKAMAZ and TOYOTA TSUSHO to establish a company in China, the main products are lathes and other machine tools.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "LEADWELL is not only the developer of the first comprehensive CNC machining center in Taiwan, but also successfully become an outstanding brand in the European and American markets. Joined FFG, it is a big leap forward in the international market.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER granted ISO 14001 approval.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established Hangzhou FEELER Precision Machinery Co., Ltd. FFG officially entered the China market.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Successfully build the 1st Flexible Manufacturing System (FMS) in Taiwan for Yu-Long Automobile Company for production of the break drum.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Granted ISO 9002 approval.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "It officially transformed into a professional CNC machine tool manufacturer.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Stablished FairSKQ (Taiwan) Co., Ltd, a joint-venture between Fair Friend and SKF MEKAN of Sweden (the world largest bearing manufacturer) to manufacture bearing housings and power transmission products.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established Taiwan Iwata Industrial Co., Ltd., a joint-venture between Fair Friend and Iwata Air Compressor Manufacturing Co., Ltd., Japan’s largest spray paint equipment manufacturer.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established the machine tools division, produce traditional lathe machine, milling machine, and manufacturing accessories.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER is the CNC machine tool brand of Fair Friend Enterprise Co., Ltd., a Taiwan-based manufacturer established in 1979 and the founding company of the Machine Tool Division of Fair Friend Group (FFG). Its products include machining centers, CNC lathes, five-axis machines, automated production lines, and turnkey plant solutions.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER also offers smart manufacturing and data analytics services that help customers accelerate digital transformation and optimize their production processes. FEELER is committed to continuous innovation and excellence in manufacturing.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "As global manufacturing continues to evolve, automation has become the foundation of smart production, flexible operations and sustainable competitiveness.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With decades of experience in machine tool engineering, FEELER provides automation systems that are scalable, fully integrated and highly customizable. Our solutions include robotic arms, automated loading and unloading systems, and intelligent control platforms. From stand-alone machines to complete production lines, we help manufacturers achieve higher efficiency and reduce labor dependence.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Fair Friend Enterprise Co., Ltd.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Fair Friend Group (FFG) was established in 1979 and strives for excellence with the founding principles of reliability, growth, continuous advancement, and highest quality standards. FFG has 95 companies scattered in 10 major countries. FFG consists of three major divisions of businesses: (1) Machine Tool Division, (2) Industry Equipment Division, and (3) Green Energy Division.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "The FFG entities in Taiwan unite 6 major brands ( FEELER, LEADWELL, SANCO, ECOCA, EQUIPTOP, TSEMC) from machine tool industry and these brands have substantially contributed to the progress in industrial manufacturing, which are focusing on customer needs and applying their special expertise in milling, turning, grinding and 3D metal printing manufacturing.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "April 2021",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hall 9 booth E24 - umati is presenting @ EMO 2019",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Guido Colombo – President and CEO at ORCHESTRA (Torino/ Italy) about umati",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "“Smart technologies driving tomorrow’s production“ - umati follows the motto of EMO Hanover 2019",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalization of processes in the precision engineering sector",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting human, machine and production environment - EMCO supports the developement of umati",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "ENVIRONMENTAL PROTECTION",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": ". Including enterprises in Germany, United States, India, Japan, China and Korea, FFG Group has accumulated diversified brands and top technology to serve diversified customer needs through successful joint ventures and acquisitions",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "FAIR FRIEND ENTERPRISE CO., LTD",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Fully Automatic Insert Periphery Grinder, Fully Automatic Grooving Insert Grinder, Fully Automatic Profile Grinder, Fully Automatic Intelligent Jig Grinder.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Insert, Tool, Optical, High precision mold, Automotive, Aerospace, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC engraving machine, Tableware polishing machine, Engraving machine tool, Automated Production Line, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Aerospace, Communication, Key, Pneumatic and Hydraulic Connector, Turnkey Project, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Appraisal Request Form",
+    "url": "https://bfgmt.com/fair-friend-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Sell / Trade / Appraisals",
+    "url": "https://bfgmt.com/fair-friend-group/",
+    "pass": 3
+   },
+   {
+    "quote": "We value your privacy",
+    "url": "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Taiwan-headquartered Fair Friend Group (FFG) is acquiring Italian grinding manufacturers Meccanodora, Morara and Tacchella from IMT Spa, through its affiliate company Grinding Technology Srl, adding a further three European machine tool brands to the 14 it already boasts.",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   },
+   {
+    "quote": "The three grinding technology companies offer a broad range of grinding machinery and have been serving international industrial markets for almost 100 years. Their portfolios take in single machines and system solutions, with various technologies from cylindrical and non-cylindrical grinding to multi-tasking equipment for complete machining including turning and milling.",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   },
+   {
+    "quote": "Applications include automotive powertrain, railway axles, energy and aerospace turbines for OEMs and their suppliers around the world, as well as flexible general engineering machinery.",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr Gerald Weber, CEO of FFG Europe & Americas, says: “Meccanodora, Morara and Tacchella have earned a remarkable reputation in the international manufacturing markets. Our customers will profit from even further enhanced turnkey capabilities.”",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   },
+   {
+    "quote": "INDUSTRIAL EQUIPMENT DIVISION",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG invested China Zhengzhou Factory, the first phase of Zhengzhou plant opended in 12/2019, 100,000 square feet.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG invested in Bangalore, India, and set up a manufacturing plant, mainly selling FEELER and MAG machine tools.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG invested central Taiwan-Houli Science Park, LEADWELL factory starts to operate in November, 2019.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG acquired professional machine tool manufacturers DSK in Korea、IMAS in Italy、SNK and Nisshin in Japan.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Completed a new factory in the Taichung Precision Machinery Park.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "“Common Wealth”, an authoritative business magazine in Taiwan, launched a survey and rankings of TOP 1000 Taiwan Manufacturers in 2012.Fair Friend Enterprise was revealed with remarkable rankings in the category of all Taiwanese manufacturers and ranked No.1 in both machinery category and machine tools category.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established Dajai Factory – the second factory of Machine Tools Division.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Establishment of Machine Tools Manufacturing Division and Parking Garage Equipment Division in Hangzhou FEELER to distribute CNC machinery and parking facility equipment.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Successfully build the 1st Flexible Manufacturing System (FMS) in Taiwan for Yu-Long Automobile Company for production of the break drum.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "It officially transformed into a professional CNC machine tool manufacturer.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Stablished FairSKQ (Taiwan) Co., Ltd, a joint-venture between Fair Friend and SKF MEKAN of Sweden (the world largest bearing manufacturer) to manufacture bearing housings and power transmission products.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established Taiwan Iwata Industrial Co., Ltd., a joint-venture between Fair Friend and Iwata Air Compressor Manufacturing Co., Ltd., Japan’s largest spray paint equipment manufacturer.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established the machine tools division, produce traditional lathe machine, milling machine, and manufacturing accessories.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Acquired “Lien-Fong” and “Feeler” machinery factories. FFG entered the field of selling machine tools and manufacturing accessories.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "SNK - Japan Cape Factory",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER | Taiwan CNC Machine Tool Manufacturer",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Taiwan CNC Machine Tool Manufacturer for Machining Centers, CNC Lathes & Automation",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER is the CNC machine tool brand of Fair Friend Enterprise Co., Ltd., a Taiwan-based manufacturer established in 1979 and the founding company of the Machine Tool Division of Fair Friend Group (FFG). Its products include machining centers, CNC lathes, five-axis machines, automated production lines, and turnkey plant solutions.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER also offers smart manufacturing and data analytics services that help customers accelerate digital transformation and optimize their production processes. FEELER is committed to continuous innovation and excellence in manufacturing.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "As global manufacturing continues to evolve, automation has become the foundation of smart production, flexible operations and sustainable competitiveness.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With decades of experience in machine tool engineering, FEELER provides automation systems that are scalable, fully integrated and highly customizable. Our solutions include robotic arms, automated loading and unloading systems, and intelligent control platforms. From stand-alone machines to complete production lines, we help manufacturers achieve higher efficiency and reduce labor dependence.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER works with overseas sales and service partners across key manufacturing markets in Asia, Europe, and the Americas, supporting customers with machine consultation, application support, spare parts coordination, and after-sales service.",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "The FFG entities in Taiwan unite 6 major brands ( FEELER, LEADWELL, SANCO, ECOCA, EQUIPTOP, TSEMC) from machine tool industry and these brands have substantially contributed to the progress in industrial manufacturing, which are focusing on customer needs and applying their special expertise in milling, turning, grinding and 3D metal printing manufacturing.",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "INDUSTRIAL EQUIPMENT DIVISION",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Insert, Tool, Optical, High precision mold, Automotive, Aerospace, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC engraving machine, Tableware polishing machine, Engraving machine tool, Automated Production Line, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Electronics, Automotive, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Aerospace, Communication, Key, Pneumatic and Hydraulic Connector, Turnkey Project, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace, Automotive, Energy, etc.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace, Aviation, Automobile, Energy, Mold and Other Industries.",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Fair Friend Group, an international industrial group with revenues of ca. USD 3.3bn, has acquired Pfiffner Group headquartered in Switzerland, a manufacturer of high-precision rotary transfer machines and revenues of ca. CHF 80m.",
+    "url": "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Applications include automotive powertrain, railway axles, energy and aerospace turbines for OEMs and their suppliers around the world, as well as flexible general engineering machinery.",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "FFG acquired professional machine tool manufacturers DSK in Korea、IMAS in Italy、SNK and Nisshin in Japan.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Invested in Japan TAKEUCHI Co., Ltd., Songying Machinery Industry Co., Ltd., and Jiude Electronics Co., Ltd.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FEELER-TAKAMAZ is a joint venture between FEELER and Japan TAKAMAZ and TOYOTA TSUSHO to establish a company in China, the main products are lathes and other machine tools.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established Taiwan Iwata Industrial Co., Ltd., a joint-venture between Fair Friend and Iwata Air Compressor Manufacturing Co., Ltd., Japan’s largest spray paint equipment manufacturer.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established Ryobi Tech Corp., a joint- venture between Fair Friend and Ryobi Ltd,(the biggest die-cast company in Japan) to manufacture door closers and construction tools.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "As a exclusive agent for Japan’s Ryobi Tech Corp. to distribute Ryobi power toolings in Taiwan.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Established on March 15th, 1979, as the exclusive agent in Taiwan for Japan’s Kobe Steel Ltd. to distribute KOBELCO construction machinery.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "SNK - Japan Cape Factory",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": ". Including enterprises in Germany, United States, India, Japan, China and Korea, FFG Group has accumulated diversified brands and top technology to serve diversified customer needs through successful joint ventures and acquisitions",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Acquired 3 grinding manufactures (MORARA、TACCHELLA、MECCANODORA) under IMT group (Italy) vaulted FFG to the global leading position of grinding machine.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG acquired professional machine tool manufacturers DSK in Korea、IMAS in Italy、SNK and Nisshin in Japan.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Hangzhou FEELER Precision Machinery Co., Ltd. was listed in Hong Kong.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Acquired “Lien-Fong” and “Feeler” machinery factories. FFG entered the field of selling machine tools and manufacturing accessories.",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": ". Including enterprises in Germany, United States, India, Japan, China and Korea, FFG Group has accumulated diversified brands and top technology to serve diversified customer needs through successful joint ventures and acquisitions",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of Pfiffner Group by Fair Friend Group | Investec Business Advisory",
+    "url": "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Fair Friend Group, an international industrial group with revenues of ca. USD 3.3bn, has acquired Pfiffner Group headquartered in Switzerland, a manufacturer of high-precision rotary transfer machines and revenues of ca. CHF 80m.",
+    "url": "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "pass": 3
+   },
+   {
+    "quote": "For Pfiffner Group, the transaction provides strong strategic opportunities including access to FFG’s extensive global sales and services capacities. The company’s founder Karl R. Pfiffner who has successfully built up the firm for over 40 years thus reached a sustainable succession solution for its firm and employees.",
+    "url": "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@fairfriend.com.tw",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "info@ffg-americas.com",
+    "url": "https://www.ffg-tw.com/en/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Mail : sales@feeler.com",
+    "url": "https://www.feeler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "pass": 3
+   },
+   {
+    "quote": "info@fairfriend.com.tw",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "info@ffg-americas.com",
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Fair Friend Group adds to European machine tool collection — Fair Friend Group adds to European machine tool collection Metalworking News https://metalworkingnews.info > fair-f...",
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "pass": 3
+   },
+   {
+    "quote": "Fair Friend Group - BFG Machine Tools — Fair Friend Group - BFG Machine Tools BFG Machine Tools Inc. https://bfgmt.com > fair-friend-group",
+    "url": "https://bfgmt.com/fair-friend-group/",
+    "pass": 3
+   },
+   {
+    "quote": "FFG Fair Friend Group | LinkedIn — FFG Fair Friend Group | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "pass": 3
+   },
+   {
+    "quote": "FFG Fair Friend Group - YouTube — FFG Fair Friend Group - YouTube YouTube https://www.youtube.com > @FFG_F...",
+    "url": "https://www.youtube.com/@FFG_FairFriendGroup",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of Pfiffner Group by Fair Friend Group - Investec — Acquisition of Pfiffner Group by Fair Friend Group - Investec Investec https://www.investec.com > deals > ac...",
+    "url": "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "FFG Fair Friend Group | LinkedIn FFG Fair Friend Group | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "pass": 3
+   },
+   {
+    "quote": "FFG Fair Friend Group - LinkedIn FFG Fair Friend Group - LinkedIn LinkedIn https://www.linkedin.com > posts > ffg-fairfriendgroup_ci...",
+    "url": "https://www.linkedin.com/posts/ffg-fairfriendgroup_cimt2025-machinetools-manufacturing-activity-7319995738543869953-0_6o",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ecoca.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ffg-tw.com/en/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.feeler.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecoca.net/company/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://engq.co.jp/default.aspx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jpa-ec.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.eiwat.co.jp/homepage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ffg-ea.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://bfgmt.com/fair-friend-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://otcindustrial.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fergusonindustrial.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ffg-ea.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ffg-tw.com/en/machine-tool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nceo.org/research/employee-ownership-150-largest-employee-owned-companies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/CBSSundayMorning/videos/a-stake-in-success-boosting-profits-via-employee-ownership/1191269741513530/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ffg-fairfriendgroup_cimt2025-machinetools-manufacturing-activity-7319995738543869953-0_6o",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) 日本 導入",
+   "results": [
+    "https://metalworkingnews.info/fair-friend-group-adds-to-european-machine-tool-collection/",
+    "https://www.ffg-tw.com/en/history/",
+    "https://www.feeler.com/",
+    "https://en.industryarena.com/umati/blog/new-partner-for-umati-ffg--16367.html",
+    "https://www.ffg-tw.com/en/",
+    "https://mono.ipros.com/en/product/detail/2000507078/",
+    "https://new.express.adobe.com/webpage/5FUrfX8pgsRLI",
+    "https://www.leeko.com/ip/news/pressReleasesView.do?lang=JP&boardNo=",
+    "https://www.fimewc.com/ja/media/press-releases/all-change-no-limits-in-ewc",
+    "https://www.ecoca.com/page.php?id=125"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ecoca.net/company/",
+    "https://engq.co.jp/default.aspx",
+    "https://jpa-ec.jp/",
+    "https://eiwat.co.jp/homepage",
+    "https://ecocobiz.com/agency/",
+    "https://www.ecoj.co.jp/en/contact-en/",
+    "https://www.ecoca.com/page.php?id=125",
+    "https://www.ecostage.co.jp/index.php",
+    "https://www.e-sakashita.co.jp/",
+    "https://ja.wikipedia.org/wiki/船舶代理店"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) Japan",
+   "results": [
+    "https://www.ffg-tw.com/en/machine-tool/",
+    "https://ffg-ea.com/en/",
+    "https://bfgmt.com/fair-friend-group/",
+    "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "https://www.youtube.com/@FFG_FairFriendGroup",
+    "https://www.ffg-tw.com/en/",
+    "https://ffg-ea.com/en/companies/ffg-europe-americas/",
+    "https://foejapan.org/en/",
+    "https://www.eu-japan.eu/events/matchmaking-event-kawasaki-international-eco-tech-fair-2024",
+    "https://www.ffg-tw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) manufacturing customer case study",
+   "results": [
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://otcindustrial.com/case-studies",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.paperlessparts.com/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://etechgroup.com/case-studies/",
+    "https://www.casestudies.com/company/visual-components/case-study/fair-friend-group-ffg-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) white label OR reseller OR partner program",
+   "results": [
+    "https://ffg-ea.com/en/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://www.ffg-tw.com/en/machine-tool/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://eco-fyle.com/white-label-reseller-partner-program/",
+    "https://www.exridge.com/partners/",
+    "https://www.eldmandate.biz/partner-programs",
+    "https://licensesaas.com/white-label-saas-for-resellers",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) founded funding employees revenue",
+   "results": [
+    "https://www.investec.com/advisory/deals/acquisition-of-pfiffner-group-by-fair-friend-group/",
+    "https://www.nceo.org/research/employee-ownership-150-largest-employee-owned-companies",
+    "https://bullfincher.io/",
+    "https://www.facebook.com/CBSSundayMorning/videos/a-stake-in-success-boosting-profits-via-employee-ownership/1191269741513530/",
+    "https://www.reveliolabs.com/companies/freedom-equity-group/employees",
+    "https://craftsmanship.net/could-co-ops-solve-income-inequality/",
+    "https://www.facebook.com/BfloBusinessFirst/posts/manufacturer-hits-67-employees-after-77m-investment-see-the-full-article-below/1651334526992116/",
+    "https://eqvista.com/",
+    "https://www.fidelity.com/news/article/mergers-and-acquisitions",
+    "https://prospeo.io/c/ffg-fair-friend-group-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ECOCA INDUSTRY (FAIR FRIEND GROUP)",
+   "results": [
+    "https://note.com/sun_shine_flower/n/nb0102c3e37f5?hl=en",
+    "https://note.com/enhack_fumi/n/n60b612fe212f",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/yoheikijima/n/nf1377b95f8f5",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ECOCA INDUSTRY (FAIR FRIEND GROUP)",
+   "results": [
+    "https://x.com/ecoca",
+    "https://x.com/General_syrop/status/2118011189523607717",
+    "https://jf.x.com/images/media-preview/2094751254060949525",
+    "https://x.com/FairFriendSean",
+    "https://x.com/FairWeatherAF",
+    "https://x.com/handai_ECOCA",
+    "https://x.com/FairFriendSean/status/2080906212162314280"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ECOCA INDUSTRY (FAIR FRIEND GROUP)",
+   "results": [
+    "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "https://www.linkedin.com/posts/ffg-fairfriendgroup_cimt2025-machinetools-manufacturing-activity-7319995738543869953-0_6o",
+    "https://www.linkedin.com/posts/ffg-fairfriendgroup_machinetools-manufacturing-machining-activity-7507749833483419648-4fNS",
+    "https://www.linkedin.com/posts/shashank-mp-41b893157_ceo-ffg-mag-activity-6794953825301123072-mQpR",
+    "https://www.linkedin.com/company/fairgreenglobal",
+    "https://www.linkedin.com/showcase/eurochamgefe/",
+    "https://www.linkedin.com/posts/francescamargherita-chifari_new-year-first-trade-fair-yesterday-i-activity-7153666200047149058-gtWq",
+    "https://vn.linkedin.com/in/eco-friend-vina-b691ab312",
+    "https://www.linkedin.com/company/fair-ecology",
+    "https://www.linkedin.com/company/ecoca-global"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ECOCA INDUSTRY (FAIR FRIEND GROUP)",
+   "results": [
+    "https://www.facebook.com/p/%E5%8B%9D%E5%82%91%E5%B7%A5%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-Ecoca-industrial-co-Ltd-100064686787405/",
+    "https://www.facebook.com/100084923571668/posts/bring-your-kids-to-the-cdt-stand-at-the-agricultural-show-to-learn-about-cotton/1013351401505636/",
+    "https://www.facebook.com/groups/327604389749286/_join_/",
+    "https://www.facebook.com/media/set/?set=a.405815539537636&type=3",
+    "https://www.facebook.com/simon.n.buss/",
+    "https://www.facebook.com/groups/225165885037092/_join_/",
+    "https://www.facebook.com/media/set/?set=a.448385785609489&s=15",
+    "https://www.facebook.com/media/set/?set=a.821511417929146&s=15",
+    "https://www.facebook.com/masrcorpsolar/posts/we-shall-be-at-the-arua-clean-energy-fair-from-28th-september-to-1st-october-202/2782743148537152/",
+    "https://www.facebook.com/ECOCAGlobal/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) note 社長",
+   "results": [
+    "http://www.ecoca.com/",
+    "https://www.maktekfuari.com/en/brand/ecoca-industry-fair-friend-group",
+    "https://www.ecoca.com/video.php?id=21",
+    "https://www.ecoca.com/page.php?id=1&pid=102",
+    "https://www.ffg-tw.com/",
+    "https://www.ffg-tw.com/en/",
+    "https://www.ffg-tw.com/en/about/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ECOCA INDUSTRY (FAIR FRIEND GROUP) X 投稿",
+   "results": [
+    "https://www.ffg-tw.com/en/",
+    "https://www.youtube.com/watch?v=WxLmBUf5HnE",
+    "https://www.cieca.org.tw/en/news-51931/CIECA-Called-on-President-Jeffery-Huang-of-Fair-Friend-Group-and-Visited-the-Taiwan-Automation-Intelligence-and-Robotics-Association-TAIROA.html",
+    "https://www.youtube.com/@FFG_FairFriendGroup",
+    "https://www.youtube.com/watch?v=dJi3p5DPKOM",
+    "https://bfgmt.com/fair-friend-group/",
+    "https://www.linkedin.com/company/ffg-fairfriendgroup",
+    "https://ffg-ea.com/en/companies/press/releases/fair-friend-group-at-amb-2024-lets-start-the-journey/",
+    "https://www.ffg-tw.com/en/history/",
+    "http://www.ecoca.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "name": "FORWELL",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-05T09:10:10.457249+00:00",
+ "official_url": "https://www.forwell.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Forwell Precision Machinery Co. Ltd｜Taiwan",
+    "url": "https://www.forwell.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "functionality of their products.",
+    "url": "https://www.forwell.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic vs. Manual Die Clamps: Which Should You Choose for Your Press or Injection Molding Line?",
+    "url": "https://www.forwell.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Modernising Manufacturing: An exclusive insight into Forwell Precision Machinery_ringier industry sourcing",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Modernising Manufacturing: An exclusive insight into Forwell Precision Machinery",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Precision Machinery Co., Ltd., a pioneer in quick die/mould change systems and clamping solutions, continues to redefine efficiency and safety in the manufacturing industry.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "In an exclusive interview with",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "(IMNA), the Forwell team shared insights into their innovative strategies, latest products, and vision for the future. Here is the conversation:",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1987, Forwell Precision Machinery Co., Ltd. has over 30 years of experience delivering innovative solutions for the manufacturing industry. Our flagship brand, FORWELL, is synonymous with quick",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "press, hydraulic press,",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "IMNA: Could you elaborate on your company’s value proposition?",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "At Forwell, we excel in problem-solving within 24 hours, supported by excellent after-sales service and a network of well-organised overseas distributors. We introduce new products annually, emphasising user-friendly designs that allow easy maintenance and replacement. Our",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "quick mould change systems (QMCS) automate processes to save time and costs, streamline production, and improve workplace safety. For example, we helped a client reduce mould-changing time by 90%, saving both time and expenses while increasing efficiency and reducing operational hazards.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Our strengths lie in high-quality products with a longer lifespan, responsive customer service, and customised solutions. Unique features, such as clamps with water- and dustproof capabilities and pressure-maintaining functions, solve common issues like oil leakage. While competitors might offer lower prices, clients trust us for the value and reliability we deliver.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "IMNA: Can you tell us about the latest products featured in this campaign?",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve launched several new products, including clamps, die arms, and die lifters, designed for use in presses and injection moulding machines. These innovations address industry challenges like oil leakage and incorporate features such as longer clamping strokes and higher safety standards. Our hydraulic pressure-maintaining device ensures uninterrupted operations even in case of oil hose bursts.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "IMNA: Who is the target audience for these products, and what challenges do they address?",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Our products cater to customers prioritising safety and flexibility in mould operations but facing challenges standardising their moulds. For example, our clamps eliminate oil leakage concerns, ensuring longevity and versatility for diverse applications. By reducing mould-changing time and costs, our solutions significantly enhance productivity, safety, and profitability.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "IMNA: How can clients access your products?",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Clients can directly contact us or our network of well-trained overseas distributors, each with over five years of experience in our product lines.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "IMNA: Can you provide an overview of your product lines and the markets you serve?",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "mould change systems, including power units, die clamps, die lifters, die arms, and control boxes. These systems automate mould-changing processes, reducing time and costs while enhancing safety and efficiency. We serve customers across five continents, meeting diverse industrial needs.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Our products are widely used in the metalworking and plastics industries, particularly in presses, hydraulic presses, injection moulding machines, and die casting machines. By transitioning from traditional screw-based mould fixing to automated systems, clients save significant time and improve safety.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "We serve industries worldwide. To address client concerns about after-sales service, we’ve trained distributors globally to provide immediate support.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell’s journey began with a vision to improve productivity and safety in manufacturing. Its founder, Mr. Hsiao Wen-Lung, identified inefficiencies in manual mould-changing processes and designed automated systems to address these challenges. His pioneering hydraulic mould clamps replaced traditional mechanical clamps, enhancing accuracy, speed, and safety.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "QMCS also prevents workplace accidents and human error, contributing to enhanced safety and efficiency.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Precision Machinery’s products are available through a global network of distributors. Clients can expect personalised assistance and prompt service, ensuring a seamless transition to automated solutions. To learn more, visit their website and take the first step toward transforming your production line.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Precision Machinery continues to redefine indu",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Electric is a licensed and experienced electrical contracting firm dedicated to providing top-notch electrical services to residential and commercial clients. Our team of skilled electricians is committed to delivering safe, efficient, and reliable solutions that meet the highest industry standards.",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Competitive pricing",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Commercial electrical projects",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us to discuss your electrical needs and let us help you power your home or business project safely and efficiently!",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aari Properties Limited",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "W. Forwell Electric has approximately",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Forwell Precision Machinery Co. Ltd｜Taiwan — Forwell precision machinery co. ltd toward intelligent production development, investment in research and development of the whole plant automation Quick Die Change System,die cart system, die change cart which are derived from the concept of industrial 4.0, the new smart technology era, is waiting for us to create.",
+    "url": "https://www.forwell.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノロジー - Ningbo Forwell Electric Appliance Co., Ltd — テクノロジー- Ningbo Forwell Electric Appliance Co., Ltd 素晴らしいチーム文化 私たちのチームは、従業員がチームの一員として職場で意見や提案をすることを奨励しています。従業員全員が影響力を持ち、当社のプロジェクトと開発において中心的な役割を果たしています。",
+    "url": "https://jp.nbforwell.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "FORWELL PRECISION MACHINERY CO., LTD. - PRM-TAIWAN — Forwell has been a market leader for over 30 years in providing field-proven press machines, injection molding, quick die change systems, die carts, and die clamp products.",
+    "url": "https://japanese.prm-taiwan.com/com/forwell.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial mold rack system supplier - Forwell Machinery — Forwell has been a market leader for over 30 years in providing field-proven press machines, injection molding, quick die change systems, die carts, and die clamp products.",
+    "url": "https://www.forwell.com/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "コンタクト - Ningbo Forwell Electric Appliance Co., Ltd — コンタクト- Ningbo Forwell Electric Appliance Co., Ltd 寧波フォーウェル電器有限公司 hopes to free you from tedious affairs and become an extension of your business by providing reliable OEM/ODM service.",
+    "url": "https://jp.nbforwell.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Worldwide Sale Network - FORWELL — Forwell Precision Machinery has sales channels all over the world, find the right path for you, contact us now.",
+    "url": "https://www.forwell.com/en/company/offices.html",
+    "pass": 3
+   },
+   {
+    "quote": "Oil Tools, OCTG, Solid Bar, Round Bar, Mechanical Tubes ... — The Forwell dedicated to Pipeline and Fittings for decades, it involved in the Oil Tools, OCTG, Solid Bar, Round Bar, Mechanical Tubes, Alloy Tube, Pipe Fittings etc.",
+    "url": "http://www.forwellequip.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Precision Machinery Co. Ltd｜Taiwan — Case Study: Foxconn's Experience with Quick Mold Change Systems A real-world example allows us to comprehend the benefits of a QMCS in action. Foxconn, an industry player, represents just that. After the integration of QMCS into their manufacturing process, Foxconn observed significant improvements in efficiency and profitability.",
+    "url": "https://www.forwell.com/en/article/N2024052800001.html",
+    "pass": 3
+   },
+   {
+    "quote": "Worldwide Sale Network | FORWELL — Forwell has been widely acknowledged for the high quality and functionality of their products. With a strong emphasis on research and development, the core principles of quality, service and innovation are strongly enforced, fostering the development of innovative customized products in line with customer requirements.",
+    "url": "https://www.forwell.com/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Modernising Manufacturing: An exclusive insight into Forwell ... — Feb 18, 2025 · The Story Behind Forwell’s Success Forwell’s journey began with a vision to improve productivity and safety in manufacturing. Its founder, Mr. Hsiao Wen-Lung, identified inefficiencies in manual mould-changing processes and designed automated systems to address these challenges.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study #1 ACCT2165 Forwell Concrete Inc. (FCI) - Chegg — Question: Case Study #1 ACCT2165 Forwell Concrete Inc. (FCI) processes and distributes various types of cement products. The company buys quarried local rock, limestone, and clay from around the area and mixes, blends, and packages the processed cement for resale. FCI offers a large variety of cement types that it sells in one kilogram b",
+    "url": "https://www.chegg.com/homework-help/questions-and-answers/case-study-1-acct2165-forwell-concrete-inc-fci-processes-distributes-various-types-cement--q45131572",
+    "pass": 3
+   },
+   {
+    "quote": "W. Forwell Electric Revenue, Funding & Valuation — What is the valuation of W. Forwell Electric? W. Forwell Electric has an estimated valuation of $273,776. This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning. When was W. Forwell Electric founded? W. Forwell Electric was founded in 1995, making it 31 years old",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Founded Revenue, Funding & Valuation - prospeo.ioForwell Parking — Company Profile, Funding & InvestorsFor Wellness 2026 Company Profile: Valuation, Funding ...Forwell Parking - Crunchbase Company Profile & FundingForwell Parking Revenue, Funding, Alternatives & Headcount ... — Founded has revenue of $2,823,315, estimated valuation of $9,100,000. Find contacts and company information on Prospeo. F",
+    "url": "https://prospeo.io/c/founded-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Parking — Company Profile, Funding & Investors — Forwell Parking company profile with $5.03M raised across 3 funding rounds, HQ in Huangpu, China, founded 2011. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/forwell-parking",
+    "pass": 3
+   },
+   {
+    "quote": "For Wellness 2026 Company Profile: Valuation, Funding ...Forwell Parking - Crunchbase Company Profile & FundingForwell Parking Revenue, Funding, Alternatives & Headcount ... — Jan 14, 2026 · For Wellness has 10 total employees. What industry is For Wellness in? For Wellness’s primary industry is Beverages. Is For Wellness a private or public company? For Wellness is a Private company. What is For ",
+    "url": "https://pitchbook.com/profiles/company/527449-51",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Modernising Manufacturing: An exclusive insight into Forwell Precision Machinery_ringier industry sourcing",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Modernising Manufacturing: An exclusive insight into Forwell Precision Machinery",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Precision Machinery Co., Ltd., a pioneer in quick die/mould change systems and clamping solutions, continues to redefine efficiency and safety in the manufacturing industry.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1987, Forwell Precision Machinery Co., Ltd. has over 30 years of experience delivering innovative solutions for the manufacturing industry. Our flagship brand, FORWELL, is synonymous with quick",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "mould change systems, including power units, die clamps, die lifters, die arms, and control boxes. These systems automate mould-changing processes, reducing time and costs while enhancing safety and efficiency. We serve customers across five continents, meeting diverse industrial needs.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell’s journey began with a vision to improve productivity and safety in manufacturing. Its founder, Mr. Hsiao Wen-Lung, identified inefficiencies in manual mould-changing processes and designed automated systems to address these challenges. His pioneering hydraulic mould clamps replaced traditional mechanical clamps, enhancing accuracy, speed, and safety.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell Precision Machinery’s products are available through a global network of distributors. Clients can expect personalised assistance and prompt service, ensuring a seamless transition to automated solutions. To learn more, visit their website and take the first step toward transforming your production line.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "stry standards, helping manufacturers worldwide stay ahead in a competitive market.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "5-1065 Industrial Crescent, St. Clements, Ontario N0B 2M0, CA",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For more information, contact us on WeChat",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "info@ringiertrade.com",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Clients can directly contact us or our network of well-trained overseas distributors, each with over five years of experience in our product lines.",
+    "url": "https://www.industrysourcing.com/article/465207",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us to discuss your electrical needs and let us help you power your home or business project safely and efficiently!",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "W. Forwell Electric Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "W. Forwell Electric Revenue",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At W. Forwell Electric",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of W. Forwell Electric?",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "W. Forwell Electric generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does W. Forwell Electric have?",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Lewis Forwell (@LForwell) / X Lewis Forwell @LForwell May 8, 2016 Sean Marshall definitely holds the record for squaring up to the most people in one night, fucking one man army",
+    "url": "https://x.com/LForwell",
+    "pass": 3
+   },
+   {
+    "quote": "Amy Forwell (@amy4well) / X Meet Sara Forwell, a long-time @OHLHockey fan and cancer survivor. Partnering with health care providers like @POGO4kids, @Bruce_Power continues to deliver life-saving medical isotopes to hospitals around the world.",
+    "url": "https://x.com/amy4well",
+    "pass": 3
+   },
+   {
+    "quote": "Espaço FORWELL (@FOR_WELL) / Posts / X Sep 16, 2010 · FORWELL - Personal Trainer (@forwell) • Instagram photos and videos www.instagram.com",
+    "url": "https://x.com/FOR_WELL",
+    "pass": 3
+   },
+   {
+    "quote": "Dave Forwell (@dave4well) / X 23 followers · 45 following. Caledon, Ontario. Joined Jan 2012. See the latest conversations with @dave4well",
+    "url": "https://x.com/dave4well",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Forwell furniture & marketing services inc - LinkedIn Forwell furniture & marketing services inc | 39 followers on LinkedIn. Forwell Furniture & Marketing Services proudly serves as the official representative of leading international companies | We ...",
+    "url": "https://www.linkedin.com/company/forwell-marketing",
+    "pass": 3
+   },
+   {
+    "quote": "Forwell — Trade & Distribution - LinkedIn Forwell is a Cairo-based trade and distribution company. We bring trusted international brands to the Egyptian and MEA markets and give them real commercial presence — across modern trade ...",
+    "url": "https://www.linkedin.com/company/for-well/",
+    "pass": 3
+   },
+   {
+    "quote": "W. Forwell Electric Inc. - LinkedIn W. Forwell Electric Inc. | 7 followers on LinkedIn. Forwell Electric is a licensed and experienced electrical contracting firm dedicated to providing top-notch electrical services to residential and commercial clients. Our team of skilled electricians is committed to delivering safe, efficient, and reliable solutions that meet the highest industry standards. Ser",
+    "url": "https://ca.linkedin.com/company/w-forwell-electric-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Brad Forwell - Chief Fire Prevention Officer | LinkedIn Chief Fire Prevention Officer · Experience: Waterloo Fire Recue · Education: Wilfrid Laurier University · Location: Stratford · 3 connections on LinkedIn. View Brad Forwell’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://ca.linkedin.com/in/brad-forwell-63b378248",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Forwell Marketing Services - Facebook Feb 1, 2026 · Forwell Marketing Services. 116 followers. We handle everything—from entity setup to employee management and warehouse operations—so you can focus on growing your business in America's most...",
+    "url": "https://www.facebook.com/forwellmarketing/",
+    "pass": 3
+   },
+   {
+    "quote": "Gerry Forwell Profiles - Facebook View the profiles of people named Gerry Forwell. Join Facebook to connect with Gerry Forwell and others you may know. Facebook gives people the power to...",
+    "url": "https://www.facebook.com/public/Gerry-Forwell/",
+    "pass": 3
+   },
+   {
+    "quote": "Regan Forwell (@regan.forwell) • Facebook, Connect with friends Regan Forwell is on Facebook. Join Facebook to connect with Regan Forwell and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/regan.forwell/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.forwell.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.nbforwell.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese.prm-taiwan.com/com/forwell.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5591",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forval.co.jp/company/overview.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.faurecia-japan.jp/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.nbforwell.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese.prm-taiwan.com/com/forwell.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.industrysourcing.com/article/465207",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/w-forwell-electric-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/founded-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/forwell-parking",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/LForwell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amy4well",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FOR_WELL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dave4well",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/forwell-marketing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/for-well/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/w-forwell-electric-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/brad-forwell-63b378248",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/forwellmarketing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Gerry-Forwell/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/regan.forwell/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FORWELL 日本 導入",
+   "results": [
+    "https://www.forwell.com/en/",
+    "https://jp.nbforwell.com/technology/",
+    "https://japanese.prm-taiwan.com/com/forwell.html",
+    "https://www.forwell.com/en/index.html",
+    "https://jp.nbforwell.com/contact/",
+    "https://forkwell.com/",
+    "https://blog.bellwoodservices.com/zeek/servicenow/2025/04/05/servicenow-adoption-history-in-japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORWELL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5591",
+    "https://www.forval.co.jp/company/overview.php",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.faurecia-japan.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.beforward.jp/beforward_certified_agents/all",
+    "https://www.shi-fw.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORWELL Japan",
+   "results": [
+    "https://www.forwell.com/en/company/offices.html",
+    "https://www.forwell.com/en/index.html",
+    "https://jp.nbforwell.com/technology/",
+    "https://japanese.prm-taiwan.com/com/forwell.html",
+    "http://www.forwellequip.com/",
+    "http://forwel.com/",
+    "https://forkwell.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORWELL manufacturing customer case study",
+   "results": [
+    "https://www.forwell.com/en/article/N2024052800001.html",
+    "https://www.forwell.com/en/company/",
+    "https://www.industrysourcing.com/article/465207",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.chegg.com/homework-help/questions-and-answers/case-study-1-acct2165-forwell-concrete-inc-fci-processes-distributes-various-types-cement--q45131572",
+    "https://www.infor.com/customer-stories",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORWELL white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.connectwise.com/partner-program",
+    "https://www.ninjaone.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORWELL founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/founded",
+    "https://prospeo.io/c/w-forwell-electric-revenue",
+    "https://prospeo.io/c/founded-revenue",
+    "https://acquirezy.com/organization/forwell-parking",
+    "https://pitchbook.com/profiles/company/527449-51",
+    "https://www.crunchbase.com/organization/forwell-parking",
+    "https://dealigence.vc/company/forwell-parking"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FORWELL",
+   "results": [
+    "https://note.com/drp_japan2026",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/yasaitokudamono_/n/n55d5f026f21a",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FORWELL",
+   "results": [
+    "https://x.com/LForwell",
+    "https://x.com/amy4well",
+    "https://x.com/FOR_WELL",
+    "https://x.com/dave4well",
+    "https://help.x.com/en",
+    "https://x.com/EOttersTracker/status/2128585180629676037",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FORWELL",
+   "results": [
+    "https://www.linkedin.com/company/forwell-marketing",
+    "https://www.linkedin.com/company/for-well/",
+    "https://ca.linkedin.com/company/w-forwell-electric-inc",
+    "https://ca.linkedin.com/in/brad-forwell-63b378248",
+    "https://au.linkedin.com/in/kateforwell",
+    "https://uk.linkedin.com/in/bal-forwell-94830831",
+    "https://uk.linkedin.com/in/abby-forwell-88a979317"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FORWELL",
+   "results": [
+    "https://www.facebook.com/forwellmarketing/",
+    "https://www.facebook.com/public/Gerry-Forwell/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/regan.forwell/",
+    "https://www.facebook.com/p/Forwell-61579626806095/",
+    "https://www.facebook.com/samarah.forwell/",
+    "https://www.facebook.com/public/James-Forwell/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORWELL note 社長",
+   "results": [
+    "https://www.wikihow.com/Farewell-Message-to-Boss",
+    "https://ending-master.com/articles/manual/aisatsu_shintaisei/",
+    "https://www.emailverify.io/blog/farewell-messages-to-boss/",
+    "https://jp.indeed.com/career-advice/career-development/farewell-message-for-various-situations",
+    "https://and-pro.jp/content/article-article-634-51326/",
+    "https://jp.indeed.com/career-advice/career-development/ways-to-say-farewell-to-a-coworker",
+    "https://status.net/articles/60-examples-heartfelt-farewell-messages/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORWELL X 投稿",
+   "results": [
+    "https://www.forwell.com/en/",
+    "https://www.forwell.com/en/index.html",
+    "https://x.com/fuwa876/status/1820401058608505217",
+    "https://x.com/inaba_shin_/article/2071883073160147029",
+    "https://football-tribe.com/japan/2026/12/01/362082/",
+    "https://forkwell.com/",
+    "https://help.x.com/ja/safety-and-security/public-and-protected-posts"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

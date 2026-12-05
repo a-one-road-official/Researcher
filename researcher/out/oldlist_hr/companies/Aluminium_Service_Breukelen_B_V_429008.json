@@ -1,0 +1,504 @@
+{
+ "name": "Aluminium Service Breukelen B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T09:17:09.547324+00:00",
+ "official_url": "https://www.aluservice.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Aluminium Platen & Profielen - Aluminium Service Breukelen B.V.",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Hoekprofielen – Gelijkzijdig",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Hoekprofielen – Ongelijkzijdig",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "U-Profielen Gelijkzijdig",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "U-Profielen Ongelijkzijdig",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Aluminium platen & profielen",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "platen en profielen. De meest gangbare maten hebben wij standaard op voorraad, hierdoor is het in veel gevallen mogelijk om",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Daarnaast zijn onze producten terug te vinden in",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Ook voor aluminium profielen kunt u bij ons terecht. Wij vullen onze voorraad goed aan, dus grote kans dat het profiel wat u zoekt bij ons voorradig is.",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Aluminium eindproducten",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Tevens hebben wij de mogelijkheid om diverse eindproducten voor u te kunnen realiseren. Bijvoorbeeld drempelhulpen en meterkasten voor buiten.",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Enkele voorbeelden van projecten",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "wordpress_logged_in_*, wordpress_sec_*, wp-settings-*, wp-settings-time-*, wp_lead_uid",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "These ookies enable Google to collect user information for videos hosted by YouTube.",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Oprijplaten - Aluminium Service Breukelen B.V.",
+    "url": "https://www.aluservice.nl/oprijplaten/",
+    "pass": 1
+   },
+   {
+    "quote": "Met deze degelijke oprijplaat is de trap geen belemmering meer.",
+    "url": "https://www.aluservice.nl/oprijplaten/",
+    "pass": 1
+   },
+   {
+    "quote": "wordpress_logged_in_*, wordpress_sec_*, wp-settings-*, wp-settings-time-*, wp_lead_uid",
+    "url": "https://www.aluservice.nl/oprijplaten/",
+    "pass": 1
+   },
+   {
+    "quote": "These ookies enable Google to collect user information for videos hosted by YouTube.",
+    "url": "https://www.aluservice.nl/oprijplaten/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "This is a general purpose identifier used by the PHP server language that this site runs on to maintain a user’s session variables.",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "session Expires when the browsing session ends This is a general purpose identifier used by the PHP server language that this site runs on to maintain a user’s session variables.",
+    "url": "https://www.aluservice.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "This is a general purpose identifier used by the PHP server language that this site runs on to maintain a user’s session variables.",
+    "url": "https://www.aluservice.nl/oprijplaten/",
+    "pass": 1
+   },
+   {
+    "quote": "session Expires when the browsing session ends This is a general purpose identifier used by the PHP server language that this site runs on to maintain a user’s session variables.",
+    "url": "https://www.aluservice.nl/oprijplaten/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aluservice.nl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aluservice.nl/oprijplaten/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aluminium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/Aluminium",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://periodic-table.com/aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Aluminium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/Aluminium",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://periodic-table.com/aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Aluminium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/Aluminium",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://periodic-table.com/aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Aluminium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/Aluminium",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://periodic-table.com/aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://myaccount.microsoft.com/login",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Aluminium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/Aluminium",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://periodic-table.com/aluminium/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aluminium Service Breukelen B.V. 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aluminium Service Breukelen B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aluminium Service Breukelen B.V. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aluminium Service Breukelen B.V. manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/",
+    "https://www.britannica.com/science/aluminum"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aluminium Service Breukelen B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://www.microsoft.com/en-us/",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/",
+    "https://account.microsoft.com/account-checkup",
+    "https://outlook.cloud.microsoft/mail/",
+    "https://mysignins.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aluminium Service Breukelen B.V. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Aluminium Service Breukelen B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Aluminium Service Breukelen B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Aluminium Service Breukelen B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Aluminium Service Breukelen B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aluminium Service Breukelen B.V. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aluminium Service Breukelen B.V. X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Aluminium",
+    "https://simple.wikipedia.org/wiki/Aluminium",
+    "https://almasaluminium.com/en/articles/what-is-aluminium/",
+    "https://periodic-table.com/aluminium/",
+    "https://aluminiummagazine.com/mag/aluminium/what-is-aluminium-and-how-is-it-made.html",
+    "https://www.vedantu.com/chemistry/aluminium",
+    "https://periodic-table.rsc.org/element/13/aluminium",
+    "https://www.earth.com/earthpedia-articles/aluminum/",
+    "https://www.britannica.com/science/aluminum",
+    "https://www.xometry.com/resources/materials/what-is-aluminum/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

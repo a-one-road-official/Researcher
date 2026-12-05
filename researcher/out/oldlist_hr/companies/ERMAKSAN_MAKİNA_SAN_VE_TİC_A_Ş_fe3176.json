@@ -1,0 +1,348 @@
+{
+ "name": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信失敗",
+ "researched_at": "2026-12-05T08:42:30.832954+00:00",
+ "official_url": "https://www.ermaksan.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ermaksan'ın cobot entegreli abkant preslerinin metal bükme işlemlerini nasıl dönüştürdüğünü keşfedin!",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Özelleştirilmiş çözümlerimizin arkasındaki profesyonel teknik ekip size tam olarak ihtiyacınız olan makineyi sunacağından emin olabilirsiniz.",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "MACTECH - Kahire, Mısır",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Kahire, Mısır",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "BORU VE PROFİL LAZERLERİ",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "FIBERTUBE - ECO, hem yarı otomatik hem de manuel seçenekleriyle çeşitli boru ve profil tipleri için hassas işleme imkânı sunan uygun fiyatlı, çok yönlü bir boru lazer kesim makinesidir.",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "ROBIN Serisi Boru ve Profil Lazer Kesim Makineleri, yüksek verimlilik ve esneklik için tasarlanmış çok yönlü bir çözümdür.",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "%69’a varan enerji tasarrufu ile maliyetlerinizi minimize etmenizi sağlayan servo elektrikli abkant pres.",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Elektrohidrolik abkant presler, bükme kalitesinden ödün vermeden düşük maliyetli operasyonlar için ideal çözümü sunar.",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "XPR460: Ermaksan Plazma Kesicilerdeki Yeni Gücünüz",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Ermaksan’a Almanya’dan 2 prestijli tasarım ödülü",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "%69’a varan enerji tasarrufu ile maliyetlerinizi minimize etmenizi sağlayan servo elektrikli abkant pres.",
+    "url": "https://www.ermaksan.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ermaksan.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://turkishmarketer.com/en/company/ermaksan-makina-sanayi-ve-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/ermaksan-makina-sanayi-ve-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ermaksanmakina.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://turkishmarketer.com/en/company/ermaksan-makina-sanayi-ve-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/ermaksan-makina-sanayi-ve-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ermaksan-profile_b5ec8304f42e7c63",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ermaksan/358296659",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ermaksan.com.tr/en-US/Contact",
+    "https://www.ermaksan.com.tr/",
+    "https://turkishmarketer.com/en/company/ermaksan-makina-sanayi-ve-ticaret-as",
+    "https://www.sahaistanbul.org.tr/en/firma/ermaksan-makina-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "https://www.linkedin.com/company/ermaksanmachine",
+    "https://en.industryarena.com/ermaksan/locations"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. Japan",
+   "results": [
+    "https://www.ermaksan.com.tr/",
+    "https://www.ermaksan.com.tr/en-US/Contact",
+    "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "https://ermaksanmakina.com/",
+    "https://turkishmarketer.com/en/company/ermaksan-makina-sanayi-ve-ticaret-as",
+    "http://www.elmaksan.net/",
+    "https://tezmaksan.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. manufacturing customer case study",
+   "results": [
+    "https://www.ermaksan.com.tr/en-US/about/who-we-are",
+    "https://turkishmarketer.com/en/company/ermaksan-makina-sanayi-ve-ticaret-as",
+    "https://www.sahaistanbul.org.tr/en/firma/ermaksan-makina-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.ermaksan.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "https://www.importyeti.com/supplier/ermaksan-makina-san-ve-tic",
+    "https://www.ermakusa.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "https://rocketreach.co/ermaksan-profile_b5ec8304f42e7c63",
+    "https://www.zoominfo.com/c/ermaksan/358296659",
+    "https://www.ermaksan.com.tr/en-US/about/history",
+    "https://www.reveliolabs.com/companies/ermaksan/employees",
+    "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_Disli_Yedek_Parca_San_Ve_Tic_Ltd_Sti_en_3703625.html",
+    "https://www.bloomberg.com/profile/company/6105335Z:TI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ERMAKSAN MAKİNA SAN . VE TİC. A. Ş.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/inuro/n/n4c0e865e210f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/osirius3150/n/n164c9a6f7cf8",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ERMAKSAN MAKİNA SAN . VE TİC. A. Ş.",
+   "results": [
+    "https://x.com/ERMAKSANMACHINE",
+    "https://x.com/TC_CakartaBE/status/2125094663061418179",
+    "https://x.com/hashtag/Ermaksan",
+    "https://x.com/yilmak_makina",
+    "https://x.com/ERMAKSANMACHINE/status/2021961565533016123",
+    "https://x.com/ermakusa",
+    "https://x.com/TC_CakartaBE/status/2125102320484810807"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ERMAKSAN MAKİNA SAN . VE TİC. A. Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/ermaksanmachine",
+    "https://tr.linkedin.com/company/ermaksan-makina-dişli",
+    "https://www.linkedin.com/company/aymaksan",
+    "https://www.linkedin.com/company/tezmaksan",
+    "https://hk.linkedin.com/posts/cevdetyalciner_ermaksan-maki̇na-sanve-ti̇caş-grafiker-activity-7033359545359872001-MiRH",
+    "https://tr.linkedin.com/in/hümmet-kestane-961289238",
+    "https://tr.linkedin.com/company/erna-maş-maki̇na-ti̇caret-ve-sanayi̇-a-ş"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ERMAKSAN MAKİNA SAN . VE TİC. A. Ş.",
+   "results": [
+    "https://www.facebook.com/ErmaksanMachine/",
+    "https://www.facebook.com/TezmaksanAS/",
+    "https://www.facebook.com/ermaksaneregli/",
+    "https://www.facebook.com/ErmaksanTR/",
+    "https://www.facebook.com/642291559314873/",
+    "https://www.facebook.com/ermaksaneregli/posts/ermaksan-makina-karedeniz-ereğlide-1989-yılından-itibaren-talaşlı-imalat-sektörü/270734723033398/",
+    "https://www.facebook.com/MachineryCnc/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. note 社長",
+   "results": [
+    "https://tr.wikipedia.org/wiki/Ermaksan",
+    "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "https://envantermedya.com/ermaksan-kimin/",
+    "https://www.ermaksan.com.tr/en-US/about/who-we-are",
+    "https://www.bloomberg.com/profile/company/6105335Z:TI",
+    "https://www.ermaksan.com.tr/en-US/Contact",
+    "https://tr.linkedin.com/in/hümmet-kestane-961289238"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERMAKSAN MAKİNA SAN . VE TİC. A. Ş. X 投稿",
+   "results": [
+    "https://www.ermaksan.com.tr/",
+    "https://www.ermaksan.com.tr/en-US/Contact",
+    "https://www.emis.com/php/company-profile/TR/Ermaksan_Makina_AS_en_3328839.html",
+    "https://turkishmarketer.com/en/company/ermaksan-makina-sanayi-ve-ticaret-as",
+    "https://www.sahaistanbul.org.tr/en/firma/ermaksan-makina-sanayi-ve-ticaret-anonim-sirketi",
+    "https://tr.linkedin.com/company/ermaksanmachine",
+    "https://www.sahaistanbul.org.tr/tr/firma/ermaksan-makina-sanayi-ve-ticaret-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）"
+ }
+}

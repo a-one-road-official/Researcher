@@ -1,0 +1,262 @@
+{
+ "name": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T08:53:40.838068+00:00",
+ "official_url": "https://www.eyminovasyon.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Prototipleme ve Seri Üretim",
+    "url": "https://www.eyminovasyon.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Müşteri ihtiyaçlarına göre AR-GE aşamasındaki ilk prototiplerden, yüksek adetli seri üretim programlarına kadar esnek ve hızlı üretim çözümleri sunuyoruz.",
+    "url": "https://www.eyminovasyon.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Otomotiv projelerimiz için ihtiyaç duyduğumuz çok düşük toleranslı parçalarda beklediğimizden daha yüksek bir hassasiyetle karşılaştık. Teknik kadronun çözüm odaklı yaklaşımı ve titiz kalite kontrol süreçleri sayesinde montaj aşamasında hiçbir sorun yaşamadık. Kesinlikle güvenilir bir çözüm ortağı.",
+    "url": "https://www.eyminovasyon.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "M. Erkan Y. (Proje Müdürü)",
+    "url": "https://www.eyminovasyon.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Otomotiv yedek parça üretiminde hem hız hem de maliyet verimliliği arıyorduk. Prototip aşamasından seri üretime geçiş sürecini çok profesyonel yönettiler. Özellikle teslimat tarihlerine sadık kalmaları, üretim hattımızın aksamaması adına bizim için çok değerliydi.",
+    "url": "https://www.eyminovasyon.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eyminovasyon.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://laserts.com/aboutus",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://eymmak.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://eymmak.com/en/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.eyminovasyon.com.tr/",
+    "https://www.eyminovasyon.com.tr/iletisim",
+    "https://laserts.com/aboutus",
+    "https://www.maktekfuari.com/product-detail/brand/eym-inovasyon-makina-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/eym-inovasyon-makina-san-tic-ltd-sti",
+    "https://www.pega.com/ja/about/locations/japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.eyminovasyon.com.tr/",
+    "https://www.eyminovasyon.com.tr/kurumsal",
+    "https://eymmak.com/",
+    "https://eymmak.com/en/",
+    "https://eymteknikmakina.com/",
+    "https://www.inovasyoncnc.com/",
+    "https://www.maktekfuari.com/en/brand/eym-inovasyon-makina-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.eyminovasyon.com.tr/",
+    "https://partner.vw.com/",
+    "https://www.autodesk.com/support/partners",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.maktekfuari.com/en/brand/eym-inovasyon-makina-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://money.note.com/",
+    "https://note.com/yui_joly",
+    "https://note.com/office_365/n/n0135d9cd84d6",
+    "https://note.com/samuraimomiji/n/n4ce80f9ad895",
+    "https://note.com/mute_hound4720/n/nf97e5cfc28e7",
+    "https://note.com/suthio/n/ne71102b2cb7f",
+    "https://note.com/cute_willet990/n/n9529041a97d7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/ozka_makina",
+    "https://x.com/yilmax_mak",
+    "https://jf.x.com/images/media-preview/2124769676437905778",
+    "https://x.com/neri_ltd",
+    "https://x.com/inovasyonuzmani",
+    "https://x.com/atlsmkna194798",
+    "https://x.com/petrolis_merkez/status/2125923695319244808"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/manotek-makina",
+    "https://www.linkedin.com/company/smgmakina/",
+    "https://tr.linkedin.com/in/ersoy-çelik-27719a76",
+    "https://www.linkedin.com/company/i̇novasyon-muayene-ölçüm-kali̇brasyon-test-san-ve-ti̇c-ltd-şti̇",
+    "https://ca.linkedin.com/pub/dir/Smg/+",
+    "https://pe.linkedin.com/company/sarpi̇novasyongüneşenerji̇si̇stsanti̇cltdşti̇",
+    "https://tr.linkedin.com/in/smg-makina-7b4b52178"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/groups/toptanelektrik/posts/2964401510557330/",
+    "https://www.facebook.com/IsikInovasyonMakinaOtomotivSanVeTicLtdSti/",
+    "https://www.facebook.com/esmak1970/",
+    "https://www.facebook.com/aydinelektrikotomasyon/",
+    "https://www.facebook.com/pages/EYM-ELEKTRONIK-ELEKTRIK-OTOMASYON-MAKINA-YAZILIM-SAN-VE-TIC-LTD-STI/214082865287188/",
+    "https://www.facebook.com/people/EYM-Dinamik-Makina/61562126081345/",
+    "https://www.facebook.com/YeniizMakina/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.eyminovasyon.com.tr/",
+    "https://www.eyminovasyon.com.tr/kurumsal",
+    "https://eymmak.com/",
+    "https://eymmak.com/en/",
+    "https://eymteknikmakina.com/",
+    "https://www.maktekfuari.com/en/brand/eym-inovasyon-makina-san-tic-ltd-sti",
+    "https://www.inovasyoncnc.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EYM İNOVASYON MAKİNA SAN. TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.eyminovasyon.com.tr/",
+    "https://www.eyminovasyon.com.tr/kurumsal",
+    "https://eymmak.com/",
+    "https://eymmak.com/en/",
+    "https://gs.yandex.com.tr/search?text=+eym+inovasyon+makina",
+    "https://eymteknikmakina.com/",
+    "https://www.inovasyoncnc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）"
+ }
+}

@@ -1,0 +1,1463 @@
+{
+ "name": "BOSCH REXROTH",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T09:19:33.392895+00:00",
+ "official_url": "http://www.boschrexroth.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Springen Sie zum Hauptinhalt",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erfahren Sie, wie Bosch Rexroth mit hochpräzisen Frontend-Lösungen und modularer Reinraumtechnik den Wandel hin zu schnellerer Wafer-Verarbeitung unterstützt und mechatronische Subsysteme für maximale Effizienz nutzt.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Trainingstermine für das neue Jahr sichern!",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bringen Sie das technische Know-how Ihrer Mannschaft mit den Technologietrainings der Bosch Rexroth Academy in Bestform!",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Jan Kazmaier spricht in unserem Tech-Podcast darüber, wie intelligente Automatisierung, das „Copy Exact“-Prinzip und ein schwebendes Vakuum-Transportsystem die Halbleiter-Fabriken von morgen revolutionieren.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Benutzerorientiert, übersichtlich und lückenlos: Bosch Rexroth bietet eine Reihe von Tools an, die dabei helfen, geeignete Produktlösungen zu finden und zu konfigurieren.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erfahren Sie mehr über die neuesten Trends und Technologien in der Bosch Rexroth Welt und lassen Sie sich von interessanten Anwendungsfällen, Entwicklungsberichten und Experteninterviews inspirieren.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Als führender Spezialist für Antriebs- und Steuerungstechnik verfügt Bosch Rexroth über ein einzigartiges technologisches Know-how, das in die Entwicklung von Trainingskursen, Trainingssystemen und Lernwerkzeugen einfließt.",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erleben Sie die neuesten Produkt-Updates und Innovationen von Bosch Rexroth auf einer der führenden Veranstaltungen. Wir sehen uns dort!",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "これらのAIエージェントは、「ctrlX Data Layer」および統合「Model Context Protocol（MCP）サー",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/amd-4032.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これらのAIエージェントは、「ctrlX Data Layer」および統合「Model Context Protocol（MCP）サーバー」を介して、機械のナレッジ、エンジニアリングデータ、および現在のプロセスデータにアクセスします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.boschrexroth.com/ja/jp/company/press/amd-4032.html",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Function Kit Pressing",
+    "url": "https://www.boschrexroth.com/ics/spc/?c=jp&language=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Data Protection Notice",
+    "url": "https://www.boschrexroth.com/ics/spc/?c=jp&language=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Gasbarre is a Pennsylvania-based manufacturer of equipment used in the powdered metal and powdered ceramic industries. In existence for more than 50 years, the company produces compaction and sizing presses, as well as furnaces, tooling and automation.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AE | High Throughput Battery Cell Production |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "LT Application Story | Plug & Produce in sensor production |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "LT One-Page Article | Plug & Produce in sensor production |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "IH | Smart move: Extrusion press hydraulics upgrade uses phased approach to improve results |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "IH | Hägglunds helps Genan extend tire life – and productivity |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "IH | Hydraulics Upgrade Provides Unexpected Benefits for Aluminum Extrusion Press |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AT, LT, AE, Tightening | Bosch Rexroth Improves Productivity with New Multi-Product Line |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "MT | Bosch Rexroth ProBuilder Helps a 326-year-old Tea Company Move at a Modern Pace with VarioFlow",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Risks vs. Rewards of Complete Hydraulic Drive Maintenance Practices.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Prevent failures in hydraulic actuators for gas and steam valves with preventive maintenance",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "In this practical guide, you'll find out how to cost-effectively prevent damage and production downtime from seal wear with predictive planning.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Modernizing Drive and Control Systems for Large Civil Engineering Projects",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Key Reasons and Advantages for Conducting Press Hydraulics Retrofits",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Construction and agricultural machines should be more environmentally friendly and, ideally, more productive. Bosch Rexroth supports electrification with eLION, its modular and scalable high-voltage platform.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Equipment manufacturers in every major global market are launching full-electric and diesel-electric vehicles in order to respond to increasing market demands, reduce carbon footprints and stay competitive with state-of-the-art technologies.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Optimum power, less installation space: Thanks to new intellectual and design approaches, compact hydraulic power units increase the economic efficiency of machine tools.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "HD, IH | Downtime is expensive, and equipment-related accidents can be catastrophic. Learn best practices in choosing and maintaining your machinery.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "IH | A clear understanding of purposes and advantages of marine certifications and inspection documents for hydraulic products that are used in marine systems is crucial to making an informed decision.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Welding | The PRC7000 with advanced hardware and programming software features, along with the Weld Spot Analytics package, improves the flexibility, quality and repeatability of welding operations.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "LT | Runner blocks with basic lubrication cover a distance twice what was previously assumed, while screws can cover up to four times. This is good for your budget and the environment.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "IH | Hydraulic Actuators for Gas and Steam Valves - Failures and high costs can be prevented with planned maintenance |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AE | Five Reasons Why Now is the Right Time to Consider a Press Retrofit |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AE | Avoiding HMI Headaches: Key Factors for Selecting the Right HMI Early in the Process |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "What’s the best proof of what Hägglunds drive systems can do? It’s what others have done with them already. Find out how customers have excelled, saved and succeeded with Hägglunds solutions.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Hydraulic motors can be installed almost anywhere in a pulp and paper mill. The Husum mill has no shortage of examples. Hägglunds hydraulic drives are installed in class A applications – wherever production losses would quickly get expensive if a machine came to a stop.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexible solution from Hägglunds leads to a quick start-up",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Domsjö Fabriker experienced two dramatic weeks when a gearbox for a drum displacement washer for cellulose in the factory’s bleaching plant broke down. Thanks to good cooperation, strong commitment, and a great team effort, production could resume quicker than feared.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "PTE is a leading producer of rubber compounds With Hägglunds drive systems – the company is positioned to succeed in a changing global market.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Hägglunds drives help Genan extend tire life and productivity",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Since the 1990s, Genan has been keeping rubber out of landfills and in productive use – with the help of Hägglunds drive systems from Bosch Rexroth.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "LKAB Malmberget is doing well, despite tough competition from opencast mines around the world. This is attributed to a high level of efficiency together with a high-quality product, good environmental awareness and highly skilled personnel.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Read more about how the advantages of hydraulics with Hägglunds motors add up to productivity for JonRie InterTech",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Hägglunds drive systems– a success at the Aitik mine The feed system solution offered by Bosch Rexroth was two Hägglunds CBm motors per apron feeder. It was a welcome solution that easily met the requirements.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Brazilian sugar producer Usina Ferrari puts high trust in the Hägglunds hydraulic direct drives that crush its cane. Over the past decade, the reliability and control offered by Hägglunds drive systems have helped the company thrive and expand.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "McLanahan Corporation is a global provider of process solutions for a variety of industries, including mining and mineral processing. Among the company's recent deliveries is a group of Feeder Breakers equipped with Hägglunds hydraulic drive systems from Bosch Rexroth.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Futamura’s turn: New drives secures UK production",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Established in Japan in 1950, Futamura is now a global leader in renewable packaging films. At its production site in Cumbria, UK, the company is pursuing renewal of a different sort – by replacing 10 outdated churn drives with Hägglunds hydraulic direct drive systems from Bosch Rexroth.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Damen Shipyards’ tugboats require reliable winches that are driven by powerful motors. “You want the best of the best, but at a competitive price. Hägglunds motors meet both criteria”, explains André de Bie, senior designer at Damen. Their latest project TUG 2.1 provides proof of a well-working partnership.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The MPL has helped the Bethlehem plant to achieve quality improvements and additional productivity.",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Improves Productivity",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with New Multi-Product Line",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "provider and a lead user of Industry 4.0",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "more than 70 Internet of Things projects running",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "before making the products available to the",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "across the globe, Rexroth manufactures products",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ungeplante Stillstände auf der Schiene?",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://www.boschrexroth.com/de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Gasbarre is a Pennsylvania-based manufacturer of equipment used in the powdered metal and powdered ceramic industries. In existence for more than 50 years, the company produces compaction and sizing presses, as well as furnaces, tooling and automation.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Read the full Case Study",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AT = Assembly Technologies | AE = Automation & Electrification | IH = Industrial Hydraulics | LT = Linear Motion Technologies | MH = Mobile Hydraulics | Tightening | Welding",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "EDC | For System Insights, open connectivity and collaboration with Rexroth helped create a solution for a manufacturing facility |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Solving Manufacturing Challenges with Autonomous Mobile Robots",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "By updating drive and control systems with the new technology used in other industrial applications, performance benefits can be realized, such as efficiency and reduced energy costs.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Equipment manufacturers in every major global market are launching full-electric and diesel-electric vehicles in order to respond to increasing market demands, reduce carbon footprints and stay competitive with state-of-the-art technologies.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AE | After more than a century of the world’s automotive systems being poweredand driven by gasoline and diesel internal combustion engines, the irreversible transition to electric vehicles (EVs) is underway.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AT | ACTIVE Mover is an innovative transport technology designed to help manufacturers advance their operations and make the Factory of the Future a reality.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AT | Five factors for selecting Automated Transport Systems in Medical Device Manufacturing.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "LT | Strategies for building custom linear motion solutions for Industry 4.0 manufacturing systems.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "AE, LT | The Factory of the Future is Now - and It's Everywhere |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Industry 4.0 | How Industry 4.0 Benefits Medical Device and Equipment Manufacturers |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "LT | Linear Technology Goes Digital - Five Steps to the Factory of the Future |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "IH | A Step Forward: The First Hybrid Actuator to complete the All-Subsea Factory! |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Domsjö Fabriker experienced two dramatic weeks when a gearbox for a drum displacement washer for cellulose in the factory’s bleaching plant broke down. Thanks to good cooperation, strong commitment, and a great team effort, production could resume quicker than feared.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "In its pursuit of top performance and reliability, Italian rubber manufacturer Eurorubber chose Hägglunds solutions for an upgrade of an internal mixer. The partnership goes back 25 years, and has a shared ambition of reaching the highest level of performance.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Exceptional power and low inertia were key features for Dutch winch manufacturer Marotechniek when they set out to equip a a large cutter-suction dredger for use in gold mining. A successful partnership with Hägglunds secures a long service life for Marotechniek’s customer.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The MPL has helped the Bethlehem plant to achieve quality improvements and additional productivity.",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "As one of the world’s leading manufacturing",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing facilities, including its own. This",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "technological advancements are sold. In 50 plants",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth’s industrial hydraulics plant in",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Bethlehem, PA. The Bethlehem plant is proud to",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to implement a full-scale manufacturing line",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with technology that connects operators,",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "fourth industrial revolution.",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Execution System",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The Manufacturing Execution System",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(MES) is centrally located in the plant and",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "operators and managers with immediate",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing line to",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "throughout the industrial",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production data from every corner of the plant on",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "management. Since operators and managers can",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "access the information from anywhere in the plant,",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the plant, reducing downtime and minimizing error.",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to confirm that operators move forward with the",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in the MPL to monitor manufacturing processes.",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "is customizable to a plant’s unique application.",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "plant is running efficiently. If a “rule” is crossed, the",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The Bethlehem plant implemented Improvidus in",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "allows operators to visualize the Overall Equipment",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "German industrial equipment giant Bosch Rexroth has joined the \"Next Level Mittelstand\" initiative as a new shareholder, aiming to promote the digitalization of mid-sized companies (Mittelstand) in Germany.",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative was established in April 2024 with the goal of strengthening the competitiveness of small and medium-sized manufacturing enterprises. It networks major technology companies, startups, IT firms, and manufacturers to support the sharing of practical knowledge and the construction of future digitalization strategies.",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "According to the German Economic Institute, more than 99% of companies in the country are small and medium-sized enterprises, accounting for approximately 70% of employees. Thomas Fechner, a member of the Bosch Rexroth board of management responsible for the Factory Automation business, stated the following regarding the importance of digitalization:",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This effort reflects the trend in European manufacturing toward the use of AI, autonomy, and the transition to open architectures, and it is attracting attention as a framework that contributes to accelerating the digital transformation of mid-sized manufacturing companies.",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2011年にはツァイス・グループ（Zeiss Group）へ移り、2017年からカール・ツァイス（Carl Zeiss AG）の経営委員会メンバーとしてインダストリアルクオリティ＆リサーチ（Industrial Quality and Research）部門を統括",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "事業は、モビリティ（Mobility）、産業技術（Industrial Technology）、消費財（Consumer Goods）、エネルギー・建築技術（Energy and Building Technology）の4分野で構成",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ボッシュ・レックスロス株式会社は、国立大学法人横浜国立大学のキャンパス内移転に伴い、学内に開設しているフルードパワー技術の教育拠点「フルードパワートレーニングラボ」をリニューアルいたしました",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "川崎重工業株式会社と、建設機械分野及び水素関連事業における協業に合意",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ レックスロスAGと川崎重工業株式会社は、イノベーションとサステナビリティの推進を目指し、建設機械分野における技術提携に合意しました",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社では、ボッシュ レックスロスLinkedInグローバルアカウントでの情報発信を行っています",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社 - 会社概要",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ グループ内の産業機器テクノロジー事業の日本マーケットを担うボッシュ・レックスロス株式会社の概要、沿革、国内拠点などの企業情報をご覧いただけます",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社の総合カタログをオンラインでご覧いだたけます",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社 - 会社概要",
+    "url": "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社は、ボッシュグループ内の産業機器テクノロジー事業の日本マーケットを担い、油圧機器・システム、サーボモータ、インバータ、タイトニングシステム、溶接機コントローラ、FA関連機器等の製造・販売・サービスを展開しています",
+    "url": "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツ本社によるヘグランド社買収に続き、日本国内でもレックスロスとへグランドの合併",
+    "url": "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "第30回 機械要素技術展 [東京]",
+    "url": "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Kenta Tanaka | 2026/11/25 | 横浜市（日本）",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/amd-4032.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ レックスロスとAMD、産業用AIを直接機械に導入へ | ボッシュ・レックスロス株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社 公式ウェブサイト （日本語）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ レックスロス 公式LinkedIn（英語/日本語での投稿も有）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社 会社概要 (日本)",
+    "url": "https://www.boschrexroth.com/ics/spc/?c=jp&language=ja",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社 - 会社概要",
+    "url": "https://www.boschrexroth.com/ja/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Established in Japan in 1950, Futamura is now a global leader in renewable packaging films. At its production site in Cumbria, UK, the company is pursuing renewal of a different sort – by replacing 10 outdated churn drives with Hägglunds hydraulic direct drive systems from Bosch Rexroth.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "これにより、機械メーカーやOEMは、それぞれ",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/amd-4032.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、機械メーカーやOEMは、それぞれのアプリケーションに合わせてハードウェアやコンピューティングパワーを選択する際の選択肢を広げることができると同時に、統一されたソフトウェア基盤の恩恵を受けることができます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "pass": 3
+   },
+   {
+    "quote": "EDC, LT | Machine OEM uses safety as a competitive advantage |",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "ボッシュ・グループは、Robert Bosch GmbH とその子会社 490 社、世",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/amd-4032.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Gasbarre is a Pennsylvania-based manufacturer of equipment used in the powdered metal and powdered ceramic industries. In existence for more than 50 years, the company produces compaction and sizing presses, as well as furnaces, tooling and automation.",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "ActiveCockpit? Rexroth employees can still access",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tablets as part of Rexroth’s efforts to go paperless",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In Bethlehem, employees use the ActiveCockpit to",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "employees to focus on creating high-quality products.",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In Bethlehem, employees use the ActiveCockpit to meet for 15 minutes at the beginning of every shift to review the",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "With Improvidus and its array of customizable",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "We are available globally to support you. With locations in over 80 countries, around 31,900 associates generated sales revenue of 6.5 billion euros in 2025.",
+    "url": "https://www.boschrexroth.com/en/us/company/figures/",
+    "pass": 3
+   },
+   {
+    "quote": "We are available globally to support you. With locations in over 80 countries, around 31,900 associates generated sales revenue of 6.5 billion euros in 2025.",
+    "url": "https://www.boschrexroth.com/en/dc/company/figures/",
+    "pass": 3
+   },
+   {
+    "quote": "According to the German Economic Institute, more than 99% of companies in the country are small and medium-sized enterprises, accounting for approximately 70% of employees. Thomas Fechner, a member of the Bosch Rexroth board of management responsible for the Factory Automation business, stated the following regarding the importance of digitalization:",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bosch Rexroth. WE MOVE. YOU WIN. — Bosch Rexroth 日本: 油圧とオートメーションのパートナー 産業用オートメーションおよびモバイル機械の未来を牽引。ボッシュ レックスロスは、ワールドクラスの油圧機器、電動ドライブ、リニアモーション、アッセンブリーテクノロジー ソリューションを通じて、製造メーカーやエンジニアを ...",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth 代理店 | RS — Bosch Rexroth 接続部品 M6 Tスロットナット 亜鉛メッキスチール 40 mm, 45 mm, 50 mm, 60 mm 10 mm",
+    "url": "https://jp.rs-online.com/web/b/bosch-rexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Locator - Bosch Rexroth — ボッシュ レックスロス パートナー検索はこちらから。テクノロジーやシステムソリューションに適したパートナー企業の ...",
+    "url": "https://www.boschrexroth.com/ja/jp/contact/contact-locator/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth. WE MOVE. YOU WIN. — 当社へのお問い合わせ Bosch Rexroth Japan ボッシュ・レックスロスまたはボッシュ・レックスロスのパートナーにお問い合わせ：営業、サービス、トレーニングの問い合わせ先については、こちらをご覧ください。",
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス株式会社 - 会社概要Bosch Rexrothボッシュ レックスロスについて - Bosch Rexroth製品ラインナップ - Bosch Rexrothボッシュ レックスロスについて - Bosch Rexrothサービス - Bosch Rexroth — ボッシュ・レックスロス株式会社は、ボッシュグループ内の産業機器テクノロジー事業の日本マーケットを担い、油圧機器・システム、サーボモータ、インバータ、タイトニングシステム、溶接機コントローラ、FA関連機器等の製造・販売・サービスを展開しています。 追加の製品情報 リニアモーション テクノロジー、ネジ締結テクノロジー、組み立てテクノロジーの製品別スペアパーツ情報は、 Bosch Rexroth Store に記載されています。 Bosch Rexrothの紹介 WE MOVE.YOU WIN. 弊社は安全性、効",
+    "url": "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth — 追加の製品情報 リニアモーション テクノロジー、ネジ締結テクノロジー、組み立てテクノロジーの製品別スペアパーツ情報は、 Bosch Rexroth Store に記載されています。",
+    "url": "https://www.boschrexroth.com/ics/spc/?c=jp&language=ja",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ レックスロスについて - Bosch Rexroth — Bosch Rexrothの紹介 WE MOVE.YOU WIN. 弊社は安全性、効率性、パフォーマンスの高いインテリジェントなソリューションを送り出しています。",
+    "url": "https://www.boschrexroth.com/ja/jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "サービス - Bosch Rexroth — メールアドレス メッセージを送信するか、または以下のいずれかをご利用ください お問い合わせフォーム Support.Rexroth@boschrexroth.co.jp",
+    "url": "https://www.boschrexroth.com/ja/jp/service-and-support/service/",
+    "pass": 3
+   },
+   {
+    "quote": "Media Center - Bosch Rexroth — A Quiet Place: How Bosch Rexroth’s CytroPac Offers Reliable Hydraulic Power for Noise-Sensitive Environments IH | Case Study Gasbarre is a Pennsylvania-based manufacturer of equipment used in the powdered metal and powdered ceramic industries. In existence for more than 50 years, the company produces compaction and sizing presses, as well as furnaces, tooling and aut",
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Bosch Rexroth as the Customer — Explore case studies featuring Bosch Rexroth as the customer — learn how vendors and partners helped Bosch Rexroth solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/bosch-rexroth",
+    "pass": 3
+   },
+   {
+    "quote": "Customer references - Bosch Rexroth — Tailored reliability with Hägglunds drive solutions McLanahan Corporation is a global provider of process solutions for a variety of industries, including mining and mineral processing. Among the company's recent deliveries is a group of Feeder Breakers equipped with Hägglunds hydraulic drive systems from Bosch Rexroth.",
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY Bosch Rexroth Improves Productivity with New Multi ... — Overview As one of the world's leading manufacturing companies, Bosch strives to be both a lead provider and a lead user of Industry 4.0 technologies. Worldwide, the company has more than 70 Internet of Things projects running in a variety of industries and applications. Bosch Rexroth, the company's drive and control technology bu",
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Customer success story Bosch Rexroth | PRTG - Paessler — For Bosch Rexroth, PRTG is ideally suited to comprehensively and reliably monitor the complex IT infrastructure in industrial IT environments. Read the complete customer success story now!",
+    "url": "https://www.paessler.com/company/casestudies/success-story-bosch-rexroth-and-prtg",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth - Wikipedia — Bosch Rexroth AG is an engineering firm based in Lohr am Main in Germany. It is the result of a merger on 1 May 2001, between Mannesmann Rexroth AG and the Automation Technology Business Unit of Robert Bosch GmbH, and is a wholly owned subsidiary of Robert Bosch GmbH. [3] Bosch Rexroth employs 31,900 people worldwide, and achieved total revenue of 6.5 billion euro in 20",
+    "url": "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "pass": 3
+   },
+   {
+    "quote": "Facts & Figures - Bosch Rexroth — Facts & Figures overview We are available globally to support you. With locations in over 80 countries, around 31,900 associates generated sales revenue of 6.5 billion euros in 2025.",
+    "url": "https://www.boschrexroth.com/en/us/company/figures/",
+    "pass": 3
+   },
+   {
+    "quote": "Figures - Bosch Rexroth — Get insights into Bosch Rexroth's key figures, reflecting our commitment to sustainable growth and innovation.",
+    "url": "https://www.boschrexroth.com/en/dc/company/figures/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth - 2026 Company Profile, Funding | The Company Check — Nov 9, 2026 · Bosch Rexroth is an Industrial Goods & Manufacturing company based in Lohr Am Main, Germany, founded in 2000. It has 12,423 employees.",
+    "url": "https://www.thecompanycheck.com/company/b/bosch-rexroth/aprelk1ngk3wbu61o",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth - 2026 Company Profile, Funding, Competitors ... — Mar 3, 2026 · Bosch Rexroth is a funded company based in Lohr A. Main (Germany), founded in 2000. It operates as a Manufacturer of industrial hydraulics, mobile hydraulics, electric drives and controls. Bosch Rexroth has raised an undisclosed amount in funding. The company has 3369 active competitors, including 40 funded and 327 that",
+    "url": "https://tracxn.com/d/companies/boschrexroth/__t5_0eqKYc_468NIw3GeMBp3E9nd3SkC50EL2yFOsDh0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth Joins Initiative to Support Digitalization of ... German industrial equipment giant Bosch Rexroth has joined the \"Next Level Mittelstand\" initiative as a new shareholder, aiming to promote the digitalization of mid-sized companies (Mittelstand) in Germany. Next Level Mittelstand The six shareholders, including the company, and 23 participating firms will jointly work on standardizing",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Announces New Cordless Nutrunner \"NEXO\" Bosch Rexroth : June 23, 2025 Lohr am Main, Germany – Bosch Rexroth has announced the new \"NEXO\" cordless nutrunner, designed to improve safety and efficiency in assembly processes. It complies with the VDI/VDE 2862 guideline (Category A) and is suitable for industrial applications where safety is critical.",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス、経営陣を刷新、2026年3月にヨッヘン・ピータ... Dec 15, 2025 · ボッシュ・レックスロス（Bosch Rexroth）：2025年12月11日 ボッシュ・レックスロスは、2026年3月1日付でヨッヘン・ピーター（Jochen Peter）氏が最高経営責任者（CEO）に就任すると発表した。現CEOのシュテッフェン・ハーク（Steffen Haack）氏は退任後も経営委員会（Management Board）に残り ...",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス、中圧油圧ポンプ「A3V」プラットフォームを拡... Oct 16, 2026 · ボッシュ・レックスロス（Bosch Rexroth）：2026年10月15日 ボッシュ・レックスロスは、産業用油圧向け中圧レンジの高性能可変容量ポンプ「A3V」プラットフォームを拡充した。 既存の「A3V2Q045」（公称容量45cm³）に続き、公称容量90cm³の「A3V2Q090」を追加。",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Bosch Rexroth Joins Initiative to Support Digitalization of German Mid-Sized Companies, Invests in \"Next Level Mittelstand\"｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Joins Initiative to Support Digitalization of German Mid-Sized Companies, Invests in \"Next Level Mittelstand\"",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "German industrial equipment giant Bosch Rexroth has joined the \"Next Level Mittelstand\" initiative as a new shareholder, aiming to promote the digitalization of mid-sized companies (Mittelstand) in Germany.",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Next Level Mittelstand",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The six shareholders, including the company, and 23 participating firms will jointly work on standardizing digital adoption procedures and developing implementation guidelines.",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative was established in April 2024 with the goal of strengthening the competitiveness of small and medium-sized manufacturing enterprises. It networks major technology companies, startups, IT firms, and manufacturers to support the sharing of practical knowledge and the construction of future digitalization strategies.",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "According to the German Economic Institute, more than 99% of companies in the country are small and medium-sized enterprises, accounting for approximately 70% of employees. Thomas Fechner, a member of the Bosch Rexroth board of management responsible for the Factory Automation business, stated the following regarding the importance of digitalization:",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Digitalization is a massive opportunity for mid-sized companies to increase their competitiveness in the future. 'Next Level Mittelstand' will be an ideal platform to unlock that potential across the entire industry.\"",
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Announces New Cordless Nutrunner \"NEXO\"｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Announces New Cordless Nutrunner \"NEXO\"",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Achieving both safety and flexibility, supporting next-generation fastening operations",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lohr am Main, Germany – Bosch Rexroth has announced the new \"NEXO\" cordless nutrunner, designed to improve safety and efficiency in assembly processes. It complies with the VDI/VDE 2862 guideline (Category A) and is suitable for industrial applications where safety is critical. It is expected to be utilized in a wide range of fields, including the automotive industry, mechanical engineering, and g",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "a chance to win a full refund",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Pay with Amazon Pay for",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "kikai-news.net note版（産機通信）",
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス、経営陣を刷新、2026年3月にヨッヘン・ピーター氏がCEO就任｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス、経営陣を刷新、2026年3月にヨッヘン・ピーター氏がCEO就任",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスは、2026年3月1日付でヨッヘン・ピーター（Jochen Peter）氏が最高経営責任者（CEO）に就任すると発表した。現CEOのシュテッフェン・ハーク（Steffen Haack）氏は退任後も経営委員会（Management Board）に残り、エンジニアリング分野と新たな戦略成長領域の開拓に専念する。",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "■ 新CEOにピーター氏、ハーク氏はエンジニアリング部門に注力",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "ピーター氏（50、画素左）は2026年1月1日付でボッシュ・レックスロスの経営委員会に加わり、引き継ぎ期間を経て3月にCEOに就任する。同氏はハーク氏（59、画像右）の後任となる。",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "ロベルト・ボッシュ（Robert Bosch）社の取締役で、ボッシュ・レックスロス監査役会議長を務めるタンヤ・リュッカート（Tanja Rückert）氏は次のようにコメントした。",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "「ハーク氏は、近年のボッシュ・レックスロス発展に大きく貢献し、経営委員会の一員として世代交代を主導してきました。厳しい市場環境の中でも組織の安定を確保し、同社の発展を推し進めた功績は非常に大きい」。",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "■ ピーター氏の経歴：BMW、BCG、ツァイスで要職歴任",
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス、中圧油圧ポンプ「A3V」プラットフォームを拡充｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス、中圧油圧ポンプ「A3V」プラットフォームを拡充",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   },
+   {
+    "quote": "・高速回転で効率向上、エネルギー消費を最大70%削減",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロス（Bosch Rexroth）：2026年10月15日",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスは、産業用油圧向け中圧レンジの高性能可変容量ポンプ「A3V」プラットフォームを拡充した。既存の「A3V2Q045」（公称容量45cm³）に続き、公称容量90cm³の「A3V2Q090」を追加。高速回転により効率を高め、プレス機や射出成形機などの周期的な用途で、定速駆動システム比最大70%のエネルギー削減を実現する。",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   },
+   {
+    "quote": "新機種A3V2Q090は、最大流量286リットル/分を可能にし、シリーズ共通の約90%の高い効率を維持する。高速回転により必要なトルクを低減できるため、電動駆動部のダウンサイジングが可能となり、エネルギー消費と資源使用量を大幅に削減する。サーボモータ駆動の可変容量ポンプは、斜板角度の調整により運転条件に柔軟に対応し、周期的用途でのエネルギーバランスを最適化する。",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   },
+   {
+    "quote": "A3Vシリーズは、エネルギー効率と周期運転に特化した自吸式可変容量ポンプ。静圧駆動としてポンプとモータの両運転（回生）に対応する。リフトプラットフォームの下降時やドロークッション保持時など、流体が逆方向にポンプを駆動する際は、結合されたサーボモータを発電機として機能させ、回生電力をDCリンク経由で他の機能に利用したり、系統に戻したりできる。回生機能によりサイクルタイムも短縮され、例えば射出成形では保持工程後の減圧をモータの制御逆転で加速できる。",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   },
+   {
+    "quote": "ダウンサイジング効果も大きい。高速化により同一流量を30%低いモータトルクで達成でき、より小型のサーボモータの採用が可能になる。流量を需要に応じて調整することで、多くの周期的用途ではさらにトルクを30%低減でき、周波数変換器の小型化にもつながる。最適動作範囲での効率は91%超で、従来の中圧可変容量ポンプ比最大5ポイント向上する。製品のカーボンフットプリント（PCF）の99%超は使用段階で発生するため、運転コスト削減とCO₂排出量の大幅低減に寄与する。中型プレス機の場合、年間50トンのCO₂削減が可能で、これはドイツの平均CO₂排出量換算で電気自動車約65万km走行分に相当する。",
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth (@boschrexroth) / X Bosch Rexroth's scalable eOC/eCC technology shifts hydraulic control into software: Reduce development effort, accelerate time-to-market and flexibly adapt machine functions to changing customer demands.",
+    "url": "https://x.com/BoschRexroth",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth Corp (@BoschRexrothUS) / X Bosch #Rexroth provides access to experienced engineers, original components, and system-level understanding. Service quality directly impacts machine performance. hubs.li/Q04hz8nh0 #OEMService #AutomationTechnology #Engineering",
+    "url": "https://x.com/BoschRexrothUS",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth on X: \"How do you 3D-print molds for 60-ton ... How do you 3D-print molds for 60-ton castings? 😮 The massive 3D printer from voxeljet does exactly that! BoschRexroth ensures micrometer precision across an 8m ...",
+    "url": "https://x.com/boschrexroth/status/2128127257596035515",
+    "pass": 3
+   },
+   {
+    "quote": "Emanuel Boeminghaus on X: \"370 Arbeitsplätze bei Bosch ... Oct 22, 2026 · 370 Arbeitsplätze bei Bosch Rexroth sollen in Deutschland verschwinden! Während hier Stellen gestrichen werden, entstehen neue Jobs im Ausland. #BoschRexroth #Stellenabbau #Deindustrialisierung #Deutschland 370 Stellen fallen weg: Bosch Rexroth hat angekündigt, bis Ende 2030 rund 370 Arbeitsplätz…",
+    "url": "https://x.com/E_Boeminghaus/status/2112993153854955934",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth - FacebookBosch Rexroth | Charlotte NC - FacebookBosch Rexroth - FacebookBosch Rexroth - FacebookBosch Rexroth | Jakarta - FacebookBosch Rexroth | Rayong - FacebookBosch Rexroth Africa | Kempton Park West - Facebook 3 days ago · The modular Bosch Rexroth EDG OBE range provides precise, reliable control for applications including aerial work platforms, forklifts and agricultural crane",
+    "url": "https://www.facebook.com/BoschRexroth/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth | Charlotte NC - Facebook Oct 14, 2026 · Bosch Rexroth, Charlotte. 173,205 followers · 3 talking about this. The official Facebook presence of Bosch Rexroth USA: Providing sustainable, high-performance technologies and expertise for Drive,...",
+    "url": "https://www.facebook.com/BoschRexrothUS/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth - FacebookBosch Rexroth - FacebookBosch Rexroth | Jakarta - FacebookBosch Rexroth | Rayong - FacebookBosch Rexroth Africa | Kempton Park West - Facebook Aug 19, 2025 · Bosch Rexroth. 173,194 followers · 1 talking about this. Economical, precise, safe and energy efficient: drive and control technology from Bosch Rexroth moves machines and systems of any size. Bosch Rexroth. 173,432 fo",
+    "url": "https://www.facebook.com/BoschRexrothANZ/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth - FacebookBosch Rexroth | Jakarta - FacebookBosch Rexroth | Rayong - FacebookBosch Rexroth Africa | Kempton Park West - Facebook Bosch Rexroth. 173,432 followers · 1 talking about this. Sales, design, assembly and service of hydraulic components, linear motion, assembly technologies, el Bosch Rexroth, Jakarta. 173,168 followers. PT Bosch Rexroth merupakan perwakilan di Indonesia untu",
+    "url": "https://www.facebook.com/BoschRexrothSingapore/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth | 189 likes · 9 comments | LinkedIn ボッシュ・レックスロス株式会社 代表取締役社長 交代のお知らせ ボッシュ・レックスロス株式会社（本社：神奈川県横浜市）は、2025年5月1日付 ...",
+    "url": "https://www.linkedin.com/posts/bosch-rexroth_ボッシュレックスロス株式会社-代表取締役社長-交代のお知らせ-ボッシュレックスロス-activity-7328344089920262145-6FJS",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.boschrexroth.com/de/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/amd-4032.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/20084/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=6114",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/16654/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.rs-online.com/web/b/bosch-rexroth/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/ja/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/ics/spc/?c=jp&language=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/ja/jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/en/us/media-center/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/bosch-rexroth",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/en/us/company/figures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boschrexroth.com/en/dc/company/figures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/bosch-rexroth/aprelk1ngk3wbu61o",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/nb960a64b56b7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BoschRexroth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BoschRexrothUS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/boschrexroth/status/2128127257596035515",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/E_Boeminghaus/status/2112993153854955934",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BoschRexroth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BoschRexrothUS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BoschRexrothANZ/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BoschRexrothSingapore/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bosch-rexroth_ボッシュレックスロス株式会社-代表取締役社長-交代のお知らせ-ボッシュレックスロス-activity-7328344089920262145-6FJS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BoschRexroth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BoschRexrothUS",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BOSCH REXROTH 日本 導入",
+   "results": [
+    "https://www.boschrexroth.com/ja/jp/",
+    "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/amd-4032.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000003.000185914.html",
+    "https://corporate.bosch.co.jp/",
+    "https://news.mynavi.jp/techplus/article/20261204-5481057/",
+    "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/bosch-rexroth-keeps-sales-stable-in-2025-and-sees-growth-prospects-in-2026-38400.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOSCH REXROTH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/20084/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=6114",
+    "https://metoree.com/companies/16654/distributors/",
+    "https://jp.rs-online.com/web/b/bosch-rexroth/",
+    "https://www.boschrexroth.com/ja/jp/contact/contact-locator/",
+    "https://www.boschrexroth.com/ja/jp/service-and-support/buy/",
+    "https://www.zsk.co.jp/products_service/hydraulic_industrial/bosch_rexroth/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOSCH REXROTH Japan",
+   "results": [
+    "https://www.boschrexroth.com/ja/jp/",
+    "https://www.boschrexroth.com/ja/jp/company/bosch-rexoth-in-japan/",
+    "https://www.boschrexroth.com/ics/spc/?c=jp&language=ja",
+    "https://www.boschrexroth.com/ja/jp/company/",
+    "https://www.boschrexroth.com/ja/jp/service-and-support/service/",
+    "https://www.boschrexroth.com/ja/jp/products/",
+    "https://www.boschrexroth.com/ja/jp/company/bosch-rexroth/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOSCH REXROTH manufacturing customer case study",
+   "results": [
+    "https://www.boschrexroth.com/en/us/media-center/",
+    "https://www.casestudies.com/customer/bosch-rexroth",
+    "https://www.boschrexroth.com/en/us/c/case-studies/",
+    "https://dc-mkt-prod.cloud.bosch.tech/us/media/trends_and_topics/media_center/case_studies_1/2019/538143q-dcus_mpl_case_study-web-f.pdf",
+    "https://www.paessler.com/company/casestudies/success-story-bosch-rexroth-and-prtg",
+    "https://www.scribd.com/document/254157326/Bosch-Rexroth-Case-Study",
+    "https://www.supplyon.com/wp-content/uploads/2025/10/EN_Case-Study_Bosch-Rexroth.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOSCH REXROTH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOSCH REXROTH founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+    "https://www.boschrexroth.com/en/us/company/figures/",
+    "https://www.boschrexroth.com/en/dc/company/figures/",
+    "https://www.thecompanycheck.com/company/b/bosch-rexroth/aprelk1ngk3wbu61o",
+    "https://tracxn.com/d/companies/boschrexroth/__t5_0eqKYc_468NIw3GeMBp3E9nd3SkC50EL2yFOsDh0",
+    "https://www.bosch.com/company/facts-and-figures/",
+    "https://prospeo.io/c/bosch-rexroth-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BOSCH REXROTH",
+   "results": [
+    "https://note.com/sankituushin/n/nb2e6fdec6598?hl=en",
+    "https://note.com/sankituushin/n/neb0d667a86cc?hl=en",
+    "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "https://note.com/sankituushin/n/nb960a64b56b7",
+    "https://note.com/sankituushin/n/n0fe9def57df7",
+    "https://note.com/sankituushin/n/n1af314cca1af",
+    "https://note.com/daiki_aiwork/n/n4dbf903e939b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BOSCH REXROTH",
+   "results": [
+    "https://x.com/BoschRexroth",
+    "https://x.com/BoschRexrothUS",
+    "https://x.com/boschrexroth/status/2128127257596035515",
+    "https://x.com/E_Boeminghaus/status/2112993153854955934",
+    "https://x.com/boschrexroth/status/2119792349454700943",
+    "https://x.com/hashtag/driveandcontrol",
+    "https://x.com/Rocwng/status/2118841343300764025"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BOSCH REXROTH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BOSCH REXROTH",
+   "results": [
+    "https://www.facebook.com/BoschRexroth/",
+    "https://www.facebook.com/BoschRexrothUS/",
+    "https://www.facebook.com/BoschRexrothANZ/",
+    "https://www.facebook.com/BoschRexrothSingapore/",
+    "https://www.facebook.com/BoschRexrothIndonesia/",
+    "https://www.facebook.com/ThailandBoschRexroth/",
+    "https://www.facebook.com/BoschRexrothAfrica/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOSCH REXROTH note 社長",
+   "results": [
+    "https://www.linkedin.com/posts/bosch-rexroth_ボッシュレックスロス株式会社-代表取締役社長-交代のお知らせ-ボッシュレックスロス-activity-7328344089920262145-6FJS",
+    "https://note.com/sankituushin/n/n257c75c1ea4f",
+    "https://www.boschrexroth.com/ja/jp/company/press/bosch-rexroth-corporation-notice-of-president-and-representative-director-2560.html",
+    "https://www.boschrexroth.com/ja/jp/company/press/dr-jochen-peter-new-chief-executive-officer-of-bosch-rexroth-on-march-2026-3136.html",
+    "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/bosch-rexroth-corporation-notice-of-president-and-representative-director-2560.pdf",
+    "https://dc-mkt-prod.cloud.bosch.tech/jp/ja-2/company/press/dr-jochen-peter-new-chief-executive-officer-of-bosch-rexroth-on-march-2026-3136.pdf",
+    "https://catr.jp/companies/abcf0/3234"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOSCH REXROTH X 投稿",
+   "results": [
+    "https://x.com/BoschRexroth",
+    "https://x.com/BoschRexrothUS",
+    "https://www.boschrexroth.com/ja/jp/",
+    "https://www.boschrexroth.com/en/us/downloads/cad-files/",
+    "https://community.boschrexroth.com/",
+    "https://community.boschrexroth.com/forum-ctrlx-automation-doyghjob",
+    "https://apps.boschrexroth.com/microsites/ctrlx-automation/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索12回）"
+ }
+}

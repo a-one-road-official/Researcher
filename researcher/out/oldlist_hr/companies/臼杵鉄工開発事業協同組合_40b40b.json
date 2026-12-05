@@ -1,0 +1,440 @@
+{
+ "name": "臼杵鉄工開発事業協同組合",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-05T08:29:09.544596+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gurutto-asia.com/detail/25141/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaikokusaiyo.com/agency/12313/",
+    "status": "http_500",
+    "method": "http"
+   },
+   {
+    "url": "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gurutto-asia.com/detail/25141/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaikokusaiyo.com/agency/12313/",
+    "status": "http_500",
+    "method": "http"
+   },
+   {
+    "url": "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gurutto-asia.com/detail/25141/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usukiship.co.jp/history/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://kawasakirobotics.com/emea/case-studies/case_kawajufacilitech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishibashi-mfg.com/en/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shibuya.co.jp/en/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/15759/1423129/pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sce.com/ja/partners/partner-resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genexus.com/en/japan/company-jp/partner-exclusive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanematsu.co.jp/en/integrated_report/IR2023_3",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.itochu.co.jp/en/files/ar2025E.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nipponsteel.com/en/ir/library/pdf/nsc_en_ir_2025_databook_print.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jfe-holdings.co.jp/en/common/pdf/investor/library/group-report/2025/all.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "臼杵鉄工開発事業協同組合",
+   "results": [
+    "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "https://www.gurutto-asia.com/detail/25141/index.html",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://gaikokusaiyo.com/agency/12313/",
+    "https://job.mynavi.jp/28/pc/search/corp273779/outline.html",
+    "https://usukiship.co.jp/history/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1320205000027",
+    "https://itp.ne.jp/zenkoku/oita/usukishi/oazausuki/bijinesu/dantai/447295801500000899",
+    "https://companydata.tsujigawa.com/company2/6320205000030/",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-37361/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "株式会社臼杵鉄工開発事業協同組合",
+   "results": [
+    "https://usukiship.co.jp/",
+    "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://www.gurutto-asia.com/detail/25141/index.html",
+    "https://oita-katete.pref.oita.jp/web_magazine/usukiship_ceo/",
+    "https://gaikokusaiyo.com/agency/12313/",
+    "https://ja.wikipedia.org/wiki/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E6%89%80",
+    "https://job.mynavi.jp/28/pc/search/corp273779/outline.html",
+    "https://www.cajs.or.jp/companies/",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-37361/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 株式会社",
+   "results": [
+    "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "https://www.gurutto-asia.com/detail/25141/index.html",
+    "https://gaikokusaiyo.com/agency/12313/",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://usukiship.co.jp/",
+    "https://job.mynavi.jp/28/pc/search/corp273779/outline.html",
+    "https://companydata.tsujigawa.com/company2/6320205000030/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1320205000027",
+    "https://itp.ne.jp/zenkoku/oita/usukishi/oazausuki/bijinesu/dantai/447295801500000899",
+    "https://usukiship.co.jp/history/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 日本 導入",
+   "results": [
+    "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "https://www.gurutto-asia.com/detail/25141/index.html",
+    "https://gaikokusaiyo.com/agency/12313/",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://usukiship.co.jp/history/",
+    "https://job.mynavi.jp/28/pc/search/corp273779/outline.html",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1320205000027",
+    "http://familybiz-academy.jp/download/4548/file.pdf",
+    "https://companydata.tsujigawa.com/company2/6320205000030/",
+    "https://www.tsuneishi.co.jp/iron-w/news/p779/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "https://www.gurutto-asia.com/detail/25141/index.html",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://gaikokusaiyo.com/agency/12313/",
+    "https://itp.ne.jp/zenkoku/oita/usukishi/oazausuki/bijinesu/dantai/447295801500000899",
+    "https://usukiship.co.jp/history/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1320205000027",
+    "https://www.mhlw.go.jp/stf/newpage_33369.html",
+    "https://companydata.tsujigawa.com/company2/6320205000030/",
+    "https://ja.wikipedia.org/wiki/LSグループ"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 Japan",
+   "results": [
+    "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "https://www.gurutto-asia.com/detail/25141/index.html",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://usukiship.co.jp/history/",
+    "https://job.mynavi.jp/28/pc/search/corp273779/outline.html",
+    "https://itp.ne.jp/zenkoku/oita/usukishi/oazausuki/bijinesu/dantai/447295801500000899",
+    "https://eigyo-mfg.com/service/navi/company/K1TyVbaan5Gn",
+    "http://familybiz-academy.jp/download/4548/file.pdf",
+    "https://yatoeru.jp/kanri/t-1433"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 manufacturing customer case study",
+   "results": [
+    "https://kawasakirobotics.com/emea/case-studies/case_kawajufacilitech/",
+    "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "https://www.ishibashi-mfg.com/en/case-study/",
+    "https://www.shibuya.co.jp/en/case-studies/",
+    "https://us.misumi-ec.com/maker/misumi/mech/tech/casestudy/",
+    "https://www.kke.co.jp/en/solution/casestudy/",
+    "https://smd.co.jp/en/case-studies/okuyama/",
+    "https://www.daifuku.com/daifuku-square/article/002044/",
+    "https://www.macnica.co.jp/en/business/ai_iot/cases/147972/",
+    "https://www.komatsu.com/en-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 white label OR reseller OR partner program",
+   "results": [
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/15759/1423129/pdf",
+    "https://www.sce.com/ja/partners/partner-resources",
+    "https://www.genexus.com/en/japan/company-jp/partner-exclusive",
+    "https://hrbc-jp.porterscloud.com/common/navigation",
+    "https://www.jgrants-portal.go.jp/?corpSid=180197",
+    "https://platform.levtech.jp/p/contract/list/",
+    "https://www.vyung.com/overseas",
+    "https://wrs.nedo.go.jp/en/outline/wre/exhibitor.html",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 founded funding employees revenue",
+   "results": [
+    "https://www.kanematsu.co.jp/en/integrated_report/IR2023_3",
+    "https://www.itochu.co.jp/en/files/ar2025E.pdf",
+    "https://www.nipponsteel.com/en/ir/library/pdf/nsc_en_ir_2025_databook_print.pdf",
+    "https://www.jfe-holdings.co.jp/en/common/pdf/investor/library/group-report/2025/all.pdf",
+    "https://ir.mmc.co.jp/en/ir/news/news20140603103080.html",
+    "https://www.mitsubishicorp.com/jp/en/shared-value-creation/241115/",
+    "https://www.orix.co.jp/grp/en/pdf/ir/library/annual_report/AR2023_06E.pdf",
+    "https://www.eba.co.jp/en/company/history/index.html",
+    "https://finance.biggo.com/news/aaadd31d-3f7b-4f2b-93de-2b3f2136db75",
+    "https://tracxn.com/d/companies/ust/__jyYKz56oPcgvkMHcrlJ5Iwcogzrs8yZChuKGpy5OlbU"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 臼杵鉄工開発事業協同組合",
+   "results": [
+    "https://note.com/clipcorporation/n/nf4ccab2cb9fe",
+    "https://note.com/chuokai_ymg/n/n83e84a5c3317",
+    "https://note.com/unesco_japan/n/n9552f95915f4",
+    "https://tales.note.com/",
+    "https://note.com/soshikidukuril/n/nc3208891134e",
+    "https://note.com/gotoku_llc/n/ne47465002e2b",
+    "https://note.com/publicpolicy_lib/n/nff7ad3e7a15d",
+    "https://note.com/fisheries/n/n36e724dde010",
+    "https://note.com/kawakoo_kajo/n/n2d63afb7e6af"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 臼杵鉄工開発事業協同組合",
+   "results": [
+    "https://x.com/nkkyushuokinawa/status/2034175536533299254",
+    "https://x.com/panamaru2",
+    "https://x.com/hashtag/%E8%87%BC%E6%9D%B5",
+    "https://x.com/yOqujul0VXzZXdi"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:linkedin.com 臼杵鉄工開発事業協同組合",
+   "results": [
+    "https://www.linkedin.com/company/1612151",
+    "https://sg.linkedin.com/in/toshihiro-omori-72807881",
+    "https://nz.linkedin.com/in/hisashi-oda-426131210/ja",
+    "https://jp.linkedin.com/in/aljun-sabandeja-4b098a277",
+    "https://jp.linkedin.com/in/thushan-rupasinghe-5b0846434",
+    "https://jp.linkedin.com/in/junichi-nagatomo-6b1aa4183",
+    "https://sg.linkedin.com/in/otsuka-fumimori-514a0819",
+    "https://pe.linkedin.com/in/jos%C3%A9-sotelo-kunigami-5523991aa"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 臼杵鉄工開発事業協同組合",
+   "results": [
+    "https://www.facebook.com/media/set/?set=a.177060079034946.44057.144257855648502&type=3",
+    "https://www.facebook.com/shichoshitu/",
+    "https://www.facebook.com/zosentekko/videos/1420493640255079/",
+    "https://www.facebook.com/pages/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E6%89%80/217403845033892",
+    "https://www.facebook.com/sangyousokusinka.usuki.city/",
+    "https://www.facebook.com/media/set/?vanity&set=a.389036589192387",
+    "https://www.facebook.com/groups/japantokuteiginou/posts/1820554819188398/",
+    "https://www.facebook.com/gifucc/",
+    "https://www.facebook.com/groups/2331380300417020/posts/4672699182951775/",
+    "https://www.facebook.com/groups/2331380300417020/posts/3853190284902673/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 note 社長",
+   "results": [
+    "https://otit-oita.com/organization/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88/",
+    "https://www.gurutto-asia.com/detail/25141/index.html",
+    "https://gaisai-portal.techro.co.jp/institutions/institution-3675/",
+    "https://job.mynavi.jp/28/pc/search/corp273779/outline.html",
+    "http://familybiz-academy.jp/download/4548/file.pdf",
+    "https://note.com/aoki_sf/n/n998c1ae585d5",
+    "https://note.com/goodaction/n/nd7dc4bc128f5",
+    "https://ja.wikipedia.org/wiki/%E8%87%BC%E6%9D%B5%E9%80%A0%E8%88%B9%E6%89%80",
+    "https://usukiship.co.jp/history/",
+    "https://usukiship.co.jp/message-from-the-president/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "臼杵鉄工開発事業協同組合 X 投稿",
+   "results": [
+    "https://x.com/UTokyo_News/photo",
+    "https://monoque.jp/challenge/cat2/post-518/",
+    "https://www.instagram.com/p/DFwwX1Jvu_P/",
+    "https://www.youtube.com/watch?v=RqYWEpKzn0Q",
+    "https://news.ntv.co.jp/n/tos/category/society/tof587b7df31cc4e20bd0733dc8b520faa",
+    "https://tekkokai.jp/news/2026/91522/",
+    "https://shoryokuka.smrj.go.jp/assets/pdf/grant_adoption_ippan_03.pdf",
+    "http://twitter.com/onu_jp/statuses/5023077125595136",
+    "https://www.facebook.com/groups/trainphotogallery/posts/28257716037234843/",
+    "https://x.com/ishikawabread/status/2104417804695036114"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

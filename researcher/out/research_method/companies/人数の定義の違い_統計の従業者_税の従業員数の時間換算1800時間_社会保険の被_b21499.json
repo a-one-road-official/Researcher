@@ -8,40 +8,1006 @@
  ],
  "context": "手法・企業調査",
  "kind": "market",
- "researched_at": "2026-12-02T21:55:48.395553+00:00",
- "evidence": {},
+ "researched_at": "2026-12-05T08:31:28.711376+00:00",
+ "evidence": {
+  "実例": [
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツについて ５６",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 被用者保険適用拡大の広報（好事例を踏まえた新たな広報コンテンツ）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツ（労働者向けチラシ） ５８",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツ（労働者向けショート動画）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツ（人事労務管理者向け手引き）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、従来の自営業者に近い、自律した働き方を行っているケースについては、被用者",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "業員として従事することによる企業活動の活性化などの好事例を、業所管省庁の協力を得て積極的に集約するとと",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "もに、これらの好事例や具体的なメリットを労働者や事業主が実感できるような広報コンテンツやその活用法につ",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "週40時間で複数事業所に勤務した場合の被用者保険の適用事例",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "事例１ 事例２",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "事例３ 事例４",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "等について、その施行の状況等を勘案しつつ検討を加え、必要があると認めるときは、その結果に基づいて所要の措置を講ずるもの",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フォームワーカーや研修医の教育と労働の境界など、現行基準をそのまま使えないケースが出てきているのではないかという意見も",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "考えないと意図しない結果となりかねないという意見があった",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第２条 健康保険制度については、これが医療保険制度の基本をなすものであることにかんがみ、＜ C ＞の進展、疾病構造の変化、社会経済情勢の変化等に対応し、その他の医療保険制度及び＜ D ＞並びにこれらに密接に関連する制度と併せてその在り方に関して＜ E ＞検討が加えられ、その結果に基づき、医療保険の運営の効率化、給付の内容及び費用の負担の適正化並びに国民が受ける医療の質の向上を総合的に図りつつ、実施されなければならない",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、①の配偶者、子がいれば、②以下は遺族厚生年金を受けることができる遺族にはなりません",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・例えば、労働者の死亡の当時、その収入によって生計を維持していた遺族として、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "→ 労働基準法では、例えば、係長に労務管理についての権限があれば、その権限の範囲で係長は労働基準法の使用者（責任主体）となります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "※厚生労働省「平成31年就労条件総合調査」結果の概況をもとに作成しました",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ですので、例えば、家族手当の有無や額によって基本手当の日額は変わります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、67歳で障害基礎年金の受給権取得後に、繰下げの申し出をした場合、繰下げの増額率はどうなる？",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、教育を行う場所や資料の提供などの措置です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "令和2年7月7日に、「毎月勤労統計調査 令和2年5月分結果速報」が厚生労働省から公表されました",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全国健康保険協会の理事長は全国健康保険協会の業績について事業年度ごとに評価を行い、当該評価の結果を遅滞なく、厚生労働大臣に対して通知するとともに、これを公表しなければならない",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "は、評価を行ったときは、遅滞なく、協会に対し、当該評価の結果を通知するとともに、これを公表しなければならない",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、令和2年6月1日に資格取得し、同月20日退職、21日資格喪失の場合は、6月は1か月の被保険者期間としてカウントされます",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、働く期間や時間が短い人、公務員など他の制度で失業等について保護が受けられる人は、雇用保険の被保険者の適用は除外されます",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、給付基礎日額が1万円の場合",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（注） 「労働力調査結果」（総務省統計局）の「",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、「非自発的な離職」は、景気後退等による企業活動の停滞に伴う解雇なども含まれるため、完全失業率が横ばいであっても、「非自発的な離職」が完全失業者に占める割合が上昇している状況は、生産活動にあたって必要な労働力を充足できていないとは評価しがたい",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "まず、1970年代前半の状況については、1950年代から長期にわたる高度経済成長期の末期にあり、労働省（1973）が「景気が急速に上昇したため労働力需要が急増し」た結果、求人が大幅に増加し、「労働力需給は、過去にないひっ迫を示した」",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このため、総労働時間については、女性はおおむね1990年と同程度である一方、男性が大きく減少する結果となっている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この結果は、我が国の人口が減少していく中にあって、社会の活力を維持していくためには、社会全体で労働生産性や労働参加率の上昇に向けた取組を進めていくことが必要となることを示唆している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、平成30年版労働経済白書（厚生労働省 2018）において、「「労働経済の分析」の70年間の歩みについて」と題して、労働経済白書の歴史やトピックの変遷等を紹介している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、多くの人に忌避されるような特性の仕事に従事する労働者を集めるには、他の仕事よりも高い賃金を導入（正の賃金プレミアムを付与）する必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "、例えば黒田・山本（2013）は、こうした考え方に立って、ワーク・ライフ・バランス施策と賃金の関係に着目し、フレックスタイム制度を利用している男性従業員では、最大で９％程度の負の賃金プレミアムが検出されることを指摘している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このように、本コラムでの分析はあくまで様々な仮定を置いた上での推計であり、その結果は相当の留保を持ってみる必要があり、またその解釈にあたっても、こうした限界を十分踏まえる必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "中小企業においては、これまでの縁故による採用に代わって、ハローワーク等の求人で補おうとした結果、2010年代以降の人手不足の局面においては、ハローワークでの求人がより大きく増加した可能性が考えられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "すなわち、労働参加率が高い25～54歳人口は地方において25年間で大きく減少した一方で、2013年度以降の経済規模の拡大が全国的に生じた結果、2010年代以降においては、地方における労働力需給の引き締まりが生じたものと考えられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "以上から、2013年から2019年にかけての地方における雇用を取り巻く環境をみると、①人口が減少する中にあっても、地方も含めて全国的な経済規模の拡大と、②それに伴う労働力需要の増加がみられ、この結果、③多様な労働参加が進み、就業者数は地方においてもおおむね増加し、④失業率は大きく低下する等、雇用情勢は大きく改善したことが確認できる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "労働者の多様性が反映された結果、重視した条件も多様になり、応募にあたって条件をより厳しく吟味している可能性が示唆される",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その結果生産性を考慮してもなお、欠員率の上昇は賃金増加率に対して有意なプラスの影響を及ぼすことを確認している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、賃金が高いほど、就業希望者が増加し、結果として欠員率が下がるといった関係も存在している可能性があり、逆の因果関係が存在する可能性に留意する必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "から推計結果をみると、最小二乗法では有意ではあるものの係数が小さかった欠員率は、操作変数による推計結果",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "① 個人で役務を提供している者を「労働者である」と推定した上で、それに異論がある場合には使用者に反証を求める方式（米国カル",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "⚫ 諸外国の状況も踏まえつつ、推定方式の検討や、労働者性判断のチェックシート作成など、わかりやすいものにしていくことが必要と",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "⚫ 推定方式の意義の一つが、立証責任の適正な分配であり、現在は、労働者性の立証責任は労働者側にあるが、推定方式で企業側に立証",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "⚫ 推定方式をどのレベルで行うのか、裁判規範にまで踏み込むのか、監督官による行政上の判断基準なのか、一般労働者が自分の立ち",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、定期的にその時点の長期的な財政調整の見通しを作成し、給付水準の調整の必要の有無などを検証すること（財政検証）も平成16年の改正で導入された制度です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（２）は、これまでの人口推計などをもとに、2023年時点から消費水準や高齢者の労働参加率が現在と変わらないものと仮定して試算",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "こうした考え方は、補償賃金仮説として知られており",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このため、本コラムでは、過去の研究を踏まえつつ、多くの仮定を置いた上で、フルタイム・パートタイム労働者の労働生産性の比率を推計する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "推計した比率により、フルタイム・パートタイム労働者の賃金総額を比較し、フルタイム労働者の賃金プレミアムを試算する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "これらの仮定に基づき、総務省・経済産業省「経済センサス-活動調査」（2012年、2016年）の事業所別のデータを用いてフルタイム・パートタイム労働者の生産性の比率と支払われた総賃金額の比率と比較することで、フルタイム労働者の賃金プレミアムσを推計した",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このように、本コラムでの分析はあくまで様々な仮定を置いた上での推計であり、その結果は相当の留保を持ってみる必要があり、またその解釈にあたっても、こうした限界を十分踏まえる必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "これらを産業別・職業別に推計することで、人手不足の分野と程度を定量的に示すことができる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このように、求人と求職の力関係（バーゲニングパワー）は変化し得るものであるため、マッチング効率性とバーゲニングパワーを同時に推計し、その変化を確認する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "において、ハローワークのマッチング効率性とバーゲニングパワーを推計",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同じ推計方法で、2018～2021年について、ハローワークと有料職業紹介所（民間）におけるマッチング効率性とバーゲニングパワーの推計",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "高い賃金が欠員率を引き下げ得る効果を除いた効果のみを推計するため、操作変数法を用いて、欠員率の高まりが賃金上昇に及ぼす影響を分析する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ここでは、欠員率と賃金の間に逆の因果関係や測定できない要素が存在すると考えられる場合に、欠員率と相関があって賃金と相関がない「ある変数」（操作変数）から、欠員率が賃金に影響する部分を推計する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "から推計結果をみると、最小二乗法では有意ではあるものの係数が小さかった欠員率は、操作変数による推計結果",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一方で、生産性上昇率の係数をみると、最小二乗法で推計したときよりも小さくなっており、単に賃金上昇率を欠員率と生産性上昇率で推計するだけでは、生産性の効果を過大評価している可能性があることが分かる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国立社会保障・人口問題研究所が公表している「将来人口推計」（令和５年推計）による",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "「労働力調査特別調査」と「労働力調査（詳細集計）」とでは、調査方法、調査月等が相違することから、時系列比較には注意を要する",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "令和2年4月11日以降の法改正は反映されていませんので、ご注意ください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全部又は一部」ではなく、「一部」なので注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 「適用事業所」と「適用事業所以外」で要件が違うので、注意",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（ただし、60歳未満に限りますので注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「翌年の6月30日までの1年間用いる」が誤りです",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（注意）有期事業の場合は端数処理の方法が異なります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "有期事業についての特別加入期間を全期間で端数処理しますので、注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "選任は「努力義務」であることにも注意しましょう",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "繰上げ支給の老齢基礎年金を請求した場合、「寡婦年金は支給停止」、「寡婦年金とどちらか選択」はどちらも間違いです",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "認定決定された印紙保険料の追徴金は、印紙ではなく現金で納付しなければならないことにも注意しましょう",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ので、注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "注意1について",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "注意2について",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「長時間労働者に対する面接指導」の事後措置、「新技術・新商品等の研究開発業務に就く労働者に対する面接指導」の事後措置と、項目が違いますので注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "かつ期間中に使用する労働者数が常態として30人未満」の部分が誤りです",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "かながわ統計ch（神奈川県庁統計センター）青木公認会計士事務所 - 経営者と従業員の数字に対する考え方の違い。...酒田市役所 - 【国の基幹統計 経済センサスでわかること③山形県で一番...独立起業した人の年商（売上）と年収（所得・利益）は、「個人事業主...弥生株式会社 - 「弥生給与 Next」新機能リリース (9/3分) 従業員ごと... Mar 1, 2026 · (2)毎月勤労統計調査地方調査月報（令和7年12月分速 報） 調査産業計・事業所規模5人以上で、きまって支給す る給与は、29万5千754円（前年同月比2.8％増）、所 定外労働時間は、10.1時間（同4.8％減）、常用労働者 数は、312万7千人（同0.8％増）でした。 Mar 16, 2026 · 経営者は、時間単価で考え、従業員は、コストの額そのもので考える。 例えば、2時間の作業時間削減、コスト1万円増の提案、",
+    "url": "https://www.facebook.com/kanagawa.tokei.ch/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "• 公的年金の負担と給付の構造（世帯類型との関係） ３９",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 公的年金被保険者数の推移（男女別） ３５",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「労働者及び事業主が同額の負担をすることは、統計上から見て決して労働者の利益を害ずるもので無い",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、他方で、保険統計データの蓄積が",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "不十分であるといった説明が行われていること(内務省,1935,232-233頁)を踏まえれば、この統計数理上の理由は、や",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "以上をまとめると、事業主負担の労使折半の理由としては、統計数理上の理由もさることながら、立案者らは、労使",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金被保険者数 の 推 移 （ 男 女 別 ）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（出典）「令和４年 公的年金加入状況等調査」",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金の負担と給付の構造（世帯類型との関係）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "４ 公的年金シミュ",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "審査請求をした日から＜ C ＞以内に決定がないときは、審査請求人は、社会保険審査官が審査請求を棄却したものとみなすことができる",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "審査請求をした日から＜ F ＞以内に決定がないときは、審査請求人は、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "② ①の審査請求をした日から＜ G ＞以内に決定がないときは、審査請求人は、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "）について、社会保険審査官に対して審査請求をした場合において、審査請求をした日から2か月以内に決定がないときは、審査請求人は、社会保険審査官が審査請求を棄却したものとみなすことができる",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/17/dl/data.pdf",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/19/dl/gaikyou.pdf",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://www.stat.go.jp/data/roudou/sokuhou/nen/ft/pdf/index.pdf",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "R2.7.8 選択式の練習／厚生労働省の統計調査",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本日は、「厚生労働省の統計調査」です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "労働時間の実態を知る上で有効な統計調査は、事業所を対象として行われている＜ A ＞である",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この調査は、統計法に基づいて行われる＜ B ＞であり、調査対象となった事業所に対して報告の義務を課しており、報告の拒否や虚偽報告について罰則が設けられている",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "① 労働力調査 ② 毎月勤労統計調査 ③ 就労条件総合調査",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "基幹統計調査は、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国の行政機関が作成する統計のうち総務大臣が指定する特に重要な統計",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 国の行政機関が行う統計調査は、「基幹統計調査」と「一般統計調査」に分けられている",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "、この状況を判断するにあたっては、一般に、「有効求人倍率」や「完全失業率」が用いられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「有効求人倍率」とは、ハローワークで受け付けた「求人数」と求職を申し込んだ「求職者数」の比率",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "１を上回れば、企業が提出した「求人数」の総数が、登録された「求職者数」の総数を超えており、求職者一人に対して一つ以上の仕事の募集がある状態を示している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「有効求人倍率」は、求人の総数が求職の総数を上回っている（有効求人倍率が１を超えている）状況が人手不足の状態を表すが、ハローワークを経由したものに限られること等から、「完全失業率」も併せて確認する必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同図（１）により、有効求人倍率の推移をみると、おおむね1970年代前半、1980年代後半～1990年代前半、2000年代後半、2010年代半ば以降の４期間において、有効求人倍率が１倍を超えている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同図（２）により、完全失業率の推移についてみると、経年的に上昇傾向にあるものの、有効求人倍率とはおおむね逆の動きをしており、1970年代前半、1980年代後半～1990年代前半は１％ポイント程度、2010年代後半は２％ポイント強、それぞれ前後の期間に比べて低くなっている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同期間は1990年代後半以降続いた雇用環境の悪化の直後であり、2008年にリーマンショックが起こると、有効求人倍率や完全失業率、非自発的な離職割合等の雇用指標は軒並み悪化しており、2000年代後半の雇用情勢の改善は短期間だったことがうかがえる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "まず、1970年代前半の状況については、1950年代から長期にわたる高度経済成長期の末期にあり、労働省（1973）が「景気が急速に上昇したため労働力需要が急増し」た結果、求人が大幅に増加し、「労働力需給は、過去にないひっ迫を示した」",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、同図（２）は、1970年以降の有効求人数の前年比をみたものであるが、1973年の有効求人数は前年よりも約40％も増加している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同図（１）（２）を併せてみれば、極めて高い経済成長率が労働力需要を短期間に強力に喚起し、求人の大幅な増加をもたらし、これが労働力需給の引き締まりにつながったものと考えられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（１）の有効求人倍率や、",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "でみたように、1993～2005年まで13年にわたり有効求人倍率は１倍を割り、2002年の完全失業率は調査開始以来過去最高の5.4％を記録するなど、2000年代後半の一時期を除いて、2010年代に至るまで雇用情勢は長期にわたり厳しい状況が続いた",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（１）が示すように、感染症による影響を受ける前の2019年には、有効求人倍率は1.60倍と、1980年代後半から1990年代前半までのバブル期最高水準の1.40倍を超えた",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "これまでみたように2010年代には、経済の好転やサービス産業化の一層の進展により、企業の人手不足感は高まり、有効求人倍率は１倍を大きく超えて上昇、失業率は３％を下回る水準まで低下した",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "有効求人倍率や失業率、雇用人員判断D.I.が示す人手不足感ほど、中小企業における欠員率が高まっていない背景には何があるだろうか",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "• 公的年金の負担と給付の構造（世帯類型との関係） ３９",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 全世代型社会保障構築会議 報告書（令和４年12月16日）（抜粋） ８",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 全世代型社会保障構築を目指す改革の道筋（改革工程）について",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全世代型社会保障構築会議 報告書（令和４年 12 月 16 日 ） （ 抜 粋 ）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "そのうえで、上記以外の、「労働者性」が認められないフリーランス・ギグワーカーに関しては、新しい類型の",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全 世 代 型 社 会 保 障 構 築 を 目 指 す 改 革 の 道 筋 （ 改 革 工 程 ） に つ い て",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 上記以外の「労働者性」が認められないフリーランス・ギグワーカーに関しては、新しい類型の検討も含めて、被用者保",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "新型コロナウイルス感染症の影響やデジタル技術等の進展により、企業を取り巻く環境や働く人の意識が変化し、働く人の働き",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、研究会判断基準の専門家によるアップデートを検討し、行政の通達・指針等で示していく方法が現実的では",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(1) 見直しの手順をフローチャートで示す等",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金の負担と給付の構造（世帯類型との関係）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "○ 賃金水準（１人あたり）が同じであれば、どの世帯類型でも一人当たりの年金額は同じ",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "うにしていく必要があり、また、世帯類型等に応じ、合理的な給付の調整を行う必要がある",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「労働力調査特別調査」と「労働力調査（詳細集計）」とでは、調査方法、調査月等が相違することから、時系列比較には注意を要する",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "て、インフォグラフィクスを活用しつつ、スマートフォンで確認しやすいよう、１分間の縦型ショート動画をを新た",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（注意）有期事業の場合は端数処理の方法が異なります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "イ 使用者との間の書面その他の厚生労働省令で定める方法による＜ A ＞に基づき＜ B ＞が明確に定められていること",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "当分の間、次の各号のいずれにも該当する者は、個人型年金運用指図者にあっては個人型記録関連運営管理機関に、個人型年金運用指図者以外の者にあっては国民年金基金連合会に、それぞれ脱退一時金の支給を請求することができる",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "④最後に企業型年金加入者又は個人型年金加入者の資格を喪失した日から起算して ＜ D ＞を経過していないこと",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "個人型年金の脱退一時金の支給の請求は、個人型年金運用指図者にあっては厚生労働大臣に、個人型年金運用指図者以外の者にあっては国民年金基金連合会に、それぞれ行うものとする",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "企業型年金及び確定給付企業年金を実施していない厚生年金適用事業所の事業主であって、その使用する第１号厚生年金被保険者の数が＜ C ＞人以下のものをいう",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 個人型確定拠出年金（iDeCo）に加入している従業員の掛金に追加して、掛金を拠出できる（中小事業主が掛金が拠出されることに同意した者が対象）",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全部又は一部を行わないことができる）という方法をとっています",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（一人親方等、海外派遣者も同じ方法です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ですので、この場合は、労働者に対する保険給付の支給制限を行う方法はとらず、事業主から費用を徴収する方法をとります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "対象労働者の健康管理時間を把握することと把握方法",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "厚生労働省令で定める方法 → 次に掲げる事項を明らかにした書面に対象労働者の署名を受け、当該書面の交付を受ける方法(当該対象労働者が希望した場合にあっては、当該書面に記載すべき事項を記録した電磁的記録の提供を受ける方法)とする",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "確定給付企業年金には、「規約型」と「基金型」があります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "受給権者が「子のある配偶者」か「子」であるかで、年金の額の計算方法が変わります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "確定拠出年金法の改正により、平成29年1月から60歳未満の第4号厚生年金被保険者（企業型年金等対象者を除く",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一方で、同図（２）により、経済環境や雇用情勢の改善がみられ始めた2013年度から、新型コロナウイルス感染症の拡大前である2019年度までの都道府県別ＧＤＰの増加率をみると、バラつきはありつつも全国的に経済規模の拡大が生じている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "と同じ方法でハローワークと有料職業紹介事業所における2018年度と2021年度の各労働市場のマッチング効率性の分布を示している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同じ推計方法で、2018～2021年について、ハローワークと有料職業紹介所（民間）におけるマッチング効率性とバーゲニングパワーの推計",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "他の計算方法については、厚生労働省（2023）のコラム２－１参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "試算は、以下の手順で行っている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "森川（2017）は、生産性が賃金に見合っているかを分析する手法として、１．企業の生産・付加価値を被説明変数とした生産関数の推計によって類型別の労働者の限界生産性を推計するものと、２．別途計測した全要素生産性（ＴＦＰ）を被説明変数として、労働者構成比でＴＦＰを説明するという形での分析するものの二つがあると整理している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "試算方法等は付注２を参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "マッチング効率性の試算方法等については付注３を参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "推計方法等については、付注３を参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.gov-online.go.jp/article/202209/entry-10068.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ascent-sr.jp/blog-employee-count.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
@@ -49,12 +1015,17 @@
     "method": "http"
    },
    {
+    "url": "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei28-1_2_3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://kyuyo-romu-hikaku.com/blog/shakaihoken-kigyoukibo-yoken-schedule",
+    "url": "https://sharoushi.kakomonn.com/questions/96556",
     "status": "ok",
     "method": "http"
    },
@@ -64,9 +1035,24 @@
     "method": "http"
    },
    {
-    "url": "https://sharoushi-kakomon.com/q/r2020-s3/3b.html",
+    "url": "https://www.office-nsr.jp/news_contents_9303.html",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.labormanagement.jp/news_contents_9062.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nri-social.co.jp/haken/faq/index.php?sid=391218&lang=ja&action=show&cat=8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/12500000/001771640.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.mhlw.go.jp/content/11601000/001159861.pdf",
@@ -74,82 +1060,77 @@
     "method": "pdf"
    },
    {
-    "url": "https://biz.moneyforward.com/payroll/basic/57460/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kaiketsu-j.com/compliance/5849/",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/pageL07_20200515.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://legacy.ne.jp/legacy-cloud/tax_practice/064-chihouzei-bunkatsukijyun-jitsumu-keisanmiss/",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.intmath.com/help/problem-solver.php",
+    "url": "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei29-1_2_3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://calculator-online.net/word-problem-solver/",
+    "url": "https://www.mhlw.go.jp/content/10700000/000769364.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.symbolab.com/solver/word-problems-calculator",
+    "url": "https://www.soumu.go.jp/main_content/000928642.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://studynavi.leosense.co.jp/kakomon/sharoshi/2020/57",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sharoushi.kakomonn.com/questions/31207",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.401.html",
+    "url": "https://asset.smbcc-businessclub.jp/asset/172_netpress2246_jvuCdrVHk3_20230130.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://articles.alperlaw.com/florida-asset-protection/florida-homestead-law/spousal-consent-and-rights/",
+    "url": "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://bridgelegal.org/florida-homestead-law-spousal-rights-legal-implications/",
+    "url": "https://www.soumu.go.jp/main_content/000495533.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://vertexlegal.org/florida-homestead-law-spousal-rights-legal-implications/",
+    "url": "https://www.stat.go.jp/data/roudou/pdf/definit.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.leg.state.fl.us/STATUTES/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.7025.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://thelegalguide.org/florida-homestead-law-spousal-rights-legal-implications/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://peopleforce.io/hr-glossary/full-time-equivalent",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.indeed.com/hire/c/info/full-time-equivalent",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.compono.com/hr-glossary/revenue-per-employee",
-    "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.aihr.com/blog/fte-vs-headcount/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.employee-monitoring.net/blog/what-is-headcount",
     "status": "ok",
     "method": "http"
    },
@@ -159,9 +1140,24 @@
     "method": "http"
    },
    {
-    "url": "https://productive.io/blog/revenue-per-employee/",
+    "url": "https://www.compono.com/hr-glossary/revenue-per-employee",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.outsourceaccelerator.com/glossary/headcount-to-revenue-ratio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salary.com/resources/hr-glossary/fte-vs-headcount-meaning-differences-and-calculation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kanagawa.tokei.ch/",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -169,233 +1165,1224 @@
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 site:note.com",
    "results": [
-    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
-    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
-    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
-    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
-    "https://ascent-sr.jp/blog-employee-count.html",
-    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
-    "https://biz.moneyforward.com/payroll/basic/57460/",
-    "https://www.kaiketsu-j.com/compliance/5849/",
-    "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
-    "https://www.yellowpages.com/hinckley-oh/flight-trampoline-park"
+    "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
+    "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei28-1_2_3.pdf",
+    "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
+    "https://sharoushi.kakomonn.com/questions/96556",
+    "https://www.zeiken.co.jp/zeimuqa/article/202005/QA2020050401.php",
+    "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei29-1_2_3.pdf",
+    "http://www.syarogo-itonao.jp/15666561585188",
+    "https://www.mhlw.go.jp/content/12500000/001771640.pdf",
+    "https://note.com/yongshu/n/n614279bb5346"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 note",
    "results": [
-    "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
+    "https://www.office-nsr.jp/news_contents_9303.html",
+    "https://www.labormanagement.jp/news_contents_9062.html",
+    "https://www.nri-social.co.jp/haken/faq/index.php?sid=391218&lang=ja&action=show&cat=8",
+    "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
     "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
-    "https://kyuyo-romu-hikaku.com/blog/shakaihoken-kigyoukibo-yoken-schedule",
-    "https://www.zeiken.co.jp/zeimuqa/article/202005/QA2020050401.php",
-    "https://sharoushi-kakomon.com/q/r2020-s3/3b.html",
+    "https://www.mhlw.go.jp/content/12500000/001771640.pdf",
     "https://www.mhlw.go.jp/content/11601000/001159861.pdf",
-    "https://sharosi.j-tatsujin.com/archives/25517",
-    "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260402/02_siryou2.pdf",
-    "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/material/zaiseia20231101/01.pdf",
-    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440"
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/pageL07_20200515.html",
+    "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "https://note.com/nice_oxalis920/n/n7bca172d4fe3"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 やり方",
    "results": [
-    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
-    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
-    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
-    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
-    "https://ascent-sr.jp/blog-employee-count.html",
-    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
-    "https://biz.moneyforward.com/payroll/basic/57460/",
-    "https://www.kaiketsu-j.com/compliance/5849/",
-    "https://legacy.ne.jp/legacy-cloud/tax_practice/064-chihouzei-bunkatsukijyun-jitsumu-keisanmiss/",
-    "https://www.intmath.com/help/problem-solver.php"
+    "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
+    "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei28-1_2_3.pdf",
+    "http://www.syarogo-itonao.jp/15666561585188",
+    "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei29-1_2_3.pdf",
+    "https://www.mhlw.go.jp/content/12500000/001771640.pdf",
+    "https://www.mhlw.go.jp/content/11601000/001159861.pdf",
+    "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "https://www.mhlw.go.jp/content/10700000/000769364.pdf",
+    "https://note.com/nice_oxalis920/n/n7bca172d4fe3"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 29
+   "n_hits": 16
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 事例",
    "results": [
-    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
-    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
-    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
-    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
-    "https://ascent-sr.jp/blog-employee-count.html",
-    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
-    "https://biz.moneyforward.com/payroll/basic/57460/",
-    "https://www.kaiketsu-j.com/compliance/5849/",
-    "https://legacy.ne.jp/legacy-cloud/tax_practice/064-chihouzei-bunkatsukijyun-jitsumu-keisanmiss/",
-    "http://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0732/Sections/0732.401.html"
+    "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
+    "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
+    "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei28-1_2_3.pdf",
+    "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "http://www.syarogo-itonao.jp/15666561585188",
+    "https://www.zeiken.co.jp/zeimuqa/article/202005/QA2020050401.php",
+    "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei29-1_2_3.pdf",
+    "https://studynavi.leosense.co.jp/kakomon/sharoshi/2020/57",
+    "https://sharoushi.kakomonn.com/questions/31207",
+    "https://note.com/nice_oxalis920/n/n7bca172d4fe3"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison",
    "results": [
-    "https://peopleforce.io/hr-glossary/full-time-equivalent",
-    "https://www.indeed.com/hire/c/info/full-time-equivalent",
-    "https://www.compono.com/hr-glossary/revenue-per-employee",
     "https://www.aihr.com/blog/fte-vs-headcount/",
+    "https://www.employee-monitoring.net/blog/what-is-headcount",
     "https://www.hivedesk.com/glossary/headcount",
-    "https://productive.io/blog/revenue-per-employee/",
-    "https://www.irs.gov/newsroom/small-business-health-care-tax-credit-questions-and-answers-determining-ftes-and-average-annual-wages",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4947240/",
-    "https://www.wallstreetprep.com/knowledge/fte-full-time-equivalent/",
-    "https://en.wikipedia.org/wiki/HeadCount"
+    "https://www.compono.com/hr-glossary/revenue-per-employee",
+    "https://www.youtube.com/shorts/hJG5PPZFCXA",
+    "https://www.outsourceaccelerator.com/glossary/headcount-to-revenue-ratio/",
+    "https://www.salary.com/resources/hr-glossary/fte-vs-headcount-meaning-differences-and-calculation",
+    "https://people-analytics.kit.com/posts/headcount-vs-fte-why-organizations-keep-getting-workforce-metrics-wrong",
+    "https://www.convequity.com/revenue-per-employee-vs-head-count-growth-analysis/",
+    "https://en.wikipedia.org/wiki/Full-time_equivalent"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 14
   },
   {
    "query": "site:note.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
    "results": [
-    "https://note.com/konkon4192/n/nc04b0ed3a10f",
     "https://note.com/bearcapital/n/n4f3d135558b3",
-    "https://note.com/ocaml/n/na588eab9a296"
+    "https://note.com/xoperation/n/n93109494872d",
+    "https://note.com/ocaml/n/na588eab9a296",
+    "https://note.com/sharoushisignal/n/nc1a19db9d182",
+    "https://note.com/nice_oxalis920/n/n7bca172d4fe3",
+    "https://note.com/ogawa_tech/n/nbbd7ee45487e",
+    "https://note.com/toaru_/n/n99badf3f9aaa",
+    "https://note.com/sharoushisignal/n/neacc987f5ee0",
+    "https://note.com/mousoubiz/n/n6274d803ce0a",
+    "https://note.com/asagaya106/n/n7857b8a4fdf1"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 3
+   "n_hits": 10
   },
   {
    "query": "site:x.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/fm_suisinkyo/status/2039220716113993898",
+    "https://x.com/seki0018/status/2102721152745680916",
+    "https://x.com/ishiwatahiroshi/status/2040684349394502027",
+    "https://x.com/subsidy_jp/status/2107003040662466966",
+    "https://x.com/NEWMAN_DAI/status/2033460439045091626",
+    "https://x.com/LOVEuxi/status/2126829987991048593",
+    "https://x.com/mayu_suzu8/status/2046230587736997927"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
    "results": [
-    "https://en.wikipedia.org/wiki/Digital_marketing",
-    "https://neilpatel.com/digital-marketing/",
-    "https://blog.hubspot.com/marketing/what-is-digital-marketing",
-    "https://www.forbes.com/advisor/business/what-is-digital-marketing/",
-    "https://www.geeksforgeeks.org/blogs/what-is-digital-marketing/",
-    "https://www.coursera.org/articles/digital-marketing",
-    "https://www.investopedia.com/terms/d/digital-marketing.asp",
-    "https://www.forbes.com/advisor/business/digital-marketing-strategy/",
-    "https://business.adobe.com/blog/basics/digital-marketing",
-    "https://www.simplilearn.com/tutorials/digital-marketing-tutorial/what-is-digital-marketing"
+    "https://in.linkedin.com/in/vikasmittal",
+    "https://jp.linkedin.com/posts/株式会社hrマネジメント_36協定-労務管理-従業員数数え方-activity-7396093957618769920--HkI",
+    "https://jp.linkedin.com/posts/航-中山-660b26304_従業員数の開示についてご相談を受けることがあります-開示済みの有価証券報告書-activity-7488367763875602435-vwYc",
+    "https://www.linkedin.com/jobs/数学的確率と統計的確率-違い-jobs",
+    "https://www.linkedin.com/posts/yoichirotakehora_割合-比率-確率-の違い-毎年このお話は面白い-ここから記述統計-activity-6900613640228102144--uSe",
+    "https://jp.linkedin.com/pulse/difference-between-perks-benefits-get-ahead-by-linkedin-news?tl=ja",
+    "https://jp.linkedin.com/pulse/bayesian-statistics-vs-frequentist-understanding-key-mohammad-arshad?tl=ja"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方",
    "results": [
-    "https://www.wbay.com/",
-    "https://www.wbay.com/politics/election-results/",
-    "https://www.wbay.com/page/featured-links/",
-    "https://www.wbay.com/livestream/weather/",
-    "https://www.wbay.com/weather/",
-    "https://www.wbay.com/news/small-towns/",
-    "https://www.wbay.com/weather/radar/",
-    "https://www.wbay.com/news/",
-    "https://www.wbay.com/about-us/meet-the-team/",
-    "https://www.wbay.com/page/gas-tracker/"
+    "https://www.facebook.com/motokokuzei/posts/混乱しがちな従業者の数の判定法人住民税法人事業税の分割基準と法人住民税の均等割の計算で細かいところが変わりますこの点先日の月刊税務ｑａ２０２０年５月号にまとめら/2803356233125330/",
+    "https://www.facebook.com/moneyforward.jp/posts/1514908895191453/",
+    "https://www.facebook.com/kanagawa.tokei.ch/",
+    "https://www.facebook.com/QingMuGongRenHuiJiShishuiLiShiShiWuSuo/posts/経営者と従業員の数字に対する考え方の違い経営者は時間単価で考え従業員はコストの額そのもので考える例えば2時間の作業時間削減コスト1万円増の提案売上の時間単価が2/1511068780626950/",
+    "https://www.facebook.com/sakatacity/posts/国の基幹統計-経済センサスでわかること③山形県で一番従業者数の多い業種経済センサス-活動調査は総務省と経済産業省が実施する統計調査で令和8年5年ぶりの実施が決ま/1384152953740777/",
+    "https://www.facebook.com/kayano55/videos/独立起業した人の年商売上と年収所得利益は個人事業主のままでいるか会社を設立して法人化しているかによって数字の定義や実態が大きく異なります公的な統計データに基づく/980333678470506/",
+    "https://www.facebook.com/photo.php/?fbid=1097565649152646"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 note 社長",
    "results": [
+    "https://www.office-nsr.jp/news_contents_9303.html",
+    "https://www.labormanagement.jp/news_contents_9062.html",
+    "https://www.nri-social.co.jp/haken/faq/index.php?sid=391218&lang=ja&action=show&cat=8",
+    "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "https://www.mhlw.go.jp/content/12500000/001771640.pdf",
     "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
-    "https://sr-shain.com/work/%E3%80%90%E7%A4%BE%E5%8A%B4%E5%A3%AB%E3%81%8C%E8%A7%A3%E8%AA%AC%E3%80%9151%E4%BA%BA%E6%9C%AA%E6%BA%80%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%82%E8%A6%81%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81/",
-    "https://sharosi.j-tatsujin.com/archives/25517",
-    "https://kyuyo-romu-hikaku.com/blog/shakaihoken-kigyoukibo-yoken-schedule",
-    "https://sharoushi-kakomon.com/q/r2020-s3/3b.html",
-    "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260402/02_siryou2.pdf",
-    "https://s-roumu.com/",
-    "https://www.sv-web.jp/information/",
-    "https://www.zeiken.co.jp/zeimuqa/article/202005/QA2020050401.php",
-    "https://www.eltiogrill.com/menu"
+    "https://www.mhlw.go.jp/content/11601000/001159861.pdf",
+    "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/pageL07_20200515.html",
+    "https://www.soumu.go.jp/main_content/000928642.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:google",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 37
+   "n_hits": 16
   },
   {
    "query": "人数の定義の違い（統計の従業者・税の従業員数の時間換算1800時間・社会保険の被保険者・求人の社員数）と1人あたりの比べ方 X 投稿",
    "results": [
-    "https://www.gov-online.go.jp/article/202209/entry-10068.html",
-    "https://www.mhlw.go.jp/tekiyoukakudai/jugyouin/taisho/",
-    "https://www.nenkin.go.jp/oshirase/topics/2021/0219.files/guidebook_jigyounushi.pdf",
-    "https://www.tax.metro.tokyo.lg.jp/documents/d/tax/houjin_bunkatu",
-    "https://ascent-sr.jp/blog-employee-count.html",
-    "https://www.city.kyoto.lg.jp/gyozai/page/0000173244.html",
-    "https://biz.moneyforward.com/payroll/basic/57460/",
-    "https://www.kaiketsu-j.com/compliance/5849/",
-    "https://www.hrc-j.com/glossarys/social-insurance-company-size-requirement/",
-    "https://www.amazon.com/amazonprime"
+    "https://www.roumu.yokohama/news_contents_9303.html",
+    "https://www.labormanagement.jp/news_contents_9062.html",
+    "https://www.nri-social.co.jp/haken/faq/index.php?sid=391218&lang=ja&action=show&cat=8",
+    "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "https://www.gender.go.jp/kaigi/senmon/eikyou/siryo/pdf/ei28-1_2_3.pdf",
+    "https://www.mhlw.go.jp/wp/hakusyo/roudou/24/dl/24-1.pdf",
+    "https://www.mhlw.go.jp/content/12500000/001771640.pdf",
+    "https://www.mhlw.go.jp/content/11601000/001159861.pdf",
+    "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "https://www.stat.go.jp/data/roudou/pdf/definit.pdf"
    ],
    "engines": [
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "headcount definitions full-time equivalent persons engaged statistics vs payroll employees revenue per employee comparison site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/updated-pt-2-interview-unusual-people-analytics-expert-rosenow-ezu0e",
-    "https://www.linkedin.com/top-content/technology/tech-industry-trends/attrition-trends-in-it-industry/",
-    "https://www.linkedin.com/in/marcussjoseph",
-    "https://www.linkedin.com/pulse/how-hire-your-first-employee-philippines-2025-guide-connie-mdxoc",
+    "https://www.linkedin.com/posts/haytham-abdelrahman-mba-pmp-rmp-a0b554225_understanding-fte-vs-headcount-when-it-activity-7375071289155321856-Ndpr",
+    "https://www.linkedin.com/posts/bakulu-bwenge-lucien-b0048035_headcount-vs-fte-what-are-the-differences-activity-7504915552923140096-VgeE",
+    "https://www.linkedin.com/pulse/headcount-vs-fte-why-workforce-metrics-keep-getting-up-tskhay-phd-b9tec",
+    "https://www.linkedin.com/pulse/hr-analytics-headcount-fte-jonne-poutiainen",
+    "https://www.linkedin.com/pulse/hr-controlling-management-part-1-what-headcount-fte-yusuf-8klie",
+    "https://www.linkedin.com/posts/bouchernicolas_6-kpis-for-headcount-analysis-1-headcount-activity-6985739310599712769-ERS5",
+    "https://www.linkedin.com/posts/aihr-analytics_fte-headcount-same-thing-right-not-activity-7394652820001640448-To6J",
+    "https://www.linkedin.com/top-content/retail-merchandising/retail-performance-metrics/revenue-per-employee-statistics/",
     "https://www.linkedin.com/pulse/definitive-guide-people-operations-metrics-indicators-enrique-rubio-r4xgc",
-    "https://www.linkedin.com/posts/yuvaraja-hr-compliance_allahabadhighcourt-contractlabour-equalpayforequalwork-activity-7517196369829367810-N_Jb",
-    "https://www.linkedin.com/top-content/recruitment-hr/human-resources-management/employee-productivity-improvement/",
-    "https://www.linkedin.com/posts/sstruan_here-are-my-3-options-to-consider-when-asked-activity-7374457116776099841-Ild0",
-    "https://www.linkedin.com/pulse/oracle-license-models-itam-professionals-redresscompliancellc-jdq4f",
-    "https://www.linkedin.com/in/michaelmshim"
+    "https://www.linkedin.com/pulse/updated-pt-2-interview-unusual-people-analytics-expert-rosenow-ezu0e"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 10
   }
  ],
- "missing": {
-  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
-  "実例": "記載なし（読んだ30頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツについて ５６",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 被用者保険適用拡大の広報（好事例を踏まえた新たな広報コンテンツ）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツ（労働者向けチラシ） ５８",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツ（労働者向けショート動画）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 好事例を踏まえた新たな広報コンテンツ（人事労務管理者向け手引き）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、従来の自営業者に近い、自律した働き方を行っているケースについては、被用者",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "業員として従事することによる企業活動の活性化などの好事例を、業所管省庁の協力を得て積極的に集約するとと",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "もに、これらの好事例や具体的なメリットを労働者や事業主が実感できるような広報コンテンツやその活用法につ",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "週40時間で複数事業所に勤務した場合の被用者保険の適用事例",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "事例１ 事例２",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "事例３ 事例４",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "等について、その施行の状況等を勘案しつつ検討を加え、必要があると認めるときは、その結果に基づいて所要の措置を講ずるもの",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "フォームワーカーや研修医の教育と労働の境界など、現行基準をそのまま使えないケースが出てきているのではないかという意見も",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "考えないと意図しない結果となりかねないという意見があった",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "第２条 健康保険制度については、これが医療保険制度の基本をなすものであることにかんがみ、＜ C ＞の進展、疾病構造の変化、社会経済情勢の変化等に対応し、その他の医療保険制度及び＜ D ＞並びにこれらに密接に関連する制度と併せてその在り方に関して＜ E ＞検討が加えられ、その結果に基づき、医療保険の運営の効率化、給付の内容及び費用の負担の適正化並びに国民が受ける医療の質の向上を総合的に図りつつ、実施されなければならない",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、①の配偶者、子がいれば、②以下は遺族厚生年金を受けることができる遺族にはなりません",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・例えば、労働者の死亡の当時、その収入によって生計を維持していた遺族として、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "→ 労働基準法では、例えば、係長に労務管理についての権限があれば、その権限の範囲で係長は労働基準法の使用者（責任主体）となります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "※厚生労働省「平成31年就労条件総合調査」結果の概況をもとに作成しました",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ですので、例えば、家族手当の有無や額によって基本手当の日額は変わります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、67歳で障害基礎年金の受給権取得後に、繰下げの申し出をした場合、繰下げの増額率はどうなる？",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、教育を行う場所や資料の提供などの措置です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "令和2年7月7日に、「毎月勤労統計調査 令和2年5月分結果速報」が厚生労働省から公表されました",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全国健康保険協会の理事長は全国健康保険協会の業績について事業年度ごとに評価を行い、当該評価の結果を遅滞なく、厚生労働大臣に対して通知するとともに、これを公表しなければならない",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "は、評価を行ったときは、遅滞なく、協会に対し、当該評価の結果を通知するとともに、これを公表しなければならない",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、令和2年6月1日に資格取得し、同月20日退職、21日資格喪失の場合は、6月は1か月の被保険者期間としてカウントされます",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、働く期間や時間が短い人、公務員など他の制度で失業等について保護が受けられる人は、雇用保険の被保険者の適用は除外されます",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、給付基礎日額が1万円の場合",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（注） 「労働力調査結果」（総務省統計局）の「",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、「非自発的な離職」は、景気後退等による企業活動の停滞に伴う解雇なども含まれるため、完全失業率が横ばいであっても、「非自発的な離職」が完全失業者に占める割合が上昇している状況は、生産活動にあたって必要な労働力を充足できていないとは評価しがたい",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "まず、1970年代前半の状況については、1950年代から長期にわたる高度経済成長期の末期にあり、労働省（1973）が「景気が急速に上昇したため労働力需要が急増し」た結果、求人が大幅に増加し、「労働力需給は、過去にないひっ迫を示した」",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このため、総労働時間については、女性はおおむね1990年と同程度である一方、男性が大きく減少する結果となっている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この結果は、我が国の人口が減少していく中にあって、社会の活力を維持していくためには、社会全体で労働生産性や労働参加率の上昇に向けた取組を進めていくことが必要となることを示唆している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、平成30年版労働経済白書（厚生労働省 2018）において、「「労働経済の分析」の70年間の歩みについて」と題して、労働経済白書の歴史やトピックの変遷等を紹介している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "例えば、多くの人に忌避されるような特性の仕事に従事する労働者を集めるには、他の仕事よりも高い賃金を導入（正の賃金プレミアムを付与）する必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "、例えば黒田・山本（2013）は、こうした考え方に立って、ワーク・ライフ・バランス施策と賃金の関係に着目し、フレックスタイム制度を利用している男性従業員では、最大で９％程度の負の賃金プレミアムが検出されることを指摘している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このように、本コラムでの分析はあくまで様々な仮定を置いた上での推計であり、その結果は相当の留保を持ってみる必要があり、またその解釈にあたっても、こうした限界を十分踏まえる必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "中小企業においては、これまでの縁故による採用に代わって、ハローワーク等の求人で補おうとした結果、2010年代以降の人手不足の局面においては、ハローワークでの求人がより大きく増加した可能性が考えられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "すなわち、労働参加率が高い25～54歳人口は地方において25年間で大きく減少した一方で、2013年度以降の経済規模の拡大が全国的に生じた結果、2010年代以降においては、地方における労働力需給の引き締まりが生じたものと考えられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "以上から、2013年から2019年にかけての地方における雇用を取り巻く環境をみると、①人口が減少する中にあっても、地方も含めて全国的な経済規模の拡大と、②それに伴う労働力需要の増加がみられ、この結果、③多様な労働参加が進み、就業者数は地方においてもおおむね増加し、④失業率は大きく低下する等、雇用情勢は大きく改善したことが確認できる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "労働者の多様性が反映された結果、重視した条件も多様になり、応募にあたって条件をより厳しく吟味している可能性が示唆される",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "その結果生産性を考慮してもなお、欠員率の上昇は賃金増加率に対して有意なプラスの影響を及ぼすことを確認している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、賃金が高いほど、就業希望者が増加し、結果として欠員率が下がるといった関係も存在している可能性があり、逆の因果関係が存在する可能性に留意する必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "から推計結果をみると、最小二乗法では有意ではあるものの係数が小さかった欠員率は、操作変数による推計結果",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "① 個人で役務を提供している者を「労働者である」と推定した上で、それに異論がある場合には使用者に反証を求める方式（米国カル",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "⚫ 諸外国の状況も踏まえつつ、推定方式の検討や、労働者性判断のチェックシート作成など、わかりやすいものにしていくことが必要と",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "⚫ 推定方式の意義の一つが、立証責任の適正な分配であり、現在は、労働者性の立証責任は労働者側にあるが、推定方式で企業側に立証",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "⚫ 推定方式をどのレベルで行うのか、裁判規範にまで踏み込むのか、監督官による行政上の判断基準なのか、一般労働者が自分の立ち",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、定期的にその時点の長期的な財政調整の見通しを作成し、給付水準の調整の必要の有無などを検証すること（財政検証）も平成16年の改正で導入された制度です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（２）は、これまでの人口推計などをもとに、2023年時点から消費水準や高齢者の労働参加率が現在と変わらないものと仮定して試算",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "こうした考え方は、補償賃金仮説として知られており",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このため、本コラムでは、過去の研究を踏まえつつ、多くの仮定を置いた上で、フルタイム・パートタイム労働者の労働生産性の比率を推計する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "推計した比率により、フルタイム・パートタイム労働者の賃金総額を比較し、フルタイム労働者の賃金プレミアムを試算する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "これらの仮定に基づき、総務省・経済産業省「経済センサス-活動調査」（2012年、2016年）の事業所別のデータを用いてフルタイム・パートタイム労働者の生産性の比率と支払われた総賃金額の比率と比較することで、フルタイム労働者の賃金プレミアムσを推計した",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このように、本コラムでの分析はあくまで様々な仮定を置いた上での推計であり、その結果は相当の留保を持ってみる必要があり、またその解釈にあたっても、こうした限界を十分踏まえる必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "これらを産業別・職業別に推計することで、人手不足の分野と程度を定量的に示すことができる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "このように、求人と求職の力関係（バーゲニングパワー）は変化し得るものであるため、マッチング効率性とバーゲニングパワーを同時に推計し、その変化を確認する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "において、ハローワークのマッチング効率性とバーゲニングパワーを推計",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同じ推計方法で、2018～2021年について、ハローワークと有料職業紹介所（民間）におけるマッチング効率性とバーゲニングパワーの推計",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "高い賃金が欠員率を引き下げ得る効果を除いた効果のみを推計するため、操作変数法を用いて、欠員率の高まりが賃金上昇に及ぼす影響を分析する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ここでは、欠員率と賃金の間に逆の因果関係や測定できない要素が存在すると考えられる場合に、欠員率と相関があって賃金と相関がない「ある変数」（操作変数）から、欠員率が賃金に影響する部分を推計する",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "から推計結果をみると、最小二乗法では有意ではあるものの係数が小さかった欠員率は、操作変数による推計結果",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一方で、生産性上昇率の係数をみると、最小二乗法で推計したときよりも小さくなっており、単に賃金上昇率を欠員率と生産性上昇率で推計するだけでは、生産性の効果を過大評価している可能性があることが分かる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国立社会保障・人口問題研究所が公表している「将来人口推計」（令和５年推計）による",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "「労働力調査特別調査」と「労働力調査（詳細集計）」とでは、調査方法、調査月等が相違することから、時系列比較には注意を要する",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "令和2年4月11日以降の法改正は反映されていませんので、ご注意ください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全部又は一部」ではなく、「一部」なので注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 「適用事業所」と「適用事業所以外」で要件が違うので、注意",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（ただし、60歳未満に限りますので注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「翌年の6月30日までの1年間用いる」が誤りです",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（注意）有期事業の場合は端数処理の方法が異なります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "有期事業についての特別加入期間を全期間で端数処理しますので、注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "選任は「努力義務」であることにも注意しましょう",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "繰上げ支給の老齢基礎年金を請求した場合、「寡婦年金は支給停止」、「寡婦年金とどちらか選択」はどちらも間違いです",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "認定決定された印紙保険料の追徴金は、印紙ではなく現金で納付しなければならないことにも注意しましょう",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ので、注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "注意1について",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "注意2について",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「長時間労働者に対する面接指導」の事後措置、「新技術・新商品等の研究開発業務に就く労働者に対する面接指導」の事後措置と、項目が違いますので注意してください",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "かつ期間中に使用する労働者数が常態として30人未満」の部分が誤りです",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "かながわ統計ch（神奈川県庁統計センター）青木公認会計士事務所 - 経営者と従業員の数字に対する考え方の違い。...酒田市役所 - 【国の基幹統計 経済センサスでわかること③山形県で一番...独立起業した人の年商（売上）と年収（所得・利益）は、「個人事業主...弥生株式会社 - 「弥生給与 Next」新機能リリース (9/3分) 従業員ごと... Mar 1, 2026 · (2)毎月勤労統計調査地方調査月報（令和7年12月分速 報） 調査産業計・事業所規模5人以上で、きまって支給す る給与は、29万5千754円（前年同月比2.8％増）、所 定外労働時間は、10.1時間（同4.8％減）、常用労働者 数は、312万7千人（同0.8％増）でした。 Mar 16, 2026 · 経営者は、時間単価で考え、従業員は、コストの額そのもので考える。 例えば、2時間の作業時間削減、コスト1万円増の提案、",
+    "url": "https://www.facebook.com/kanagawa.tokei.ch/",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "• 公的年金の負担と給付の構造（世帯類型との関係） ３９",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 公的年金被保険者数の推移（男女別） ３５",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金については、働き方に中立的な年金制度の構築等を目指して、今夏の財政検証の結果を踏まえ、2024年末",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「労働者及び事業主が同額の負担をすることは、統計上から見て決して労働者の利益を害ずるもので無い",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ただし、他方で、保険統計データの蓄積が",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "不十分であるといった説明が行われていること(内務省,1935,232-233頁)を踏まえれば、この統計数理上の理由は、や",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "以上をまとめると、事業主負担の労使折半の理由としては、統計数理上の理由もさることながら、立案者らは、労使",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金被保険者数 の 推 移 （ 男 女 別 ）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（出典）「令和４年 公的年金加入状況等調査」",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金の負担と給付の構造（世帯類型との関係）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "４ 公的年金シミュ",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "審査請求をした日から＜ C ＞以内に決定がないときは、審査請求人は、社会保険審査官が審査請求を棄却したものとみなすことができる",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "審査請求をした日から＜ F ＞以内に決定がないときは、審査請求人は、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "② ①の審査請求をした日から＜ G ＞以内に決定がないときは、審査請求人は、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "）について、社会保険審査官に対して審査請求をした場合において、審査請求をした日から2か月以内に決定がないときは、審査請求人は、社会保険審査官が審査請求を棄却したものとみなすことができる",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/17/dl/data.pdf",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/19/dl/gaikyou.pdf",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "https://www.stat.go.jp/data/roudou/sokuhou/nen/ft/pdf/index.pdf",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "R2.7.8 選択式の練習／厚生労働省の統計調査",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "本日は、「厚生労働省の統計調査」です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "労働時間の実態を知る上で有効な統計調査は、事業所を対象として行われている＜ A ＞である",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "この調査は、統計法に基づいて行われる＜ B ＞であり、調査対象となった事業所に対して報告の義務を課しており、報告の拒否や虚偽報告について罰則が設けられている",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "① 労働力調査 ② 毎月勤労統計調査 ③ 就労条件総合調査",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "基幹統計調査は、",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "国の行政機関が作成する統計のうち総務大臣が指定する特に重要な統計",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 国の行政機関が行う統計調査は、「基幹統計調査」と「一般統計調査」に分けられている",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "、この状況を判断するにあたっては、一般に、「有効求人倍率」や「完全失業率」が用いられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「有効求人倍率」とは、ハローワークで受け付けた「求人数」と求職を申し込んだ「求職者数」の比率",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "１を上回れば、企業が提出した「求人数」の総数が、登録された「求職者数」の総数を超えており、求職者一人に対して一つ以上の仕事の募集がある状態を示している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「有効求人倍率」は、求人の総数が求職の総数を上回っている（有効求人倍率が１を超えている）状況が人手不足の状態を表すが、ハローワークを経由したものに限られること等から、「完全失業率」も併せて確認する必要がある",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同図（１）により、有効求人倍率の推移をみると、おおむね1970年代前半、1980年代後半～1990年代前半、2000年代後半、2010年代半ば以降の４期間において、有効求人倍率が１倍を超えている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同図（２）により、完全失業率の推移についてみると、経年的に上昇傾向にあるものの、有効求人倍率とはおおむね逆の動きをしており、1970年代前半、1980年代後半～1990年代前半は１％ポイント程度、2010年代後半は２％ポイント強、それぞれ前後の期間に比べて低くなっている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同期間は1990年代後半以降続いた雇用環境の悪化の直後であり、2008年にリーマンショックが起こると、有効求人倍率や完全失業率、非自発的な離職割合等の雇用指標は軒並み悪化しており、2000年代後半の雇用情勢の改善は短期間だったことがうかがえる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "まず、1970年代前半の状況については、1950年代から長期にわたる高度経済成長期の末期にあり、労働省（1973）が「景気が急速に上昇したため労働力需要が急増し」た結果、求人が大幅に増加し、「労働力需給は、過去にないひっ迫を示した」",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、同図（２）は、1970年以降の有効求人数の前年比をみたものであるが、1973年の有効求人数は前年よりも約40％も増加している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同図（１）（２）を併せてみれば、極めて高い経済成長率が労働力需要を短期間に強力に喚起し、求人の大幅な増加をもたらし、これが労働力需給の引き締まりにつながったものと考えられる",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（１）の有効求人倍率や、",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "でみたように、1993～2005年まで13年にわたり有効求人倍率は１倍を割り、2002年の完全失業率は調査開始以来過去最高の5.4％を記録するなど、2000年代後半の一時期を除いて、2010年代に至るまで雇用情勢は長期にわたり厳しい状況が続いた",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（１）が示すように、感染症による影響を受ける前の2019年には、有効求人倍率は1.60倍と、1980年代後半から1990年代前半までのバブル期最高水準の1.40倍を超えた",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "これまでみたように2010年代には、経済の好転やサービス産業化の一層の進展により、企業の人手不足感は高まり、有効求人倍率は１倍を大きく超えて上昇、失業率は３％を下回る水準まで低下した",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "有効求人倍率や失業率、雇用人員判断D.I.が示す人手不足感ほど、中小企業における欠員率が高まっていない背景には何があるだろうか",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "• 公的年金の負担と給付の構造（世帯類型との関係） ３９",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 全世代型社会保障構築会議 報告書（令和４年12月16日）（抜粋） ８",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "• 全世代型社会保障構築を目指す改革の道筋（改革工程）について",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全世代型社会保障構築会議 報告書（令和４年 12 月 16 日 ） （ 抜 粋 ）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "そのうえで、上記以外の、「労働者性」が認められないフリーランス・ギグワーカーに関しては、新しい類型の",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全 世 代 型 社 会 保 障 構 築 を 目 指 す 改 革 の 道 筋 （ 改 革 工 程 ） に つ い て",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 上記以外の「労働者性」が認められないフリーランス・ギグワーカーに関しては、新しい類型の検討も含めて、被用者保",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "新型コロナウイルス感染症の影響やデジタル技術等の進展により、企業を取り巻く環境や働く人の意識が変化し、働く人の働き",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "また、研究会判断基準の専門家によるアップデートを検討し、行政の通達・指針等で示していく方法が現実的では",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "(1) 見直しの手順をフローチャートで示す等",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "公的年金の負担と給付の構造（世帯類型との関係）",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "○ 賃金水準（１人あたり）が同じであれば、どの世帯類型でも一人当たりの年金額は同じ",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "うにしていく必要があり、また、世帯類型等に応じ、合理的な給付の調整を行う必要がある",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "「労働力調査特別調査」と「労働力調査（詳細集計）」とでは、調査方法、調査月等が相違することから、時系列比較には注意を要する",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "て、インフォグラフィクスを活用しつつ、スマートフォンで確認しやすいよう、１分間の縦型ショート動画をを新た",
+    "url": "https://www.mhlw.go.jp/content/12401000/001429992.pdf?ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（注意）有期事業の場合は端数処理の方法が異なります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "イ 使用者との間の書面その他の厚生労働省令で定める方法による＜ A ＞に基づき＜ B ＞が明確に定められていること",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "当分の間、次の各号のいずれにも該当する者は、個人型年金運用指図者にあっては個人型記録関連運営管理機関に、個人型年金運用指図者以外の者にあっては国民年金基金連合会に、それぞれ脱退一時金の支給を請求することができる",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "④最後に企業型年金加入者又は個人型年金加入者の資格を喪失した日から起算して ＜ D ＞を経過していないこと",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "個人型年金の脱退一時金の支給の請求は、個人型年金運用指図者にあっては厚生労働大臣に、個人型年金運用指図者以外の者にあっては国民年金基金連合会に、それぞれ行うものとする",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "企業型年金及び確定給付企業年金を実施していない厚生年金適用事業所の事業主であって、その使用する第１号厚生年金被保険者の数が＜ C ＞人以下のものをいう",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "・ 個人型確定拠出年金（iDeCo）に加入している従業員の掛金に追加して、掛金を拠出できる（中小事業主が掛金が拠出されることに同意した者が対象）",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "全部又は一部を行わないことができる）という方法をとっています",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "（一人親方等、海外派遣者も同じ方法です",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "ですので、この場合は、労働者に対する保険給付の支給制限を行う方法はとらず、事業主から費用を徴収する方法をとります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "対象労働者の健康管理時間を把握することと把握方法",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "厚生労働省令で定める方法 → 次に掲げる事項を明らかにした書面に対象労働者の署名を受け、当該書面の交付を受ける方法(当該対象労働者が希望した場合にあっては、当該書面に記載すべき事項を記録した電磁的記録の提供を受ける方法)とする",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "確定給付企業年金には、「規約型」と「基金型」があります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "受給権者が「子のある配偶者」か「子」であるかで、年金の額の計算方法が変わります",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "確定拠出年金法の改正により、平成29年1月から60歳未満の第4号厚生年金被保険者（企業型年金等対象者を除く",
+    "url": "http://www.syarogo-itonao.jp/15666561585188",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "一方で、同図（２）により、経済環境や雇用情勢の改善がみられ始めた2013年度から、新型コロナウイルス感染症の拡大前である2019年度までの都道府県別ＧＤＰの増加率をみると、バラつきはありつつも全国的に経済規模の拡大が生じている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "と同じ方法でハローワークと有料職業紹介事業所における2018年度と2021年度の各労働市場のマッチング効率性の分布を示している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "同じ推計方法で、2018～2021年について、ハローワークと有料職業紹介所（民間）におけるマッチング効率性とバーゲニングパワーの推計",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "他の計算方法については、厚生労働省（2023）のコラム２－１参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "試算は、以下の手順で行っている",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "森川（2017）は、生産性が賃金に見合っているかを分析する手法として、１．企業の生産・付加価値を被説明変数とした生産関数の推計によって類型別の労働者の限界生産性を推計するものと、２．別途計測した全要素生産性（ＴＦＰ）を被説明変数として、労働者構成比でＴＦＰを説明するという形での分析するものの二つがあると整理している",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "試算方法等は付注２を参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "マッチング効率性の試算方法等については付注３を参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   },
+   {
+    "quote": "推計方法等については、付注３を参照",
+    "url": "https://www.mhlw.go.jp/stf/wp/hakusyo/roudou/24/2-1.html",
+    "pass": 3,
+    "first_seen": "2026-12-05"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T12:01:54.418255+00:00"
 }

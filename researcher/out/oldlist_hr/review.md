@@ -3831,6 +3831,11 @@
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
 
+## ECOCA INDUSTRY (FAIR FRIEND GROUP)（https://www.ecoca.com/）
+- 「FFG acquired professional machine tool manufacturers DSK in Korea、IMAS in Italy、SNK and Nisshin in Japan.」（https://www.ffg-tw.com/en/history/）
+- 「Invested in Japan TAKEUCHI Co., Ltd., Songying Machinery Industry Co., Ltd., and Jiude Electronics Co., Ltd.」（https://www.ffg-tw.com/en/history/）
+- 「FEELER-TAKAMAZ is a joint venture between FEELER and Japan TAKAMAZ and TOYOTA TSUSHO to establish a company in China, the main products are lathes and other machine tools.」（https://www.ffg-tw.com/en/history/）
+
 ## FFG DMC（https://www.dmcmt.com/）
 - 「Start OEM for TAKAMAZ（Japan）」（http://ffg-dmc.com/eng/company/history.html）
 - 「Start OEM for KIRA（Japan）」（http://ffg-dmc.com/eng/company/history.html）
@@ -4155,6 +4160,11 @@
 - 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
 - 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
 
+## KREUZ CO.,LTD.（）
+- 「Japan Machine Tool Builders’ Association」（https://www.kreuz.jp/en/）
+- 「Japan Cutting & Wear-resistant Tool Association」（https://www.kreuz.jp/en/）
+- 「We will be exhibiting at Mechatronics Technology Japan (MECT 2023).」（https://www.kreuz.jp/en/company/）
+
 ## RENISHAW K.K.（https://www.renishaw.com/）
 - 「Renishawは工作機械のための最初オン機械超音波厚さの測定の調査を導入します | Metalworking 日本」（https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99）
 - 「日本のCNC製造向けロボットマシンテンディングの導入」（https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99）
@@ -4163,6 +4173,16 @@
 - 「2139-15, Kaminaoe, Hikawa-cho, Izumo city, Shimane, 699-0624 Japan」（https://segtec.jp/english/contents/about.html）
 - 「12-8-302, Nishinakajima-5, Yodogawa, Osaka, 532-0011 Japan」（https://segtec.jp/english/contents/about.html）
 - 「43-5-702, Minamiurawa-3, Minamiku, Saitama, 3360017 Japan」（https://segtec.jp/english/contents/about.html）
+
+## SHIZUOKA MACHINE TOOL CO., LTD.（）
+- 「SHIZUOKA MACHINE TOOL CO., LTD. | Japan Machine Tool Builders' Association」（https://www.jmtba.or.jp/english/memberlists/shizuoka-machine-tool-co-ltd/）
+- 「Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan」（https://www.jmtba.or.jp/english/memberlists/shizuoka-machine-tool-co-ltd/）
+- 「SHIZUOKA MACHINE TOOL CO.,LTD. Japan, SHIZUOKA | Info-clipper.com」（https://www.info-clipper.com/en/company/japan/shizuoka-machine-tool-coltd.jpdbf9n5m.html）
+
+## EMAG（http://www.emag.com）
+- 「We actively show at exhibitions and events both in Japan and overseas, and propose new products and a varied lineup of profitable machines.」（https://www.takamaz.co.jp/en/productother/other1/）
+- 「日本企業が長年にわたって技術を蓄積し、中国企業が国産化を進めている領域でもある」（https://note.com/china_case/n/nae21f33e23bb）
+- 「is a global manufacturer of CNC lathes, machining centres and integrated production systems serving the automotive, aerospace and wider industrial sectors. With approximately 3,500 employees and operations in more than 30 countries, the company relies on resilient digital infrastructure to support t」（https://www.obrela.com/resources/case-studies/emag-case-study）
 
 ## LICON MT（http://www.licon.com）
 - 「大量生産工場で日本の職人が輝く理由｜魂を込める製造プロセス」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）

@@ -8,8 +8,238 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-12-02T22:07:17.575825+00:00",
+ "researched_at": "2026-12-05T08:37:42.730773+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Meta-analysis of effect estimates",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "—A statistical technique used to synthesize results when study effect estimates and their variances are available, yielding a quantitative summary of results",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "—The combination of a point estimate (such as a mean difference, risk ratio or proportion) and a measure of its precision (such as a confidence/credible interval) for a particular outcome",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Present results for main outcomes, preferably indicating the number of included studies and participants for each. If meta-analysis was done, report the summary estimate and confidence/credible interval. If comparing groups, indicate the direction of the effect (that is, which group is favoured)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Furthermore, authors need to interpret effect estimates in relation to whether the effect is of importance to decision makers. For a particular outcome and effect measure, this requires specification of thresholds (or ranges) used to interpret the size of effect (such as minimally important difference; ranges for no/trivial, small, moderate, and large effects).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "transforming effect estimates (such as converting standardised mean differences to odds ratios",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The principal graphical method for meta-analysis is the forest plot, which displays the effect estimates and confidence intervals of each study and often the summary estimate.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Similar to tabulation, ordering the studies in the forest plot based on study characteristics (such as by size of the effect estimate, year of publication, study weight, or overall risk of bias) rather than alphabetically (as is often done) can reveal patterns in the data.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Other graphs that aim to display information about the magnitude or direction of effects might be considered when a forest plot cannot be used due to incompletely reported effect estimates (such as no measure of precision reported).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Various statistical methods are available to synthesise results, the most common of which is meta-analysis of effect estimates (see",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "). Meta-analysis is used to synthesise effect estimates across studies, yielding a summary estimate. Different meta-analysis models are available, with the random-effects and fixed-effect models being in widespread use. Model choice can importantly affect the summary estimate and its confidence interval; hence the rationale for the selected model should be provided (see",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Meta-analysis is a statistical technique used to synthesise results when study effect estimates and their variances are available, yielding a quantitative summary of results.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The method facilitates interpretation that would otherwise be difficult to achieve if, for example, a narrative summary of each result was presented, particularly as the number of studies increases. Furthermore, meta-analysis increases the chance of detecting a clinically important effect as statistically significant, if it exists, and increases the precision of the estimated effect.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The summary estimate is a weighted average of the study effect estimates, where the study weights are determined primarily by the meta-analysis model. The two most common meta-analysis models are the “fixed-effect” and “random-effects” models.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年の紙の出版物の推定販売金額は前年比4.3％減の1兆2,360億円、電子出版市場は23.9％増の2,593億円：紙と電子を合算した出版市場は前年比0.2％増の1兆5,432億円",
+    "url": "https://current.ndl.go.jp/car/43342",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "There is a figure that the developers of PRISMA-S use to explain why the guideline was necessary, and it is worth sitting with. Estimates of search reproducibility in published systematic reviews range from",
+    "url": "https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses?",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ファベット学習 ABC の A」に相当し，ここで仮説",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検証のために必要な研究を見逃した場合，すでにそ",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "開発，検証，翻訳について報告している元の論文を",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "テストされ，検証されているが， SR またはその他",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "of grey literature influence estimates of intervention",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "3ヶ月かけて収集した200件の論文が、矛盾するデータや重複情報で整理不能に",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "医療分野では治療効果の評価に、教育現場では介入プログラムの検証に活用され、心理学領域ではメンタルヘルス介入の効果測定に応用されています",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RevMan Webを使用したデータ転送では、自動検証機能が入力エラーを72%削減します",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "データ整合性維持には、3段階検証プロセス（入力時・統合時・解析前）が有効です",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Review Managerを活用したデータ抽出では、自動検証機能が入力ミスを72%防止するという結果が報告されています",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "具体的な解析プロトコルでは、ノード間の一貫性検証に",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "特に匿名化処理では、3段階検証システム（自動処理・手動確認・第三者チェック）が個人情報漏洩リスクを82%低減します",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "測定値の不一致が生じた場合、3段階検証フロー（再測定・機器点検・専門家相談）を採用する機関では、データ廃棄率を56%削減しています",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "データ欠損：自動入力検証システムの導入（エラー率72%削減）",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "データ統合段階では、3段階検証プロセスが入力エラーを56%抑制します",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検索感度と特異度のバランスを最適化するため、予備検索で検索式の精度検証を行うことが重要です",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ExcelよりREDCapやCovidenceなどの専門ツールを使用し、κ係数0.8以上の相互検証が推奨されます",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses? Lancet. 2000;356(9237):1228–1231. doi: 10.1016/S0140-6736(00)02786-0.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "inclusion of grey literature influence estimates of",
+    "url": "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Report summary data and effect estimates for each study, including confidence intervals.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "Specify the methods used to assess risk of bias in the included studies",
@@ -511,236 +741,6 @@
    },
    {
     "quote": ", consider how your chosen tools handle bias documentation at scale.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Meta-analysis of effect estimates",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "—A statistical technique used to synthesize results when study effect estimates and their variances are available, yielding a quantitative summary of results",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "—The combination of a point estimate (such as a mean difference, risk ratio or proportion) and a measure of its precision (such as a confidence/credible interval) for a particular outcome",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Present results for main outcomes, preferably indicating the number of included studies and participants for each. If meta-analysis was done, report the summary estimate and confidence/credible interval. If comparing groups, indicate the direction of the effect (that is, which group is favoured)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Furthermore, authors need to interpret effect estimates in relation to whether the effect is of importance to decision makers. For a particular outcome and effect measure, this requires specification of thresholds (or ranges) used to interpret the size of effect (such as minimally important difference; ranges for no/trivial, small, moderate, and large effects).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "transforming effect estimates (such as converting standardised mean differences to odds ratios",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The principal graphical method for meta-analysis is the forest plot, which displays the effect estimates and confidence intervals of each study and often the summary estimate.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Similar to tabulation, ordering the studies in the forest plot based on study characteristics (such as by size of the effect estimate, year of publication, study weight, or overall risk of bias) rather than alphabetically (as is often done) can reveal patterns in the data.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Other graphs that aim to display information about the magnitude or direction of effects might be considered when a forest plot cannot be used due to incompletely reported effect estimates (such as no measure of precision reported).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Various statistical methods are available to synthesise results, the most common of which is meta-analysis of effect estimates (see",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "). Meta-analysis is used to synthesise effect estimates across studies, yielding a summary estimate. Different meta-analysis models are available, with the random-effects and fixed-effect models being in widespread use. Model choice can importantly affect the summary estimate and its confidence interval; hence the rationale for the selected model should be provided (see",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Meta-analysis is a statistical technique used to synthesise results when study effect estimates and their variances are available, yielding a quantitative summary of results.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The method facilitates interpretation that would otherwise be difficult to achieve if, for example, a narrative summary of each result was presented, particularly as the number of studies increases. Furthermore, meta-analysis increases the chance of detecting a clinically important effect as statistically significant, if it exists, and increases the precision of the estimated effect.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The summary estimate is a weighted average of the study effect estimates, where the study weights are determined primarily by the meta-analysis model. The two most common meta-analysis models are the “fixed-effect” and “random-effects” models.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2019年の紙の出版物の推定販売金額は前年比4.3％減の1兆2,360億円、電子出版市場は23.9％増の2,593億円：紙と電子を合算した出版市場は前年比0.2％増の1兆5,432億円",
-    "url": "https://current.ndl.go.jp/car/43342",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "There is a figure that the developers of PRISMA-S use to explain why the guideline was necessary, and it is worth sitting with. Estimates of search reproducibility in published systematic reviews range from",
-    "url": "https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses?",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ファベット学習 ABC の A」に相当し，ここで仮説",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検証のために必要な研究を見逃した場合，すでにそ",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "開発，検証，翻訳について報告している元の論文を",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "テストされ，検証されているが， SR またはその他",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "of grey literature influence estimates of intervention",
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "3ヶ月かけて収集した200件の論文が、矛盾するデータや重複情報で整理不能に",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "医療分野では治療効果の評価に、教育現場では介入プログラムの検証に活用され、心理学領域ではメンタルヘルス介入の効果測定に応用されています",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RevMan Webを使用したデータ転送では、自動検証機能が入力エラーを72%削減します",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "データ整合性維持には、3段階検証プロセス（入力時・統合時・解析前）が有効です",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Review Managerを活用したデータ抽出では、自動検証機能が入力ミスを72%防止するという結果が報告されています",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "具体的な解析プロトコルでは、ノード間の一貫性検証に",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "特に匿名化処理では、3段階検証システム（自動処理・手動確認・第三者チェック）が個人情報漏洩リスクを82%低減します",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "測定値の不一致が生じた場合、3段階検証フロー（再測定・機器点検・専門家相談）を採用する機関では、データ廃棄率を56%削減しています",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "データ欠損：自動入力検証システムの導入（エラー率72%削減）",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "データ統合段階では、3段階検証プロセスが入力エラーを56%抑制します",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検索感度と特異度のバランスを最適化するため、予備検索で検索式の精度検証を行うことが重要です",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ExcelよりREDCapやCovidenceなどの専門ツールを使用し、κ係数0.8以上の相互検証が推奨されます",
-    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses? Lancet. 2000;356(9237):1228–1231. doi: 10.1016/S0140-6736(00)02786-0.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "inclusion of grey literature influence estimates of",
-    "url": "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Report summary data and effect estimates for each study, including confidence intervals.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -2575,32 +2575,32 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/pingue7/n/n5efbc0a45ae5",
+    "url": "https://note.com/pingue7/n/neccf547aaaaf",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/mxe05064/n/n332de67c26ed",
+    "url": "https://note.com/pastel_yama/n/nab048e3b83c1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/pingue7/n/n850cb94c448a",
+    "url": "https://note.com/zenshin_inc/n/n8c21869f38b4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/pingue7/n/nae41be032da7",
+    "url": "https://note.com/rmondo/n/n16a818a20513",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/yama_note_365/n/ndc19c1175de8",
+    "url": "https://note.com/syufu_writer/n/n2c25a6cec509",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/reading_monkey/n/nbef88391935f?hl=en",
+    "url": "https://note.com/amlcftmukudori/n/nc1277b11e241",
     "status": "ok",
     "method": "http"
    },
@@ -2615,94 +2615,34 @@
     "method": "http"
    },
    {
-    "url": "https://sci-draw.com/ja/blog/how-to-make-a-prisma-flow-diagram",
+    "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.002283700580020194",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://i-datascience.com/2026/10/30/%E3%80%90%E5%8C%BB%E7%99%82%E7%B5%B1%E8%A8%88%E7%89%88%E3%80%91%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%A8prisma%E3%83%95%E3%83%AD%E3%83%BC%E5%9B%B3%EF%BC%9A%E9%99%A4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202102251954332041",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/platypus2000jp/n/n75690fbe3a00",
+    "url": "https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%EF%BD%9Cprisma%E6%BA%96%E6%8B%A0%E3%82%AC%E3%82%A4/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://docs.cloud.google.com/release-notes",
+    "url": "https://current.ndl.go.jp/car/43342",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://dialog-info.g-search.jp/2648",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://japan.editverse.com/rayyan-screening-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nan.ac/solutions/23743",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://library.shiga-u.ac.jp/drupal/node/1368",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://scidbase.nipr.ac.jp/modules/metadata/index.php?content_id=205",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://aist.repo.nii.ac.jp/records/2003489",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://docs.cloud.google.com/chronicle/docs/overview?hl=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.icmje.org/recommendations/translations/japanese_2014.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.sojitz-ti.com/ja/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.scsk.jp/case/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.microscope.healthcare.nikon.com/products/inverted-microscopes/eclipse-ti2-series",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.prisma-statement.org/prisma-search",
@@ -2710,19 +2650,29 @@
     "method": "http"
    },
    {
-    "url": "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
+    "url": "https://link.springer.com/article/10.1186/s13643-020-01542-z",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://thepublicationplan.com/2021/05/26/prisma-s-guidance-for-reporting-literature-search-methods-for-systematic-reviews-published/",
+    "url": "https://casrai.org/guides/searching-grey-literature-for-a-systematic-review",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://libraryguides.binghamton.edu/scopingreview/search",
+    "url": "https://equator-network.org/reporting-guidelines/prisma-s/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://qualitysafety.bmj.com/content/qhc/early/2023/12/30/bmjqs-2023-016295/DC2/embed/inline-supplementary-material-2.pdf?download=true",
+    "status": "http_403",
+    "method": "pdf"
    }
   ]
  },
@@ -2730,167 +2680,29 @@
   {
    "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） site:note.com",
    "results": [
-    "https://note.com/pingue7/n/n5efbc0a45ae5",
-    "https://note.com/mxe05064/n/n332de67c26ed",
-    "https://note.com/pingue7/n/n850cb94c448a",
-    "https://note.com/pingue7/n/nae41be032da7",
-    "https://note.com/yama_note_365/n/ndc19c1175de8",
-    "https://note.com/reading_monkey/n/nbef88391935f?hl=en",
-    "https://note.com/t_tokuwa/n/ne521b091bbed",
-    "https://note.com/shownet/n/nb334000c636c",
-    "https://note.com/shownet/n/n1f00110449bd",
-    "https://note.com/pingue7/n/n67ed0064b912"
+    "https://note.com/pingue7/n/neccf547aaaaf",
+    "https://note.com/pastel_yama/n/nab048e3b83c1",
+    "https://note.com/zenshin_inc/n/n8c21869f38b4",
+    "https://note.com/rmondo/n/n16a818a20513",
+    "https://note.com/syufu_writer/n/n2c25a6cec509",
+    "https://note.com/amlcftmukudori/n/nc1277b11e241",
+    "https://note.com/soloops_jp/n/nc0edf8cbb3af"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） note",
    "results": [
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "https://www.ggfwzs.net/articles/search-log/",
-    "https://sci-draw.com/ja/blog/how-to-make-a-prisma-flow-diagram",
-    "https://doi.org/10.15017/7183617",
-    "https://note.com/platypus2000jp/n/n75690fbe3a00",
-    "https://docs.cloud.google.com/release-notes",
-    "https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/137248",
-    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_function_claims/search",
-    "https://www.google.co.jp/index.html",
-    "https://search.yahoo.co.jp/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） やり方",
-   "results": [
-    "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "https://dialog-info.g-search.jp/2648",
-    "https://www.ggfwzs.net/articles/search-log/",
-    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://japan.editverse.com/rayyan-screening-guide/",
-    "https://sci-draw.com/ja/blog/how-to-make-a-prisma-flow-diagram",
-    "https://nan.ac/solutions/23743",
-    "https://library.shiga-u.ac.jp/drupal/node/1368",
-    "https://scidbase.nipr.ac.jp/modules/metadata/index.php?content_id=205",
-    "https://www.google.co.jp/index.html"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） 事例",
-   "results": [
-    "https://www.ggfwzs.net/articles/search-log/",
-    "https://aist.repo.nii.ac.jp/records/2003489",
-    "https://docs.cloud.google.com/chronicle/docs/overview?hl=ja",
-    "https://www.icmje.org/recommendations/translations/japanese_2014.pdf",
-    "https://www.sojitz-ti.com/ja/index.html",
-    "https://www.scsk.jp/case/index.html",
-    "https://www.microscope.healthcare.nikon.com/ja_JP/products/inverted-microscopes/eclipse-ti2-series",
-    "https://biz.kddi.com/content/column/smartwork/what-is-saas/",
-    "https://www.meganesuper.co.jp/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "PRISMA-S reporting literature search platform database limits grey literature personalization bias reproducible",
-   "results": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/",
-    "https://jmla.mlanet.org/ojs/jmla/article/view/962/1274",
-    "https://www.prisma-statement.org/prisma-search",
-    "https://pubrica.com/academy/systematic-review/grey-literature-systematic-reviews-prisma-2020-prisma-s/",
-    "https://thepublicationplan.com/2021/05/26/prisma-s-guidance-for-reporting-literature-search-methods-for-systematic-reviews-published/",
-    "https://libraryguides.binghamton.edu/scopingreview/search",
-    "https://uws-uk.libguides.com/c.php?g=710225&p=5308192",
-    "https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires",
-    "https://www.researchgate.net/publication/353383363_PRISMA-S_an_extension_to_the_PRISMA_statement_for_reporting_literature_searches_in_systematic_reviews",
-    "https://www.prisma.io/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
-  },
-  {
-   "query": "site:note.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
-   "results": [
-    "https://note.com/t_tokuwa/n/ne521b091bbed",
-    "https://note.com/jack4manastalk/n/n7fb41d9abf56",
-    "https://note.com/kagawatomo/n/n7dd4bd08ff0e",
-    "https://note.com/sifca/n/n72d108304671",
-    "https://note.com/om10cg72/n/n088000e56ba6",
-    "https://note.com/u_sn_notes/n/n562fa829b67c",
-    "https://note.com/rich_hyssop406/n/n6731ceb4dcb2",
-    "https://note.com/rami_engineer/n/n7c4d5473987c",
-    "https://note.com/atom_/n/n6ee37241f46f",
-    "https://note.com/scrummasudar/n/n7c9431c64042"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:x.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
-   "results": [
-    "https://x.com/KagawaTomo/status/2125350351595524227",
-    "https://x.com/daichi_web",
-    "https://www.google.co.jp/index.html",
-    "https://search.yahoo.co.jp/",
-    "https://websearch.excite.co.jp/",
-    "https://www.searchdesk.com/",
-    "https://search.yahoo.co.jp/+",
-    "https://jp.bing.com/?setlang=ja&cc=jp&cc=JP",
-    "https://www.google.com/?hl=ja"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:linkedin.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
-   "results": [
-    "https://jp.linkedin.com/in/whiteitc/en",
-    "https://www.searchdesk.com/",
-    "https://www.google.co.jp/index.html",
-    "https://search.yahoo.co.jp/",
-    "https://websearch.excite.co.jp/",
-    "https://search.yahoo.co.jp/+",
-    "https://jp.bing.com/?setlang=ja&cc=jp&cc=JP",
-    "https://www.google.com/?hl=ja"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "site:facebook.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
-   "results": [
-    "https://www.searchdesk.com/",
-    "https://www.google.co.jp/index.html",
-    "https://search.yahoo.co.jp/",
-    "https://websearch.excite.co.jp/",
-    "https://search.yahoo.co.jp/+",
-    "https://jp.bing.com/?setlang=ja&cc=jp&cc=JP",
-    "https://www.google.com/?hl=ja"
+    "https://webview.isho.jp/journal/detail/abs/10.11477/mf.002283700580020194",
+    "https://editverse.com/システマティックレビューの作成手順：prisma声明2020に/",
+    "https://i-datascience.com/2026/10/30/【医療統計版】スクリーニングとprismaフロー図：除/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202102251954332041",
+    "https://current.ndl.go.jp/car/43342"
    ],
    "engines": [
     "ddgs:google"
@@ -2898,97 +2710,158 @@
    "n_hits": 7
   },
   {
+   "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） やり方",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） 事例",
+   "results": [
+    "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://www.ggfwzs.net/articles/search-log/",
+    "https://webview.isho.jp/journal/detail/abs/10.11477/mf.002283700580020194",
+    "https://editverse.com/システマティックレビューの作成手順：prisma声明2020に/",
+    "https://editverse.com/システマティックレビューの書き方｜prisma準拠ガイ/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202102251954332041",
+    "https://current.ndl.go.jp/car/43342"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PRISMA-S reporting literature search platform database limits grey literature personalization bias reproducible",
+   "results": [
+    "https://www.prisma-statement.org/prisma-search",
+    "https://link.springer.com/article/10.1186/s13643-020-01542-z",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/",
+    "https://casrai.org/guides/searching-grey-literature-for-a-systematic-review",
+    "https://equator-network.org/reporting-guidelines/prisma-s/",
+    "https://qualitysafety.bmj.com/content/qhc/early/2023/12/30/bmjqs-2023-016295/DC2/embed/inline-supplementary-material-2.pdf?download=true",
+    "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
+   "results": [
+    "https://note.com/pingue7/n/neccf547aaaaf",
+    "https://note.com/pastel_yama/n/nab048e3b83c1",
+    "https://note.com/zenshin_inc/n/n8c21869f38b4",
+    "https://note.com/rmondo/n/n16a818a20513",
+    "https://note.com/syufu_writer/n/n2c25a6cec509",
+    "https://note.com/amlcftmukudori/n/nc1277b11e241",
+    "https://note.com/soloops_jp/n/nc0edf8cbb3af"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
+   "results": [
+    "https://x.com/pingue7/status/1569657276717498369",
+    "https://x.com/prisma",
+    "https://x.com/kasaikouhei/status/2057988264301363560",
+    "https://x.com/HAcademianote/status/2096946585330729397",
+    "https://x.com/usepapertrace/status/2056699842299371685",
+    "https://x.com/masa_ai_med/status/2109470243869643181",
+    "https://x.com/prof_LLM/status/2040792529881485395"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
+   "results": [
+    "https://www.linkedin.com/posts/rayyanapp_add-individual-databases-to-prisma-flowchart-activity-7108816712417861632-pGEO",
+    "https://jp.linkedin.com/pulse/how-use-mongodb-prisma-orm-build-flexible-arjuman-jesmin-oyxgc?tl=ja",
+    "https://jp.linkedin.com/pulse/how-prisma-makes-javascript-typescript-applications-sudhanshu-karn-wvutc?tl=ja",
+    "https://jp.linkedin.com/pulse/using-prisma-guidelines-strengthen-systematic-reviews-aderla-la3oc?tl=ja",
+    "https://www.linkedin.com/posts/義憲-齋藤-b1a6581aa_dx推進に向けて新たな情報セキュリティ-基盤を整備した三重県庁-ゼロトラストセキュリティ-activity-7156426765387657216-vVB-",
+    "https://jp.linkedin.com/posts/康和-曽根-942814102_議事録作成及び議事の蓄積におけるai活用-私がコンサルティングファームにアナリスト-activity-7521213062171762688-y_6V",
+    "https://jp.linkedin.com/in/ssentia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）",
+   "results": [
+    "https://www.facebook.com/SRworkshop/posts/系統的レビューにおける文献検索の報告のためのprisma声明の拡張版であるprisma-s-an-extension-to-the-prisma-stateme/3267849200108152/",
+    "https://www.facebook.com/Cochrane.jp/posts/系統的レビューの最新の報告ガイドラインprisma2020とprisma-sについて検索とフローチャートに関連した質問への回答がプレプリントで公開されていますh/3090267811251186/",
+    "https://www.facebook.com/rayyanapp/posts/rayyan-includes-a-fully-compliant-prisma-2020-flow-diagram-generator-with-a-cons/711262341058208/",
+    "https://www.facebook.com/Cochrane.jp/posts/系統的レビューの検索に関する報告ガイドラインであるprisma-sのウェビナーが来月開かれますご興味のある方はぜひご参加くださいhttpstcogbsjin3q/2953806691563966/",
+    "https://www.facebook.com/rina.kato.75470316/videos/エンジニアの仕事って何をしたかだけじゃなくてなぜそう判断したのかその時どんな意図や文脈があったのかを残すのが意外と難しいplaudなら記録した内容をaiで整理で/1785277386073312/",
+    "https://www.facebook.com/suzuki.kenichi.92/videos/行政のオープンデータから取り出した実データをapi経由でデータベースに取り出してきて保存してそれを実際の相関図的な動くモデルとして形にしてもらった-fable5/1117220077457656/",
+    "https://www.facebook.com/shogo.takeya.0711/videos/オーナーが現場に入るとオーナー自身でお店の成長完全に止めてます食を通じて社会課題の解決をという想いで実務に即したノウハウや再現性ある経営改善の事例を発信していま/1385316603816787/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） note 社長",
    "results": [
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "https://dialog-info.g-search.jp/2648",
+    "https://webview.isho.jp/journal/detail/abs/10.11477/mf.002283700580020194",
+    "https://cir.nii.ac.jp/crid/1010576118567891584",
+    "https://japan.editverse.com/prisma-systematic-review-reporting/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202102251954332041",
     "https://current.ndl.go.jp/car/43342",
-    "https://minds.jcqhc.or.jp/docs/methods/training-materials/basic/3_Minds_basic.pdf",
-    "https://note.com/pingue7/n/n5efbc0a45ae5",
-    "https://kenkyuukai.m3.com/journal/FilePreview_Journal.asp?path=sys%5Cjournal%5C20200918110521%2D4BEF4825C1B6B196355CB7F49AF71FE44A930BA56F256D192A0B5EAA08951FE7%2Epdf&sid=848&id=3500&sub_id=51719&cid=471",
-    "https://note.com/pingue7/n/n13a9ba0d96b3",
-    "https://rs.usaco.co.jp/product/endnote/tips/tips-09.html",
-    "https://www.editage.jp/insights/a-young-researchers-guide-to-a-systematic-review",
-    "https://www.google.co.jp/index.html"
+    "https://i-datascience.com/2026/10/31/【医療統計版】文献検索式：再現できる検索と重/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り） X 投稿",
    "results": [
+    "https://webview.isho.jp/journal/detail/abs/10.11477/mf.002283700580020194",
+    "https://i-datascience.com/2026/10/30/【医療統計版】スクリーニングとprismaフロー図：除/",
+    "https://editverse.com/システマティックレビューの書き方｜prisma準拠ガイ/",
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "https://www.ggfwzs.net/articles/search-log/",
-    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://scholar.google.co.jp/citations?user=pmq9ejIAAAAJ&hl=lv",
-    "https://www.paloaltonetworks.jp/",
-    "https://aist.repo.nii.ac.jp/records/2003489",
-    "https://docs.cloud.google.com/release-notes",
-    "https://researchmap.jp/midori_terashima/works/40911403",
-    "https://www.icmje.org/recommendations/translations/japanese_2014.pdf",
-    "https://www.google.co.jp/index.html"
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202102251954332041",
+    "https://current.ndl.go.jp/car/43342",
+    "https://i-datascience.com/2026/10/31/【医療統計版】文献検索式：再現できる検索と重/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "PRISMA-S reporting literature search platform database limits grey literature personalization bias reproducible site:linkedin.com",
    "results": [
-    "https://in.linkedin.com/in/rounak-raman",
-    "https://ca.linkedin.com/in/asma-ahmed67",
-    "https://it.linkedin.com/in/emilio-sacco-1a433620",
-    "https://ir.linkedin.com/in/hoda-naseri",
-    "https://cn.linkedin.com/in/bowenjing/zh-cn",
-    "https://www.linkedin.com/in/athikam-lenin",
-    "https://id.linkedin.com/in/ahmad-fauzi-03504320b",
-    "https://www.prisma.io/",
-    "https://prismahealth.org/",
-    "https://www.prisma-statement.org/"
+    "https://www.linkedin.com/pulse/using-prisma-guidelines-strengthen-systematic-reviews-aderla-la3oc",
+    "https://www.linkedin.com/posts/siantra-one-research_siantraone-systematicreview-activity-7502990888353042432-HxUa",
+    "https://www.linkedin.com/pulse/reproducible-literature-search-needs-more-than-name-udal-phd-mshds-clp9f",
+    "https://www.linkedin.com/pulse/stop-guessing-your-literature-review-prisma-framework-harkat-phd-v9ove/",
+    "https://www.linkedin.com/posts/dr-shrikant-jahagirdar-26544035_prisma-systematicreview-literaturereview-activity-7472884125511856128-4eiE",
+    "https://www.linkedin.com/posts/mhshoukat_struggling-to-track-your-literature-search-activity-7371513564261588992-g-fk",
+    "https://www.linkedin.com/pulse/5-best-systematic-review-software-tools-conducting-muhammad-irfan--58xmf"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "As in the example above, researchers may rely on",
-    "url": "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "to update the existing systematic review. In either case, it",
-    "url": "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "how to provide feedback on the draft checklist items",
-    "url": "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "on search methods was consistent between the PRISMA",
-    "url": "https://jmla.mlanet.org/ojs/jmla/article/download/962/1274",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 9,
+ "new_this_run": {},
+ "runs": 10,
  "first_researched_at": "2026-11-07T16:56:35.352112+00:00"
 }

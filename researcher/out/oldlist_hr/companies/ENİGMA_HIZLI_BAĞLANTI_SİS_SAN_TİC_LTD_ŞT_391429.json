@@ -1,0 +1,382 @@
+{
+ "name": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-05T08:34:46.376130+00:00",
+ "official_url": "https://www.enigmaclamp.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ENIGMA, EUROBLECH 2026 Fuarında Sektör Profesyonelleriyle Buluştu",
+    "url": "https://www.enigmaclamp.com.tr/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@enigmaclamp.com.tr",
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ENİGMA HIZLI BAĞLANTI SİS . SAN . TİC . LTD . ŞTİ . — Bursa — ENİGMA HIZLI BAĞLANTI SİS . SAN . TİC . LTD . ŞTİ . — Bursa Otomotiv Sanayi https://www.otomotivsanayi.com > en...",
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.enigmaclamp.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/enigmafastclampingsystems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eni-gma.com/en/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enigma.so/eng",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://engq.co.jp/default.aspx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://initial.inc/companies/A-CJNPT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.traceparts.com/en/product/enigma-hizli-baglanti-sistemleri-horizontal-toggle-clamp?CatalogPath=ENIGMA%3AENIGMA.040.010&Product=90-09012023-054548",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/enigma-hizli-baglanti-sistemleri-sanayi-ve-ticaret-262026-301103",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.madcapsoftware.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enigma.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.egnyte.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.traceparts.com/en/product/enigma-hizli-baglanti-sistemleri-horizontal-toggle-clamp?CatalogPath=ENIGMA%3AENIGMA.040.020&Product=90-10082022-082927",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/enigmafastclampingsystems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://multiples.vc/private-comps/enigma-technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/enigma-technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enigma.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/enigma/__LtHgrTSJ3PO9_ri6lSSBFDGSiAj14PbS0uhE8aR0zeE",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.enigmaclamp.com.tr/",
+    "https://www.maktekfuari.com/product-detail/brand/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "https://tr.linkedin.com/company/enigmafastclampingsystems",
+    "https://www.otomotivsanayi.com/tr/firmalar/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "https://www.traceparts.com/tr/search/enigma-hizli-baglanti-sistemleri-san-ve-tic-ltd-sti?CatalogPath=ENIGMA%3AF_ENIGMA",
+    "https://www.instagram.com/p/DDo6YtPiivk/",
+    "https://www.smartround.com/3rdParty/initial/prospectManagement/addStartupToList?name=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEenigma&initialId=A-CJNPT&corporateNumber=5012401040412",
+    "https://www.zebra.com/jp/ja/partners/partner-application-locator/partner-details.html?id=0016S00003Y9FPHQA3&viewType=nav",
+    "https://www.tandigmconnect.com/ja/home"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://eni-gma.com/en/contact/",
+    "https://enigma.so/eng",
+    "https://engq.co.jp/default.aspx",
+    "https://initial.inc/companies/A-CJNPT",
+    "https://www.jetro.go.jp/j-bridge/companies/2026/enigma.html",
+    "https://enigmamarketing.pk/ja/enigma-about",
+    "https://www.linkedin.com/company/enigmacorp-oficial",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://www.enigma-global.com/",
+    "https://uyeler.roboder.org.tr/en/firma/enigma-calmp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.traceparts.com/en/product/enigma-hizli-baglanti-sistemleri-horizontal-toggle-clamp?CatalogPath=ENIGMA%3AENIGMA.040.010&Product=90-09012023-054548",
+    "https://www.enigmaclamp.com.tr/",
+    "https://www.maktekfuari.com/product-detail/brand/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "https://www.kariyer.net/firma-profil/enigma-hizli-baglanti-sistemleri-sanayi-ve-ticaret-262026-301103",
+    "https://www.youtube.com/watch?v=X6TXDvprzkQ",
+    "https://www.instagram.com/enigmaclampofficial/",
+    "https://enigmateknik.com/",
+    "https://www.enigmaclamp.com.tr/iletisim.html",
+    "https://www.enigmaclamp.com.tr/tr/video.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.madcapsoftware.com/case-studies/",
+    "https://www.enigma.com/resources/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.egnyte.com/customers",
+    "https://www.enigma-is.com/case-study-download-library/",
+    "https://www.acmeind.com/case-studies/",
+    "https://www.automationanywhere.com/resources/customer-stories",
+    "https://www.dematic.com/en-gb/insights/case-studies/",
+    "https://www.traceparts.com/en/product/enigma-hizli-baglanti-sistemleri-horizontal-toggle-clamp?CatalogPath=ENIGMA%3AENIGMA.040.020&Product=90-10082022-082927"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.traceparts.com/en/product/enigma-hizli-baglanti-sistemleri-horizontal-toggle-clamp?CatalogPath=ENIGMA%3AENIGMA.040.020&Product=90-10082022-082927",
+    "https://www.maktekfuari.com/product-detail/brand/enigma-hizli-baglanti-sis-san-tic-ltd-sti",
+    "https://www.enigmaclamp.com.tr/",
+    "https://tr.linkedin.com/company/enigmafastclampingsystems",
+    "https://www.alloy.com/partners/enigma",
+    "https://www.enigma.com/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.euroblech.com/en-gb/exhibitor-directory.html?page=2",
+    "https://www.kariyer.net/firma-profil/enigma-hizli-baglanti-sistemleri-sanayi-ve-ticaret-262026-301103",
+    "https://uyeler.roboder.org.tr/en/firma/enigma-calmp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/enigma-technologies",
+    "https://getlatka.com/companies/enigma-technologies",
+    "https://www.enigma.com/",
+    "https://tracxn.com/d/companies/enigma/__LtHgrTSJ3PO9_ri6lSSBFDGSiAj14PbS0uhE8aR0zeE",
+    "https://www.zoominfo.com/c/enigma-technologies-inc/39962853",
+    "https://craft.co/enigma-technologies",
+    "https://pitchbook.com/profiles/company/56212-03",
+    "https://www.crunchbase.com/organization/enigma-technologies",
+    "https://www.indexventures.com/companies/enigma/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/tag/ターナー展",
+    "https://note.com/junpei_ksta1128/n/n602ff0c0388f",
+    "https://note.com/maxmatsuura/n/n04f20fbdce8e",
+    "https://note.com/303geos/n/ncad510342a9a",
+    "https://note.com/npaka/n/n4a1185074686",
+    "https://note.com/echo_hajimeta/n/n71ee02ce9cd1",
+    "https://note.com/yusuke_motoyama/n/n2a1218636f56"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/enigm4tic4lly",
+    "https://x.com/enigm4tic4lly/status/2055541748747628941",
+    "https://jf.x.com/images/media-preview/2118132550111531465",
+    "https://x.com/thisisanenigma1",
+    "https://x.com/enigm4tic4lly/status/2055541755253039123",
+    "https://x.com/Enigma_Ltd",
+    "https://x.com/enigmaspace"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/enigmafastclampingsystems",
+    "https://tr.linkedin.com/in/mucahit-zengin-30125b228",
+    "https://tr.linkedin.com/in/sinankocoglu",
+    "https://tr.linkedin.com/in/alper-kadir-s%C3%BCto%C4%9Flu-3a0a6919a",
+    "https://tr.linkedin.com/in/batuhan-kara-7bb7b2236",
+    "https://tr.linkedin.com/in/yilmazuctepe",
+    "https://tr.linkedin.com/in/onur-ilbay",
+    "https://tr.linkedin.com/in/serap-%C3%B6zcan-a9b8ba202",
+    "https://tr.linkedin.com/in/bllgl",
+    "https://tr.linkedin.com/in/hakan-erçoban-228b8b164"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/kalder.bursa/posts/%C3%BCyemiz-enigma-h%C4%B1zl%C4%B1-ba%C4%9Flant%C4%B1-sistemleri-sat%C4%B1%C5%9F-pazarlama-m%C3%BCd%C3%BCr%C3%BC-hakan-er%C3%A7oban-ve/573445675316220/",
+    "https://www.facebook.com/pages/enigma-group/1793900420938394",
+    "https://www.facebook.com/Enigma-110259797345699/photos/?locale=eo_EO",
+    "https://www.facebook.com/enigmacompany/?locale=fr_CA",
+    "https://www.facebook.com/enigmabuild/?locale=is_IS",
+    "https://www.facebook.com/enigma1947/?locale=mk_MK",
+    "https://www.facebook.com/enigmacompany/photos/",
+    "https://www.facebook.com/SeaOfThievesGame/posts/our-recent-update-added-a-new-official-preset-for-custom-seas-pirate-practice-th/1508508881317080/",
+    "https://tr-tr.facebook.com/pages/Enigma-Pc-Hardware-Software-Wholesale/149223208614939"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Enigma_Technologies",
+    "https://www.linkedin.com/in/hichamoudghiri",
+    "https://enigmabs.net/",
+    "https://find-and-update.company-information.service.gov.uk/company/09274800/officers",
+    "https://tracxn.com/d/companies/enigma/__LtHgrTSJ3PO9_ri6lSSBFDGSiAj14PbS0uhE8aR0zeE",
+    "https://www.enigmaclamp.com.tr/",
+    "https://eni-gma.com/",
+    "https://www.comparably.com/companies/enigma/ceo-rating",
+    "https://enigmamarketing.pk/ja/enigma-about"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ENİGMA HIZLI BAĞLANTI SİS. SAN. TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://x.com/enigma_data",
+    "https://www.specialised-tech.com/enigma-x",
+    "https://ifonly.tech/",
+    "https://www.enigma.com/",
+    "https://getenigma.ai/",
+    "https://chromewebstore.google.com/detail/enigma-x/cibmocpaigfllhacklahjmaihonfhfjc",
+    "https://enigma-x.netlify.app/",
+    "https://www.facebook.com/OfficialEnigmaX/",
+    "https://eni-gma.com/en/contact/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

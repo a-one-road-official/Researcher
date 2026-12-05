@@ -1,0 +1,317 @@
+{
+ "name": "Werkcon B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T09:12:12.588438+00:00",
+ "official_url": "https://werkcon.nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Stuc- en afwerkprofielen",
+    "url": "https://werkcon.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Scroll van links naar rechts voor meer producten",
+    "url": "https://werkcon.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Vijf uitstekende redenen om te kiezen voor Werkcon-producten",
+    "url": "https://werkcon.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Klantgerichte productie",
+    "url": "https://werkcon.nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Uitgebreid productaanbod",
+    "url": "https://werkcon.nl/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://werkcon.nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873088/giants-colts",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873088",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.footballdb.com/games/boxscore/new-york-giants-vs-indianapolis-colts-2026112905",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foxsports.com/nfl/week-12-new-york-giants-vs-indianapolis-colts-nov-29-2026-game-boxscore-11287",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sharkninja.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sharkninja.com/possiblecooker-cooking-pot/120BH1000.html?ScCid=2ac1b0bd-4611-4e83-9cdf-5721b0d1db7c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ninjakitchen.com/search/%2525E9%252587%25258E%2525E8%25258D%252589%2525E5%25258A%2525A9%2525E6%252589%25258B%2525E6%25259C%252580%2525E6%252596%2525B0%2525E5%25258F%2525A3%2525E4%2525BB%2525A4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ninjakitchen.com/search/ninjala%25257D",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://xhamster.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://xhamster.com/categories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://es.xhamster.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://xhamster3.com/best/weekly",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Werkcon B.V. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Werkcon B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Werkcon B.V. Japan",
+   "results": [
+    "https://www.espn.com/nfl/game/_/gameId/401873088/giants-colts",
+    "https://www.espn.com/nfl/boxscore/_/gameId/401873088",
+    "https://www.footballdb.com/games/boxscore/new-york-giants-vs-indianapolis-colts-2026112905",
+    "https://www.foxsports.com/nfl/week-12-new-york-giants-vs-indianapolis-colts-nov-29-2026-game-boxscore-11287",
+    "https://www.youtube.com/watch?v=rNUTGdo8t0Q",
+    "https://www.bigblueview.com/new-york-giants-discussion/181631/ny-giants-at-indianapolis-colts-live-updates-discussion-score-highlights",
+    "https://www.foxsports.com/nfl/week-12-new-york-giants-vs-indianapolis-colts-nov-29-2026-game-boxscore-11287?tab=boxscore"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Werkcon B.V. manufacturing customer case study",
+   "results": [
+    "https://www.ninjakitchen.com/page/systempage.checkout.stripe.giropay.pagelet2-Page",
+    "https://www.ninjakitchen.com/products/possiblecooker-cooking-pot-zid120BH1000?ScCid=2ac1b0bd-4611-4e83-9cdf-5721b0d1db7c",
+    "https://www.ninjakitchen.com/search/%2525E9%252587%25258E%2525E8%25258D%252589%2525E5%25258A%2525A9%2525E6%252589%25258B%2525E6%25259C%252580%2525E6%252596%2525B0%2525E5%25258F%2525A3%2525E4%2525BB%2525A4",
+    "https://www.ninjakitchen.com/search/ninjala%25257D",
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/login"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Werkcon B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://xhamster.com/",
+    "https://xhamster.com/categories",
+    "https://es.xhamster.com/",
+    "https://xhamster3.com/best/weekly",
+    "https://xhamster.tv/categories/",
+    "https://xhamster19.com/tags/sex",
+    "https://xhamster2.com/tags/adult"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Werkcon B.V. founded funding employees revenue",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/login",
+    "https://myaccount.microsoft.com/",
+    "https://outlook.cloud.microsoft/mail/",
+    "https://account.microsoft.com/account-checkup",
+    "https://myapplications.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Werkcon B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Werkcon B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Werkcon B.V.",
+   "results": [
+    "https://media.steamcommunity.com/",
+    "https://steamcommunity.com/",
+    "https://steamcommunity.com/app/730/tradingforum/",
+    "https://steamcommunity.com/discussions/forum/1/4031347532801296229/",
+    "https://steamcommunity.com/search/groups/",
+    "https://steamcommunity.com/app/578080/",
+    "https://steamcommunity.com/?l=japanese",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=209000244",
+    "https://steamcommunity.com/login/home",
+    "https://steamcommunity.com/app/394360/workshop/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com Werkcon B.V.",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/",
+    "https://apps.microsoft.com/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://support.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Werkcon B.V. note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Instagram",
+    "https://www.instagram.com/",
+    "https://www.instagram.com/accounts/login/",
+    "https://www.ig.com/",
+    "https://www.meta.com/instagram/",
+    "https://www.facebook.com/instagram/",
+    "https://www.instagram.com/instagram/",
+    "https://timedatecalc.com/90-days-from-today",
+    "https://www.timeanddate.com/date/dateadd.html",
+    "https://www.thecalculatorsite.com/time/days/90"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Werkcon B.V. X 投稿",
+   "results": [
+    "https://www.flightsim.com/login",
+    "https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/quantizing_midi_audio/quantizing_quantizing_panel_options_groove_r.html",
+    "https://www.steinberg.help/r/cubase-elements/15.0/en/cubase_nuendo/topics/quantizing_midi_audio/quantizing_quantizing_panel_options_groove_r.html",
+    "https://sleepfreaks-dtm.com/en/for-advance-cubase/groovequantize-4/",
+    "https://www.editorskeys.com/blogs/news/how-to-quantise-midi-like-a-professional-in-cubase-15",
+    "https://www.loopmasters.com/articles/2064-Cubase-Groove-Quantize-Part-1-Extract-Groove-From-MIDI",
+    "https://forums.steinberg.net/t/humanize-midi/782931",
+    "https://forums.steinberg.net/t/how-to-humanize-midi/596858"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

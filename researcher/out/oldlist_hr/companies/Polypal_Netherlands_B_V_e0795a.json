@@ -1,0 +1,464 @@
+{
+ "name": "Polypal Netherlands B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Manufacturing / Engineering｜AI送信済み",
+ "researched_at": "2026-12-05T08:55:20.790782+00:00",
+ "official_url": "https://www.polypal.com/nl/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Engineering en project ontwerp",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Met meer dan 115 jaar ervaring in de sector bieden wij opslagoplossingen die de capaciteit en productiviteit van uw magazijn verbeteren.",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "DESIGN- EN PROJECTVOORSTEL",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Wij bestuderen elk project en ontwerpen hiervoor diverse opslagalternatieven. Daarbij zoeken we altijd naar het maximale rendement op uw investering.",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "EIGEN PRODUCTIE VAN OPSLAGSYSTEMEN",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Wij maken gebruik van geteste grondstoffen en passen geavanceerde productieprocessen toe. Alles onder strikte controles die niet alleen voldoen aan de eisen van de productievoorschriften, maar deze zelfs overtreffen.",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "INSTALLATIE EN PROFESSIONELE MONTAGE",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Vanaf het moment van aanvang tot aan de oplevering van het project managen we de installatie en voeren we deze uit met gespecialiseerde montageteams. Zonder hierbij de dagelijkse activiteiten in uw magazijn te hinderen.",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Wij bieden assistentie en advies; vanaf het moment van aanvang van het project tot het einde van de levensduur van uw opslagsysteem.",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Met palletstellingen en metalen legbordstellingen is de opslag van elk bestaand product op de markt te realiseren, hetzij gepalletiseerd, in bakken of in andere types containers",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekijk alle projecten",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Als u niet weet welke opslagoplossing het beste bij uw behoeften past, neem dan contact met ons op. We helpen u graag bij het configureren van uw project.",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Aansprakelijkheidsverzekering",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Bidebarrieta, 1A – 48215 Iurreta – Bizkaia",
+    "url": "https://polypal.com/nl/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://polypal.com/nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/where-to-go-in-summer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.journeyfinder.net/trip-ideas/summer-vacation-ideas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://10best.usatoday.com/awards/best-summer-travel-destination/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.travelandleisure.com/trip-ideas/summer-vacations/summer-vacation-ideas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stake.com/es/sports/mma",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stake.com/ja",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stake.com/sports/live/basketball",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stake.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thetolkien.forum/wiki/%C3%89owyn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thetolkien.forum/threads/what-was-in-eowyns-stew.32634/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thetolkien.forum/threads/what-is-eowyn-saying.14403/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thetolkien.forum/wiki/%C3%89omer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lonelyplanet.com/articles/where-to-go-in-summer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.journeyfinder.net/trip-ideas/summer-vacation-ideas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bbc.com/travel/article/20251209-the-20-best-places-to-travel-in-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.travelandleisure.com/trip-ideas/summer-vacations/summer-vacation-ideas",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Polypal Netherlands B.V. 日本 導入",
+   "results": [
+    "https://www.lonelyplanet.com/articles/where-to-go-in-summer",
+    "https://www.journeyfinder.net/trip-ideas/summer-vacation-ideas",
+    "https://10best.usatoday.com/awards/best-summer-travel-destination/",
+    "https://www.travelandleisure.com/trip-ideas/summer-vacations/summer-vacation-ideas",
+    "https://www.lonelyplanet.com/campaigns/ultimate-guide-to-summer",
+    "https://www.expedia.com/unpack26/destinations-of-the-summer",
+    "https://travel.usnews.com/rankings/best-summer-vacations/",
+    "https://wanderingwheatleys.com/best-places-to-visit-in-summer-in-the-usa/",
+    "https://www.going.com/guides/18-of-the-best-us-destinations-for-a-summer-trip;_ylt=A2RRj.aO0RNr8gIAR31XNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzIEdnRpZAMEc2VjA3Ny",
+    "https://www.rd.com/article/best-summer-trips-2026/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Polypal Netherlands B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://stake.com/es/sports/mma",
+    "https://stake.com/ja",
+    "https://stake.com/sports/live/basketball",
+    "https://stake.com/",
+    "https://stake.com/sports/ice-hockey",
+    "https://stake.com/blog/free-play-slot-games",
+    "https://english.stackexchange.com/questions/310328/downtime-vs-time-off-vs-free-time-vs-spare-time-in-ameng-vernacular",
+    "https://english.stackexchange.com/questions/292366/toll-free-or-toll-free-on-business-cards-and-letterheads",
+    "https://english.stackexchange.com/questions/301452/what-does-there-is-no-such-thing-as-a-free-lunch-mean",
+    "https://english.stackexchange.com/questions/105304/is-it-interest-free-or-interest-free-when-describing-a-loan-without-an-inter"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Polypal Netherlands B.V. Japan",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/category/Azure"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Polypal Netherlands B.V. manufacturing customer case study",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/ ",
+    "https://myaccount.microsoft.com/login",
+    "https://outlook.cloud.microsoft/mail/",
+    "https://account.microsoft.com/account-checkup",
+    "https://myapplications.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Polypal Netherlands B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://thetolkien.forum/wiki/Éowyn",
+    "https://thetolkien.forum/threads/what-was-in-eowyns-stew.32634/",
+    "https://thetolkien.forum/threads/what-is-eowyn-saying.14403/",
+    "https://thetolkien.forum/wiki/Éomer",
+    "https://thetolkien.forum/wiki/Gríma-Wormtongue",
+    "https://thetolkien.forum/threads/aragorn-and-eowyns-dynamics-discussion.32611/",
+    "https://thetolkien.forum/threads/barrow-wights.18152/",
+    "https://thetolkien.forum/threads/eowyn-or-arwen.2630/",
+    "https://thetolkien.forum/threads/eowyns-love-an-essay.16029/",
+    "https://thetolkien.forum/threads/character-analysis-and-discussion-eowyn-shieldmaiden-of-rohan.8139/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "Polypal Netherlands B.V. founded funding employees revenue",
+   "results": [
+    "https://www.lonelyplanet.com/articles/where-to-go-in-summer",
+    "https://www.journeyfinder.net/trip-ideas/summer-vacation-ideas",
+    "https://www.bbc.com/travel/article/20251209-the-20-best-places-to-travel-in-2026",
+    "https://www.travelandleisure.com/trip-ideas/summer-vacations/summer-vacation-ideas",
+    "https://www.lonelyplanet.com/campaigns/ultimate-guide-to-summer",
+    "https://10best.usatoday.com/awards/best-summer-travel-destination/",
+    "https://holidays.tripfactory.com/blogs/summer-tourist-places/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Polypal Netherlands B.V.",
+   "results": [
+    "https://www.metric-conversions.org/el/length/millimeters-to-meters.htm",
+    "https://www.metric-conversions.org/tr/uzunluk/milimetre-metre.htm",
+    "https://zhidao.baidu.com/question/104558624.html",
+    "https://zhidao.baidu.com/question/761337058667075964.html",
+    "https://www.zhihu.com/question/25008686",
+    "https://www.zhihu.com/question/21043420",
+    "https://www.metric-conversions.org/ja/length/millimeters-to-meters.htm",
+    "https://zhidao.baidu.com/question/1971044608876329380.html",
+    "https://www.metric-conversions.org/ja/area/square-millimeters-to-square-meters.htm",
+    "https://zhidao.baidu.com/question/188323807559850444.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Polypal Netherlands B.V.",
+   "results": [
+    "https://en.wikipedia.org/wiki/2024–25_NBA_season",
+    "https://en.wikipedia.org/wiki/2023–24_NBA_season",
+    "https://www.basketball-reference.com/leagues/NBA_2024.html",
+    "https://www.basketball-reference.com/playoffs/NBA_2024.html",
+    "https://www.nba.com/playoffs/2024",
+    "https://www.nba.com/?SeasonYear=2024-25",
+    "https://sports.yahoo.com/2024-nba-season-how-to-watch-every-game-plus-the-full-schedule-and-more-183051005.html?fr=sycsrp_catchall",
+    "https://www.espn.com/nba/standings",
+    "https://www.espn.com/nba/playoff-bracket/_/season/2024",
+    "https://www.youtube.com/watch?v=umBzUhvS5gE"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com Polypal Netherlands B.V.",
+   "results": [
+    "https://www.reddit.com/r/2007scape/comments/47h0su/can_i_complete_monkey_madness_without_protection/",
+    "https://www.reddit.com/r/2007scape/comments/cqqdep/monkey_madness_2/",
+    "https://www.reddit.com/r/2007scape/comments/8ncmoh/monkey_greegree_storage/",
+    "https://www.reddit.com/r/runescape/comments/6pdtfz/monkey_madness_zooknock_issue_help_appreciated/",
+    "https://www.reddit.com/r/rickygervais/comments/bm308p/factchecking_monkey_news/",
+    "https://www.reddit.com/r/DnD/comments/8c4ygy/5e_ultimate_skill_monkey_build/",
+    "https://www.reddit.com/r/Surlybikefans/comments/9cugq7/karate_monkey_or_krampus/",
+    "https://www.reddit.com/r/CFB/comments/qksuw5/texas_special_teams_coach_jeff_banks_monkey/",
+    "https://www.reddit.com/r/2007scape/comments/5st1gy/stuck_on_monkey_madness_please_help/",
+    "https://www.reddit.com/r/btd6/comments/lbw5ow/best_monkey_knowledge_points/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Polypal Netherlands B.V.",
+   "results": [
+    "https://www.canva.com/website-builder/templates/food/",
+    "https://www.canva.com/invoice/templates/service/",
+    "https://www.canva.com/invoice/templates/",
+    "https://www.canva.com/templates/s/pet-sitting/",
+    "https://www.canva.com/templates/",
+    "https://www.canva.com/invoice/templates/business/",
+    "https://www.canva.com/ja_jp/invoices/templates/freelance/",
+    "https://www.canva.com/templates/s/hotel/",
+    "https://www.canva.com/templates/s/payment/",
+    "https://www.canva.com/invoice/templates/freelance/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Polypal Netherlands B.V. note 社長",
+   "results": [
+    "https://www.xvideos.com/",
+    "https://www.xvideos.com/home/en",
+    "https://www.xvideos.com/home/us",
+    "https://www.xvideos.com/new/1",
+    "https://www.xvideos.com/home/general",
+    "https://mobile-xvideos.com/",
+    "https://www.xvideos.com/home/br",
+    "https://fr.xvideos.com/",
+    "https://de-xvideos.com/new/1",
+    "https://mobile-xvideos.com/tags/newest"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Polypal Netherlands B.V. X 投稿",
+   "results": [
+    "https://www.dominos.com/en/",
+    "https://www.riverdavesplace.com/forums/forums/members-boat-reviews.206/",
+    "https://www.riverdavesplace.com/forums/threads/oil-for-a-502.154391/",
+    "https://www.riverdavesplace.com/forums/threads/bravo-xr-new-vs-upgrading-a-bravo-1.170999/",
+    "https://www.riverdavesplace.com/forums/forums/rds-lounge.2/",
+    "https://www.riverdavesplace.com/forums/threads/fishing-in-parker.20023/",
+    "https://www.riverdavesplace.com/forums/threads/extreme-trailer-wheel-specs.192401/",
+    "https://www.riverdavesplace.com/forums/threads/need-a-v-drive.47226/",
+    "https://www.riverdavesplace.com/forums/threads/az-to-ca-car-sale-registration.89804/",
+    "https://www.riverdavesplace.com/forums/threads/firewood-in-lake-havasu.161474/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

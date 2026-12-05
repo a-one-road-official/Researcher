@@ -1,0 +1,314 @@
+{
+ "name": "FLY METAL SAN.TİC.LTD.ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-05T09:05:18.205375+00:00",
+ "official_url": "http://www.fly-metal.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FLY METAL SAN.TİC.LTD.ŞTİ - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "FLY METAL SAN.TİC.LTD.ŞTİ | Machineer — FLY METAL SAN.TİC.LTD.ŞTİ - Metalworking Machinery - Bağcılar, İstanbul. A B2B supplier platform for Türkiye's metalworking and supporting industries: compan...",
+    "url": "https://machineer.com.tr/en/firmalar/fly-metal",
+    "pass": 3
+   },
+   {
+    "quote": "FLY METAL SAN.TİC.LTD.ŞTİ - maktekfuari.com — MAKTEK AVRASYA 2026 9. Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı",
+    "url": "https://www.maktekfuari.com/brand/fly-metal-santicltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.fly-metal.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/en/firmalar/fly-metal",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flylazer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/fly-metal-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/en/firmalar/fly-metal",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/fly-metal-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flylazer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/en/firmalar/fly-metal",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flylazer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stametal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.fly-metal_spol_s_ro.21c65dabd0e5dd4d19c671c2dac99093.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Seametal_San_Ve_Dis_Tic_Ltd_Sti_en_3349512.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/fly/___PrDGOcXraqOs0LXciUAk-wSCsINHif2elsCycXpwYQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/fiber-metal",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "https://machineer.com.tr/en/firmalar/fly-metal",
+    "https://www.flylazer.com/",
+    "https://www.maktekfuari.com/brand/fly-metal-santicltdsti",
+    "https://veladekor.com/",
+    "http://www.sanshinmetal.com/",
+    "https://www.furuyametals.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ Japan",
+   "results": [
+    "https://machineer.com.tr/en/firmalar/fly-metal",
+    "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "https://www.maktekfuari.com/brand/fly-metal-santicltdsti",
+    "https://www.flylazer.com/",
+    "https://seametalltd.com/",
+    "https://www.instagram.com/flylazer_flymetal/",
+    "https://stametal.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ manufacturing customer case study",
+   "results": [
+    "https://machineer.com.tr/en/firmalar/fly-metal",
+    "https://www.flylazer.com/",
+    "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "https://stametal.com.tr/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://txm.com/case-studies/industry/metal-processing/metal-manufacturing/",
+    "https://www.anarmetal.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.fly-metal_spol_s_ro.21c65dabd0e5dd4d19c671c2dac99093.html",
+    "https://www.emis.com/php/company-profile/TR/Seametal_San_Ve_Dis_Tic_Ltd_Sti_en_3349512.html",
+    "https://tracxn.com/d/companies/fly/___PrDGOcXraqOs0LXciUAk-wSCsINHif2elsCycXpwYQ",
+    "https://www.crunchbase.com/organization/fiber-metal",
+    "https://www.emis.com/php/company-profile/TR/Armada_Metal_San_Ve_Tic_Ltd_Sti_en_3348904.html",
+    "https://www.cbinsights.com/company/fly/financials",
+    "https://www.crunchbase.com/organization/bayrakcı-i-nşaat-metal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FLY METAL SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://note.com/clean_roses410/all",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/harulab_ai/n/n12e09ace1693",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/yaosame/n/na6c517dc018d",
+    "https://note.com/tazawamasami03/n/n7b056538f2da"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FLY METAL SAN.TİC.LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com FLY METAL SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.linkedin.com/company/fly-grup-enerji̇-san-ve-ti̇c-ltd-şti̇",
+    "https://www.linkedin.com/company/remet-metal-san-ve-ti̇c-ltd-şti̇",
+    "https://tr.linkedin.com/company/hi̇peroy-metal-san-ti̇c-ltd-şti̇",
+    "https://tr.linkedin.com/company/bi̇rleşi̇k-metal-ve-isil-i̇şlem-san-ve-ti̇c-ltd-şti̇",
+    "https://dk.linkedin.com/company/volkanmetal",
+    "https://uk.linkedin.com/in/danylo-f-17511327",
+    "https://www.linkedin.com/company/madesmetal"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FLY METAL SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.facebook.com/kayaciltd/",
+    "https://www.facebook.com/ArtisanMetalOfficial/",
+    "https://www.facebook.com/senmetalcomtr/",
+    "https://www.facebook.com/hilalmetal/",
+    "https://www.facebook.com/ErPaslanmazMetalSanTicLtdSti/",
+    "https://www.facebook.com/p/Yusuf-Metal-San-Tiç-Ltd-Şti-100066701550480/",
+    "https://www.facebook.com/ozgunmetall/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ note 社長",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "https://www.flylazer.com/",
+    "https://www.maktekfuari.com/brand/fly-metal-santicltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.fly-metal_spol_s_ro.21c65dabd0e5dd4d19c671c2dac99093.html",
+    "https://www.instagram.com/flylazer_flymetal/",
+    "https://machineer.com.tr/tr/firmalar/fly-metal",
+    "https://stametal.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLY METAL SAN.TİC.LTD.ŞTİ X 投稿",
+   "results": [
+    "https://www.instagram.com/flylazer_flymetal/",
+    "https://www.instagram.com/reel/DH9vKhdqCSP/",
+    "https://machineer.com.tr/en/firmalar/fly-metal",
+    "https://www.flylazer.com/",
+    "https://www.maktekfuari.com/en/brand/fly-metal-santicltdsti",
+    "https://www.ekstrametal.com.tr/en",
+    "https://stametal.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}
